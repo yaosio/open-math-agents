@@ -1,0 +1,15 @@
+{
+  "checked_primes": 513,
+  "factorization_stream_sha256": "13753e47628f1bff0c87cb0b69be5f443a41386541dd5d407ad8845ab97dc32f",
+  "factorizations_checked": 200002,
+  "max_input_bits": 93,
+  "max_prime_bits": 61,
+  "pratt_certificates": 241,
+  "result": {
+    "n": 704551501541,
+    "prefix": [],
+    "states": 703319,
+    "status": "no rank-two paid block path"
+  },
+  "seconds": 31.03
+}
