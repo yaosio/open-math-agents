@@ -1,0 +1,2 @@
+'RoughStockSmoothBarrier.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoughStockSmoothBarrier.no_length_two' depends on axioms: [propext, Classical.choice, Quot.sound]
