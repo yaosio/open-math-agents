@@ -1,0 +1,8 @@
+/workspace/scratch/dafcb3ee3e4b/lts-2300-dec23/RevisitLastUnitPump.lean:11:33: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RevisitLastUnitPump.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RevisitLastUnitPump.tower_attained' depends on axioms: [propext, Classical.choice, Quot.sound]

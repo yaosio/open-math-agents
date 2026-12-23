@@ -1,0 +1,3 @@
+'OddClosedPairImpossible.pure_min_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddClosedPairImpossible.no_mutual_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddClosedPairImpossible.paid_pair_can_move' depends on axioms: [propext, Classical.choice, Quot.sound]

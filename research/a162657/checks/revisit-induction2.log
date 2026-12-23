@@ -1,0 +1,2 @@
+'RevisitInduction.one_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RevisitInduction.unit_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
