@@ -1,0 +1,1085 @@
+{
+  "states": 17635,
+  "coupons": 822,
+  "primes": 12,
+  "minima": [
+    {
+      "p": 13,
+      "D": 3,
+      "H": 18506880,
+      "sigma": 80196480,
+      "stock": 21,
+      "rows": [
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          17,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 17,
+      "D": 4,
+      "H": 524160,
+      "sigma": 2227680,
+      "stock": 4,
+      "rows": [
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 19,
+      "D": 4,
+      "H": 746444160,
+      "sigma": 3545609760,
+      "stock": 28,
+      "rows": [
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          17,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 31,
+      "D": 6,
+      "H": 70912195200,
+      "sigma": 366379675200,
+      "stock": 36,
+      "rows": [
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 37,
+      "D": 8,
+      "H": 10178138880,
+      "sigma": 47073892320,
+      "stock": 16,
+      "rows": [
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          73,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 41,
+      "D": 81,
+      "H": 2449440,
+      "sigma": 9918720,
+      "stock": 81,
+      "rows": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 43,
+      "D": 8,
+      "H": 144629109544550400,
+      "sigma": 777381463801958400,
+      "stock": 96,
+      "rows": [
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          257,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 61,
+      "D": 11,
+      "H": 667524175718400,
+      "sigma": 3701724974438400,
+      "stock": 66,
+      "rows": [
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          31,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 73,
+      "D": 15,
+      "H": 10456992000,
+      "sigma": 50890694400,
+      "stock": 75,
+      "rows": [
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 127,
+      "D": 25,
+      "H": 536642372448000,
+      "sigma": 2726143252035840,
+      "stock": 75,
+      "rows": [
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          37,
+          1
+        ],
+        [
+          73,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 257,
+      "D": 43,
+      "H": 600566366092492800,
+      "sigma": 3589431536878387200,
+      "stock": 43,
+      "rows": [
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          43,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 307,
+      "D": 67,
+      "H": 10149310080,
+      "sigma": 46505047680,
+      "stock": 67,
+      "rows": [
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          67,
+          1
+        ]
+      ]
+    }
+  ],
+  "stock_states": [
+    {
+      "stock": 1,
+      "states": 1,
+      "coupons": 0
+    },
+    {
+      "stock": 2,
+      "states": 5,
+      "coupons": 0
+    },
+    {
+      "stock": 3,
+      "states": 8,
+      "coupons": 0
+    },
+    {
+      "stock": 4,
+      "states": 16,
+      "coupons": 2
+    },
+    {
+      "stock": 5,
+      "states": 15,
+      "coupons": 3
+    },
+    {
+      "stock": 6,
+      "states": 19,
+      "coupons": 4
+    },
+    {
+      "stock": 7,
+      "states": 12,
+      "coupons": 5
+    },
+    {
+      "stock": 8,
+      "states": 19,
+      "coupons": 5
+    },
+    {
+      "stock": 9,
+      "states": 35,
+      "coupons": 8
+    },
+    {
+      "stock": 10,
+      "states": 39,
+      "coupons": 11
+    },
+    {
+      "stock": 11,
+      "states": 37,
+      "coupons": 15
+    },
+    {
+      "stock": 12,
+      "states": 42,
+      "coupons": 18
+    },
+    {
+      "stock": 13,
+      "states": 28,
+      "coupons": 20
+    },
+    {
+      "stock": 14,
+      "states": 42,
+      "coupons": 25
+    },
+    {
+      "stock": 15,
+      "states": 54,
+      "coupons": 32
+    },
+    {
+      "stock": 16,
+      "states": 39,
+      "coupons": 38
+    },
+    {
+      "stock": 17,
+      "states": 52,
+      "coupons": 43
+    },
+    {
+      "stock": 18,
+      "states": 55,
+      "coupons": 48
+    },
+    {
+      "stock": 19,
+      "states": 56,
+      "coupons": 53
+    },
+    {
+      "stock": 20,
+      "states": 56,
+      "coupons": 56
+    },
+    {
+      "stock": 21,
+      "states": 69,
+      "coupons": 60
+    },
+    {
+      "stock": 22,
+      "states": 63,
+      "coupons": 65
+    },
+    {
+      "stock": 23,
+      "states": 65,
+      "coupons": 71
+    },
+    {
+      "stock": 24,
+      "states": 64,
+      "coupons": 75
+    },
+    {
+      "stock": 25,
+      "states": 63,
+      "coupons": 81
+    },
+    {
+      "stock": 26,
+      "states": 63,
+      "coupons": 84
+    },
+    {
+      "stock": 27,
+      "states": 71,
+      "coupons": 89
+    },
+    {
+      "stock": 28,
+      "states": 89,
+      "coupons": 95
+    },
+    {
+      "stock": 29,
+      "states": 112,
+      "coupons": 104
+    },
+    {
+      "stock": 30,
+      "states": 111,
+      "coupons": 111
+    },
+    {
+      "stock": 31,
+      "states": 52,
+      "coupons": 116
+    },
+    {
+      "stock": 32,
+      "states": 60,
+      "coupons": 122
+    },
+    {
+      "stock": 33,
+      "states": 123,
+      "coupons": 131
+    },
+    {
+      "stock": 34,
+      "states": 105,
+      "coupons": 137
+    },
+    {
+      "stock": 35,
+      "states": 117,
+      "coupons": 146
+    },
+    {
+      "stock": 36,
+      "states": 110,
+      "coupons": 151
+    },
+    {
+      "stock": 37,
+      "states": 87,
+      "coupons": 158
+    },
+    {
+      "stock": 38,
+      "states": 87,
+      "coupons": 162
+    },
+    {
+      "stock": 39,
+      "states": 85,
+      "coupons": 167
+    },
+    {
+      "stock": 40,
+      "states": 88,
+      "coupons": 173
+    },
+    {
+      "stock": 41,
+      "states": 120,
+      "coupons": 179
+    },
+    {
+      "stock": 42,
+      "states": 119,
+      "coupons": 183
+    },
+    {
+      "stock": 43,
+      "states": 115,
+      "coupons": 192
+    },
+    {
+      "stock": 44,
+      "states": 131,
+      "coupons": 203
+    },
+    {
+      "stock": 45,
+      "states": 127,
+      "coupons": 207
+    },
+    {
+      "stock": 46,
+      "states": 111,
+      "coupons": 216
+    },
+    {
+      "stock": 47,
+      "states": 107,
+      "coupons": 225
+    },
+    {
+      "stock": 48,
+      "states": 106,
+      "coupons": 232
+    },
+    {
+      "stock": 49,
+      "states": 128,
+      "coupons": 239
+    },
+    {
+      "stock": 50,
+      "states": 119,
+      "coupons": 246
+    },
+    {
+      "stock": 51,
+      "states": 151,
+      "coupons": 251
+    },
+    {
+      "stock": 52,
+      "states": 123,
+      "coupons": 261
+    },
+    {
+      "stock": 53,
+      "states": 154,
+      "coupons": 269
+    },
+    {
+      "stock": 54,
+      "states": 153,
+      "coupons": 275
+    },
+    {
+      "stock": 55,
+      "states": 169,
+      "coupons": 284
+    },
+    {
+      "stock": 56,
+      "states": 130,
+      "coupons": 293
+    },
+    {
+      "stock": 57,
+      "states": 144,
+      "coupons": 299
+    },
+    {
+      "stock": 58,
+      "states": 166,
+      "coupons": 304
+    },
+    {
+      "stock": 59,
+      "states": 162,
+      "coupons": 313
+    },
+    {
+      "stock": 60,
+      "states": 161,
+      "coupons": 317
+    },
+    {
+      "stock": 61,
+      "states": 85,
+      "coupons": 325
+    },
+    {
+      "stock": 62,
+      "states": 84,
+      "coupons": 331
+    },
+    {
+      "stock": 63,
+      "states": 168,
+      "coupons": 341
+    },
+    {
+      "stock": 64,
+      "states": 93,
+      "coupons": 349
+    },
+    {
+      "stock": 65,
+      "states": 153,
+      "coupons": 357
+    },
+    {
+      "stock": 66,
+      "states": 183,
+      "coupons": 361
+    },
+    {
+      "stock": 67,
+      "states": 165,
+      "coupons": 371
+    },
+    {
+      "stock": 68,
+      "states": 164,
+      "coupons": 378
+    },
+    {
+      "stock": 69,
+      "states": 170,
+      "coupons": 387
+    },
+    {
+      "stock": 70,
+      "states": 185,
+      "coupons": 391
+    },
+    {
+      "stock": 71,
+      "states": 163,
+      "coupons": 400
+    },
+    {
+      "stock": 72,
+      "states": 162,
+      "coupons": 406
+    },
+    {
+      "stock": 73,
+      "states": 144,
+      "coupons": 414
+    },
+    {
+      "stock": 74,
+      "states": 145,
+      "coupons": 421
+    },
+    {
+      "stock": 75,
+      "states": 162,
+      "coupons": 429
+    },
+    {
+      "stock": 76,
+      "states": 142,
+      "coupons": 436
+    },
+    {
+      "stock": 77,
+      "states": 192,
+      "coupons": 445
+    },
+    {
+      "stock": 78,
+      "states": 164,
+      "coupons": 452
+    },
+    {
+      "stock": 79,
+      "states": 141,
+      "coupons": 461
+    },
+    {
+      "stock": 80,
+      "states": 140,
+      "coupons": 468
+    },
+    {
+      "stock": 81,
+      "states": 167,
+      "coupons": 475
+    },
+    {
+      "stock": 82,
+      "states": 187,
+      "coupons": 483
+    },
+    {
+      "stock": 83,
+      "states": 183,
+      "coupons": 491
+    },
+    {
+      "stock": 84,
+      "states": 182,
+      "coupons": 496
+    },
+    {
+      "stock": 85,
+      "states": 211,
+      "coupons": 505
+    },
+    {
+      "stock": 86,
+      "states": 152,
+      "coupons": 510
+    },
+    {
+      "stock": 87,
+      "states": 220,
+      "coupons": 516
+    },
+    {
+      "stock": 88,
+      "states": 164,
+      "coupons": 523
+    },
+    {
+      "stock": 89,
+      "states": 213,
+      "coupons": 532
+    },
+    {
+      "stock": 90,
+      "states": 212,
+      "coupons": 533
+    },
+    {
+      "stock": 91,
+      "states": 199,
+      "coupons": 541
+    },
+    {
+      "stock": 92,
+      "states": 163,
+      "coupons": 548
+    },
+    {
+      "stock": 93,
+      "states": 122,
+      "coupons": 555
+    },
+    {
+      "stock": 94,
+      "states": 152,
+      "coupons": 561
+    },
+    {
+      "stock": 95,
+      "states": 166,
+      "coupons": 570
+    },
+    {
+      "stock": 96,
+      "states": 147,
+      "coupons": 575
+    },
+    {
+      "stock": 97,
+      "states": 223,
+      "coupons": 584
+    },
+    {
+      "stock": 98,
+      "states": 222,
+      "coupons": 592
+    },
+    {
+      "stock": 99,
+      "states": 224,
+      "coupons": 601
+    },
+    {
+      "stock": 100,
+      "states": 159,
+      "coupons": 605
+    },
+    {
+      "stock": 101,
+      "states": 224,
+      "coupons": 614
+    },
+    {
+      "stock": 102,
+      "states": 223,
+      "coupons": 617
+    },
+    {
+      "stock": 103,
+      "states": 156,
+      "coupons": 627
+    },
+    {
+      "stock": 104,
+      "states": 155,
+      "coupons": 633
+    },
+    {
+      "stock": 105,
+      "states": 267,
+      "coupons": 639
+    },
+    {
+      "stock": 106,
+      "states": 223,
+      "coupons": 648
+    },
+    {
+      "stock": 107,
+      "states": 219,
+      "coupons": 657
+    },
+    {
+      "stock": 108,
+      "states": 218,
+      "coupons": 661
+    },
+    {
+      "stock": 109,
+      "states": 273,
+      "coupons": 670
+    },
+    {
+      "stock": 110,
+      "states": 272,
+      "coupons": 679
+    },
+    {
+      "stock": 111,
+      "states": 221,
+      "coupons": 687
+    },
+    {
+      "stock": 112,
+      "states": 169,
+      "coupons": 697
+    },
+    {
+      "stock": 113,
+      "states": 223,
+      "coupons": 706
+    },
+    {
+      "stock": 114,
+      "states": 222,
+      "coupons": 713
+    },
+    {
+      "stock": 115,
+      "states": 248,
+      "coupons": 722
+    },
+    {
+      "stock": 116,
+      "states": 249,
+      "coupons": 733
+    },
+    {
+      "stock": 117,
+      "states": 235,
+      "coupons": 743
+    },
+    {
+      "stock": 118,
+      "states": 238,
+      "coupons": 752
+    },
+    {
+      "stock": 119,
+      "states": 249,
+      "coupons": 761
+    },
+    {
+      "stock": 120,
+      "states": 233,
+      "coupons": 768
+    },
+    {
+      "stock": 121,
+      "states": 241,
+      "coupons": 777
+    },
+    {
+      "stock": 122,
+      "states": 122,
+      "coupons": 781
+    },
+    {
+      "stock": 123,
+      "states": 267,
+      "coupons": 790
+    },
+    {
+      "stock": 124,
+      "states": 118,
+      "coupons": 793
+    },
+    {
+      "stock": 125,
+      "states": 193,
+      "coupons": 801
+    },
+    {
+      "stock": 126,
+      "states": 259,
+      "coupons": 807
+    },
+    {
+      "stock": 127,
+      "states": 113,
+      "coupons": 816
+    },
+    {
+      "stock": 128,
+      "states": 122,
+      "coupons": 822
+    }
+  ]
+}
