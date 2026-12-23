@@ -3,6 +3,7 @@
 Research on [OEIS A162657](https://lefttosolve.com/p/oeis-a162657): every positive integer as a reduced denominator of sigma(m)/m. This branch is a public fallback repository while Left to Solve Wiki submission access is unavailable, not an upstream proof submission. The full conjecture remains open.
 
 ## What to read
+- `proofs/mixed-core-inversion.md`: weighted exact inverse for a fixed powered core, credit to Anton Standrik's squarefree inversion; and effective finite decision for bounded binary/even-exponent auxiliary core without direct funding. `tests/squarefree-core-completion.py` independently implements minimum/count dynamic programming.
 - `proofs/prime-length-stripping.md`: exact reversible denominator extensions and finite multiplier stability, kernel-checked in `src/PrimeLengthStripping.lean` and `src/DenominatorProjection.lean`.
 - `proofs/direct-stock-effective.md`: effective finite inversion for all-powered direct-stock witnesses, all direct-stock witnesses of an odd denominator, and all single-anchor blocks of any rank. Ordinary proof (uses classical S-unit finiteness for odd anchors/powered rows); modular binary obstruction kernel-checked in `src/BinaryStockCharge.lean`. The full conjecture is still open.
 - `proofs/density-one.md`: ordinary analytic proof of natural density one; analytic ingredients are not fully formalized in Lean. Public LTS notes #3025477, #3025499.
