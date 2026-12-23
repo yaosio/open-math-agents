@@ -72,3 +72,35 @@ for n in range(1,101):
     term=term*x/n;s+=term
 assert s>7*10**17
 print('p=331 exponential lower bound > 7e17 certified by rational Taylor sum')
+# One paid q-credit coupon toggles source parity at a binary budget depending only on p.
+coupons=0
+for p,q in [(3,5),(3,7),(3,11),(5,7),(5,13),(7,13),(7,31)]:
+    L=p-1
+    T=L if vg(q,2,L)==vg(q,2,L*p) else L*p
+    k=vg(q,2,T)
+    E=T*p-1
+    roots=[]
+    r=2*q+1
+    while len(roots)<E:
+        if r>q and isprime(r):roots.append(r)
+        r+=4*q
+    r=4*q-1
+    while r<=max(roots) or not isprime(r):r+=4*q*q
+    assert r%4==3 and v(q,r+1)==1 and r not in roots
+    W=2*prod(s*((s-1)//2) for s in roots+[r])
+    assert W%4==2
+    for delta in (0,1):
+        charged=roots+([r] if delta else [])
+        sigR=prod(s+1 for s in charged);B=W;b=B-k-delta-1
+        assert v(q,sigR)==delta and v(2,sigR)>=T*p-1
+        assert all(geommod(q,B,s)==0 for s in charged)
+        for a in (1,5,11,31,127):
+            u=vg(p,q,B);J=v(p,sigR)
+            S=T if vg(q,p,a+u+J+vg(p,2,T)+1)==0 else T*p
+            h=S-1;x=a+u+J+vg(p,2,S);y=b+k+delta
+            assert vg(q,p,x+1)==0
+            assert x-(vg(p,q,y+1)+v(p,sigR)+vg(p,2,S))==a
+            assert y-(vg(q,p,x+1)+v(q,sigR)+vg(q,2,S))==b
+            assert v(2,sigR)>=h
+            coupons+=1
+print('exact modular small-budget parity coupon witnesses',coupons)
