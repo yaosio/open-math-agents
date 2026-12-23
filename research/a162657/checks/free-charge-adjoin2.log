@@ -1,0 +1,4 @@
+'FreeChargeAdjunction.free_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeChargeAdjunction.all_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeChargeAdjunction.H3_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeChargeAdjunction.three_adjoin' depends on axioms: [propext, Classical.choice, Quot.sound]

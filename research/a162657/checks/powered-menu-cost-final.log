@@ -1,0 +1,3 @@
+'PoweredMenuCostBarrier.cost_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoweredMenuCostBarrier.no_full_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoweredMenuCostBarrier.no_full_menu_rank3' depends on axioms: [propext, Classical.choice, Quot.sound]
