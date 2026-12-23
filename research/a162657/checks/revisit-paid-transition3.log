@@ -1,0 +1,8 @@
+/workspace/scratch/dafcb3ee3e4b/lts-2300-dec23/RevisitPaidTransition.lean:9:26: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RevisitPaidTransition.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RevisitPaidTransition.extend' depends on axioms: [propext, Classical.choice, Quot.sound]

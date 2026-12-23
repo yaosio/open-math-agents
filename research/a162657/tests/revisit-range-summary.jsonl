@@ -1,0 +1,9 @@
+{"progress": 20000, "counts": {"witness": 10000}, "max_states": 782, "max_n": 10500, "revisited": 1807, "elapsed": 1.2238550186157227}
+{"progress": 30000, "counts": {"witness": 20000}, "max_states": 782, "max_n": 10500, "revisited": 3662, "elapsed": 3.256171703338623}
+{"progress": 40000, "counts": {"witness": 30000}, "max_states": 1188, "max_n": 30030, "revisited": 5535, "elapsed": 5.0044920444488525}
+{"progress": 50000, "counts": {"witness": 40000}, "max_states": 1346, "max_n": 48300, "revisited": 7373, "elapsed": 6.791540861129761}
+{"progress": 60000, "counts": {"witness": 50000}, "max_states": 1346, "max_n": 48300, "revisited": 9177, "elapsed": 8.322998762130737}
+{"progress": 70000, "counts": {"witness": 60000}, "max_states": 1346, "max_n": 48300, "revisited": 10987, "elapsed": 10.190691232681274}
+{"progress": 80000, "counts": {"witness": 70000}, "max_states": 1346, "max_n": 48300, "revisited": 12846, "elapsed": 12.194414854049683}
+{"progress": 90000, "counts": {"witness": 80000}, "max_states": 1346, "max_n": 48300, "revisited": 14704, "elapsed": 14.692711353302002}
+{"progress": 100000, "counts": {"witness": 90000}, "max_states": 1346, "max_n": 48300, "revisited": 16450, "elapsed": 16.608741521835327}

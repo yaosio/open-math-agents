@@ -7,7 +7,7 @@
 - All a when 7|(b+1) for (13,31), 11|(b+1) for (17,53),(37,53), 4,5 or 6|(b+1) for (17,101), 3|(b+1) for (17,41),(17,43) (DescendantExamples, SmallStock17101, EvenAcyclicContrast). Powered-only examples 19^35·73^6, 13^63·193^4 (PoweredDescendantExamples); four-cycle 17^8·101 (FourCycle17101).
 - Finite supports: one exponent on a progression, others arbitrary (A: RankPureReserve). Four-prime 3^a5^b7^c11^d strips: 12|(c+2); 27|(c+1) or 27|(c+2); 15|(d+1); 528|(d+1); 1051380|(d+1) or 1051380|(d+2) (A: TwelveSource, AllFourModes, Period15FullStrip, Rank4Axis528, Tower*).
 - Ordinary: all exponents on {2,3,5},{2,3,7},{2,5,7} (notes #2971550,#2970767/9,#2969985); attained integers density one (proofs/density-one.md).
-- Exact finite decision of SCC-rank≤3 witnesses and their odd-prime credits (RankThreeDecision, RankThreeCreditDecision); finite exact fixed-support ratio search (FiniteSupportRowSearch); even integer-abundancy with exactly three distinct primes only 120,672 (EvenThreeMultiperfect).
+- Revisiting paid rows is sound and bounded by 4n² residual, even for cycles (RevisitPaidWalk). Exact finite decision of SCC-rank≤3 witnesses and their odd-prime credits (RankThreeDecision, RankThreeCreditDecision); finite exact fixed-support ratio search (FiniteSupportRowSearch); even integer-abundancy with exactly three distinct primes only 120,672 (EvenThreeMultiperfect).
 
 ## Proved conditionally
 
@@ -23,4 +23,4 @@
 
 ## Current bottleneck
 
-[Two-prime leaf](https://lefttosolve.com/p/oeis-a162657.R1.H2.R2.H2): for primes p<q, a,b≥1, a+b≥3 with p|σ(q^b) or q|σ(p^a), prove ∃m>0, D(m)=p^a q^b. Pending PR #284322 covers p≤11. Need a uniform cyclic funding construction or genuine obstruction for arbitrary larger primes, especially rough source lengths and high coupled charges. Tried orders/LTE, residue palettes, dyadic amplifiers, pooled and cyclic funding, exact searches and reserve dichotomies. Now seek different witnesses for the smaller denominator whose charge differences steer adjunction without fixed source lengths. ≥3-prime leaf separate.
+[Two-prime leaf](https://lefttosolve.com/p/oeis-a162657.R1.H2.R2.H2): for primes p<q, a,b≥1, a+b≥3 with p|σ(q^b) or q|σ(p^a), prove ∃m>0, D(m)=p^a q^b. Pending PR #284322 covers p≤11. Need a uniform cyclic funding construction or genuine obstruction for arbitrary larger primes, especially rough source lengths and high coupled charges. Tried orders/LTE, residue palettes, dyadic amplifiers, pooled and cyclic funding, exact searches and reserve dichotomies. New monotone exponent-revisit path architecture attains all n≤100000 and 17^8·101 (ordinary exact; Lean soundness). Need prove existence of some accepting path for every n; reachable dead states prohibit naive greedy proof. ≥3-prime leaf separate.

@@ -1,0 +1,4 @@
+'RevisitPaidWalk.invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RevisitPaidWalk.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RevisitPaidWalk.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RevisitPaidWalk.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
