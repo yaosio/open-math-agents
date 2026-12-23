@@ -17,7 +17,7 @@
 
 - Attained N extends along a large-prime residue class (FullFreshPrimeTower); arbitrary q is harder. Density-one exponent vectors on a single finite support U⊇P would imply all vectors attained (A: FixedSupportFullDensity); finding U is not known easier.
 - p³−1 paid copies of an unused prime (p²−1 if p∤q−1) suffice for all a on a shifted b-period (ShortPoweredMenu). A sufficiently large root supplies this reserve or high target charge (DescendantPoweredReserve, PrimitiveDescendantSeed; smaller power bound in CompactDescendantReserve). The latter branch remains open.
-- Two independently funded source-credit menus whose residue cardinalities sum to more than the source period imply full two-prime coverage (AdditiveFundingMenu); existence unproved.
+- Two independently funded source-credit menus whose residue cardinalities sum to more than the source period imply full two-prime coverage (AdditiveFundingMenu); pooled two-source variant (PooledAdditiveMenu); existence unproved.
 - Fixed powered core has decidable squarefree completion (ResidualCriticalCapacity); four candidate target cores for fixed H in the shallow window (PairFundedModes). Existence of adequate paid stock still unproved.
 
 ## Ruled out
