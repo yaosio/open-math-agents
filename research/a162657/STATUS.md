@@ -22,7 +22,7 @@
 
 ## Ruled out
 
-- Fixed F: acyclic banks divide (4F²)!; bounded SCC rank K bounds total rank (SCCRankBound). SCC rank≤2 finitely decidable after removing perfect blocks (RankTwoFiniteSCC). Certified ordinary search (not Lean) excludes SCC rank≤2 for 210 and 17⁸·101. The latter has a Lean-proved four-cycle witness, refuting two-prime SCC≤2 sufficiency. Odd acyclic fixed-source banks fail at 17^39·41² and 17^20·43² (EvenAcyclicContrast).
+- Fixed F: acyclic banks divide (4F²)!; bounded SCC rank K bounds total rank (SCCRankBound). SCC rank≤2 finitely decidable (RankTwoFiniteSCC); rank≤3 also finitely decidable (ordinary proof, Lean saturation classification). Certified ordinary search (not Lean) excludes SCC rank≤2 for 210 and 17⁸·101. The latter has a Lean-proved four-cycle witness, refuting two-prime SCC≤2 sufficiency. Odd acyclic fixed-source banks fail at 17^39·41² and 17^20·43² (EvenAcyclicContrast).
 
 - Every pair infinitely often needs outside helpers; 90 and 210 have no distinct-prime paid walk (PaidWalkNegativeCertificates), so require a cycle (A: EveryPrimePair; AcyclicCertificate).
 - Fixed finite odd stock misses consecutive 7/11 shifts (A: FiniteStockObstruction); unit squarefree repair fails at 37^7·73 (CanonicalPairWitness).
@@ -30,4 +30,4 @@
 
 ## Current bottleneck
 
-Official [two-prime leaf](https://lefttosolve.com/p/oeis-a162657.R1.H2.R2.H2), remaining p≥13 **if pending PR #284322 is accepted**: ∀ primes p<q, a,b≥1, a+b≥3 with p|σ(q^b) or q|σ(p^a), prove ∃m>0, D(m)=p^a q^b. Need a uniform construction of simultaneously paid cyclic blocks supplying exact missing target credit; rank-two SCCs provably insufficient (certified ordinary search); rank four works. Large-root reserve dichotomy narrows rough-stock failure to high target charges; fixed-shift palettes still cannot guarantee arbitrary b. ≥3-prime leaf remains separate.
+Official [two-prime leaf](https://lefttosolve.com/p/oeis-a162657.R1.H2.R2.H2), remaining p≥13 **if pending PR #284322 is accepted**: ∀ primes p<q, a,b≥1, a+b≥3 with p|σ(q^b) or q|σ(p^a), prove ∃m>0, D(m)=p^a q^b. Need a uniform construction of simultaneously paid cyclic blocks supplying exact missing target credit; rank-two SCCs provably insufficient (certified ordinary search); rank four works. Exact rank-three saturation occurs only at 120 and 672 (RankThreeSaturationComplete). Large-root reserve dichotomy narrows rough-stock failure to high target charges; fixed-shift palettes still cannot guarantee arbitrary b. ≥3-prime leaf remains separate.
