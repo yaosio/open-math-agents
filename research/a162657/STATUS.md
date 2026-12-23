@@ -16,6 +16,7 @@
 ## Proved conditionally
 
 - Attained N extends along a large-prime residue class (FullFreshPrimeTower); arbitrary q is harder. Density-one exponent vectors on a single finite support U⊇P would imply all vectors attained (A: FixedSupportFullDensity); finding U is not known easier.
+- A reserve of p³−1 paid copies of an unused prime (p²−1 if p∤q−1) yields all a on a shifted b-period (ShortPoweredMenu). A sufficiently large root supplies this reserve or high target charge (DescendantPoweredReserve, PrimitiveDescendantSeed). The latter branch remains open.
 - Fixed powered core has decidable squarefree completion (ResidualCriticalCapacity); four candidate target cores for fixed H in the shallow window (PairFundedModes). Existence of adequate paid stock still unproved.
 
 ## Ruled out
@@ -28,4 +29,4 @@
 
 ## Current bottleneck
 
-Official [two-prime leaf](https://lefttosolve.com/p/oeis-a162657.R1.H2.R2.H2), remaining p≥13 **if pending PR #284322 is accepted**: ∀ primes p<q, a,b≥1, a+b≥3 with p|σ(q^b) or q|σ(p^a), prove ∃m>0, D(m)=p^a q^b. Need a uniform construction of simultaneously paid cyclic blocks supplying exact missing target credit; rank-two SCCs provably insufficient by the certified ordinary 17⁸·101 negative search, while a rank-four witness works. Rich stock, residual descendants, finite palettes, LTE and binary menus solve substantial strips but not arbitrary rough lengths. ≥3-prime leaf remains separate.
+Official [two-prime leaf](https://lefttosolve.com/p/oeis-a162657.R1.H2.R2.H2), remaining p≥13 **if pending PR #284322 is accepted**: ∀ primes p<q, a,b≥1, a+b≥3 with p|σ(q^b) or q|σ(p^a), prove ∃m>0, D(m)=p^a q^b. Need a uniform construction of simultaneously paid cyclic blocks supplying exact missing target credit; rank-two SCCs provably insufficient by the certified ordinary 17⁸·101 negative search, while a rank-four witness works. Large-root reserve dichotomy narrows rough-stock failure to high target charges; fixed-shift palettes still cannot guarantee arbitrary b. ≥3-prime leaf remains separate.

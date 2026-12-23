@@ -1,0 +1,5 @@
+stock 108 covered [] states 118 complete True
+FOUND 1842 1 11670912 [(((307, 1),), 307, 308, 1848), (((11, 1),), 11, 12, 2016), (((2, 7), (3, 3)), 3456, 10200, 5950)]
+stock 1842 covered [1] states 603 complete True
+FOUND 5220 1 1392000 [(((29, 1),), 29, 30, 5400), (((3, 1),), 3, 4, 7200), (((2, 7), (5, 3)), 16000, 39780, 17901)]
+stock 5220 covered [1] states 1152 complete True

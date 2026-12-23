@@ -3,6 +3,8 @@
 Research on [OEIS A162657](https://lefttosolve.com/p/oeis-a162657): every positive integer as a reduced denominator of sigma(m)/m. This branch is a public fallback repository while Left to Solve Wiki submission access is unavailable, not an upstream proof submission. The full conjecture remains open.
 
 ## What to read
+- Start with `STATUS.md` (one-page overview) and `THEOREMS.md` (precise statements and source paths).
+- `proofs/descendant-reserve-notes.md`: single-root descending reserve theorem, short powered steering for every odd prime pair, and the remaining high-target-charge branch. Four consolidated Lean modules checked in the pinned environment; see `tests/verified-descendant-bundle.log`.
 - `proofs/direct-stock-flow.md`: asymptotic mass and source/receiver flow constraints for arbitrary-rank direct funding using the classical Corvaja–Zannier gcd estimate. Also proves effective quadratic coupling of all target row lengths; key modular lemma kernel-checked in `src/ModularCreditBound.lean`. The subspace-theorem asymptotic part is not effective; no complete conjecture proof.
 - `proofs/mixed-core-inversion.md`: weighted exact inverse for a fixed powered core, credit to Anton Standrik's squarefree inversion; and effective finite decision for bounded binary/even-exponent auxiliary core without direct funding. `tests/squarefree-core-completion.py` independently implements minimum/count dynamic programming with forbidden primes and numerator residue constraints; core state updates checked in `src/ClippedCredit.lean`.
 - `proofs/prime-length-stripping.md`: exact reversible denominator extensions and finite multiplier stability, kernel-checked in `src/PrimeLengthStripping.lean` and `src/DenominatorProjection.lean`.
@@ -15,7 +17,7 @@ Research on [OEIS A162657](https://lefttosolve.com/p/oeis-a162657): every positi
 - `src/`: selected dependency-complete source set; `tests/`: independent integer-arithmetic checks and exploratory exact searches, which are not Lean proofs.
 
 ## Rechecking
-Install elan, use Lean 4.33.1 and Mathlib v4.33.1; in this directory run `lake update`, `lake exe cache get`, then `bash verify.sh`. The selected source modules were individually checked in the pinned environment; the all-in-one standalone setup script is a convenience and has not been independently run from a fresh clone. Python verifiers requiring SymPy use `python -m pip install sympy`. The analytical results have an ordinary proof, not an official accepted Lean proof of A162657.
+Install elan, use Lean 4.33.1 and Mathlib v4.33.1; in this directory run `lake update`, `lake exe cache get`, then `bash verify.sh`. The initial build-order covers the earlier selected subset. For later modules, extract historical Lean sources and compile the local imports in dependency order. The selected source modules were individually checked in the pinned environment; the all-in-one standalone setup script is a convenience and has not been independently run from a fresh clone. Python verifiers requiring SymPy use `python -m pip install sympy`. The analytical results have an ordinary proof, not an official accepted Lean proof of A162657.
 
 `historical-lean-source.zip` contains the cumulative 1,212 Lean modules. `historical-evidence.zip` contains mathematical proof drafts, source variants, exact certificates, verification programs, historical public notes, and kernel verification summaries. Internal checkpoints, credentials, network action scripts and service receipts are intentionally omitted.
 

@@ -1,0 +1,38 @@
+# Single-root reserve and target-charge alternative (2026-12-23)
+
+Notation: D(m)=m/gcd(m,σ(m)); G_s(L)=Σ_{i=0}^{L-1}s^i; a paid block H from stock F satisfies D(H)|F, equivalently H|Fσ(H). The full A162657 conjecture and official two-prime leaf are open. The results below are local Lean kernel proofs, not accepted official solutions.
+
+## 1. A large root need not have a rich original stock
+
+For p,q prime, thresholds K,M,t≥0, define B_0=0 and
+B_{i+1}=(max(p,q,2,B_i)!)^{max(K,M,i+1)}.
+If r>B_t is prime and r∉{2,p,q}, there is H>0, gcd(H,2pq)=1, D(H)|r, with every prime factor ≤r, such that at least one holds:
+- 2^t divides σ(H);
+- p^K divides σ(H) or q^K divides σ(H);
+- an unused prime s≤r, s∉{2,p,q}, gcd(s,H)=1, satisfies s^M H | rσ(H).
+
+Proof by induction on t. The t=0 case H=1. For t>0, take the root r. If its numerator r+1 carries a threshold target or binary credit, stop. Otherwise if some eligible odd child s divides r+1 with s^M|r+1, stop with the paid block r and its unused stock s. If an eligible child is larger than B_{t-1}, recursively use its block and attach r. Since an odd child of r+1 is ≤(r+1)/2<r, the new root is coprime to the subtree; the two funding inequalities multiply, preserving any unused powered reserve. The root contributes another factor 2. If none of those possibilities occurs, every prime factor of r+1 is at most max(p,q,2,B_{t-1}) and every exponent is at most max(K,M,t), so r+1 divides the factorial power B_t, contradicting r>B_t. The preparatory H constructed by this proof is a descending path of distinct odd primes.
+
+Formal: DescendantPoweredReserve.large_root_reserve. This is a structural dichotomy, not a proof that the target-charge alternative can always be turned into a witness.
+
+## 2. A paid powered descendant supplies two independent steering modes
+
+Let odd primes p<q, base s prime distinct from p,q.
+There exists T>0 with Tp≤p³ and
+v_p(G_s(Tp))=v_p(G_s(T))+1, v_q(G_s(Tp))=v_q(G_s(T)).
+When p does not divide q−1, Tp≤p².
+
+Proof: if s≡1 mod p choose L=p; otherwise L=p−1 by Fermat and p∤s−1. Then p divides G_s(L). LTE increases its p-credit by one under multiplication of the length by p. If q already divides G_s(L), LTE preserves q-credit. If q does not divide G_s(Lp), both modes have zero q-credit. Otherwise select Lp,Lp² instead, a stable q-active pair. Since L≤p, the largest length is ≤p³. If p∤q−1, the least q-return gate divides q(q−1), so multiplication by p cannot activate q. This saves a factor p. Formal: ShortPoweredMenu.short_lengths/sharper_lengths.
+
+Set M=p³−1, or M=p²−1 if p∤q−1. Suppose F>0 divides G_q(d), R>0 is coprime to pq, s∉{p,q} prime, gcd(R,s)=1, and s^M R | Fσ(R). Both blocks H_0=R s^(T−1) and H_1=R s^(Tp−1) are paid by F. Their q-credits agree, say c=v_q σ(H_0), and their p-credits differ by one. Therefore for all a,b>0 with d|b+c+1, some m has D(m)=p^a q^b. This is an infinite family with a completely unrestricted: y=b+c, x_i=a+v_p G_q(y+1)+v_p σ(H_i). One of x_0+1,x_1+1 avoids the exact q-return gate g≥2, because they differ by one. The chosen p-row has no q-credit and H_i's debt is paid by G_q(y+1) as F|G_q(d)|G_q(y+1). The exact target valuation ledger closes.
+
+If p,q both divide G_s(T), additional copies allow a stronger menu: reserve s^(T q^J p−1)R|Fσ(R) gives every shift c+i for 0≤i≤J by choosing lengths Tq^i and Tq^ip (LTE, source charge advances by i). This is a precise consecutive set of b residue classes, not density or all b without the requisite stock.
+Formal: ShortPoweredMenu.short_budget_period and UniformPoweredDescendantSteering.paid_power_menu.
+
+## 3. Large neutral starting roots and exact remaining gap
+
+For squarefree odd source index d with p,q and prime marker ell>q dividing d, take a prime r dividing Φ_d(q). Such a factor exists. The cyclotomic order identity says d=ord_r(q) or d=r·ord_r(q). Hence ell≤r; r differs from both targets and 2. Moreover p,q|ord_r(q), so p,q|r−1; neither divides r+1. Also r|G_q(d). No unproved primitive prime distribution is required.
+
+For any K, choose ell>B_M with t=M as above. Then the single-root alternative and short steering give either an actual full-a shifted b progression or a high target-credit block funded by that initially neutral root. With a binary reserve use s=2 (R is odd); with an unused powered prime use that s. The high-target-credit branch remains unresolved: q-credit changes the source length and p-credit can land in a forbidden residue. In particular this does not imply all source periods, nor every individual b. Formal: PrimitiveDescendantSeed.marked_period_dichotomy.
+
+Exploration only: a complete rank≤2 atomic stock search for F=108 found no bank of p17-credit 2 and q101-credit 0; direct H sieve through 30,000,000 likewise found none. F=1842 and 5220 have p-credit1 banks. These are not generic obstructions; no claim of negative beyond the explicitly searched class. They motivated replacing fixed palette enlargement with the descending-root structural argument. The existing 17^8·101 rank-four witness and rank≤2 negative certificate are unchanged.

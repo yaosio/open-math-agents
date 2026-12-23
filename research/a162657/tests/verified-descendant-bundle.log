@@ -1,0 +1,13 @@
+'DescendantPoweredReserve.large_root_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformPoweredDescendantSteering.two_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformPoweredDescendantSteering.paid_power_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformPoweredDescendantSteering.rooted_period_or_target_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShortPoweredMenu.short_rooted_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortPoweredMenu.short_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortPoweredMenu.sharper_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortPoweredMenu.paid_short_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortPoweredMenu.paid_sharper_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveDescendantSeed.neutral_large_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveDescendantSeed.marked_period_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
