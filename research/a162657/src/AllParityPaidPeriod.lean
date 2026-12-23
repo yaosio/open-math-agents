@@ -1,5 +1,4 @@
-import RoughResidualCertificate
-import PoweredOnlyContrast
+import PairFundedModes
 namespace AllParityPaidPeriod
 open Finset Phase19 RankCarry CrossCarry ChargeArithmetic PeriodicAdjoin ChargePeriods DenominatorGrid
 set_option maxHeartbeats 9000000

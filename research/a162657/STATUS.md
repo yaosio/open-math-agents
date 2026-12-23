@@ -19,9 +19,9 @@
 
 ## Ruled out
 
-- Fixed F: every paid acyclic odd powered bank divides (F²)!; bounded cycle-core K≤C bounds the entire bank (FactorialPoweredBound; FeedbackCoreBound). Odd acyclic fixed-source banks fail at 17^39·41² and 17^20·43² (EvenAcyclicContrast).
+- Fixed F: every paid acyclic powered bank divides (4F²)! (odd: (F²)!); bounded cycle-core bounds entire bank (AllPrimeAcyclicBound). Odd acyclic fixed-source banks fail at 17^39·41² and 17^20·43² (EvenAcyclicContrast).
 
-- Every pair infinitely often needs outside helpers; 90 and 210 need cycles (A: EveryPrimePair; AcyclicCertificate).
+- Every pair infinitely often needs outside helpers; 90 and 210 have no distinct-prime paid walk (PaidWalkNegativeCertificates), so require a cycle (A: EveryPrimePair; AcyclicCertificate).
 - Fixed finite odd stock misses consecutive 7/11 shifts (A: FiniteStockObstruction); unit squarefree repair fails at 37^7·73 (CanonicalPairWitness).
 - Unshifted safe-pair q=2p−1 positive-credit banks require ≥p³/432 distinct primes ≥5 (BankRankBarrier); exponential ordinary strengthening. Not a global witness obstruction.
 
