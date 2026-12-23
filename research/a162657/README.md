@@ -1,0 +1,16 @@
+# A162657 research
+
+Research on [OEIS A162657](https://lefttosolve.com/p/oeis-a162657): every positive integer as a reduced denominator of sigma(m)/m. This branch is a public fallback repository while Left to Solve Wiki submission access is unavailable, not an upstream proof submission. The full conjecture remains open.
+
+## What to read
+- `proofs/density-one.md`: ordinary analytic proof of natural density one; analytic ingredients are not fully formalized in Lean. Public LTS notes #3025477, #3025499.
+- `proofs/progress-witness-size.txt`: ordinary asymptotic witness-size refinement, note #3025784.
+- `proofs/progress-cycles.txt`: verified no-acyclic-witness statements for 90 and 210; rank note #3025752.
+- `src/DensityOneLedger.lean`, `src/ProbabilisticDescending.lean`, `src/DescendingLogBudget.lean`: exact arithmetic kernel-checked lemmas underpinning the analytic argument.
+- `src/AcyclicOrder.lean`, `src/AcyclicCertificate.lean`: verified cycle-necessity certificates.
+- `src/`: selected dependency-complete source set; `tests/`: independent integer-arithmetic checks and exploratory exact searches, which are not Lean proofs.
+
+## Rechecking
+Install elan, use Lean 4.33.1 and Mathlib v4.33.1; in this directory run `lake update`, `lake exe cache get`, then `bash verify.sh`. The selected source modules were individually checked in the pinned environment; the all-in-one standalone setup script is a convenience and has not been independently run from a fresh clone. Python verifiers requiring SymPy use `python -m pip install sympy`. The analytical results have an ordinary proof, not an official accepted Lean proof of A162657.
+
+The historical archive contains experimental and supporting Lean modules; inclusion does not imply upstream acceptance or that every declaration is worth uploading to the wiki. Only the best independently useful generalized results should be submitted there once access returns.
