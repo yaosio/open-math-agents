@@ -42,3 +42,28 @@ Call a pure helper aligned if r+1=p^a for its unique paying source p. Apart from
 This shows, quantitatively, why a finite stock of coupons cannot close the unrestricted direct-funding architecture. If an unbounded family exists, it must increasingly rely on many individually negligible primes r whose r+1 is P-smooth, and with total credit mass a positive fraction of the input length. Odd-target columns are supplied asymptotically exclusively by these nonaligned rows. A route to finiteness would be a total-mass bound (not merely a bound on the size of each r) for such shifted-smooth primes dividing a geometric sum with multiplicatively independent base. The known gcd estimate provides individual and pairwise-overlap bounds, not that needed aggregate bound, so the proof stops exactly there.
 
 All exact ledger statements used here are in the historical Lean archive (not a new Lean proof of the subspace theorem); the analysis is ordinary. The direct-stock assumption excludes internally-funded auxiliary cycles, and the assertion says nothing about general witness existence. Finite bounds from the earlier S-unit powered-row theorem remain effective; the new asymptotic statement invoking subspace theorem does not give explicit cutoffs.
+
+## 4. Effective quadratic coupling of every target length (no subspace theorem needed)
+
+For fixed n,c,P and arbitrary direct-funded witness as above, all target lengths satisfy
+    L_p <= C_{n,c,P} (1 + sum_{q in P, q!=p} L_q log q)^2,
+with an effective constant. This is stronger than merely saying one growing target row cannot occur: if any target length is large, another must have size at least a constant times its square root. Uses only the earlier effective powered-row menu plus an elementary modular inequality (new kernel-checked ModularCreditBound.quadratic_return), not the ineffective gcd estimate.
+
+Proof. Fix p and abbreviate X=L_p, Y=1+sum_{q!=p} L_q log q. By the prior direct-stock cut rigidity the non-P part w of sigma(H), total I(H), and every powered auxiliary row are bounded effectively (menu from effective S-unit equation). Therefore all powered-row contributions to v_p(sigma(H)) are bounded.
+
+For squarefree helper primes r dividing c or at least one other target source G_q(L_q), their distinct prime product divides c*prod_{q!=p}G_q(L_q), so the sum of their log r is <=Y+O(1). The sum of log(r+1)-log r over these rows is <=log I(H)=O(1), and their aggregate p-credit times log p is <=Y+O(1). All remaining squarefree helpers must divide G_p(X).
+
+For such a row with positive p-credit a=v_p(r+1), write r+1=p^a u with gcd(p,u)=1. Since a<=v_p(sigma(H))<X, write X=a*t+b, t>=1, 0<=b<a. If u>1, mod r we have p^a u=1 and p^X=1, so p^b=u^t mod r. Since p^b<p^a<r, if u^t<r this implies equality p^b=u^t, impossible by gcd(p,u)=1 and u>1. Thus r<=u^t and p^a<r<=u^t. Raising to a yields p^(a^2)<u^X (kernel checked), or a^2 log p < X log u.
+
+Let Z=sum log u over these nonaligned p-only rows with a>0. Each u>=2, so the count k<=Z/log 2. Also
+    Z <= sum_{q in P,q!=p} v_q(sigma(H))*log q + log w
+      <= Y + O(1),
+using the exact target ledger. By Cauchy–Schwarz, the aggregate p-credit of these rows satisfies
+    (sum a)*log p <= sqrt(X log p)*sqrt(k Z)
+                   <= sqrt(X log p/log 2)*Z
+                   <= C sqrt(X)*(Y+1).
+If u=1, r=p^a-1 prime. For odd p the only possible r is 2, fixed. For p=2 such rows are precisely distinct Mersenne primes with prime a a proper divisor of X. Their total p-credit <=X/2+sqrt(X)log_2 X as in section 3.
+
+Now the exact p-ledger is v_p(sigma(H))=X-1-v_p(n)-v_p(sigma(T)). Fixed-target LTE bounds the last term by O(Y) (no self-credit). Combining the estimates and absorbing constants gives
+    X <= X/2 + O(sqrt(X)log X) + O(sqrt(X)*(Y+1)) + O(Y+1).
+(The X/2 and log X term are needed only for p=2.) For large enough X, the log term is <=X/4. The remaining terms yield sqrt(X)<=C'(Y+1), after absorbing the small-X cases and using sqrtX>=1. All constants in this argument are effective. Thus the quadratic coupling holds even with unrestricted squarefree helper rank and arbitrary multiple-source funding, as long as all debt is directly funded by c*sigma(T). Internal auxiliary funding is still outside the assumption.

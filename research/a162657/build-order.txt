@@ -42,3 +42,4 @@ PrimeLengthStripping
 DenominatorProjection
 BinaryStockCharge
 ClippedCredit
+ModularCreditBound
