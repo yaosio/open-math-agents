@@ -1,0 +1,11 @@
+# Neutral binary reserve and one charged endpoint
+
+For fixed distinct odd target primes p,q and target exponents a,b, fix the target core p^x q^y and binary row 2^h. Write F=σ(p^x)σ(q^y)σ(2^h). Subtract its p,q valuations from x-a,y-b. When the residual credit is either zero or a single unit at one target, the following is an exact decision criterion for completing this core by odd squarefree auxiliaries, assuming full factorization.
+
+Start with all odd off-target prime divisors of F, adding every reachable neutral prime r (neither p nor q divides r+1), then exploring the prime factors of r+1. If no credit is required, this maximal neutral forest is enough exactly when its incoming binary credit plus v_2(F) is at least h. If one unit is required, enumerate each reachable endpoint of exactly the required charge; add it and every additional neutral descendant. Test the binary credit for each such choice. Every odd-to-odd edge strictly decreases, so there can be no unreachable self-funding component. Any feasible forest is contained in the maximal forest for its endpoint, and maximal neutral expansion cannot hurt either target ledger. Every included auxiliary has a predecessor that pays its unit debt. This proves necessity and sufficiency. This is an ordinary mathematical criterion, not a new Lean theorem.
+
+For (p,q)=(101,107), the canonical hard denominator is 101^51*107^9. The core x=53,y=9,h=79 works with the binary row neutral and the charged endpoint 2139127681, funded via 4278255361. The exact squarefree stock is:
+```
+3 5 7 11 13 17 19 23 29 31 37 41 43 53 103 131 181 211 239 251 257 743 823 1571 2203 2851 10303 21397 30841 34607 61681 222269 627091 10589741 1954915507 2139127681 4278255361 27934767919 55869535837
+```
+With H the product of this list, m=101^53*107^9*2^79*H, exact gcd arithmetic verifies D(m)=101^51*107^9. All ten previously solved canonical pairs now have witnesses of this common form (one powered binary row, all other auxiliaries squarefree). This is evidence about these ten examples, not a uniform theorem or coverage of general exponents. The script deliberately uses partial factorization for large stocks, so negative probe results are not impossibility certificates.
