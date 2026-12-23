@@ -8,20 +8,27 @@ set_option linter.unnecessarySeqFocus false
 def irreducible (Q T:Finset ℕ) (a t:ℕ→ℕ):Prop:=
   ∀ U:Finset ℕ,U.Nonempty→U⊆Q→Disjoint U T→Den (PowProd (Q\U) a)≠PowProd T t
 
-theorem critical_successor {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
+theorem critical_successor_local {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
     (a t:ℕ→ℕ) (ht:∀p∈T,0<t p) (hD:Den (PowProd Q a)=PowProd T t)
-    (hMin:irreducible Q T a t) {r:ℕ} (hr:r∈Q) (hrT:r∉T):
+    {r:ℕ} (hr:r∈Q) (hrT:r∉T) (hDrop:Den (PowProd (Q\{r}) a)≠PowProd T t):
     ∃p∈Q,p≠r ∧ slack Q T a p<weight a r p:=by
   classical
   have hU:{r}⊆Q:=singleton_subset_iff.mpr hr
   have hDis:Disjoint ({r}:Finset ℕ) T:=disjoint_left.mpr (by intro p hp;have he:=mem_singleton.mp hp;simpa [he] using hrT)
-  have hNot:¬stable Q (weight a) (slack Q T a) {r}:=fun h=>hMin {r} (singleton_nonempty _) hU hDis
-    ((deletion_iff hQ hT hU hDis a t ht hD).mpr h)
+  have hNot:¬stable Q (weight a) (slack Q T a) {r}:=fun h=>hDrop ((deletion_iff hQ hT hU hDis a t ht hD).mpr h)
   by_contra! h
   apply hNot
   intro p hp hpR
   have hne:p≠r:=by simpa using hpR
   simpa [loss] using h p hp hne
+
+theorem critical_successor {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
+    (a t:ℕ→ℕ) (ht:∀p∈T,0<t p) (hD:Den (PowProd Q a)=PowProd T t)
+    (hMin:irreducible Q T a t) {r:ℕ} (hr:r∈Q) (hrT:r∉T):
+    ∃p∈Q,p≠r ∧ slack Q T a p<weight a r p:=
+  critical_successor_local hQ hT a t ht hD hr hrT
+    (hMin {r} (singleton_nonempty _) (singleton_subset_iff.mpr hr)
+      (disjoint_left.mpr (by intro p hp;have he:=mem_singleton.mp hp;simpa [he] using hrT)))
 
 /-- A critical edge into a squarefree auxiliary carries ALL the incoming
 credit at that auxiliary, not merely a positive contribution. -/
@@ -104,10 +111,10 @@ theorem all_paths {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
       exact CriticalPath.edge hr hrT hp hlt hCrit (fun hn=>unique_credit a hr hn (hSq p hp hn) hCrit) (ih p hlt hp)
 /-- The self-financing {2,3} squarefree component cannot occur as
 an off-target block in a unitary-subset-minimal witness. -/
-theorem no_binary_pair {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
+theorem binary_pair_removable {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
     (a t:ℕ→ℕ) (ht:∀p∈T,0<t p) (hD:Den (PowProd Q a)=PowProd T t)
-    (hMin:irreducible Q T a t) (h2:2∈Q) (h3:3∈Q) (h2T:2∉T) (h3T:3∉T)
-    (ha2:a 2=1) (ha3:a 3=1):False:=by
+    (h2:2∈Q) (h3:3∈Q) (h2T:2∉T) (h3T:3∉T)
+    (ha2:a 2=1) (ha3:a 3=1):Den (PowProd (Q\{2,3}) a)=PowProd T t:=by
   let U:Finset ℕ:={2,3}
   have hU:U⊆Q:=by intro p hp; simp [U] at hp;rcases hp with rfl|rfl;exact h2;exact h3
   have hDis:Disjoint U T:=by
@@ -117,7 +124,6 @@ theorem no_binary_pair {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
     rcases hp with rfl|rfl
     · exact h2T htP
     · exact h3T htP
-  apply hMin U (by simp [U]) hU hDis
   apply (deletion_iff hQ hT hU hDis a t ht hD).mpr
   intro p hp hn
   have hp2:p≠2:=fun h=>hn (by simp [U,h])
@@ -134,6 +140,14 @@ theorem no_binary_pair {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
       exact Nat.factorization_eq_zero_of_not_dvd (fun hd=>hp2 ((Nat.prime_dvd_prime_iff_eq (hQ p hp) Nat.prime_two).mp ((hQ p hp).dvd_of_dvd_pow (show p∣2^2 by simpa using hd))))
   rw [hLoss];exact Nat.zero_le _
 
+theorem no_binary_pair {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
+    (a t:ℕ→ℕ) (ht:∀p∈T,0<t p) (hD:Den (PowProd Q a)=PowProd T t)
+    (hMin:irreducible Q T a t) (h2:2∈Q) (h3:3∈Q) (h2T:2∉T) (h3T:3∉T)
+    (ha2:a 2=1) (ha3:a 3=1):False:=by
+  apply hMin {2,3} (by simp) (by intro p hp;simp at hp;rcases hp with rfl|rfl;exact h2;exact h3)
+    (disjoint_left.mpr (by intro p hp htP;simp at hp;rcases hp with rfl|rfl;exact h2T htP;exact h3T htP))
+  exact binary_pair_removable hQ hT a t ht hD h2 h3 h2T h3T ha2 ha3
+
 def terminal (T:Finset ℕ) (a:ℕ→ℕ) (p:ℕ):Prop:=p∈T ∨ 1<a p
 
 /-- Any mixed powered witness has squarefree critical chains ending
@@ -146,9 +160,13 @@ inductive MixedPath (Q T : Finset ℕ) (a : ℕ → ℕ) : ℕ → Prop
     (slack Q T a p < weight a r p) →
     (¬terminal T a p → loss (weight a) Q p = weight a r p) → MixedPath Q T a p → MixedPath Q T a r
 
-theorem mixed_paths {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
+/-- It is enough to minimize the squarefree portion while keeping the
+entire powered core fixed. -/
+theorem mixed_paths_core {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
     (a t:ℕ→ℕ) (ht:∀p∈T,0<t p) (hPos:∀p∈Q,0<a p)
-    (hD:Den (PowProd Q a)=PowProd T t) (hMin:irreducible Q T a t):∀r∈Q,MixedPath Q T a r:=by
+    (hD:Den (PowProd Q a)=PowProd T t)
+    (hMin:∀U:Finset ℕ,U.Nonempty→U⊆Q→Disjoint U T→(∀r∈U,a r=1)→
+      Den (PowProd (Q\U) a)≠PowProd T t):∀r∈Q,MixedPath Q T a r:=by
   intro r
   induction r using Nat.strong_induction_on with
   | h r ih=>
@@ -157,7 +175,11 @@ theorem mixed_paths {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
     · exact MixedPath.terminal_at hrT
     · have hrN:r∉T:=fun h=>hrT (Or.inl h)
       have haR:a r=1:=by have hp:=hPos r hr;have hn:¬1<a r:=fun h=>hrT (Or.inr h);omega
-      obtain ⟨p,hp,hne,hCrit⟩:=critical_successor hQ hT a t ht hD hMin hr hrN
+      have hDrop:Den (PowProd (Q\{r}) a)≠PowProd T t:=
+        hMin {r} (singleton_nonempty _) (singleton_subset_iff.mpr hr)
+          (disjoint_left.mpr (by intro p hp;have he:=mem_singleton.mp hp;simpa [he] using hrN))
+          (by intro p hp;have he:=mem_singleton.mp hp;simpa [he] using haR)
+      obtain ⟨p,hp,hne,hCrit⟩:=critical_successor_local hQ hT a t ht hD hr hrN hDrop
       have hw:0<weight a r p:=by omega
       rw [weight,haR,show G r (1+1)=r+1 by simp [G,Finset.sum_range_succ,add_comm]] at hw
       have hpD:p∣r+1:=((hQ p hp).dvd_iff_one_le_factorization (Nat.succ_ne_zero _)).mpr hw
@@ -170,7 +192,17 @@ theorem mixed_paths {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
         have hpT:terminal T a p:=by
           by_contra hn
           have haP:a p=1:=by have h1:=hPos p hp;have h2:¬1<a p:=fun h=>hn (Or.inr h);omega
-          exact no_binary_pair hQ hT a t ht hD hMin (h2 ▸ hr) (hp3 ▸ hp) (h2 ▸ hrN) (hp3 ▸ (fun h=>hn (Or.inl h))) (h2 ▸ haR) (hp3 ▸ haP)
+          have h2Q:2∈Q:=h2 ▸ hr
+          have h3Q:3∈Q:=hp3 ▸ hp
+          have h2N:2∉T:=h2 ▸ hrN
+          have h3N:3∉T:=hp3 ▸ (fun h=>hn (Or.inl h))
+          have h2a:a 2=1:=h2 ▸ haR
+          have h3a:a 3=1:=hp3 ▸ haP
+          apply hMin {2,3} (by simp)
+            (by intro x hx;simp at hx;rcases hx with rfl|rfl;exact h2Q;exact h3Q)
+            (disjoint_left.mpr (by intro x hx htX;simp at hx;rcases hx with rfl|rfl;exact h2N htX;exact h3N htX))
+            (by intro x hx;simp at hx;rcases hx with rfl|rfl;exact h2a;exact h3a)
+          exact binary_pair_removable hQ hT a t ht hD h2Q h3Q h2N h3N h2a h3a
         exact MixedPath.edge hr hrT hp (Or.inr ⟨h2,hp3,hpT⟩) hCrit hUnique (MixedPath.terminal_at hpT)
       · have hrOdd:=Nat.odd_iff.mp ((hQ r hr).odd_of_ne_two h2)
         have hlt:p<r:=by
@@ -186,6 +218,12 @@ theorem mixed_paths {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
             rw [←hk] at hh
             omega
         exact MixedPath.edge hr hrT hp (Or.inl hlt) hCrit hUnique (ih p hlt hp)
+theorem mixed_paths {Q T:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q)
+    (a t:ℕ→ℕ) (ht:∀p∈T,0<t p) (hPos:∀p∈Q,0<a p)
+    (hD:Den (PowProd Q a)=PowProd T t) (hMin:irreducible Q T a t):∀r∈Q,MixedPath Q T a r:=
+  mixed_paths_core hQ hT a t ht hPos hD (fun U hN hU hDis _=>hMin U hN hU hDis)
+
+#print axioms mixed_paths_core
 /-- Each powered auxiliary of exponent a has at most a critical
 incoming suppliers. Targets have capacity equal to their actual credit. -/
 theorem critical_capacity {Q T:Finset ℕ} (a:ℕ→ℕ) (p:ℕ)
