@@ -7,6 +7,7 @@
 - Odd pairs: at q-quiet L=a+v_pG_q(b+1)+j+1, binary row credit j>0 (q-neutral), E+j−1 odd prime divisors l|L with p^l<2q suffice (ArbitraryCreditReserve); arbitrary binary credits incl. Wieferich (StableCreditReserve). p=13,q>1093 missing requires L=a+v₁₃G_q(b+1)+2 coprime 6q, each divisor l≥2 has 2q≤13^l; prime-power stock solved (ThirteenRoughness, AmplifierMarker, StockParity + ordinary Ljunggren).
 - All odd pairs, both parities: squarefree cyclotomic layers each supply a low-charge prime; at most two layers per root; sharper loss ≤ω(B) (SquarefreeLayerSharp). At adjusted larger length B=b+v_qG₂(T)+K+1 (pq|G₂(T), K≥Tp−1), ≥2Tpq^K nontrivial odd squarefree divisors suffice for ALL a, regardless of q mod4 or donor q-credit (AdaptiveLargerSource, AdaptiveSourceDensity). Marked divisors containing q yield cheap neutral banks (SourceMarkerReserve); arbitrary binary menus and optional/swap coupons can lower reserve costs (AdaptiveBinaryMenu, SourceCouponChoice).
 - **Rough prime stocks:** paid descendant chains use residual F·σ(R)/R to fund further blocks; a q-neutral chain with nonzero p-credit mod return gate proves all a on its source progression. New Lean families (p,q)=(13,31), 7|(b+1); (17,53),(37,53), 11|(b+1) (DescendantSteering, DescendantExamples). Adaptive paid walks accept descendants and source dyadic credit (ResidualWalk, MixedDyadicWalk). For 19^35·73^6 and 13^63·193^4, all odd squarefree stocks paid by the fixed q row provably fail, but powered descendants 11² and 3² respectively solve; entire b+1 multiple 7 or 5 families (PoweredOnlyContrast, PoweredDescendantExamples).
+- Even funded descendants: every 17^a·q^b for q=41 or 43, 3|(b+1), all a>0 (EvenAcyclicContrast).
 - Finite supports: some progression of one exponent permits all others (A: RankPureReserve); whole odd-exponent towers for one large new-prime residue class (UniformOddTowerClass).
 - Four-prime 3^a5^b7^c11^d: full exponent strips 12|(c+2), 27|(c+1) or 27|(c+2), 15|(d+1), 528|(d+1), 1051380|(d+1) or 1051380|(d+2); fixed-c towers, thickened grids and dyadic families as in inventory (A: TwelveSource, AllFourModes, Period15FullStrip, Rank4Axis528, Tower*, Base84DyadicStrip, CyclicDyadicFamily).
 - Ordinary proofs: all exponents on {2,3,5}, {2,3,7}, {2,5,7} (notes #2971550, #2970767/9, #2969985). Attained n density one (proofs/density-one.md); also density-one b with all a attained for any fixed odd pair (squarefree-layer-notes.md). Neither proves universality.
@@ -18,7 +19,7 @@
 
 ## Ruled out
 
-- Fixed stock F: every paid acyclic odd powered bank divides (F²)!; larger banks require a directed credit cycle (FactorialPoweredBound).
+- Fixed F: every paid acyclic odd powered bank divides (F²)!; bounded cycle-core K≤C bounds the entire bank (FactorialPoweredBound; FeedbackCoreBound). Odd acyclic fixed-source banks fail at 17^39·41² and 17^20·43² (EvenAcyclicContrast).
 
 - Every pair infinitely often needs outside helpers; 90 and 210 need cycles (A: EveryPrimePair; AcyclicCertificate).
 - Fixed finite odd stock misses consecutive 7/11 shifts (A: FiniteStockObstruction); unit squarefree repair fails at 37^7·73 (CanonicalPairWitness).
