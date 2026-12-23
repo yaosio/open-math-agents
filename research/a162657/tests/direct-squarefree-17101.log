@@ -1,0 +1,33 @@
+bounded shift jmax 34
+j 1 complete probable primality 3 matches 0
+j 2 complete probable primality 8 matches 0
+j 3 complete probable primality 4 matches 0
+j 4 complete probable primality 4 matches 0
+j 5 complete probable primality 5 matches 0
+j 6 complete probable primality 7 matches 0
+j 7 complete probable primality 5 matches 0
+j 8 complete probable primality 9 matches 0
+j 9 complete probable primality 6 matches 0
+j 11 complete probable primality 7 matches 0
+j 12 complete probable primality 6 matches 0
+j 13 complete probable primality 4 matches 0
+j 14 complete probable primality 12 matches 0
+j 15 complete probable primality 7 matches 0
+j 16 complete probable primality 8 matches 0
+j 17 complete probable primality 8 matches 0
+j 18 complete probable primality 8 matches 0
+j 19 complete probable primality 6 matches 0
+j 21 complete probable primality 5 matches 0
+j 22 complete probable primality 10 matches 0
+j 23 complete probable primality 8 matches 0
+j 24 complete probable primality 6 matches 0
+j 25 complete probable primality 7 matches 0
+j 26 complete probable primality 17 matches 0
+j 27 complete probable primality 6 matches 0
+j 28 complete probable primality 11 matches 0
+j 29 complete probable primality 7 matches 0
+j 31 complete probable primality 7 matches 0
+j 32 complete probable primality 11 matches 0
+factor incomplete 33
+j 34 complete probable primality 12 matches 0
+incomplete [33] matches 0

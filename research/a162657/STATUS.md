@@ -25,6 +25,7 @@
 - Fixed F: acyclic banks divide (4F²)!; bounded SCC rank K bounds total rank (SCCRankBound). SCC rank≤2 finitely decidable (RankTwoFiniteSCC); rank≤3 also finitely decidable (ordinary proof, Lean saturation classification). Certified ordinary search (not Lean) excludes SCC rank≤2 for 210 and 17⁸·101. The latter has a Lean-proved four-cycle witness, refuting two-prime SCC≤2 sufficiency. Odd acyclic fixed-source banks fail at 17^39·41² and 17^20·43² (EvenAcyclicContrast).
 
 - Every pair infinitely often needs outside helpers; 90 and 210 have no distinct-prime paid walk (PaidWalkNegativeCertificates), so require a cycle (A: EveryPrimePair; AcyclicCertificate).
+- Direct squarefree credit is bounded by rank (DirectSquarefreeRankBudget); exact replay excludes the direct squarefree two-helper 17/101 subclass, not arbitrary rank three.
 - Fixed finite odd stock misses consecutive 7/11 shifts (A: FiniteStockObstruction); unit squarefree repair fails at 37^7·73 (CanonicalPairWitness).
 - Unshifted safe-pair q=2p−1 positive-credit banks require ≥p³/432 distinct primes ≥5 (BankRankBarrier); exponential ordinary strengthening. Not a global witness obstruction.
 

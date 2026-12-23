@@ -1,0 +1,13 @@
+# Direct squarefree coupon credit budget
+Follow-up to the rank-three decision result. These bounds concern **directly funded** squarefree helpers only; they do not exclude general rank-three cycles with powered or descendant funding.
+
+For prime p≥5, external stock C>0 and base length x>0, let S be a finite set of prime helpers, each returning positive credit w_r with p^{w_r}|r+1. If j=Σw_r and R=∏r, assume R|C G_p(x+j). Put X=p^x, P=p^j, t=C(XP−1)/R. All helpers are odd (a positive-credit helper cannot be 2 for p≥5). Since p^{w_r}≤r+1≤2r, P≤2^{|S|}R and t≤2^{|S|}CX. With min credit m over S, R≡(-1)^{|S|} mod p^m. From tR+C=CXP we get t(-1)^{|S|}+C≡0. For even rank, p^m divides t+C; for odd rank, t≡C and t=C is impossible (would imply R=XP−1 even). Thus p^m≤(2^{|S|}+1)CX. Remove a minimum-credit root and increase x by m. Iterating yields a general rank-dependent bound:
+cap(C,0,X)=1,
+cap(C,k+1,X)=T·cap(C,k,XT) with T=(2^{k+1}+1)CX.
+Then p^j≤cap(C,|S|,p^x). This is a uniform result with no fixed stock-period or helper list assumption. Lean: DirectSquarefreeRankBudget.min_credit/total_bound.
+
+For two directly funded squarefree helpers r,s, whose credit shares are u≥w≥0, a tighter bound valid p odd is p^{u+w}≤100 C^5 p^{3x}: if w>0, congruence gives p^w≤5Cp^x and the single-companion credit bound gives p^u≤4C³p^{x+w}. When p≥5 and both credits positive, the sharper elementary estimate p^{u+w}≤(r+1)(s+1)≤2rs improves the first bound to p^w≤2Cp^x+C.
+
+For n=17^8·101 with the 101 row of exponent 1 first, the external stock for the 17 row is 6·17^9 and corrected source length is 10+j. The direct squarefree two-helper situation assumes both helpers r,s are distinct, outside {17,101}, r s|6 G_17(10+j), and both have zero 101-credit; exact 17-credit sums to j≥0. Ordering u≥w, the two inequalities give u≤12+w and w≤10 (the zero-credit case is simpler). Thus j≤32 (PreciseTwoDirectBudget.hard_shift). Require q=101 to be absent from G_17(10+j), which leaves exactly 29 shifts. Verified prime-factor products for those stocks, recursive Pratt certificates for all primes, and exhaustive unordered distinct pairs independently in replay-direct-squarefree-17101.py. Result: 29 shifts, 778 eligible pairs, 198 verified primes; no direct squarefree pair. This is a certified ordinary finite replay with a Lean-checked shift bound. **Not** a proof that rank three is insufficient: powered helpers, helper-to-helper funding, different q exponents/orderings, or other SCCs are not excluded.
+
+Further positive-only experiments: q row first, p=17 with binary exponent ≤192 and one odd helper, and p/q adjusted exponents x≤64,y≤32 with one extra powered helper. No witnesses in explored candidates; these are not complete searches.

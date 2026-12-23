@@ -1,0 +1,6 @@
+'TwoDirectCouponBudget.bound_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectSquarefreeRankBudget.total_bound_strip_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectSquarefreeRankBudget.min_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectSquarefreeRankBudget.total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PreciseTwoDirectBudget.min_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PreciseTwoDirectBudget.hard_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
