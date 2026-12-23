@@ -1,0 +1,2 @@
+'SeventeenSixCouponObstruction.no_exact_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeventeenSixCouponObstruction.no_coupon' depends on axioms: [propext, Classical.choice, Quot.sound]

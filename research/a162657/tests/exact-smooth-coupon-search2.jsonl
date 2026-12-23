@@ -1,0 +1,97 @@
+{"p": 13, "A": 13, "F": 3, "status": "no smooth witness", "nodes": 42}
+{"p": 13, "A": 13, "F": 4, "status": "found", "nodes": 6, "rows": [[5, 1], [2, 3], [3, 2]], "H": 360, "sigma": 1170, "D": 4}
+{"p": 13, "A": 13, "F": 5, "status": "found", "nodes": 3, "rows": [[2, 1], [5, 1], [3, 2]], "H": 90, "sigma": 234, "D": 5}
+{"p": 13, "A": 13, "F": 6, "status": "found", "nodes": 2, "rows": [[2, 1], [3, 2]], "H": 18, "sigma": 39, "D": 6}
+{"p": 13, "A": 13, "F": 7, "status": "no smooth witness", "nodes": 13}
+{"p": 13, "A": 26, "F": 7, "status": "found", "nodes": 19, "rows": [[5, 1], [7, 1], [2, 3], [3, 2]], "H": 2520, "sigma": 9360, "D": 7}
+{"p": 13, "A": 13, "F": 8, "status": "no smooth witness", "nodes": 16}
+{"p": 13, "A": 13, "F": 9, "status": "found", "nodes": 1, "rows": [[3, 2]], "H": 9, "sigma": 13, "D": 9}
+{"p": 13, "A": 26, "F": 9, "status": "found", "nodes": 9, "rows": [[7, 1], [2, 2], [3, 2]], "H": 252, "sigma": 728, "D": 9}
+{"p": 13, "A": 13, "F": 10, "status": "no smooth witness", "nodes": 8}
+{"p": 13, "A": 39, "F": 10, "status": "found", "nodes": 9, "rows": [[5, 1], [7, 1], [2, 5], [3, 2]], "H": 10080, "sigma": 39312, "D": 10}
+{"p": 13, "A": 13, "F": 11, "status": "no smooth witness", "nodes": 15}
+{"p": 13, "A": 26, "F": 11, "status": "found", "nodes": 4, "rows": [[2, 1], [11, 1], [3, 2]], "H": 198, "sigma": 468, "D": 11}
+{"p": 13, "A": 39, "F": 11, "status": "found", "nodes": 12, "rows": [[5, 1], [11, 1], [2, 3], [3, 2]], "H": 3960, "sigma": 14040, "D": 11}
+{"p": 13, "A": 52, "F": 11, "status": "no smooth witness", "nodes": 41}
+{"p": 13, "A": 13, "F": 12, "status": "no smooth witness", "nodes": 8}
+{"p": 17, "A": 17, "F": 4, "status": "found", "nodes": 35, "rows": [[5, 1], [7, 1], [13, 1], [2, 7], [3, 2]], "H": 524160, "sigma": 2227680, "D": 4}
+{"p": 17, "A": 17, "F": 5, "status": "no smooth witness", "nodes": 74}
+{"p": 17, "A": 17, "F": 6, "status": "no smooth witness", "nodes": 62}
+{"p": 17, "A": 17, "F": 7, "status": "no smooth witness", "nodes": 35}
+{"p": 17, "A": 34, "F": 7, "status": "no smooth witness", "nodes": 105}
+{"p": 17, "A": 17, "F": 8, "status": "no smooth witness", "nodes": 31}
+{"p": 17, "A": 17, "F": 9, "status": "no smooth witness", "nodes": 27}
+{"p": 17, "A": 34, "F": 9, "status": "no smooth witness", "nodes": 87}
+{"p": 17, "A": 17, "F": 10, "status": "no smooth witness", "nodes": 16}
+{"p": 17, "A": 51, "F": 10, "status": "no smooth witness", "nodes": 82}
+{"p": 17, "A": 17, "F": 11, "status": "no smooth witness", "nodes": 26}
+{"p": 17, "A": 34, "F": 11, "status": "no smooth witness", "nodes": 72}
+{"p": 17, "A": 51, "F": 11, "status": "found", "nodes": 41, "rows": [[5, 1], [7, 1], [11, 1], [13, 1], [2, 7], [3, 2]], "H": 5765760, "sigma": 26732160, "D": 11}
+{"p": 17, "A": 17, "F": 12, "status": "no smooth witness", "nodes": 16}
+{"p": 19, "A": 19, "F": 4, "status": "found", "nodes": 124, "rows": [[5, 1], [7, 1], [17, 1], [11, 2], [3, 4], [2, 7]], "H": 746444160, "sigma": 3545609760, "D": 4}
+{"p": 19, "A": 19, "F": 5, "status": "found", "nodes": 76, "rows": [[5, 1], [13, 1], [2, 2], [3, 2], [7, 2]], "H": 114660, "sigma": 435708, "D": 5}
+{"p": 19, "A": 19, "F": 6, "status": "found", "nodes": 55, "rows": [[13, 1], [2, 2], [3, 2], [7, 2]], "H": 22932, "sigma": 72618, "D": 6}
+{"p": 19, "A": 19, "F": 7, "status": "found", "nodes": 4, "rows": [[3, 1], [2, 2], [7, 2]], "H": 588, "sigma": 1596, "D": 7}
+{"p": 19, "A": 38, "F": 7, "status": "found", "nodes": 268, "rows": [[13, 1], [17, 1], [11, 2], [5, 3], [7, 3], [2, 7], [3, 4]], "H": 11887123248000, "sigma": 64530097632000, "D": 7}
+{"p": 19, "A": 19, "F": 8, "status": "no smooth witness", "nodes": 61}
+{"p": 19, "A": 19, "F": 9, "status": "no smooth witness", "nodes": 47}
+{"p": 19, "A": 38, "F": 9, "status": "found", "nodes": 27, "rows": [[5, 1], [7, 1], [11, 2], [2, 3], [3, 4]], "H": 2744280, "sigma": 11586960, "D": 9}
+{"p": 19, "A": 19, "F": 10, "status": "no smooth witness", "nodes": 32}
+{"p": 19, "A": 19, "F": 11, "status": "no smooth witness", "nodes": 51}
+{"p": 19, "A": 38, "F": 11, "status": "found", "nodes": 89, "rows": [[11, 1], [2, 2], [3, 2], [7, 2], [13, 1]], "H": 252252, "sigma": 871416, "D": 11}
+{"p": 19, "A": 57, "F": 11, "status": "found", "nodes": 166, "rows": [[5, 1], [11, 1], [13, 1], [17, 1], [7, 2], [3, 5], [2, 7]], "H": 18525386880, "sigma": 95995186560, "D": 11}
+{"p": 19, "A": 19, "F": 12, "status": "no smooth witness", "nodes": 32}
+{"p": 23, "A": 23, "F": 4, "status": "no smooth witness", "nodes": 516}
+{"p": 23, "A": 23, "F": 5, "status": "no smooth witness", "nodes": 810}
+{"p": 23, "A": 23, "F": 6, "status": "no smooth witness", "nodes": 480}
+{"p": 23, "A": 23, "F": 7, "status": "no smooth witness", "nodes": 330}
+{"p": 23, "A": 23, "F": 8, "status": "no smooth witness", "nodes": 137}
+{"p": 23, "A": 23, "F": 9, "status": "no smooth witness", "nodes": 97}
+{"p": 23, "A": 46, "F": 9, "status": "no smooth witness", "nodes": 884}
+{"p": 23, "A": 23, "F": 10, "status": "no smooth witness", "nodes": 80}
+{"p": 23, "A": 23, "F": 11, "status": "no smooth witness", "nodes": 92}
+{"p": 23, "A": 46, "F": 11, "status": "no smooth witness", "nodes": 568}
+{"p": 23, "A": 23, "F": 12, "status": "no smooth witness", "nodes": 64}
+{"p": 29, "A": 29, "F": 5, "status": "no smooth witness", "nodes": 1298}
+{"p": 29, "A": 29, "F": 6, "status": "no smooth witness", "nodes": 1671}
+{"p": 29, "A": 29, "F": 7, "status": "no smooth witness", "nodes": 1192}
+{"p": 29, "A": 29, "F": 8, "status": "no smooth witness", "nodes": 531}
+{"p": 29, "A": 29, "F": 9, "status": "no smooth witness", "nodes": 499}
+{"p": 29, "A": 29, "F": 10, "status": "no smooth witness", "nodes": 328}
+{"p": 29, "A": 29, "F": 11, "status": "no smooth witness", "nodes": 301}
+{"p": 29, "A": 58, "F": 11, "status": "no smooth witness", "nodes": 2590}
+{"p": 29, "A": 29, "F": 12, "status": "no smooth witness", "nodes": 129}
+{"p": 31, "A": 31, "F": 5, "status": "no smooth witness", "nodes": 3209}
+{"p": 31, "A": 31, "F": 6, "status": "found", "nodes": 346, "rows": [[5, 1], [11, 1], [13, 1], [19, 1], [7, 2], [3, 5], [2, 9]], "H": 82819376640, "sigma": 427900112640, "D": 6}
+{"p": 31, "A": 31, "F": 7, "status": "found", "nodes": 15, "rows": [[5, 1], [7, 1], [11, 1], [3, 3], [2, 9]], "H": 5322240, "sigma": 23569920, "D": 7}
+{"p": 31, "A": 31, "F": 8, "status": "found", "nodes": 19, "rows": [[5, 1], [11, 1], [3, 3], [2, 9]], "H": 760320, "sigma": 2946240, "D": 8}
+{"p": 31, "A": 31, "F": 9, "status": "found", "nodes": 5, "rows": [[5, 1], [3, 3], [2, 4]], "H": 2160, "sigma": 7440, "D": 9}
+{"p": 31, "A": 31, "F": 10, "status": "found", "nodes": 4, "rows": [[3, 1], [5, 1], [2, 4]], "H": 240, "sigma": 744, "D": 10}
+{"p": 31, "A": 31, "F": 11, "status": "found", "nodes": 4, "rows": [[3, 1], [11, 1], [2, 4]], "H": 528, "sigma": 1488, "D": 11}
+{"p": 31, "A": 62, "F": 11, "status": "found", "nodes": 463, "rows": [[11, 1], [13, 1], [17, 1], [19, 1], [5, 2], [7, 2], [3, 5], [2, 7]], "H": 1759911753600, "sigma": 9919502611200, "D": 11}
+{"p": 31, "A": 31, "F": 12, "status": "found", "nodes": 2, "rows": [[3, 1], [2, 4]], "H": 48, "sigma": 124, "D": 12}
+{"p": 37, "A": 37, "F": 6, "status": "no smooth witness", "nodes": 9310}
+{"p": 37, "A": 37, "F": 7, "status": "no smooth witness", "nodes": 18471}
+{"p": 37, "A": 37, "F": 8, "status": "no smooth witness", "nodes": 6580}
+{"p": 37, "A": 37, "F": 9, "status": "no smooth witness", "nodes": 5985}
+{"p": 37, "A": 37, "F": 10, "status": "no smooth witness", "nodes": 3468}
+{"p": 37, "A": 37, "F": 11, "status": "no smooth witness", "nodes": 2858}
+{"p": 37, "A": 37, "F": 12, "status": "no smooth witness", "nodes": 1065}
+{"p": 41, "A": 41, "F": 7, "status": "no smooth witness", "nodes": 45978}
+{"p": 41, "A": 41, "F": 8, "status": "found", "nodes": 486, "rows": [[7, 1], [11, 1], [13, 1], [31, 1], [3, 3], [5, 3], [2, 19]], "H": 54908485632000, "sigma": 281405988864000, "D": 8}
+{"p": 41, "A": 41, "F": 9, "status": "no smooth witness", "nodes": 19379}
+{"p": 41, "A": 41, "F": 10, "status": "no smooth witness", "nodes": 9478}
+{"p": 41, "A": 41, "F": 11, "status": "no smooth witness", "nodes": 8641}
+{"p": 41, "A": 41, "F": 12, "status": "no smooth witness", "nodes": 3609}
+{"p": 43, "A": 43, "F": 7, "status": "no smooth witness", "nodes": 109729}
+{"p": 43, "A": 43, "F": 8, "status": "no smooth witness", "nodes": 58701}
+{"p": 43, "A": 43, "F": 9, "status": "no smooth witness", "nodes": 51906}
+{"p": 43, "A": 43, "F": 10, "status": "no smooth witness", "nodes": 22744}
+{"p": 43, "A": 43, "F": 11, "status": "no smooth witness", "nodes": 20576}
+{"p": 43, "A": 43, "F": 12, "status": "no smooth witness", "nodes": 9025}
+{"p": 47, "A": 47, "F": 7, "status": "no smooth witness", "nodes": 113170}
+{"p": 47, "A": 47, "F": 8, "status": "no smooth witness", "nodes": 188544}
+{"p": 47, "A": 47, "F": 9, "status": "no smooth witness", "nodes": 159314}
+{"p": 47, "A": 47, "F": 10, "status": "no smooth witness", "nodes": 76585}
+{"p": 47, "A": 47, "F": 11, "status": "no smooth witness", "nodes": 63321}
+{"p": 47, "A": 47, "F": 12, "status": "no smooth witness", "nodes": 29000}

@@ -1,4 +1,5 @@
 import sympy as S
+import json
 from pathlib import Path
 w=Path(__file__).parent
 out=['import SmoothStockCoupon','namespace SmallSmoothCatalogue','open Phase19 RankCarry CrossCarry ChargeArithmetic PeriodicAdjoin ChargePeriods DenominatorGrid','set_option maxHeartbeats 9000000']
@@ -6,9 +7,19 @@ def prod(fs):return '*'.join(str(p)+(f'^{e}' if e!=1 else '') for p,e in fs.item
 def flat(fs):return '*'.join(str(p) for p,e in fs.items() for _ in range(e)) or '1'
 out += ['theorem den_of_exact {H g d A:ℕ} (hh:0<H) (hg:0<g) (h1:H=g*d) (h2:sig H=g*A) (hc:d.Coprime A):Den H=d:=by','  unfold Den','  rw [den_gcd hh,h2,h1,Nat.gcd_mul_left,hc.gcd_eq_one,mul_one]','  exact Nat.mul_div_cancel_left d hg']
 count=0
+items={}
 for line in (w/'small-denominator-blocks.tsv').read_text().splitlines():
  p,d,h,s=map(int,line.split())
- if p>37 or d>12:continue
+ if p>47 or d>12:continue
+ sf=S.factorint(s); hf=S.factorint(h)
+ if max(set(sf)|set(hf))>p or h%p==0 or sf.get(p)!=1:continue
+ items[p,d]=(h,s)
+for line in (w/'exact-smooth-coupon-search2.jsonl').read_text().splitlines():
+ r=json.loads(line)
+ if r['status']!='found':continue
+ p,d,h,s=r['p'],r['D'],r['H'],r['sigma']
+ if (p,d) not in items or h<items[p,d][0]:items[p,d]=(h,s)
+for (p,d),(h,s) in sorted(items.items()):
  hf=S.factorint(h);sf=S.factorint(s);allf=S.factorint(h*s)
  if max(allf)>p or h%p==0 or s%(p*p)==0:continue
  assert s==int(S.divisor_sigma(h)) and h//int(S.gcd(h,s))==d and sf[p]==1
@@ -16,9 +27,15 @@ for line in (w/'small-denominator-blocks.tsv').read_text().splitlines():
  out += [f'def {H}:ℕ:={prod(hf)}',f'theorem sig_{name}:sig {H}={s}:=by','  unfold '+H]
  fs=list(hf.items());terms=[str(r)+(f'^{e}' if e!=1 else '') for r,e in fs]
  rw=[]
- for j in range(len(terms)-1,0,-1):rw.append(f'sigmul (by decide : ({"*".join(terms[:j])}:ℕ).Coprime ({terms[j]}))')
+ for j in range(len(terms)-1,0,-1):
+  r,f=fs[j]; proofs=[]
+  for q,e in fs[:j]:
+   proofs.append(f'(((Nat.coprime_primes (by decide : ({q}:ℕ).Prime) (by decide : ({r}:ℕ).Prime)).mpr (by decide : ({q}:ℕ)≠{r})).pow_left {e}).pow_right {f}')
+  pr='('+proofs[0]+')'
+  for x in proofs[1:]:pr=f'({pr}).mul_left ({x})'
+  rw.append(f'sigmul (show ({"*".join(terms[:j])}:ℕ).Coprime ({terms[j]}) from {pr})')
  for r,e in fs:rw.append(('sigprime' if e==1 else 'gpow')+f' (by decide : ({r}:ℕ).Prime)')
- out += ['  rw ['+',\n    '.join(rw)+']','  decide',
+ out += ['  rw ['+',\n    '.join(rw)+']','  norm_num [G,Finset.sum_range_succ]',
  f'theorem pos_{name}:0<{H}:=by norm_num [{H}]',
  f'theorem cop_{name}:{H}.Coprime {p}:=by',
  f'  apply ((by decide : ({p}:ℕ).Prime).coprime_iff_not_dvd.mpr ?_).symm',

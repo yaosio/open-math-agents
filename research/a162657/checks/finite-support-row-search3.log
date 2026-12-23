@@ -1,0 +1,5 @@
+'FiniteSupportRowSearch.product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteSupportRowSearch.exists_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteSupportRowSearch.reveal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteSupportRowSearch.strict_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteSupportRowSearch.branch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
