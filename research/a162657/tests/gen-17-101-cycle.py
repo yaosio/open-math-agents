@@ -1,0 +1,21 @@
+from pathlib import Path
+from sympy import factorint,primitive_root
+import os
+D=Path(os.environ.get('NEW','lts-2045-dec23'));r=2141993519227;t=5651519
+primes={2,17,101}
+def add(p):
+ if p in primes:return
+ primes.add(p)
+ if p>1000:
+  for q in factorint(p-1):add(int(q))
+for p in [r,t]:add(p)
+s=['import AtomicRankTwoSearch','import FuelModPower','namespace FourCycle17101','open Phase19 RankCarry CrossCarry ChargeArithmetic PeriodicAdjoin ChargePeriods DenominatorGrid Finset','set_option maxHeartbeats 18000000','set_option maxRecDepth 20000']
+for p in sorted(primes):
+ if p<=1000:s += [f'theorem pr_{p}:({p}:ℕ).Prime:=by decide'];continue
+ f={int(q):int(e) for q,e in factorint(p-1).items()};g=int(primitive_root(p));fuel=p.bit_length()+1;expr='(1:ℕ)*'+'*'.join(f'({q}^{e})' for q,e in f.items());pat='h'
+ for _ in f:pat=f'({pat}|h)'
+ s += [f'theorem pr_{p}:({p}:ℕ).Prime:=by',f'  apply FuelModPower.prime_from_fuel_order (g:={g}) (f:={fuel}) (by decide) (by decide) (by decide) (by decide)','  intro q hq hd',f'  have hD:q∣{expr}:=by convert hd using 1 <;> norm_num','  simp only [hq.dvd_mul] at hD',f'  rcases hD with {pat}','  · exact False.elim (hq.not_dvd_one h)']
+ for q,e in f.items():s += [f'  · have he:q={q}:=(Nat.prime_dvd_prime_iff_eq hq pr_{q}).mp (hq.dvd_of_dvd_pow h)','    subst q','    decide']
+H=r*t*2**7;S=(r+1)*(t+1)*255
+s += [f'def H:ℕ:={r}*{t}*2^7',f'theorem h_sig:sig H={S}:=by',f'  unfold H;rw [sigmul (by decide : ({r}*{t}:ℕ).Coprime (2^7)),sigmul (by decide : ({r}:ℕ).Coprime {t}),sigprime pr_{r},sigprime pr_{t},gpow Nat.prime_two]','  decide',f'theorem hPay:Den H∣G 17 11 := by',f'  have hG:G 17 11={r}:=by','    apply Nat.eq_of_mul_eq_mul_left (by decide :0<17-1)', '    exact (G_sub_one 17 11 (by decide)).trans (by norm_num)', '  exact (ResidualPoweredCoupon.paid_iff (by decide :0<H) (Gpos _ _ (by decide))).mpr (by rw [hG,h_sig];decide)', f'theorem hP:v 17 (sig H)=1:=by rw [h_sig,show ({S}:ℕ)=17*{S//17} by decide,v_mul (by decide :0<17) (by decide :0<{S//17}),show v 17 17=1 from pr_17.factorization_self,show v 17 {S//17}=0 from Nat.factorization_eq_zero_of_not_dvd (by decide)]',f'theorem hQ:v 101 (sig H)=0:=by rw [h_sig];exact Nat.factorization_eq_zero_of_not_dvd (by decide :¬101∣{S})', '', '/-- A funded descendant cycle yields an infinite family, with exact','source-length periodicity rather than merely one huge witness. -/','theorem family (a b:ℕ) (ha:0<a) (hb:0<b)', '    (hL:11∣a+v 17 (G 101 (b+1))+2)', '    (hQuiet:¬101∣G 17 (a+v 17 (G 101 (b+1))+2)):', '    Den (17^(a+v 17 (G 101 (b+1))+1)*101^b*H)=17^a*101^b := by','  have hV:v 101 (G 17 (a+v 17 (G 101 (b+1))+2))=0:=Nat.factorization_eq_zero_of_not_dvd hQuiet','  have hFund:G 17 11∣G 17 (a+v 17 (G 101 (b+1))+2):=by obtain ⟨k,hk⟩:=hL;rw [hk];exact period_funding (dvd_refl _)','  exact (PairFundedModes.funded_ledger pr_17 pr_101 (by decide) ha hb (by decide :0<H) (by decide :H.Coprime (17*101))).mpr','    ⟨by rw [hP],by rw [hQ,hV];omega,(hPay.trans hFund).trans (dvd_mul_right _ _)⟩','',f'theorem concrete:Den (17^10*101*H)=17^8*101 := by','  have hV:v 17 (G 101 (1+1))=1:=by','    rw [show G 101 (1+1)=102 by decide,show (102:ℕ)=17*6 by decide,v_mul (by decide :0<17) (by decide :0<6),show v 17 17=1 from pr_17.factorization_self,show v 17 6=0 from Nat.factorization_eq_zero_of_not_dvd (by decide)]','  have hL:11∣8+v 17 (G 101 (1+1))+2:=by rw [hV]','  have hQuiet:¬101∣G 17 (8+v 17 (G 101 (1+1))+2):=by','    rw [hV]','    change ¬101∣G 17 11','    have hh:G 17 11=2141993519227:=by','      apply Nat.eq_of_mul_eq_mul_left (by decide :0<17-1)','      exact (G_sub_one 17 11 (by decide)).trans (by norm_num)','    rw [hh];decide','  have hh:=family 8 1 (by decide) (by decide) hL hQuiet','  rw [hV] at hh','  exact hh','',f'/-- The explicit witness contains the genuine cycle 17→{r}→{t}→2→17. -/',f'theorem four_cycle:{r}∣G 17 11 ∧ {t}∣G {r} 2 ∧ 2∣G {t} 2 ∧ 17∣G 2 8:=by','  have hG:G 17 11='+str(r)+':=by apply Nat.eq_of_mul_eq_mul_left (by decide :0<17-1);exact (G_sub_one 17 11 (by decide)).trans (by norm_num)','  rw [hG]','  decide','#print axioms family','#print axioms concrete','#print axioms four_cycle','end FourCycle17101']
+(D/'FourCycle17101.lean').write_text('\n'.join(s)+'\n')
