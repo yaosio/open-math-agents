@@ -1,0 +1,3 @@
+'SmoothCouponLowerBound.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCouponLowerBound.stock_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCouponLowerBound.safe_pair_no_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
