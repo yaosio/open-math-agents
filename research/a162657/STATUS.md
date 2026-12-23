@@ -18,6 +18,8 @@
 
 ## Ruled out
 
+- Fixed stock F: every paid acyclic odd powered bank divides (F²)!; larger banks require a directed credit cycle (FactorialPoweredBound).
+
 - Every pair infinitely often needs outside helpers; 90 and 210 need cycles (A: EveryPrimePair; AcyclicCertificate).
 - Fixed finite odd stock misses consecutive 7/11 shifts (A: FiniteStockObstruction); unit squarefree repair fails at 37^7·73 (CanonicalPairWitness).
 - Unshifted safe-pair q=2p−1 positive-credit banks require ≥p³/432 distinct primes ≥5 (BankRankBarrier); exponential ordinary strengthening. Not a global witness obstruction.
