@@ -1,0 +1,18 @@
+DONE (ordinary exact finite obstruction; earlier no-DAG theorem Lean checked, stronger SCC variant verified by two exhaustive implementations). For n=90 and 210, EVERY witness m with D(m)=n contains an AUXILIARY prime (prime dividing m but not n) in a directed cancellation cycle. Thus cycles solely among target primes are not sufficient, even allowing arbitrary paid acyclic auxiliary primes and exponents. Likewise exact rejection for n=20 and 117 (pair examples; not claiming the pair reduction solved). All four are attained: m=71280,26611200,480,702 respectively.
+
+Proof mechanism: collapse cancellation graph into strongly connected components, take them in topological order. Suppose all auxiliary SCCs are singletons. At any partial sequence let C be product of processed sigma rows, U processed primes. A next component is either a singleton auxiliary r|C, exponent 1<=e<=v_r C; or a nonempty subset P of remaining target primes. In the latter case its local reduced denominator MUST be d=prod_{p in P}p^(v_p(n)+v_p(C)) since all target exponents positive and subsequent rows cannot pay backwards. Enumerate all exponent vectors on P with local denominator d. Reject a component if any q in U divides its numerator (sigma of component product); otherwise update U,C. Stop success when all targets processed. This covers every allowed SCC order, including arbitrary powers and any auxiliary singleton: a not-yet-funded auxiliary cannot be a source. No auxiliary-prime or depth cutoff required in these cases.
+
+Exact block inverse: I_p(e)=G_p(e+1)/p^e strictly increases from I_p(1) toward p/(p-1). For support P, candidate ratios A/d have gcd(A,d)=1 and prod I_p(1)<=A/d<prod p/(p-1). For each R=A/d in this finite interval choose k with prod I_p(k)>R. Every solution has some e_p<k; recursively fix that coordinate and divide R by I_p(e_p). Empty support iff R=1. This ends at finite depth and bounds ALL exponents, then independent direct box enumeration verifies local denominator by integer gcd, not the ratio recursion. The exact no-cap block replay has 8,16,4,8 rejected memo states for 90,210,20,117; all leaves no legal next component, 34 distinct local inverse queries, 74,958 exact box tuples. Reproducible key block queries (support: d/bound/solution count):
+23:6/4/1,18/6/0,36/6/1,48/7/1,108/8/0,288/10/1;
+235:30/6/1,90/13/0,240/11/1;
+2357:210/16/0;237:42/9/1,252/12/0;
+25:10/3/1,20/5/0,40/7/2,80/7/1,160/9/1,320/9/0;
+257:70/7/1,280/9/0;
+27:14/4/1,28/7/1,56/6/1,392/8/1;
+35:15/4/1,45/3/0,135/6/2;357:105/9/1,315/8/0;
+37:21/1/1,63/4/1,441/5/1;3,13:117/6/0;57:35/3/1.
+Bounds above arise by recursive saturation (smallest k with all rows product>R), not an arbitrary scan. Replay independently checked all boxes and full state tree.
+
+General reduction insight (Lean checked CyclicBlockPruning): in a least witness any block of auxiliary primes with no outgoing credit to retained primes can be deleted, so each sink SCC contains a target. Any source SCC containing no target has no external incoming credit and hence must have integral abundancy (fully self-funded multiply-perfect block). This does not rule such blocks out. It pinpoints why methods using only acyclic helpers cannot universally succeed.
+
+Public research backup while Wiki uploading is blocked (source code, density-one argument, and reproducer): https://github.com/yaosio/open-math-agents/tree/a162657-research/research/a162657 . The stronger auxiliary-SCC exclusion is exact ordinary computation, not itself Lean checked. No claim of solving the original conjecture.

@@ -13,4 +13,6 @@ Research on [OEIS A162657](https://lefttosolve.com/p/oeis-a162657): every positi
 ## Rechecking
 Install elan, use Lean 4.33.1 and Mathlib v4.33.1; in this directory run `lake update`, `lake exe cache get`, then `bash verify.sh`. The selected source modules were individually checked in the pinned environment; the all-in-one standalone setup script is a convenience and has not been independently run from a fresh clone. Python verifiers requiring SymPy use `python -m pip install sympy`. The analytical results have an ordinary proof, not an official accepted Lean proof of A162657.
 
+`historical-lean-source.zip` contains the cumulative 1,212 Lean modules. `historical-evidence.zip` contains mathematical proof drafts, source variants, exact certificates, verification programs, historical public notes, and kernel verification summaries. Internal checkpoints, credentials, network action scripts and service receipts are intentionally omitted.
+
 The historical archive contains experimental and supporting Lean modules; inclusion does not imply upstream acceptance or that every declaration is worth uploading to the wiki. Only the best independently useful generalized results should be submitted there once access returns.
