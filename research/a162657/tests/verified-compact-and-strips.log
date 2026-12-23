@@ -1,0 +1,7 @@
+'CompactDescendantReserve.compact_short_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactDescendantReserve.compact_marked_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactDescendantReserve.compact_large_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallStock17101.family4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallStock17101.family5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallStock17101.family6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallStock17101.three_strips' depends on axioms: [propext, Classical.choice, Quot.sound]

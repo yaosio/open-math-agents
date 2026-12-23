@@ -7,7 +7,7 @@
 - Odd pairs: q-quiet p-source length L=a+v_pG_q(b+1)+j+1; enough small cyclotomic divisors fund binary credit j (ArbitraryCreditReserve, StableCreditReserve). For p=13,q>1093, several rough-length strips and prime-power stock solved (ThirteenRoughness, AmplifierMarker, StockParity; ordinary Ljunggren).
 - All odd pairs: at B=b+v_qG₂(T)+K+1 (pq|G₂(T), K≥Tp−1), ≥2Tpq^K nontrivial odd squarefree divisors imply every a. Refined root counts, arbitrary binary menus and optional coupons reduce stock requirements (AdaptiveLargerSource, SquarefreeLayerSharp, SourceMarkerReserve, AdaptiveBinaryMenu, SourceCouponChoice).
 - **Rough prime stocks:** paid descendant chains use residual F·σ(R)/R to fund further blocks; a q-neutral chain with nonzero p-credit mod return gate proves all a on its source progression. New Lean families (p,q)=(13,31), 7|(b+1); (17,53),(37,53), 11|(b+1) (DescendantSteering, DescendantExamples). Adaptive paid walks accept descendants and source dyadic credit (ResidualWalk, MixedDyadicWalk). For 19^35·73^6 and 13^63·193^4, all odd squarefree stocks paid by the fixed q row provably fail, but powered descendants 11² and 3² respectively solve; entire b+1 multiple 7 or 5 families (PoweredOnlyContrast, PoweredDescendantExamples).
-- Four-cycle family: 17^a·101^b attained when L=a+v₁₇G₁₀₁(b+1)+2 is divisible by 11 and q-quiet; includes 17⁸·101 (FourCycle17101).
+- Four-cycle family: 17^a·101^b attained when L=a+v₁₇G₁₀₁(b+1)+2 is divisible by 11 and q-quiet; includes 17⁸·101 (FourCycle17101); all a when 4,5 or 6 divides b+1 (SmallStock17101).
 - Even funded descendants: every 17^a·q^b for q=41 or 43, 3|(b+1), all a>0 (EvenAcyclicContrast).
 - Finite supports: some progression of one exponent permits all others (A: RankPureReserve); whole odd-exponent towers for one large new-prime residue class (UniformOddTowerClass).
 - Four-prime 3^a5^b7^c11^d: full exponent strips 12|(c+2), 27|(c+1) or 27|(c+2), 15|(d+1), 528|(d+1), 1051380|(d+1) or 1051380|(d+2); fixed-c towers, thickened grids and dyadic families as in inventory (A: TwelveSource, AllFourModes, Period15FullStrip, Rank4Axis528, Tower*, Base84DyadicStrip, CyclicDyadicFamily).
@@ -16,7 +16,7 @@
 ## Proved conditionally
 
 - Attained N extends along a large-prime residue class (FullFreshPrimeTower); arbitrary q is harder. Density-one exponent vectors on a single finite support U⊇P would imply all vectors attained (A: FixedSupportFullDensity); finding U is not known easier.
-- A reserve of p³−1 paid copies of an unused prime (p²−1 if p∤q−1) yields all a on a shifted b-period (ShortPoweredMenu). A sufficiently large root supplies this reserve or high target charge (DescendantPoweredReserve, PrimitiveDescendantSeed). The latter branch remains open.
+- A reserve of p³−1 paid copies of an unused prime (p²−1 if p∤q−1) yields all a on a shifted b-period (ShortPoweredMenu). A sufficiently large root supplies this reserve or high target charge (DescendantPoweredReserve, PrimitiveDescendantSeed; smaller power bound in CompactDescendantReserve). The latter branch remains open.
 - Fixed powered core has decidable squarefree completion (ResidualCriticalCapacity); four candidate target cores for fixed H in the shallow window (PairFundedModes). Existence of adequate paid stock still unproved.
 
 ## Ruled out
