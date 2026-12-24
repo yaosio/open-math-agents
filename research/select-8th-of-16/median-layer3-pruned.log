@@ -1,0 +1,14 @@
+checked 1000 dropped 630 direct 0 dom 32 sec 0.0609125
+checked 2000 dropped 1354 direct 0 dom 102 sec 0.14042
+checked 3000 dropped 2018 direct 0 dom 236 sec 0.273526
+checked 4000 dropped 2690 direct 0 dom 334 sec 0.409494
+checked 5000 dropped 3478 direct 0 dom 347 sec 0.516129
+checked 6000 dropped 4302 direct 0 dom 489 sec 0.659509
+checked 7000 dropped 5116 direct 0 dom 617 sec 0.794478
+checked 8000 dropped 5922 direct 3 dom 735 sec 0.94354
+checked 9000 dropped 6685 direct 3 dom 806 sec 1.06039
+checked 10000 dropped 7513 direct 3 dom 883 sec 1.17878
+checked 11000 dropped 8136 direct 3 dom 946 sec 1.41992
+checked 12000 dropped 8928 direct 3 dom 1037 sec 1.60458
+checked 13000 dropped 9555 direct 3 dom 1123 sec 2.42274
+FINAL checked 13205 keep 3561 drop 9644 direct 3 dom 1136 sec 2.47345

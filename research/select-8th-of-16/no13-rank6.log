@@ -1,0 +1,8 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 20000
+TARGET 0 NO pool 7
+NO proof nodes 7 roots 1 file saved
+FINAL 1 solved 1 pool 7 sec 0.00935751
+VERIFIED stratified 13 keys, 1 requested roots, 7 proof nodes, no same-or-larger numerical lower inputs
