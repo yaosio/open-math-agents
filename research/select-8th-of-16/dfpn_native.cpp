@@ -53,6 +53,12 @@ struct Node;
 struct Edge{Node*a;Node*b;int x,y;};
 struct Node{P p;int budget;Num pn=1,dn=1;bool expanded=false,projectionChecked=false;vector<Edge>edges;};
 deque<Node>pool;unordered_map<H,vector<Node*>>tt;
+unordered_map<Node*,Edge> compactYes;bool compactSolved=false;long long compactNodes=0,compactBytes=0;
+struct CompactGuard{Node*n;~CompactGuard(){
+ if(!compactSolved||!n->expanded||(n->pn&&n->dn)||n->edges.empty())return;
+ if(n->pn==0){for(auto&e:n->edges)if(e.a->pn==0&&e.b->pn==0){compactYes[n]=e;break;}assert(compactYes.count(n));}
+ compactNodes++;compactBytes+=n->edges.capacity()*sizeof(Edge);vector<Edge>().swap(n->edges);
+}};
 long long expansion=0,visits=0,ttHits=0,termYes=0,termNo=0;size_t poolLimit=200000;
 bool abortSearch=false,usemodel=true,weakAND=false;chrono::steady_clock::time_point deadline;
 Node* getNode(P p,int b){
@@ -65,13 +71,19 @@ Node* getNode(P p,int b){
  int ub=upper(p),lb=known(p);
  if(ub<=b){n->pn=0;n->dn=INF;termYes++;return n;}
  if(lb>b){n->pn=INF;n->dn=0;termNo++;return n;}
- H compat=0,phi=0;lb=max(lb,staticlb(p,&compat,&phi));
+ H compat=0,phi=0;int st=staticlb(p,&compat,&phi);lb=max(lb,st);
  if(lb>b){n->pn=INF;n->dn=0;termNo++;return n;}
  // Positive numbers are priorities only; never infer status from them.
  if(usemodel){
   // Cremer (CC BY 4.0), code/core/src/dfpn.rs Heur::Cs, coefficients
   // CS_W fitted to published exact data; used only as search priority.
   double pred=-1.076454-0.081455*p.n+1.780707*log2(double(compat));
+  if(getenv("SELECTION_LEARNED_HEURISTIC")){
+   int edges=0,mins=0,maxs=0,maxdeg=0,d2=0;
+   for(int i=0;i<p.n;i++){int d=pc(p.a[i]|p.b[i]);maxdeg=max(maxdeg,d);d2+=d*d;edges+=pc(p.a[i]);mins+=!p.b[i];maxs+=!p.a[i];}
+   // fit_selection_heuristic.py, whole n=12 held out; priorities only.
+   pred=-0.9458016266+0.0950256255*p.n+0.1911542083*p.k+0.3763946691*log2(double(compat))+0.6986607373*log2(double(phi))+0.0687486047*st-0.2839529619*double(edges)/p.n+0.0390851469*mins+0.0563274702*maxs+0.0199588804*maxdeg-0.0407206130*double(d2)/p.n;
+  }
   pred=max(double(lb),min(pred,double(ub)));
   double eta=clamp((b-pred-1.0)/0.2,-17.0,17.0);
   double prob=1.0/(1.0+exp(-eta));
@@ -170,6 +182,7 @@ void recalc(Node*n){
 }
 void dfpn(Node*n,Num phi,Num delta){
  if(abortSearch||n->pn==0||n->dn==0)return;
+ CompactGuard cg{n};
  visits++;
  if(chrono::steady_clock::now()>deadline){abortSearch=true;return;}
  if(!n->projectionChecked){n->projectionChecked=true;if(useproj&&proj(n->p,n->budget,maxremove)){n->pn=INF;n->dn=0;termNo++;return;}}
@@ -200,6 +213,7 @@ int extractProof(Node*n){
  auto it=proofIds.find(n);if(it!=proofIds.end())return it->second;
  assert(n->pn==0);int id=proof.size();proofIds[n]=id;proof.push_back({n,-1,-1,-1,-1});
  if(n->expanded){
+  auto saved=compactYes.find(n);if(saved!=compactYes.end()){auto e=saved->second;int a=extractProof(e.a),b=extractProof(e.b);proof[id]={n,e.x,e.y,a,b};return id;}
   for(auto&e:n->edges)if(e.a->pn==0&&e.b->pn==0){
    int a=extractProof(e.a),b=extractProof(e.b);
    proof[id]={n,e.x,e.y,a,b};return id;
@@ -283,7 +297,7 @@ int audit(){
  ifstream f("small-test.bin",ios::binary);assert(f);char buf[35];int checks=0,decided=0,unknown=0;
  while(f.read(buf,35)){P p;p.n=(unsigned char)buf[0];p.k=(unsigned char)buf[1];int exact=(unsigned char)buf[2];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)buf[3+2*i]|((unsigned char)buf[4+2*i]<<8);p.transpose();
   for(int b:{exact-1,exact}){
-   pool.clear();tt.clear();abortSearch=false;poolLimit=30000;expansion=visits=ttHits=termYes=termNo=0;
+   pool.clear();tt.clear();compactYes.clear();abortSearch=false;poolLimit=30000;expansion=visits=ttHits=termYes=termNo=0;
    deadline=chrono::steady_clock::now()+chrono::seconds(5);Node*n=getNode(p,b);dfpn(n,INF,INF);
    checks++;if(n->pn==0||n->dn==0){decided++;if((n->pn==0)!=(b>=exact)){cerr<<"WRONG AUDIT n "<<p.n<<" k "<<p.k<<" exact "<<exact<<" b "<<b<<endl;return 2;}}else unknown++;
   }
@@ -291,9 +305,10 @@ int audit(){
  cout<<"independent audit excluding exact oracle: "<<checks<<" tests "<<decided<<" decided "<<unknown<<" unknown; no false result"<<endl;
  return 0;
 }
+#ifndef DFPN_LIBRARY
 int main(int argc,char**argv){
  load("oracle.bin");loadSym();loadUpper();loadBack();loadForward();
- string mode=argc>1?argv[1]:"quarter";orbitPrune=getenv("SELECTION_NO_ORBIT")==nullptr;if(mode=="audit")return audit();if(argc>2)poolLimit=stoull(argv[2]);int sec=argc>3?stoi(argv[3]):120;if(argc>4)usetight=stoi(argv[4])!=0;if(argc>5)usemodel=stoi(argv[5])!=0;if(argc>6)weakAND=stoi(argv[6])!=0;
+ string mode=argc>1?argv[1]:"quarter";orbitPrune=getenv("SELECTION_NO_ORBIT")==nullptr;compactSolved=getenv("SELECTION_COMPACT")!=nullptr;if(mode=="audit")return audit();if(argc>2)poolLimit=stoull(argv[2]);int sec=argc>3?stoi(argv[3]):120;if(argc>4)usetight=stoi(argv[4])!=0;if(argc>5)usemodel=stoi(argv[5])!=0;if(argc>6)weakAND=stoi(argv[6])!=0;
  P p;int b;
  if(mode=="case"){const char*fn=getenv("SELECTION_CASE");assert(fn);ifstream f(fn);assert(f);f>>p.n>>p.k>>b;for(int i=0;i<p.n;i++){unsigned a;f>>a;p.a[i]=U(a);}p.transpose();}
  else if(mode=="quarter"){p.n=16;p.k=8;b=16;for(int i=0;i<4;i++){int w=4*i;p=p.child(w,w+1).child(w+2,w+3).child(w,w+2);}}
@@ -302,10 +317,12 @@ int main(int argc,char**argv){
  else{p=runner(false).reduced();b=13;}
  auto start=chrono::steady_clock::now();deadline=start+chrono::seconds(sec);
  Node*n=getNode(p,b);assert(n);dfpn(n,INF,INF);
- cout<<mode<<" pn "<<n->pn<<" dn "<<n->dn<<" result "<<(n->pn==0?"YES":n->dn==0?"NO":"UNKNOWN")<<" nodes "<<pool.size()<<" expansions "<<expansion<<" visits "<<visits<<" hits "<<ttHits<<" yes "<<termYes<<" no "<<termNo<<" tight cuts "<<tightCuts<<" forbidden "<<tightForbidden<<" checkpoint hits "<<checkpointHits<<" twin skipped "<<orbitSkipped<<" representative pairs "<<orbitChildProbes<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
+ cout<<mode<<" pn "<<n->pn<<" dn "<<n->dn<<" result "<<(n->pn==0?"YES":n->dn==0?"NO":"UNKNOWN")<<" nodes "<<pool.size()<<" expansions "<<expansion<<" visits "<<visits<<" hits "<<ttHits<<" yes "<<termYes<<" no "<<termNo<<" tight cuts "<<tightCuts<<" forbidden "<<tightForbidden<<" compact nodes "<<compactNodes<<" freed edge bytes "<<compactBytes<<" checkpoint hits "<<checkpointHits<<" twin skipped "<<orbitSkipped<<" representative pairs "<<orbitChildProbes<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
  struct rusage ru{};getrusage(RUSAGE_SELF,&ru);cout<<"peak_rss_KiB "<<ru.ru_maxrss<<endl;
  if(n->pn==0){const char*fn=getenv("SELECTION_PROOF");if(fn)saveProof(n,fn);}
  if(n->dn==0){const char*fn=getenv("SELECTION_NO_PROOF");if(fn)saveNoProof(n,fn);}
  if(const char*fn=getenv("SELECTION_CHECKPOINT_NO"))checkpointNo(fn);
  if(const char*fn=getenv("SELECTION_CHECKPOINT_YES"))checkpointYes(fn);
 }
+
+#endif

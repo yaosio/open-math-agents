@@ -28,12 +28,16 @@ class U:
   if n<=12:
    v=O.get(P,k)
    if v is not None:return v,('published exact',P,k)
+  best=None;src=None
   for row in self.buckets.get(degree_key(P,k),()):
-   if iso(P,row[0]):return row[2],('contract',row[0],row[1],row[2])
+   if iso(P,row[0]) and (best is None or row[2]<best):
+    best=row[2];src=('contract',row[0],row[1],row[2])
   if k==n+1-k:
-   for row in self.buckets.get(degree_key(below(P),k),()):
-    if iso(below(P),row[0]):return row[2],('dual contract',row[0],row[1],row[2])
-  return None,None
+   Q=below(P)
+   for row in self.buckets.get(degree_key(Q,k),()):
+    if iso(Q,row[0]) and (best is None or row[2]<best):
+     best=row[2];src=('dual contract',row[0],row[1],row[2])
+  return best,src
 
 def cover_edges(P):
  B=below(P)

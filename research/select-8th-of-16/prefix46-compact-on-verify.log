@@ -1,0 +1,19 @@
+checked 100 of 1838 sec 0.5
+checked 200 of 1838 sec 1.7
+checked 300 of 1838 sec 3.7
+checked 400 of 1838 sec 4.0
+checked 500 of 1838 sec 4.6
+checked 600 of 1838 sec 4.7
+checked 700 of 1838 sec 5.0
+checked 800 of 1838 sec 5.3
+checked 900 of 1838 sec 5.5
+checked 1000 of 1838 sec 5.7
+checked 1100 of 1838 sec 5.9
+checked 1200 of 1838 sec 6.0
+checked 1300 of 1838 sec 7.2
+checked 1400 of 1838 sec 7.8
+checked 1500 of 1838 sec 7.9
+checked 1600 of 1838 sec 8.4
+checked 1700 of 1838 sec 10.4
+checked 1800 of 1838 sec 10.7
+VERIFIED conditional refutation 1838 nodes {'tight moves': 14223, 'direct': 1625, 'child refutations': 2149} sec 10.76

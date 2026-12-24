@@ -5,8 +5,8 @@ poset transitions and full isomorphism. No reliance on proof numbers.
 """
 import sys,json,collections,os
 from backward_contracts import U
-from projection_bound import add,TABLE,solved
-from disk_oracle import normalize
+from projection_bound import add,TABLE,solved,below
+from disk_oracle import normalize,degree_key,iso
 from forward_lower import same
 U0=U()
 files=['combined-upper.json']
@@ -17,7 +17,14 @@ D=json.load(open(sys.argv[1]));A=D['nodes'];done=set();types=collections.Counter
 def upper(P,k):
  if solved(P,k):return 0
  v,src=U0.get(P,k)
+ P,k=normalize(P,k)
  n=len(P);kk=min(k,n+1-k)
+ # Mid-rank direct and order-dual records can both exist with different
+ # verified upper bounds. Take the minimum, not the first match.
+ if k==n+1-k:
+  Q=below(P)
+  for R,j,u,_ in U0.buckets.get(degree_key(Q,k),()):
+   if iso(Q,R):v=u if v is None else min(v,u)
  fallback=TABLE[n][kk-1] if n<16 else (29 if kk==8 else 28 if kk==7 else n*(n-1)//2)
  return fallback if v is None else min(v,fallback)
 def verify(i):

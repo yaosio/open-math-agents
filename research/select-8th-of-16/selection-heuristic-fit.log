@@ -1,0 +1,5 @@
+published holdout n12 26258 MAE 0.273 RMSE 0.3337 bias 0.0066 rounded exact 0.8759
+fit ['intercept', 'n', 'k', 'logc', 'logphi', 'static'] holdout n12 26258 MAE 0.2704 RMSE 0.328 bias -0.0197 rounded exact 0.8718
+coefficients (['intercept', 'n', 'k', 'logc', 'logphi', 'static'], [-0.6619039997559415, -0.02604237158148448, 0.047328524000634635, 0.6508027919364858, 0.6745290348001065, 0.0788269553538137])
+fit ['intercept', 'n', 'k', 'logc', 'logphi', 'static', 'edges/n', 'mins', 'maxs', 'maxdeg', 'degree2/n'] holdout n12 26258 MAE 0.2602 RMSE 0.3162 bias -0.0346 rounded exact 0.8853
+coefficients (['intercept', 'n', 'k', 'logc', 'logphi', 'static', 'edges/n', 'mins', 'maxs', 'maxdeg', 'degree2/n'], [-0.9458016265551163, 0.09502562552573446, 0.19115420828496482, 0.37639466910066854, 0.6986607373020912, 0.06874860469468634, -0.2839529618779922, 0.039085146870177064, 0.056327470182102435, 0.01995888040235496, -0.0407206129609737])

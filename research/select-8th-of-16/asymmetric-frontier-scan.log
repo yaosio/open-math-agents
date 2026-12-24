@@ -1,0 +1,6 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 419105
+verified forward lower 55468
+frontier scan 0 known feasible 0 refuted by local rule 518 unresolved
