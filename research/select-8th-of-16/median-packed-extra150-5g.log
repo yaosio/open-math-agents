@@ -1,0 +1,5 @@
+'SelectionProjection.Certificate.CoverageGeneral.finalClaim' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	2m49.581s
+user	2m38.137s
+sys	0m10.005s

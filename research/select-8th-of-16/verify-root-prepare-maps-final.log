@@ -1,0 +1,3 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+VERIFIED root preparation 135603 Counter({'target': 131065, 'median-proof': 4308, 'opening': 136, 'opening-target': 92, 'derived15': 2}) seconds 14.3

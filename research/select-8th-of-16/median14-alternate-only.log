@@ -1,0 +1,12 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+processed 5000 Counter({'alternate': 1194}) sec 10.0
+processed 10000 Counter({'alternate': 2553}) sec 13.7
+processed 15000 Counter({'alternate': 4099}) sec 17.2
+processed 20000 Counter({'alternate': 5871}) sec 21.3
+processed 25000 Counter({'alternate': 7658}) sec 25.1
+processed 30000 Counter({'alternate': 9274}) sec 29.5
+processed 35000 Counter({'alternate': 10656}) sec 34.3
+processed 40000 Counter({'alternate': 12112}) sec 39.0
+processed 45000 Counter({'alternate': 13539}) sec 44.5
+COMPRESSED 47308 -> 46979 base 6381 Counter({'alternate': 14143}) sec 61.0

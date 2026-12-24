@@ -1,0 +1,4 @@
+loaded 280333 requests 1.69
+verified 100000 Counter({'median-node': 96198, 'source': 3802}) sec 10.8
+verified 200000 Counter({'median-node': 193545, 'source': 6455}) sec 15.9
+VERIFIED 280333 Counter({'median-node': 268405, 'source': 8961, 'unresolved': 2967}) seconds 20.0
