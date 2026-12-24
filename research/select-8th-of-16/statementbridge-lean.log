@@ -1,0 +1,3 @@
+'LTSSelect16Statement.Tree.toSelection_run' depends on axioms: [propext]
+'LTSSelect16Statement.Tree.toSelection_trace_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LTSSelect16Statement.no_28_if_pair_no27' depends on axioms: [propext, Classical.choice, Quot.sound]

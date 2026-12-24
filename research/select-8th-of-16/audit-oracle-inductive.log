@@ -1,0 +1,47 @@
+oracle 1663508 records 63 MiB
+start n 1 checked 0 lower 0 upper 0 sec 2.7531e-05
+start n 2 checked 1 lower 1 upper 1 sec 9.8688e-05
+start n 3 checked 2 lower 2 upper 2 sec 0.000102033
+start n 4 checked 5 lower 5 upper 5 sec 0.000105238
+start n 5 checked 10 lower 10 upper 10 sec 0.000110335
+start n 6 checked 27 lower 27 upper 27 sec 0.000172389
+start n 7 checked 77 lower 77 upper 77 sec 0.00059303
+start n 8 checked 316 lower 312 upper 316 sec 0.0054419
+start n 9 checked 1567 lower 1533 upper 1567 sec 0.0496627
+start n 10 checked 9790 lower 8986 upper 9790 sec 0.622711
+checked 50000 lower 42579 upper 50000 sec 4.90879
+start n 11 checked 67161 lower 51517 upper 67161 sec 6.70278
+checked 100000 lower 78512 upper 99997 sec 10.7035
+checked 150000 lower 116604 upper 149994 sec 18.2331
+checked 200000 lower 149486 upper 199988 sec 26.5097
+checked 250000 lower 178722 upper 249987 sec 34.9837
+checked 300000 lower 201963 upper 299984 sec 43.3787
+checked 350000 lower 216683 upper 349981 sec 49.6948
+checked 400000 lower 224478 upper 399980 sec 53.7122
+start n 12 checked 424277 lower 226900 upper 424255 sec 54.9643
+checked 450000 lower 249852 upper 449956 sec 58.9272
+checked 500000 lower 290536 upper 499893 sec 68.6027
+checked 550000 lower 324448 upper 549781 sec 80.0932
+checked 600000 lower 355255 upper 599676 sec 91.8876
+checked 650000 lower 382509 upper 649582 sec 104.64
+checked 700000 lower 405124 upper 699489 sec 117.242
+checked 750000 lower 424102 upper 749404 sec 127.865
+checked 800000 lower 439996 upper 799295 sec 138.022
+checked 850000 lower 451816 upper 849199 sec 147.008
+checked 900000 lower 463415 upper 899108 sec 156.874
+checked 950000 lower 469323 upper 949029 sec 164.812
+checked 1000000 lower 474916 upper 998926 sec 172.471
+checked 1050000 lower 480380 upper 1048836 sec 181.05
+checked 1100000 lower 483215 upper 1098743 sec 188.08
+checked 1150000 lower 486160 upper 1148636 sec 195.714
+checked 1200000 lower 488818 upper 1198518 sec 202.383
+checked 1250000 lower 490536 upper 1248429 sec 208.622
+checked 1300000 lower 492330 upper 1298337 sec 214.124
+checked 1350000 lower 493606 upper 1348231 sec 218.501
+checked 1400000 lower 494620 upper 1398132 sec 222.565
+checked 1450000 lower 495579 upper 1448034 sec 226.69
+checked 1500000 lower 496523 upper 1497925 sec 230.643
+checked 1550000 lower 497364 upper 1547819 sec 234.702
+checked 1600000 lower 498143 upper 1597669 sec 238.503
+checked 1650000 lower 499123 upper 1647536 sec 241.651
+FINAL checked 1663508 lower independently inductive 499669 upper 1661027 sec 242.405
