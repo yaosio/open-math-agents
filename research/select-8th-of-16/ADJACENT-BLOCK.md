@@ -19,3 +19,9 @@ The generic simulation and root conditional refutation are **Lean-checked**, sta
 Full strict swap/route evaluation (`StrictAllRoutes.lean`) is Lean-proved equivalent to the shared-rectangle/block-local checker. Real two-batch samples: direct 20.666 CPU seconds, twin 30.927 CPU seconds vs 20.927 and 27.804 with the existing checker. No improvement overall; do not adopt. A full graph cut-shape count found 237,368 groups without any deleted keys, but only 582 groups belong to parents with exclusively such groups. Specializing that case is too small an opportunity by itself.
 
 Current best broad checker estimate remains 48.5 minutes for main grouped checks, before other phases. No full check attempted (owner requires credible under 30-minute estimate first).
+
+## Definitive outcome of the contracted game (21:42 UTC)
+
+The weighted root pilot passed 150 independent small raw minimax tests and then found a 27-comparison strategy for the contracted 15-key game after 898,624 states / 17,601 expansions. The separate Python checker independently replayed all 233 reachable nodes (135 joins, 88 ordinary-rank-plus-neighbor anchors, 10 ordinary upper anchors), plus 121 ordinary checkpoint proof nodes with source provenance. The minimal ordinary dependency archive was then replayed independently again. As with previous upper certificates, the result is conditional on the previously checked ordinary upper corpus; this is not a completed Lean formalization.
+
+This is a verified constructive counterexample to the proposed sufficient reduction: the fully contracted problem is feasible at 27. It does not refute the 16-key lower bound. A stronger adversary could keep the two actual endpoint labels distinct, require the actual original partial order to certify the answer, and use adjacency solely to restrict feasible answers to comparisons. That is the next exploratory test, not yet a lower-bound proof. 

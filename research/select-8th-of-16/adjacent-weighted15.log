@@ -1,0 +1,8 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 67993
+verified forward lower 867922
+verified checkpoint lower 68377
+marked pilot n=15 k=8 mask=1 weight=1 b=27 result YES pn 0 dn 36028797018963968 nodes 898624 exp 17601 visits 122928 hits 714373 yes 7471 no 150 markerProjected 144 markerDischargedKnown 2451 markerOrdinaryTight 12893
+yes certificate nodes 233
