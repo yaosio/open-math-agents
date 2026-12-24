@@ -1,0 +1,11 @@
+{
+  "valid_lower_69": true,
+  "joint_link_cases": 185619,
+  "simple_refuted": 1,
+  "point_refuted": 74923,
+  "branch_refuted": 89830,
+  "cover_refuted": 20747,
+  "wide_refuted": 118,
+  "unresolved": 0,
+  "complete_refutation_of_70": true
+}

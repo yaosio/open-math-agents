@@ -1,0 +1,2 @@
+{"original_checked": 20865, "original_refuted": 20747, "original_unknown": 118, "input_sha256": "c48a2d249576fcab393e732bc651d7e57fec9deb72b9069c60e753d8e41de2ae"}
+{"checked": 118, "refuted": 118, "alive": 0, "nodes": 26634244, "timeouts": 0, "seconds": 50.439, "rc": 0}
