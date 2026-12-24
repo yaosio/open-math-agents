@@ -1,0 +1,10 @@
+affine type index 17
+{"group": "translations16", "order": 16, "candidate_arcs": 1128, "orbits": 48, "status": 2, "words": 0}
+{"group": "translations4-line", "order": 4, "candidate_arcs": 1128, "orbits": 120, "status": 2, "words": 0}
+{"group": "translations4-plane", "order": 4, "candidate_arcs": 1128, "orbits": 144, "status": 2, "words": 0}
+{"group": "C3-scalar", "order": 3, "candidate_arcs": 1128, "orbits": 346, "status": 2, "words": 0}
+{"group": "C3-one-axis", "order": 3, "candidate_arcs": 1128, "orbits": 190, "status": 2, "words": 0}
+{"group": "swap", "order": 2, "candidate_arcs": 1128, "orbits": 372, "status": 1, "words": 0}
+{"group": "shear", "order": 2, "candidate_arcs": 1128, "orbits": 372, "status": 1, "words": 0}
+{"group": "C2-translation", "order": 2, "candidate_arcs": 1128, "orbits": 432, "status": 1, "words": 0}
+{"group": "dihedral", "order": 6, "candidate_arcs": 1128, "orbits": 78, "status": 2, "words": 0}
