@@ -1,0 +1,15 @@
+{
+  "proof": "depth9-case23-choice-7-no.json",
+  "proof_sha256": "54e9921549d722074f4c7311ece517fff247d035748f978e1e0fff073c828741",
+  "log_sha256": "07fdca399bfa34cb615504a481ab3bb2d8714e687a7eb8c9ab6570e26ff24696",
+  "nodes": 1,
+  "kind": "no",
+  "lower_records": [
+    536989,
+    536990
+  ],
+  "upper_records": [
+    18871,
+    18871
+  ]
+}
