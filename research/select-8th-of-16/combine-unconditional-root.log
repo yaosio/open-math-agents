@@ -1,0 +1,6 @@
+merged Counter({'lower': 164180, 'root': 100000, 'median': 47308}) sec 34.6
+merged Counter({'root': 200000, 'lower': 164180, 'median': 47308}) sec 45.2
+merged Counter({'root': 300000, 'lower': 164180, 'median': 47308}) sec 50.7
+merged Counter({'root': 400000, 'lower': 164180, 'median': 47308}) sec 55.2
+merged Counter({'root': 500000, 'lower': 164180, 'median': 47308}) sec 59.4
+COMBINED candidate Counter({'root': 536133, 'lower': 164180, 'median': 47308}) analytic bases 18981 sec 61.6

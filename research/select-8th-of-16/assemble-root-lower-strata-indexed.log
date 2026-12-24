@@ -1,0 +1,136 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+indexed native same-size nodes 186223 sources 238
+RESUME restored chronological nodes 37304 analytic bases 9390
+root bases resolved 2000 new nodes 37304 sec 37.2
+root bases resolved 4000 new nodes 37304 sec 37.3
+assembled lower 38000 analytic bases 9455 sec 38.3
+assembled lower 40000 analytic bases 9607 sec 41.5
+assembled lower 42000 analytic bases 9710 sec 46.4
+root bases resolved 6000 new nodes 43487 sec 50.4
+assembled lower 44000 analytic bases 9834 sec 51.1
+assembled lower 46000 analytic bases 9979 sec 56.9
+assembled lower 48000 analytic bases 10083 sec 60.9
+root bases resolved 8000 new nodes 48541 sec 61.7
+assembled lower 50000 analytic bases 10239 sec 64.9
+assembled lower 52000 analytic bases 10332 sec 72.8
+root bases resolved 10000 new nodes 52139 sec 73.1
+assembled lower 54000 analytic bases 10448 sec 78.0
+root bases resolved 12000 new nodes 55307 sec 80.8
+assembled lower 56000 analytic bases 10597 sec 81.8
+assembled lower 58000 analytic bases 10688 sec 88.2
+root bases resolved 14000 new nodes 58553 sec 88.9
+assembled lower 60000 analytic bases 10798 sec 91.7
+assembled lower 62000 analytic bases 10979 sec 96.2
+root bases resolved 16000 new nodes 63554 sec 99.1
+assembled lower 64000 analytic bases 11145 sec 100.0
+assembled lower 66000 analytic bases 11229 sec 104.9
+root bases resolved 18000 new nodes 67204 sec 106.7
+assembled lower 68000 analytic bases 11368 sec 108.1
+assembled lower 70000 analytic bases 11542 sec 111.1
+root bases resolved 20000 new nodes 70394 sec 111.7
+assembled lower 72000 analytic bases 11691 sec 113.8
+root bases resolved 22000 new nodes 73704 sec 117.0
+assembled lower 74000 analytic bases 11819 sec 117.5
+assembled lower 76000 analytic bases 11939 sec 121.5
+root bases resolved 24000 new nodes 76292 sec 122.0
+assembled lower 78000 analytic bases 12045 sec 124.7
+root bases resolved 26000 new nodes 78626 sec 126.1
+assembled lower 80000 analytic bases 12160 sec 129.0
+root bases resolved 28000 new nodes 81315 sec 131.5
+assembled lower 82000 analytic bases 12292 sec 132.8
+root bases resolved 30000 new nodes 83712 sec 137.8
+assembled lower 84000 analytic bases 12450 sec 138.3
+assembled lower 86000 analytic bases 12519 sec 142.7
+root bases resolved 32000 new nodes 86189 sec 143.2
+assembled lower 88000 analytic bases 12599 sec 146.5
+root bases resolved 34000 new nodes 88104 sec 147.0
+root bases resolved 36000 new nodes 89981 sec 150.5
+assembled lower 90000 analytic bases 12687 sec 150.5
+root bases resolved 38000 new nodes 91599 sec 152.8
+assembled lower 92000 analytic bases 12766 sec 155.1
+root bases resolved 40000 new nodes 93582 sec 157.6
+assembled lower 94000 analytic bases 12901 sec 158.4
+root bases resolved 42000 new nodes 95247 sec 160.5
+assembled lower 96000 analytic bases 13007 sec 161.5
+root bases resolved 44000 new nodes 97967 sec 164.2
+assembled lower 98000 analytic bases 13169 sec 164.2
+assembled lower 100000 analytic bases 13342 sec 167.5
+root bases resolved 46000 new nodes 100874 sec 168.7
+assembled lower 102000 analytic bases 13469 sec 170.1
+root bases resolved 48000 new nodes 102932 sec 172.5
+assembled lower 104000 analytic bases 13611 sec 173.9
+root bases resolved 50000 new nodes 105234 sec 175.6
+assembled lower 106000 analytic bases 13746 sec 177.0
+root bases resolved 52000 new nodes 107351 sec 178.6
+assembled lower 108000 analytic bases 13925 sec 179.3
+root bases resolved 54000 new nodes 109293 sec 180.9
+assembled lower 110000 analytic bases 14075 sec 181.8
+root bases resolved 56000 new nodes 111321 sec 183.5
+assembled lower 112000 analytic bases 14265 sec 184.4
+root bases resolved 58000 new nodes 113153 sec 187.6
+assembled lower 114000 analytic bases 14428 sec 188.8
+root bases resolved 60000 new nodes 114860 sec 190.0
+assembled lower 116000 analytic bases 14545 sec 191.3
+root bases resolved 62000 new nodes 116535 sec 192.1
+assembled lower 118000 analytic bases 14704 sec 193.9
+root bases resolved 64000 new nodes 118468 sec 194.5
+assembled lower 120000 analytic bases 14873 sec 196.5
+root bases resolved 66000 new nodes 120128 sec 196.7
+root bases resolved 68000 new nodes 121475 sec 198.3
+assembled lower 122000 analytic bases 14986 sec 198.9
+root bases resolved 70000 new nodes 122773 sec 199.8
+root bases resolved 72000 new nodes 123926 sec 200.9
+assembled lower 124000 analytic bases 15111 sec 201.0
+root bases resolved 74000 new nodes 125246 sec 204.3
+assembled lower 126000 analytic bases 15258 sec 205.3
+root bases resolved 76000 new nodes 126733 sec 206.1
+assembled lower 128000 analytic bases 15396 sec 207.7
+root bases resolved 78000 new nodes 128613 sec 208.4
+assembled lower 130000 analytic bases 15476 sec 210.0
+root bases resolved 80000 new nodes 130320 sec 210.5
+assembled lower 132000 analytic bases 15600 sec 212.2
+root bases resolved 82000 new nodes 132001 sec 212.2
+root bases resolved 84000 new nodes 133567 sec 213.5
+assembled lower 134000 analytic bases 15694 sec 213.9
+root bases resolved 86000 new nodes 135094 sec 215.0
+assembled lower 136000 analytic bases 15812 sec 216.1
+root bases resolved 88000 new nodes 136569 sec 216.7
+assembled lower 138000 analytic bases 15949 sec 218.4
+root bases resolved 90000 new nodes 138023 sec 218.4
+root bases resolved 92000 new nodes 139322 sec 219.5
+assembled lower 140000 analytic bases 16020 sec 220.0
+root bases resolved 94000 new nodes 140544 sec 220.4
+root bases resolved 96000 new nodes 141798 sec 221.4
+assembled lower 142000 analytic bases 16102 sec 221.5
+root bases resolved 98000 new nodes 142899 sec 223.9
+assembled lower 144000 analytic bases 16153 sec 224.6
+root bases resolved 100000 new nodes 144108 sec 224.7
+root bases resolved 102000 new nodes 145282 sec 225.5
+assembled lower 146000 analytic bases 16214 sec 226.0
+root bases resolved 104000 new nodes 146374 sec 226.4
+root bases resolved 106000 new nodes 147436 sec 227.1
+assembled lower 148000 analytic bases 16299 sec 227.6
+root bases resolved 108000 new nodes 148474 sec 228.0
+root bases resolved 110000 new nodes 149571 sec 229.1
+assembled lower 150000 analytic bases 16344 sec 229.3
+root bases resolved 112000 new nodes 150619 sec 229.8
+assembled lower 152000 analytic bases 16462 sec 231.1
+root bases resolved 114000 new nodes 152045 sec 231.2
+root bases resolved 116000 new nodes 153630 sec 232.6
+assembled lower 154000 analytic bases 16658 sec 233.0
+root bases resolved 118000 new nodes 155045 sec 233.9
+assembled lower 156000 analytic bases 16855 sec 234.9
+root bases resolved 120000 new nodes 156301 sec 235.1
+root bases resolved 122000 new nodes 157601 sec 236.3
+assembled lower 158000 analytic bases 17002 sec 236.7
+root bases resolved 124000 new nodes 158756 sec 237.3
+root bases resolved 126000 new nodes 159770 sec 238.0
+assembled lower 160000 analytic bases 17116 sec 238.2
+root bases resolved 128000 new nodes 160862 sec 238.7
+root bases resolved 130000 new nodes 161757 sec 239.0
+assembled lower 162000 analytic bases 17191 sec 239.1
+root bases resolved 132000 new nodes 162609 sec 239.3
+root bases resolved 134000 new nodes 163431 sec 239.9
+assembled lower 164000 analytic bases 17228 sec 240.0
+ALL ROOT EXTERNAL INPUTS RESOLVED 135603 new nodes 164180 analytic bases 17228 Counter({'project': 101062, 'branch': 62908, 'opening': 209, 'adjacent-median': 1}) sec 240.5

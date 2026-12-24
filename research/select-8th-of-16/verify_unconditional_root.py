@@ -1,17 +1,38 @@
-"""Streaming independent replay of the combined conditional Fin16
-certificate. Checks all chronology, relation-inclusion transfers,
-cuts, twin orbit coverage, and analytic bases. Published table and
-explicit forward lower inputs remain assumptions, not a Lean proof.
+"""Streaming independent replay of the proposed numerical-input-free
+Fin16 certificate. Checks chronology, relation-inclusion transfers,
+projection cuts, twin orbit coverage, and analytic bases. No numeric
+oracle is accessed. This is an ordinary computational proof checker,
+not the complete Lean proof.
 """
-import gzip,json,sys,collections,time
+import gzip,json,sys,collections,time,os
+os.environ.setdefault('SELECTION_NORMAL_CACHE','1')
 from functools import lru_cache
 from chronological_dominance import inclusion as native_inclusion
 from projection_bound import below,bits,induced,add,static,solved
 from rank2 import exact_extreme
-from disk_oracle import normalize,degree_key,iso
-from forward_lower import same
-from symmetric_prefix_certificate import cut_data,eligible_extra
-s=open('verify_median_graph.py').read();exec(s[s.index('def inclusion('):s.index('with gzip.open')])
+from disk_oracle import normalize,iso
+
+def eligible_extra(i,j,D,U,S,X,Y):
+ m=(1<<i)|(1<<j)
+ if m&S==m:return False
+ if m&D==m:return m&X!=m
+ if m&U==m:return m&Y!=m
+ if m&D and m&U:return True
+ if m&D:return not(m&X)
+ if m&U:return not(m&Y)
+ return False
+
+def cut_data(P,D,U,k):
+ n=len(P);B=below(P);full=(1<<n)-1
+ assert D&U==0 and not((D|U)&~full)
+ assert all(not(B[x]&~D) for x in bits(D))
+ assert all(not(P[x]&~U) for x in bits(U))
+ S=full^(D|U);k2=k-D.bit_count();assert 1<=k2<=S.bit_count()
+ X=sum(1<<i for i in bits(D) if not(P[i]&~U))
+ Y=sum(1<<i for i in bits(U) if not(B[i]&~D))
+ c=X.bit_count()+Y.bit_count();return S,k2,X,Y,c,induced(P,S)
+
+
 # Read one JSON item at a time: no giant graph object in memory.
 def stream_items(path):
  dec=json.JSONDecoder()
@@ -52,6 +73,7 @@ def verify_base(tag,P,k,v):
 @lru_cache(maxsize=100000)
 def checked_inclusion(P,k,Q,j):
  if len(P)!=len(Q) or k!=j:return False
+ if P==Q:return True
  for p in (P,below(P)) if k==len(P)+1-k else (P,):
   f=native_inclusion(p,Q)
   if f is None:continue
@@ -98,15 +120,22 @@ for mode,obj in stream_items(sys.argv[1]):
   assert tag=='branch' and not solved(P,k)
   B=below(P);classes=[(P[a],B[a])for a in range(n)]
   required={tuple(sorted((classes[a],classes[d])))for a in range(n)for d in range(a+1,n)if not((P[a]|B[a])>>d&1)}
-  got=set()
+  got=set();cutcache={};extrachecked=set()
   for move,x,y,*a in w[0]:
    assert x!=y and not((P[x]|B[x])>>y&1)
    g=tuple(sorted((classes[x],classes[y])));assert g not in got;got.add(g)
    if move=='direct':
     side,r=a;assert side in (0,1);Q=add(P,x,y)if side==0 else add(P,y,x);ref(r,Q,k,b)
    else:
-    D,U,c,side,r=a;S,j,X,Y,cc,Q=cut_data(P,D,U,k);assert cc==c
-    if move=='extra':assert eligible_extra(x,y,D,U,S,X,Y);ref(r,Q,j,b-c)
+    D,U,c,side,r=a
+    cutkey=(D,U)
+    if cutkey not in cutcache:cutcache[cutkey]=cut_data(P,D,U,k)
+    S,j,X,Y,cc,Q=cutcache[cutkey];assert cc==c
+    if move=='extra':
+     assert eligible_extra(x,y,D,U,S,X,Y)
+     rr=tuple(r[1:]) if r[0]=='node' else (r[1],tuple(r[2]),r[3],r[4])
+     ek=(D,U,c,r[0],rr)
+     if ek not in extrachecked:ref(r,Q,j,b-c);extrachecked.add(ek)
     else:
      assert move=='retained' and S>>x&1 and S>>y&1 and side in (0,1)
      em=list(bits(S));u,d=em.index(x),em.index(y);Q=add(Q,u,d)if side==0 else add(Q,d,u);ref(r,Q,j,b-c)
