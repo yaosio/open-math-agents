@@ -1,0 +1,2 @@
+Counter({'cases': 474, 'static exact': 465, 'matching exact': 465, 'cheap projection exact': 465, 'exact-sub projection exact': 465, 'cheap projection gains': 0, 'exact-sub projection gains': 0}) cache CacheInfo(hits=12478, misses=6341, maxsize=None, currsize=6341)
+[]
