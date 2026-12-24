@@ -1,0 +1,7 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 67993
+verified forward lower 867922
+verified checkpoint lower 68377
+independent raw weighted audit 108 passed
