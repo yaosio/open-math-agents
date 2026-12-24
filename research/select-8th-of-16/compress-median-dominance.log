@@ -1,0 +1,13 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+kept 5000 skipped 238 sec 7.0
+kept 10000 skipped 492 sec 8.2
+kept 15000 skipped 736 sec 9.0
+kept 20000 skipped 1043 sec 10.3
+kept 25000 skipped 1492 sec 13.8
+kept 30000 skipped 1932 sec 15.4
+kept 35000 skipped 2403 sec 16.5
+kept 40000 skipped 2866 sec 18.0
+kept 45000 skipped 3335 sec 19.2
+kept 50000 skipped 3785 sec 20.6
+COMPRESSED 55752 -> 51581 nodes; 6688 -> 6596 bases Counter({'dominance': 3943}) sec 38.8

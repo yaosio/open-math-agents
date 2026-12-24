@@ -8,3 +8,11 @@ def remember(P,k,v,r):
 def find(P,k,v,cap=80):
  i=f((ctypes.c_uint16*len(P))(*P),len(P),k,v,cap)
  return None if i<0 else refs[i]
+g=lib.get_inclusion
+g.argtypes=[ctypes.POINTER(ctypes.c_uint16),ctypes.POINTER(ctypes.c_uint16),ctypes.c_int,ctypes.POINTER(ctypes.c_int)]
+g.restype=ctypes.c_int
+def inclusion(P,Q):
+ if len(P)!=len(Q):return None
+ n=len(P);out=(ctypes.c_int*n)()
+ if not g((ctypes.c_uint16*n)(*P),(ctypes.c_uint16*n)(*Q),n,out):return None
+ return list(out)

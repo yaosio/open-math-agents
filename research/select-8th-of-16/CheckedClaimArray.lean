@@ -21,5 +21,12 @@ def makeChecked (xs : Array CheckedClaim) (c : PackedClaim) (r : Rule)
     (h : step (CheckedClaim.claims xs) c r = true) : CheckedClaim :=
   ⟨c,checkedStep xs c r h⟩
 
+theorem checkedStepExplicit (xs : Array CheckedClaim) (prior : Array PackedClaim)
+    (c : PackedClaim) (r : Rule) (he : CheckedClaim.claims xs = prior)
+    (h : step prior c r = true) : c.Sound := by
+  rw [←he] at h
+  exact checkedStep xs c r h
+
+#print axioms checkedStepExplicit
 #print axioms checkedStep
 end SelectionProjection.Certificate.MaskGeneral

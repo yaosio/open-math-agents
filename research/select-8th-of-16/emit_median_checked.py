@@ -117,7 +117,7 @@ for nm,P,k,v,rule,prior in rules:
  for t in prior:
   proof=f'H {t} (Array.mem_iff_getElem?.mpr ⟨{hypotheses.index(t)},by rfl⟩)'if t in hypotheses else f'h{t}'+(' H'if has_hypotheses and t.startswith('c')else '')
   xs.append(f'⟨{t},{proof}⟩')
- out.append(f'  apply checkedStep {arr(xs)} {nm} ({rule})')
+ out.append(f'  apply checkedStepExplicit {arr(xs)} {arr(prior)} {nm} ({rule}) (by rfl)')
  out.append('  decide +kernel')
 out.append(f'#print axioms h{rules[-1][0]}\nend SelectionProjection.Certificate.MaskGeneral')
 open(sys.argv[3] if len(sys.argv)>3 else 'MinimalGraph.lean','w').write('\n'.join(out)+'\n')

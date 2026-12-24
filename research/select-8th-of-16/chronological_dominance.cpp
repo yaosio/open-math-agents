@@ -40,3 +40,7 @@ extern "C" int find_claim(const uint16_t*a,int n,int k,int v,int cap){
  }
  return -1;
 }
+extern "C" int get_inclusion(const uint16_t*a,const uint16_t*b,int n,int*out){
+ P p,q;p.n=q.n=n;p.k=q.k=1;for(int i=0;i<n;i++){p.a[i]=a[i];q.a[i]=b[i];}p.transpose();q.transpose();
+ array<int,16> f;if(!embed(p,q,f))return 0;for(int i=0;i<n;i++)out[i]=f[i];return 1;
+}

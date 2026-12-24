@@ -1,0 +1,66 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+layer 1 9227 dedup 5413 mapping 3797 roots
+layer 2 66077 dedup 55762 mapping 10315 roots
+layer 3 32882 dedup 29321 mapping 3561 roots
+layer 4 4341 dedup 3548 mapping 793 roots
+layer 5 560 dedup 386 mapping 174 roots
+layer 6 75 dedup 39 mapping 36 roots
+layer 7 9 dedup 0 mapping 9 roots
+assembled 0 analytic 8 sec 13.6
+assembled 1000 analytic 374 sec 15.0
+assembled 2000 analytic 789 sec 17.4
+assembled 3000 analytic 976 sec 19.1
+assembled 4000 analytic 1318 sec 21.5
+assembled 5000 analytic 1443 sec 24.2
+assembled 6000 analytic 1574 sec 26.6
+assembled 7000 analytic 1669 sec 28.5
+assembled 8000 analytic 1854 sec 34.5
+assembled 9000 analytic 2019 sec 40.2
+assembled 10000 analytic 2119 sec 44.2
+assembled 11000 analytic 2207 sec 49.0
+assembled 12000 analytic 2341 sec 55.6
+assembled 13000 analytic 2466 sec 62.8
+assembled 14000 analytic 2575 sec 69.1
+assembled 15000 analytic 2709 sec 76.7
+assembled 16000 analytic 2880 sec 84.6
+assembled 17000 analytic 3026 sec 94.5
+assembled 18000 analytic 3168 sec 103.5
+assembled 19000 analytic 3271 sec 113.1
+assembled 20000 analytic 3393 sec 124.7
+assembled 21000 analytic 3506 sec 139.9
+assembled 22000 analytic 3641 sec 151.2
+assembled 23000 analytic 3720 sec 161.0
+assembled 24000 analytic 3809 sec 171.7
+assembled 25000 analytic 3889 sec 184.2
+assembled 26000 analytic 3959 sec 199.3
+assembled 27000 analytic 4008 sec 209.6
+assembled 28000 analytic 4128 sec 225.6
+assembled 29000 analytic 4272 sec 241.3
+assembled 30000 analytic 4367 sec 259.4
+assembled 31000 analytic 4484 sec 274.8
+assembled 32000 analytic 4613 sec 289.1
+assembled 33000 analytic 4766 sec 302.3
+assembled 34000 analytic 4973 sec 311.1
+assembled 35000 analytic 5161 sec 321.5
+assembled 36000 analytic 5227 sec 336.2
+assembled 37000 analytic 5273 sec 348.7
+assembled 38000 analytic 5385 sec 360.2
+assembled 39000 analytic 5475 sec 370.9
+assembled 40000 analytic 5591 sec 381.4
+assembled 41000 analytic 5729 sec 395.1
+assembled 42000 analytic 5789 sec 409.2
+assembled 43000 analytic 5905 sec 426.6
+assembled 44000 analytic 5991 sec 439.2
+assembled 45000 analytic 6064 sec 453.8
+assembled 46000 analytic 6126 sec 466.1
+assembled 47000 analytic 6237 sec 480.2
+assembled 48000 analytic 6336 sec 491.8
+assembled 49000 analytic 6387 sec 509.2
+assembled 50000 analytic 6437 sec 523.0
+assembled 51000 analytic 6487 sec 537.3
+assembled 52000 analytic 6530 sec 551.0
+assembled 53000 analytic 6576 sec 564.4
+assembled 54000 analytic 6594 sec 577.9
+assembled 55000 analytic 6653 sec 591.9
+ASSEMBLED median14 55752 nodes 6688 analytic bases Counter({'project': 30385, 'branch': 25365, 'opening': 2}) sec 617.979818369
