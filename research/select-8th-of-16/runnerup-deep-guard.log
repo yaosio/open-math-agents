@@ -1,0 +1,6 @@
+move 0 2
+horizon 1 rejects children True True counts {'nodes': 210, 'guard:projection': 161} elapsed 13.03
+move 0 8
+horizon 1 rejects children True True counts {'nodes': 416, 'guard:projection': 320} elapsed 23.31
+move 2 8
+horizon 1 rejects children True True counts {'nodes': 618, 'guard:projection': 476} elapsed 35.46

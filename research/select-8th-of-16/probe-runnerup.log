@@ -1,0 +1,18 @@
+Cremer R16
+start 15 7 static 12 simple 12
+removed 1 counts {} best 12
+removed 2 counts {'queries': 8, 'hits': 8} best 12
+improved 13 witness (2, 65, (0, 12, 0, 0, 3296, 0, 3200, 0, 3584, 0, 2048, 0), 6, 1, 12)
+removed 3 counts {'queries': 353, 'hits': 333} best 13
+removed 4 counts {'queries': 1405, 'hits': 1381} best 13
+removed 5 counts {'queries': 3930, 'hits': 3906} best 13
+Result (13, (2, 65, (0, 12, 0, 0, 3296, 0, 3200, 0, 3584, 0, 2048, 0), 6, 1, 12)) seconds 1.32
+runnerup chain
+start 14 7 static 11 simple 11
+removed 1 counts {'queries': 1, 'hits': 1} best 11
+improved 12 witness (10, 0, (0, 0, 0, 2448, 0, 2496, 0, 2304, 0, 3072, 0, 0), 5, 0, 12)
+removed 2 counts {'queries': 82, 'hits': 74} best 12
+removed 3 counts {'queries': 404, 'hits': 395} best 12
+removed 4 counts {'queries': 1321, 'hits': 1312} best 12
+removed 5 counts {'queries': 3319, 'hits': 3310} best 12
+Result (12, (10, 0, (0, 0, 0, 2448, 0, 2496, 0, 2304, 0, 3072, 0, 0), 5, 0, 12)) seconds 0.74
