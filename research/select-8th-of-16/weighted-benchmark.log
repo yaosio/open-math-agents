@@ -1,0 +1,5 @@
+9 {'states': 40, 'base projection exact': 25, 'static exact': 13, 'base unresolved': 2, 'still unknown': 2} seconds 0.27
+10 {'states': 80, 'base projection exact': 54, 'static exact': 24, 'base unresolved': 2, 'still unknown': 2} seconds 0.72
+11 {'states': 120, 'base projection exact': 84, 'static exact': 29, 'base unresolved': 7, 'still unknown': 7} seconds 3.05
+12 {'states': 160, 'base projection exact': 118, 'static exact': 32, 'base unresolved': 10, 'still unknown': 10} seconds 6.45
+final {'states': 160, 'base projection exact': 118, 'static exact': 32, 'base unresolved': 10, 'still unknown': 10}
