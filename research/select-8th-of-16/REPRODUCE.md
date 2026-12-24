@@ -92,3 +92,7 @@ Final depth7 child8,12 NO independently checked on78, index_verified_many import
 Round81 union final80 (max-yes added) and two checked depth7 priority branches. Depth6 root11 independently checked on81 ->82; 9 and10 independently check on81 and indexed sequential83/84. 
 
 Round84 indexes verified depth6 state10 onto83; `python verify_prefix_refutations.py 6` matches all three. Depth5 state8 checked on84 ->85; ten optional exact depth6 split NO DAG roots independently checked on81 and indexed onto85 ->86. State7 checked on84, index onto86 ->87. `python verify_prefix_refutations.py 5` matches both. 
+
+Depth4 state6,5 independent NO proofs both checked against87, indexed sequential88/89. `python verify_prefix_refutations.py 4` validates both. Six supplemental split roots independently checked on87, not yet included in round89. 
+
+Depth3 states3,4 both independently checked on89. Optional depth4 split six roots checked on87. One-pass index_verified_many adds all three DAGs onto89 ->90. `python verify_prefix_refutations.py 3` verifies exact root correspondence. 
