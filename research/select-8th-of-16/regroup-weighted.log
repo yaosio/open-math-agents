@@ -1,0 +1,10 @@
+weighted group target frequencies 150361
+processed 20000 Counter({'old groups': 222475, 'new groups': 188064, 'branches': 17818}) sec 13.9
+processed 40000 Counter({'old groups': 485566, 'new groups': 411647, 'branches': 35558}) sec 32.2
+processed 60000 Counter({'old groups': 767069, 'new groups': 652735, 'branches': 53347}) sec 52.6
+processed 80000 Counter({'old groups': 1068842, 'new groups': 913393, 'branches': 71219}) sec 73.9
+processed 100000 Counter({'old groups': 1428626, 'new groups': 1227408, 'branches': 89944}) sec 101.4
+processed 120000 Counter({'old groups': 1805913, 'new groups': 1560539, 'branches': 109392}) sec 133.5
+processed 140000 Counter({'old groups': 2094279, 'new groups': 1806186, 'branches': 126083}) sec 160.7
+reachable 150362 -> 145298 Counter({'old groups': 2259903, 'new groups': 1947658, 'branches': 135231}) sec 177.96434892699472
+regrouped candidate 145298 nodes 2788 bases Counter({'groups': 1914879, 'grouped': 132885, 'project': 12306, 'opening': 106, 'adjacent-median': 1}) sec 192.07565435400466

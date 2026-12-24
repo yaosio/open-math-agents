@@ -1,0 +1,9 @@
+processed 20000 Counter({'old groups': 222475, 'new groups': 188791, 'branches': 17818}) sec 10.7
+processed 40000 Counter({'old groups': 485566, 'new groups': 413378, 'branches': 35558}) sec 24.4
+processed 60000 Counter({'old groups': 767069, 'new groups': 655364, 'branches': 53347}) sec 39.6
+processed 80000 Counter({'old groups': 1068842, 'new groups': 917127, 'branches': 71219}) sec 58.2
+processed 100000 Counter({'old groups': 1428626, 'new groups': 1232580, 'branches': 89944}) sec 85.9
+processed 120000 Counter({'old groups': 1805913, 'new groups': 1567284, 'branches': 109392}) sec 115.6
+processed 140000 Counter({'old groups': 2094279, 'new groups': 1813697, 'branches': 126083}) sec 137.4
+reachable 150362 -> 145878 Counter({'old groups': 2259903, 'new groups': 1955698, 'branches': 135231}) sec 150.7859018240124
+regrouped candidate 145878 nodes 2713 bases Counter({'groups': 1925695, 'grouped': 133108, 'project': 12663, 'opening': 106, 'adjacent-median': 1}) sec 163.46339446800994

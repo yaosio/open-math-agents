@@ -41,3 +41,15 @@ lower bound 29. This is 79.67% fewer nodes than the first fully verified
 `compress_grouped_dominance.py`. Full kernel verification is still the
 unresolved deliverable; do not confuse certificate compression with
 a completed Lean proof.
+
+## Regrouped proof with weighted reuse
+
+A further exact regrouping over previously proved claims reduced the
+graph to **145,298 nodes** and **2,788 analytic terminal claims**.
+Independent replay passed in **86.458 seconds**, checking 132,885
+grouped branch nodes, 12,306 projections, 106 openings and one
+adjacent-median transfer. This is 80.57% fewer nodes than the first
+unconditional certificate. The unweighted variant (145,878 nodes)
+is also independently verified, in 84.517 seconds. The smaller graph
+is an ordinary exact computational proof, not yet a full Lean proof.
+See `verify-regrouped-weighted.log` and `verify-regrouped-root.log`.
