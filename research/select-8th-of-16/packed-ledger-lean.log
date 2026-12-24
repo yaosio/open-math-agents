@@ -1,0 +1,10 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PackedLedger.lean:70:60: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [beq_eq_false_iff_ne.mpr hne, h0, h1, Bool.or_self] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.refCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Certificate.branchRefCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Certificate.verifyLedger_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

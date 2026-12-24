@@ -1,0 +1,2 @@
+result (15, [0, 1, 2, 3, 4, 5, 6]) nodes 16 seen 16 sec 0.03479480743408203
+rule types {'zero': 0, 'key': 1, 'phi': 11, 'branch': 4}
