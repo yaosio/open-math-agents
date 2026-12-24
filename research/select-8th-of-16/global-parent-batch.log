@@ -1,0 +1,4 @@
+'SelectionProjection.Certificate.WideGeneral.compactParentBatch_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.compactStrictFullBatchCheck_sound' depends on axioms: [propext, Quot.sound]

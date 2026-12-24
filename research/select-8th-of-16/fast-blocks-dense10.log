@@ -1,0 +1,8 @@
+'SelectionProjection.Certificate.WideGeneral.StrictLinkedBench.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.StrictLinkedBench.completeGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m8.299s
+user	0m6.400s
+sys	0m1.749s

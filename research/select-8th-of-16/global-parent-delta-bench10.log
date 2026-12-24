@@ -1,0 +1,10 @@
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch.completeGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch.batchSound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m9.193s
+user	0m7.665s
+sys	0m1.552s

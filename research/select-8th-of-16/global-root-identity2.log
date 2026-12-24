@@ -1,0 +1,1 @@
+'SelectionProjection.Certificate.WideGeneral.GlobalCompactClaims.rootIdentity' depends on axioms: [propext, Quot.sound]

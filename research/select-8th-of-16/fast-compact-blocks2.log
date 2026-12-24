@@ -1,0 +1,4 @@
+'SelectionProjection.Certificate.WideGeneral.BlockTree.fastRecord_eq' depends on axioms: [propext, Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.fastCompactGather_record' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

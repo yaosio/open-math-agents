@@ -59,3 +59,20 @@ wall/6.359 CPU (104,468 B); 4,096 from this offset exceeded the local
 2.5 GB cap. Hence the early 4,096-group timing cannot be extrapolated
 to every group. Batched exact twin equivalence and Boolean-product
 coverage expansion now have generic Lean soundness proofs as well.
+
+17:42 UTC: Exact-cover graph topologically relabeled and independently
+replayed all 145,270 nodes/2,706 bases in 85.183 seconds. Generated entire
+candidate: 147,976 real claims; 1,769 pure-zero group batches plus 2,138
+other batches; native dispatch exactly covers all IDs, no overlap.
+Flattened source 97,684,862 bytes (93.16 MiB), below GitHub 100 MiB.
+It remains a **candidate**: full Lean validation is outstanding, as is
+compliance with the 30-minute checker and official exact statement
+approval. Actual first two generated exact-table zero batches checked
+in 12.949 wall/11.371 CPU; two-worker test 11.500 wall/11.078 CPU,
+only modest speedup. Local global-table dense 1,024-parent-group sample
+auto-derived coverage and twin masks passed 7.689 wall/6.163 CPU with
+53,479 B source vs 99,902 B before; derived cut/rank fields and delta
+runs pass in 9.193 wall/7.665 CPU and 32,763 B. Full segmented parent
+proof and every other rule type have actual verified representative
+fixtures, but all batch definitions must be checked. See
+EXACT-CANDIDATE-MANIFEST.md for reproducibility and hashes.

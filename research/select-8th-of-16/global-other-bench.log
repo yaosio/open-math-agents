@@ -1,0 +1,7 @@
+'SelectionProjection.Certificate.WideGeneral.GlobalOtherBench.batchSound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m7.853s
+user	0m6.694s
+sys	0m1.128s

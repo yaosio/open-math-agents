@@ -1,0 +1,5 @@
+'SelectionProjection.Certificate.WideGeneral.GlobalExactClaims.linked' depends on axioms: [propext, Quot.sound]
+
+real	0m36.917s
+user	0m35.251s
+sys	0m1.312s

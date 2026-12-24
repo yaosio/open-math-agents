@@ -1,0 +1,42 @@
+# Complete candidate source (not yet kernel-verified)
+
+2026-12-24 17:42 UTC. The exact, independently replayed ordinary graph
+has 145,270 inference nodes, 2,706 used analytic bases, and the target
+lower bound of 29 comparisons. The candidate Lean source now covers
+all 147,976 actual claim IDs: 127,488 zero-charge grouped parents
+(1,797,527 comparison groups) in 1,769 checked-batch *definitions*, and
+20,488 other claims in 2,138 fallback/base/projection/opening batch
+definitions. Native manifest checks verify the ID sets are disjoint
+and cover exactly 0 through 147,975. This is not a substitute for
+checking the Lean claims or global coverage theorem.
+
+The flattened single-file research candidate is **97,684,862 bytes**
+(93.16 MiB), under the 100 MiB GitHub single-file limit. It uses the
+internal exact copy of the pending formal statement; the official
+reviewed statement must be used before submission. The Lean proof
+candidate is NOT certified end-to-end, and is not currently submission
+ready. Two actual first batches against the exact global table have
+passed with only permitted axioms; full validation is in progress.
+
+## Reconstruct without relying on cloud workspace
+
+From the repository's preserved ordinary weighted graph archive,
+reconstruct and independently replay the exact-cover graph (see
+REPRODUCE.md and compress_exact_group_cover.py). Then:
+
+1. python topological_relabel_graph.py root-exact-cover.json.gz root-topological-exact-cover.json.gz
+2. python verify_grouped_graph.py root-topological-exact-cover.json.gz
+3. python emit_global_claim_table.py root-topological-exact-cover.json.gz GlobalExactClaims global-exact-index.json
+4. python emit_full_zero_batches.py 10 0 root-topological-exact-cover.json.gz global-exact-index.json Exact
+5. python emit_full_other_batches.py
+6. python assemble_global_exact.py
+7. python flatten_checked_modules.py ExactCompleteCandidate.lean ExactGlobalRoot
+
+The precise file hashes are in exact-candidate.sha256. Generated source
+is intentionally not described as a checked result. Use the pinned Lean
+4.33.1 environment; verify the exact official statement, axioms and
+complete runtime. For restartable local checking, compile GlobalExactClaims
+once, then use split_full_batches.py and run_exact_batch_chunks.py, with
+disjoint ranges and reasonable memory limits. The final GlobalProofTree
+soundness theorem discharges earlier dependencies by one global induction
+only after every batch and the cover are checked.
