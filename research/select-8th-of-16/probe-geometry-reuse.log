@@ -1,0 +1,7 @@
+Counter({'groups': 210715, 'parents': 20000}) geo 210715 cuts 121604 P 19995 Q 23322 sec 1.8
+Counter({'groups': 462680, 'parents': 40000}) geo 462671 cuts 252146 P 39980 Q 46056 sec 4.3
+Counter({'groups': 732345, 'parents': 60000}) geo 732298 cuts 393088 P 59960 Q 68729 sec 7.2
+Counter({'groups': 1041249, 'parents': 80000}) geo 1040967 cuts 543387 P 79925 Q 90821 sec 11.3
+Counter({'groups': 1378734, 'parents': 100000}) geo 1378449 cuts 693754 P 99919 Q 112090 sec 16.6
+Counter({'groups': 1683156, 'parents': 120000}) geo 1682868 cuts 847008 P 119912 Q 136291 sec 22.1
+FINAL Counter({'groups': 1797527, 'parents': 127488}) geo 1797239 cuts 903109 P 127399 Q 145923 sec 24.833242006992805

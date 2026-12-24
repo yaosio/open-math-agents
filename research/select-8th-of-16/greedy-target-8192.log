@@ -1,0 +1,3 @@
+cohort 0 batch 100 Counter({'groups': 819070, 'runs': 254088, 'distinct': 182156, 'batches': 100}) secs 12.2
+GREEDY 0 Counter({'groups': 1119989, 'runs': 325617, 'distinct': 236787, 'batches': 137}) secs 15.4
+GREEDY 1 Counter({'groups': 677538, 'runs': 205120, 'distinct': 155340, 'batches': 83}) secs 4.1

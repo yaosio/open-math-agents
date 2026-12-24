@@ -71,3 +71,14 @@ only after every batch and the cover are checked.
 - python assemble_global_exact.py --project
 - python flatten_checked_modules.py ExactProjectCompleteCandidate.lean ExactProjectGlobalRoot
 - python lts-lint-current.py --code ExactProjectCompleteCandidate.lean
+
+## V6 clustered wide candidate
+54,733,211 bytes; SHA256 fff3db029126520969f60bf772d9e1b9a92f3bb95258248d123b75860d1b6db8; whole-file LTS code lint passed84.292s. Reconstruct the v5 candidate and then:
+- python greedy_target_clustering_width.py 8192
+- python emit_clustered_batches.py 13 0 root-topological-exact-cover.json.gz global-exact-index.json ClusterWideDirect target-greedy-filled-8192-batches-0.json 0
+- python emit_clustered_batches.py 13 0 root-topological-exact-cover.json.gz global-exact-index.json ClusterWideTwin target-greedy-filled-8192-batches-1.json 137
+- Combine source files and manifests in order as ClusterWideZeroBatches.lean/json, omitting the repeated second imports; preserve group names.
+- python slim_zero_batches.py ClusterWideZeroBatches.lean ClusterWideSlimBatches.lean; change import to DirectAutoCoverage and check/proof to checkDirect/proofDirect.
+- python assemble_global_exact.py --wide
+- python flatten_checked_modules.py ExactWideCompleteCandidate.lean ExactWideGlobalRoot
+- python lts-lint-current.py --code ExactWideCompleteCandidate.lean

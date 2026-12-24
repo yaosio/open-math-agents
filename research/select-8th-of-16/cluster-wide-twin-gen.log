@@ -1,0 +1,4 @@
+batches 25 parents 20209 groups 204795 bytes 5279376 seconds 41.0
+batches 50 parents 34147 groups 409579 bytes 10550186 seconds 66.3
+batches 75 parents 47437 groups 614372 bytes 15847673 seconds 92.9
+finished 83 parents 50840 groups 677538 bytes 17535208 seconds 99.72065592800209
