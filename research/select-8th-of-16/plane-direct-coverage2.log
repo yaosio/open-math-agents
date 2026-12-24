@@ -1,0 +1,6 @@
+'SelectionProjection.Certificate.WideGeneral.planeIncomparable_has' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.compactDirectParentStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

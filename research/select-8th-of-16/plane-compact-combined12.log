@@ -1,0 +1,7 @@
+'SelectionProjection.Certificate.WideGeneral.CompactLinkedBench.completeGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m17.157s
+user	0m13.497s
+sys	0m3.953s

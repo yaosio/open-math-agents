@@ -36,3 +36,20 @@ Bulk bit-plane verifier experiment: five actual scalar checks for 32,768 groups 
 
 New global proof architecture (24 Dec 16:40 UTC): instead of generating a separate Lean proof term for each of the 145k nodes, prove soundness once by strong induction over an immutable chronological claim table. Exact bit-plane table gathering and record extraction, zero-charge route-derived cut geometry, all-lane popcount/rank/budget arithmetic, and parent-block union soundness are verified generic Lean lemmas. The fused zero-charge check removes the separate routed matrix and outside-coverage mask, combining order-inclusion and comparison exclusion in one subset test. On 4,096 actual zero-charge groups, its bulk geometry, scalar and relation checks passed in 7.642 s wall/5.155 CPU with 321,758 B source (46.55% smaller than the unfused 601,947 B sample). The unfused 16,384-group sample passed in 22.405 s wall/16.818 CPU. These benchmarks do not yet check chronological group-to-claim linkage, all representative coverage, non-zero-charge groups or the root. The generic parent-step and fused individual-group theorem use only the three permitted axioms; official statement PR remains open/unmerged.
 The fused 16,384-group benchmark passed in 12.199 s wall/8.704 CPU, 48.25% less CPU than the unfused benchmark. Extrapolating this phase alone gives about 16.6 CPU-minutes, but chronological linkage and the rest of the checker are not counted.
+
+17:09 UTC: Complete conditional link of 4,096 actual zero-charge groups
+to immutable chronological claims now checks in 14.917 s wall/11.754 CPU,
+275,963 B source, using compact 120-bit upper-triangle relation data,
+sorted target gathering and strict Nat normalization boundaries. The
+exact earlier claim (not an untrusted duplicate state) supplies Sound
+for each group's refutation. The 16,384-group strict attempt hit the
+2.5 GB local kernel cap. Generic segmented parent union avoids rounding
+each parent's variable group count up to a power of two. A positive-budget
+parent's first forbidden comparison also rules out every leaf answer.
+**Actual first six-key hard parent** (graph node 0, four analytic base
+references) now checks unconditionally through the new architecture,
+including compact record linkage, segmented coverage and all earlier
+base proofs: 7.667 s wall/6.187 CPU, 6,527 B, standard three axioms only
+(PlaneActualParent3.lean). This is a completed real parent, not yet the
+full sixteen-key theorem. Aim for larger complete batches with the one
+global induction theorem rather than rebuilding 145k separate proof terms.

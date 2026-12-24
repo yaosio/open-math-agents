@@ -1,0 +1,6 @@
+'SelectionProjection.Certificate.WideGeneral.planeSameOffset_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.planeSegmentUnion_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

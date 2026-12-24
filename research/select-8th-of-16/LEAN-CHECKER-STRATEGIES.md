@@ -135,3 +135,54 @@ This architecture can apply to finite certificates with repeated local
 relations and chronological dependencies beyond selection trees.
 Whether the particular strengthened projection or bit-plane construction
 is novel in the literature remains to be determined.
+
+### Follow-up: eliminate duplicate normalized data
+
+A further compact linked checker stores a naturally topologically sorted
+16-key relation in 120 upper-triangle bits instead of 256 full matrix
+bits, plus narrow rank/size/budget and exact ID fields. CompactClaimTable.lean,
+CompactRecordFields.lean and CompactLinkedGroup.lean prove decoding and
+identity linkage. Sorting target IDs before gathering reduces repeated
+lookup runs (3,446 to 1,131 runs on the same 4,096-group sample).
+
+A useful kernel trick is strictNat in StrictPlaneCheck.lean: pattern-match
+once on a computed Nat before reusing it, so a large packed intermediate
+can be normalized without literally printing a second copy of the number
+in source. Its equality to ordinary application is proved by cases. This
+enabled one fused exact check of gathered IDs, ranks, budgets, cuts, and
+comparison exclusions. The generic soundness theorem uses only the three
+permitted axioms.
+
+On the same actual 4,096 zero-charge group sample:
+* Original full-record linked checker exceeded the 2.5 GB local test cap.
+* Compact, sorted target runs: 23.554 s wall / 18.134 s CPU, 1,186,697 B.
+* Combined packed input and transpose: 17.157 s wall / 13.497 s CPU,
+  668,002 B.
+* Strict normalization boundaries, including complete conditional group
+  theorem: 14.917 s wall / 11.754 s CPU, 275,963 B.
+
+This is a 76.75% source reduction from the compact sorted benchmark, and
+the theorem links each lane to the actual earlier hard claim. It does not
+by itself establish all earlier claims or the final root. A 16,384-group
+strict batch exceeded the 2.5 GB local kernel cap: do not simply make
+batches larger. Encoding the run tree as a packed integer saves source
+but also hit the memory cap at 4,096 groups; explicit balanced run trees
+are currently safer.
+
+Two further generic lemmas are verified in Lean. NoLeafOverhead.lean
+observes that at positive budget a single forbidden first comparison
+already rules out all leaf answers: if a leaf worked, do that comparison
+and return the same leaf in either branch. PlaneSegmentUnion.lean uses
+segmented doubling OR, guarded by exact parent-ID equality, to combine
+variable-length groups without padding every parent's group count up
+to a power of two. CompactSegmentParent.lean turns this covered-mask
+check into an actual parent proof using earlier claims and (where
+appropriate) equivalent twin labels.
+
+The first actual chronological hard parent (six keys, graph node 0) has
+now been fully checked with the combined new architecture in
+PlaneActualParent3.lean. The four earlier analytic bases, actual group
+refutations, segmented union and all incomparable queries were verified;
+the theorem uses only the three standard axioms. This establishes
+end-to-end correctness for a real parent, rather than only individual
+Boolean components. It is not the full 16-key solution proof.
