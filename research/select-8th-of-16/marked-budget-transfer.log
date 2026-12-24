@@ -1,0 +1,2 @@
+'SelectionProjection.marked_upper_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.marked_budget_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

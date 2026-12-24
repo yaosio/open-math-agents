@@ -1,0 +1,8 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/MarkedPhi.lean:160:4: warning: Try `simp at he'` instead of `simpa using he'`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/MarkedPhi.lean:182:6: warning: Try `simp at he'` instead of `simpa using he'`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LB.markedPhi_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LB.fullMarkedPhi_le_two_pow_of_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

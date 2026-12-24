@@ -1,0 +1,15 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/UpperPairBudget.lean:26:24: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Option.bind, hix, deleteKeep_none, hay]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/UpperPairBudget.lean:38:19: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/UpperPairBudget.lean:38:19: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'SelectionProjection.deleteTwoUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Cut.upper_pair_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
