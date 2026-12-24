@@ -300,6 +300,62 @@ theorem separate_target_ancestry {Q:Finset ℕ} {p q:ℕ}
   rw [hEq] at hDen
   exact ⟨U,hU,hp,hq,hDen,hClosed⟩
 
+/-- Exact downstream ledger after cutting off a source.
+All reduced denominator debt of the remaining rows gets
+clipped by the source's outgoing credits, with no approximations.
+Combined with ancestral_cut this is the serial composition
+rule even for arbitrary powered cyclic subblocks. -/
+theorem downstream_ledger {Q U:Finset ℕ} (hQ:PrimeSet Q)
+    (hU:U⊆Q) (a:ℕ→ℕ) {r:ℕ} (hr:r∉U):
+    v r (Den (PowProd Q a))=
+      v r (Den (PowProd (Q\U) a))-loss (weight a) U r:=by
+  classical
+  have hVP:PrimeSet (Q\U):=fun p hp=>hQ p (mem_sdiff.mp hp).1
+  rw [valuation hQ a r,valuation hVP a r,←loss_split hU a r]
+  by_cases hrQ:r∈Q
+  · have hrV:r∈Q\U:=mem_sdiff.mpr ⟨hrQ,hr⟩
+    rw [if_pos hrQ,if_pos hrV,Nat.sub_sub]
+  · have hrV:r∉Q\U:=fun h=>hrQ (mem_sdiff.mp h).1
+    rw [if_neg hrQ,if_neg hrV]
+    simp
+
+/-- Constructive serial composition criterion. Ancestral
+source denominator plus clipped descendant debt is not only
+necessary but sufficient for exact target denominator. -/
+theorem serial_composition_iff {Q T U:Finset ℕ} (hQ:PrimeSet Q) (hT:T⊆Q) (hU:U⊆Q)
+    (a t:ℕ→ℕ)
+    (hClosed:∀r∈Q,r∉U→∀s∈U,weight a r s=0):
+    Den (PowProd Q a)=PowProd T t↔
+      Den (PowProd U a)=PowProd (T∩U) t∧
+      ∀r:ℕ,r∉U→v r (Den (PowProd (Q\U) a))-loss (weight a) U r=
+        if r∈T then t r else 0:=by
+  classical
+  have hTP:PrimeSet T:=fun p hp=>hQ p (hT hp)
+  have hUP:PrimeSet U:=fun p hp=>hQ p (hU hp)
+  have hUTP:PrimeSet (T∩U):=fun p hp=>hTP p (mem_inter.mp hp).1
+  constructor
+  · intro hD
+    refine ⟨ancestral_cut hQ hT hU a t hD hClosed,?_⟩
+    intro r hr
+    rw [←downstream_ledger hQ hU a hr,hD,powprod_v hTP]
+  · rintro ⟨hSource,hDown⟩
+    apply Nat.eq_of_factorization_eq (den_pos (pow_prod_pos hQ a)).ne' (pow_prod_pos hTP t).ne'
+    intro r
+    change v r (Den (PowProd Q a))=v r (PowProd T t)
+    by_cases hr:r∈U
+    · have hSplit:=loss_split hU a r
+      have hZero:loss (weight a) (Q\U) r=0:=by
+        unfold loss
+        apply sum_eq_zero
+        intro p hp
+        exact hClosed p (mem_sdiff.mp hp).1 (mem_sdiff.mp hp).2 r hr
+      rw [hZero,zero_add] at hSplit
+      have hS:=valuation hUP a r
+      rw [hSource,powprod_v hUTP,if_pos hr,hSplit] at hS
+      rw [valuation hQ a r,if_pos (hU hr),←hS,powprod_v hTP]
+      simp [mem_inter,hr]
+    · rw [downstream_ledger hQ hU a hr,hDown r hr,powprod_v hTP]
+
 #print axioms critical_cut
 #print axioms all_targetward
 #print axioms irreducible_iff_cascade
@@ -310,4 +366,6 @@ theorem separate_target_ancestry {Q:Finset ℕ} {p q:ℕ}
 #print axioms incomparable_target_components
 #print axioms ancestral_cut
 #print axioms separate_target_ancestry
+#print axioms downstream_ledger
+#print axioms serial_composition_iff
 end RevisitTargetwardCoalitions
