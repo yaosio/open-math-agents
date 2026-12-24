@@ -1,0 +1,27 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 67993
+verified forward lower 867922
+verified checkpoint lower 68377
+joint n 2 k 1 cost 2
+joint n 2 k 2 cost 2
+joint n 3 k 1 cost 3
+joint n 3 k 2 cost 4
+joint n 3 k 3 cost 3
+joint n 4 k 1 cost 4
+joint n 4 k 2 cost 5
+joint n 4 k 3 cost 5
+joint n 4 k 4 cost 4
+joint n 5 k 1 cost 5
+joint n 5 k 2 cost 7
+joint n 5 k 3 cost 7
+joint n 5 k 4 cost 7
+joint n 5 k 5 cost 5
+joint n 6 k 1 cost 6
+joint n 6 k 2 cost 8
+joint n 6 k 3 cost 9
+joint n 6 k 4 cost 9
+joint n 6 k 5 cost 8
+joint n 6 k 6 cost 6
+independent raw joint bracket audit 120 passed

@@ -1,0 +1,6 @@
+VERIFIED conditional marked upper certificate 203 {'ordinary upper anchors': 86, 'joins': 117} root ((2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8, 2, 24) weight 1
+Replayed checkpoint evidence 68 {'ordinary terminals': 31, 'ordinary joins': 37} source files 6
+Checkpoint sources: ['case39-checkpoint3-yes.json', 'depth10-cut-yes.json', 'depth10-hard-long-partial-yes.json', 'depth10-initial-partial-yes.json', 'depth9-cut-priority-yes.json', 'split16-batch-yes.json']
+VERIFIED conditional marked upper certificate 203 {'ordinary upper anchors': 86, 'joins': 117} root ((2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8, 2, 24) weight 1
+Replayed checkpoint evidence 68 {'ordinary terminals': 31, 'ordinary joins': 37} source files 6
+Checkpoint sources: ['case39-checkpoint3-yes.json', 'depth10-cut-yes.json', 'depth10-hard-long-partial-yes.json', 'depth10-initial-partial-yes.json', 'depth9-cut-priority-yes.json', 'split16-batch-yes.json']

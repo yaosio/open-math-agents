@@ -1,0 +1,459 @@
+{
+  "root": 147975,
+  "claims": 147976,
+  "modules": [
+    {
+      "module": "Mod16Wide000",
+      "kind": "Wide",
+      "start": 0,
+      "count": 8,
+      "claims": 8520,
+      "groups": 65532,
+      "sha256": "21ce88e622b6c543de9e05b6f8851f337724997ffe054e96d27452339726db20",
+      "bytes": 1843960
+    },
+    {
+      "module": "Mod16Wide001",
+      "kind": "Wide",
+      "start": 8,
+      "count": 8,
+      "claims": 6308,
+      "groups": 65529,
+      "sha256": "74217ab0399dd19afefea177a22c21419c0e22f2c1dabcdc617701bb81cf9a5c",
+      "bytes": 1851347
+    },
+    {
+      "module": "Mod16Wide002",
+      "kind": "Wide",
+      "start": 16,
+      "count": 8,
+      "claims": 6027,
+      "groups": 65527,
+      "sha256": "53b9c9c369c985c7c3c38e5e675a62e7c834425aa8ba97813f9eee7ed5ed642d",
+      "bytes": 1945215
+    },
+    {
+      "module": "Mod16Wide003",
+      "kind": "Wide",
+      "start": 24,
+      "count": 8,
+      "claims": 4914,
+      "groups": 65529,
+      "sha256": "6ab4f5a9d30a2e586a8c15f533250e6e3155bea90d305dcfbdeeb7744f3e3765",
+      "bytes": 1835209
+    },
+    {
+      "module": "Mod16Wide004",
+      "kind": "Wide",
+      "start": 32,
+      "count": 8,
+      "claims": 5066,
+      "groups": 65529,
+      "sha256": "33d9b1748988d4ff47f8bed360ad6a3d30f8da786b3cc3ef85d736f01d67c409",
+      "bytes": 1949020
+    },
+    {
+      "module": "Mod16Wide005",
+      "kind": "Wide",
+      "start": 40,
+      "count": 8,
+      "claims": 4219,
+      "groups": 65530,
+      "sha256": "c1413bdd6a53940cc5fd22907e38c6caa2752391b7e118f5c13662499f5b5770",
+      "bytes": 1859130
+    },
+    {
+      "module": "Mod16Wide006",
+      "kind": "Wide",
+      "start": 48,
+      "count": 8,
+      "claims": 4235,
+      "groups": 65527,
+      "sha256": "998330aac7890dad9f4224f6f645b1e5e531cf1de8f9dcf999958021aafeda90",
+      "bytes": 1908111
+    },
+    {
+      "module": "Mod16Wide007",
+      "kind": "Wide",
+      "start": 56,
+      "count": 8,
+      "claims": 4141,
+      "groups": 65533,
+      "sha256": "688a418ad3dcc50db4d050ba9d156f019469e891cd19f53c9da82fafa7f5c00c",
+      "bytes": 1923898
+    },
+    {
+      "module": "Mod16Wide008",
+      "kind": "Wide",
+      "start": 64,
+      "count": 8,
+      "claims": 4283,
+      "groups": 65512,
+      "sha256": "a21209f18ce2a68b90ad5d67c2115a917ae5940d473219254ca921ad391ad237",
+      "bytes": 1911929
+    },
+    {
+      "module": "Mod16Wide009",
+      "kind": "Wide",
+      "start": 72,
+      "count": 8,
+      "claims": 4230,
+      "groups": 65513,
+      "sha256": "477cabbc5a72ac324b105194478864ca5090d5d1fb30093e0b281d5c11e629a4",
+      "bytes": 1999145
+    },
+    {
+      "module": "Mod16Wide010",
+      "kind": "Wide",
+      "start": 80,
+      "count": 8,
+      "claims": 3736,
+      "groups": 65518,
+      "sha256": "c455b4da1185b2aeaa60b691519db5fcd23784406093a48c7a2403e665e94092",
+      "bytes": 1848139
+    },
+    {
+      "module": "Mod16Wide011",
+      "kind": "Wide",
+      "start": 88,
+      "count": 8,
+      "claims": 3965,
+      "groups": 65528,
+      "sha256": "b61035d94c973c44c06bcd06abd49b645c1208d7ec2ed92c33d6f1ba90cac55d",
+      "bytes": 1937005
+    },
+    {
+      "module": "Mod16Wide012",
+      "kind": "Wide",
+      "start": 96,
+      "count": 8,
+      "claims": 3503,
+      "groups": 65531,
+      "sha256": "ecf662fd1c8cad7f2609d2ed5a42b1d9820beae394690af7e78e9fd95f8008f9",
+      "bytes": 1919147
+    },
+    {
+      "module": "Mod16Wide013",
+      "kind": "Wide",
+      "start": 104,
+      "count": 8,
+      "claims": 3754,
+      "groups": 65520,
+      "sha256": "e4f25e0417c97cb1c29868951ea74c899e7c070558862234310174c62634a2e3",
+      "bytes": 1822808
+    },
+    {
+      "module": "Mod16Wide014",
+      "kind": "Wide",
+      "start": 112,
+      "count": 8,
+      "claims": 3530,
+      "groups": 65520,
+      "sha256": "beb5f287750079ce189abee41d2bde1b3f21259d5811378bdc323e347ab4074a",
+      "bytes": 1910641
+    },
+    {
+      "module": "Mod16Wide015",
+      "kind": "Wide",
+      "start": 120,
+      "count": 8,
+      "claims": 3168,
+      "groups": 65519,
+      "sha256": "04b9905fe91a941bd9f0b6d2041f561953d69d1e44fcb55da4ff1c5a3a76b4f1",
+      "bytes": 1892328
+    },
+    {
+      "module": "Mod16Wide016",
+      "kind": "Wide",
+      "start": 128,
+      "count": 8,
+      "claims": 2846,
+      "groups": 65504,
+      "sha256": "2d5ffebbd3b50c652fd60faa35d9f64d0a8f5691babb534c8be90d853fe0a9ce",
+      "bytes": 1917397
+    },
+    {
+      "module": "Mod16Wide017",
+      "kind": "Wide",
+      "start": 136,
+      "count": 8,
+      "claims": 7774,
+      "groups": 63432,
+      "sha256": "0a6d9f5045c2f4d3f6c2f6aa5407429a73141506d710ef1ed29c84526bfbdff3",
+      "bytes": 1882467
+    },
+    {
+      "module": "Mod16Wide018",
+      "kind": "Wide",
+      "start": 144,
+      "count": 8,
+      "claims": 6219,
+      "groups": 65536,
+      "sha256": "6c57bd4e1446fa7bd3dd895db2c86bbfcf9c83c4619c9a889c1273597791b003",
+      "bytes": 1905058
+    },
+    {
+      "module": "Mod16Wide019",
+      "kind": "Wide",
+      "start": 152,
+      "count": 8,
+      "claims": 5170,
+      "groups": 65531,
+      "sha256": "62010bf444b0f7180e2cdf1301faffc9a8e214f265c8d5148bd01bc02deebaf4",
+      "bytes": 1918608
+    },
+    {
+      "module": "Mod16Wide020",
+      "kind": "Wide",
+      "start": 160,
+      "count": 8,
+      "claims": 4804,
+      "groups": 65531,
+      "sha256": "db2858f3779fe7713486b42603a1d998d4a5fbc25d02a040bfbd15fc947ff628",
+      "bytes": 1872977
+    },
+    {
+      "module": "Mod16Wide021",
+      "kind": "Wide",
+      "start": 168,
+      "count": 8,
+      "claims": 4537,
+      "groups": 65529,
+      "sha256": "404dc4db8b76c9541fb4fff53a251f99fa69fe427ad5a45718c17db735f269a7",
+      "bytes": 1932023
+    },
+    {
+      "module": "Mod16Wide022",
+      "kind": "Wide",
+      "start": 176,
+      "count": 8,
+      "claims": 4286,
+      "groups": 65532,
+      "sha256": "566cbab3bcdda8b769d4f653ea5fb4b8916f3394d07ccb5d40755ec04178a65a",
+      "bytes": 1932695
+    },
+    {
+      "module": "Mod16Wide023",
+      "kind": "Wide",
+      "start": 184,
+      "count": 8,
+      "claims": 4276,
+      "groups": 65534,
+      "sha256": "cc1383be655488bb52c71252621a2b9d37eea13cfd8dc05494eaf7e9a5e5aae1",
+      "bytes": 1906274
+    },
+    {
+      "module": "Mod16Wide024",
+      "kind": "Wide",
+      "start": 192,
+      "count": 8,
+      "claims": 4376,
+      "groups": 65534,
+      "sha256": "48017b3b3225ca5fca5727ceafebb44ffbabbea83dd1c130ea86b2880708a8ac",
+      "bytes": 1913667
+    },
+    {
+      "module": "Mod16Wide025",
+      "kind": "Wide",
+      "start": 200,
+      "count": 8,
+      "claims": 4165,
+      "groups": 65534,
+      "sha256": "187eee972ff5214a0c198e82fb97e001ffd775da9772cc4490b3463057727f8b",
+      "bytes": 1914247
+    },
+    {
+      "module": "Mod16Wide026",
+      "kind": "Wide",
+      "start": 208,
+      "count": 8,
+      "claims": 3676,
+      "groups": 65533,
+      "sha256": "fce422897bfd054decd80162fb6ecda62b00452f0cbb25bd950c3b735712b81f",
+      "bytes": 1921961
+    },
+    {
+      "module": "Mod16Wide027",
+      "kind": "Wide",
+      "start": 216,
+      "count": 4,
+      "claims": 1760,
+      "groups": 30400,
+      "sha256": "aa0ce4f94c42d58067d22b1c67ba24012857b9fc0dd8bf0c5a449e08665dd96c",
+      "bytes": 963892
+    },
+    {
+      "module": "Mod16Charged000",
+      "kind": "Charged",
+      "start": 0,
+      "count": 12,
+      "claims": 995,
+      "groups": 12173,
+      "sha256": "c4c3d40daf4b9c27732d6b05044bae15dc6d621bfa884814c0f2146b5014d81a",
+      "bytes": 394145
+    },
+    {
+      "module": "Mod16Charged001",
+      "kind": "Charged",
+      "start": 12,
+      "count": 12,
+      "claims": 846,
+      "groups": 12205,
+      "sha256": "504fd37adae54466e09b9e7878ff726245bea19b3dec50a64fdd4d604003f3fd",
+      "bytes": 420996
+    },
+    {
+      "module": "Mod16Charged002",
+      "kind": "Charged",
+      "start": 24,
+      "count": 12,
+      "claims": 890,
+      "groups": 12219,
+      "sha256": "1fe9ab907538cc56c8ad6f1204c0694e6746da60ab7fa755586501487343a286",
+      "bytes": 423887
+    },
+    {
+      "module": "Mod16Charged003",
+      "kind": "Charged",
+      "start": 36,
+      "count": 12,
+      "claims": 918,
+      "groups": 12209,
+      "sha256": "bd57b010149f9b7b1274994812f0af974ae64a82716a417c745587047cd91586",
+      "bytes": 442345
+    },
+    {
+      "module": "Mod16Charged004",
+      "kind": "Charged",
+      "start": 48,
+      "count": 12,
+      "claims": 936,
+      "groups": 12197,
+      "sha256": "08506c1246a94cea2bc3ece05043f8c6fb919288b54daeaedb2dc9e55a91cffb",
+      "bytes": 445331
+    },
+    {
+      "module": "Mod16Charged005",
+      "kind": "Charged",
+      "start": 60,
+      "count": 11,
+      "claims": 769,
+      "groups": 10846,
+      "sha256": "593323ccbbf40329b5120ca249d3ba23f886456a560e7d39fdf8fe5e2a7132e7",
+      "bytes": 409634
+    },
+    {
+      "module": "Mod16Project000",
+      "kind": "Project",
+      "start": 0,
+      "count": 12,
+      "claims": 12288,
+      "groups": 12288,
+      "sha256": "94e9a8f6ad8b05a23a44cd5e6e7f64691ee2d59a5fb022806e2a744f57caf44a",
+      "bytes": 478722
+    },
+    {
+      "module": "Mod16Project001",
+      "kind": "Project",
+      "start": 12,
+      "count": 1,
+      "claims": 5,
+      "groups": 5,
+      "sha256": "f204276430bec3f238d12dafd926b98f1dc029b17f6c2670e5a75b59ac462d65",
+      "bytes": 88303
+    },
+    {
+      "module": "Mod16Other000",
+      "kind": "Other",
+      "start": 0,
+      "count": 12,
+      "claims": 384,
+      "groups": 0,
+      "sha256": "0b9d85fb589ab78dc761af3a8f1cc28f16f04321fe21ff6c3d977aac0cf2ba39",
+      "bytes": 44934
+    },
+    {
+      "module": "Mod16Other001",
+      "kind": "Other",
+      "start": 12,
+      "count": 12,
+      "claims": 384,
+      "groups": 0,
+      "sha256": "aa668610fd593c02620402f8557272c638062c88d6bc4d4c0a1d5ddc418d0b77",
+      "bytes": 49515
+    },
+    {
+      "module": "Mod16Other002",
+      "kind": "Other",
+      "start": 24,
+      "count": 12,
+      "claims": 384,
+      "groups": 0,
+      "sha256": "dce5d8a2f42712feb1c261697eb91ce0ce446b18405873b82612637930d93650",
+      "bytes": 52675
+    },
+    {
+      "module": "Mod16Other003",
+      "kind": "Other",
+      "start": 36,
+      "count": 12,
+      "claims": 384,
+      "groups": 0,
+      "sha256": "ac98a8edc6f994cbe2c002ca17f80215b85f7a3d2959858e87e09bdc11dd0b90",
+      "bytes": 55684
+    },
+    {
+      "module": "Mod16Other004",
+      "kind": "Other",
+      "start": 48,
+      "count": 12,
+      "claims": 384,
+      "groups": 0,
+      "sha256": "6b1536f141094e2b4f54f45fa77434cb303cdda5659f93bb6a662777d572aa78",
+      "bytes": 55155
+    },
+    {
+      "module": "Mod16Other005",
+      "kind": "Other",
+      "start": 60,
+      "count": 12,
+      "claims": 384,
+      "groups": 0,
+      "sha256": "2e2e4efdde2243416199a675e13d4680ba2c4c46ba847aa0f5d8b4193938f300",
+      "bytes": 59563
+    },
+    {
+      "module": "Mod16Other006",
+      "kind": "Other",
+      "start": 72,
+      "count": 12,
+      "claims": 384,
+      "groups": 0,
+      "sha256": "d5f415cec614e291916867a05a5003b801a42c064c68ff47ae3b200ec7afb871",
+      "bytes": 64713
+    },
+    {
+      "module": "Mod16Other007",
+      "kind": "Other",
+      "start": 84,
+      "count": 12,
+      "claims": 102,
+      "groups": 0,
+      "sha256": "519d24fb181634224ab0479b7c9072931a5bee4bde533b8025bc876a07a9317d",
+      "bytes": 137119
+    },
+    {
+      "module": "Mod16Other008",
+      "kind": "Other",
+      "start": 96,
+      "count": 3,
+      "claims": 51,
+      "groups": 0,
+      "sha256": "e87e795b1e482b5291a934b2de790f555e4354e2798b9f9d8721c555abb7d625",
+      "bytes": 108249
+    }
+  ],
+  "rootsha256": "438593d2bfb53a6c602b53f2df2bfcb5fe13060f460ac8d63a3d248ab312173f",
+  "full_manifest_sha256": "f3af6a749fc38c17d3089b008c2215f9ba54fe8a56393c06c83eb1477772773d",
+  "note": "Full exact masks and source regenerated by generate_modular16.py from V6 ingredients; summary omits duplicate large bitsets."
+}

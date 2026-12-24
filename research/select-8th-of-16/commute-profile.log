@@ -1,0 +1,5 @@
+scanned 30000 simple refs 8883 seconds 3.5
+scanned 60000 simple refs 18442 seconds 7.7
+scanned 90000 simple refs 27478 seconds 13.7
+scanned 120000 simple refs 44802 seconds 21.1
+FINAL 145270 simple ref uses 58623 eligible targets 44123 all-simple targets 10854 results {'shared groups': 60810, 'shared queries': 427718, 'shared parents': 10341, 'shared whole': 0, 'any-use groups': 362902, 'any-use queries': 2033844, 'any-use parents': 43156, 'any-use whole': 1412, 'shared single-use groups': 46488} seconds 32.95
