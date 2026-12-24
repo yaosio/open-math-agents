@@ -1,0 +1,6 @@
+VERIFIED conditional marked upper certificate 273 {'ordinary upper anchors': 120, 'joins': 153} root ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8, 1, 25) weight 1
+Replayed checkpoint evidence 12 {'ordinary terminals': 8, 'ordinary joins': 4} source files 3
+Checkpoint sources: ['case38-checkpoint3-yes.json', 'depth10-hard-long-partial-yes.json', 'projection10-yes.json']
+VERIFIED conditional marked upper certificate 273 {'ordinary upper anchors': 120, 'joins': 153} root ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8, 1, 25) weight 1
+Replayed checkpoint evidence 12 {'ordinary terminals': 8, 'ordinary joins': 4} source files 3
+Checkpoint sources: ['case38-checkpoint3-yes.json', 'depth10-hard-long-partial-yes.json', 'projection10-yes.json']
