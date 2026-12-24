@@ -1,0 +1,7 @@
+'SelectionProjection.Certificate.WideGeneral.planeBatchGroup_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m2.814s
+user	0m1.986s
+sys	0m0.818s

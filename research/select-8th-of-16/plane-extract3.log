@@ -1,0 +1,28 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PlaneExtract.lean:19:46: warning: This simp argument is unused:
+  e
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_shiftLeft]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PlaneExtract.lean:22:48: warning: This simp argument is unused:
+  e
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_shiftLeft, hi, hn, show i < n + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PlaneExtract.lean:27:48: warning: This simp argument is unused:
+  e
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_shiftLeft, hi, hn.le, hfalse, show ¬i < n + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.WideGeneral.planeVertexValid_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.440s
+user	0m3.076s
+sys	0m1.361s

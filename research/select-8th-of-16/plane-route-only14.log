@@ -1,0 +1,5 @@
+'SelectionProjection.Certificate.PlaneBench.checkGather' depends on axioms: [propext]
+
+real	0m11.548s
+user	0m9.713s
+sys	0m1.803s

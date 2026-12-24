@@ -1,0 +1,5 @@
+'SelectionProjection.Certificate.ScalarBench.h4' depends on axioms: [propext]
+
+real	0m5.741s
+user	0m4.836s
+sys	0m0.944s

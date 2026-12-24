@@ -1,0 +1,19 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PlaneRect.lean:16:10: warning: This simp argument is unused:
+  List.getElem?_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.getElem?_range, i.isLt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PlaneRect.lean:16:28: warning: This simp argument is unused:
+  List.getElem?_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.getElem?_map, i.isLt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.WideGeneral.planeRect_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.713s
+user	0m2.373s
+sys	0m1.320s
