@@ -17,3 +17,5 @@ interval_potential.cpp computes the formula from ideals and counts of minimal av
 
 ## Further work
 Prove the token cardinality/histogram identity and a weighted variant if used in a formal numerical certificate. Seek a stronger bound or different proof architecture rather than adding this bound everywhere when it closes no additional whole states. Astra's separate seven-key asymmetric median witness is reported externally, not independently replayed here. Earlier internal small-case search also found both feasible and infeasible asymmetric cases.
+
+20:44 UTC: IntervalMarked.lean additionally verifies the restricted marked-low token subadditivity theorem, standard axioms only. The injection preserves membership in the original lower block; this supplies the weighted potential's central combinatorial inequality but not yet the final weighted pathwise theorem or numerical histogram bridge.
