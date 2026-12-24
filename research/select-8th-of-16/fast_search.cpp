@@ -54,8 +54,12 @@ bool usesym=true;
 void loadSym(){ifstream f("sym-oracle.bin",ios::binary);assert(f);char s[34];int count=0;while(f.read(s,34)){P p;p.n=(unsigned char)s[0];p.k=0;int t=(unsigned char)s[1];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)s[2+2*i]|((unsigned char)s[3+2*i]<<8);p.transpose();sym[hashraw(p)].push_back({p,t});count++;}cerr<<"symmetric states "<<count<<"\n";}
 int symLower(P p){int k=p.k;p.k=0;auto it=sym.find(hashraw(p));if(it==sym.end())return -1;for(auto&r:it->second)if(iso(p,r.p))return table[p.n][min(k,p.n+1-k)-1]-r.t;return -1;}
 
+struct ForwardRec{P p;int v;};unordered_map<H,vector<ForwardRec>> forwardDb;
+bool useforward=false;
+void loadForward(){ifstream f("forward-lower.bin",ios::binary);assert(f);char s[35];int n=0;while(f.read(s,35)){P p;p.n=(unsigned char)s[0];p.k=(unsigned char)s[1];int v=(unsigned char)s[2];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)s[3+2*i]|((unsigned char)s[4+2*i]<<8);p.transpose();forwardDb[hashp(p)].push_back({p,v});n++;}useforward=true;cerr<<"verified forward lower "<<n<<"\n";}
+int forwardBound(const P&p){if(!useforward)return -1;auto it=forwardDb.find(hashp(p));int v=-1;if(it!=forwardDb.end())for(auto&r:it->second)if(equiv(p,r.p))v=max(v,r.v);return v;}
 long long probes=0,kcachehits=0;
-int knownReduced(const P&p){if(p.solved())return 0;int e=extreme(p);if(e>=0)return e;if(p.n>12){if(usesym){int v=symLower(p);if(v>=0)return v;}int c=0;for(int i=0;i<p.n;i++){if(pc(p.a[i]|p.b[i])>1)return -1;c+=pc(p.a[i]);}return table[p.n][p.k-1]-c;}probes++;H h=hashp(p);auto it=lower_bound(oracle.begin(),oracle.end(),h,[](const Rec&a,H b){return a.h<b;});for(;it!=oracle.end()&&it->h==h;++it){if(it->n!=p.n||it->k!=p.k)continue;P q;q.n=it->n;q.k=it->k;copy(it->a.begin(),it->a.end(),q.a.begin());q.transpose();if(equiv(p,q))return it->v;}return -1;}
+int knownReduced(const P&p){if(p.solved())return 0;int e=extreme(p);if(e>=0)return e;if(p.n>12){int v=forwardBound(p);if(usesym)v=max(v,symLower(p));int c=0;for(int i=0;i<p.n;i++){if(pc(p.a[i]|p.b[i])>1)return v;c+=pc(p.a[i]);}return max(v,table[p.n][p.k-1]-c);}probes++;H h=hashp(p);auto it=lower_bound(oracle.begin(),oracle.end(),h,[](const Rec&a,H b){return a.h<b;});for(;it!=oracle.end()&&it->h==h;++it){if(it->n!=p.n||it->k!=p.k)continue;P q;q.n=it->n;q.k=it->k;copy(it->a.begin(),it->a.end(),q.a.begin());q.transpose();if(equiv(p,q))return it->v;}return -1;}
 // Bounded raw-label oracle cache: hash only indexes; full masks,
 // size and rank decide equality. A miss/eviction never affects answers.
 struct KC{array<U,16>a{};uint8_t n=0,k=0;int16_t v=-1;};
@@ -105,9 +109,10 @@ bool guard(P p,int b,int h){p=p.reduced();if(b<0)return true;if(p.solved())retur
  memo[key].push_back({p,b,h,result});return result;
 }
 P runner(bool chain){P p;p.n=16;p.k=8;for(int i=0;i<4;i++){int w=4*i;p=p.child(w,w+1).child(w,w+2).child(w+2,w+3);}p=p.child(2,6);p=chain?p.child(6,10):p.child(2,10);return p.child(10,14);}
-int main(int argc,char**argv){load("oracle.bin");string mode=argc>1?argv[1]:"runner";int h=argc>2?stoi(argv[2]):1;useproj=argc>3?stoi(argv[3])!=0:true;if(argc>4)maxremove=stoi(argv[4]);if(argc>5)usesym=stoi(argv[5])!=0;if(usesym)loadSym();if(argc>6)nodeLimit=stoll(argv[6]);auto start=chrono::steady_clock::now();P p;
+int main(int argc,char**argv){load("oracle.bin");string mode=argc>1?argv[1]:"runner";int h=argc>2?stoi(argv[2]):1;useproj=argc>3?stoi(argv[3])!=0:true;if(argc>4)maxremove=stoi(argv[4]);if(argc>5)usesym=stoi(argv[5])!=0;if(usesym)loadSym();if(argc>6)nodeLimit=stoll(argv[6]);if(argc>7&&stoi(argv[7]))loadForward();auto start=chrono::steady_clock::now();P p;
  if(mode=="root"){p.n=16;p.k=8;cout<<"root rejected "<<guard(p,28,h)<<endl;}
+ else if(mode=="quarter"){p.n=16;p.k=8;for(int w=0;w<16;w+=4)p=p.child(w,w+1).child(w+2,w+3).child(w,w+2);cout<<"quarter rejected "<<guard(p,16,h)<<endl;}
  else if(mode=="chain"||mode=="runner"){p=runner(mode=="chain").reduced();int survivors=0,n=0;for(int i=0;i<p.n;i++)for(int j=i+1;j<p.n;j++){if((p.a[i]|p.b[i])&bit(j))continue;n++;if(guard(p.child(i,j),12,h)||guard(p.child(j,i),12,h))continue;survivors++;}cout<<mode<<" comparisons "<<n<<" survivors "<<survivors<<endl;}
  else if(mode=="verify"){int checked=0;for(size_t i=0;i<oracle.size();i+=997){auto&r=oracle[i];P q;q.n=r.n;q.k=r.k;copy(r.a.begin(),r.a.end(),q.a.begin());q.transpose();int k=known(q);if(k!=r.v||staticlb(q)>k){cerr<<"mismatch "<<i<<" "<<k<<" "<<int(r.v)<<" static="<<staticlb(q)<<" n="<<q.n<<" k="<<q.k<<" masks=";for(int j=0;j<q.n;j++)cerr<<q.a[j]<<",";cerr<<endl;return 3;}checked++;}cout<<"verified "<<checked<<" ranks and static bounds"<<endl;}
- cout<<"nodes "<<nodes<<" hits "<<hits<<" probes "<<probes<<" known-cache-hits "<<kcachehits<<" cuts-pruned "<<cutPruned<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;struct rusage ru{};getrusage(RUSAGE_SELF,&ru);cout<<"peak_rss_KiB "<<ru.ru_maxrss<<endl;
+ cout<<"nodes "<<nodes<<" hits "<<hits<<" probes "<<probes<<" known-cache-hits "<<kcachehits<<" cuts-pruned "<<cutPruned<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;struct rusage ru{};getrusage(RUSAGE_SELF,&ru);cout<<"peak_rss_KiB "<<ru.ru_maxrss<<endl;return 0;
 }

@@ -1,0 +1,21 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+constructive nodes 10000 yes 278 no 5554
+progress nodes 10000 cache 9943 probes 1199351
+constructive nodes 20000 yes 625 no 9665
+progress nodes 20000 cache 19907 probes 2236734
+constructive nodes 30000 yes 801 no 15786
+constructive nodes 40000 yes 980 no 21278
+progress nodes 30000 cache 29849 probes 3254369
+constructive nodes 50000 yes 1282 no 26436
+progress nodes 40000 cache 39763 probes 4433238
+constructive nodes 60000 yes 1529 no 31157
+constructive nodes 70000 yes 1873 no 35390
+constructive nodes 80000 yes 2427 no 37963
+progress nodes 50000 cache 49622 probes 5612910
+constructive nodes 90000 yes 2765 no 42381
+progress nodes 60000 cache 59548 probes 6585535
+constructive nodes 100000 yes 3049 no 47518
+mode quarter horizon 5 result 0 nodes 100002 hits 154 yes 3049 no 47519 sec 60.5114
+peak_rss_KiB 85552

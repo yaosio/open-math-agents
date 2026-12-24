@@ -1,0 +1,28 @@
+processed 200 states 294 heap 94 {'symmetric': 282} sec 4.5
+processed 400 states 558 heap 158 {'symmetric': 546} sec 7.4
+processed 600 states 826 heap 226 {'symmetric': 764, 'other upper': 50} sec 9.9
+processed 800 states 1079 heap 279 {'symmetric': 958, 'other upper': 109} sec 12.2
+processed 1000 states 1398 heap 398 {'symmetric': 1173, 'other upper': 213} sec 14.3
+processed 1200 states 1898 heap 698 {'symmetric': 1426, 'other upper': 460} sec 16.8
+processed 1400 states 2296 heap 896 {'symmetric': 1659, 'other upper': 625} sec 19.3
+processed 1600 states 2794 heap 1194 {'symmetric': 1887, 'other upper': 895} sec 22.2
+processed 1800 states 3443 heap 1643 {'symmetric': 2084, 'other upper': 1347} sec 25.2
+processed 2000 states 3887 heap 1887 {'symmetric': 2289, 'other upper': 1586} sec 27.3
+processed 2200 states 4204 heap 2004 {'symmetric': 2395, 'other upper': 1797} sec 29.6
+processed 2400 states 4616 heap 2216 {'symmetric': 2549, 'other upper': 2055} sec 32.8
+processed 2600 states 5055 heap 2455 {'symmetric': 2705, 'other upper': 2338} sec 35.7
+processed 2800 states 5649 heap 2849 {'symmetric': 2858, 'other upper': 2779} sec 39.2
+processed 3000 states 6414 heap 3414 {'symmetric': 2968, 'other upper': 3434} sec 43.4
+processed 3200 states 6952 heap 3752 {'symmetric': 3076, 'other upper': 3864} sec 47.0
+processed 3400 states 7588 heap 4188 {'symmetric': 3216, 'other upper': 4360} sec 50.2
+processed 3600 states 8175 heap 4575 {'symmetric': 3389, 'other upper': 4774} sec 53.0
+processed 3800 states 8574 heap 4774 {'symmetric': 3562, 'other upper': 5000} sec 54.9
+processed 4000 states 8862 heap 4862 {'symmetric': 3694, 'other upper': 5156} sec 56.9
+processed 4200 states 9146 heap 4946 {'symmetric': 3785, 'other upper': 5349} sec 59.1
+processed 4400 states 9491 heap 5091 {'symmetric': 3963, 'other upper': 5516} sec 62.1
+processed 4600 states 9960 heap 5360 {'symmetric': 4053, 'other upper': 5895} sec 65.5
+processed 4800 states 10269 heap 5469 {'symmetric': 4114, 'other upper': 6143} sec 68.4
+processed 5000 states 10606 heap 5606 {'symmetric': 4192, 'other upper': 6402} sec 71.9
+processed 5200 states 11124 heap 5924 {'symmetric': 4277, 'other upper': 6835} sec 75.1
+processed 5400 states 11552 heap 6152 {'symmetric': 4346, 'other upper': 7194} sec 78.9
+done processed 5599 states 12000 heap 6401 {'symmetric': 4453, 'other upper': 7535} sec 82.0

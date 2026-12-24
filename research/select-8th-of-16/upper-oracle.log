@@ -1,0 +1,5 @@
+select_8th_of_16_29cmp_alt_dfpn.rs checked functions 2937 upper 29
+select_8th_of_16_29cmp.rs checked functions 252 upper 29
+select_7th_of_16_28cmp.rs checked functions 329 upper 28
+select_7th_of_16_28cmp_alt.rs checked functions 365 upper 28
+large normalized certified upper contracts 774

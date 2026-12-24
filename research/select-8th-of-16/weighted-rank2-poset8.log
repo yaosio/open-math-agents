@@ -1,0 +1,5 @@
+'WeightedRankTwo.measure_nonroot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRankTwo.measure_duel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRankTwo.terminal_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRankTwo.weighted_second_adversary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRankTwo.weighted_second_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

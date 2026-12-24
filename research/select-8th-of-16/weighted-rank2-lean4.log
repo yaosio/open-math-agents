@@ -1,0 +1,3 @@
+'WeightedRankTwo.duel_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRankTwo.loseChild_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRankTwo.weighted_path_bound' depends on axioms: [propext, Quot.sound]
