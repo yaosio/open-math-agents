@@ -1,0 +1,2 @@
+'SelectionProjection.upper_forcing_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.lower_forcing_row' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,72 @@
+=== component-cut-sample.log ===
+verified checkpoint lower 68377
+parents 5018 groups 57466 eligible 3149 hits 0 groupSaved 0 cuts 300132 lookups 300132 sec 0.626786
+=== bigcut-sample.log ===
+hit 0 146693 16 8 20 5 5 57344 4 17 baseline 1
+parents 1110 groups 13085 hits 1 groupSaved 5 additional 0 additional groups 0 tries 21927007 checked 4889426 sec 3.25508
+=== component-orbit-sample.log ===
+Counter({'old pairs': 227519, 'new pairs': 216024, 'groups': 57466, 'kept': 54223, 'parents': 5018, 'parents with new sym': 482}) group savings 3243 largest savings [((14, 16), 197), ((14, 17), 195), ((14, 15), 188), ((16, 20), 151), ((16, 18), 149), ((16, 21), 133), ((14, 18), 114), ((15, 16), 113), ((16, 19), 108), ((13, 15), 106), ((15, 18), 105), ((16, 15), 99)] sec 6.057816635002382
+=== auto-orbit-sample.log ===
+Counter({'old pairs': 227519, 'new pairs': 209865, 'groups': 57466, 'kept': 52556, 'parents': 5018, 'generators': 1686, 'parents with new sym': 956}) group savings 4910 sec 5.999246374005452
+largest group savings [((14, 15), 229, 950), ((14, 16), 222, 848), ((14, 17), 218, 763), ((16, 18), 174, 841), ((16, 20), 158, 739), ((15, 18), 151, 860), ((16, 21), 140, 541), ((13, 12), 139, 1179), ((15, 16), 132, 1013), ((14, 18), 123, 467), ((13, 13), 121, 496), ((16, 19), 118, 796), ((13, 15), 108, 245), ((16, 15), 107, 941), ((14, 13), 106, 1133), ((14, 14), 101, 1057), ((13, 16), 98, 190), ((15, 17), 95, 936), ((15, 15), 90, 1046), ((12, 12), 88, 1025)]
+=== firstmove-phi-sample.log ===
+hit 0 136044 13 7 4 3
+parents 5018 groups 57466 base 0 entire firstmove static hits 113 groupSaved 395 audit checks 3364 sec 5.749
+=== forcing-full.log ===
+parents 61038 groups 989516 eligible 51496 hits 0 groupSaved 0 calls 1247369 sec 0.710123
+=== forcing-sample.log ===
+hit 0 44655 14 7 24 1 force 0 bound 25
+parents 5018 groups 57466 eligible 3106 hits 89 groupSaved 844 calls 57114 sec 0.0285614
+=== near-symmetric-probe.log ===
+hit target 0 150200 source 0 150196 n 16 targetb 16 sourceb 17 groups 11 x 4 y 6 exactSym 0
+rows 145270 tries 9171300 candidates 9171300 exactSym 163629 hits 443 groups 5796 sec 15.9189
+=== near-symmetric-live.log ===
+substitutions 443 used 421 original 145270 1869806 live 145170 1863274 nodes saved 100 groups saved 6532
+=== reverse-forcing-probe.log ===
+hit target 0 150329 source 0 150320 n 16 b 20 g 18 x 1 y 11 full 1 exact 1
+rows 145270 tries 3203838 candidates 282881 earlier hits 447 groups 5974 noniso 351 later candidates 138319 sec 5.85226
+=== forcing-dependency-probe.log ===
+candidates 139209 independently safe targets 1086 potential groups 14344 ancestor visits 239115 cap 0 sec 0.0298601
+cycle fallback 4 used substitutions 991 live 144956 of 145270 groups 1869806 -> 1853504 saved 16302
+=== minmax-reverse-probe.log ===
+later target 0 150359 source 0 150361 n 16 b 26 g 6 cost 2 0:14 1:15
+tries 1231101 earlier 757 later 19960 sec 1.94402
+=== minmax-reverse-live.log ===
+candidates 159926 independently safe targets 1506 potential groups 20499 ancestor visits 5388354 cap 0 sec 0.211347
+cycle fallback 14 used substitutions 1279 live 144589 of 145270 groups 1869806 -> 1844388 saved 25418
+=== route-stage-sample.log ===
+groups Counter({'switches0': 957261, 'switches1': 946015, 'switches2': 820448, 'groups': 57466}) stage distribution [Counter({7: 27406, 6: 15443, 5: 6741, 4: 3486, 3: 2318, 2: 1219, 1: 546, 0: 307}), Counter({7: 27185, 6: 15618, 5: 6731, 4: 3510, 3: 2343, 2: 1224, 1: 548, 0: 307}), Counter({6: 25016, 5: 14329, 7: 8385, 4: 4995, 3: 2576, 2: 1310, 1: 548, 0: 307})] parent union stages [Counter({7: 4735, 5: 196, 6: 64, 4: 17, 3: 6}), Counter({7: 4735, 5: 196, 6: 62, 4: 18, 3: 6, 2: 1}), Counter({7: 4408, 6: 360, 5: 197, 4: 40, 3: 12, 2: 1})] sec 51.82677147300274
+=== target-pattern-profile.log ===
+groups 57466
+rowDistinct [(0, 66), (1, 1280), (2, 3535), (3, 6382), (4, 10371), (5, 13914), (6, 12322), (7, 6524), (8, 2074), (9, 778), (10, 180), (11, 39), (12, 1)]
+minRowCol [(0, 66), (1, 1280), (2, 3626), (3, 6789), (4, 11007), (5, 14590), (6, 12390), (7, 5188), (8, 1664), (9, 684), (10, 150), (11, 32)]
+twins [(1, 66), (3, 1280), (4, 197), (5, 2874), (6, 1717), (7, 5168), (8, 5081), (9, 8083), (10, 9151), (11, 11402), (12, 7353), (13, 1928), (14, 1575), (15, 1199), (16, 392)]
+size [(4, 1), (5, 162), (6, 694), (7, 1329), (8, 3112), (9, 4462), (10, 7186), (11, 12297), (12, 17330), (13, 1193), (14, 2808), (15, 3888), (16, 3004)]
+edges [(0, 66), (1, 118), (2, 918), (3, 1636), (4, 1776), (5, 2295), (6, 3128), (7, 3598), (8, 4450), (9, 4773), (10, 4730), (11, 4698), (12, 4252), (13, 4163), (14, 3636), (15, 3082), (16, 2512), (17, 1903), (18, 1579), (19, 1069), (20, 886), (21, 583), (22, 366), (23, 257), (24, 194), (25, 150), (26, 117), (27, 89), (28, 77), (29, 62), (30, 53), (31, 46), (32, 31), (33, 23), (34, 35), (35, 33), (36, 20), (37, 17), (38, 6), (39, 8), (40, 14), (41, 3), (42, 4), (43, 3), (44, 3), (45, 2), (46, 2)]
+=== biclique-cover-profile.log ===
+group rectangle counts [(0, 66), (1, 1280), (2, 3656), (3, 6819), (4, 11125), (5, 14646), (6, 12294), (7, 5100), (8, 1650), (9, 666), (10, 135), (11, 29)] parent max [(1, 15), (2, 65), (3, 242), (4, 600), (5, 882), (6, 1150), (7, 1173), (8, 495), (9, 278), (10, 94), (11, 24)] cache CacheInfo(hits=36197, misses=21269, maxsize=150000, currsize=21269) sec 9.072275037004147
+=== marked15-fullindex.log ===
+verified checkpoint lower 68377
+marked pilot n=15 k=8 mask=1 weight=1 b=27 result UNKNOWN pn 2157 dn 413774829 nodes 5000000 exp 83120 visits 473498 hits 3276914 yes 38131 no 23442 markerProjected 12708 markerDischargedKnown 47217 markerOrdinaryTight 310984
+=== astra-opening-full.log ===
+row 0 150360 16 8 27 3 32768 15:0
+parents 61038 groups 989516 full 0 rowParents 6641 vertices 11082 sec 11.9945
+=== astra-height2-full.log ===
+row 0 150360 16 8 27 3 32768 15:0
+parents 61038 full 0 rowParents 796
+=== astra-root-live.log ===
+anchors {(0, 44655), (0, 73008)} changed parents 1031 direct removed groups 2743 live 144574 groups 1857743 original groups 1869806 net savings 12063
+=== astra-height2-root-live.log ===
+anchors {(0, 44655), (0, 73008)} changed parents 131 direct removed groups 581 live 144915 groups 1864053 original groups 1869806 net savings 5753
+=== astra-row-full-savings.log ===
+Counter({'groups': 989516, 'row queries total': 452753, 'row queries removed': 87095, 'parents': 61038, 'row parents': 6641, 'removed groups': 2743, 'full via rows': 1})
+largest strata savings [((15, 16), 501, 34383), ((15, 17), 431, 11140), ((15, 15), 360, 85471), ((15, 18), 269, 2808), ((16, 19), 263, 3907), ((16, 18), 251, 8946), ((16, 20), 191, 1573), ((15, 14), 91, 160612), ((15, 19), 89, 389), ((16, 21), 83, 541), ((16, 17), 68, 16726), ((16, 22), 49, 238), ((16, 16), 29, 25808), ((16, 23), 28, 97), ((16, 24), 14, 44), ((15, 20), 6, 27), ((16, 25), 6, 19), ((15, 13), 5, 210795), ((16, 26), 4, 9), ((15, 12), 3, 173198)]
+=== astra-height2-full-savings.log ===
+Counter({'groups': 989516, 'parents': 61038, 'row queries total': 47142, 'row queries removed': 8870, 'row parents': 796, 'removed groups': 581, 'full via rows': 1})
+largest strata savings [((16, 19), 126, 3907), ((16, 20), 110, 1573), ((16, 18), 94, 8946), ((16, 21), 49, 541), ((15, 17), 43, 11140), ((15, 18), 43, 2808), ((16, 22), 32, 238), ((15, 16), 22, 34383), ((15, 19), 18, 389), ((16, 23), 15, 97), ((16, 24), 11, 44), ((16, 25), 6, 19), ((16, 26), 4, 9), ((16, 17), 3, 16726), ((15, 15), 2, 85471), ((15, 20), 2, 27), ((16, 27), 1, 3), ((15, 13), 0, 210795), ((15, 14), 0, 160612), ((15, 11), 0, 87265)]
+=== astra-row-savings.log ===
+Counter({'groups': 57466, 'row queries total': 39610, 'row queries removed': 11583, 'parents': 5018, 'removed groups': 2223, 'row parents': 1115, 'full parents': 126})
+largest strata savings [((14, 17), 287, 763), ((14, 18), 232, 467), ((13, 16), 144, 190), ((13, 15), 140, 245), ((14, 19), 139, 207), ((14, 16), 132, 848), ((16, 20), 97, 739), ((15, 19), 89, 389), ((16, 21), 83, 541), ((13, 17), 82, 102), ((14, 20), 72, 87), ((15, 18), 72, 860), ((13, 14), 68, 255), ((13, 18), 52, 58), ((16, 22), 49, 238), ((16, 19), 32, 796), ((13, 19), 31, 31), ((14, 21), 30, 30), ((16, 23), 28, 97), ((13, 13), 25, 496)]
+=== astra-height2-savings.log ===
+Counter({'groups': 57466, 'row queries total': 18596, 'parents': 5018, 'row queries removed': 4422, 'removed groups': 1183, 'row parents': 629, 'full parents': 86})
+largest strata savings [((14, 17), 134, 763), ((14, 18), 133, 467), ((14, 19), 91, 207), ((13, 16), 86, 190), ((16, 20), 64, 739), ((13, 17), 63, 102), ((14, 16), 60, 848), ((14, 20), 57, 87), ((13, 15), 54, 245), ((16, 21), 49, 541), ((13, 18), 42, 58), ((16, 22), 32, 238), ((13, 19), 26, 31), ((14, 21), 26, 30), ((15, 19), 18, 389), ((16, 23), 15, 97), ((9, 9), 14, 230), ((9, 10), 14, 67), ((13, 20), 14, 14), ((16, 18), 14, 841)]

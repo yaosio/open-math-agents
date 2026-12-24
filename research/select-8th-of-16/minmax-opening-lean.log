@@ -1,0 +1,5 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/MinMaxOpening.lean:86:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SelectionProjection.minMaxForce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.bipartite_edge_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
