@@ -1,0 +1,15 @@
+{
+  "proof": "prefix-case-34-priority-no.json",
+  "proof_sha256": "d3c61a22dfe335775e2ba1ddc70d6472039ca7c8422be66fb94fa7b256c216df",
+  "log_sha256": "6cf63107c2068a313d1a6113c5494b0f7d396ffa43bcb30fa99b620511c2d463",
+  "nodes": 4005,
+  "kind": "no",
+  "lower_records": [
+    111318,
+    114677
+  ],
+  "upper_records": [
+    7639,
+    7639
+  ]
+}

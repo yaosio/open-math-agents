@@ -1,12 +1,12 @@
 """Check the reference mapping from individually verified smaller NO
 targets to tight-cut exclusions in a larger state. No claim that a
 target is NO unless its separate proof is verified."""
-import sys,json,collections,pathlib,re,gzip
+import sys,json,collections,pathlib,re,gzip,os
 from forward_lower import same
 from projection_bound import add,below,induced,bits
 from disk_oracle import normalize
 from max_deletion_constraints import lb
-D=json.load(open('projection-targets.json'))['targets'];covered=collections.defaultdict(set)
+D=json.load(open(os.environ.get("SELECTION_PROJECTION_TARGETS","projection-targets.json")))['targets'];covered=collections.defaultdict(set)
 ids=[]
 roots=[]
 for path in sys.argv[1:]:
@@ -28,4 +28,4 @@ for path,r in roots:
   assert same(W,j,tuple(t['P']),t['k'])
   covered[filename].add((x,y))
 print('VERIFIED',len(ids),'target-to-tight-cut mappings:',{k:len(v) for k,v in covered.items()},flush=True)
-json.dump({'ids':ids,'covered':{k:sorted(v) for k,v in covered.items()}},open('projection-verified-cover.json','w'),separators=(',',':'))
+json.dump({'ids':ids,'covered':{k:sorted(v) for k,v in covered.items()}},open(os.environ.get("PROJECTION_COVER_OUTPUT","projection-verified-cover.json"),"w"),separators=(',',':'))

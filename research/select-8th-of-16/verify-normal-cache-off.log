@@ -1,0 +1,27 @@
+checked 100 of 2678 sec 2.0
+checked 200 of 2678 sec 3.7
+checked 300 of 2678 sec 5.2
+checked 400 of 2678 sec 6.4
+checked 500 of 2678 sec 7.9
+checked 600 of 2678 sec 9.3
+checked 700 of 2678 sec 11.1
+checked 800 of 2678 sec 12.2
+checked 900 of 2678 sec 14.0
+checked 1000 of 2678 sec 15.4
+checked 1100 of 2678 sec 17.1
+checked 1200 of 2678 sec 18.5
+checked 1300 of 2678 sec 20.1
+checked 1400 of 2678 sec 21.4
+checked 1500 of 2678 sec 23.3
+checked 1600 of 2678 sec 25.1
+checked 1700 of 2678 sec 27.6
+checked 1800 of 2678 sec 29.8
+checked 1900 of 2678 sec 30.9
+checked 2000 of 2678 sec 31.9
+checked 2100 of 2678 sec 33.0
+checked 2200 of 2678 sec 35.0
+checked 2300 of 2678 sec 36.9
+checked 2400 of 2678 sec 38.9
+checked 2500 of 2678 sec 39.9
+checked 2600 of 2678 sec 42.3
+VERIFIED conditional refutation 2678 nodes {'tight moves': 206214, 'child refutations': 4402, 'direct': 38} sec 43.46

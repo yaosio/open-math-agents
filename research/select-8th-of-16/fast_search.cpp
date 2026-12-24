@@ -59,14 +59,15 @@ bool useforward=false;
 long long checkpointHits=0;
 void loadForwardFile(const char*fn,bool ischeckpoint){ifstream f(fn,ios::binary);assert(f);char s[35];int n=0;while(f.read(s,35)){P p;p.n=(unsigned char)s[0];p.k=(unsigned char)s[1];int v=(unsigned char)s[2];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)s[3+2*i]|((unsigned char)s[4+2*i]<<8);p.transpose();forwardDb[hashp(p)].push_back({p,v,ischeckpoint});n++;}useforward=true;cerr<<(ischeckpoint?"verified checkpoint lower ":"verified forward lower ")<<n<<"\n";}
 void loadForward(){const char*fn=getenv("SELECTION_FORWARD");loadForwardFile(fn?fn:"forward-lower.bin",false);if(const char*ex=getenv("SELECTION_FORWARD_EXTRA"))loadForwardFile(ex,true);}
-int forwardBound(const P&p){if(!useforward)return -1;auto it=forwardDb.find(hashp(p));int v=-1;if(it!=forwardDb.end())for(auto&r:it->second)if(equiv(p,r.p)){v=max(v,r.v);if(r.checkpoint)checkpointHits++;}return v;}
+int forwardBound(const P&p,H ph=0,bool has=false){if(!useforward)return -1;auto it=forwardDb.find(has?ph:hashp(p));int v=-1;if(it!=forwardDb.end())for(auto&r:it->second)if(equiv(p,r.p)){v=max(v,r.v);if(r.checkpoint)checkpointHits++;}return v;}
 long long probes=0,kcachehits=0;
-int knownReduced(const P&p){if(p.solved())return 0;int e=extreme(p);if(e>=0)return e;if(p.n>12){int v=forwardBound(p);if(usesym)v=max(v,symLower(p));int c=0;for(int i=0;i<p.n;i++){if(pc(p.a[i]|p.b[i])>1)return v;c+=pc(p.a[i]);}return max(v,table[p.n][p.k-1]-c);}probes++;H h=hashp(p);auto it=lower_bound(oracle.begin(),oracle.end(),h,[](const Rec&a,H b){return a.h<b;});for(;it!=oracle.end()&&it->h==h;++it){if(it->n!=p.n||it->k!=p.k)continue;P q;q.n=it->n;q.k=it->k;copy(it->a.begin(),it->a.end(),q.a.begin());q.transpose();if(equiv(p,q))return it->v;}return -1;}
+int knownReduced(const P&p,H ph=0,bool has=false){if(p.solved())return 0;int e=extreme(p);if(e>=0)return e;if(p.n>12){int v=forwardBound(p,ph,has);if(usesym)v=max(v,symLower(p));int c=0;for(int i=0;i<p.n;i++){if(pc(p.a[i]|p.b[i])>1)return v;c+=pc(p.a[i]);}return max(v,table[p.n][p.k-1]-c);}probes++;H h=has?ph:hashp(p);auto it=lower_bound(oracle.begin(),oracle.end(),h,[](const Rec&a,H b){return a.h<b;});for(;it!=oracle.end()&&it->h==h;++it){if(it->n!=p.n||it->k!=p.k)continue;P q;q.n=it->n;q.k=it->k;copy(it->a.begin(),it->a.end(),q.a.begin());q.transpose();if(equiv(p,q))return it->v;}return -1;}
 // Bounded raw-label oracle cache: hash only indexes; full masks,
 // size and rank decide equality. A miss/eviction never affects answers.
 struct KC{array<U,16>a{};uint8_t n=0,k=0;int16_t v=-1;};
 vector<KC> kc(1u<<18);
-int known(P p){p=p.reduced();H h=p.n*32+p.k;for(int i=0;i<p.n;i++)h=(h^p.a[i])*0x9e3779b185ebca87ULL;auto &e=kc[mix(h)&(kc.size()-1)];if(e.n==p.n&&e.k==p.k&&e.a==p.a){kcachehits++;return e.v;}int v=knownReduced(p);e={p.a,uint8_t(p.n),uint8_t(p.k),int16_t(v)};return v;}
+int knownFromReduced(const P&p,H ph=0,bool has=false){H h=p.n*32+p.k;for(int i=0;i<p.n;i++)h=(h^p.a[i])*0x9e3779b185ebca87ULL;auto &e=kc[mix(h)&(kc.size()-1)];if(e.n==p.n&&e.k==p.k&&e.a==p.a){kcachehits++;return e.v;}int v=knownReduced(p,ph,has);e={p.a,uint8_t(p.n),uint8_t(p.k),int16_t(v)};return v;}
+int known(P p){return knownFromReduced(p.reduced());}
 bool scanAllMasks=false,useIdealMasks=false,adaptiveIdealMasks=false;
 unsigned nextSameCardinality(unsigned L,unsigned full){
  if(!L)return full+1;unsigned c=L&(-L),r=L+c;

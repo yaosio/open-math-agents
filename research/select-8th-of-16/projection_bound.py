@@ -33,7 +33,7 @@ def induced(P,S):
 def reduce(P,k):
  n=len(P);b=below(P);D=sum(1<<x for x in range(n) if P[x].bit_count()>n-k)
  U=sum(1<<x for x in range(n) if b[x].bit_count()>=k)
- return induced(P,((1<<n)-1)&~(D|U)),k-D.bit_count()
+ return (P,k) if not (D|U) else (induced(P,((1<<n)-1)&~(D|U)),k-D.bit_count())
 def solved(P,k):
  return any(below(P)[x].bit_count()==k-1 and P[x].bit_count()==len(P)-k for x in range(len(P)))
 @lru_cache(None)

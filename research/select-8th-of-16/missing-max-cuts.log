@@ -1,0 +1,17 @@
+prefix-case-33.txt max 5 tight or stronger 17
+prefix-case-33.txt max 11 tight or stronger 17
+prefix-case-33.txt max 13 tight or stronger 17
+prefix-case-33.txt max 14 tight or stronger 16
+prefix-case-33.txt max 15 tight or stronger 16
+prefix-case-35.txt max 11 tight or stronger 17
+prefix-case-35.txt max 13 tight or stronger 17
+prefix-case-35.txt max 14 tight or stronger 16
+prefix-case-35.txt max 15 tight or stronger 16
+TARGET 0 16 14 None [('prefix-case-33.txt', 3, 0)]
+TARGET 1 16 14 None [('prefix-case-33.txt', 7, 0)]
+TARGET 2 16 16 None [('prefix-case-33.txt', 9, 0)]
+TARGET 3 16 13 None [('prefix-case-35.txt', 1, 0)]
+TARGET 4 16 14 None [('prefix-case-35.txt', 3, 0)]
+TARGET 5 16 14 None [('prefix-case-35.txt', 5, 0)]
+TARGET 6 16 14 None [('prefix-case-35.txt', 7, 0)]
+TARGET 7 16 16 None [('prefix-case-35.txt', 9, 0)]

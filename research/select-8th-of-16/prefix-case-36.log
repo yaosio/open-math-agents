@@ -1,0 +1,30 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 55084
+verified forward lower 103482
+expansions 100 nodes 5799 yes 4 no 518
+expansions 200 nodes 12886 yes 16 no 964
+expansions 300 nodes 19871 yes 23 no 1239
+expansions 400 nodes 25900 yes 45 no 1477
+expansions 500 nodes 31566 yes 61 no 1635
+expansions 600 nodes 37251 yes 73 no 1809
+expansions 700 nodes 43523 yes 94 no 1959
+expansions 800 nodes 50772 yes 106 no 2099
+expansions 900 nodes 57907 yes 121 no 2286
+expansions 1000 nodes 65185 yes 139 no 2512
+expansions 1100 nodes 72488 yes 159 no 2843
+expansions 1200 nodes 77259 yes 167 no 3169
+expansions 1300 nodes 83783 yes 195 no 3442
+expansions 1400 nodes 92307 yes 243 no 3776
+expansions 1500 nodes 99933 yes 270 no 4160
+expansions 1600 nodes 108581 yes 313 no 4636
+expansions 1700 nodes 116142 yes 350 no 5053
+expansions 1800 nodes 124928 yes 387 no 5465
+expansions 1900 nodes 134359 yes 430 no 6019
+expansions 2000 nodes 143698 yes 519 no 6570
+case pn 36028797018963968 dn 0 result NO nodes 145836 expansions 2024 visits 23753 hits 118118 yes 537 no 6687 tight cuts 8718 forbidden 50519 compact nodes 0 freed edge bytes 0 checkpoint hits 0 twin skipped 1024 representative pairs 133581 sec 14.1579
+peak_rss_KiB 134740
+NO proof nodes 5639 roots 1 file saved
+NO proof nodes 5678 roots 2000 file saved
+No new large upper checkpoint targets

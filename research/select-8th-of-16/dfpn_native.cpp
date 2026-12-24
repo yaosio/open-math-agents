@@ -13,7 +13,8 @@ unordered_map<H,vector<UpperRec>> upperDb;
 vector<UpperRec> upperRows[17][9];
 void loadUpper(){ifstream f("upper-oracle.bin",ios::binary);assert(f);char s[35];int n=0;while(f.read(s,35)){P p;p.n=(unsigned char)s[0];p.k=(unsigned char)s[1];int v=(unsigned char)s[2];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)s[3+2*i]|((unsigned char)s[4+2*i]<<8);p.transpose();upperDb[hashp(p)].push_back({p,v});upperRows[p.n][p.k].push_back({p,v});n++;}cerr<<"upper contracts "<<n<<"\n";}
 void loadBack(){const char* fn=getenv("SELECTION_UPPER");ifstream f(fn?fn:"backward-upper.bin",ios::binary);assert(f);char s[35];int n=0;while(f.read(s,35)){P p;p.n=(unsigned char)s[0];p.k=(unsigned char)s[1];int v=(unsigned char)s[2];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)s[3+2*i]|((unsigned char)s[4+2*i]<<8);p.transpose();upperDb[hashp(p)].push_back({p,v});n++;}cerr<<"verified backward upper contracts "<<n<<"\n";}
-int upper(P p){p=p.reduced();if(p.solved())return 0;int e=extreme(p);if(e>=0)return e;if(p.n<=12){int v=known(p);if(v>=0)return v;}int best=p.n<16?table[p.n][p.k-1]:(p.k==8?29:(p.k==7?28:p.n*(p.n-1)/2));auto it=upperDb.find(hashp(p));if(it!=upperDb.end())for(auto &r:it->second)if(equiv(p,r.p))best=min(best,r.v);return best;}
+int upperReduced(const P&p,H ph=0,bool has=false){if(p.solved())return 0;int e=extreme(p);if(e>=0)return e;if(p.n<=12){int v=knownFromReduced(p,ph,has);if(v>=0)return v;}int best=p.n<16?table[p.n][p.k-1]:(p.k==8?29:(p.k==7?28:p.n*(p.n-1)/2));auto it=upperDb.find(has?ph:hashp(p));if(it!=upperDb.end())for(auto &r:it->second)if(equiv(p,r.p))best=min(best,r.v);return best;}
+int upper(P p){return upperReduced(p.reduced());}
 // Q -> P is a one-way order embedding (bijection), establishing
 // that a verified Q algorithm is also correct on the stronger P state.
 bool embrec(const P&q,const P&p,U left,array<U,16>c){
@@ -60,15 +61,15 @@ struct CompactGuard{Node*n;~CompactGuard(){
  compactNodes++;compactBytes+=n->edges.capacity()*sizeof(Edge);vector<Edge>().swap(n->edges);
 }};
 long long expansion=0,visits=0,ttHits=0,termYes=0,termNo=0;size_t poolLimit=200000;
-bool abortSearch=false,usemodel=true,weakAND=false;chrono::steady_clock::time_point deadline;
+bool abortSearch=false,usemodel=true,weakAND=false,reuseHash=false;chrono::steady_clock::time_point deadline;
 Node* getNode(P p,int b){
- p=p.reduced();H h=mix(hashp(p)+mix(uint64_t(b+40)));auto it=tt.find(h);
+ p=p.reduced();H ph=hashp(p),h=mix(ph+mix(uint64_t(b+40)));auto it=tt.find(h);
  if(it!=tt.end())for(Node*n:it->second)if(n->budget==b&&equiv(n->p,p)){ttHits++;return n;}
  if(pool.size()>=poolLimit||(pool.size()%500==0&&chrono::steady_clock::now()>deadline)){abortSearch=true;return nullptr;}
  pool.push_back(Node{p,b,1,1,false,false,{}});Node*n=&pool.back();tt[h].push_back(n);
  if(b<0){n->pn=INF;n->dn=0;termNo++;return n;}
  if(p.solved()){n->pn=0;n->dn=INF;termYes++;return n;}
- int ub=upper(p),lb=known(p);
+ int ub=reuseHash?upperReduced(p,ph,true):upper(p),lb=reuseHash?knownFromReduced(p,ph,true):known(p);
  if(ub<=b){n->pn=0;n->dn=INF;termYes++;return n;}
  if(lb>b){n->pn=INF;n->dn=0;termNo++;return n;}
  H compat=0,phi=0;int st=staticlb(p,&compat,&phi);lb=max(lb,st);
@@ -308,7 +309,7 @@ int audit(){
 #ifndef DFPN_LIBRARY
 int main(int argc,char**argv){
  load("oracle.bin");loadSym();loadUpper();loadBack();loadForward();
- string mode=argc>1?argv[1]:"quarter";orbitPrune=getenv("SELECTION_NO_ORBIT")==nullptr;compactSolved=getenv("SELECTION_COMPACT")!=nullptr;scanAllMasks=getenv("SELECTION_SCAN_ALL_MASKS")!=nullptr;useIdealMasks=getenv("SELECTION_IDEAL_MASKS")!=nullptr;adaptiveIdealMasks=getenv("SELECTION_ADAPTIVE_IDEALS")!=nullptr;if(mode=="audit")return audit();if(argc>2)poolLimit=stoull(argv[2]);int sec=argc>3?stoi(argv[3]):120;if(argc>4)usetight=stoi(argv[4])!=0;if(argc>5)usemodel=stoi(argv[5])!=0;if(argc>6)weakAND=stoi(argv[6])!=0;
+ string mode=argc>1?argv[1]:"quarter";orbitPrune=getenv("SELECTION_NO_ORBIT")==nullptr;compactSolved=getenv("SELECTION_COMPACT")!=nullptr;scanAllMasks=getenv("SELECTION_SCAN_ALL_MASKS")!=nullptr;useIdealMasks=getenv("SELECTION_IDEAL_MASKS")!=nullptr;adaptiveIdealMasks=getenv("SELECTION_ADAPTIVE_IDEALS")!=nullptr;reuseHash=getenv("SELECTION_REUSE_HASH")!=nullptr;if(mode=="audit")return audit();if(argc>2)poolLimit=stoull(argv[2]);int sec=argc>3?stoi(argv[3]):120;if(argc>4)usetight=stoi(argv[4])!=0;if(argc>5)usemodel=stoi(argv[5])!=0;if(argc>6)weakAND=stoi(argv[6])!=0;
  P p;int b;
  if(mode=="case"){const char*fn=getenv("SELECTION_CASE");assert(fn);ifstream f(fn);assert(f);f>>p.n>>p.k>>b;for(int i=0;i<p.n;i++){unsigned a;f>>a;p.a[i]=U(a);}p.transpose();}
  else if(mode=="quarter"){p.n=16;p.k=8;b=16;for(int i=0;i<4;i++){int w=4*i;p=p.child(w,w+1).child(w+2,w+3).child(w,w+2);}}
