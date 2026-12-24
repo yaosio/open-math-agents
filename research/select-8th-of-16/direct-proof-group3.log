@@ -1,0 +1,14 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/DirectProofGroup.lean:14:5: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'SelectionProjection.Certificate.WideGeneral.makeProvedGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.checkedDirectGroups' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.035s
+user	0m2.986s
+sys	0m1.036s
