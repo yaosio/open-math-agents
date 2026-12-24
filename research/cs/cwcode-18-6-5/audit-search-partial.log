@@ -3,9 +3,9 @@
   "representatives": 185619,
   "simple_survivors": 185618,
   "point_survivors": 110695,
-  "branch_unknown": 19254,
-  "third_audited": 7000,
+  "branch_unknown": 20865,
+  "third_audited": 9000,
   "third_unknown": 0,
-  "third_nodes": 229797365,
+  "third_nodes": 319133609,
   "all_cases_accounted": false
 }

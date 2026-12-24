@@ -1,0 +1,10 @@
+sample 100 refuted 100 alive 0 nodes 947404 timeouts 0
+sample 200 refuted 200 alive 0 nodes 1911777 timeouts 0
+sample 300 refuted 300 alive 0 nodes 3180496 timeouts 0
+sample 400 refuted 400 alive 0 nodes 4942853 timeouts 0
+sample 500 refuted 500 alive 0 nodes 6173682 timeouts 0
+TOTAL 500 refuted 500 alive 0 nodes 6173682 timeouts 0
+cliques 5 count 46
+cliques 6 count 151
+cliques 7 count 244
+cliques 8 count 59

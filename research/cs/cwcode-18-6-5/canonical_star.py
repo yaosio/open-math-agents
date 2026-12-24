@@ -9,9 +9,6 @@ Enumerate matrix isomorphism types exactly under row/old-group permutations.
 """
 import itertools,collections,sys,json,time,os
 os.environ.setdefault('OMP_NUM_THREADS','1');os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
-import numpy as np
-from scipy.optimize import milp, Bounds, LinearConstraint
-from scipy.sparse import csc_matrix
 from canonical_pair import COMMON,subsets,XY
 X=1<<16;Y=1<<17
 
@@ -38,6 +35,8 @@ def cases():
     for rs in matrices(4,4,[3]*4+[1]):yield 'in-group',rs,materialize(rs,[range(3*i,3*i+3) for i in range(1,5)]+[[15]],0)
 
 def build(z,fixed):
+    import numpy as np
+    from scipy.sparse import csc_matrix
     forbidden={t for b in fixed for t in subsets(b,3)};cand=[]
     for s in itertools.combinations(range(18),5):
         b=sum(1<<i for i in s)
@@ -59,6 +58,8 @@ def build(z,fixed):
     A=csc_matrix((vv,(rr,cc)),shape=(nr,len(cand)));return cand,A,np.array(lo),np.array(hi)
 
 def main():
+    import numpy as np
+    from scipy.optimize import milp, Bounds, LinearConstraint
     cs=list(cases());print('canonical cases',collections.Counter(t for t,_,_ in cs),flush=True)
     for i,(kind,rs,(z,fixed)) in enumerate(cs):
         c,A,lo,hi=build(z,fixed);print('case',i,kind,rs,'fixed',len(fixed),'candidates',len(c),flush=True)

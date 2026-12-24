@@ -1,0 +1,16 @@
+{"case": [23, 68, 385431], "returncode": 0, "output": "{\"glue\": [23, 68, 385431], \"candidates\": 210, \"verdict\": false, \"seconds\": 1.2058362160169054}", "error": "", "seconds": 1.41}
+{"case": [41, 75, 19772771], "returncode": 0, "output": "{\"glue\": [41, 75, 19772771], \"candidates\": 201, \"verdict\": false, \"seconds\": 0.9621282169828191}", "error": "", "seconds": 1.33}
+{"case": [24, 24, 5857799], "returncode": 0, "output": "{\"glue\": [24, 24, 5857799], \"candidates\": 201, \"verdict\": false, \"seconds\": 0.46555645400076173}", "error": "", "seconds": 0.68}
+{"case": [29, 79, 25730068], "returncode": 0, "output": "{\"glue\": [29, 79, 25730068], \"candidates\": 209, \"verdict\": false, \"seconds\": 1.2245903260190971}", "error": "", "seconds": 1.38}
+{"case": [29, 56, 13331776], "returncode": 0, "output": "{\"glue\": [29, 56, 13331776], \"candidates\": 192, \"verdict\": false, \"seconds\": 0.729129865008872}", "error": "", "seconds": 0.84}
+{"case": [23, 68, 617742], "returncode": 0, "output": "{\"glue\": [23, 68, 617742], \"candidates\": 205, \"verdict\": false, \"seconds\": 1.2934454260102939}", "error": "", "seconds": 1.58}
+{"case": [29, 68, 19133518], "returncode": 0, "output": "{\"glue\": [29, 68, 19133518], \"candidates\": 204, \"verdict\": false, \"seconds\": 1.1266632399929222}", "error": "", "seconds": 1.26}
+{"case": [45, 48, 20423427], "returncode": 0, "output": "{\"glue\": [45, 48, 20423427], \"candidates\": 212, \"verdict\": false, \"seconds\": 6.418937436013948}", "error": "", "seconds": 6.57}
+{"case": [22, 48, 6382134], "returncode": 0, "output": "{\"glue\": [22, 48, 6382134], \"candidates\": 215, \"verdict\": false, \"seconds\": 1.513872846000595}", "error": "", "seconds": 1.68}
+{"case": [29, 78, 4866393], "returncode": 0, "output": "{\"glue\": [29, 78, 4866393], \"candidates\": 219, \"verdict\": false, \"seconds\": 1.026464438997209}", "error": "", "seconds": 1.18}
+{"case": [21, 72, 5792022], "returncode": 0, "output": "{\"glue\": [21, 72, 5792022], \"candidates\": 210, \"verdict\": false, \"seconds\": 2.0320264830079395}", "error": "", "seconds": 2.23}
+{"case": [14, 73, 7386965], "returncode": 0, "output": "{\"glue\": [14, 73, 7386965], \"candidates\": 205, \"verdict\": false, \"seconds\": 5.6624245819984935}", "error": "", "seconds": 5.82}
+{"case": [25, 67, 210621], "returncode": 0, "output": "{\"glue\": [25, 67, 210621], \"candidates\": 188, \"verdict\": false, \"seconds\": 0.5054590180225205}", "error": "", "seconds": 0.66}
+{"case": [27, 77, 7402003], "returncode": 0, "output": "{\"glue\": [27, 77, 7402003], \"candidates\": 205, \"verdict\": false, \"seconds\": 5.346202490007272}", "error": "", "seconds": 5.49}
+{"case": [29, 72, 22253049], "returncode": 0, "output": "{\"glue\": [29, 72, 22253049], \"candidates\": 193, \"verdict\": false, \"seconds\": 0.895241628983058}", "error": "", "seconds": 1.03}
+{"case": [24, 49, 3435120], "returncode": 0, "output": "{\"glue\": [24, 49, 3435120], \"candidates\": 221, \"verdict\": false, \"seconds\": 1.8970235330052674}", "error": "", "seconds": 2.05}

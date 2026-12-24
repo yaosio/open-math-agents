@@ -8,13 +8,12 @@ five triples with one point left over. All valid 70 codes can be relabeled this 
 import os
 os.environ.setdefault('OMP_NUM_THREADS','1');os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
 import itertools,json,time,warnings,sys
-import numpy as np
-from scipy.optimize import milp, Bounds, LinearConstraint
-from scipy.sparse import csc_matrix
 N=18;XY=(1<<16)|(1<<17)
 COMMON=[XY|sum(1<<i for i in range(3*j,3*j+3)) for j in range(5)]
 def subsets(b,k):return [sum(1<<i for i in s) for s in itertools.combinations([i for i in range(N) if b>>i&1],k)]
 def build():
+    import numpy as np
+    from scipy.sparse import csc_matrix
     fixed=set(t for b in COMMON for t in subsets(b,3));cand=[]
     for s in itertools.combinations(range(N),5):
         b=sum(1<<i for i in s)
@@ -34,6 +33,8 @@ def build():
     A=csc_matrix((vv,(rr,cc)),shape=(nr,len(cand)))
     return cand,A,np.array(lo),np.array(hi)
 def main():
+    import numpy as np
+    from scipy.optimize import milp, Bounds, LinearConstraint
     t=time.monotonic();c,A,lo,hi=build();print('candidates',len(c),'by type', {m:sum(b&XY==m for b in c) for m in (0,1<<16,1<<17)},'constraints',A.shape[0],flush=True)
     with warnings.catch_warnings():
         warnings.filterwarnings('ignore',message='Unrecognized options');r=milp(np.zeros(len(c)),integrality=np.ones(len(c)),bounds=Bounds(0,1),constraints=LinearConstraint(A,lo,hi),options={'time_limit':float(sys.argv[1])if len(sys.argv)>1 else 60,'threads':1})
