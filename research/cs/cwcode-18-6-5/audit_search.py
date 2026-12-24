@@ -52,9 +52,38 @@ def main():
         t=total(f'third-chunks/log-{i:06}.txt');assert t==tuple(rec[k] for k in ['checked','refuted','alive','nodes','timeouts'])
         fail=rows(f'third-chunks/unknown-{i:06}.txt',6);assert len(fail)==rec['alive'];subset(fail,rr,5)
         remaining.extend(fail);offset+=n;nodes+=rec['nodes']
+    # Independently audit widened-graph follow-up, including the initial 41 cases.
+    orig_remaining=remaining[:];rem=unique(remaining);deep_done=0;deep_unknown=[]
+    if (P/'third-hybrid-41.log').exists():
+        xx=rows('hybrid-41-input.txt',6)
+        assert xx==rows('third-chunks/unknown-011000.txt',6)+rows('third-chunks/unknown-011500.txt',6)
+        a,b,c,*_=total('third-hybrid-41.log');assert (a,b,c)==(41,41,0)
+        assert not rows('hybrid-41-unknown.txt')
+        for r in xx:assert rem.pop(r[:3])==r
+        deep_done+=41
+    dm=P/'third-deep-chunks/manifest.jsonl'
+    if dm.exists():
+        for line in dm.read_text().splitlines():
+            r=json.loads(line);i=r['start'];inp=P/f'third-chunks/unknown-{i:06}.txt'
+            assert hashlib.sha256(inp.read_bytes()).hexdigest()==r['input_sha256']
+            rr=rows(inp,6);assert len(rr)==r['size']
+            a,b,c,d,e=total(f'third-deep-chunks/log-{i:06}.txt')
+            assert (a,b,c,d,e)==tuple(r[k]for k in ['size','refuted','alive','nodes','timeouts'])
+            fail=rows(f'third-deep-chunks/unknown-{i:06}.txt',6);assert len(fail)==c;subset(fail,rr,5)
+            for row in rr:assert rem.pop(row[:3])==row
+            deep_done+=a;deep_unknown.extend(fail)
+    unresolved=list(rem.values())+deep_unknown
+    aux_unknown=None
+    if 'TOTAL ' in (P/'third-cover-full.log').read_text():
+        a,b,c,*_=total('third-cover-full.log');assert a==len(branch)
+        aux=rows('third-cover-pilot-unknown.txt',6);assert len(aux)==c;subset(aux,branch,5)
+        aux_unknown=c
+        # Both exact routes may leave unknowns; intersection is what neither refutes.
+        aux_keys=unique(aux);unresolved=[r for r in unresolved if r[:3] in aux_keys]
     if args.final:
         assert offset==len(branch)
         assert f'PIPELINE processed through {offset}' in (P/'third-pipeline.log').read_text()
         assert not (P/'glue-third-candidate.txt').exists() and not (P/'glue-branch-candidate.txt').exists()
-    print(json.dumps(dict(verified69=True,representatives=len(reps),simple_survivors=len(simple),point_survivors=len(point),branch_unknown=len(branch),third_audited=offset,third_unknown=len(remaining),third_nodes=nodes,all_cases_accounted=args.final and offset==len(branch)),indent=2))
+    print(json.dumps(dict(verified69=True,representatives=len(reps),simple_survivors=len(simple),point_survivors=len(point),branch_unknown=len(branch),third_audited=offset,third_unknown=len(orig_remaining),deep_audited=deep_done,deep_pending=len(rem),deep_unknown=len(deep_unknown),alternate_unknown=aux_unknown,remaining_unresolved=len(unresolved),third_nodes=nodes,all_cases_accounted=args.final and offset==len(branch) and not unresolved),indent=2))
+    if args.final:assert not unresolved
 if __name__=='__main__':main()

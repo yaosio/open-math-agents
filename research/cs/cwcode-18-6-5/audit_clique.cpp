@@ -1,7 +1,7 @@
 // Regression audit of the exact clique and complete-enumeration routines used in production.
 // Tests both against literal exhaustive subsets, including deliberately tight caps.
 #define main production_main
-#include "glue_third_production.cpp"
+#include "glue_third_hybrid.cpp"
 #undef main
 int main(){
  std::mt19937 rng(20261224);vector<u> pool;for(int i=0;i<65536;i++)if(pc(i)==5)pool.push_back(i);
@@ -15,6 +15,7 @@ int main(){
    }
    MC m;int target=1+rng()%(n+1),got=m.solve(V,target,10000000);assert(!m.abort&&got==min(target,best));
    MC limited;got=limited.solve(V,target,1);assert(got>=min(target,best));
+   MCWide wide;assert(wide.solve(V,target,10000000)==min(target,best)&&!wide.abort);MCWide wl;assert(wl.solve(V,target,1)>=min(target,best));
    Enum e;e.run(V,lo,hi,1000000);assert(e.complete);set<vector<int>> actual;for(auto v:e.out){sort(v.begin(),v.end());assert(actual.insert(v).second);}assert(actual==expected);
    Enum ec;ec.run(V,lo,hi,1);assert(!ec.complete||ec.out.size()==expected.size());
  }

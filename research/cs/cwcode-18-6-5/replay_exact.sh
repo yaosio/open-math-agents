@@ -8,7 +8,7 @@ out="${1:?Supply a new output directory}"
 mkdir "$out"
 out="$(cd "$out" && pwd)"
 cd "$out"
-for f in canonical_pair.py canonical_star.py link_enum.py independent_links.py link_quotient.py link_iso.py pair_flags.py glue_quotient.cpp glue_filter.cpp glue_point_bound.cpp glue_branch.cpp glue_third_production.cpp glue_third_cover.cpp published69.txt audit_clique.cpp; do cp "$src/$f" .; done
+for f in canonical_pair.py canonical_star.py link_enum.py independent_links.py link_quotient.py link_iso.py pair_flags.py glue_quotient.cpp glue_filter.cpp glue_point_bound.cpp glue_branch.cpp glue_third_production.cpp glue_third_cover.cpp glue_third_hybrid.cpp published69.txt audit_clique.cpp; do cp "$src/$f" .; done
 python3 -S - <<'PY'
 import itertools
 w=[int(s,2) for s in open('published69.txt')]
@@ -22,7 +22,7 @@ python3 -S independent_links.py | tee independent-links.log
 python3 -S link_quotient.py | tee link-quotient.log
 python3 -S link_iso.py | tee link-iso.log
 python3 -S pair_flags.py | tee pair-flags.log
-for f in glue_quotient glue_filter glue_point_bound glue_branch glue_third_production glue_third_cover audit_clique; do g++ -O3 -std=c++17 "$f.cpp" -o "$f"; done
+for f in glue_quotient glue_filter glue_point_bound glue_branch glue_third_production glue_third_cover glue_third_hybrid audit_clique; do g++ -O3 -std=c++17 "$f.cpp" -o "$f"; done
 ./audit_clique | tee audit-clique.log
 ./glue_quotient | tee glue-quotient.log
 ./glue_filter 2>&1 | tee glue-filter.log
@@ -31,6 +31,9 @@ for f in glue_quotient glue_filter glue_point_bound glue_branch glue_third_produ
 # Use the independent alternative-cover proof first: the original rule can
 # also be replayed on the entire same branch unknown list.
 (time ./glue_third_cover 1 0 1000000 branch-unknown.txt) 2>&1 | tee third-cover-full.log
+if test -s third-cover-pilot-unknown.txt; then
+  (time ./glue_third_hybrid 1 0 5000000 third-cover-pilot-unknown.txt) 2>&1 | tee third-hybrid-full.log
+fi
 python3 -S - <<'PY'
 import pathlib,re
 P=pathlib.Path('.')
@@ -48,6 +51,11 @@ assert len(a)==185619 and sum(r[3] for r in a)==646556
 assert total('glue-point-full.log')==(len(b),len(b)-len(c),len(c))
 assert total('glue-branch-full.log')==(len(c),len(c)-len(d),len(d))
 n,r,u=total('third-cover-full.log');assert n==len(d) and u==len(rows('third-cover-pilot-unknown.txt'))
+if u:
+ h,j,k=total('third-hybrid-full.log');assert h==u and k==len(rows('third-hybrid-unknown.txt'))
+ X,Y=keyed(rows('third-hybrid-unknown.txt')),keyed(rows('third-cover-pilot-unknown.txt'))
+ assert X.keys()<=Y.keys()
+ u=k
 print('All stages accounted for; residual unknown:',u)
 if u:raise SystemExit('Not a complete refutation. Deep recheck required.')
 assert not any(P.glob('glue-*-candidate.txt'))

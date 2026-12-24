@@ -1,0 +1,6 @@
+FOUND 69 after 1 cases
+
+real	0m0.021s
+user	0m0.014s
+sys	0m0.007s
+Independent positive control: verified 69 weight-five words and every pair intersection <=2.

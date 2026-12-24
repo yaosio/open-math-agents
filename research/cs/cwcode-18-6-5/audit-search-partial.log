@@ -4,8 +4,13 @@
   "simple_survivors": 185618,
   "point_survivors": 110695,
   "branch_unknown": 20865,
-  "third_audited": 9000,
-  "third_unknown": 0,
-  "third_nodes": 319133609,
+  "third_audited": 13000,
+  "third_unknown": 44,
+  "deep_audited": 44,
+  "deep_pending": 0,
+  "deep_unknown": 0,
+  "alternate_unknown": null,
+  "remaining_unresolved": 0,
+  "third_nodes": 538081691,
   "all_cases_accounted": false
 }

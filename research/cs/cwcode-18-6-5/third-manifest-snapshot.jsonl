@@ -15,3 +15,10 @@
 {"start": 8000, "size": 500, "checked": 500, "refuted": 500, "alive": 0, "nodes": 18060463, "timeouts": 0, "seconds": 21.804, "input_sha256": "f768e15c0fb6d6c174a0fcd12da6ef758916bebd557341f930276ba3d324f78c"}
 {"start": 8500, "size": 500, "checked": 500, "refuted": 500, "alive": 0, "nodes": 20191508, "timeouts": 0, "seconds": 25.428, "input_sha256": "5129294ae861cda61f154d44a60abf0905fa66438d87523db2289908a537ef73"}
 {"start": 9000, "size": 500, "checked": 500, "refuted": 500, "alive": 0, "nodes": 27309529, "timeouts": 0, "seconds": 41.723, "input_sha256": "0c05bdf917b4e68fc13bdf532f722545f1d1895d5fa648226cf7d98bfc18d69e"}
+{"start": 9500, "size": 500, "checked": 500, "refuted": 500, "alive": 0, "nodes": 28890434, "timeouts": 0, "seconds": 46.387, "input_sha256": "804e542fd2f6b4d2250dac4a4f8c7d7adb1a6250c38857cf1f1d3f48b14855b8"}
+{"start": 10000, "size": 500, "checked": 500, "refuted": 500, "alive": 0, "nodes": 25893854, "timeouts": 0, "seconds": 39.565, "input_sha256": "17f6813f00897392f0ea236c3f19ed95aabd474f460e824b87c2659bdd500fbc"}
+{"start": 10500, "size": 500, "checked": 500, "refuted": 500, "alive": 0, "nodes": 20232108, "timeouts": 0, "seconds": 35.634, "input_sha256": "26ddc7a7cb5683479ddebc50d7dc9e7f3a206054fb8afc5952e008b3a89e6937"}
+{"start": 11000, "size": 500, "checked": 500, "refuted": 460, "alive": 40, "nodes": 32585513, "timeouts": 0, "seconds": 58.278, "input_sha256": "312a157586df16c056f64e3d5d559d358a58ce5e4978b34ba1a70d1f0d6f0734"}
+{"start": 11500, "size": 500, "checked": 500, "refuted": 499, "alive": 1, "nodes": 28952837, "timeouts": 0, "seconds": 48.807, "input_sha256": "182e6e3c85b1d69acb573574a25a96ae8d27a27646ef1e1d2697e1428cea2068"}
+{"start": 12000, "size": 500, "checked": 500, "refuted": 500, "alive": 0, "nodes": 23958308, "timeouts": 0, "seconds": 35.639, "input_sha256": "4a9b5096e6c544a1e780c9e65e734ef18f4725b13c5272763b6443855cecb133"}
+{"start": 12500, "size": 500, "checked": 500, "refuted": 497, "alive": 3, "nodes": 31125499, "timeouts": 0, "seconds": 49.857, "input_sha256": "3fa4595af85ba4902837ce874263b517410087924151e507a9981ccf418419ac"}
