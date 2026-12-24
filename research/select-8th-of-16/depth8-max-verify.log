@@ -1,0 +1,15 @@
+checked 100 of 1206 sec 0.4
+checked 200 of 1206 sec 1.2
+checked 300 of 1206 sec 1.6
+checked 400 of 1206 sec 2.0
+checked 500 of 1206 sec 2.3
+checked 600 of 1206 sec 2.5
+checked 700 of 1206 sec 3.2
+checked 800 of 1206 sec 3.7
+checked 900 of 1206 sec 4.0
+checked 1000 of 1206 sec 4.2
+checked 1100 of 1206 sec 5.5
+checked 1200 of 1206 sec 5.8
+VERIFIED conditional refutation 1206 nodes {'direct': 692, 'tight moves': 37762, 'child refutations': 7418} sec 5.84
+VERIFIED conditional upper proof: 5 {'external upper leaves': 3, 'comparison joins': 2} root 8 15 budget 19
+VERIFIED CHECKPOINT MERGE: lower 623531 -> 624681 upper 19236 -> 19240

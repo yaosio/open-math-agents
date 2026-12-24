@@ -1,0 +1,8 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 67233
+verified forward lower 649405
+CASE 17 allowed 45 chosen exact classes 10
+CASE 18 allowed 36 chosen exact classes 6
+CASE 19 allowed 45 chosen exact classes 7
