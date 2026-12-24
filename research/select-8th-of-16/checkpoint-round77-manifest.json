@@ -1,0 +1,26 @@
+{
+  "proofs": [
+    {
+      "proof": "prefix-case-12-no.json",
+      "sha256": "bdd656996de4345c31c4ea47dd22904cc82614334a5e51fde8f356d99ac472e9",
+      "log_sha256": "80fc29502cb15ff058adddbf014e1eee2f0a2f24791ae37b3306d3a00eed7460",
+      "kind": "no",
+      "nodes": 6799
+    },
+    {
+      "proof": "prefix-case-15-no.json",
+      "sha256": "22819a6e038b336638648988968aa4dc092d1bf8265cb738ccaa3ea5e6d28e7f",
+      "log_sha256": "2f2cb519680a29f2395b365bf63ae092557f6319bc322c318d64760cab3db73d",
+      "kind": "no",
+      "nodes": 6627
+    }
+  ],
+  "lower_records": [
+    752425,
+    765296
+  ],
+  "upper_records": [
+    19621,
+    19621
+  ]
+}
