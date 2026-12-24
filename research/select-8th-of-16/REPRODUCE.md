@@ -18,3 +18,5 @@
 
 ### Symmetric prefix refutations (04:40 UTC)
 After rebuilding the checked small/forward/SEA indexes and running the 52-state prefix verifier, decompress each prefix-case-46-witness.json.gz and prefix-case-47..51-no.json.gz. Run `python verify_no.py <decompressed JSON> 3` on every file, then `python verify_prefix_refutations.py 15`. Every internal node exhausts all incomparable pairs and verifies either a tight-cut exclusion or a refuted child with one less comparison; terminal cases verify a known/static/projection lower bound. Explicit cut witnesses use [D,U,c,v,kind,dir,h] appended to tight move rows. Complete proof conditional on cited source lower values, independently checked forward index, and Lean cut lemmas.
+
+Depth-14 improvement: decompress prefix-case-43..45-witness.json.gz, run verify_no.py on each, then verify_prefix_refutations.py 14. No dependency on the depth-15 claims; all three run against the original published/checked base lower index.
