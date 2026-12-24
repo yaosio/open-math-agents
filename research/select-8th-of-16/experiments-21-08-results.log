@@ -1,0 +1,90 @@
+=== interval-middle-weight15.log ===
+empty 1 rank 1 weight 1 old 1 weightNodes 0 nonanti-positive 0 sec 5.5914e-05
+empty 3 rank 1 weight 1 old 1 weightNodes 2 nonanti-positive 0 sec 0.000187362
+empty 5 rank 1 weight 1 old 1 weightNodes 14 nonanti-positive 0 sec 0.000207983
+empty 5 rank 3 weight 2 old 2 weightNodes 37 nonanti-positive 0 sec 0.00026629
+empty 7 rank 1 weight 1 old 1 weightNodes 83 nonanti-positive 0 sec 0.000342114
+empty 7 rank 3 weight 3 old 3 weightNodes 185 nonanti-positive 0 sec 0.000540772
+empty 9 rank 1 weight 1 old 1 weightNodes 342 nonanti-positive 0 sec 0.000911479
+empty 9 rank 3 weight 4 old 4 weightNodes 657 nonanti-positive 0 sec 0.00173263
+empty 9 rank 5 weight 6 old 6 weightNodes 891 nonanti-positive 0 sec 0.00254827
+empty 11 rank 1 weight 1 old 1 weightNodes 1393 nonanti-positive 0 sec 0.00457144
+empty 11 rank 3 weight 5 old 5 weightNodes 2310 nonanti-positive 0 sec 0.00780326
+empty 11 rank 5 weight 10 old 10 weightNodes 3216 nonanti-positive 0 sec 0.0112762
+empty 13 rank 1 weight 1 old 1 weightNodes 4785 nonanti-positive 0 sec 0.0196117
+empty 13 rank 3 weight 6 old 6 weightNodes 7497 nonanti-positive 0 sec 0.034171
+empty 13 rank 5 weight 15 old 15 weightNodes 10162 nonanti-positive 0 sec 0.0471194
+empty 13 rank 7 weight 20 old 20 weightNodes 12125 nonanti-positive 0 sec 0.0635776
+empty 15 rank 1 weight 1 old 1 weightNodes 16984 nonanti-positive 0 sec 0.0941438
+empty 15 rank 3 weight 7 old 7 weightNodes 25149 nonanti-positive 0 sec 0.148297
+empty 15 rank 5 weight 21 old 21 weightNodes 32893 nonanti-positive 0 sec 0.19111
+empty 15 rank 7 weight 35 old 35 weightNodes 40900 nonanti-positive 0 sec 0.241451
+positive 3 1 1
+positive 5 1 1
+positive 5 3 1
+positive 7 1 1
+positive 7 3 1
+positive 9 1 1
+positive 9 3 1
+positive 9 5 1
+positive 11 1 1
+positive 11 3 1
+positive 11 5 1
+positive 13 1 1
+positive 13 3 1
+positive 13 5 1
+positive 13 7 1
+positive 15 1 1
+positive 15 3 1
+positive 15 5 1
+positive 15 7 1
+total weightNodes 40900 weightHits 45535 nonanti 0
+=== interval-gap-audit.log ===
+5 k 3 odd 52 after 45 before 45
+7 k 4 odd 504 after 399 before 399
+9 k 5 odd 5136 after 3891 before 3891
+13 k 7 odd 575296 after 421694 before 421694
+15 k 8 odd 6225792 after 4532867 before 4532867
+16 k 8 odd 20119552 after 13900195 before 15290096
+=== interval-gap-full.log ===
+parents 132870 groups 1869806 hit 0 saved 0 newHit 0 newG 0 improve 0 depthImprove 0 maxGain 0 sec 5.76237
+=== interval-all-child-audit.log ===
+parents 200 groups 1038 fullPhi 26 fullGroups 92 queries 3814 oldamongnew 2267 new 2290 parentsExtra 8 audited 3814 sec 0.00584015
+=== interval-all-child-sample.log ===
+parents 5018 groups 57466 fullPhi 92 fullGroups 319 queries 309129 oldamongnew 33203 new 33833 parentsExtra 141 audited 0 sec 0.366463
+=== interval-all-child-full.log ===
+parents 132870 groups 1869806 fullPhi 156 fullGroups 562 queries 8650304 oldamongnew 348273 new 363032 parentsExtra 3352 audited 0 sec 7.913
+=== interval-child-root-live.log ===
+changed parents 152 direct removed groups 192 live nodes 145260 live groups 1869570 net groups saved 236 sec 15.575705184994149
+=== marked15-interval-pilot.log ===
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 67993
+verified forward lower 867922
+verified checkpoint lower 68377
+marked pilot n=15 k=8 mask=1 weight=1 b=27 result UNKNOWN pn 1431 dn 15552675 nodes 1000000 exp 16771 visits 81185 hits 568924 yes 5248 no 4366 markerProjected 2063 markerDischargedKnown 6517 markerOrdinaryTight 58270
+=== marked14-gate-pilot.log ===
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 67993
+verified forward lower 867922
+verified checkpoint lower 68377
+marked pilot n=14 k=8 mask=1 weight=1 b=25 result UNKNOWN pn 1600 dn 69510547 nodes 1500000 exp 37267 visits 151028 hits 852321 yes 53233 no 1258 markerProjected 421 markerDischargedKnown 9390 markerOrdinaryTight 239359
+=== monotone-embedding-profile.log ===
+Counter({'groups': 57466, 'alignment eligible': 44056, 'monotone already': 773}) distinct targets 17602 max simultaneous ignoring outgoing changes 18279 seconds 8.926426387013635
+=== representative-mask-profile.log ===
+Counter({'groups': 677538, 'ok groups': 672644, 'parents': 50840, 'ok': 50428, 'multiple groups': 4894, 'multiple': 412}) seconds 7.9842955869971775
+=== multimarked-interval-audit.log ===
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 20000
+verified forward lower 12000
+independent raw full-poset two-budget audit 1668 passed
+4096 lane 32761 actual group sample: exit0 62.298653 CPU 62.373632 wall 3075492KiB.
+Split PC/QC literal: arithmetic/gather equality phases passed but final stitching error, not adopted (direct33.275 wall, twin50.503 wall).
+Representative arithmetic baseline: exit0 20.093804 CPU 20.154772 wall 3485948KiB.
+Representative simple check: exit0 19.751669 CPU 19.804306 wall 3308344KiB. Soundness of changed checker not established.
+Representative functional check: exit0 19.551919 CPU 19.583680 wall 3137872KiB. Soundness of changed checker not established.
