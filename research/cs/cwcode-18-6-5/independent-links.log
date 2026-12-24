@@ -1,0 +1,5 @@
+{"case": 0, "independent_nodes": 1677, "exact_completions": 0, "seconds": 0.016172511997865513, "match": true}
+{"case": 1, "independent_nodes": 896, "exact_completions": 0, "seconds": 0.011074073991039768, "match": true}
+{"case": 2, "independent_nodes": 87401, "exact_completions": 664, "seconds": 1.2432235779997427, "match": true}
+{"case": 3, "independent_nodes": 172966, "exact_completions": 6690, "seconds": 1.9453570240002591, "match": true}
+{"case": 4, "independent_nodes": 84747, "exact_completions": 1478, "seconds": 1.0876525829953607, "match": true}

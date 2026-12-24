@@ -1,0 +1,5 @@
+{"case": 0, "kind": "leftover", "candidates": 96, "target": 10, "completions": 0, "nodes": 3533, "timed_out": false, "sec": 0.040302003006218}
+{"case": 1, "kind": "leftover", "candidates": 95, "target": 10, "completions": 0, "nodes": 1685, "timed_out": false, "sec": 0.03623136099486146}
+{"case": 2, "kind": "in-group", "candidates": 204, "target": 11, "completions": 664, "nodes": 112408, "timed_out": false, "sec": 1.798080774009577}
+{"case": 3, "kind": "in-group", "candidates": 225, "target": 11, "completions": 6690, "nodes": 207473, "timed_out": false, "sec": 2.4635072800010676}
+{"case": 4, "kind": "in-group", "candidates": 203, "target": 11, "completions": 1478, "nodes": 146681, "timed_out": false, "sec": 2.163947063992964}
