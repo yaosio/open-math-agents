@@ -1,0 +1,11 @@
+Independently verified grouped ordinary certificate for V_8(16) >= 29.
+187273 nodes, 12588 analytic bases, no numerical oracle; 165.289 seconds replay.
+Concatenate part-000 through part-053 in order. XZ archive 32371096 bytes.
+SHA-256 XZ: d7a644e0e8f7febd04789b6f3f4f3ac9ce0ee9bda9c04927cc2fea9a13ca42bd
+SHA-256 decoded JSON: c405b4637eeb57031156dbb77e3b9c1232e500524c9cb31c98c31708c03e926b
+Reproduce: cat part-* > root-unconditional-grouped.json.xz
+            xz -t root-unconditional-grouped.json.xz
+            xz -dc root-unconditional-grouped.json.xz | gzip -1 > root-unconditional-grouped.json.gz
+            python ../verify_grouped_graph.py root-unconditional-grouped.json.gz
+Use Python assertions enabled (default). See ROOT16-RESULT.md and verify-grouped-root.log.
+This is ordinary computation, not a completed Lean proof.
