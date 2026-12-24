@@ -1,0 +1,15 @@
+{
+  "proof": "projection10-priority-no.json",
+  "proof_sha256": "e2acc8277c464cb0a5950f18f26ce7aa9403b5aa65b673bb4ed55903da42634d",
+  "log_sha256": "7ad36dc18bff63bcd3831d8a1366a6d67844ca9bb01e79a039e27e6c862d4cce",
+  "nodes": 6827,
+  "kind": "no",
+  "lower_records": [
+    255108,
+    261622
+  ],
+  "upper_records": [
+    14845,
+    14845
+  ]
+}
