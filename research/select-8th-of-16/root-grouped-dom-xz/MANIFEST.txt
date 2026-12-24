@@ -1,0 +1,13 @@
+Latest independently verified grouped/dominance ordinary certificate,
+V_8(16) >= 29. 152024 nodes, 12122 analytic bases, no numerical oracle.
+Independent replay 148.480 seconds. No fallback cycles.
+Concatenate part-000 through part-046 in lexicographic order.
+XZ archive size: 27629824 bytes.
+SHA-256 XZ: 0045aebea0705e09d7723adddb969ac36b7cfdae5ef458efe2b96b8360fd0b19
+SHA-256 decoded JSON: b59c008333f6d8aad3e6c00ee3af12c3acefdca65affaa0128696f57ae3c4156
+Reproduce: cat part-* > root-grouped-dom.json.xz
+            xz -t root-grouped-dom.json.xz
+            xz -dc root-grouped-dom.json.xz | gzip -1 > root-grouped-dom.json.gz
+            python ../verify_grouped_graph.py root-grouped-dom.json.gz
+Python assertions must remain enabled (default). See ROOT16-RESULT.md and verify-grouped-dom.log.
+The complete formal Lean proof remains unfinished.
