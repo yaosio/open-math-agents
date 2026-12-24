@@ -1,0 +1,80 @@
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00000.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00000.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00001.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00001.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00002.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00002.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00003.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00003.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00004.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00004.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00005.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00005.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00006.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00006.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00007.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00007.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00008.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00008.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00009.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00009.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00010.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00010.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00011.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00011.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00012.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00012.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00013.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00013.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00014.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00014.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00015.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00015.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00016.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00016.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00017.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00017.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00018.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00018.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00019.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00019.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
