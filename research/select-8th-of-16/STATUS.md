@@ -1,4 +1,4 @@
-# Selecting the eighth of sixteen keys — 24 Dec 2026, 19:42 UTC
+# Selecting the eighth of sixteen keys — 24 Dec 2026, 20:13 UTC
 
 ## Established, unconditionally
 - **Ordinary computational result:** V₈(16)=29. The upper bound 29 is published (Cremer, arXiv:2610.18740). The independently replayed exhaustive partial-order refutation rules out every depth-28 tree, not merely one algorithm. No external numerical lower-bound oracle remains in the final ordinary certificate: 145,270 inference nodes, 2,706 analytic bases (1,869,806 grouped comparison obligations), full replay about 85–104 seconds depending format. Archive `root-topological-exact-cover.json.gz` and reproducible checker(s), manifest and scripts in this branch.
@@ -7,6 +7,8 @@
 ## Conditional / research
 - `MarkedBudgetTransfer.lean` and `UpperPairBudget.lean`: smaller biased-budget selection problems would imply the original lower bound if refuted. A 15-key median tree would need general budget 27 and budget 26 when a designated key is below median. Two opening comparisons yield analogous 14-key weighted conditions. This is a valid transfer but its needed premises are not established; isolated smaller problems are not necessarily harder.
 - `ReductionLowerBoundSketch.lean` is a valid conditional reduction for a *negative/lower-bound* statement. The currently pending official statement is positive existence; LTS's reduction guard does not permit reducing its negation. Do not submit a duplicate statement or workaround.
+
+- Astra’s extremal edge-cost and whole-row transfer theorems are Lean-checked (`MinMaxOpening.lean`, `ForcingRows.lean`). Screened full n15–16 subset: 87,095 individual pairs removed, but only 2,743 existing grouped obligations removed directly (12,063 net estimated root-live groups). See `PATTERN-FORCING.md`. Not yet an adopted proof-graph change.
 
 ## Ruled out / negative experiments
 - Disjoint-pair 14-key two-low-marker restriction is feasible (independently checked 53-node constructive DAG with 21 known ordinary upper anchors); it cannot by itself establish the 16-key disjoint-pair lower bound. Mixed restriction also returned YES in exploratory search. Single marker fork remains UNKNOWN. Weighted static projection gave zero shortcuts on 5,018 actual sampled parents. See `DESIGNATED-MEDIAN.md`.
