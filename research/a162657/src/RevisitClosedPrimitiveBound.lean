@@ -1,6 +1,6 @@
 import RevisitDyadicMarker
 namespace RevisitClosedPrimitiveBound
-open Phase19 RankCarry CrossCarry ChargeArithmetic PeriodicAdjoin ChargePeriods DenominatorGrid RevisitReversibleWalk
+open Finset Phase19 RankCarry CrossCarry ChargeArithmetic PeriodicAdjoin ChargePeriods DenominatorGrid RevisitReversibleWalk
 set_option maxHeartbeats 12000000
 
 /-- A sigma-closed reachable state must contain all prime
@@ -86,26 +86,14 @@ theorem dyadic_primitive {u:ℕ} (hu:3≤u) (hOdd:Odd u) (j:ℕ):
     exact ZMod.neg_one_ne_one (hCast.symm.trans (orderOf_dvd_iff_pow_eq_one.mp hD))
   exact ⟨r,hr,by rw [hke,hkEq]⟩
 
-/-- Every row at an odd base ≥3 has length strictly below the
-largest used prime in a sigma-closed reachable state. Odd
-and mixed lengths use primitive divisors from the LTS wiki;
-pure dyadic lengths use the historical binary layer proof. -/
-theorem closed_row_bound {n M W u L R Q:ℕ}
-    (hn:0<n) (h:Reach n M W) (hu:u.Prime) (hu3:3≤u)
-    (hL:0<L) (hC:u.Coprime R) (hm:M=u^(L-1)*R)
-    (hClosed:∀s:ℕ,s.Prime → s∣W → s∣M)
-    (hLargest:∀s:ℕ,s.Prime → s∣M → s≤Q)
-    (hQ:3≤Q):
-    L<Q:=by
-  by_cases hSmall:L≤2
-  · omega
+/-- A primitive prime exists for every length >2 at an odd prime base. -/
+theorem odd_base_primitive {u L:ℕ} (hu:u.Prime) (hu3:3≤u) (hL:2<L):
+    ∃r:ℕ,r.Prime∧orderOf (u:ZMod r)=L:=by
   by_cases hOdd:∃r:ℕ,r.Prime∧r≠2∧r∣L
-  · obtain ⟨r,hr,hO⟩:=CompositePrimitiveSupply.exists_prime_of_exact_order (p:=u) (n:=L) (by omega) (by omega) hOdd
-    obtain ⟨hLt,hM⟩:=primitive_used hn h hu hr (by omega) hO hC hm hClosed
-    exact hLt.trans_le (hLargest r hr hM)
+  · exact CompositePrimitiveSupply.exists_prime_of_exact_order hu3 (by omega) hOdd
   · push_neg at hOdd
     have hPow:L=2^(v 2 L):=by
-      apply Nat.eq_of_factorization_eq hL.ne' (pow_pos (by decide:0<(2:ℕ)) _).ne'
+      apply Nat.eq_of_factorization_eq (by omega) (pow_pos (by decide:0<(2:ℕ)) _).ne'
       intro r
       change v r L=v r (2^(v 2 L))
       rw [v_qpow Nat.prime_two]
@@ -120,10 +108,77 @@ theorem closed_row_bound {n M W u L R Q:ℕ}
       interval_cases (v 2 L) <;> omega
     obtain ⟨r,hr,hOrd⟩:=dyadic_primitive hu3 (hu.odd_of_ne_two (by omega)) (v 2 L-2)
     rw [show v 2 L-2+2=v 2 L by omega,←hPow] at hOrd
-    obtain ⟨hLt,hM⟩:=primitive_used hn h hu hr (by omega) hOrd hC hm hClosed
-    exact hLt.trans_le (hLargest r hr hM)
+    exact ⟨r,hr,hOrd⟩
+
+/-- Every row at an odd base ≥3 has length strictly below the
+largest used prime in a sigma-closed reachable state. Odd
+and mixed lengths use primitive divisors from the LTS wiki;
+pure dyadic lengths use the historical binary layer proof. -/
+theorem closed_row_bound {n M W u L R Q:ℕ}
+    (hn:0<n) (h:Reach n M W) (hu:u.Prime) (hu3:3≤u)
+    (hL:0<L) (hC:u.Coprime R) (hm:M=u^(L-1)*R)
+    (hClosed:∀s:ℕ,s.Prime → s∣W → s∣M)
+    (hLargest:∀s:ℕ,s.Prime → s∣M → s≤Q)
+    (hQ:3≤Q):
+    L<Q:=by
+  by_cases hSmall:L≤2
+  · omega
+  obtain ⟨r,hr,hO⟩:=odd_base_primitive (L:=L) hu hu3 (by omega)
+  obtain ⟨hLt,hM⟩:=primitive_used hn h hu hr (by omega) hO hC hm hClosed
+  exact hLt.trans_le (hLargest r hr hM)
+
+/-- Each distinct divisor >2 of an odd row length demands a
+distinct used prime in a no-fresh-stock state. This lower
+bounds the number of support primes, with no cutoff. -/
+theorem closed_divisor_rank {n M W u L R:ℕ}
+    (hn:0<n) (h:Reach n M W) (hu:u.Prime) (hu3:3≤u)
+    (hL:0<L) (hC:u.Coprime R) (hm:M=u^(L-1)*R)
+    (hClosed:∀s:ℕ,s.Prime → s∣W → s∣M)
+    (S:Finset ℕ) (hS:∀d∈S,2<d∧d∣L):
+    S.card≤(M.primeFactors.erase u).card:=by
+  classical
+  have ex(d:ℕ)(hd:d∈S):∃r:ℕ,r.Prime∧orderOf (u:ZMod r)=d:=
+    odd_base_primitive hu hu3 (hS d hd).1
+  let f(d:ℕ):ℕ:=if hd:d∈S then Classical.choose (ex d hd) else 0
+  have hf (d:ℕ) (hd:d∈S):(f d).Prime∧orderOf (u:ZMod (f d))=d:=by
+    unfold f
+    rw [dif_pos hd]
+    exact Classical.choose_spec (ex d hd)
+  have hInj:Set.InjOn f ↑S:=by
+    intro i hi j hj he
+    have hiO:orderOf (u:ZMod (f i))=i:=(hf i hi).2
+    have hjO:orderOf (u:ZMod (f j))=j:=(hf j hj).2
+    rw [he] at hiO
+    exact hiO.symm.trans hjO
+  have hM:0<M:=(invariant hn h).1
+  have hSub:S.image f⊆M.primeFactors.erase u:=by
+    intro r hr
+    obtain ⟨d,hd,rfl⟩:=mem_image.mp hr
+    obtain ⟨hr,hOrd⟩:=hf d hd
+    have hrne:f d≠u:=by
+      intro he
+      rw [he] at hOrd
+      let _ : Fact u.Prime:=⟨hu⟩
+      have hzero:(u:ZMod u)=0:=by simp
+      rw [hzero,orderOf_zero] at hOrd
+      have hh:2<d:=(hS d hd).1
+      omega
+    have hG:(f d)∣G u L:=CompositePrimitiveSupply.prime_dvd_geometric_sum_of_exact_order
+      (by have hh:2<d:=(hS d hd).1;omega) hr hOrd (hS d hd).2
+    have hSig:sig M=G u L*sig R:=by rw [hm,sigmul (hC.pow_left _),gpow hu,show L-1+1=L by omega]
+    have hD:(f d)∣sig M:=by rw [hSig];exact hG.trans (dvd_mul_right _ _)
+    have hUsed:f d∣M:=by
+      by_contra! hFresh
+      have hEq:n*sig M=M*W:=(invariant hn h).2.2.1
+      have hStock:f d∣W:=(hr.dvd_mul.mp (hEq ▸ dvd_mul_of_dvd_right hD n)).resolve_left hFresh
+      exact hFresh (hClosed _ hr hStock)
+    exact mem_erase.mpr ⟨hrne,Nat.mem_primeFactors.mpr ⟨hr,hUsed,hM.ne'⟩⟩
+  rw [←card_image_of_injOn hInj]
+  exact card_le_card hSub
 
 #print axioms primitive_used
 #print axioms dyadic_primitive
+#print axioms odd_base_primitive
 #print axioms closed_row_bound
+#print axioms closed_divisor_rank
 end RevisitClosedPrimitiveBound
