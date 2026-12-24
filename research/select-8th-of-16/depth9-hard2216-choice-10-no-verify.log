@@ -1,0 +1,9 @@
+checked 100 of 855 sec 0.1
+checked 200 of 855 sec 0.2
+checked 300 of 855 sec 0.2
+checked 400 of 855 sec 0.3
+checked 500 of 855 sec 0.4
+checked 600 of 855 sec 0.4
+checked 700 of 855 sec 0.5
+checked 800 of 855 sec 0.6
+VERIFIED conditional refutation 855 nodes {'tight moves': 1092, 'direct': 828, 'child refutations': 1492} sec 0.59

@@ -1,0 +1,22 @@
+checked 100 of 2142 sec 0.1
+checked 200 of 2142 sec 0.1
+checked 300 of 2142 sec 0.1
+checked 400 of 2142 sec 0.2
+checked 500 of 2142 sec 0.3
+checked 600 of 2142 sec 0.3
+checked 700 of 2142 sec 0.4
+checked 800 of 2142 sec 0.5
+checked 900 of 2142 sec 0.5
+checked 1000 of 2142 sec 0.6
+checked 1100 of 2142 sec 0.6
+checked 1200 of 2142 sec 0.7
+checked 1300 of 2142 sec 0.7
+checked 1400 of 2142 sec 0.8
+checked 1500 of 2142 sec 0.8
+checked 1600 of 2142 sec 0.9
+checked 1700 of 2142 sec 0.9
+checked 1800 of 2142 sec 1.1
+checked 1900 of 2142 sec 1.6
+checked 2000 of 2142 sec 1.6
+checked 2100 of 2142 sec 1.6
+VERIFIED conditional refutation 2142 nodes {'tight moves': 6258, 'direct': 2037, 'child refutations': 3384} sec 1.66
