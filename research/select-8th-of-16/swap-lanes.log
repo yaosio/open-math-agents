@@ -1,0 +1,58 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/SwapLanes.lean:8:18: warning: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [laneSlice, Nat.testBit_shiftRight, Nat.testBit_two_pow_sub_one, Bool.and_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/SwapLanes.lean:8:57: warning: This simp argument is unused:
+  Nat.testBit_two_pow_sub_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [laneSlice, Nat.testBit_and, Nat.testBit_shiftRight, Bool.and_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/SwapLanes.lean:50:14: warning: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb, laneSlice_bit, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/SwapLanes.lean:50:17: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, laneSlice_bit, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/SwapLanes.lean:55:14: warning: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb, laneSlice_bit, he, ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/SwapLanes.lean:55:17: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, laneSlice_bit, he, ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/SwapLanes.lean:66:12: warning: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [laneSlice_bit, ht, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/SwapLanes.lean:82:38: warning: This simp argument is unused:
+  hd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.swapMasked_lane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Certificate.lane_and_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

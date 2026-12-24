@@ -1,0 +1,29 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FastRect.lean:37:10: warning: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FastRect.lean:43:12: warning: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FastRect.lean:44:12: warning: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hd, hb, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FastRect.lean:90:59: warning: This simp argument is unused:
+  Nat.one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [layoutBit, layoutValid, layoutIndex, Nat.mul_one, hmod, hdiv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.spread16_bit' depends on axioms: [propext, Classical.choice, Quot.sound]

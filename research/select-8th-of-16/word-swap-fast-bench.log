@@ -1,0 +1,5 @@
+'SelectionProjection.Certificate.t23' depends on axioms: [propext]
+
+real	0m5.352s
+user	0m3.871s
+sys	0m1.641s

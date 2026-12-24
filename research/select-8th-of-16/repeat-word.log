@@ -1,0 +1,2 @@
+'SelectionProjection.Certificate.repeatWord_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Certificate.wideShiftLeft_bit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/WordSwapRef.lean:40:18: warning: Variable name `hm16` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm16
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'SelectionProjection.Certificate.wordSwapRefCheck_valid' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FastRectFan.lean:46:25: warning: This simp argument is unused:
+  Nat.one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FastRectFan.lean:49:10: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.fastRect_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

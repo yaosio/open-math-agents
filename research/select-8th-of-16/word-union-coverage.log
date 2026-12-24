@@ -1,0 +1,17 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/WordUnionCoverage.lean:36:13: warning: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decide_eq_true_eq, Bool.or_eq_true] at hpair
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/WordUnionCoverage.lean:36:30: warning: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.and_eq_true, Bool.or_eq_true] at hpair
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.wordUnionCoverageCheck_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

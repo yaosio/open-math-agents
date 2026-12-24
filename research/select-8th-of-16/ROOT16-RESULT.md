@@ -12,3 +12,19 @@ See `verify-unconditional-root.log`, `verify_unconditional_root.py`, and the sou
 Chronological references, poset validity, relation inclusion (explicitly validated candidate permutations), strict rank projection, twin-orbit coverage, analytic terminals, and the adjacent-median transfer are checked. In particular, the replay rejects any numerical terminal, including an otherwise known published exact lower bound. No source candidate's unproved numerical terminal is promoted to a fact. All lower dependencies have been reconstructed; the proof history is preserved in the earlier strata archives.
 
 The four-input/three-input Lean bridge and individual semantic rules are kernel checked; the large instantiated graph is not. Do not confuse these levels of verification.
+
+## Independently replayed grouped certificate
+
+A second numerical-input-free representation, combining merged projections
+and grouped comparison coverage, was independently replayed in **165.289
+seconds**. It contains **187,273 nodes** (169,197 grouped branch proofs,
+17,892 projections, 183 symmetric openings, one adjacent-median transfer)
+and **12,588 analytic terminals** (12,551 static, 37 exact extreme).
+Node count fell 74.95% from 747,621. The same root antichain requires 29
+comparisons. The grouped verifier checks each stored permutation and
+relation inclusion directly, checks each group's covered representatives,
+and verifies exact twin-class coverage. No unproved numerical input or
+fallback branch remains. See `verify-grouped-root.log` and
+`verify_grouped_graph.py`. This compressed ordinary certificate is not
+a full Lean proof. Generic group, packed permutation, wide-lane,
+and union-coverage rules have separately passed the Lean kernel.
