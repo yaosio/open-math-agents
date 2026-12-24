@@ -1,0 +1,114 @@
+"""Streaming independent replay of the combined conditional Fin16
+certificate. Checks all chronology, relation-inclusion transfers,
+cuts, twin orbit coverage, and analytic bases. Published table and
+explicit forward lower inputs remain assumptions, not a Lean proof.
+"""
+import gzip,json,sys,collections,time
+from functools import lru_cache
+from chronological_dominance import inclusion as native_inclusion
+from projection_bound import below,bits,induced,add,static,solved,matching_cost,TABLE
+from rank2 import exact_extreme
+from fast_projection import known
+from disk_oracle import normalize,degree_key,iso
+from forward_lower import same
+from symmetric_prefix_certificate import cut_data,eligible_extra
+s=open('verify_median_graph.py').read();exec(s[s.index('def inclusion('):s.index('with gzip.open')])
+# Read one JSON item at a time: no giant graph object in memory.
+def stream_items(path):
+ dec=json.JSONDecoder()
+ with gzip.open(path,'rt')as f:
+  buf=f.read(65536);token='{"root":';assert buf.startswith(token);buf=buf[len(token):]
+  root,end=dec.raw_decode(buf);buf=buf[end:];assert buf.startswith(',"nodes":[');buf=buf[len(',"nodes":['):]
+  yield 'root',root
+  mode='node'
+  while True:
+   buf=buf.lstrip()
+   if not buf:buf=f.read(65536);continue
+   if buf[0]==',':buf=buf[1:];continue
+   if buf[0]==']':
+    buf=buf[1:]
+    if mode=='node':
+     while len(buf)<9:buf+=f.read(65536)
+     assert buf.startswith(',"base":[');buf=buf[len(',"base":['):];mode='base';continue
+    break
+   while True:
+    try:obj,end=dec.raw_decode(buf);break
+    except json.JSONDecodeError:
+     chunk=f.read(65536);assert chunk;buf+=chunk
+   buf=buf[end:];yield mode,obj
+t=time.monotonic();prior={};checked_base={};base_list={};counts=collections.Counter()
+forward={}
+for f in ['forward-lower.json','forward-median15-sea.json']:
+ forward[f]={(tuple(P),k):v for P,k,v,_ in json.load(open(f))}
+def verify_base(tag,P,k,v):
+ q=(tag,P,k)
+ if checked_base.get(q,-10**9)>=v:return
+ if tag=='budget':assert v<=0
+ elif tag=='extreme':
+  e=exact_extreme(P,k);assert e is not None and e>=v
+ elif tag=='static':assert static(P,k)>=v
+ elif tag=='matching':
+  c=matching_cost(P);assert c is not None and TABLE[len(P)][k-1]-c>=v
+ elif tag=='published-corpus-or-sym':
+  w=known(P,k,True);assert w is not None and w>=v,(tag,P,k,v,w)
+ else:assert forward[tag][P,k]>=v
+ checked_base[q]=v
+@lru_cache(maxsize=100000)
+def checked_inclusion(P,k,Q,j):
+ if len(P)!=len(Q) or k!=j:return False
+ for p in (P,below(P)) if k==len(P)+1-k else (P,):
+  f=native_inclusion(p,Q)
+  if f is None:continue
+  # Never trust the native search answer: verify the explicit map
+  # in the independent replay implementation.
+  assert sorted(f)==list(range(len(P)))
+  assert all(Q[f[x]]>>f[y]&1 for x,row in enumerate(p)for y in bits(row))
+  return True
+ return False
+def ref(r,P,k,v):
+ P,k=normalize(P,k)
+ if r[0]=='base':
+  _,tag,Q,j,w=r;Q=tuple(Q);assert w>=v;verify_base(tag,Q,j,w)
+ else:
+  assert r[0]=='node';Q,j,w=prior[tuple(r[1:])];assert w>=v
+ Q,j=normalize(Q,j)
+ assert checked_inclusion(P,k,Q,j),(P,k,v,r)
+for mode,obj in stream_items(sys.argv[1]):
+ if mode=='root':root=tuple(obj);continue
+ if mode=='base':
+  tag,P,k,v=obj;P=tuple(P);base_list[tag,P,k]=v
+  continue
+ sid,i,R=obj;key=(sid,i);assert key not in prior
+ P=tuple(R['P']);k=R['k'];b=R['b'];tag,*w=R['rule'];n=len(P);counts[tag]+=1
+ if tag=='budget':assert b<0
+ elif tag=='static':assert static(P,k)>b
+ elif tag=='ref':ref(w[0],P,k,b+1)
+ elif tag=='opening':
+  path,r=w;Q=(0,)*n
+  for x,y in path:
+   A=add(Q,x,y);C=add(Q,y,x);assert iso(A,C);Q=A
+  assert Q==P;ref(r,(0,)*n,k,b+1+len(path))
+ elif tag=='project':
+  D,U,c,r=w;S,j,X,Y,cc,Q=cut_data(P,D,U,k);assert c<=cc;ref(r,Q,j,b+1-c)
+ else:
+  assert tag=='branch' and not solved(P,k)
+  B=below(P);classes=[(P[a],B[a])for a in range(n)]
+  required={tuple(sorted((classes[a],classes[d])))for a in range(n)for d in range(a+1,n)if not((P[a]|B[a])>>d&1)}
+  got=set()
+  for move,x,y,*a in w[0]:
+   assert x!=y and not((P[x]|B[x])>>y&1)
+   g=tuple(sorted((classes[x],classes[y])));assert g not in got;got.add(g)
+   if move=='direct':
+    side,r=a;assert side in (0,1);Q=add(P,x,y)if side==0 else add(P,y,x);ref(r,Q,k,b)
+   else:
+    D,U,c,side,r=a;S,j,X,Y,cc,Q=cut_data(P,D,U,k);assert cc==c
+    if move=='extra':assert eligible_extra(x,y,D,U,S,X,Y);ref(r,Q,j,b-c)
+    else:
+     assert move=='retained' and S>>x&1 and S>>y&1 and side in (0,1)
+     em=list(bits(S));u,d=em.index(x),em.index(y);Q=add(Q,u,d)if side==0 else add(Q,d,u);ref(r,Q,j,b-c)
+  assert got==required,(key,len(got),len(required))
+ prior[key]=(P,k,b+1)
+ if len(prior)%2000==0:print('verified',len(prior),'base claims',len(checked_base),'sec',round(time.monotonic()-t,1),flush=True)
+assert prior[root]==((0,)*16,8,29)
+assert all(base_list.get(key,-10**9)>=v for key,v in checked_base.items())
+print('VERIFIED combined conditional graph',len(prior),'nodes',len(checked_base),'used bases',counts,collections.Counter(tag for tag,_,_ in checked_base),'seconds',time.monotonic()-t,flush=True)

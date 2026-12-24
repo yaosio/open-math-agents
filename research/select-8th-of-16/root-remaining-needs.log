@@ -1,0 +1,3 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+root remaining Counter({'target': 131065, 'median-proof': 4308, 'opening-target': 92, 'opening-derived15': 70, 'opening-median-proof': 66, 'derived15': 2}) unique target states 131069 sec 60.87007307099702

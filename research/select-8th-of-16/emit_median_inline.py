@@ -141,6 +141,7 @@ while todo:
  if nm in needed:continue
  needed.add(nm)
  if nm in byname:todo.extend(byname[nm][-1])
+if '--all' in sys.argv:needed={r[0]for r in rules}|{r[0]for r in ordered}
 rules=[r for r in rules if r[0]in needed];ordered=[r for r in ordered if r[0]in needed]
 hypotheses=[nm for nm in hypotheses if nm in needed]
 print('compiled',before,'->',len(rules),'reachable nodes;',len(ordered),'bases;',len(hypotheses),'nonanalytic hypotheses;',inlined,'inlined projections',flush=True)
@@ -160,7 +161,7 @@ for nm,P,k,v,rule,prior in rules:
  for t in prior:
   proof=f'H {t} (Array.mem_iff_getElem?.mpr ⟨{hypotheses.index(t)},by rfl⟩)'if t in hypotheses else f'h{t}'+(' H'if has_hypotheses and t.startswith('c')else '')
   xs.append(f'⟨{t},{proof}⟩')
- out.append(f'  apply checkedStepExplicit {arr(xs)} {arr(prior)} {nm} ({rule}) (by rfl)')
+ out.append(f'  apply checkedStepExplicit {arr(xs)} {arr(prior)} {nm} ({rule}) (by simp [CheckedClaim.claims])')
  out.append('  decide +kernel')
 out.append(f'#print axioms h{rules[-1][0]}\nend SelectionProjection.Certificate.MaskGeneral')
 open(sys.argv[3] if len(sys.argv)>3 else 'MinimalGraph.lean','w').write('\n'.join(out)+'\n')
