@@ -1,0 +1,6 @@
+33e4a7074670e0185715ba0c7997da0a63cd54c1d2f27bea897671615ab9b9c4  depth9-initial-no.json.gz
+ddf11c79c16be839871a6c52c74ca4b1ffff3dfeec7bbe88a0abe01dc3eb2077  depth9-initial-yes.json.gz
+17eef66c6110b8b96af9f6d5548c6222cd5e2cdc6814a6d452a195c3c1ea354e  depth9-cut-priority-no.json.gz
+5b9ab622397dbfa078a5365c8467628f5873157c2fc8ec3806b103b082465a36  depth9-cut-priority-yes.json.gz
+6571de2321bcbe7160a73b8395ab075c8d731f94374bbe07b144d4176bbe4402  depth9-max-no.json.gz
+fc8325eecb9575534b5f6bf953c4851413e14186eb49bfacb8c9673580608b03  depth9-max-yes.json.gz
