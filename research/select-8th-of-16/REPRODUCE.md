@@ -162,3 +162,6 @@ chunk and assembly interface. Measured results appear in NEXT.md. A
 complete checker run within 30 minutes remains unestablished, and the
 upstream statement is still a draft. No upstream proof submission is
 claimed.
+
+### Incremental formal checkpoint through node 3720
+After recovering the exact weighted graph and the original checked prefix1200, recover all `lean-increment1200-3720-xz/part-*` from the research branch, in numeric order. Their manifest lists the exact archive SHA-256 and individual part hashes. Concatenate to `lean-increment1200-3720.tar.xz`, verify SHA-256 `278b3612d1b1cdf8cde0d380b9a26211018103618035930434a1697a2c386cbb`, extract over the same research folder, and verify `sha256sum -c lean-increment1200-3720.sha256`. The archive includes the checked chunk outputs and assembly3720, not a complete proof. Rebuild imported base modules with the exact pinned Lean 4.33.1/Mathlib before using the compiled outputs. Kernel-check the generated sources again if toolchain or source hashes differ.

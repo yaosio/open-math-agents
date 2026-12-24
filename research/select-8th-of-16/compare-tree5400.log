@@ -1,0 +1,7 @@
+'SelectionProjection.Certificate.WideGeneral.Chunk5400.finalClaim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m38.453s
+user	0m36.114s
+sys	0m3.265s
