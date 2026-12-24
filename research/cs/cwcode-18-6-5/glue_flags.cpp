@@ -1,0 +1,10 @@
+// Exact pair-link embeddings. Each link is degree20, shared pair degree5.
+// Group assignment is a wreath product S3 wr S5; check forbidden triples immediately
+// when every source group of the triple has been assigned. No pairwise word recomputation.
+#include <bits/stdc++.h>
+using namespace std;using u=uint16_t;struct Flag{int type;vector<u>rows;};vector<Flag>F;int pp[6][3]={{0,1,2},{0,2,1},{1,0,2},{1,2,0},{2,0,1},{2,1,0}};
+struct Solver{bool bad[65536]={};vector<array<int,3>>tri[5];int m[16];long long nodes=0,solutions=0,limit=0;array<int,16> first{};
+Solver(const Flag&A,const Flag&B,long long cap):limit(cap){for(u w:A.rows){vector<int>g;for(int i=0;i<16;i++)if(w>>i&1)g.push_back(i);for(int i=0;i<4;i++)for(int j=0;j<i;j++)for(int k=0;k<j;k++)bad[(1u<<g[i])|(1u<<g[j])|(1u<<g[k])]=true;}for(u w:B.rows){vector<int>g;for(int i=0;i<16;i++)if(w>>i&1)g.push_back(i);for(int i=0;i<4;i++)for(int j=0;j<i;j++)for(int k=0;k<j;k++){int d=max({g[i]==15?-1:g[i]/3,g[j]==15?-1:g[j]/3,g[k]==15?-1:g[k]/3});tri[d].push_back({g[i],g[j],g[k]});}}m[15]=15;}
+void dfs(int d,int used){nodes++;if(d==5){solutions++;if(solutions==1)copy(m,m+16,first.begin());return;}for(int g=0;g<5;g++)if(!(used>>g&1))for(int q=0;q<6;q++){for(int j=0;j<3;j++)m[3*d+j]=3*g+pp[q][j];bool ok=true;for(auto t:tri[d])if(bad[(1u<<m[t[0]])|(1u<<m[t[1]])|(1u<<m[t[2]])]){ok=false;break;}if(ok)dfs(d+1,used|(1<<g));if(limit&&solutions>=limit)return;}}
+};
+int main(int argc,char**argv){ifstream f("pair-flags.txt");int n;f>>n;for(int i=0;i<n;i++){Flag a;f>>a.type;for(int j=0,x;j<15;j++){f>>x;a.rows.push_back(x);}F.push_back(a);}int start=argc>1?atoi(argv[1]):0,stop=argc>2?atoi(argv[2]):n;long long cap=argc>3?atoll(argv[3]):0;long long total=0,nonempty=0,zero=0;for(int i=start;i<stop;i++)for(int j=i;j<n;j++){Solver s(F[i],F[j],cap);s.dfs(0,0);cout<<i<<' '<<j<<' '<<F[i].type<<' '<<F[j].type<<' '<<s.solutions<<' '<<s.nodes;if(s.solutions){++nonempty;total+=s.solutions;for(int k:s.first)cout<<' '<<k;}else ++zero;cout<<'\n';if((j-i)%10==0)cout.flush();}cerr<<"total "<<total<<" nonempty "<<nonempty<<" zero "<<zero<<'\n';}

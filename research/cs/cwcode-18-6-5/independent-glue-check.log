@@ -1,0 +1,21 @@
+sample refuted 895
+{"glue": [9, 188, 19742889], "candidates": 188, "verdict": false, "seconds": 1.4714922750135884}
+{"glue": [9, 183, 1362830], "candidates": 183, "verdict": false, "seconds": 0.43278852399089374}
+{"glue": [4, 188, 28553952], "candidates": 188, "verdict": false, "seconds": 0.9085493900056463}
+{"glue": [9, 200, 502677], "candidates": 200, "verdict": false, "seconds": 1.039360228984151}
+{"glue": [9, 187, 3910173], "candidates": 187, "verdict": false, "seconds": 0.4080853359773755}
+{"glue": [10, 184, 6818613], "candidates": 184, "verdict": false, "seconds": 0.4819697049970273}
+{"glue": [9, 183, 2444172], "candidates": 183, "verdict": false, "seconds": 0.6654642900102772}
+{"glue": [10, 176, 7259158], "candidates": 176, "verdict": false, "seconds": 0.3498216690204572}
+{"glue": [9, 187, 3560733], "candidates": 187, "verdict": false, "seconds": 0.5311195570102427}
+{"glue": [9, 181, 14421236], "candidates": 181, "verdict": false, "seconds": 1.1202834770083427}
+{"glue": [0, 192, 9241232], "candidates": 192, "verdict": false, "seconds": 0.6949899359897245}
+{"glue": [9, 187, 22813156], "candidates": 187, "verdict": false, "seconds": 0.5019000979955308}
+{"glue": [9, 170, 7100492], "candidates": 170, "verdict": false, "seconds": 0.25172851100796834}
+{"glue": [9, 179, 7179799], "candidates": 179, "verdict": false, "seconds": 0.7225451420235913}
+{"glue": [9, 186, 7070796], "candidates": 186, "verdict": false, "seconds": 0.47408097301376984}
+{"glue": [10, 164, 341595], "candidates": 164, "verdict": false, "seconds": 0.21445762101211585}
+{"glue": [4, 204, 3956104], "candidates": 204, "verdict": false, "seconds": 3.033790155983297}
+{"glue": [9, 198, 18889977], "candidates": 198, "verdict": false, "seconds": 1.0129210059822071}
+{"glue": [9, 176, 9521011], "candidates": 176, "verdict": false, "seconds": 0.5508582240145188}
+{"glue": [9, 191, 1779193], "candidates": 191, "verdict": false, "seconds": 0.7816614370094612}

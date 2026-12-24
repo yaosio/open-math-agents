@@ -1,0 +1,5 @@
+sample 100 refuted 100 alive 0 nodes 1883229 timeouts 0
+sample 200 refuted 200 alive 0 nodes 4544249 timeouts 0
+sample 300 refuted 300 alive 0 nodes 8069629 timeouts 0
+sample 400 refuted 400 alive 0 nodes 12107324 timeouts 0
+sample 500 refuted 499 alive 1 nodes 16716450 timeouts 0

@@ -1,0 +1,39 @@
+sample 100 refuted 97 alive 3 nodes 196473 timeouts 0
+sample 200 refuted 189 alive 11 nodes 537360 timeouts 0
+sample 300 refuted 281 alive 19 nodes 909027 timeouts 0
+sample 500 refuted 427 alive 73 nodes 1626256 timeouts 0
+sample 600 refuted 526 alive 74 nodes 1821605 timeouts 0
+sample 700 refuted 624 alive 76 nodes 2196116 timeouts 0
+sample 800 refuted 705 alive 95 nodes 2746344 timeouts 0
+sample 900 refuted 801 alive 99 nodes 3023112 timeouts 0
+sample 1000 refuted 895 alive 105 nodes 3287090 timeouts 0
+TOTAL 1000 refuted 895 alive 105 nodes 3287090 timeouts 0
+cliques 1 count 56
+cliques 2 count 32
+cliques 3 count 29
+cliques 4 count 24
+cliques 5 count 52
+cliques 6 count 59
+cliques 7 count 54
+cliques 8 count 57
+cliques 9 count 54
+cliques 10 count 35
+cliques 11 count 36
+cliques 12 count 26
+cliques 13 count 14
+cliques 14 count 9
+cliques 15 count 3
+cliques 16 count 2
+cliques 17 count 2
+cliques 18 count 1
+cliques 20 count 1
+cliques 24 count 1
+cliques 25 count 1
+cliques 36 count 1
+cliques 38 count 1
+cliques 40 count 2
+cliques 49 count 1
+
+real	0m4.876s
+user	0m4.864s
+sys	0m0.011s

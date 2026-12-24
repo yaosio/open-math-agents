@@ -1,0 +1,23 @@
+sample 25 refuted 0 alive 25 nodes 36787 timeouts 0
+sample 50 refuted 0 alive 50 nodes 97689 timeouts 0
+sample 75 refuted 1 alive 74 nodes 142594 timeouts 0
+sample 100 refuted 2 alive 98 nodes 182638 timeouts 0
+TOTAL 105 refuted 2 alive 103 nodes 184608 timeouts 0
+removed 0 count 77
+removed 2 count 1
+removed 4 count 4
+removed 5 count 3
+removed 6 count 3
+removed 7 count 3
+removed 8 count 4
+removed 10 count 2
+removed 11 count 2
+removed 16 count 2
+removed 20 count 1
+removed 25 count 1
+removed 104 count 1
+removed 162 count 1
+
+real	0m1.186s
+user	0m1.100s
+sys	0m0.080s

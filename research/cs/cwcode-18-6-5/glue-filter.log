@@ -1,0 +1,9 @@
+cases 185619 alive 185618 removed 1 candidates min/avg/max 142 184.526 348
+ub 32 count 1
+ub 35 count 4
+ub 36 count 115472
+ub 37 count 70142
+
+real	0m1.300s
+user	0m1.273s
+sys	0m0.022s

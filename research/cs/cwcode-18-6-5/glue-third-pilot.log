@@ -1,0 +1,10 @@
+sample 100 refuted 100 alive 0 nodes 3358205 timeouts 0
+TOTAL 105 refuted 105 alive 0 nodes 3507765 timeouts 0
+cliques 9 count 1
+cliques 10 count 28
+cliques 11 count 59
+cliques 12 count 17
+
+real	0m5.148s
+user	0m5.126s
+sys	0m0.003s
