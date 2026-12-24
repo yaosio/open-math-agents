@@ -12,7 +12,7 @@ for f in sys.argv[1:]:
  with (gzip.open(f,'rt') if f.endswith('.gz') else open(f)) as h:d=json.load(h)
  for item in d.get('manifest',[{'file':f,'roots':[d['root']]}]):
   name=pathlib.Path(item['file']).name
-  m=re.search(re.escape(prefix)+r'-(\d+)(?:-projected|-maxlocks|-locks)?-no\.json',name)
+  m=re.search(re.escape(prefix)+r'-(\d+)(?:-projected|-maxlocks|-locks|-final)?-no\.json',name)
   if m:z=int(m.group(1))
   elif base>=0 and (m:=re.match(r'(\d+)-no\.json',name)) and base<=int(m.group(1))<base+100:z=int(m.group(1))-base
   else:continue

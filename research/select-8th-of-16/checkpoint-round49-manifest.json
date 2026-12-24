@@ -1,0 +1,15 @@
+{
+  "proof": "depth10-case28-choice-16-final-no.json",
+  "proof_sha256": "f829dd2cfaa1b3965cbd15b97f8c3b6adcab76660b6b09fb916ba52dc9f1a8c3",
+  "log_sha256": "98805deff6d483d36be64000273b0df6d920d545900226c0faa19dfc4abfdc5e",
+  "nodes": 12,
+  "kind": "no",
+  "lower_records": [
+    423852,
+    423853
+  ],
+  "upper_records": [
+    18442,
+    18442
+  ]
+}
