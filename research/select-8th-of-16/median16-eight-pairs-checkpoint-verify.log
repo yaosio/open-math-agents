@@ -1,0 +1,9 @@
+checked 100 of 626 sec 0.1
+checked 200 of 626 sec 0.2
+checked 300 of 626 sec 0.3
+checked 400 of 626 sec 0.4
+checked 500 of 626 sec 0.9
+checked 600 of 626 sec 1.8
+VERIFIED conditional refutation 626 nodes {'direct': 599, 'tight moves': 2149, 'child refutations': 23} sec 2.15
+VERIFIED conditional upper proof: 49 {'external upper leaves': 27, 'comparison joins': 22} root 8 16 budget 15
+VERIFIED CHECKPOINT MERGE: lower 46029 -> 46653 upper 913 -> 959

@@ -1,0 +1,12 @@
+root moves [(0, 2, 20, 20, 8), (0, 4, 20, 20, 8), (0, 6, 20, 20, 8), (0, 8, 20, 20, 8), (0, 10, 20, 20, 8), (0, 12, 20, 20, 8), (0, 14, 20, 20, 8), (2, 4, 20, 20, 8), (2, 6, 20, 20, 8), (2, 8, 20, 20, 8), (2, 10, 20, 20, 8), (2, 12, 20, 20, 8), (2, 14, 20, 20, 8), (4, 6, 20, 20, 8), (4, 8, 20, 20, 8), (4, 10, 20, 20, 8), (4, 12, 20, 20, 8), (4, 14, 20, 20, 8), (6, 8, 20, 20, 8), (6, 10, 20, 20, 8), (6, 12, 20, 20, 8), (6, 14, 20, 20, 8), (8, 10, 20, 20, 8), (8, 12, 20, 20, 8), (8, 14, 20, 20, 8), (10, 12, 20, 20, 8), (10, 14, 20, 20, 8), (12, 14, 20, 20, 8)]
+expanded 50 nodes 4 elapsed 54.2
+expanded 100 nodes 6 elapsed 66.1
+expanded 150 nodes 15 elapsed 73.7
+expanded 200 nodes 22 elapsed 77.8
+expanded 250 nodes 25 elapsed 82.6
+expanded 300 nodes 29 elapsed 89.3
+expanded 350 nodes 45 elapsed 94.6
+expanded 400 nodes 54 elapsed 97.8
+expanded 450 nodes 62 elapsed 103.6
+expanded 500 nodes 67 elapsed 107.1
+result None stats {'expanded': 546, 'upper leaf': 71} seconds 110.1

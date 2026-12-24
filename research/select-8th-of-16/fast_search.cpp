@@ -67,7 +67,40 @@ int knownReduced(const P&p){if(p.solved())return 0;int e=extreme(p);if(e>=0)retu
 struct KC{array<U,16>a{};uint8_t n=0,k=0;int16_t v=-1;};
 vector<KC> kc(1u<<18);
 int known(P p){p=p.reduced();H h=p.n*32+p.k;for(int i=0;i<p.n;i++)h=(h^p.a[i])*0x9e3779b185ebca87ULL;auto &e=kc[mix(h)&(kc.size()-1)];if(e.n==p.n&&e.k==p.k&&e.a==p.a){kcachehits++;return e.v;}int v=knownReduced(p);e={p.a,uint8_t(p.n),uint8_t(p.k),int16_t(v)};return v;}
-int staticlb(const P&p,H *compat=nullptr,H *phiv=nullptr){H C=0,fg=0,fd=0;int key=0;unsigned full=p.full();for(unsigned L=0;L<=full;L++){if(popcount(L)!=p.k-1)continue;U R=full^L,mins=0,maxs=0;bool ok=true;for(U z=L;z;z&=z-1){int i=low(z);if(p.b[i]&R){ok=false;break;}if(!(p.a[i]&L))maxs|=bit(i);}if(!ok)continue;for(U z=R;z;z&=z-1){int i=low(z);if(!(p.b[i]&R))mins|=bit(i);}int b=pc(mins)-1;assert(b>=0);C+=b+1;fg+=1ULL<<b;for(U z=mins;z;z&=z-1){int i=low(z);U rest=maxs&~p.b[i];int a=pc(rest);key=max(key,a+b);if((unsigned(rest)>>i)==0)fd+=1ULL<<a;}}H phi=fg+fd-C;assert(phi);if(compat)*compat=C;if(phiv)*phiv=phi;return max(key,int(bit_width(phi-1)));}
+bool scanAllMasks=false,useIdealMasks=false;
+unsigned nextSameCardinality(unsigned L,unsigned full){
+ if(!L)return full+1;unsigned c=L&(-L),r=L+c;
+ return r|(((r^L)>>2)>>countr_zero(c));
+}
+// Disjoint included ideal I and excluded filter E. Each undecided
+// element either brings in its whole predecessor set or excludes its
+// whole successor set. The two branches partition all valid ideals.
+template<class F> void visitIdealMasks(const P&p,int target,U I,U E,F&f){
+ assert(!(I&E));U free=p.full()&~(I|E);int need=target-pc(I);
+ if(need<0||need>pc(free))return;
+ if(!need){f(I,true);return;}
+ if(need==pc(free)){f(U(I|free),true);return;}
+ int x=-1,score=-1;
+ for(U z=free;z;z&=z-1){int i=low(z);int sc=pc((p.a[i]|p.b[i])&free);if(sc>score){x=i;score=sc;}}
+ U ni=I|p.b[x]|bit(x),ne=E|p.a[x]|bit(x);
+ if(!(ni&E))visitIdealMasks(p,target,ni,E,f);
+ if(!(ne&I))visitIdealMasks(p,target,I,ne,f);
+}
+int staticlb(const P&p,H *compat=nullptr,H *phiv=nullptr){
+ H C=0,fg=0,fd=0;int key=0;unsigned full=p.full();
+ auto process=[&](U L,bool valid){
+  U R=full^L,mins=0,maxs=0;
+  for(U z=L;z;z&=z-1){int i=low(z);if(!valid&&(p.b[i]&R))return;if(!(p.a[i]&L))maxs|=bit(i);}
+  for(U z=R;z;z&=z-1){int i=low(z);if(!(p.b[i]&R))mins|=bit(i);}
+  int b=pc(mins)-1;assert(b>=0);C+=b+1;fg+=1ULL<<b;
+  for(U z=mins;z;z&=z-1){int i=low(z);U rest=maxs&~p.b[i];int a=pc(rest);key=max(key,a+b);if((unsigned(rest)>>i)==0)fd+=1ULL<<a;}
+ };
+ if(useIdealMasks)visitIdealMasks(p,p.k-1,0,0,process);
+ else for(unsigned L=scanAllMasks?0:((1u<<(p.k-1))-1);L<=full;L=scanAllMasks?L+1:nextSameCardinality(L,full)){
+  if(scanAllMasks&&popcount(L)!=p.k-1)continue;process(U(L),false);
+ }
+ H phi=fg+fd-C;assert(phi);if(compat)*compat=C;if(phiv)*phiv=phi;return max(key,int(bit_width(phi-1)));
+}
 vector<vector<U>> ideals(const P&p,const array<U,16>&B,int M){vector<vector<U>>res(M+1);res[0].push_back(0);vector<bool>seen(1u<<p.n);seen[0]=true;for(int s=1;s<=M;s++)for(U D:res[s-1])for(U z=p.full()&~D;z;z&=z-1){int x=low(z);if(B[x]&~D)continue;U DD=D|bit(x);if(!seen[DD]){seen[DD]=true;res[s].push_back(DD);}}return res;}
 // Before an expensive oracle query, use the empty-poset upper bound
 // on the projected problem. All projected sizes <=15 here have exact

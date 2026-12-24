@@ -1,0 +1,3 @@
+VERIFIED conditional upper proof: 99 {'external upper leaves': 46, 'comparison joins': 53} root 8 15 budget 19
+VERIFIED conditional upper proof: 56 {'external upper leaves': 26, 'comparison joins': 30} root 8 15 budget 19
+VERIFIED CHECKPOINT MERGE: lower 46653 -> 46653 upper 959 -> 1114
