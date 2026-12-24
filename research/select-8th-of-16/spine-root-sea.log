@@ -1,0 +1,5 @@
+processed 100 frontier 60 visited 160 best gap 20 {'symmetric': 938, 'easy': 216, 'lower pruned': 154} seconds 32.3
+processed 200 frontier 47 visited 247 best gap 20 {'symmetric': 1003, 'easy': 414, 'lower pruned': 304} seconds 35.57
+processed 300 frontier 22 visited 322 best gap 20 {'symmetric': 1335, 'easy': 455, 'lower pruned': 330} seconds 41.34
+processed 400 frontier 17 visited 417 best gap 20 {'symmetric': 1609, 'easy': 556, 'lower pruned': 415} seconds 47.9
+unknown processed 440 frontier 0 visited 440 {'symmetric': 2374, 'easy': 556, 'lower pruned': 415} seconds 66.03

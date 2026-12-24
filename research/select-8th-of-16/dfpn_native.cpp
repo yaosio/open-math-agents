@@ -12,7 +12,7 @@ struct UpperRec {P p;int v;};
 unordered_map<H,vector<UpperRec>> upperDb;
 vector<UpperRec> upperRows[17][9];
 void loadUpper(){ifstream f("upper-oracle.bin",ios::binary);assert(f);char s[35];int n=0;while(f.read(s,35)){P p;p.n=(unsigned char)s[0];p.k=(unsigned char)s[1];int v=(unsigned char)s[2];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)s[3+2*i]|((unsigned char)s[4+2*i]<<8);p.transpose();upperDb[hashp(p)].push_back({p,v});upperRows[p.n][p.k].push_back({p,v});n++;}cerr<<"upper contracts "<<n<<"\n";}
-void loadBack(){ifstream f("backward-upper.bin",ios::binary);assert(f);char s[35];int n=0;while(f.read(s,35)){P p;p.n=(unsigned char)s[0];p.k=(unsigned char)s[1];int v=(unsigned char)s[2];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)s[3+2*i]|((unsigned char)s[4+2*i]<<8);p.transpose();upperDb[hashp(p)].push_back({p,v});n++;}cerr<<"verified backward upper contracts "<<n<<"\n";}
+void loadBack(){const char* fn=getenv("SELECTION_UPPER");ifstream f(fn?fn:"backward-upper.bin",ios::binary);assert(f);char s[35];int n=0;while(f.read(s,35)){P p;p.n=(unsigned char)s[0];p.k=(unsigned char)s[1];int v=(unsigned char)s[2];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)s[3+2*i]|((unsigned char)s[4+2*i]<<8);p.transpose();upperDb[hashp(p)].push_back({p,v});n++;}cerr<<"verified backward upper contracts "<<n<<"\n";}
 int upper(P p){p=p.reduced();if(p.solved())return 0;int e=extreme(p);if(e>=0)return e;if(p.n<=12){int v=known(p);if(v>=0)return v;}int best=p.n<16?table[p.n][p.k-1]:(p.k==8?29:(p.k==7?28:p.n*(p.n-1)/2));auto it=upperDb.find(hashp(p));if(it!=upperDb.end())for(auto &r:it->second)if(equiv(p,r.p))best=min(best,r.v);return best;}
 // Q -> P is a one-way order embedding (bijection), establishing
 // that a verified Q algorithm is also correct on the stronger P state.
@@ -54,7 +54,7 @@ struct Edge{Node*a;Node*b;int x,y;};
 struct Node{P p;int budget;Num pn=1,dn=1;bool expanded=false,projectionChecked=false;vector<Edge>edges;};
 deque<Node>pool;unordered_map<H,vector<Node*>>tt;
 long long expansion=0,visits=0,ttHits=0,termYes=0,termNo=0;size_t poolLimit=200000;
-bool abortSearch=false,usemodel=true;chrono::steady_clock::time_point deadline;
+bool abortSearch=false,usemodel=true,weakAND=false;chrono::steady_clock::time_point deadline;
 Node* getNode(P p,int b){
  p=p.reduced();H h=mix(hashp(p)+mix(uint64_t(b+40)));auto it=tt.find(h);
  if(it!=tt.end())for(Node*n:it->second)if(n->budget==b&&equiv(n->p,p)){ttHits++;return n;}
@@ -145,7 +145,14 @@ bool expand(Node*n){
  n->expanded=true;refresh(n);return true;
 }
 // For equivalent children, count the shared proof obligation once.
-Num pairP(const Edge&e){return e.a==e.b?e.a->pn:ep(e);}
+Num pairP(const Edge&e){
+ if(e.a==e.b)return e.a->pn;
+ if(!weakAND)return ep(e);
+ if(e.a->dn==0||e.b->dn==0)return INF;
+ if(e.a->pn==0)return e.b->pn;
+ if(e.b->pn==0)return e.a->pn;
+ return sat(max(e.a->pn,e.b->pn),1);
+}
 Num pairD(const Edge&e){return ed(e);}
 void recalc(Node*n){
  if(!n->expanded)return;
@@ -168,7 +175,7 @@ void dfpn(Node*n,Num phi,Num delta){
   Num pth=min(phi,sat(second,1)),dth=subThreshold(delta,n->dn-cd);
   Node*ch=e.a,*other=e.b;
   if(ch->dn>other->dn)swap(ch,other);
-  Num childP=e.a==e.b?pth:subThreshold(pth,other->pn);
+  Num childP=e.a==e.b?pth:(weakAND?(other->pn==0?pth:subThreshold(pth,1)):subThreshold(pth,other->pn));
   Num childD=e.a==e.b?dth:min(dth,sat(other->dn,1));
   if(childP<=ch->pn||childD<=ch->dn){cerr<<"threshold stall "<<childP<<" "<<ch->pn<<" "<<childD<<" "<<ch->dn<<"\n";abortSearch=true;break;}
   Num oldp=ch->pn,oldd=ch->dn;
@@ -177,6 +184,7 @@ void dfpn(Node*n,Num phi,Num delta){
  }
 }
 int audit(){
+ weakAND=getenv("SELECTION_WEAK_AND")!=nullptr;
  oracle.clear();upperDb.clear();sym.clear();forwardDb.clear();useforward=false;usesym=false;
  for(auto&byN:upperRows)for(auto&byK:byN)byK.clear();
  ifstream f("small-test.bin",ios::binary);assert(f);char buf[35];int checks=0,decided=0,unknown=0;
@@ -192,7 +200,7 @@ int audit(){
 }
 int main(int argc,char**argv){
  load("oracle.bin");loadSym();loadUpper();loadBack();loadForward();
- string mode=argc>1?argv[1]:"quarter";if(mode=="audit")return audit();if(argc>2)poolLimit=stoull(argv[2]);int sec=argc>3?stoi(argv[3]):120;if(argc>4)usetight=stoi(argv[4])!=0;if(argc>5)usemodel=stoi(argv[5])!=0;
+ string mode=argc>1?argv[1]:"quarter";if(mode=="audit")return audit();if(argc>2)poolLimit=stoull(argv[2]);int sec=argc>3?stoi(argv[3]):120;if(argc>4)usetight=stoi(argv[4])!=0;if(argc>5)usemodel=stoi(argv[5])!=0;if(argc>6)weakAND=stoi(argv[6])!=0;
  P p;int b;
  if(mode=="quarter"){p.n=16;p.k=8;b=16;for(int i=0;i<4;i++){int w=4*i;p=p.child(w,w+1).child(w+2,w+3).child(w,w+2);}}
  else if(mode=="root"){p.n=16;p.k=8;b=28;}

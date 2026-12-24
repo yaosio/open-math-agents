@@ -9,7 +9,7 @@
 
 ## Proved conditionally
 - **Published R16 opening cannot fit 28**: after the outcome-symmetric 15-comparison opening, drop one lower key from its reduced 15-key state. Retained 14 keys, rank6, are reached by ten symmetric comparisons. V₆(14)≥24 implies ≥14 remaining. RunnerupShort.lean kernel-checked with this one published lower-bound assumption; 2KiB independently checked certificate. Much simpler than earlier 300-node corpus-dependent certificate. Excludes only R16, not all openings.
-- **Bidirectional certificates:** 40,000 backward upper contracts independently checked (39,247 joins; known Rust certificates/exact corpus as assumptions); 12,000 forward lower contracts independently checked (7,535 one-outcome upper forcing opposite lower, 4,453 symmetric). New SEA corpus of 8,181 large contracts from independently audited 13–15 key optimal algorithms; pin MIT repo afd67a4360777f17c3b7ace01047d82379809cc9. Not a full proof of 29.
+- **Bidirectional certificates:** 40,000 backward upper contracts independently checked (39,247 joins; known Rust certificates/exact corpus as assumptions); 12,000 forward lower contracts independently checked (7,535 one-outcome upper forcing opposite lower, 4,453 symmetric). New SEA corpus of 8,181 large contracts from independently audited 13–15 key optimal algorithms; pin MIT repo afd67a4360777f17c3b7ace01047d82379809cc9. Targeted median-15 forward propagation: 938 verified states. Combined upper index 47,933. Not a full proof of 29.
 
 ## Ruled out / negative scope
 - Pure leaf-count lower bound cannot prove 29 (29-comparison certificate unfolds to <2²⁸ leaves).
