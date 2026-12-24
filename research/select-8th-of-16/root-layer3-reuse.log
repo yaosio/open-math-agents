@@ -1,0 +1,6 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+indexed 216 conditional proof sources 187334 hash buckets
+checked 100000 Counter({'median-node': 94777, 'source': 3732, 'unresolved': 1491}) sec 30.7
+checked 200000 Counter({'median-node': 191079, 'source': 6411, 'unresolved': 2510}) sec 45.7
+FINAL Counter({'median-node': 268405, 'source': 8961, 'unresolved': 2967}) sec 55.2

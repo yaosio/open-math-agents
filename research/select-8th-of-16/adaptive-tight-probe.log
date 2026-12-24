@@ -1,0 +1,4 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+{'improved cuts': 59686, 'extra': 60022, 'states': 2000, 'improved states': 1879, 'newly tight cuts': 391} sec 15.38
+examples []

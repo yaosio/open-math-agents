@@ -1,0 +1,3 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+VERIFIED fixed-target coverage Counter({'reused': 35041, 'new': 577}) sec 17.3

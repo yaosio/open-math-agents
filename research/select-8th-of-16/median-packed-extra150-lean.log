@@ -1,0 +1,6 @@
+libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)
+./runlean-2500.sh: line 8:    13 Aborted                 lean --root="$R/cs-select-8th-dec23" -j1 -M 2500 "$@"
+
+real	1m7.200s
+user	1m4.028s
+sys	0m3.177s

@@ -1,0 +1,7 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+checked 100000 sec 5.7
+checked 200000 sec 12.1
+checked 300000 sec 18.2
+checked 400000 sec 24.0
+VERIFIED exact dedup Counter({'verified': 423652}) sec 25.4

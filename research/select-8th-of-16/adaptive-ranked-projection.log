@@ -1,0 +1,2 @@
+'SelectionProjection.adaptive_ranked_skipped_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Cut.adaptive_ranked_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
