@@ -1,0 +1,4 @@
+valid cyclic 19 orbits 396
+optimistic bound 56 at base 1 groups (27, 121, 160, 339)
+best 56 upper 56 nodes 0 at 1 groups (27, 121, 160, 339)
+done 18 upper 56 best 56 sec 75.89214797699242
