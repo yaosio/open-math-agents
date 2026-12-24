@@ -1,0 +1,3 @@
+'SelectionProjection.Certificate.WideGeneral.Mod16Wide002.chunkProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

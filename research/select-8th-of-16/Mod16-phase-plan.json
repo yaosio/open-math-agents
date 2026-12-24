@@ -1,0 +1,75 @@
+[
+  {
+    "phase": 1,
+    "modules": [
+      "Mod16Wide000",
+      "Mod16Wide004",
+      "Mod16Wide008",
+      "Mod16Wide012",
+      "Mod16Wide016",
+      "Mod16Wide020",
+      "Mod16Wide024",
+      "Mod16Charged000",
+      "Mod16Charged004",
+      "Mod16Other004",
+      "Mod16Other008"
+    ],
+    "claims": 35764,
+    "estimated_seconds": 1040
+  },
+  {
+    "phase": 2,
+    "modules": [
+      "Mod16Wide001",
+      "Mod16Wide005",
+      "Mod16Wide009",
+      "Mod16Wide013",
+      "Mod16Wide017",
+      "Mod16Wide021",
+      "Mod16Wide025",
+      "Mod16Charged001",
+      "Mod16Charged005",
+      "Mod16Other005",
+      "Mod16Project000",
+      "Mod16Project001"
+    ],
+    "claims": 49279,
+    "estimated_seconds": 1045
+  },
+  {
+    "phase": 3,
+    "modules": [
+      "Mod16Wide002",
+      "Mod16Wide006",
+      "Mod16Wide010",
+      "Mod16Wide014",
+      "Mod16Wide018",
+      "Mod16Wide022",
+      "Mod16Wide026",
+      "Mod16Charged002",
+      "Mod16Other000",
+      "Mod16Other002",
+      "Mod16Other006"
+    ],
+    "claims": 33751,
+    "estimated_seconds": 1030
+  },
+  {
+    "phase": 4,
+    "modules": [
+      "Mod16Wide003",
+      "Mod16Wide007",
+      "Mod16Wide011",
+      "Mod16Wide015",
+      "Mod16Wide019",
+      "Mod16Wide023",
+      "Mod16Wide027",
+      "Mod16Charged003",
+      "Mod16Other001",
+      "Mod16Other003",
+      "Mod16Other007"
+    ],
+    "claims": 29182,
+    "estimated_seconds": 1030
+  }
+]
