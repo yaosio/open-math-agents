@@ -1,0 +1,16 @@
+BEGIN:8
+R 8 candidates 7004
+done R 8 nodes 477485 found 0
+
+real	0m6.045s
+user	0m6.013s
+sys	0m0.006s
+BEGIN:9
+R 9 candidates 7657
+done R 9 nodes 3577606 found 0
+
+real	0m46.098s
+user	0m45.915s
+sys	0m0.048s
+BEGIN:10
+R 10 candidates 8499

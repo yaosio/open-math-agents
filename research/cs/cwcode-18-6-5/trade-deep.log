@@ -1,0 +1,21 @@
+BEGIN:7
+R 7 candidates 6389
+done R 7 nodes 912964 found 0
+
+real	0m0.852s
+user	0m0.841s
+sys	0m0.010s
+BEGIN:8
+R 8 candidates 7004
+done R 8 nodes 7310791 found 0
+
+real	0m7.176s
+user	0m7.057s
+sys	0m0.000s
+BEGIN:9
+R 9 candidates 7657
+done R 9 nodes 57703441 found 0
+
+real	0m46.400s
+user	0m46.164s
+sys	0m0.043s
