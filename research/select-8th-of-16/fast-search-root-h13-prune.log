@@ -1,0 +1,17 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+root rejected progress nodes 10000 cache 9415 probes 193928
+progress nodes 20000 cache 19047 probes 581523
+progress nodes 30000 cache 28520 probes 844425
+progress nodes 40000 cache 37706 probes 1177335
+progress nodes 50000 cache 47117 probes 1522393
+progress nodes 60000 cache 56620 probes 1966259
+progress nodes 70000 cache 66290 probes 2527865
+progress nodes 80000 cache 75857 probes 3135526
+progress nodes 90000 cache 85377 probes 3762894
+progress nodes 100000 cache 95074 probes 4521237
+progress nodes 110000 cache 104792 probes 5437365
+progress nodes 120000 cache 114571 probes 6347734
+progress nodes 130000 cache 124208 probes 7276867
+progress nodes 140000 cache 133816 probes 8692337
+progress nodes 150000 cache 143420 probes 9682384

@@ -1,0 +1,5 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+root rejected 0
+nodes 1250 hits 3396 probes 18562 known-cache-hits 3533127 cuts-pruned 269380 sec 1.96441
+peak_rss_KiB 76172

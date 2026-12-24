@@ -1,0 +1,4 @@
+'SelectionProjection.Tree.rename_run_cost' depends on axioms: [propext, Quot.sound]
+'SelectionProjection.rankCount_rename' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.selectsWithin_rename' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.symmetric_opening_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

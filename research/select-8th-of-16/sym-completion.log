@@ -1,0 +1,4 @@
+chain False root ('projection', 2, 0, 6, 0, 14)
+survive 2 counts {'projection': 77, 'known': 3} seconds 8.702590227127075
+chain True root None
+survive 67 counts {} seconds 11.427651405334473

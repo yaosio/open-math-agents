@@ -63,7 +63,37 @@ vector<KC> kc(1u<<18);
 int known(P p){p=p.reduced();H h=p.n*32+p.k;for(int i=0;i<p.n;i++)h=(h^p.a[i])*0x9e3779b185ebca87ULL;auto &e=kc[mix(h)&(kc.size()-1)];if(e.n==p.n&&e.k==p.k&&e.a==p.a){kcachehits++;return e.v;}int v=knownReduced(p);e={p.a,uint8_t(p.n),uint8_t(p.k),int16_t(v)};return v;}
 int staticlb(const P&p){H C=0,fg=0,fd=0;int key=0;unsigned full=p.full();for(unsigned L=0;L<=full;L++){if(popcount(L)!=p.k-1)continue;U R=full^L,mins=0,maxs=0;bool ok=true;for(U z=L;z;z&=z-1){int i=low(z);if(p.b[i]&R){ok=false;break;}if(!(p.a[i]&L))maxs|=bit(i);}if(!ok)continue;for(U z=R;z;z&=z-1){int i=low(z);if(!(p.b[i]&R))mins|=bit(i);}int b=pc(mins)-1;assert(b>=0);C+=b+1;fg+=1ULL<<b;for(U z=mins;z;z&=z-1){int i=low(z);U rest=maxs&~p.b[i];int a=pc(rest);key=max(key,a+b);if((unsigned(rest)>>i)==0)fd+=1ULL<<a;}}H phi=fg+fd-C;assert(phi);return max(key,int(bit_width(phi-1)));}
 vector<vector<U>> ideals(const P&p,const array<U,16>&B,int M){vector<vector<U>>res(M+1);res[0].push_back(0);vector<bool>seen(1u<<p.n);seen[0]=true;for(int s=1;s<=M;s++)for(U D:res[s-1])for(U z=p.full()&~D;z;z&=z-1){int x=low(z);if(B[x]&~D)continue;U DD=D|bit(x);if(!seen[DD]){seen[DD]=true;res[s].push_back(DD);}}return res;}
-bool proj(const P&p,int budget,int M){auto D=ideals(p,p.b,min(M,p.k-1));auto Uu=ideals(p,p.a,min(M,p.n-p.k));for(int s=1;s<=M;s++)for(int d=0;d<=s;d++){int u=s-d;if(d>=int(D.size())||u>=int(Uu.size()))continue;for(U lo:D[d])for(U hi:Uu[u]){if(lo&hi)continue;U S=p.full()&~(lo|hi);P q=p.induced(S,p.k-d);int v=known(q);if(v<0)continue;int c=0;for(U z=lo;z;z&=z-1)c+=!(p.a[low(z)]&~hi);for(U z=hi;z;z&=z-1)c+=!(p.b[low(z)]&~lo);if(v+c>budget)return true;}}return false;}
+// Before an expensive oracle query, use the empty-poset upper bound
+// on the projected problem. All projected sizes <=15 here have exact
+// published values, so if even upper+c <= budget this cut cannot refute.
+long long cutPruned=0;
+bool proj(const P&p,int budget,int M){
+ int feasible=0;
+ for(int s=1;s<=M&&s<p.n;s++)for(int d=0;d<=s;d++){
+  int u=s-d,kk=p.k-d,nn=p.n-s;
+  if(d>=p.k||u>p.n-p.k)continue;
+  if(table[nn][min(kk,nn+1-kk)-1]+s>budget)feasible=max(feasible,s);
+ }
+ if(!feasible)return false;
+ M=feasible;
+ auto D=ideals(p,p.b,min(M,p.k-1));auto Uu=ideals(p,p.a,min(M,p.n-p.k));
+ for(int s=1;s<=M;s++)for(int d=0;d<=s;d++){
+  int u=s-d,nn=p.n-s,kk=p.k-d;
+  if(d>=int(D.size())||u>=int(Uu.size()))continue;
+  int ub=table[nn][min(kk,nn+1-kk)-1];
+  if(ub+s<=budget)continue;
+  for(U lo:D[d])for(U hi:Uu[u]){
+   if(lo&hi)continue;
+   int c=0;
+   for(U z=lo;z;z&=z-1)c+=!(p.a[low(z)]&~hi);
+   for(U z=hi;z;z&=z-1)c+=!(p.b[low(z)]&~lo);
+   if(ub+c<=budget){cutPruned++;continue;}
+   U S=p.full()&~(lo|hi);
+   int v=known(p.induced(S,kk));if(v>=0&&v+c>budget)return true;
+  }
+ }
+ return false;
+}
 struct Memo{P p;int b,h;bool result;};unordered_map<H,vector<Memo>> memo;
 long long nodes=0,hits=0;bool useproj=true;int maxremove=4;long long nodeLimit=100000;
 bool guard(P p,int b,int h){p=p.reduced();if(b<0)return true;if(p.solved())return false;H key=hashp(p);auto it=memo.find(key);if(it!=memo.end())for(auto&m:it->second)if(m.b==b&&m.h==h&&equiv(m.p,p)){hits++;return m.result;}if(nodes++>=nodeLimit)return false;if(nodes%10000==0)cerr<<"progress nodes "<<nodes<<" cache "<<memo.size()<<" probes "<<probes<<"\n";
@@ -79,5 +109,5 @@ int main(int argc,char**argv){load("oracle.bin");string mode=argc>1?argv[1]:"run
  if(mode=="root"){p.n=16;p.k=8;cout<<"root rejected "<<guard(p,28,h)<<endl;}
  else if(mode=="chain"||mode=="runner"){p=runner(mode=="chain").reduced();int survivors=0,n=0;for(int i=0;i<p.n;i++)for(int j=i+1;j<p.n;j++){if((p.a[i]|p.b[i])&bit(j))continue;n++;if(guard(p.child(i,j),12,h)||guard(p.child(j,i),12,h))continue;survivors++;}cout<<mode<<" comparisons "<<n<<" survivors "<<survivors<<endl;}
  else if(mode=="verify"){int checked=0;for(size_t i=0;i<oracle.size();i+=997){auto&r=oracle[i];P q;q.n=r.n;q.k=r.k;copy(r.a.begin(),r.a.end(),q.a.begin());q.transpose();int k=known(q);if(k!=r.v||staticlb(q)>k){cerr<<"mismatch "<<i<<" "<<k<<" "<<int(r.v)<<" static="<<staticlb(q)<<" n="<<q.n<<" k="<<q.k<<" masks=";for(int j=0;j<q.n;j++)cerr<<q.a[j]<<",";cerr<<endl;return 3;}checked++;}cout<<"verified "<<checked<<" ranks and static bounds"<<endl;}
- cout<<"nodes "<<nodes<<" hits "<<hits<<" probes "<<probes<<" known-cache-hits "<<kcachehits<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;struct rusage ru{};getrusage(RUSAGE_SELF,&ru);cout<<"peak_rss_KiB "<<ru.ru_maxrss<<endl;
+ cout<<"nodes "<<nodes<<" hits "<<hits<<" probes "<<probes<<" known-cache-hits "<<kcachehits<<" cuts-pruned "<<cutPruned<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;struct rusage ru{};getrusage(RUSAGE_SELF,&ru);cout<<"peak_rss_KiB "<<ru.ru_maxrss<<endl;
 }

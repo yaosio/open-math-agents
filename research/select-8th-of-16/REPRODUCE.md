@@ -6,3 +6,5 @@
 5. `python rank2.py`, `python fast_projection.py`, `python weighted_benchmark.py`, `python weighted_guard.py 2`; weighted lines "survive" are unknown. 
 6. `python certificate_audit.py upstream-cremer/certificates/V8_16_le29/select_8th_of_16_29cmp.rs certificate-audit.json`; documented contracts obtained from verifier's checked preconditions, not assumed comments.
 7. Lean 4.33.1, Mathlib pinned setup: compile ProjectionWitness.lean to local .olean, then ProjectionExtension.lean to .olean, then WeightedProjection.lean. `runlean.sh` shows the local Lean wrapper; adjust paths on other systems. No native_decide, sorry or custom axioms. Verification logs included.
+8. `python runnerup_short_certificate.py`; verify only the ten comparison sequence, permutations and one cut. `python gen_runnerup_lean.py`; compile SymmetricOpening.lean to .olean then RunnerupShort.lean. The latter's single external hypothesis is the published V6(14)≥24.
+9. `python sym_completion.py`, `python tight_cuts.py`, `python weighted_rank2.py`, `python weighted_rank2_test.py` for negative-scope tests and theorem benchmarks.

@@ -1,0 +1,5 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+chain comparisons 67 survivors 67
+nodes 5663 hits 3442 probes 124467 known-cache-hits 552805 cuts-pruned 7750 sec 0.965106
+peak_rss_KiB 76812

@@ -1,0 +1,9 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+root rejected progress nodes 10000 cache 9279 probes 213258
+progress nodes 20000 cache 18795 probes 589743
+progress nodes 30000 cache 28552 probes 1293420
+progress nodes 40000 cache 37982 probes 1680616
+0
+nodes 40702 hits 91961 probes 1688461 known-cache-hits 60984522 cuts-pruned 430932 sec 43.4657
+peak_rss_KiB 81784
