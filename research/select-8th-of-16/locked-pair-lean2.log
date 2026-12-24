@@ -1,0 +1,2 @@
+'SelectionProjection.locked_pair_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.locked_upward_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]

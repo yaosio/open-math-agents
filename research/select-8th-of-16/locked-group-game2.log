@@ -1,0 +1,5 @@
+horizon 1 proved True nodes 1 hits 0 counts {'assignments': 28, 'locked move forbidden': 84} seconds 0.776 cap False
+horizon 2 proved True nodes 3 hits 27 counts {'assignments': 216, 'locked move forbidden': 244} seconds 1.464 cap False
+horizon 3 proved False nodes 6 hits 28 counts {'assignments': 220, 'locked move forbidden': 244} seconds 1.483 cap False
+failure abstraction {'budget': 20, 'h': 3, 'locked': 255, 'untouched': 255, 'P': (2, 0, 8, 0, 32, 0, 128, 0, 512, 0, 2048, 0, 8192, 0, 32768, 0), 'pair': [0, 2], 'group masks': [1, 2, 252], 'branch locks': [254, 253], 'child masks': [(14, 0, 8, 0, 32, 0, 128, 0, 512, 0, 2048, 0, 8192, 0, 32768, 0), (2, 0, 11, 0, 32, 0, 128, 0, 512, 0, 2048, 0, 8192, 0, 32768, 0)]}
+direct failures [{'budget': 18, 'h': 1, 'locked': 254, 'untouched': 255, 'P': (62, 0, 8, 0, 32, 0, 128, 0, 512, 0, 2048, 0, 8192, 0, 32768, 0), 'pair': [0, 6], 'group masks': [6, 8, 240], 'branch locks': [14, 240], 'child masks': [(254, 0, 8, 0, 32, 0, 128, 0, 512, 0, 2048, 0, 8192, 0, 32768, 0), (62, 0, 8, 0, 32, 0, 191, 0, 512, 0, 2048, 0, 8192, 0, 32768, 0)]}]

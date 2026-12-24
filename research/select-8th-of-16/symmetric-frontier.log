@@ -1,0 +1,17 @@
+depth 0 states 1 next 1 {'sym moves': 120} sec 0.39
+depth 1 states 1 next 1 {'sym moves': 91} sec 0.96
+depth 2 states 1 next 2 {'sym moves': 67} sec 1.86
+depth 3 states 2 next 2 {'sym moves': 114} sec 3.69
+depth 4 states 2 next 2 {'sym moves': 79} sec 5.57
+depth 5 states 2 next 3 {'sym moves': 54} sec 7.23
+depth 6 states 3 next 5 {'sym moves': 69} sec 9.69
+depth 7 states 5 next 5 {'sym moves': 107} sec 13.05
+depth 8 states 5 next 5 {'sym moves': 78} sec 16.27
+depth 9 states 5 next 6 {'sym moves': 47} sec 18.86
+depth 10 states 6 next 5 {'sym moves': 35} sec 20.88
+depth 11 states 5 next 3 {'sym moves': 21} sec 21.97
+depth 12 states 3 next 2 {'sym moves': 14} sec 22.55
+depth 13 states 2 next 3 {'sym moves': 4} sec 22.81
+depth 14 states 3 next 6 {'must branch asymmetrically next': 1, 'sym moves': 6} sec 23.08
+depth 15 states 6 next 0 {'must branch asymmetrically next': 6, 'sym moves': 0} sec 23.46
+NO remaining viable symmetric prefix at depth 16

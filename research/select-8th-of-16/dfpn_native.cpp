@@ -183,6 +183,33 @@ void dfpn(Node*n,Num phi,Num delta){
   if(!abortSearch&&ch->pn==oldp&&ch->dn==oldd){cerr<<"no proof-number progress\n";abortSearch=true;}
  }
 }
+// Emit a compact proof of an affirmative result using certified upper
+// leaves and explicit comparison joins. Independent Python checker
+// verifies every transition and external upper lookup, not proof numbers.
+struct ProofRow{Node*n;int x,y,a,b;};
+vector<ProofRow> proof;unordered_map<Node*,int> proofIds;
+int extractProof(Node*n){
+ auto it=proofIds.find(n);if(it!=proofIds.end())return it->second;
+ assert(n->pn==0);int id=proof.size();proofIds[n]=id;proof.push_back({n,-1,-1,-1,-1});
+ if(n->expanded){
+  for(auto&e:n->edges)if(e.a->pn==0&&e.b->pn==0){
+   int a=extractProof(e.a),b=extractProof(e.b);
+   proof[id]={n,e.x,e.y,a,b};return id;
+  }
+ }
+ assert(upper(n->p)<=n->budget);
+ return id;
+}
+void saveProof(Node*n,const char*fn){
+ int root=extractProof(n);ofstream f(fn);assert(f);f<<"{\"root\":"<<root<<",\"nodes\":[";
+ for(size_t i=0;i<proof.size();i++){auto&r=proof[i];if(i)f<<",";f<<"{\"P\":[";
+  for(int j=0;j<r.n->p.n;j++){if(j)f<<",";f<<r.n->p.a[j];}
+  f<<"],\"k\":"<<r.n->p.k<<",\"b\":"<<r.n->budget;
+  if(r.x>=0)f<<",\"pair\":["<<r.x<<","<<r.y<<"],\"children\":["<<r.a<<","<<r.b<<"]";
+  f<<"}";
+ }
+ f<<"]}\n";cout<<"proof nodes "<<proof.size()<<" file saved"<<endl;
+}
 int audit(){
  weakAND=getenv("SELECTION_WEAK_AND")!=nullptr;
  oracle.clear();upperDb.clear();sym.clear();forwardDb.clear();useforward=false;usesym=false;
@@ -202,7 +229,8 @@ int main(int argc,char**argv){
  load("oracle.bin");loadSym();loadUpper();loadBack();loadForward();
  string mode=argc>1?argv[1]:"quarter";if(mode=="audit")return audit();if(argc>2)poolLimit=stoull(argv[2]);int sec=argc>3?stoi(argv[3]):120;if(argc>4)usetight=stoi(argv[4])!=0;if(argc>5)usemodel=stoi(argv[5])!=0;if(argc>6)weakAND=stoi(argv[6])!=0;
  P p;int b;
- if(mode=="quarter"){p.n=16;p.k=8;b=16;for(int i=0;i<4;i++){int w=4*i;p=p.child(w,w+1).child(w+2,w+3).child(w,w+2);}}
+ if(mode=="case"){const char*fn=getenv("SELECTION_CASE");assert(fn);ifstream f(fn);assert(f);f>>p.n>>p.k>>b;for(int i=0;i<p.n;i++){unsigned a;f>>a;p.a[i]=U(a);}p.transpose();}
+ else if(mode=="quarter"){p.n=16;p.k=8;b=16;for(int i=0;i<4;i++){int w=4*i;p=p.child(w,w+1).child(w+2,w+3).child(w,w+2);}}
  else if(mode=="root"){p.n=16;p.k=8;b=28;}
  else if(mode=="chain"){p=runner(true).reduced();b=13;}
  else{p=runner(false).reduced();b=13;}
@@ -210,4 +238,5 @@ int main(int argc,char**argv){
  Node*n=getNode(p,b);assert(n);dfpn(n,INF,INF);
  cout<<mode<<" pn "<<n->pn<<" dn "<<n->dn<<" result "<<(n->pn==0?"YES":n->dn==0?"NO":"UNKNOWN")<<" nodes "<<pool.size()<<" expansions "<<expansion<<" visits "<<visits<<" hits "<<ttHits<<" yes "<<termYes<<" no "<<termNo<<" tight cuts "<<tightCuts<<" forbidden "<<tightForbidden<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
  struct rusage ru{};getrusage(RUSAGE_SELF,&ru);cout<<"peak_rss_KiB "<<ru.ru_maxrss<<endl;
+ if(n->pn==0){const char*fn=getenv("SELECTION_PROOF");if(fn)saveProof(n,fn);}
 }

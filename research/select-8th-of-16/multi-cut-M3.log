@@ -1,0 +1,8 @@
+processed 0 sec 0.2
+processed 50 sec 11.9
+processed 100 sec 16.6
+processed 150 sec 19.3
+processed 200 sec 20.0
+processed 250 sec 24.2
+M 3 {'states': 267, 'tight': 140, 'rejected': 206, 'moves': 27076, 'excluded': 24270} seconds 24.76931881904602
+by depth {0: {'states': 1, 'tight': 1, 'rejected': 0, 'moves': 120, 'excluded': 0}, 1: {'states': 1, 'tight': 1, 'rejected': 0, 'moves': 119, 'excluded': 14}, 2: {'states': 1, 'tight': 1, 'rejected': 0, 'moves': 118, 'excluded': 27}, 3: {'states': 3, 'tight': 2, 'rejected': 1, 'moves': 349, 'excluded': 180}, 4: {'states': 3, 'tight': 2, 'rejected': 1, 'moves': 346, 'excluded': 202}, 5: {'states': 3, 'tight': 2, 'rejected': 1, 'moves': 343, 'excluded': 222}, 6: {'states': 6, 'tight': 4, 'rejected': 3, 'moves': 676, 'excluded': 510}, 7: {'states': 14, 'tight': 10, 'rejected': 9, 'moves': 1540, 'excluded': 1294}, 8: {'states': 14, 'tight': 10, 'rejected': 9, 'moves': 1526, 'excluded': 1327}, 9: {'states': 17, 'tight': 12, 'rejected': 12, 'moves': 1833, 'excluded': 1652}, 10: {'states': 31, 'tight': 19, 'rejected': 25, 'moves': 3274, 'excluded': 3082}, 11: {'states': 28, 'tight': 17, 'rejected': 23, 'moves': 2922, 'excluded': 2796}, 12: {'states': 21, 'tight': 12, 'rejected': 18, 'moves': 2164, 'excluded': 2094}, 13: {'states': 24, 'tight': 15, 'rejected': 22, 'moves': 2418, 'excluded': 2376}, 14: {'states': 36, 'tight': 12, 'rejected': 33, 'moves': 3510, 'excluded': 3465}, 15: {'states': 64, 'tight': 20, 'rejected': 49, 'moves': 5818, 'excluded': 5029}}

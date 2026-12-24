@@ -1,0 +1,14 @@
+pairs 1 lower-singleton budget 26 move excluded False results [('unknown', -1, 78, 32, (6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8), ('unknown', -1, 104, 1, (2, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8)] sec 0.49
+pairs 2 lower-lower budget 25 move excluded False results [('unknown', 25, 91, 28, (14, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8)] sec 0.76
+pairs 2 lower-singleton budget 25 move excluded False results [('unknown', -1, 66, 30, (18, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8), ('unknown', -1, 103, 1, (2, 0, 8, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8)] sec 1.27
+pairs 3 lower-lower budget 24 move excluded False results [('unknown', 24, 78, 27, (14, 0, 8, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8)] sec 1.56
+pairs 3 lower-singleton budget 24 move excluded False results [('unknown', -1, 55, 28, (66, 0, 8, 0, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8), ('unknown', -1, 102, 1, (2, 0, 8, 0, 32, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8)] sec 2.02
+pairs 4 lower-lower budget 23 move excluded False results [('unknown', 23, 66, 26, (14, 0, 8, 0, 32, 0, 128, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8)] sec 2.36
+pairs 4 lower-singleton budget 23 move excluded False results [('unknown', -1, 45, 26, (258, 0, 8, 0, 32, 0, 128, 0, 0, 0, 0, 0, 0, 0, 0, 0), 8), ('unknown', -1, 101, 1, (2, 0, 8, 0, 32, 0, 128, 0, 3, 0, 0, 0, 0, 0, 0, 0), 8)] sec 2.82
+pairs 5 lower-lower budget 22 move excluded False results [('unknown', 22, 55, 25, (14, 0, 8, 0, 32, 0, 128, 0, 512, 0, 0, 0, 0, 0, 0, 0), 8)] sec 3.18
+pairs 5 lower-singleton budget 22 move excluded False results [('unknown', -1, 36, 24, (1026, 0, 8, 0, 32, 0, 128, 0, 512, 0, 0, 0, 0, 0, 0, 0), 8), ('unknown', -1, 100, 1, (2, 0, 8, 0, 32, 0, 128, 0, 512, 0, 3, 0, 0, 0, 0, 0), 8)] sec 3.63
+pairs 6 lower-lower budget 21 move excluded False results [('unknown', 21, 45, 24, (14, 0, 8, 0, 32, 0, 128, 0, 512, 0, 2048, 0, 0, 0, 0, 0), 8)] sec 4.01
+pairs 6 lower-singleton budget 21 move excluded False results [('unknown', -1, 28, 22, (4098, 0, 8, 0, 32, 0, 128, 0, 512, 0, 2048, 0, 0, 0, 0, 0), 8), ('unknown', -1, 99, 1, (2, 0, 8, 0, 32, 0, 128, 0, 512, 0, 2048, 0, 3, 0, 0, 0), 8)] sec 4.49
+pairs 7 lower-lower budget 20 move excluded False results [('unknown', 20, 36, 23, (14, 0, 8, 0, 32, 0, 128, 0, 512, 0, 2048, 0, 8192, 0, 0, 0), 8)] sec 4.91
+pairs 7 lower-singleton budget 20 move excluded False results [('unknown', -1, 21, 20, (16386, 0, 8, 0, 32, 0, 128, 0, 512, 0, 2048, 0, 8192, 0, 0, 0), 8), ('unknown', -1, 98, 1, (2, 0, 8, 0, 32, 0, 128, 0, 512, 0, 2048, 0, 8192, 0, 3, 0), 8)] sec 5.67
+pairs 8 lower-lower budget 19 move excluded False results [('unknown', 19, 28, 22, (14, 0, 8, 0, 32, 0, 128, 0, 512, 0, 2048, 0, 8192, 0, 32768, 0), 8)] sec 6.34

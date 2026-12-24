@@ -2,7 +2,7 @@
 Use targeted 15-key median lower propagation; count simultaneous
 first-move exclusions across outcome-symmetric 16-key openings.
 """
-import json,collections,time
+import json,collections,time,sys
 from itertools import combinations
 from functools import lru_cache
 from projection_bound import add,below,induced,reduce,TABLE
@@ -10,7 +10,7 @@ from disk_oracle import normalize,degree_key
 from forward_lower import same
 from fast_projection import known
 L=collections.defaultdict(list)
-for file in ['forward-lower.json','forward-median15-sea.json']:
+for file in (['forward-lower.json'] if '--baseline' in sys.argv else ['forward-lower.json','forward-median15-sea.json']):
  for P,k,v,src in json.load(open(file)):L[degree_key(tuple(P),k)].append((tuple(P),k,v))
 @lru_cache(maxsize=100000)
 def lb(P,k):

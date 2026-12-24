@@ -1,0 +1,5 @@
+horizon 1 proved True nodes 1 hits 0 counts {'assignment': 28, 'dominance new locks': 0, 'locked move forbidden': 84} seconds 9.081 cap False
+horizon 2 proved True nodes 3 hits 27 counts {'assignment': 90, 'dominance new locks': 6, 'locked move forbidden': 244, 'refuted move': 6} seconds 18.372 cap False
+horizon 3 proved True nodes 10 hits 83 counts {'assignment': 484, 'dominance new locks': 484, 'locked move forbidden': 784, 'refuted move': 64} seconds 58.297 cap False
+horizon 4 proved False nodes 16 hits 91 counts {'assignment': 695, 'dominance new locks': 966, 'locked move forbidden': 1006, 'refuted move': 105} seconds 69.936 cap False
+direct abstraction failures [{'P': (14, 0, 10, 0, 224, 0, 128, 0, 512, 0, 2048, 0, 8192, 0, 32768, 0), 'budget': 17, 'locked': 251, 'pair': [2, 6], 'groups': [3, 8, 240], 'children locks': [240, 11], 'capacities': [8, 5], 'children': [(206, 0, 202, 0, 224, 0, 128, 0, 512, 0, 2048, 0, 8192, 0, 32768, 0), (14, 0, 10, 0, 238, 0, 142, 0, 512, 0, 2048, 0, 8192, 0, 32768, 0)]}]
