@@ -1,0 +1,15 @@
+{
+  "proof": "depth10-case28-choice-5-locks-no.json",
+  "proof_sha256": "11e27d8fd4b5c8b9a9230b27315a2cba73e79dd1a6e23065d4ebc149fbc942c1",
+  "log_sha256": "7d416dacd21b6388909b6d9acff759beef2528de2ff4400b4cff11d5627ca3c7",
+  "nodes": 11020,
+  "kind": "no",
+  "lower_records": [
+    396469,
+    406920
+  ],
+  "upper_records": [
+    18442,
+    18442
+  ]
+}

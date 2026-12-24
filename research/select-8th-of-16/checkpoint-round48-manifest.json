@@ -1,0 +1,15 @@
+{
+  "proof": "depth10-hard2816-choice-18-no.json",
+  "proof_sha256": "4753b7bf3f49ca960ff389811b42994da5fefb6f9b8a778e9147cddc794f46ef",
+  "log_sha256": "a51ccc6a26f2e867ba49f0bc1e1461c78263ef02cab6abe7c5e2e2fe06033c35",
+  "nodes": 2389,
+  "kind": "no",
+  "lower_records": [
+    421561,
+    423852
+  ],
+  "upper_records": [
+    18442,
+    18442
+  ]
+}
