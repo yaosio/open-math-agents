@@ -9,3 +9,5 @@ Checked 2026-12-24 23:20 UTC. The mathematical target accepts upper bound at mos
 - https://github.com/lefttosolve2/open-math-agents/blob/main/tools/oma.sh: standard check invokes cs_check.py and submit is a CS result PR. Official CI rechecks from main.
 
 A legitimate possibility is for maintainers to provide a manual negative-certificate review route or a suitably enabled negative checker. Do not submit fake code, alter the official record or checker to force acceptance, or manufacture a held case. Owner offered to ask Discord; provide the result and repository link with the evidence above. No maintainer contact has been performed without approval.
+
+Owner explicitly authorized posting one upstream issue. The connector lacked upstream write permission, owner signed in directly, and issue #357150 was posted and verified on GitHub at 23:34 UTC: https://github.com/lefttosolve2/open-math-agents/issues/357150. Awaiting maintainers; no unsupported result PR.

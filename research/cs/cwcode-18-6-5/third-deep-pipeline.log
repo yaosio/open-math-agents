@@ -1,0 +1,8 @@
+{"start": 12500, "size": 3, "refuted": 3, "alive": 0, "nodes": 717666, "timeouts": 0, "seconds": 1.327, "input_sha256": "e12842a455d00811ddd8c35604414ea10d1d106d905e7f72320559e59cd96e43"}
+{"start": 15000, "size": 42, "refuted": 42, "alive": 0, "nodes": 13282348, "timeouts": 0, "seconds": 24.364, "input_sha256": "373cee42d665d922d1148c4e10209385c21cb984fe7f98d1b083b83f98877b5f"}
+{"start": 15500, "size": 3, "refuted": 3, "alive": 0, "nodes": 924759, "timeouts": 0, "seconds": 1.452, "input_sha256": "62255c9e307bdf95aafb7f54be70424d00dc9bff713b69dfc64c9b8ff46f8274"}
+{"start": 16500, "size": 7, "refuted": 7, "alive": 0, "nodes": 3605909, "timeouts": 0, "seconds": 6.917, "input_sha256": "a537dad5e9a0b12b03b0920353a2021105f0f4c30249b6c5643a94b2d4b6c94a"}
+{"start": 17500, "size": 10, "refuted": 10, "alive": 0, "nodes": 1331047, "timeouts": 0, "seconds": 3.197, "input_sha256": "ae15c76290e1454b06db8d64a84ea156223eae6f9925b0c2e410abf3f4b465c8"}
+{"start": 19500, "size": 8, "refuted": 8, "alive": 0, "nodes": 1023669, "timeouts": 0, "seconds": 1.742, "input_sha256": "fca5c1bdcbe34e68292cc13f3ea3afb37fe2bff6238072c31536f0e46b2a15ec"}
+{"start": 20000, "size": 4, "refuted": 4, "alive": 0, "nodes": 596130, "timeouts": 0, "seconds": 1.31, "input_sha256": "fe5ac08238a272057d60135eae0f8f9a8efbff01b09cf229b38a925adaae11aa"}
+DEEP PIPELINE finished

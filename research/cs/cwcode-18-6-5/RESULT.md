@@ -1,6 +1,6 @@
 # Exact computational result: A(18,6,5) = 69
 
-**Result on 24 December 2026, 23:18 UTC.** A size-70 binary constant-weight code of length 18, weight 5 and minimum Hamming distance 6 does not exist. The published 69-word construction of Aw, Chee and Ling (2003) is independently validated, hence the exact maximum is 69. This is an ordinary exact mathematical/computational proof, not a Lean proof or accepted Left to Solve submission. The independent original third-anchor pass and clean full replay are proceeding for additional corroboration; the complete alternate route has already finished and passed its coverage audit.
+**Result on 24 December 2026, 23:18 UTC.** A size-70 binary constant-weight code of length 18, weight 5 and minimum Hamming distance 6 does not exist. The published 69-word construction of Aw, Chee and Ling (2003) is independently validated, hence the exact maximum is 69. This is an ordinary exact mathematical/computational proof, not a Lean proof or accepted Left to Solve submission. The complete alternate route and original third-anchor follow-up have both finished and passed their exhaustive coverage audits; the clean full replay is proceeding for additional corroboration.
 
 ## Proof overview
 
@@ -32,3 +32,5 @@ Run bash replay_exact.sh NEW_EMPTY_OUTPUT_DIRECTORY from the research directory.
 Source for the lower bound: https://ymchee66.github.io/home/PDF/6cwc.pdf (Aw, Chee, Ling, 2003). Brouwer's table https://aeb.win.tue.nl/codes/Andw.html showed 69–72 during the literature check. Independent contemporaneous efforts exist; no priority assertion.
 
 LTS https://lefttosolve.com/cs/p/cwcode-18-6-5 explicitly describes negatives with exact certificates, but its automated file checker currently tests only a code with more than 69 words. A negative proof meets the mathematical answer contract but cannot be sent using the positive answer.txt checker. We have not submitted a false or unsupported positive answer. The ordinary proof is preserved for review, including the transferable combinatorial reduction and exact verification. See SUBMISSION.md for official sources and the missing negative submission route.
+
+Independent third-anchor check completed by 23:30 UTC: all 20,865 branch cases accounted, 118 safe width-limited unknowns all rechecked and refuted. The audit reported zero unresolved and all_cases_accounted true. Complete logs and immutable inputs in original-third-audit.tar.gz, SHA256 in original-third-audit.sha256. Upstream issue #357150 posted at 23:34 UTC requesting the legitimate negative-certificate submission route.

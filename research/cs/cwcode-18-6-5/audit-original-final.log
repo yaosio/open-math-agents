@@ -1,0 +1,16 @@
+{
+  "verified69": true,
+  "representatives": 185619,
+  "simple_survivors": 185618,
+  "point_survivors": 110695,
+  "branch_unknown": 20865,
+  "third_audited": 20865,
+  "third_unknown": 118,
+  "deep_audited": 118,
+  "deep_pending": 0,
+  "deep_unknown": 0,
+  "alternate_unknown": 118,
+  "remaining_unresolved": 0,
+  "third_nodes": 1019365352,
+  "all_cases_accounted": true
+}
