@@ -49,3 +49,16 @@ only after every batch and the cover are checked.
 - python assemble_global_exact.py --slim
 - python flatten_checked_modules.py ExactSlimCompleteCandidate.lean ExactSlimGlobalRoot
 - python lts-lint-current.py --code ExactSlimCompleteCandidate.lean
+
+## V4 charged-bulk candidate
+64645372 bytes; SHA256 c16a9892231f0662f3cad152d0a55882107f833288e33b93d7fb57be9c6a50da. Actual pilot verified, whole proof not yet checked. Starting from exact graph and global claims:
+- python probe_direct_auto_coverage.py; python probe_charged_natural.py
+- python emit_partitioned_zero_batches.py 10 0 root-topological-exact-cover.json.gz global-exact-index.json DirectOnly direct
+- Set N to number of DirectOnlyZeroBatches.json batches (1103); python emit_partitioned_zero_batches.py 10 0 root-topological-exact-cover.json.gz global-exact-index.json TwinNeeded twin 1103
+- Concatenate direct and twin sources (omit second header), concatenate manifests (preserve counts/IDs), call result PartitionedZeroBatches.lean/json; python slim_zero_batches.py PartitionedZeroBatches.lean PartitionedSlimZeroBatches.lean; change import to DirectAutoCoverage and check/proof to checkDirect/proofDirect.
+- python emit_partitioned_zero_batches.py 10 0 root-topological-exact-cover.json.gz global-exact-index.json ChargedFull charged 1770
+- python slim_zero_batches.py ChargedFullZeroBatches.lean ChargedFullSlimBatches.lean; change import to GlobalChargedFast and check/proof to checkChargedFast/proofChargedFast.
+- python emit_full_other_batches.py --compact-mixed --charged-bulk
+- python assemble_global_exact.py --charged
+- python flatten_checked_modules.py ExactChargedCompleteCandidate.lean ExactChargedGlobalRoot
+- python lts-lint-current.py --code ExactChargedCompleteCandidate.lean

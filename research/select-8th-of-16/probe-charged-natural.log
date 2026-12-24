@@ -1,0 +1,6 @@
+Counter({'groups': 12244, 'natural_groups': 12189, 'mixed': 1000, 'natural_pass': 996, 'ret_only_pass': 584}) 3.5
+Counter({'groups': 26675, 'natural_groups': 26568, 'mixed': 2000, 'natural_pass': 1992, 'ret_only_pass': 1101}) 7.3
+Counter({'groups': 40011, 'natural_groups': 39866, 'mixed': 3000, 'natural_pass': 2989, 'ret_only_pass': 1718}) 10.5
+Counter({'groups': 53256, 'natural_groups': 52896, 'mixed': 4000, 'natural_pass': 3976, 'ret_only_pass': 2214}) 13.2
+Counter({'groups': 67033, 'natural_groups': 66658, 'mixed': 5000, 'natural_pass': 4975, 'ret_only_pass': 2711}) 16.0
+Counter({'groups': 72279, 'natural_groups': 71849, 'mixed': 5382, 'natural_pass': 5354, 'ret_only_pass': 2922}) 17.2

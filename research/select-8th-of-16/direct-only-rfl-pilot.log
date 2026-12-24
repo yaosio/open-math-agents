@@ -1,0 +1,14 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/DirectOnlyRflPilot.lean:9:62: warning: exponent 1024 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00000.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00000.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/DirectOnlyRflPilot.lean:20:62: warning: exponent 1024 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00001.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00001.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m18.272s
+user	0m16.027s
+sys	0m2.220s

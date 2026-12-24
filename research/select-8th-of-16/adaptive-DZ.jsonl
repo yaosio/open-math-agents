@@ -1,0 +1,12 @@
+{"start": 0, "end": 2, "pass": true, "rc": 0, "wall": 8.792, "cpu": 8.736, "large": false}
+{"start": 2, "end": 4, "pass": true, "rc": 0, "wall": 9.247, "cpu": 9.243, "large": false}
+{"start": 4, "end": 6, "pass": true, "rc": 0, "wall": 9.283, "cpu": 9.276, "large": false}
+{"start": 6, "end": 8, "pass": true, "rc": 0, "wall": 9.701, "cpu": 9.692, "large": false}
+{"start": 8, "end": 10, "pass": true, "rc": 0, "wall": 9.531, "cpu": 9.521, "large": false}
+{"start": 10, "end": 12, "pass": true, "rc": 0, "wall": 9.831, "cpu": 9.82, "large": false}
+{"start": 12, "end": 14, "pass": true, "rc": 0, "wall": 10.701, "cpu": 10.678, "large": false}
+{"start": 14, "end": 16, "pass": true, "rc": 0, "wall": 9.112, "cpu": 9.107, "large": false}
+{"start": 16, "end": 18, "pass": true, "rc": 0, "wall": 10.703, "cpu": 10.699, "large": false}
+{"start": 18, "end": 20, "pass": true, "rc": 0, "wall": 10.755, "cpu": 10.722, "large": false}
+{"start": 20, "end": 22, "pass": true, "rc": 0, "wall": 10.541, "cpu": 10.491, "large": false}
+{"start": 22, "end": 24, "pass": true, "rc": 0, "wall": 11.869, "cpu": 11.853, "large": false}

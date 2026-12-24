@@ -1,0 +1,5 @@
+{"file": "ExactPartitionedCompleteCandidate.lean", "ok": false, "errors": ["lint took more than 120 seconds on this file"]}
+
+real	2m0.117s
+user	1m58.214s
+sys	0m1.607s

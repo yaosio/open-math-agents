@@ -1,0 +1,20 @@
+batches 25 entries 800 bytes 91975 types Counter({'base': 800}) seconds 0.2
+batches 50 entries 1600 bytes 196662 types Counter({'base': 1600}) seconds 0.5
+batches 75 entries 2400 bytes 310528 types Counter({'base': 2400}) seconds 1.0
+batches 100 entries 3186 bytes 455739 types Counter({'base': 2706, 'project': 480}) seconds 1.7
+batches 125 entries 3986 bytes 628468 types Counter({'base': 2706, 'project': 1280}) seconds 2.0
+batches 150 entries 4786 bytes 804527 types Counter({'base': 2706, 'project': 2080}) seconds 2.4
+batches 175 entries 5586 bytes 981485 types Counter({'project': 2880, 'base': 2706}) seconds 2.8
+batches 200 entries 6386 bytes 1159482 types Counter({'project': 3680, 'base': 2706}) seconds 3.2
+batches 225 entries 7186 bytes 1340257 types Counter({'project': 4479, 'base': 2706, 'opening': 1}) seconds 3.8
+batches 250 entries 7932 bytes 1515007 types Counter({'project': 5217, 'base': 2706, 'opening': 4, 'mixed': 4, 'adjacent-median': 1}) seconds 4.2
+batches 275 entries 8732 bytes 1701542 types Counter({'project': 6014, 'base': 2706, 'opening': 7, 'mixed': 4, 'adjacent-median': 1}) seconds 4.8
+batches 300 entries 9532 bytes 1890848 types Counter({'project': 6810, 'base': 2706, 'opening': 11, 'mixed': 4, 'adjacent-median': 1}) seconds 5.4
+batches 325 entries 10309 bytes 2079099 types Counter({'project': 7582, 'base': 2706, 'opening': 15, 'mixed': 5, 'adjacent-median': 1}) seconds 5.9
+batches 350 entries 11105 bytes 2279097 types Counter({'project': 8365, 'base': 2706, 'opening': 27, 'mixed': 6, 'adjacent-median': 1}) seconds 6.8
+batches 375 entries 11828 bytes 2470136 types Counter({'project': 9063, 'base': 2706, 'opening': 47, 'mixed': 11, 'adjacent-median': 1}) seconds 8.8
+batches 400 entries 12628 bytes 2672783 types Counter({'project': 9862, 'base': 2706, 'opening': 48, 'mixed': 11, 'adjacent-median': 1}) seconds 9.2
+batches 425 entries 13402 bytes 2872076 types Counter({'project': 10634, 'base': 2706, 'opening': 48, 'mixed': 13, 'adjacent-median': 1}) seconds 9.5
+batches 450 entries 14122 bytes 3069806 types Counter({'project': 11332, 'base': 2706, 'opening': 60, 'mixed': 23, 'adjacent-median': 1}) seconds 9.9
+batches 475 entries 14916 bytes 3292682 types Counter({'project': 12088, 'base': 2706, 'opening': 95, 'mixed': 26, 'adjacent-median': 1}) seconds 10.6
+finished 483 entries 15134 bytes 3356735 types Counter({'project': 12293, 'base': 2706, 'opening': 106, 'mixed': 28, 'adjacent-median': 1}) seconds 11.132824297994375

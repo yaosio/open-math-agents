@@ -1,0 +1,12 @@
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00000.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00000.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00001.checked' depends on axioms: [propext]
+'SelectionProjection.Certificate.WideGeneral.GlobalBatch_00001.batchProof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m8.864s
+user	0m7.611s
+sys	0m1.240s
