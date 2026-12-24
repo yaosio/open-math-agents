@@ -1,0 +1,164 @@
+--- upstream-cremer/code/lean_lb/LB/Spec.lean	2026-12-23 21:04:57.536453969 -0600
++++ lb-compat/LB/Spec.lean	2026-12-24 01:13:53.290030242 -0600
+@@ -32,7 +32,7 @@
+ import Mathlib.Data.Fintype.Powerset
+ import Mathlib.Data.Fintype.Prod
+ import Mathlib.Order.Lattice.Nat
+-import Mathlib.Basic.Real.Basic
++import Mathlib.Data.Real.Basic
+ 
+ namespace LB
+ 
+--- upstream-cremer/code/lean_lb/LB/Local.lean	2026-12-23 21:04:57.536453969 -0600
++++ lb-compat/LB/Local.lean	2026-12-24 01:14:54.503621742 -0600
+@@ -139,8 +139,8 @@
+   rw [Down_add, Finset.sum_filter]
+   refine Finset.sum_congr rfl fun L _ => ?_
+   by_cases hL : IsDownSet (P.add x y) L
+-  · rw [ite_eq_left hL, psiL_of_isDownSet hL]
+-  · rw [ite_eq_right hL, psiL_of_not_isDownSet hL]
++  · rw [if_pos hL, psiL_of_isDownSet hL]
++  · rw [if_neg hL, psiL_of_not_isDownSet hL]
+ 
+ lemma FGdual_add_eq_sum_psiA (P : SPO α) (x y : α) (i : ℕ) :
+     FGdual (P.add x y) i = ∑ A ∈ Down P i, psiA (P.add x y) A := by
+@@ -149,8 +149,8 @@
+   rw [Down_add, Finset.sum_filter]
+   refine Finset.sum_congr rfl fun A _ => ?_
+   by_cases hA : IsDownSet (P.add x y) A
+-  · rw [ite_eq_left hA, psiA_of_isDownSet hA]
+-  · rw [ite_eq_right hA, psiA_of_not_isDownSet hA]
++  · rw [if_pos hA, psiA_of_isDownSet hA]
++  · rw [if_neg hA, psiA_of_not_isDownSet hA]
+ 
+ /-- Lower sets: every `L` contributes at least `0` to `ΔFG`, and `L` with
+ `x, y ∈ L` contributes exactly `2^{b(L)}`. -/
+@@ -165,16 +165,16 @@
+   obtain ⟨w1, w2, w3, w4⟩ := world_L hne hxy hyx hLP
+   have e0 := psiL_of_isDownSet hLP
+   by_cases hx : x ∈ L <;> by_cases hy : y ∈ L
+-  · rw [ite_eq_left ⟨hx, hy⟩]
++  · rw [if_pos ⟨hx, hy⟩]
+     obtain ⟨e1, e2⟩ := w1 hx hy
+     omega
+-  · rw [ite_eq_right (fun h => hy h.2)]
++  · rw [if_neg (fun h => hy h.2)]
+     obtain ⟨e1, e2⟩ := w2 hx hy
+     omega
+-  · rw [ite_eq_right (fun h => hx h.1)]
++  · rw [if_neg (fun h => hx h.1)]
+     obtain ⟨e1, e2⟩ := w3 hx hy
+     omega
+-  · rw [ite_eq_right (fun h => hx h.1)]
++  · rw [if_neg (fun h => hx h.1)]
+     have := w4 hx hy
+     omega
+ 
+@@ -191,16 +191,16 @@
+   obtain ⟨w1, w2, w3, w4⟩ := world_A hne hxy hyx hAP
+   have e0 := psiA_of_isDownSet hAP
+   by_cases hx : x ∈ A <;> by_cases hy : y ∈ A
+-  · rw [ite_eq_right (fun h => h.1 hx)]
++  · rw [if_neg (fun h => h.1 hx)]
+     have := w4 hx hy
+     omega
+-  · rw [ite_eq_right (fun h => h.1 hx)]
++  · rw [if_neg (fun h => h.1 hx)]
+     obtain ⟨e1, e2⟩ := w2 hx hy
+     omega
+-  · rw [ite_eq_right (fun h => h.2 hy)]
++  · rw [if_neg (fun h => h.2 hy)]
+     obtain ⟨e1, e2⟩ := w3 hx hy
+     omega
+-  · rw [ite_eq_left ⟨hx, hy⟩]
++  · rw [if_pos ⟨hx, hy⟩]
+     obtain ⟨e1, e2⟩ := w1 hx hy
+     omega
+ 
+--- upstream-cremer/code/lean_lb/LB/Tree.lean	2026-12-23 21:04:57.536453969 -0600
++++ lb-compat/LB/Tree.lean	2026-12-24 01:15:13.411305970 -0600
+@@ -237,7 +237,7 @@
+     Correct P i t₁ := by
+   intro f hf
+   have := hT f hf
+-  simp only [CTree.eval, ite_eq_left (hf.2 x y hxy)] at this
++  simp only [CTree.eval, if_pos (hf.2 x y hxy)] at this
+   exact this
+ 
+ lemma correct_ge_of_le (hT : Correct P i (.node x y t₁ t₂)) (hyx : P.le y x) :
+@@ -248,14 +248,14 @@
+     rcases hyx with rfl | hyx
+     · exact lt_irrefl _
+     · have := hf.2 y x hyx; omega
+-  simp only [CTree.eval, ite_eq_right hn] at this
++  simp only [CTree.eval, if_neg hn] at this
+   exact this
+ 
+ lemma correct_add_left (hT : Correct P i (.node x y t₁ t₂)) (h : ¬ P.le y x) :
+     Correct (P.add x y) i t₁ := by
+   intro f hf
+   have := hT f hf.of_add
+-  simp only [CTree.eval, ite_eq_left (hf.lt_of_add h)] at this
++  simp only [CTree.eval, if_pos (hf.lt_of_add h)] at this
+   exact this
+ 
+ lemma correct_add_right (hT : Correct P i (.node x y t₁ t₂)) (h : ¬ P.le x y) :
+@@ -263,7 +263,7 @@
+   intro f hf
+   have := hT f hf.of_add
+   have hn : ¬ f x < f y := by have := hf.lt_of_add h; omega
+-  simp only [CTree.eval, ite_eq_right hn] at this
++  simp only [CTree.eval, if_neg hn] at this
+   exact this
+ 
+ end Children
+@@ -315,7 +315,7 @@
+     by_cases hxy : P.lt x y
+     · have := ih₁ P (correct_lt_of_lt hT hxy) (d - 1) fun f hf => by
+         have := hd f hf
+-        simp only [CTree.pathLen, ite_eq_left (hf.2 x y hxy)] at this
++        simp only [CTree.pathLen, if_pos (hf.2 x y hxy)] at this
+         omega
+       omega
+     · by_cases hyx : P.le y x
+@@ -325,7 +325,7 @@
+             rcases hyx with rfl | hyx
+             · exact lt_irrefl _
+             · have := hf.2 y x hyx; omega
+-          simp only [CTree.pathLen, ite_eq_right hn] at this
++          simp only [CTree.pathLen, if_neg hn] at this
+           omega
+         omega
+       · have hne : x ≠ y := fun h => hyx (Or.inl h.symm)
+@@ -333,12 +333,12 @@
+         have hxy' : ¬ P.le x y := not_le_of_incomp hne.symm hxy
+         have e₁ := ih₁ (P.add x y) (correct_add_left hT hyx) (d - 1) fun f hf => by
+           have := hd f hf.of_add
+-          simp only [CTree.pathLen, ite_eq_left (hf.lt_of_add hyx)] at this
++          simp only [CTree.pathLen, if_pos (hf.lt_of_add hyx)] at this
+           omega
+         have e₂ := ih₂ (P.add y x) (correct_add_right hT hxy') (d - 1) fun f hf => by
+           have := hd f hf.of_add
+           have hn : ¬ f x < f y := by have := hf.lt_of_add hxy'; omega
+-          simp only [CTree.pathLen, ite_eq_right hn] at this
++          simp only [CTree.pathLen, if_neg hn] at this
+           omega
+         have := local_ineq hi hin hne hxy hyx'
+         omega
+--- upstream-cremer/code/lean_lb/LB/Key.lean	2026-12-23 21:04:57.536453969 -0600
++++ lb-compat/LB/Key.lean	2026-12-24 01:15:13.413552137 -0600
+@@ -104,12 +104,12 @@
+         omega
+     simp only [CTree.pathLen]
+     by_cases hxy : f x < f y
+-    · rw [ite_eq_left hxy]
++    · rw [if_pos hxy]
+       have h := not_le_of_lt_input hf hxy
+       have := ih₁ (Q.add x y) (isLinExt_add hf hxy) (correct_add_left hT h)
+       have := step x y hxy
+       omega
+-    · rw [ite_eq_right hxy]
++    · rw [if_neg hxy]
+       by_cases hxy' : x = y
+       · subst hxy'
+         have := ih₂ Q hf (correct_ge_of_le hT (Or.inl rfl))
