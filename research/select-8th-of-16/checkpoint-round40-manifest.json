@@ -1,0 +1,15 @@
+{
+  "proof": "depth10-split31-no.json",
+  "proof_sha256": "49125db8c630a2e172a9f4a37f4fbe0eabcd9d6641d7fb7363359660619e3dad",
+  "log_sha256": "2c8d43aa275a25250662c5a9a1815fac28b52e5fdb38b32fa4aebd000e1d6738",
+  "nodes": 9067,
+  "kind": "no",
+  "lower_records": [
+    286586,
+    295116
+  ],
+  "upper_records": [
+    15044,
+    15044
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "proof": "depth10-split27-28-no.json",
+  "proof_sha256": "792dbdb87172897a3ead037329539c4b52421f8e5c816b58b7dc8b082c25e846",
+  "log_sha256": "efb08ad6f4ca74fb2ad0c7cf7e55da885ca9d8129881101d890953937ed4a576",
+  "nodes": 54738,
+  "kind": "no",
+  "lower_records": [
+    295117,
+    346170
+  ],
+  "upper_records": [
+    15044,
+    15044
+  ]
+}
