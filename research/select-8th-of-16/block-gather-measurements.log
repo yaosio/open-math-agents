@@ -1,0 +1,13 @@
+Shared direct: 27.057523 CPU 27.038903 wall 3494064KiB 
+Shared twin: 37.426873 CPU 37.473062 wall 4353424KiB
+Block direct: 20.926750 CPU 20.951789 wall 2832352KiB
+Block twin: 27.804134 CPU 27.838664 wall 4357412KiB
+Strict-delta block direct: 21.96066 CPU 22.012068 wall
+Strict-delta block twin: 27.247183 wall (contention)
+Fused literal block direct: 23.908002 CPU 23.913872 wall
+Fused literal block twin: 29.940152 CPU 29.980897 wall
+Span block direct: 23.253806 CPU 23.296422 wall
+Span block twin: 30.423784 CPU 30.466767 wall
+Literal block direct: 22.939970 CPU 22.960729 wall
+Literal block twin: 30.505040 wall (contention)
+All completed actual proof batches printed standard axioms only. Main extrapolation excludes other checks.
