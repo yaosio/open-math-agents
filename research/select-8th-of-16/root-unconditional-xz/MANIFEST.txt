@@ -1,0 +1,12 @@
+Unconditional ordinary computational certificate for V_8(16) >= 29.
+747621 chronological nodes, 18981 analytic terminals. No numerical oracle.
+Concatenate part-000 through part-064 in lexicographic order.
+The resulting XZ archive is 38896960 bytes.
+SHA-256 XZ archive: a0299d4159ad6c9d2d4ac5e382fd002de53d5e00aa0fb118b0627ffb1713e3f9
+SHA-256 decoded JSON: b1a8b9bc27d03ca072c0ea2ba6b6d26ac713ca7a75ef43b160c5c3e48365b4e2
+Reproduce: cat part-* > root-unconditional-final.json.xz
+            xz -t root-unconditional-final.json.xz
+            xz -dc root-unconditional-final.json.xz | gzip -1 > root-unconditional-candidate.json.gz
+            python ../verify_unconditional_root.py root-unconditional-candidate.json.gz
+Run verifier with Python assertions enabled (default), from the research directory or with its dependencies on PYTHONPATH.
+See ROOT16-RESULT.md and verify-unconditional-root.log. This is not the full Lean proof.
