@@ -1,0 +1,21 @@
+checked 100 of 1854 sec 1.0
+checked 200 of 1854 sec 2.6
+checked 300 of 1854 sec 3.3
+checked 400 of 1854 sec 4.0
+checked 500 of 1854 sec 4.9
+checked 600 of 1854 sec 6.9
+checked 700 of 1854 sec 7.8
+checked 800 of 1854 sec 9.4
+checked 900 of 1854 sec 10.7
+checked 1000 of 1854 sec 12.2
+checked 1100 of 1854 sec 14.2
+checked 1200 of 1854 sec 16.6
+checked 1300 of 1854 sec 18.5
+checked 1400 of 1854 sec 19.5
+checked 1500 of 1854 sec 20.4
+checked 1600 of 1854 sec 20.9
+checked 1700 of 1854 sec 22.7
+checked 1800 of 1854 sec 23.6
+VERIFIED conditional refutation 1854 nodes {'tight moves': 130104, 'child refutations': 3368, 'direct': 236} sec 24.26
+VERIFIED conditional upper proof: 458 {'external upper leaves': 218, 'comparison joins': 240} root 8 15 budget 16
+VERIFIED CHECKPOINT MERGE: lower 140227 -> 142073 upper 8766 -> 9223

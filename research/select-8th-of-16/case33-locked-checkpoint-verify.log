@@ -1,0 +1,24 @@
+checked 100 of 2092 sec 0.0
+checked 200 of 2092 sec 0.1
+checked 300 of 2092 sec 0.1
+checked 400 of 2092 sec 0.1
+checked 500 of 2092 sec 0.1
+checked 600 of 2092 sec 0.1
+checked 700 of 2092 sec 0.3
+checked 800 of 2092 sec 0.4
+checked 900 of 2092 sec 0.4
+checked 1000 of 2092 sec 0.4
+checked 1100 of 2092 sec 0.5
+checked 1200 of 2092 sec 0.5
+checked 1300 of 2092 sec 0.5
+checked 1400 of 2092 sec 0.5
+checked 1500 of 2092 sec 0.5
+checked 1600 of 2092 sec 0.6
+checked 1700 of 2092 sec 0.6
+checked 1800 of 2092 sec 0.6
+checked 1900 of 2092 sec 0.6
+checked 2000 of 2092 sec 0.8
+VERIFIED conditional refutation 2092 nodes {'direct': 2073, 'tight moves': 1458, 'child refutations': 127} sec 0.8
+VERIFIED conditional upper proof: 435 {'external upper leaves': 236, 'comparison joins': 199} root 8 16 budget 14
+VERIFIED conditional upper proof: 94 {'external upper leaves': 58, 'comparison joins': 36} root 7 13 budget 13
+VERIFIED CHECKPOINT MERGE: lower 138193 -> 140227 upper 8246 -> 8766

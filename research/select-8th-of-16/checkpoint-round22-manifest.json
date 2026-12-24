@@ -1,0 +1,15 @@
+{
+  "proof": "prefix-case-35-locked-no.json",
+  "proof_sha256": "6a207db2235b62897de706e8f18caf1c148d45eea985e7552ac78d2f68e0ed5c",
+  "log_sha256": "1779992195ab3f678e2434806d772b3049f9fe99e7a27f0e5f67f2e13b2bd6ac",
+  "nodes": 9297,
+  "kind": "no",
+  "lower_records": [
+    129297,
+    138193
+  ],
+  "upper_records": [
+    8246,
+    8246
+  ]
+}

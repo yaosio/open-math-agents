@@ -1,0 +1,15 @@
+{
+  "proof": "split-choice-4-no.json",
+  "proof_sha256": "630276cf1bedeab9d3228392b4fe2f21b6a6faa06de35d0885abb41bfad08784",
+  "log_sha256": "bc73dfb10b456c3d81b4b50997faa1e6263852b1f3c278a1de5ba727bde5744e",
+  "nodes": 18092,
+  "kind": "no",
+  "lower_records": [
+    154573,
+    171049
+  ],
+  "upper_records": [
+    9223,
+    9223
+  ]
+}

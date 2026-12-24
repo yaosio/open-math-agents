@@ -9,7 +9,7 @@ from forward_lower import same
 from backward_contracts import U
 U0=U()
 for P,k,v,s in json.load(open('combined-upper.json'))+json.load(open(os.environ.get('SELECTION_UPPER_EXTRA_JSON','checkpoint-round19-upper.json'))):U0.insert(tuple(P),k,v,s)
-V=[];buckets=collections.defaultdict(list)
+V=[];buckets=collections.defaultdict(list);outprefix=os.environ.get("MISSING_MAX_PREFIX","missing-max")
 for fn in sys.argv[1:] or ['prefix-case-33.txt','prefix-case-35.txt']:
  n,k,b,*P=map(int,open(fn).read().split());P=tuple(P);B=below(P)
  for u in range(n):
@@ -25,5 +25,5 @@ for fn in sys.argv[1:] or ['prefix-case-33.txt','prefix-case-35.txt']:
   else:
    i=len(V);buckets[key].append(i);V.append({'P':Q,'k':j,'b':target,'lo':v,'up':up,'refs':[(fn,u,charge)]})
 for i,r in enumerate(V):
- P=r['P'];open(f'missing-max-{i}.txt','w').write(f'{len(P)} {r["k"]} {r["b"]} '+' '.join(map(str,P))+'\n');print('TARGET',i,r['b'],r['lo'],r['up'],r['refs'],flush=True)
-json.dump(V,open('missing-max-targets.json','w'),separators=(',',':'))
+ P=r['P'];open(f'{outprefix}-{i}.txt','w').write(f'{len(P)} {r["k"]} {r["b"]} '+' '.join(map(str,P))+'\n');print('TARGET',i,r['b'],r['lo'],r['up'],r['refs'],flush=True)
+json.dump(V,open(outprefix+'-targets.json','w'),separators=(',',':'))

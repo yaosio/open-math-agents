@@ -1,0 +1,56 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 59728
+verified forward lower 195264
+expansions 100 nodes 9351 yes 15 no 707
+expansions 200 nodes 17391 yes 59 no 998
+expansions 300 nodes 24563 yes 68 no 1098
+expansions 400 nodes 29375 yes 88 no 1178
+expansions 500 nodes 36262 yes 117 no 1261
+expansions 600 nodes 41042 yes 137 no 1374
+expansions 700 nodes 43549 yes 166 no 1416
+expansions 800 nodes 49458 yes 222 no 1515
+expansions 900 nodes 53742 yes 262 no 1571
+expansions 1000 nodes 59943 yes 295 no 1660
+expansions 1100 nodes 63705 yes 320 no 1708
+expansions 1200 nodes 69210 yes 345 no 1799
+expansions 1300 nodes 74165 yes 377 no 1865
+expansions 1400 nodes 77504 yes 426 no 1934
+expansions 1500 nodes 83546 yes 451 no 2035
+expansions 1600 nodes 88462 yes 478 no 2127
+expansions 1700 nodes 95212 yes 543 no 2220
+expansions 1800 nodes 98168 yes 589 no 2316
+expansions 1900 nodes 102757 yes 627 no 2381
+expansions 2000 nodes 107930 yes 679 no 2460
+expansions 2100 nodes 113491 yes 744 no 2548
+expansions 2200 nodes 118533 yes 782 no 2646
+expansions 2300 nodes 125983 yes 827 no 2771
+expansions 2400 nodes 129499 yes 904 no 2836
+expansions 2500 nodes 132707 yes 959 no 2907
+expansions 2600 nodes 136958 yes 992 no 3004
+expansions 2700 nodes 140688 yes 1043 no 3155
+expansions 2800 nodes 144953 yes 1115 no 3294
+expansions 2900 nodes 149476 yes 1146 no 3446
+expansions 3000 nodes 154306 yes 1204 no 3538
+expansions 3100 nodes 160304 yes 1262 no 3706
+expansions 3200 nodes 165566 yes 1331 no 3799
+expansions 3300 nodes 171059 yes 1398 no 4037
+expansions 3400 nodes 178590 yes 1450 no 4276
+expansions 3500 nodes 184488 yes 1511 no 4476
+expansions 3600 nodes 192871 yes 1651 no 4783
+expansions 3700 nodes 201141 yes 1778 no 5053
+expansions 3800 nodes 210196 yes 1855 no 5377
+expansions 3900 nodes 219523 yes 1928 no 5690
+expansions 4000 nodes 228793 yes 2010 no 6053
+expansions 4100 nodes 238766 yes 2093 no 6453
+expansions 4200 nodes 248126 yes 2163 no 6815
+expansions 4300 nodes 257560 yes 2277 no 7219
+expansions 4400 nodes 267381 yes 2421 no 7625
+expansions 4500 nodes 275404 yes 2538 no 8018
+expansions 4600 nodes 283800 yes 2642 no 8505
+case pn 36028797018963968 dn 0 result NO nodes 287921 expansions 4640 visits 36921 hits 51241 yes 2719 no 8668 tight cuts 49682 forbidden 223168 compact nodes 0 freed edge bytes 0 checkpoint hits 0 twin skipped 9065 representative pairs 170339 sec 28.4669
+peak_rss_KiB 183232
+NO proof nodes 7593 roots 1 file saved
+NO proof nodes 7831 roots 2000 file saved
+proof nodes 23 roots 8 file saved

@@ -1,0 +1,15 @@
+{
+  "proof": "split-choice-9-projected-no.json",
+  "proof_sha256": "24aeab4eb11a80d4f7fcf0320ff83e2c61934e7ef4830e72a94be310a0fd8404",
+  "log_sha256": "d1f173f11743d6f34f95686115737229d753bc54c73273a98c254e7a13330f45",
+  "nodes": 7593,
+  "kind": "no",
+  "lower_records": [
+    186565,
+    193440
+  ],
+  "upper_records": [
+    11847,
+    11847
+  ]
+}

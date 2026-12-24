@@ -1,0 +1,46 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 57156
+verified forward lower 155011
+expansions 100 nodes 9631 yes 13 no 290
+expansions 200 nodes 17029 yes 25 no 352
+expansions 300 nodes 25940 yes 58 no 414
+expansions 400 nodes 33968 yes 96 no 485
+expansions 500 nodes 40326 yes 129 no 562
+expansions 600 nodes 46011 yes 173 no 633
+expansions 700 nodes 52703 yes 221 no 691
+expansions 800 nodes 55880 yes 255 no 723
+expansions 900 nodes 61315 yes 277 no 803
+expansions 1000 nodes 68812 yes 342 no 926
+expansions 1100 nodes 75226 yes 391 no 996
+expansions 1200 nodes 80893 yes 438 no 1076
+expansions 1300 nodes 83596 yes 520 no 1118
+expansions 1400 nodes 90625 yes 569 no 1197
+expansions 1500 nodes 95939 yes 619 no 1329
+expansions 1600 nodes 100049 yes 693 no 1440
+expansions 1700 nodes 105394 yes 756 no 1568
+expansions 1800 nodes 110906 yes 807 no 1680
+expansions 1900 nodes 116271 yes 907 no 1778
+expansions 2000 nodes 123102 yes 1007 no 1968
+expansions 2100 nodes 130677 yes 1062 no 2098
+expansions 2200 nodes 137254 yes 1168 no 2320
+expansions 2300 nodes 145939 yes 1255 no 2603
+expansions 2400 nodes 155931 yes 1332 no 2823
+expansions 2500 nodes 164980 yes 1388 no 3092
+expansions 2600 nodes 174642 yes 1550 no 3311
+expansions 2700 nodes 184098 yes 1657 no 3603
+expansions 2800 nodes 193837 yes 1780 no 3980
+expansions 2900 nodes 203517 yes 1915 no 4367
+expansions 3000 nodes 213399 yes 2061 no 4780
+expansions 3100 nodes 222304 yes 2154 no 5182
+expansions 3200 nodes 232072 yes 2305 no 5545
+expansions 3300 nodes 241823 yes 2422 no 5892
+expansions 3400 nodes 251613 yes 2541 no 6236
+expansions 3500 nodes 260272 yes 2700 no 6716
+expansions 3600 nodes 268291 yes 2781 no 7079
+case pn 36028797018963968 dn 0 result NO nodes 270830 expansions 3629 visits 31601 hits 48534 yes 2798 no 7255 tight cuts 32015 forbidden 138049 compact nodes 0 freed edge bytes 0 checkpoint hits 0 twin skipped 19360 representative pairs 159986 sec 24.7084
+peak_rss_KiB 172112
+NO proof nodes 6476 roots 1 file saved
+NO proof nodes 6556 roots 2000 file saved
+proof nodes 113 roots 44 file saved
