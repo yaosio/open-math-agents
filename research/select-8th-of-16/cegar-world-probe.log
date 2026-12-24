@@ -1,0 +1,30 @@
+CASE (11, 6, 8) 0 3999
+step 0 orders 122 minimax nodes 243 new counterexamples 89 tree visits 243 seconds 0.01
+step 1 orders 211 minimax nodes 453 new counterexamples 151 tree visits 383 seconds 0.04
+step 2 orders 362 minimax nodes 2753 new counterexamples 174 tree visits 483 seconds 0.09
+step 3 orders 536 minimax nodes 96790 new counterexamples 129 tree visits 467 seconds 0.98
+UNKNOWN 4 665 150001 2.07
+CASE (12, 6, 9) 0 5765
+step 0 orders 186 minimax nodes 391 new counterexamples 154 tree visits 365 seconds 0.02
+step 1 orders 340 minimax nodes 593 new counterexamples 251 tree visits 589 seconds 0.05
+step 2 orders 591 minimax nodes 6096 new counterexamples 256 tree visits 581 seconds 0.1
+UNKNOWN 3 847 150001 1.15
+CASE (12, 6, 10) 0 5806
+step 0 orders 290 minimax nodes 573 new counterexamples 238 tree visits 573 seconds 0.02
+step 1 orders 528 minimax nodes 1143 new counterexamples 256 tree visits 580 seconds 0.05
+step 2 orders 784 minimax nodes 1460 new counterexamples 256 tree visits 615 seconds 0.09
+step 3 orders 1040 minimax nodes 9569 new counterexamples 256 tree visits 633 seconds 0.2
+UNKNOWN 4 1296 150001 1.54
+CASE (15, 8, 13) 0 45750
+step 0 orders 800 minimax nodes 1823 new counterexamples 256 tree visits 622 seconds 0.06
+step 1 orders 1056 minimax nodes 1913 new counterexamples 256 tree visits 619 seconds 0.13
+step 2 orders 1312 minimax nodes 2303 new counterexamples 256 tree visits 652 seconds 0.3
+step 3 orders 1568 minimax nodes 2705 new counterexamples 256 tree visits 647 seconds 0.4
+step 4 orders 1824 minimax nodes 3501 new counterexamples 256 tree visits 631 seconds 0.53
+step 5 orders 2080 minimax nodes 3599 new counterexamples 256 tree visits 644 seconds 0.64
+step 6 orders 2336 minimax nodes 3913 new counterexamples 256 tree visits 681 seconds 0.79
+step 7 orders 2592 minimax nodes 4160 new counterexamples 256 tree visits 685 seconds 0.96
+step 8 orders 2848 minimax nodes 8770 new counterexamples 256 tree visits 703 seconds 1.25
+step 9 orders 3104 minimax nodes 6123 new counterexamples 256 tree visits 689 seconds 1.44
+step 10 orders 3360 minimax nodes 6812 new counterexamples 256 tree visits 663 seconds 1.78
+step 11 orders 3616 minimax nodes 5963 new counterexamples 256 tree visits 653 seconds 2.08
