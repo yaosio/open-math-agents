@@ -1,0 +1,10 @@
+'SelectionProjection.Certificate.WideGeneral.planeGather_record' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.planeWord_field_crop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m6.655s
+user	0m4.654s
+sys	0m1.965s

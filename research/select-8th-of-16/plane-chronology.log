@@ -1,0 +1,4 @@
+'SelectionProjection.Certificate.WideGeneral.claimTable_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.planeParentStep' depends on axioms: [propext, Classical.choice, Quot.sound]

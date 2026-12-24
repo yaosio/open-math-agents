@@ -19,7 +19,7 @@ for mode,obj in stream_items('root-exact-cover.json.gz'):
     _,tag,T,qk,v=ref;qn=len(T);qk-=1;qb=v-1;w=sum(x<<(16*h)for h,x in enumerate(T));rid=('b',tag,tuple(T),qk)
    if rid not in ids:ids[rid]=len(ids)
    idx=ids[rid]
-   record=w|(qn<<256)|(qk<<261)|(qb<<266)|(idx<<271)
+   record=w|(qn<<256)|(qk<<264)|(qb<<272)|(idx<<288)
    assert record.bit_length()<width
    data.append((idx,record))
    if len(data)==N:break
@@ -102,3 +102,51 @@ u=[x for x in o if not (x.startswith('def routes')or x.startswith('theorem route
 u.insert(-2,f'def expected : ℕ := {pack_expr(sortedWord,N*width)}')
 u.insert(-2,'theorem checkGather : transposed=expected := by decide +kernel')
 open(f'PlaneTransposeOnlyBench{k}.lean','w').write('\n'.join(u)+'\n')
+
+# Directly compute sorted run input from the packed claim table.
+rawById={}
+for i,record in data:
+ raw=record&((1<<288)-1)
+ assert rawById.get(i,raw)==raw
+ rawById[i]=raw
+blocks=[]
+for i in range(0,len(ids),256):
+ vals=[rawById[j]for j in range(i,min(len(ids),i+256))]
+ v=sum(w<<(288*j)for j,w in enumerate(vals))
+ blocks.append(pack_expr(v,288*256))
+runs=[];start=0;seq=[data[i][0]for i in ordering]
+for i in range(1,len(seq)+1):
+ if i==len(seq)or seq[i]!=seq[start]:
+  cnt=i-start
+  while cnt:
+   j=cnt.bit_length()-1;runs.append(f'(.run {seq[start]} {j})');cnt-=1<<j
+  start=i
+def joinruns(xs):
+ if len(xs)==1:return xs[0]
+ h=len(xs)//2
+ return f'(.join {joinruns(xs[:h])} {joinruns(xs[h:])})'
+v=sum(data[ordering[i]][1]<<(width*i)for i in range(N))
+z=['import PackedRunTable','namespace SelectionProjection.Certificate.WideGeneral.RunBench','set_option maxRecDepth 1000000','set_option maxHeartbeats 100000000','def joinWords (a b d:ℕ):ℕ:=a|||(b<<<d)',
+'def T : PackedClaimTable := ⟨#['+', '.join(blocks)+f'],{len(ids)}⟩',
+f'def R : RunTable := {joinruns(runs)}',
+f'def expected : ℕ := {pack_expr(v,N*width)}',
+f'theorem valid : R.valid T=true := by decide +kernel',
+f'theorem checkPack : R.pack T=expected := by decide +kernel',
+'#print axioms checkPack','end SelectionProjection.Certificate.WideGeneral.RunBench']
+open(f'PackedRunBench{k}.lean','w').write('\n'.join(z)+'\n')
+print('packed run benchmark groups',N,'unique',len(ids),'run leaves',len(runs),'source bytes',sum(len(x)+1 for x in z),flush=True)
+
+funBlocks=[]
+for i in range(0,len(ids),64):
+ vals=[rawById[j]for j in range(i,min(len(ids),i+64))]
+ v=sum(w<<(288*j)for j,w in enumerate(vals))
+ funBlocks.append(literal(v))
+def funTree(a,b):
+ if a+1==b:return funBlocks[a]
+ mid=(a+b)//2
+ return f'(if i<{mid} then {funTree(a,mid)} else {funTree(mid,b)})'
+zz=[x.replace('import PackedRunTable','import FunctionRunTable').replace('RunTable','FunctionRunTable').replace('FunctionFunctionRunTable','FunctionRunTable') for x in z if not x.startswith('def T :')]
+zz.insert(5,'def blocks (i:ℕ):ℕ := '+funTree(0,len(funBlocks)))
+zz.insert(6,f'def T : FunctionClaimTable := ⟨blocks,{len(ids)}⟩')
+open(f'FunctionRunBench{k}.lean','w').write('\n'.join(zz)+'\n')
+print('function table blocks',len(funBlocks),'source bytes',sum(len(x)+1 for x in zz),flush=True)

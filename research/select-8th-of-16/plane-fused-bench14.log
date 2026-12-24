@@ -1,0 +1,5 @@
+'SelectionProjection.Certificate.WideGeneral.PlaneFusedBench.h4' depends on axioms: [propext]
+
+real	0m12.199s
+user	0m8.704s
+sys	0m3.518s

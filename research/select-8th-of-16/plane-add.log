@@ -1,0 +1,27 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PlaneAdd.lean:47:46: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PlaneAdd.lean:75:39: warning: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb, hr] at hi ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PlaneAdd.lean:75:42: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hr] at hi ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.WideGeneral.planeAddCheck_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.988s
+user	0m3.745s
+sys	0m1.200s

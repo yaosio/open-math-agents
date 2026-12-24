@@ -1,0 +1,5 @@
+'SelectionProjection.Certificate.WideGeneral.RunBench.checkPack' depends on axioms: [propext]
+
+real	0m7.273s
+user	0m6.156s
+sys	0m1.099s

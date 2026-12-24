@@ -1,0 +1,7 @@
+'SelectionProjection.Certificate.WideGeneral.planeLessAllCheck_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m4.047s
+user	0m2.841s
+sys	0m1.192s

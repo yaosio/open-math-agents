@@ -1,0 +1,6 @@
+'SelectionProjection.Certificate.WideGeneral.localCutMasks_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.planeAscending_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

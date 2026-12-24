@@ -1,0 +1,29 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PlanePop.lean:38:48: warning: This simp argument is unused:
+  planeWord_bit
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [planePop, planeWord, bitCountRange]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PlanePop.lean:45:32: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.zero_testBit, Nat.add_zero] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PlanePop.lean:45:41: warning: This simp argument is unused:
+  Nat.add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.zero_testBit, if_false] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.WideGeneral.planePop_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.planePop16_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.608s
+user	0m2.471s
+sys	0m1.135s

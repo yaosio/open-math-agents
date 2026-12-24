@@ -1,0 +1,16 @@
+nodes 0 groups 4 raw distinct 4 twin distinct 4 sec 0.0
+nodes 10000 groups 85927 raw distinct 83594 twin distinct 83591 sec 3.4
+nodes 20000 groups 185270 raw distinct 178969 twin distinct 178950 sec 7.6
+nodes 30000 groups 292609 raw distinct 282806 twin distinct 282772 sec 12.7
+nodes 40000 groups 406521 raw distinct 391650 twin distinct 391600 sec 17.6
+nodes 50000 groups 527057 raw distinct 505414 twin distinct 505343 sec 23.7
+nodes 60000 groups 647974 raw distinct 619183 twin distinct 619093 sec 31.7
+nodes 70000 groups 776894 raw distinct 735711 twin distinct 735593 sec 39.0
+nodes 80000 groups 912354 raw distinct 857859 twin distinct 857708 sec 46.4
+nodes 90000 groups 1061013 raw distinct 986347 twin distinct 986146 sec 53.7
+nodes 100000 groups 1225407 raw distinct 1119386 twin distinct 1119084 sec 62.4
+nodes 110000 groups 1389237 raw distinct 1246176 twin distinct 1245746 sec 70.0
+nodes 120000 groups 1540718 raw distinct 1360309 twin distinct 1359800 sec 78.0
+nodes 130000 groups 1662109 raw distinct 1460645 twin distinct 1460095 sec 85.4
+nodes 140000 groups 1798832 raw distinct 1570211 twin distinct 1569546 sec 93.2
+FINAL groups 1869806 raw 1626270 twins 1625571 target matrices 178682 ratio 0.8693794971243006 seconds 98.96815380499174

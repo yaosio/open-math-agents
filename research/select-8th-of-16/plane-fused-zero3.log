@@ -1,0 +1,6 @@
+'SelectionProjection.Certificate.WideGeneral.planeFusedZero_extract' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.planeFusedZeroGroup_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

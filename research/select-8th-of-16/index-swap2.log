@@ -1,0 +1,19 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/IndexSwap.lean:19:28: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_two_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/IndexSwap.lean:31:51: warning: This simp argument is unused:
+  xorPow_bit
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.xorPow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.053s
+user	0m2.121s
+sys	0m0.926s

@@ -1,0 +1,11 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PackedRunTable.lean:27:19: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PackedRunTable.lean:35:77: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PackedRunTable.lean:42:2: warning: exponent 288 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'SelectionProjection.Certificate.WideGeneral.RunTable.pack_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.RunTable.lookup_bound' depends on axioms: [propext, Quot.sound]
+
+real	0m4.413s
+user	0m3.431s
+sys	0m0.963s

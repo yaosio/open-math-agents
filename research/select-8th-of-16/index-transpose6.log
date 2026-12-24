@@ -1,0 +1,6 @@
+'SelectionProjection.Certificate.idxOne_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Certificate.idxZero_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m5.848s
+user	0m4.140s
+sys	0m1.608s

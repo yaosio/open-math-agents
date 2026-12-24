@@ -1,0 +1,61 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/IndexSwapMask.lean:27:70: warning: This simp argument is unused:
+  hab
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/IndexSwapMask.lean:53:46: warning: This simp argument is unused:
+  xorPow_bit
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb, hab.ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/IndexSwapMask.lean:69:46: warning: This simp argument is unused:
+  xorPow_bit
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hab.ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/IndexSwapMask.lean:125:104: warning: This simp argument is unused:
+  Bool.not_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [idxMask_bit ha hb, idxMask_shift_bit hab hb, hx, decide_true, Bool.true_and, Bool.and_eq_true] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/IndexSwapMask.lean:132:10: warning: This simp argument is unused:
+  hxa
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxb, idxSwapIndex_high hab hxa hxb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/IndexSwapMask.lean:132:14: warning: This simp argument is unused:
+  hxb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxa, idxSwapIndex_high hab hxa hxb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/IndexSwapMask.lean:133:10: warning: This simp argument is unused:
+  hxa
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxb, idxSwapIndex_low hab hxa hxb, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/IndexSwapMask.lean:133:14: warning: This simp argument is unused:
+  hxb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxa, idxSwapIndex_low hab hxa hxb, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.idxSwap_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.208s
+user	0m3.175s
+sys	0m1.029s
