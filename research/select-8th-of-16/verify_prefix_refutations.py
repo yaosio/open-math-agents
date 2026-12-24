@@ -6,7 +6,7 @@ nodes=json.load(open("symmetric-prefix-certificate.json"))["nodes"]
 front=[i for i,r in enumerate(nodes) if r["b"]==28-depth and "direct" not in r]
 for i in front:
  r=nodes[i]
- for suffix in ('witness.json.gz','no.json.gz','witness.json','no.json'):
+ for suffix in ('witness.json.gz','no.json.gz','augmented.json.gz','witness.json','no.json','augmented.json'):
   f=f'prefix-case-{i}-{suffix}'
   try:
    with (gzip.open(f,'rt') if f.endswith('.gz') else open(f)) as h:c=json.load(h)

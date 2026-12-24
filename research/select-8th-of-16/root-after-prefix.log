@@ -1,0 +1,53 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 47933
+verified forward lower 28203
+expansions 100 nodes 1077 yes 0 no 0
+expansions 200 nodes 3023 yes 0 no 0
+expansions 300 nodes 5826 yes 0 no 0
+expansions 400 nodes 9024 yes 0 no 0
+expansions 500 nodes 12592 yes 0 no 2
+expansions 600 nodes 16221 yes 0 no 3
+expansions 700 nodes 20097 yes 0 no 3
+expansions 800 nodes 24231 yes 0 no 3
+expansions 900 nodes 28722 yes 0 no 3
+expansions 1000 nodes 33027 yes 0 no 4
+expansions 1100 nodes 37110 yes 0 no 5
+expansions 1200 nodes 41373 yes 2 no 6
+expansions 1300 nodes 46175 yes 4 no 7
+expansions 1400 nodes 50587 yes 4 no 7
+expansions 1500 nodes 55136 yes 4 no 7
+expansions 1600 nodes 60345 yes 4 no 9
+expansions 1700 nodes 65045 yes 5 no 11
+expansions 1800 nodes 69802 yes 8 no 12
+expansions 1900 nodes 74565 yes 8 no 12
+expansions 2000 nodes 79259 yes 9 no 14
+expansions 2100 nodes 83849 yes 9 no 14
+expansions 2200 nodes 88741 yes 9 no 17
+expansions 2300 nodes 93725 yes 9 no 17
+expansions 2400 nodes 99358 yes 10 no 19
+expansions 2500 nodes 103682 yes 10 no 22
+expansions 2600 nodes 108388 yes 11 no 25
+expansions 2700 nodes 113388 yes 11 no 30
+expansions 2800 nodes 118596 yes 11 no 30
+expansions 2900 nodes 123493 yes 12 no 30
+expansions 3000 nodes 128937 yes 12 no 35
+expansions 3100 nodes 134499 yes 12 no 35
+expansions 3200 nodes 139910 yes 14 no 36
+expansions 3300 nodes 145078 yes 14 no 36
+expansions 3400 nodes 150933 yes 14 no 37
+expansions 3500 nodes 156398 yes 14 no 38
+expansions 3600 nodes 161561 yes 15 no 44
+expansions 3700 nodes 166827 yes 18 no 47
+expansions 3800 nodes 172612 yes 22 no 52
+expansions 3900 nodes 178890 yes 25 no 56
+expansions 4000 nodes 183902 yes 26 no 59
+expansions 4100 nodes 188283 yes 26 no 60
+expansions 4200 nodes 193924 yes 27 no 64
+expansions 4300 nodes 199197 yes 27 no 65
+expansions 4400 nodes 204579 yes 30 no 69
+expansions 4500 nodes 210811 yes 31 no 70
+expansions 4600 nodes 215894 yes 32 no 77
+root pn 61600 dn 32273507 result UNKNOWN nodes 219947 expansions 4677 visits 77329 hits 504916 yes 33 no 83 tight cuts 12635 forbidden 118523 sec 90.0153
+peak_rss_KiB 141304

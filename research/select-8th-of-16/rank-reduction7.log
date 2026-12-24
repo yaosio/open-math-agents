@@ -1,0 +1,12 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/RankReduction.lean:20:4: warning: Try `simp at hh` instead of `simpa using hh`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/RankReduction.lean:31:6: warning: Try `simp at he` instead of `simpa using he`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'SelectionProjection.rankCount_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Cut.retained_rank_of_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Cut.lift_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Cut.rank_reduction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.known_pred_card_le_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.rank_add_known_succ_lt_card' depends on axioms: [propext, Classical.choice, Quot.sound]
