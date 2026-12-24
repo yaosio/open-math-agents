@@ -1,7 +1,7 @@
 """Independently check the directed backward proof index in increasing cost.
 Published exact small oracles and independently checked Rust contracts are
 external assumptions. Every generated upper uses two smaller-cost children."""
-import json,collections,struct
+import json,collections,struct,sys
 from projection_bound import add,reduce,below
 from disk_oracle import Oracle,degree_key,iso,normalize
 from rank2 import exact_extreme
@@ -22,8 +22,10 @@ def get(P,k):
 def put(P,k,v):
  P,k=normalize(P,k);db[degree_key(P,k)].append((P,v))
 for f,name,P,k,v in json.load(open('upper-oracle.json')):put(tuple(P),k,v)
-A=json.load(open('backward-upper.json'));cnt=collections.Counter()
-with open('backward-upper.bin','wb') as f:
+source=sys.argv[1] if len(sys.argv)>1 else 'backward-upper.json'
+output=sys.argv[2] if len(sys.argv)>2 else 'backward-upper.bin'
+A=json.load(open(source));cnt=collections.Counter()
+with open(output,'wb') as f:
  for R,k,b,src in sorted(A,key=lambda row:row[2]):
   R=tuple(R)
   if src[0]=='published':

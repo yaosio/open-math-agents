@@ -1,0 +1,49 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 20000
+verified forward lower 12000
+expansions 100 nodes 1293 yes 0 no 0
+expansions 200 nodes 3824 yes 0 no 0
+expansions 300 nodes 7297 yes 0 no 0
+expansions 400 nodes 11233 yes 0 no 0
+expansions 500 nodes 15452 yes 0 no 0
+expansions 600 nodes 19779 yes 0 no 2
+expansions 700 nodes 24319 yes 0 no 4
+expansions 800 nodes 29442 yes 4 no 5
+expansions 900 nodes 34516 yes 4 no 6
+expansions 1000 nodes 39831 yes 4 no 14
+expansions 1100 nodes 45056 yes 4 no 15
+expansions 1200 nodes 50246 yes 5 no 17
+expansions 1300 nodes 55239 yes 6 no 19
+expansions 1400 nodes 60958 yes 6 no 20
+expansions 1500 nodes 66674 yes 6 no 23
+expansions 1600 nodes 72282 yes 10 no 27
+expansions 1700 nodes 78537 yes 10 no 30
+expansions 1800 nodes 84079 yes 10 no 32
+expansions 1900 nodes 90309 yes 17 no 36
+expansions 2000 nodes 95451 yes 17 no 42
+expansions 2100 nodes 100792 yes 17 no 46
+expansions 2200 nodes 106654 yes 18 no 47
+expansions 2300 nodes 111816 yes 18 no 48
+expansions 2400 nodes 117536 yes 18 no 48
+expansions 2500 nodes 124119 yes 19 no 52
+expansions 2600 nodes 129948 yes 19 no 55
+expansions 2700 nodes 136352 yes 20 no 60
+expansions 2800 nodes 142610 yes 20 no 63
+expansions 2900 nodes 148535 yes 21 no 66
+expansions 3000 nodes 153969 yes 22 no 68
+expansions 3100 nodes 160494 yes 22 no 72
+expansions 3200 nodes 166874 yes 23 no 77
+expansions 3300 nodes 173251 yes 23 no 78
+expansions 3400 nodes 179344 yes 24 no 83
+expansions 3500 nodes 186329 yes 29 no 89
+expansions 3600 nodes 193077 yes 32 no 95
+expansions 3700 nodes 199479 yes 35 no 100
+expansions 3800 nodes 206453 yes 38 no 106
+expansions 3900 nodes 212252 yes 42 no 109
+expansions 4000 nodes 218432 yes 43 no 114
+expansions 4100 nodes 224457 yes 45 no 116
+expansions 4200 nodes 231506 yes 47 no 125
+root pn 56727 dn 35040595 result UNKNOWN nodes 232237 expansions 4207 visits 69007 hits 511206 yes 47 no 125 tight cuts 6666 forbidden 61479 sec 90.011
+peak_rss_KiB 136928

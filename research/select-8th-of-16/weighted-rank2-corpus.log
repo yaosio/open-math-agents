@@ -1,0 +1,6 @@
+7 {'n': 100, 'static exact': 73, 'ordinary exact': 73, 'weighted exact': 73, 'weighted better': 0} sec 0.18
+8 {'n': 200, 'static exact': 142, 'ordinary exact': 142, 'weighted exact': 142, 'weighted better': 0} sec 0.42
+9 {'n': 300, 'static exact': 203, 'ordinary exact': 203, 'weighted exact': 203, 'weighted better': 0} sec 0.8
+10 {'n': 400, 'static exact': 262, 'ordinary exact': 262, 'weighted exact': 262, 'weighted better': 0} sec 1.35
+11 {'n': 500, 'static exact': 315, 'ordinary exact': 315, 'weighted exact': 315, 'weighted better': 0} sec 2.17
+12 {'n': 600, 'static exact': 345, 'ordinary exact': 345, 'weighted exact': 345, 'weighted better': 0} sec 3.24

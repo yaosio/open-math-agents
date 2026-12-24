@@ -2,21 +2,24 @@
 assumptions: published antichain lower bounds and independently checked
 backward-upper proof index. Every symmetric step or opposite-upper
 step is checked against its parent relation and exact isomorphism."""
-import json,collections,struct
+import json,collections,struct,sys
 from projection_bound import add,below,TABLE
 from disk_oracle import normalize,degree_key,iso
 from backward_contracts import U
 from forward_lower import same
 U0=U()
-for P,k,v,src in json.load(open('backward-upper.json')):U0.insert(tuple(P),k,v,src)
+upperfile=sys.argv[1] if len(sys.argv)>1 else 'backward-upper.json'
+for P,k,v,src in json.load(open(upperfile)):U0.insert(tuple(P),k,v,src)
 L=collections.defaultdict(list)
 def get(P,k):
  P,k=normalize(P,k)
  a=[v for Q,j,v in L[degree_key(P,k)] if same(P,k,Q,j)]
  if k==len(P)+1-k:a += [v for Q,j,v in L[degree_key(below(P),k)] if same(P,k,Q,j)]
  return max(a) if a else None
-A=json.load(open('forward-lower.json'));cnt=collections.Counter()
-with open('forward-lower.bin','wb') as f:
+source=sys.argv[2] if len(sys.argv)>2 else 'forward-lower.json'
+output=sys.argv[3] if len(sys.argv)>3 else 'forward-lower.bin'
+A=json.load(open(source));cnt=collections.Counter()
+with open(output,'wb') as f:
  for Q,k,b,src in sorted(A,key=lambda r:-r[2]):
   Q=tuple(Q)
   if src[0]=='published antichain':

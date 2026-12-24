@@ -1,0 +1,6 @@
+'WeightedRankTwo.merge_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRankTwo.duel_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRankTwo.minTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRankTwo.terminal_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRankTwo.weighted_second_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightedRankTwo.weighted_second_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -29,3 +29,4 @@ skipped query. It is an ordinary consequence; formal wrapper pending.
 Intersect the allowed-move sets over all tight cuts. If empty, the
 original state cannot fit its budget. This does not say that a surviving
 comparison can actually lead to a solution.
+Formal proof completed in AdditionalProjection.lean: additional_path_savings (arbitrary distinct extra uncharged comparisons), Cut.additional_projection (full rank/budget transfer), Cut.fixed_extra_first and Cut.retained_first_children. All standard axioms. This supports the native tight-mask filter; benchmark model-root at 90s processed 6666 tight cuts and excluded 61479 next-move candidates, no root proof yet.

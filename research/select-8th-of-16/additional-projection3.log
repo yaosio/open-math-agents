@@ -1,0 +1,4 @@
+'SelectionProjection.additional_path_savings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Cut.additional_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Cut.fixed_extra_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Cut.retained_first_children' depends on axioms: [propext, Classical.choice, Quot.sound]

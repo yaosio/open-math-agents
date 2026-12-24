@@ -1,0 +1,5 @@
+processed 200 states 296 heap 96 {'symmetric': 289, 'other upper': 6} sec 3.9
+processed 400 states 487 heap 87 {'symmetric': 466, 'other upper': 20} sec 6.9
+processed 600 states 666 heap 66 {'symmetric': 616, 'other upper': 49} sec 9.5
+processed 800 states 877 heap 77 {'symmetric': 778, 'other upper': 98} sec 11.9
+done processed 938 states 938 heap 0 {'symmetric': 818, 'other upper': 119} sec 14.0

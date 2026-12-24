@@ -1,0 +1,3 @@
+13 intervals 75 inside 61 below 11 above 3 exact sample 8 mean predicted-minus-actual -0.321 mae 0.328
+15 intervals 1 inside 1 below 0 above 0 exact sample 0 mean predicted-minus-actual None mae None
+16 intervals 66 inside 18 below 48 above 0 exact sample 33 mean predicted-minus-actual -0.633 mae 0.633

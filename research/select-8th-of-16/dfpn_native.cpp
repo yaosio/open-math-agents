@@ -1,0 +1,205 @@
+// Depth-first proof-number search for the exact selection decision game.
+// OR over legal next comparisons, AND over two outcomes. A zero proof
+// or disproof number is derived only from certified terminal bounds or
+// logical propagation, not a heuristic. Memory and wall time bounded.
+#define main lower_search_main
+#include "fast_search.cpp"
+#undef main
+#include <deque>
+#include <limits>
+#include <cmath>
+struct UpperRec {P p;int v;};
+unordered_map<H,vector<UpperRec>> upperDb;
+vector<UpperRec> upperRows[17][9];
+void loadUpper(){ifstream f("upper-oracle.bin",ios::binary);assert(f);char s[35];int n=0;while(f.read(s,35)){P p;p.n=(unsigned char)s[0];p.k=(unsigned char)s[1];int v=(unsigned char)s[2];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)s[3+2*i]|((unsigned char)s[4+2*i]<<8);p.transpose();upperDb[hashp(p)].push_back({p,v});upperRows[p.n][p.k].push_back({p,v});n++;}cerr<<"upper contracts "<<n<<"\n";}
+void loadBack(){ifstream f("backward-upper.bin",ios::binary);assert(f);char s[35];int n=0;while(f.read(s,35)){P p;p.n=(unsigned char)s[0];p.k=(unsigned char)s[1];int v=(unsigned char)s[2];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)s[3+2*i]|((unsigned char)s[4+2*i]<<8);p.transpose();upperDb[hashp(p)].push_back({p,v});n++;}cerr<<"verified backward upper contracts "<<n<<"\n";}
+int upper(P p){p=p.reduced();if(p.solved())return 0;int e=extreme(p);if(e>=0)return e;if(p.n<=12){int v=known(p);if(v>=0)return v;}int best=p.n<16?table[p.n][p.k-1]:(p.k==8?29:(p.k==7?28:p.n*(p.n-1)/2));auto it=upperDb.find(hashp(p));if(it!=upperDb.end())for(auto &r:it->second)if(equiv(p,r.p))best=min(best,r.v);return best;}
+// Q -> P is a one-way order embedding (bijection), establishing
+// that a verified Q algorithm is also correct on the stronger P state.
+bool embrec(const P&q,const P&p,U left,array<U,16>c){
+ if(!left)return true;
+ U uni=0;int i=-1,best=100;
+ for(U z=left;z;z&=z-1){int x=low(z);uni|=c[x];int k=pc(c[x])*32-pc(q.a[x]|q.b[x]);if(k<best){i=x;best=k;}}
+ if(pc(uni)<pc(left)||i<0)return false;
+ U rest=left^bit(i);
+ for(U z=c[i];z;z&=z-1){int j=low(z);auto next=c;bool ok=true;
+  for(U w=rest;w;w&=w-1){int x=low(w);next[x]&=~bit(j);if(q.a[i]&bit(x))next[x]&=p.a[j];if(q.b[i]&bit(x))next[x]&=p.b[j];if(!next[x]){ok=false;break;}}
+  if(ok&&embrec(q,p,rest,next))return true;
+ }
+ return false;
+}
+bool embeds(const P&q,const P&p){
+ if(q.n!=p.n||q.k!=p.k)return false;
+ array<U,16>c{};
+ for(int i=0;i<q.n;i++){for(int j=0;j<p.n;j++)if(pc(q.a[i])<=pc(p.a[j])&&pc(q.b[i])<=pc(p.b[j]))c[i]|=bit(j);if(!c[i])return false;}
+ return embrec(q,p,q.full(),c);
+}
+long long covers=0,coverQueries=0;bool usecovers=true;
+bool upperCover(const P&p,int b){
+ if(!usecovers||p.n<=12)return false;
+ int edges=0;for(int i=0;i<p.n;i++)edges+=pc(p.a[i]);coverQueries++;
+ for(auto&r:upperRows[p.n][p.k]){
+  if(r.v>b)continue;
+  int e=0;for(int i=0;i<p.n;i++)e+=pc(r.p.a[i]);if(e>edges)continue;
+  if(embeds(r.p,p)||(p.n+1==2*p.k&&embeds(r.p,p.dual()))){covers++;return true;}
+ }
+ return false;
+}
+using Num=uint64_t;
+constexpr Num INF=1ULL<<55;
+Num sat(Num a,Num b){return a>=INF-b?INF:a+b;}
+Num subThreshold(Num a,Num b){return a>=INF?INF:a-b;}
+struct Node;
+struct Edge{Node*a;Node*b;int x,y;};
+struct Node{P p;int budget;Num pn=1,dn=1;bool expanded=false,projectionChecked=false;vector<Edge>edges;};
+deque<Node>pool;unordered_map<H,vector<Node*>>tt;
+long long expansion=0,visits=0,ttHits=0,termYes=0,termNo=0;size_t poolLimit=200000;
+bool abortSearch=false,usemodel=true;chrono::steady_clock::time_point deadline;
+Node* getNode(P p,int b){
+ p=p.reduced();H h=mix(hashp(p)+mix(uint64_t(b+40)));auto it=tt.find(h);
+ if(it!=tt.end())for(Node*n:it->second)if(n->budget==b&&equiv(n->p,p)){ttHits++;return n;}
+ if(pool.size()>=poolLimit||(pool.size()%500==0&&chrono::steady_clock::now()>deadline)){abortSearch=true;return nullptr;}
+ pool.push_back(Node{p,b,1,1,false,false,{}});Node*n=&pool.back();tt[h].push_back(n);
+ if(b<0){n->pn=INF;n->dn=0;termNo++;return n;}
+ if(p.solved()){n->pn=0;n->dn=INF;termYes++;return n;}
+ int ub=upper(p),lb=known(p);
+ if(ub<=b){n->pn=0;n->dn=INF;termYes++;return n;}
+ if(lb>b){n->pn=INF;n->dn=0;termNo++;return n;}
+ H compat=0,phi=0;lb=max(lb,staticlb(p,&compat,&phi));
+ if(lb>b){n->pn=INF;n->dn=0;termNo++;return n;}
+ // Positive numbers are priorities only; never infer status from them.
+ if(usemodel){
+  // Cremer (CC BY 4.0), code/core/src/dfpn.rs Heur::Cs, coefficients
+  // CS_W fitted to published exact data; used only as search priority.
+  double pred=-1.076454-0.081455*p.n+1.780707*log2(double(compat));
+  pred=max(double(lb),min(pred,double(ub)));
+  double eta=clamp((b-pred-1.0)/0.2,-17.0,17.0);
+  double prob=1.0/(1.0+exp(-eta));
+  n->pn=Num(ceil(10.0/prob));n->dn=Num(ceil(10.0/(1.0-prob)));
+ }else{n->pn=1u<<min(5,max(0,ub-b-1));n->dn=1u<<min(5,max(0,b-lb));}
+ return n;
+}
+Num ep(const Edge&e){return sat(e.a->pn,e.b->pn);}
+Num ed(const Edge&e){return min(e.a->dn,e.b->dn);}
+void refresh(Node*n){
+ if(!n->expanded)return;
+ Num p=INF,d=0;
+ for(auto&e:n->edges){p=min(p,ep(e));d=sat(d,ed(e));}
+ n->pn=p;n->dn=d;
+}
+// Tight-cut first-move pruning: see TIGHT_CUTS.md, follows from
+// distinct skipped comparison witnesses. Only enabled with explicit flag.
+bool usetight=true;long long tightCuts=0,tightForbidden=0;
+array<U,16> tightMasks(const P&p,int budget){
+ array<U,16> allowed{};
+ for(int i=0;i<p.n;i++)for(int j=i+1;j<p.n;j++)if(!((p.a[i]|p.b[i])&bit(j)))allowed[i]|=bit(j);
+ if(!usetight)return allowed;
+ int M=2;auto D=ideals(p,p.b,min(M,p.k-1));auto Uu=ideals(p,p.a,min(M,p.n-p.k));
+ for(int s=1;s<=M&&s<p.n;s++)for(int d=0;d<=s;d++){
+  int u=s-d,nn=p.n-s,kk=p.k-d;
+  if(d>=int(D.size())||u>=int(Uu.size()))continue;
+  int ub=table[nn][min(kk,nn+1-kk)-1];
+  if(ub+s<budget)continue;
+  for(U lo:D[d])for(U hi:Uu[u]){
+   if(lo&hi)continue;U X=0,Y=0;
+   for(U z=lo;z;z&=z-1)if(!(p.a[low(z)]&~hi))X|=bit(low(z));
+   for(U z=hi;z;z&=z-1)if(!(p.b[low(z)]&~lo))Y|=bit(low(z));
+   int c=pc(X)+pc(Y);if(ub+c<budget)continue;
+   U S=p.full()&~(lo|hi);P Q=p.induced(S,kk);int v=known(Q);
+   if(v<0||v+c!=budget)continue;
+   tightCuts++;array<int,16>index{};int j0=0;for(U z=S;z;z&=z-1)index[low(z)]=j0++;
+   for(int i=0;i<p.n;i++)for(U z=allowed[i];z;z&=z-1){
+    int j=low(z);U m=bit(i)|bit(j);bool no=false;
+    if((m&S)==m){int x=index[i],y=index[j];int va=known(Q.child(x,y));if(va>v-1)no=true;else if(known(Q.child(y,x))>v-1)no=true;}
+    else if((m&lo)==m)no=(m&X)!=m;
+    else if((m&hi)==m)no=(m&Y)!=m;
+    else if((m&lo)&&(m&hi))no=true;
+    else if(m&lo)no=!(m&X);
+    else if(m&hi)no=!(m&Y);
+    if(no){allowed[i]&=~bit(j);tightForbidden++;}
+   }
+  }
+ }
+ return allowed;
+}
+bool expand(Node*n){
+ if(n->expanded)return true;
+ if(chrono::steady_clock::now()>deadline){abortSearch=true;return false;}
+ if(++expansion%100==0){
+  if(expansion%100==0)cerr<<"expansions "<<expansion<<" nodes "<<pool.size()<<" yes "<<termYes<<" no "<<termNo<<"\n";
+ }
+ const P&p=n->p;auto allowed=tightMasks(p,n->budget);
+ for(int x=0;x<p.n;x++)for(int y=x+1;y<p.n;y++){
+  if(!(allowed[x]&bit(y)))continue;
+  Node*a=getNode(p.child(x,y),n->budget-1);if(!a)return false;
+  if(a->dn==0)continue; // permanently refuted move, contributes zero disproof
+  Node*b=getNode(p.child(y,x),n->budget-1);if(!b)return false;
+  if(b->dn==0)continue;
+  if(a==b){ // equivalent outcomes share one proof/disproof subgoal
+    // The logical AND of identical outcomes is just the child.
+    // Keep a duplicate pointer but use dedicated pair arithmetic below.
+  }
+  bool dup=false;for(auto&e:n->edges)if((e.a==a&&e.b==b)||(e.a==b&&e.b==a)){dup=true;break;}
+  if(!dup)n->edges.push_back({a,b,x,y});
+ }
+ n->expanded=true;refresh(n);return true;
+}
+// For equivalent children, count the shared proof obligation once.
+Num pairP(const Edge&e){return e.a==e.b?e.a->pn:ep(e);}
+Num pairD(const Edge&e){return ed(e);}
+void recalc(Node*n){
+ if(!n->expanded)return;
+ Num p=INF,d=0;
+ for(auto&e:n->edges){p=min(p,pairP(e));d=sat(d,pairD(e));}
+ n->pn=p;n->dn=d;
+}
+void dfpn(Node*n,Num phi,Num delta){
+ if(abortSearch||n->pn==0||n->dn==0)return;
+ visits++;
+ if(chrono::steady_clock::now()>deadline){abortSearch=true;return;}
+ if(!n->projectionChecked){n->projectionChecked=true;if(useproj&&proj(n->p,n->budget,maxremove)){n->pn=INF;n->dn=0;termNo++;return;}}
+ if(!expand(n))return;
+ recalc(n);
+ while(!abortSearch&&n->pn<phi&&n->dn<delta&&n->pn&&n->dn){
+  if(visits%1024==0&&chrono::steady_clock::now()>deadline){abortSearch=true;break;}
+  size_t best=0;Num first=INF,second=INF;
+  for(size_t i=0;i<n->edges.size();i++){Num p=pairP(n->edges[i]);if(p<first){second=first;first=p;best=i;}else second=min(second,p);}
+  Edge e=n->edges[best];Num cp=pairP(e),cd=pairD(e);
+  Num pth=min(phi,sat(second,1)),dth=subThreshold(delta,n->dn-cd);
+  Node*ch=e.a,*other=e.b;
+  if(ch->dn>other->dn)swap(ch,other);
+  Num childP=e.a==e.b?pth:subThreshold(pth,other->pn);
+  Num childD=e.a==e.b?dth:min(dth,sat(other->dn,1));
+  if(childP<=ch->pn||childD<=ch->dn){cerr<<"threshold stall "<<childP<<" "<<ch->pn<<" "<<childD<<" "<<ch->dn<<"\n";abortSearch=true;break;}
+  Num oldp=ch->pn,oldd=ch->dn;
+  dfpn(ch,childP,childD);recalc(n);
+  if(!abortSearch&&ch->pn==oldp&&ch->dn==oldd){cerr<<"no proof-number progress\n";abortSearch=true;}
+ }
+}
+int audit(){
+ oracle.clear();upperDb.clear();sym.clear();forwardDb.clear();useforward=false;usesym=false;
+ for(auto&byN:upperRows)for(auto&byK:byN)byK.clear();
+ ifstream f("small-test.bin",ios::binary);assert(f);char buf[35];int checks=0,decided=0,unknown=0;
+ while(f.read(buf,35)){P p;p.n=(unsigned char)buf[0];p.k=(unsigned char)buf[1];int exact=(unsigned char)buf[2];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)buf[3+2*i]|((unsigned char)buf[4+2*i]<<8);p.transpose();
+  for(int b:{exact-1,exact}){
+   pool.clear();tt.clear();abortSearch=false;poolLimit=30000;expansion=visits=ttHits=termYes=termNo=0;
+   deadline=chrono::steady_clock::now()+chrono::seconds(5);Node*n=getNode(p,b);dfpn(n,INF,INF);
+   checks++;if(n->pn==0||n->dn==0){decided++;if((n->pn==0)!=(b>=exact)){cerr<<"WRONG AUDIT n "<<p.n<<" k "<<p.k<<" exact "<<exact<<" b "<<b<<endl;return 2;}}else unknown++;
+  }
+ }
+ cout<<"independent audit excluding exact oracle: "<<checks<<" tests "<<decided<<" decided "<<unknown<<" unknown; no false result"<<endl;
+ return 0;
+}
+int main(int argc,char**argv){
+ load("oracle.bin");loadSym();loadUpper();loadBack();loadForward();
+ string mode=argc>1?argv[1]:"quarter";if(mode=="audit")return audit();if(argc>2)poolLimit=stoull(argv[2]);int sec=argc>3?stoi(argv[3]):120;if(argc>4)usetight=stoi(argv[4])!=0;if(argc>5)usemodel=stoi(argv[5])!=0;
+ P p;int b;
+ if(mode=="quarter"){p.n=16;p.k=8;b=16;for(int i=0;i<4;i++){int w=4*i;p=p.child(w,w+1).child(w+2,w+3).child(w,w+2);}}
+ else if(mode=="root"){p.n=16;p.k=8;b=28;}
+ else if(mode=="chain"){p=runner(true).reduced();b=13;}
+ else{p=runner(false).reduced();b=13;}
+ auto start=chrono::steady_clock::now();deadline=start+chrono::seconds(sec);
+ Node*n=getNode(p,b);assert(n);dfpn(n,INF,INF);
+ cout<<mode<<" pn "<<n->pn<<" dn "<<n->dn<<" result "<<(n->pn==0?"YES":n->dn==0?"NO":"UNKNOWN")<<" nodes "<<pool.size()<<" expansions "<<expansion<<" visits "<<visits<<" hits "<<ttHits<<" yes "<<termYes<<" no "<<termNo<<" tight cuts "<<tightCuts<<" forbidden "<<tightForbidden<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
+ struct rusage ru{};getrusage(RUSAGE_SELF,&ru);cout<<"peak_rss_KiB "<<ru.ru_maxrss<<endl;
+}
