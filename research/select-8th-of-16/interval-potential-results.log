@@ -1,0 +1,18 @@
+=== interval-potential-audit.log ===
+empty 7 k 4 axis 420 phi 504 bound 9
+empty 9 k 5 axis 3402 phi 5136 bound 13
+empty 13 k 7 axis 207636 phi 575296 bound 20
+empty 15 k 8 axis 1595880 phi 6225792 bound 23
+empty 16 k 8 axis 4473040 phi 20119552 bound 25
+opening 2780 axis 2508
+separating 1032 axis 978 bound 11
+=== interval-potential-sample.log ===
+parents 5018 groups 57466 hit 0 groupSaved 0 oldHit 0 oldG 0 sec 0.0893903
+=== interval-potential-full15-16.log ===
+parents 61038 groups 989516 hit 0 groupSaved 0 oldHit 0 oldG 0 sec 1.41263
+=== interval-potential-all.log ===
+parents 132870 groups 1869806 hit 0 groupSaved 0 oldHit 0 oldG 0 sec 1.67917
+=== interval-child-sample.log ===
+parents 5018 groups 57466 full 92 fullGroups 319 queries 227519 old 29589 new 30109 sec 4.57339
+=== interval-child-incremental.log ===
+parents 5018 groups 57466 full 113 fullGroups 395 oldFull 113 oldFullGroups 395 queries 227519 old 30843 new 31362 sec 22.8179
