@@ -1,0 +1,22 @@
+group budget 10 actual groups+other 10 nodes 3 frontier 6 peak 6
+group budget 100 actual groups+other 120 nodes 8 frontier 21 peak 21
+group budget 250 actual groups+other 265 nodes 15 frontier 62 peak 62
+group budget 500 actual groups+other 522 nodes 29 frontier 126 peak 126
+group budget 1000 actual groups+other 1006 nodes 63 frontier 294 peak 294
+group budget 2000 actual groups+other 2004 nodes 148 frontier 533 peak 533
+group budget 5000 actual groups+other 5004 nodes 365 frontier 1515 peak 1515
+group budget 10000 actual groups+other 10007 nodes 782 frontier 3695 peak 3695
+group budget 20000 actual groups+other 20003 nodes 1542 frontier 6830 peak 6830
+group budget 50000 actual groups+other 50011 nodes 3748 frontier 11671 peak 11671
+group budget 100000 actual groups+other 100006 nodes 7346 frontier 20766 peak 20767
+greedy root limit 500 processed 69 groups+other 477 frontier 54
+greedy root limit 1000 processed 125 groups+other 993 frontier 87
+greedy root limit 2000 processed 200 groups+other 1985 frontier 152
+greedy root limit 5000 processed 207 groups+other 2121 frontier 159
+pilot level 0 {'steps': 1, 'groups': 993, 'frontier': 87, 'stalled': 0}
+pilot level 1 {'steps': 3, 'groups': 2990, 'frontier': 281, 'stalled': 0}
+pilot level 2 {'steps': 8, 'groups': 7936, 'frontier': 756, 'stalled': 0}
+pilot level 3 {'steps': 23, 'groups': 21319, 'frontier': 1784, 'stalled': 0}
+pilot level 4 {'steps': 54, 'groups': 53089, 'frontier': 3124, 'stalled': 0}
+pilot level 5 {'steps': 61, 'groups': 57366, 'frontier': 2776, 'stalled': 0}
+pilot processed steps 150 unique bundles 284 unique graph nodes covered 1399 remaining queue 141
