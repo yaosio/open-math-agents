@@ -1,0 +1,55 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PackedChunk1000.lean:97:9: warning: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PackedChunk1000.lean:99:9: warning: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PackedChunk1000.lean:101:9: warning: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PackedChunk1000.lean:103:9: warning: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PackedChunk1000.lean:105:9: warning: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PackedChunk1000.lean:107:9: warning: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PackedChunk1000.lean:109:9: warning: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PackedChunk1000.lean:111:9: warning: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'SelectionProjection.Certificate.WideGeneral.Chunk1000.finalClaim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m28.467s
+user	0m26.473s
+sys	0m2.082s

@@ -1,0 +1,6 @@
+loaded Counter({'nodes': 145298, 'branches': 132885, 'bases': 2788}) sample 353 sec 11.418147848991794
+Counter({'nodes': 145298, 'branches': 132885, 'bases': 2788, 'new candidate': 16, 'old groups': 8, 'new groups': 7, 'queries': 5, 'improved': 1, 'nodes sampled': 1}) sec 11.419756174989743
+Counter({'nodes': 145298, 'branches': 132885, 'bases': 2788, 'new candidate': 2209, 'old groups': 1170, 'new groups': 1150, 'queries': 665, 'nodes sampled': 101, 'improved': 21}) sec 11.795323270998779
+Counter({'nodes': 145298, 'branches': 132885, 'new candidate': 4332, 'bases': 2788, 'old groups': 2591, 'new groups': 2562, 'queries': 1421, 'nodes sampled': 201, 'improved': 38}) sec 12.397512714000186
+Counter({'nodes': 145298, 'branches': 132885, 'new candidate': 6427, 'old groups': 4177, 'new groups': 4142, 'bases': 2788, 'queries': 2171, 'nodes sampled': 301, 'improved': 51}) sec 13.275908653988154
+FINAL Counter({'nodes': 145298, 'branches': 132885, 'new candidate': 7508, 'old groups': 4988, 'new groups': 4949, 'bases': 2788, 'queries': 2588, 'nodes sampled': 353, 'improved': 59}) sec 13.86444954299077
