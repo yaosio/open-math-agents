@@ -1,0 +1,12 @@
+oracle 1663508 records 63 MiB
+checked 100 analytical 0 static 0 projectedCount 0 reused 0 sec 0.486836
+checked 200 analytical 0 static 0 projectedCount 0 reused 0 sec 1.0019
+checked 300 analytical 0 static 0 projectedCount 0 reused 0 sec 1.44171
+checked 400 analytical 0 static 0 projectedCount 0 reused 0 sec 1.75713
+checked 500 analytical 0 static 0 projectedCount 0 reused 0 sec 2.16069
+checked 600 analytical 0 static 0 projectedCount 0 reused 0 sec 2.96487
+checked 700 analytical 0 static 0 projectedCount 0 reused 0 sec 3.34823
+checked 800 analytical 0 static 0 projectedCount 0 reused 0 sec 3.89954
+checked 900 analytical 1 static 1 projectedCount 0 reused 0 sec 4.26459
+checked 1000 analytical 1 static 1 projectedCount 0 reused 0 sec 4.56429
+FINAL checked 1000 analytical 1 static 1 projectedCount 0 reused 0 sec 4.56433

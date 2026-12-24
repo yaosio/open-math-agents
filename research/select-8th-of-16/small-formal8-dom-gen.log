@@ -1,0 +1,2 @@
+result (630, [0, 1, 2, 3, 4, 5, 6, 7]) nodes 631 seen 2714 dominance 5505 sec 3.6170403957366943
+rule types {'zero': 0, 'key': 204, 'phi': 337, 'branch': 90}

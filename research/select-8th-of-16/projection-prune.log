@@ -1,0 +1,17 @@
+checked 1000 dropped 311 direct 9 sec 0.333462
+checked 2000 dropped 666 direct 9 sec 0.808646
+checked 3000 dropped 1068 direct 10 sec 1.4483
+checked 4000 dropped 1524 direct 10 sec 2.13833
+checked 5000 dropped 1837 direct 12 sec 2.71759
+checked 6000 dropped 2197 direct 12 sec 3.31906
+checked 7000 dropped 2674 direct 12 sec 3.85455
+checked 8000 dropped 3145 direct 12 sec 4.438
+checked 9000 dropped 3566 direct 12 sec 5.18317
+checked 10000 dropped 3950 direct 12 sec 6.05123
+checked 11000 dropped 4405 direct 12 sec 6.84994
+checked 12000 dropped 4963 direct 12 sec 7.49741
+checked 13000 dropped 5370 direct 12 sec 8.57192
+checked 14000 dropped 5622 direct 12 sec 9.8851
+checked 15000 dropped 6140 direct 12 sec 10.9159
+checked 16000 dropped 6417 direct 12 sec 12.0543
+FINAL checked 16971 keep 10305 drop 6666 direct 12 sec 13.565

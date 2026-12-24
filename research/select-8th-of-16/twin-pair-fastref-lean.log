@@ -1,0 +1,2 @@
+'SelectionProjection.Certificate.twinPair_auto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Certificate.twinBranchCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
