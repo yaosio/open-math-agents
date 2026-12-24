@@ -1,0 +1,22 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/LinearCut.lean:25:18: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/LinearCut.lean:32:12: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/LinearCut.lean:33:12: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.CutData.linearValidB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

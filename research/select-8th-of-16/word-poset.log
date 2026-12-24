@@ -1,0 +1,36 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/WordPoset.lean:22:12: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/WordPoset.lean:24:14: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hjl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/WordPoset.lean:24:18: warning: This simp argument is unused:
+  hjl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/WordPoset.lean:28:14: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hjl, ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/WordPoset.lean:28:18: warning: This simp argument is unused:
+  hjl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.fastWordPhiCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

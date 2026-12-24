@@ -1,0 +1,21 @@
+stratified-median/corrected-matching.json used nodes 15 of 15 current needs 455
+stratified-median/n10-00.json used nodes 81 of 81 current needs 1309
+stratified-median/n11-00.json used nodes 340 of 340 current needs 6218
+stratified-median/n11-01.json used nodes 412 of 412 current needs 13458
+stratified-median/n11-02.json used nodes 760 of 760 current needs 26763
+stratified-median/n12-00.json used nodes 489 of 489 current needs 36431
+stratified-median/n12-01.json used nodes 399 of 399 current needs 42701
+stratified-median/n12-02.json used nodes 497 of 497 current needs 51863
+stratified-median/n12-03.json used nodes 572 of 572 current needs 65535
+stratified-median/n12-04.json used nodes 605 of 605 current needs 78482
+stratified-median/n12-05.json used nodes 1016 of 1016 current needs 106418
+stratified-median/n12-06.json used nodes 933 of 933 current needs 131520
+stratified-median/n12-07.json used nodes 743 of 743 current needs 149103
+stratified-median/n12-08.json used nodes 978 of 978 current needs 175406
+stratified-median/n12-09.json used nodes 1343 of 1343 current needs 210739
+stratified-median/n12-10.json used nodes 1691 of 1691 current needs 258330
+stratified-median/n12-11.json used nodes 2226 of 2226 current needs 317650
+stratified-median/n12-12.json used nodes 2294 of 2294 current needs 378439
+stratified-median/n12-13.json used nodes 886 of 886 current needs 399716
+stratified-median/n9-00.json used nodes 3 of 3 current needs 399733
+raw 468446 analytic 7239 matching transfers 284 unique raw normalized 399733 sizes Counter({11: 333342, 10: 57190, 9: 7964, 8: 1081, 7: 140, 6: 16})

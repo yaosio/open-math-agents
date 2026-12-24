@@ -5,7 +5,8 @@ Matching states are reduced to a strict antichain lower contract.
 All transforms have corresponding Lean rules.
 """
 import sys,json,collections
-from projection_bound import below,bits,add,static,matching_cost
+from projection_bound import below,bits,add,matching_cost,TABLE
+from static_quick import static
 from disk_oracle import normalize
 from rank2 import exact_extreme
 from symmetric_prefix_certificate import cut_data
@@ -21,7 +22,7 @@ def need(p,k,v):
  if ex is not None and ex>=v:analytic+=1;return
  if static(p,k)>=v:analytic+=1;return
  c=matching_cost(p)
- if c is not None and c>0:
+ if c is not None and c>0 and TABLE[len(p)][k-1]>=v+c:
   matches+=1;p=(0,)*len(p);v+=c
  needkey=(p,k);needs[needkey]=max(needs.get(needkey,0),v)
 def run(f):
