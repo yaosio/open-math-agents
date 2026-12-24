@@ -1,0 +1,5 @@
+'SelectionProjection.Certificate.final' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.867s
+user	0m5.124s
+sys	0m2.407s

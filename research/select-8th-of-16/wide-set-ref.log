@@ -1,0 +1,2 @@
+'SelectionProjection.Certificate.wideStageValid_lane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Certificate.wideSetRefCheck' depends on axioms: [propext, Classical.choice, Quot.sound]

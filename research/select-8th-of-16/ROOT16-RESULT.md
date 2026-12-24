@@ -28,3 +28,16 @@ fallback branch remains. See `verify-grouped-root.log` and
 `verify_grouped_graph.py`. This compressed ordinary certificate is not
 a full Lean proof. Generic group, packed permutation, wide-lane,
 and union-coverage rules have separately passed the Lean kernel.
+
+## Global grouped dominance compression
+
+A third proof representation replaces dominated claims by explicitly
+verified stronger claims, composes every grouped embedding, and
+rebuilds chronology (no fallback cycles occurred). Independent replay
+passed all **152,024 nodes** and **12,122 analytic terminal claims** in
+**148.480 seconds**. The root remains the sixteen-key eighth rank with
+lower bound 29. This is 79.67% fewer nodes than the first fully verified
+747,621-node certificate. See `verify-grouped-dom.log` and
+`compress_grouped_dominance.py`. Full kernel verification is still the
+unresolved deliverable; do not confuse certificate compression with
+a completed Lean proof.

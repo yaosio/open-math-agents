@@ -1,0 +1,7 @@
+'SelectionProjection.Certificate.full' depends on axioms: [propext]
+'SelectionProjection.Certificate.hv' depends on axioms: [propext]
+'SelectionProjection.Certificate.hr' depends on axioms: [propext]
+
+real	0m3.403s
+user	0m2.279s
+sys	0m1.133s
