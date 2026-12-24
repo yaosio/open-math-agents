@@ -96,3 +96,5 @@ Round84 indexes verified depth6 state10 onto83; `python verify_prefix_refutation
 Depth4 state6,5 independent NO proofs both checked against87, indexed sequential88/89. `python verify_prefix_refutations.py 4` validates both. Six supplemental split roots independently checked on87, not yet included in round89. 
 
 Depth3 states3,4 both independently checked on89. Optional depth4 split six roots checked on87. One-pass index_verified_many adds all three DAGs onto89 ->90. `python verify_prefix_refutations.py 3` verifies exact root correspondence. 
+
+Depth2 exact unrestricted two-pair state checked against90 -> round91. Unrestricted one-comparison state independently checked against91 ->92. Root antichain n16 k8 b28 checked on92; exact root correspondence via `python verify_prefix_refutations.py 0`. This is a full conditional refutation, not merely the symmetric frontier. See RESULT.md for external assumptions and current audit status. 

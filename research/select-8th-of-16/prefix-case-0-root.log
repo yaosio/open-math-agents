@@ -1,0 +1,8 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 67993
+verified forward lower 867922
+case pn 36028797018963968 dn 0 result NO nodes 2 expansions 1 visits 1 hits 0 yes 0 no 1 tight cuts 16 forbidden 0 compact nodes 0 freed edge bytes 0 checkpoint hits 0 twin skipped 119 representative pairs 1 sec 0.00287972
+peak_rss_KiB 205396
+NO proof nodes 2 roots 1 file saved
