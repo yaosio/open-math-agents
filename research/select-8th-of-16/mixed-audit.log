@@ -1,0 +1,6 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 20000
+verified forward lower 12000
+independent raw full-poset two-budget audit 3336 passed

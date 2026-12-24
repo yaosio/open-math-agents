@@ -208,6 +208,31 @@ int caudit(){
  }
  cout<<"independent raw full-poset two-budget audit "<<cnt<<" passed"<<endl;return 0;
 }
+struct YesRow{CNode*n;int x=-1,y=-1,a=-1,b=-1;};
+unordered_map<CNode*,int> yesId; vector<YesRow> yesRows;
+int extractCYes(CNode*n){
+ auto it=yesId.find(n);if(it!=yesId.end())return it->second;
+ assert(n->pn==0);
+ int i=yesRows.size();yesId[n]=i;yesRows.push_back({n});
+ for(auto&e:n->edges)if(e.a->pn==0&&e.b->pn==0){
+  int a=extractCYes(e.a),b=extractCYes(e.b);
+  yesRows[i]={n,e.x,e.y,a,b};return i;
+ }
+ assert(!n->expanded);return i;
+}
+void writeCYes(CNode*n,const char*fn){
+ int root=extractCYes(n);ofstream f(fn);assert(f);
+ f<<"{\"root\":"<<root<<",\"weight\":"<<markW<<",\"nodes\":[";
+ for(int i=0;i<int(yesRows.size());i++){
+  auto r=yesRows[i];auto s=r.n->s;if(i)f<<",";
+  f<<"{\"P\":[";
+  for(int j=0;j<s.p.n;j++){if(j)f<<",";f<<s.p.a[j];}
+  f<<"],\"k\":"<<s.p.k<<",\"mark\":"<<s.mark<<",\"b\":"<<s.b;
+  if(r.x>=0)f<<",\"pair\":["<<r.x<<","<<r.y<<"],\"children\":["<<r.a<<","<<r.b<<"]";
+  f<<"}";
+ }
+ f<<"]}\n";cout<<"yes certificate nodes "<<yesRows.size()<<endl;
+}
 int main(int argc,char**argv){
  load("oracle.bin");loadSym();loadUpper();loadBack();loadForward();usetight=getenv("MARKED_DISABLE_TIGHT")==nullptr;
  if(argc>1&&string(argv[1])=="audit")return caudit();
@@ -218,4 +243,5 @@ int main(int argc,char**argv){
  cdeadline=chrono::steady_clock::now()+chrono::seconds(sec);
  auto n=cget(p,m,b);assert(n);cdfpn(n,INF,INF);
  cout<<"marked pilot n="<<p.n<<" k="<<p.k<<" mask="<<m<<" weight="<<markW<<" b="<<b<<" result "<<(n->pn==0?"YES":n->dn==0?"NO":"UNKNOWN")<<" pn "<<n->pn<<" dn "<<n->dn<<" nodes "<<cpool.size()<<" exp "<<cexpands<<" visits "<<cvis<<" hits "<<chits<<" yes "<<cyes<<" no "<<cno<<" markerProjected "<<cmarkproj<<" markerDischargedKnown "<<cmarkdeleted<<" markerOrdinaryTight "<<cmarkstop<<endl;
+ if(n->pn==0)if(const char* fn=getenv("MARKED_YES"))writeCYes(n,fn);
 }
