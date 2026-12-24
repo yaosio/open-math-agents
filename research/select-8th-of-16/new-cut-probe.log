@@ -1,0 +1,3 @@
+loaded Counter({'nodes': 145298, 'branches': 132885, 'bases': 2788}) sample 77 sec 13.044368492002832
+Counter({'nodes': 145298, 'branches': 132885, 'bases': 2788, 'potential cuts': 128, 'queries': 128, 'old groups': 5, 'new groups': 5, 'nodes sampled': 1, 'new candidate': 0, 'improved': 0}) sec 13.057154605994583
+FINAL Counter({'nodes': 145298, 'branches': 132885, 'potential cuts': 9856, 'queries': 9856, 'bases': 2788, 'old groups': 1022, 'new groups': 1022, 'nodes sampled': 77, 'new candidate': 2, 'improved': 0}) sec 18.998160682996968

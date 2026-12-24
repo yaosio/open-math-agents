@@ -102,3 +102,63 @@ Depth2 exact unrestricted two-pair state checked against90 -> round91. Unrestric
 Audit stage: `dependency_audit.py --build` constructs a candidate proof-node SQLite lookup from final92 sources; `dependency_audit.py` (v1/v2/v3) recursively verifies concrete source nodes, rejects active circular dependencies, records actual external requirements on success. `replay_verified_chain.py` independently verifies source DAGs before importing, starts with baseline forward and reference bounds only; generated ledger provides an acyclic ordering. `audit_oracle.cpp` exhaustively tests local recurrence consistency of published <=12 exact rows (missing children explicitly unresolved); `audit_oracle_inductive.cpp` verifies a subset without using unconfirmed oracle values, induction by n then decreasing number of known edges. RootConditional.lean and StatementBridge.lean are kernel-checked conditional theorems, matching the proposed PR Fin16 tree statement; not the full lower proof. 
 
 Lean proof-checker work (not full certificate acceptance): the original Cremer CC BY 4.0 analytical lower-bound formalization is upstream commit 8a27e56ed0ce438cc9c77e7f44220c9a44f6e54d, directory code/lean_lb. To reproduce in LTS's Lean/Mathlib 4.33.1, copy the eight LB modules and license into lb-compat and apply the recorded import/if_pos/if_neg compatibility changes (lb-compat.patch; changes only to API names). Rebuild via build_lb_compat.sh, then use runlean-lb.sh (adjust workspace paths). Compile CertificateBranch, StaticBoundBridge, KeyWitness, PhiWitness and FastBool before FastPhi, plus ProjectionCheck; all source theorem axiom reports use only standard Lean axioms. CertificateLedger establishes chronological checking soundness. The efficient KEY/Phi witnesses give small local Boolean checks without enumerating all orders; the generic rules have been proved, but no complete concrete root proof has been kernel checked. The published prior work retains its CC BY license and attribution; we do not claim authorship of the original Phi/KEY bound.
+
+## Current complete *ordinary* lower-bound certificate (24 December 2026)
+
+The final weighted graph in `root-regrouped-weighted-xz/` is a
+numerical-input-free ordinary computational certificate of the lower bound
+29, not a complete Lean proof. Its exact independent replay passed 145,298
+chronological inference nodes and 2,788 analytic terminal claims (86.458s).
+Reassemble the 51 ordered, individually SHA256-checked parts:
+
+```sh
+cd root-regrouped-weighted-xz
+grep 'part-' MANIFEST.txt | sha256sum -c -
+cat part-* > ../root-regrouped-weighted.json.xz
+cd ..
+sha256sum root-regrouped-weighted.json.xz
+# expected:
+# 4e55622dcd21428679a5bade10c95b87779dc5732e1ad813c515f0fe92b24795
+xz -dc root-regrouped-weighted.json.xz | tee >(sha256sum >&2) | gzip -n > root-regrouped-weighted.json.gz
+# uncompressed JSON expected:
+# 3d1c9f78c3f1f944484ce6da3f58d06220aea889b045a4ffabe3201b971518bc
+python verify_grouped_graph.py root-regrouped-weighted.json.gz
+```
+
+The independent verifier validates each explicit embedding and only accepts
+analytic terminal claims, not numerical tables. Its native helper libraries
+can be rebuilt from the corresponding C++ source in this folder (see earlier
+build instructions and source includes). Actual replay output is
+`verify-regrouped-weighted.log`.
+
+## Modular Lean reconstruction (partial tests, NOT full proof)
+
+`WordAdjacentMedian.lean` verifies the one special adjacent-rank transfer;
+`WordRoot.lean` bridges the exact antichain lower claim to the proposed LTS
+Fin16 statement. Both have only standard axioms. The pure chunk generator
+streams the ordinary certificate, selects chronological windows, lists all
+explicit earlier claim dependencies and emits checked local rules. The final
+assembly generator refuses overlaps, missing inputs or non-earlier inputs.
+
+For example, after building the imported verified Lean modules in the
+pinned environment:
+
+```sh
+python emit_packed_chunk.py root-regrouped-weighted.json.gz 10 PackedChunk0.lean 0
+python emit_packed_chunk.py root-regrouped-weighted.json.gz 10 PackedChunk10.lean 10
+./runlean-2500.sh -o "$PWD/PackedChunk0.olean" "$PWD/PackedChunk0.lean"
+./runlean-2500.sh -o "$PWD/PackedChunk10.olean" "$PWD/PackedChunk10.lean"
+python assemble_packed_chunks.py PackedAssembly20.lean PackedChunk0.lean PackedChunk10.lean
+./runlean-2500.sh "$PWD/PackedAssembly20.lean"
+```
+
+This exact 20-node end-to-end sample passed, with inputs to chunk 10
+discharged by the compiled earlier chunk, not by axioms. It does NOT
+cover the whole proof. A generator can target arbitrary start indices and
+the full root; the last node is exactly `⟨16,7,28,0⟩`.
+The more efficient `emit_fast_block_chunk.py`,
+`emit_packed_block_chunk.py`, and `emit_shared_topo_chunk.py` use the same
+chunk and assembly interface. Measured results appear in NEXT.md. A
+complete checker run within 30 minutes remains unestablished, and the
+upstream statement is still a draft. No upstream proof submission is
+claimed.
