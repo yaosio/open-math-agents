@@ -1,0 +1,12 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/GraphChunk100.lean:51:111: error: Tactic `decide` failed. The elaborator is able to reduce the `Decidable` instance, but the kernel fails with:
+
+  (kernel) excessive memory consumption detected
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/GraphChunk100.lean:53:8: error: (kernel) excessive memory consumption detected
+'SelectionProjection.Certificate.WideGeneral.Chunk0.finalClaim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ finalClaim]
+
+real	2m45.099s
+user	2m35.403s
+sys	0m9.759s
