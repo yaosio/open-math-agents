@@ -1,0 +1,28 @@
+'SelectionProjection.run_eq_of_trace' depends on axioms: [propext]
+'SelectionProjection.raise_injective' depends on axioms: [propext, Quot.sound]
+'SelectionProjection.raise_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/ProjectionWitness.lean:111:10: warning: Unused tactic linter: `change 2 * v e + 1 < 2 * v j` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/ProjectionWitness.lean:133:10: warning: Unused tactic linter: `change 2 * v i < 2 * v e + 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/ProjectionWitness.lean:145:6: warning: Unused tactic linter: `change 2 * v e + 1 < 2 * v j` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/ProjectionWitness.lean:150:8: warning: Unused tactic linter: `change 2 * v i < 2 * v e + 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'SelectionProjection.forced_lower_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.forced_upper_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.skipped_comparison_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.project_run_cost' depends on axioms: [propext]
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/ProjectionWitness.lean:418:28: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.projection_path_savings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.transfer_of_extensions' depends on axioms: [propext, Classical.choice, Quot.sound]

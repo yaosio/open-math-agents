@@ -472,3 +472,42 @@ theorem projection_path_savings {n m:ℕ} (t:Tree n) (P:Fin n→Fin n→Prop)
 
 #print axioms projection_path_savings
 end SelectionProjection
+
+namespace SelectionProjection
+
+def selectsWithin {n:ℕ} (t:Tree n) (P:Fin n→Fin n→Prop) (k b:ℕ):Prop:=
+  ∀v:Fin n→ℕ,Function.Injective v→(∀i j,P i j→v i<v j)→
+    (Finset.univ.filter fun a=>v a<v (t.run v)).card=k∧(t.trace v).length≤b
+
+/-- The full projection-transfer principle separated from the
+order-embedding construction. For every reduced input, a fixed
+lower/middle/upper concatenation supplies the stated extension
+conditions. Given these, a projected tree selects the reduced
+rank with worst-case cost b-|X|-|Y|. -/
+theorem transfer_of_extensions {n m:ℕ} (t:Tree n) (P:Fin n→Fin n→Prop) (Q:Fin m→Fin m→Prop)
+    (k k' b:ℕ) (D U X Y:Finset (Fin n)) (hXD:X⊆D) (hYU:Y⊆U)
+    (hNoLower:∀x∈X,∀y,P x y→y∈U) (hNoUpper:∀x∈Y,∀y,P y x→y∈D)
+    (keep:Fin n→Option (Fin m)) (fallback:Fin m) (fixed:Fin n→Fin n→Bool)
+    (hDelete:∀i,i∈D∨i∈U→keep i=none)
+    (hT:selectsWithin t P k b)
+    (hExtend:∀w:Fin m→ℕ,Function.Injective w→(∀i j,Q i j→w i<w j)→
+      ∃v:Fin n→ℕ,Function.Injective v∧(∀i j,P i j→v i<v j)∧
+        (∀i j i' j',keep i=some i'→keep j=some j'→(v i<v j↔w i'<w j'))∧
+        (∀i j,(keep i=none∨keep j=none)→(v i<v j↔fixed i j=true))∧
+        (∀e:Fin n,(Finset.univ.filter fun a=>v a<v e).card=k→
+          (∀x∈D,v x<v e)∧(∀y∈U,v e<v y)∧
+          ∃e':Fin m,keep e=some e'∧(Finset.univ.filter fun a=>w a<w e').card=k')):
+    selectsWithin (t.project keep fallback fixed) Q k' (b-(X.card+Y.card)):=by
+  intro w hw hQ
+  obtain ⟨v,hv,hP,hKeep,hFixed,hRank⟩:=hExtend w hw hQ
+  obtain ⟨hOld,hBudget⟩:=hT v hv hP
+  obtain ⟨hBelow,hAbove,e',he',hRank'⟩:=hRank (t.run v) hOld
+  have hRun: (t.project keep fallback fixed).run w=e':=by
+    rw [(project_run_cost t keep fallback fixed v w hKeep hFixed).1,he']
+    rfl
+  have hSave:=projection_path_savings t P v hv k D U X Y hXD hYU hP
+    (fun u hu h=> (hT u hu h).1) hBelow hAbove hNoLower hNoUpper keep fallback fixed w hDelete hKeep hFixed
+  exact ⟨by rwa [hRun],by omega⟩
+
+#print axioms transfer_of_extensions
+end SelectionProjection
