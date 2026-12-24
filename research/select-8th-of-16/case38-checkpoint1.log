@@ -1,0 +1,32 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 47933
+verified forward lower 52779
+expansions 100 nodes 10233 yes 9 no 62
+expansions 200 nodes 20323 yes 22 no 136
+expansions 300 nodes 30899 yes 40 no 191
+expansions 400 nodes 40624 yes 72 no 244
+expansions 500 nodes 48124 yes 94 no 290
+expansions 600 nodes 55357 yes 110 no 346
+expansions 700 nodes 61981 yes 126 no 393
+expansions 800 nodes 69874 yes 150 no 433
+expansions 900 nodes 76567 yes 197 no 465
+expansions 1000 nodes 83892 yes 231 no 517
+expansions 1100 nodes 91084 yes 276 no 571
+expansions 1200 nodes 98935 yes 305 no 625
+expansions 1300 nodes 105523 yes 373 no 676
+expansions 1400 nodes 114178 yes 434 no 723
+expansions 1500 nodes 121844 yes 456 no 777
+expansions 1600 nodes 130176 yes 494 no 827
+expansions 1700 nodes 137904 yes 524 no 863
+expansions 1800 nodes 144624 yes 591 no 895
+expansions 1900 nodes 151577 yes 609 no 937
+expansions 2000 nodes 159020 yes 646 no 982
+expansions 2100 nodes 165714 yes 664 no 1026
+expansions 2200 nodes 173466 yes 705 no 1073
+expansions 2300 nodes 178282 yes 744 no 1109
+case pn 384122 dn 169736 result UNKNOWN nodes 180000 expansions 2332 visits 8609 hits 50477 yes 770 no 1124 tight cuts 18167 forbidden 91169 twin skipped 219 representative pairs 115519 sec 61.1968
+peak_rss_KiB 134816
+NO proof nodes 562 roots 552 file saved
+proof nodes 68 roots 37 file saved

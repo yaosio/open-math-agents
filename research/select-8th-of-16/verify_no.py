@@ -104,5 +104,7 @@ if __name__=='__main__':
     rec(j);counts['child refutations']+=1
   seen.add(i)
   if len(seen)%100==0:print('checked',len(seen),'of',len(A),'sec',round(time.time()-t,1),flush=True)
- rec(D['root']);assert len(seen)==len(A)
+ roots=D.get('roots',[D['root']]);assert roots and roots[0]==D['root']
+ for i in roots:rec(i)
+ assert len(seen)==len(A)
  print('VERIFIED conditional refutation',len(A),'nodes',dict(counts),'sec',round(time.time()-t,2),flush=True)

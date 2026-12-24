@@ -1,0 +1,61 @@
+prefix 0 depth 0 vertices 0 edges 0 seconds 3.68
+prefix 1 depth 1 vertices 2 edges 1 seconds 4.08
+prefix 2 depth 2 vertices 4 edges 2 seconds 4.58
+prefix 3 depth 3 vertices 10 edges 5 seconds 5.21
+prefix 4 depth 3 vertices 12 edges 6 seconds 5.76
+prefix 5 depth 4 vertices 24 edges 12 seconds 6.55
+prefix 6 depth 4 vertices 26 edges 13 seconds 7.18
+prefix 7 depth 5 vertices 38 edges 19 seconds 7.98
+prefix 8 depth 5 vertices 40 edges 20 seconds 8.71
+prefix 9 depth 6 vertices 48 edges 24 seconds 9.43
+prefix 10 depth 6 vertices 60 edges 30 seconds 10.22
+prefix 11 depth 6 vertices 62 edges 31 seconds 10.96
+prefix 12 depth 7 vertices 74 edges 37 seconds 11.53
+prefix 13 depth 7 vertices 84 edges 42 seconds 11.97
+prefix 14 depth 7 vertices 98 edges 49 seconds 12.68
+prefix 15 depth 7 vertices 110 edges 55 seconds 13.52
+prefix 16 depth 7 vertices 112 edges 56 seconds 14.57
+prefix 17 depth 8 vertices 132 edges 66 seconds 15.39
+prefix 18 depth 8 vertices 150 edges 75 seconds 16.02
+prefix 19 depth 8 vertices 164 edges 82 seconds 16.73
+prefix 20 depth 8 vertices 176 edges 88 seconds 17.65
+prefix 21 depth 8 vertices 176 edges 88 seconds 18.39
+prefix 22 depth 9 vertices 196 edges 98 seconds 18.99
+prefix 23 depth 9 vertices 214 edges 107 seconds 19.51
+prefix 24 depth 9 vertices 222 edges 111 seconds 20.08
+prefix 25 depth 9 vertices 236 edges 118 seconds 20.85
+prefix 26 depth 9 vertices 242 edges 121 seconds 21.47
+prefix 27 depth 10 vertices 272 edges 136 seconds 22.24
+prefix 28 depth 10 vertices 292 edges 146 seconds 22.82
+prefix 29 depth 10 vertices 316 edges 160 seconds 23.49
+prefix 30 depth 10 vertices 334 edges 169 seconds 24.03
+prefix 31 depth 10 vertices 348 edges 176 seconds 24.67
+prefix 32 depth 10 vertices 356 edges 180 seconds 25.21
+prefix 33 depth 11 vertices 398 edges 201 seconds 26.1
+prefix 34 depth 11 vertices 410 edges 207 seconds 26.54
+prefix 35 depth 11 vertices 446 edges 227 seconds 27.66
+prefix 36 depth 11 vertices 456 edges 232 seconds 28.34
+prefix 37 depth 11 vertices 464 edges 236 seconds 29.05
+prefix 38 depth 12 vertices 494 edges 251 seconds 29.96
+prefix 39 depth 12 vertices 518 edges 265 seconds 30.64
+counts {'asymmetric exits': 1018} unique unresolved edges 265 vertices 518 forced 0 greedy cover 259 depths {1: 14, 2: 24, 3: 55, 4: 65, 5: 67, 6: 97, 7: 139, 8: 121, 9: 134, 10: 157, 11: 105, 12: 40}
+target 482 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 2
+target 481 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 2
+target 386 {'k': 8, 'b': 16, 'lb': 14, 'ub': None, 'hard': False, 'easy': False} degree 2
+target 385 {'k': 8, 'b': 16, 'lb': 14, 'ub': None, 'hard': False, 'easy': False} degree 2
+target 262 {'k': 8, 'b': 17, 'lb': 15, 'ub': None, 'hard': False, 'easy': False} degree 2
+target 265 {'k': 8, 'b': 17, 'lb': 15, 'ub': None, 'hard': False, 'easy': False} degree 2
+target 504 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1
+target 501 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1
+target 468 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1
+target 478 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1
+target 474 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1
+target 509 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1
+target 476 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1
+target 472 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1
+target 516 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1
+target 512 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1
+target 494 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1
+target 490 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1
+target 486 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1
+target 514 {'k': 8, 'b': 15, 'lb': 13, 'ub': None, 'hard': False, 'easy': False} degree 1

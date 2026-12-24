@@ -123,6 +123,9 @@ array<U,16> tightMasks(const P&p,int budget,array<TightReason,256>*reasons=nullp
  }
  return allowed;
 }
+bool orbitPrune=true;long long orbitSkipped=0,orbitChildProbes=0;
+// Equal predecessor AND successor masks imply a transposition automorphism.
+// One pair per unordered pair of twin classes suffices.
 bool expand(Node*n){
  if(n->expanded)return true;
  if(chrono::steady_clock::now()>deadline){abortSearch=true;return false;}
@@ -130,8 +133,12 @@ bool expand(Node*n){
   if(expansion%100==0)cerr<<"expansions "<<expansion<<" nodes "<<pool.size()<<" yes "<<termYes<<" no "<<termNo<<"\n";
  }
  const P&p=n->p;auto allowed=tightMasks(p,n->budget);
+ array<int,16> rep{};array<U,16> seenPair{};
+ for(int i=0;i<p.n;i++){rep[i]=i;for(int j=0;j<i;j++)if(p.a[i]==p.a[j]&&p.b[i]==p.b[j]){rep[i]=rep[j];break;}}
  for(int x=0;x<p.n;x++)for(int y=x+1;y<p.n;y++){
   if(!(allowed[x]&bit(y)))continue;
+  if(orbitPrune){int i=min(rep[x],rep[y]),j=max(rep[x],rep[y]);if(seenPair[i]&bit(j)){orbitSkipped++;continue;}seenPair[i]|=bit(j);}
+  orbitChildProbes++;
   Node*a=getNode(p.child(x,y),n->budget-1);if(!a)return false;
   if(a->dn==0)continue; // permanently refuted move, contributes zero disproof
   Node*b=getNode(p.child(y,x),n->budget-1);if(!b)return false;
@@ -201,15 +208,26 @@ int extractProof(Node*n){
  assert(upper(n->p)<=n->budget);
  return id;
 }
-void saveProof(Node*n,const char*fn){
- int root=extractProof(n);ofstream f(fn);assert(f);f<<"{\"root\":"<<root<<",\"nodes\":[";
+void saveProofBatch(const vector<Node*>& targets,const char*fn){
+ proof.clear();proofIds.clear();vector<int>roots;for(Node*n:targets)roots.push_back(extractProof(n));
+ ofstream f(fn);assert(f);f<<"{\"root\":"<<(roots.empty()?-1:roots[0])<<",\"roots\":[";
+ for(size_t i=0;i<roots.size();i++){if(i)f<<",";f<<roots[i];}f<<"],\"nodes\":[";
  for(size_t i=0;i<proof.size();i++){auto&r=proof[i];if(i)f<<",";f<<"{\"P\":[";
   for(int j=0;j<r.n->p.n;j++){if(j)f<<",";f<<r.n->p.a[j];}
   f<<"],\"k\":"<<r.n->p.k<<",\"b\":"<<r.n->budget;
   if(r.x>=0)f<<",\"pair\":["<<r.x<<","<<r.y<<"],\"children\":["<<r.a<<","<<r.b<<"]";
   f<<"}";
  }
- f<<"]}\n";cout<<"proof nodes "<<proof.size()<<" file saved"<<endl;
+ f<<"]}\n";cout<<"proof nodes "<<proof.size()<<" roots "<<roots.size()<<" file saved"<<endl;
+}
+void saveProof(Node*n,const char*fn){saveProofBatch({n},fn);}
+void checkpointYes(const char*fn){
+ vector<Node*> targets;
+ for(auto &n:pool)if(n.pn==0&&n.expanded&&n.p.n>=13&&n.budget>=7&&upper(n.p)>n.budget)targets.push_back(&n);
+ sort(targets.begin(),targets.end(),[](Node*a,Node*b){if(a->budget!=b->budget)return a->budget>b->budget;return a->p.n>b->p.n;});
+ if(targets.size()>2000)targets.resize(2000);
+ if(targets.empty()){cout<<"No new large upper checkpoint targets"<<endl;return;}
+ saveProofBatch(targets,fn);
 }
 struct NoMove{int x,y,direction,child;TightReason w{};};struct NoRow{Node*n;vector<NoMove>moves;};
 vector<NoRow> noProof;unordered_map<Node*,int> noIds;
@@ -230,8 +248,10 @@ int extractNo(Node*n){
  }
  return id;
 }
-void saveNoProof(Node*n,const char*fn){
- int root=extractNo(n);ofstream f(fn);assert(f);f<<"{\"root\":"<<root<<",\"nodes\":[";
+void saveNoBatch(const vector<Node*>& targets,const char*fn){
+ noProof.clear();noIds.clear();vector<int>roots;for(Node*n:targets)roots.push_back(extractNo(n));
+ ofstream f(fn);assert(f);f<<"{\"root\":"<<(roots.empty()?-1:roots[0])<<",\"roots\":[";
+ for(size_t i=0;i<roots.size();i++){if(i)f<<",";f<<roots[i];}f<<"],\"nodes\":[";
  for(size_t i=0;i<noProof.size();i++){auto&r=noProof[i];if(i)f<<",";f<<"{\"P\":[";
   for(int j=0;j<r.n->p.n;j++){if(j)f<<",";f<<r.n->p.a[j];}
   f<<"],\"k\":"<<r.n->p.k<<",\"b\":"<<r.n->budget;
@@ -245,7 +265,16 @@ void saveNoProof(Node*n,const char*fn){
   else {f<<",\"rejects\":[";for(size_t j=0;j<r.moves.size();j++){auto&m=r.moves[j];if(j)f<<",";f<<"["<<m.x<<","<<m.y<<","<<m.direction<<","<<m.child;if(m.direction==-1){auto&w=m.w;f<<","<<w.D<<","<<w.U<<","<<w.c<<","<<w.v<<","<<w.kind<<","<<w.dir<<","<<w.h;}f<<"]";}f<<"]";}
   f<<"}";
  }
- f<<"]}\n";cout<<"NO proof nodes "<<noProof.size()<<" file saved"<<endl;
+ f<<"]}\n";cout<<"NO proof nodes "<<noProof.size()<<" roots "<<roots.size()<<" file saved"<<endl;
+}
+void saveNoProof(Node*n,const char*fn){saveNoBatch({n},fn);}
+void checkpointNo(const char*fn){
+ vector<Node*> targets;
+ for(auto &n:pool)if(n.dn==0&&n.p.n>=13&&n.budget>=7&&known(n.p)<=n.budget)targets.push_back(&n);
+ sort(targets.begin(),targets.end(),[](Node*a,Node*b){if(a->budget!=b->budget)return a->budget>b->budget;return a->p.n>b->p.n;});
+ if(targets.size()>2000)targets.resize(2000);
+ if(targets.empty()){cout<<"No new large refutation checkpoint targets"<<endl;return;}
+ saveNoBatch(targets,fn);
 }
 int audit(){
  weakAND=getenv("SELECTION_WEAK_AND")!=nullptr;
@@ -264,7 +293,7 @@ int audit(){
 }
 int main(int argc,char**argv){
  load("oracle.bin");loadSym();loadUpper();loadBack();loadForward();
- string mode=argc>1?argv[1]:"quarter";if(mode=="audit")return audit();if(argc>2)poolLimit=stoull(argv[2]);int sec=argc>3?stoi(argv[3]):120;if(argc>4)usetight=stoi(argv[4])!=0;if(argc>5)usemodel=stoi(argv[5])!=0;if(argc>6)weakAND=stoi(argv[6])!=0;
+ string mode=argc>1?argv[1]:"quarter";orbitPrune=getenv("SELECTION_NO_ORBIT")==nullptr;if(mode=="audit")return audit();if(argc>2)poolLimit=stoull(argv[2]);int sec=argc>3?stoi(argv[3]):120;if(argc>4)usetight=stoi(argv[4])!=0;if(argc>5)usemodel=stoi(argv[5])!=0;if(argc>6)weakAND=stoi(argv[6])!=0;
  P p;int b;
  if(mode=="case"){const char*fn=getenv("SELECTION_CASE");assert(fn);ifstream f(fn);assert(f);f>>p.n>>p.k>>b;for(int i=0;i<p.n;i++){unsigned a;f>>a;p.a[i]=U(a);}p.transpose();}
  else if(mode=="quarter"){p.n=16;p.k=8;b=16;for(int i=0;i<4;i++){int w=4*i;p=p.child(w,w+1).child(w+2,w+3).child(w,w+2);}}
@@ -273,8 +302,10 @@ int main(int argc,char**argv){
  else{p=runner(false).reduced();b=13;}
  auto start=chrono::steady_clock::now();deadline=start+chrono::seconds(sec);
  Node*n=getNode(p,b);assert(n);dfpn(n,INF,INF);
- cout<<mode<<" pn "<<n->pn<<" dn "<<n->dn<<" result "<<(n->pn==0?"YES":n->dn==0?"NO":"UNKNOWN")<<" nodes "<<pool.size()<<" expansions "<<expansion<<" visits "<<visits<<" hits "<<ttHits<<" yes "<<termYes<<" no "<<termNo<<" tight cuts "<<tightCuts<<" forbidden "<<tightForbidden<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
+ cout<<mode<<" pn "<<n->pn<<" dn "<<n->dn<<" result "<<(n->pn==0?"YES":n->dn==0?"NO":"UNKNOWN")<<" nodes "<<pool.size()<<" expansions "<<expansion<<" visits "<<visits<<" hits "<<ttHits<<" yes "<<termYes<<" no "<<termNo<<" tight cuts "<<tightCuts<<" forbidden "<<tightForbidden<<" checkpoint hits "<<checkpointHits<<" twin skipped "<<orbitSkipped<<" representative pairs "<<orbitChildProbes<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
  struct rusage ru{};getrusage(RUSAGE_SELF,&ru);cout<<"peak_rss_KiB "<<ru.ru_maxrss<<endl;
  if(n->pn==0){const char*fn=getenv("SELECTION_PROOF");if(fn)saveProof(n,fn);}
  if(n->dn==0){const char*fn=getenv("SELECTION_NO_PROOF");if(fn)saveNoProof(n,fn);}
+ if(const char*fn=getenv("SELECTION_CHECKPOINT_NO"))checkpointNo(fn);
+ if(const char*fn=getenv("SELECTION_CHECKPOINT_YES"))checkpointYes(fn);
 }

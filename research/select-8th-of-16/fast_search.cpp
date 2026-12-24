@@ -54,10 +54,12 @@ bool usesym=true;
 void loadSym(){ifstream f("sym-oracle.bin",ios::binary);assert(f);char s[34];int count=0;while(f.read(s,34)){P p;p.n=(unsigned char)s[0];p.k=0;int t=(unsigned char)s[1];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)s[2+2*i]|((unsigned char)s[3+2*i]<<8);p.transpose();sym[hashraw(p)].push_back({p,t});count++;}cerr<<"symmetric states "<<count<<"\n";}
 int symLower(P p){int k=p.k;p.k=0;auto it=sym.find(hashraw(p));if(it==sym.end())return -1;for(auto&r:it->second)if(iso(p,r.p))return table[p.n][min(k,p.n+1-k)-1]-r.t;return -1;}
 
-struct ForwardRec{P p;int v;};unordered_map<H,vector<ForwardRec>> forwardDb;
+struct ForwardRec{P p;int v;bool checkpoint=false;};unordered_map<H,vector<ForwardRec>> forwardDb;
 bool useforward=false;
-void loadForward(){const char* fn=getenv("SELECTION_FORWARD");ifstream f(fn?fn:"forward-lower.bin",ios::binary);assert(f);char s[35];int n=0;while(f.read(s,35)){P p;p.n=(unsigned char)s[0];p.k=(unsigned char)s[1];int v=(unsigned char)s[2];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)s[3+2*i]|((unsigned char)s[4+2*i]<<8);p.transpose();forwardDb[hashp(p)].push_back({p,v});n++;}useforward=true;cerr<<"verified forward lower "<<n<<"\n";}
-int forwardBound(const P&p){if(!useforward)return -1;auto it=forwardDb.find(hashp(p));int v=-1;if(it!=forwardDb.end())for(auto&r:it->second)if(equiv(p,r.p))v=max(v,r.v);return v;}
+long long checkpointHits=0;
+void loadForwardFile(const char*fn,bool ischeckpoint){ifstream f(fn,ios::binary);assert(f);char s[35];int n=0;while(f.read(s,35)){P p;p.n=(unsigned char)s[0];p.k=(unsigned char)s[1];int v=(unsigned char)s[2];for(int i=0;i<p.n;i++)p.a[i]=(unsigned char)s[3+2*i]|((unsigned char)s[4+2*i]<<8);p.transpose();forwardDb[hashp(p)].push_back({p,v,ischeckpoint});n++;}useforward=true;cerr<<(ischeckpoint?"verified checkpoint lower ":"verified forward lower ")<<n<<"\n";}
+void loadForward(){const char*fn=getenv("SELECTION_FORWARD");loadForwardFile(fn?fn:"forward-lower.bin",false);if(const char*ex=getenv("SELECTION_FORWARD_EXTRA"))loadForwardFile(ex,true);}
+int forwardBound(const P&p){if(!useforward)return -1;auto it=forwardDb.find(hashp(p));int v=-1;if(it!=forwardDb.end())for(auto&r:it->second)if(equiv(p,r.p)){v=max(v,r.v);if(r.checkpoint)checkpointHits++;}return v;}
 long long probes=0,kcachehits=0;
 int knownReduced(const P&p){if(p.solved())return 0;int e=extreme(p);if(e>=0)return e;if(p.n>12){int v=forwardBound(p);if(usesym)v=max(v,symLower(p));int c=0;for(int i=0;i<p.n;i++){if(pc(p.a[i]|p.b[i])>1)return v;c+=pc(p.a[i]);}return max(v,table[p.n][p.k-1]-c);}probes++;H h=hashp(p);auto it=lower_bound(oracle.begin(),oracle.end(),h,[](const Rec&a,H b){return a.h<b;});for(;it!=oracle.end()&&it->h==h;++it){if(it->n!=p.n||it->k!=p.k)continue;P q;q.n=it->n;q.k=it->k;copy(it->a.begin(),it->a.end(),q.a.begin());q.transpose();if(equiv(p,q))return it->v;}return -1;}
 // Bounded raw-label oracle cache: hash only indexes; full masks,

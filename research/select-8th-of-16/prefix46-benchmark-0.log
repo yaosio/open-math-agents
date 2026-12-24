@@ -1,0 +1,14 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 47933
+verified forward lower 12938
+expansions 100 nodes 13819 yes 379 no 91
+expansions 200 nodes 26340 yes 836 no 304
+expansions 300 nodes 37962 yes 1392 no 622
+expansions 400 nodes 49017 yes 1834 no 1125
+expansions 500 nodes 59671 yes 2275 no 1744
+expansions 600 nodes 70196 yes 2631 no 2374
+expansions 700 nodes 79820 yes 2934 no 3367
+case pn 36028797018963968 dn 0 result NO nodes 80155 expansions 702 visits 8312 hits 32927 yes 2949 no 3533 tight cuts 0 forbidden 0 sec 16.7805
+peak_rss_KiB 104788

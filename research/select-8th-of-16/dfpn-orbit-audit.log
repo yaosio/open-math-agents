@@ -1,0 +1,7 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 20000
+verified forward lower 12000
+expansions 100 nodes 751 yes 27 no 264
+independent audit excluding exact oracle: 120 tests 120 decided 0 unknown; no false result
