@@ -1,0 +1,7 @@
+'SelectionProjection.Certificate.WideGeneral.Mod16PhaseRoot.no28' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	0m3.610s
+user	0m2.514s
+sys	0m1.077s
