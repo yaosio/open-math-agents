@@ -1,0 +1,20 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PlaneRankBudget.lean:41:43: warning: This simp argument is unused:
+  Nat.two_pow_pos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [planeFullMask, Nat.shiftLeft_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/PlaneRankBudget.lean:50:10: warning: This simp argument is unused:
+  e
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.WideGeneral.planeRankCheck_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionProjection.Certificate.WideGeneral.planeBudgetCheck_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
