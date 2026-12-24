@@ -186,3 +186,8 @@ refutations, segmented union and all incomparable queries were verified;
 the theorem uses only the three standard axioms. This establishes
 end-to-end correctness for a real parent, rather than only individual
 Boolean components. It is not the full 16-key solution proof.
+
+A denser benchmark at the 100,000th group showed why sample selection
+matters: 1,024 linked groups checked in 7.645 s wall/6.359 CPU; 4,096
+groups from that offset exceeded the local 2.5 GB limit. Do not infer
+full-proof runtime from the early 4,096-group sample.

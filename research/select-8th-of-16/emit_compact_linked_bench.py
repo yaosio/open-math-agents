@@ -6,7 +6,7 @@ from projection_bound import below,bits
 from benes_route import route,verify
 from pullback_branch_cuts import cut,eligible
 s=open('verify_grouped_graph.py').read();exec(s[s.index('def stream_items('):s.index('t=time.monotonic();prior=')])
-k=int(sys.argv[1]);N=1<<k;prev={};data=[];raw=[];full=[];base={};n0=0
+k=int(sys.argv[1]);N=1<<k;offset=next((int(a.split("=")[1])for a in sys.argv if a.startswith("--offset=")),0);total=N+offset;prev={};data=[];raw=[];full=[];base={};n0=0
 def pack(P):return sum(x<<(16*i)for i,x in enumerate(P))
 def record(P,j,b):
     u=0;off=0
@@ -54,7 +54,7 @@ for mode,obj in stream_items('root-topological-weighted.json.gz'):
             assert h==j-D.bit_count() and D.bit_count()+U.bit_count()+m==n
             assert h0==(m+1-h if rev else h) and b-1<=v-1
             pending.append((qid,D,U,S,cov,h-1,rev,rs))
-            if len(data)+len(pending)==N:break
+            if len(data)+len(pending)==total:break
     # Budget-negative nodes need no record in this sample; ordinary prior
     # references to such nodes do not occur in positive-budget zero groups.
     if b>=0:
@@ -62,7 +62,14 @@ for mode,obj in stream_items('root-topological-weighted.json.gz'):
         data.extend((pid,*q)for q in pending)
     else:
         assert not pending
-    if len(data)==N:break
+    if len(data)==total:break
+assert len(data)==total
+data=data[offset:]
+if offset or '--local-table' in sys.argv:
+    used=sorted(set(x for d in data for x in d[:2]))
+    remap={x:i for i,x in enumerate(used)}
+    raw=[raw[i]for i in used];full=[full[i]for i in used]
+    data=[(remap[x[0]],remap[x[1]],*x[2:])for x in data]
 assert len(data)==N
 assert all(x[1]<x[0] for x in data)
 def planes(vals,nplanes):
@@ -214,5 +221,5 @@ o.extend([
  '#print axioms completeGroup','end SelectionProjection.Certificate.WideGeneral.CompactLinkedBench'])
 # Python strings not f-strings on theorem literal
 o=[x.replace('{{l:ℕ}}','{l:ℕ}') for x in o]
-out=f'PlaneCompactLinkedBench{k}.lean';open(out,'w').write('\n'.join(o)+'\n')
+out=f'PlaneCompactLinkedBench{k}'+(f'Offset{offset}'if offset else '')+'.lean';open(out,'w').write('\n'.join(o)+'\n')
 print('actual lanes',N,'global records',len(raw),'source bytes',sum(len(x)+1 for x in o),flush=True)

@@ -53,3 +53,9 @@ base proofs: 7.667 s wall/6.187 CPU, 6,527 B, standard three axioms only
 (PlaneActualParent3.lean). This is a completed real parent, not yet the
 full sixteen-key theorem. Aim for larger complete batches with the one
 global induction theorem rather than rebuilding 145k separate proof terms.
+A denser actual sample at group offset 100,000 was also measured:
+1,024 linked groups checked with the strict architecture in 7.645 s
+wall/6.359 CPU (104,468 B); 4,096 from this offset exceeded the local
+2.5 GB cap. Hence the early 4,096-group timing cannot be extrapolated
+to every group. Batched exact twin equivalence and Boolean-product
+coverage expansion now have generic Lean soundness proofs as well.

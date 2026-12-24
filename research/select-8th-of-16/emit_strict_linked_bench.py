@@ -1,7 +1,7 @@
 """Derive all normalized batch values in a strict Nat checker.
 Input is the reproducible compact benchmark; no repeated matrix literals."""
 import sys,re
-k=int(sys.argv[1]);p=f'PlaneCompactLinkedBench{k}.lean'
+k=int(sys.argv[1]);offset=next((int(a.split('=' )[1])for a in sys.argv if a.startswith('--offset=')),0);suffix=f'Offset{offset}'if offset else '';p=f'PlaneCompactLinkedBench{k}{suffix}.lean'
 s=open(p).read().splitlines();o=[]
 for x in s:
     if x.startswith('import '):o.append('import PackedRunTree' if '--packed-runs' in sys.argv else 'import StrictPlaneCheck')
@@ -40,6 +40,6 @@ o += [
  '  exact compactStrictCheck_sound hl (Precord hl) (Qrecord hl) (hp.trans_le hCount) (hq.trans_le hCount) checked',
  '#print axioms completeGroup',
  'end SelectionProjection.Certificate.WideGeneral.StrictLinkedBench']
-out=f'PlaneStrictLinkedBench{k}.lean'
+out=f'PlaneStrictLinkedBench{k}{suffix}.lean'
 open(out,'w').write('\n'.join(o)+'\n')
 print('strict benchmark bytes',sum(len(x)+1 for x in o))
