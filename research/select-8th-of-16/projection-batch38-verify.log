@@ -1,0 +1,27 @@
+checked 100 of 2463 sec 10.1
+checked 200 of 2463 sec 18.3
+checked 300 of 2463 sec 27.9
+checked 400 of 2463 sec 35.1
+checked 500 of 2463 sec 39.7
+checked 600 of 2463 sec 44.1
+checked 700 of 2463 sec 50.5
+checked 800 of 2463 sec 63.0
+checked 900 of 2463 sec 71.9
+checked 1000 of 2463 sec 77.9
+checked 1100 of 2463 sec 86.0
+checked 1200 of 2463 sec 96.1
+checked 1300 of 2463 sec 106.1
+checked 1400 of 2463 sec 114.5
+checked 1500 of 2463 sec 121.9
+checked 1600 of 2463 sec 129.7
+checked 1700 of 2463 sec 141.1
+checked 1800 of 2463 sec 150.8
+checked 1900 of 2463 sec 157.8
+checked 2000 of 2463 sec 162.1
+checked 2100 of 2463 sec 168.4
+checked 2200 of 2463 sec 174.2
+checked 2300 of 2463 sec 180.3
+checked 2400 of 2463 sec 183.8
+VERIFIED conditional refutation 2463 nodes {'direct': 49, 'tight moves': 191205, 'child refutations': 3652} sec 185.09
+VERIFIED conditional upper proof: 366 {'external upper leaves': 177, 'comparison joins': 189} root 8 15 budget 15
+VERIFIED CHECKPOINT MERGE: lower 49631 -> 52077 upper 1954 -> 2320

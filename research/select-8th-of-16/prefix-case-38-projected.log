@@ -1,0 +1,48 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 53251
+verified forward lower 90174
+expansions 100 nodes 9939 yes 23 no 647
+expansions 200 nodes 18797 yes 43 no 897
+expansions 300 nodes 27243 yes 64 no 1080
+expansions 400 nodes 36492 yes 116 no 1215
+expansions 500 nodes 44069 yes 187 no 1327
+expansions 600 nodes 52335 yes 238 no 1450
+expansions 700 nodes 58342 yes 288 no 1529
+expansions 800 nodes 66730 yes 391 no 1668
+expansions 900 nodes 75487 yes 451 no 1817
+expansions 1000 nodes 83024 yes 517 no 2012
+expansions 1100 nodes 89194 yes 585 no 2156
+expansions 1200 nodes 98143 yes 663 no 2366
+expansions 1300 nodes 107526 yes 721 no 2603
+expansions 1400 nodes 115839 yes 779 no 2808
+expansions 1500 nodes 124563 yes 834 no 3072
+expansions 1600 nodes 132895 yes 902 no 3334
+expansions 1700 nodes 142435 yes 974 no 3647
+expansions 1800 nodes 151527 yes 1054 no 3897
+expansions 1900 nodes 158880 yes 1119 no 4020
+expansions 2000 nodes 168535 yes 1194 no 4232
+expansions 2100 nodes 174438 yes 1248 no 4394
+expansions 2200 nodes 176228 yes 1262 no 4437
+expansions 2300 nodes 183608 yes 1338 no 4672
+expansions 2400 nodes 192878 yes 1408 no 5035
+expansions 2500 nodes 201946 yes 1519 no 5308
+expansions 2600 nodes 211975 yes 1582 no 5673
+expansions 2700 nodes 219936 yes 1632 no 5910
+expansions 2800 nodes 228802 yes 1732 no 6207
+expansions 2900 nodes 237627 yes 1803 no 6573
+expansions 3000 nodes 246424 yes 1880 no 6897
+expansions 3100 nodes 256655 yes 1951 no 7337
+expansions 3200 nodes 266293 yes 2072 no 7747
+expansions 3300 nodes 276166 yes 2167 no 8205
+expansions 3400 nodes 286512 yes 2275 no 8612
+expansions 3500 nodes 296143 yes 2337 no 9078
+expansions 3600 nodes 305803 yes 2441 no 9420
+expansions 3700 nodes 315324 yes 2549 no 9800
+expansions 3800 nodes 324660 yes 2682 no 10195
+case pn 36028797018963968 dn 0 result NO nodes 326908 expansions 3823 visits 37669 hits 117002 yes 2717 no 10308 tight cuts 22856 forbidden 113444 compact nodes 0 freed edge bytes 0 checkpoint hits 0 twin skipped 2577 representative pairs 222989 sec 27.6766
+peak_rss_KiB 174588
+NO proof nodes 8896 roots 1 file saved
+NO proof nodes 8928 roots 2000 file saved
+proof nodes 38 roots 13 file saved

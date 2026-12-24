@@ -67,7 +67,7 @@ int knownReduced(const P&p){if(p.solved())return 0;int e=extreme(p);if(e>=0)retu
 struct KC{array<U,16>a{};uint8_t n=0,k=0;int16_t v=-1;};
 vector<KC> kc(1u<<18);
 int known(P p){p=p.reduced();H h=p.n*32+p.k;for(int i=0;i<p.n;i++)h=(h^p.a[i])*0x9e3779b185ebca87ULL;auto &e=kc[mix(h)&(kc.size()-1)];if(e.n==p.n&&e.k==p.k&&e.a==p.a){kcachehits++;return e.v;}int v=knownReduced(p);e={p.a,uint8_t(p.n),uint8_t(p.k),int16_t(v)};return v;}
-bool scanAllMasks=false,useIdealMasks=false;
+bool scanAllMasks=false,useIdealMasks=false,adaptiveIdealMasks=false;
 unsigned nextSameCardinality(unsigned L,unsigned full){
  if(!L)return full+1;unsigned c=L&(-L),r=L+c;
  return r|(((r^L)>>2)>>countr_zero(c));
@@ -95,7 +95,9 @@ int staticlb(const P&p,H *compat=nullptr,H *phiv=nullptr){
   int b=pc(mins)-1;assert(b>=0);C+=b+1;fg+=1ULL<<b;
   for(U z=mins;z;z&=z-1){int i=low(z);U rest=maxs&~p.b[i];int a=pc(rest);key=max(key,a+b);if((unsigned(rest)>>i)==0)fd+=1ULL<<a;}
  };
- if(useIdealMasks)visitIdealMasks(p,p.k-1,0,0,process);
+ bool useClosure=useIdealMasks;
+ if(adaptiveIdealMasks&&!scanAllMasks&&p.n>=13){int e=0;for(int i=0;i<p.n;i++)e+=pc(p.a[i]);useClosure=e>=12;}
+ if(useClosure)visitIdealMasks(p,p.k-1,0,0,process);
  else for(unsigned L=scanAllMasks?0:((1u<<(p.k-1))-1);L<=full;L=scanAllMasks?L+1:nextSameCardinality(L,full)){
   if(scanAllMasks&&popcount(L)!=p.k-1)continue;process(U(L),false);
  }

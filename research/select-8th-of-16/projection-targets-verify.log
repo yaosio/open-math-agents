@@ -1,0 +1,24 @@
+checked 100 of 514 sec 4.8
+checked 200 of 514 sec 9.6
+checked 300 of 514 sec 17.7
+checked 400 of 514 sec 22.0
+checked 500 of 514 sec 26.7
+VERIFIED conditional refutation 514 nodes {'tight moves': 42761, 'child refutations': 713, 'direct': 4} sec 26.96
+checked 100 of 284 sec 11.7
+checked 200 of 284 sec 20.9
+VERIFIED conditional refutation 284 nodes {'tight moves': 23632, 'child refutations': 448} sec 23.66
+VERIFIED conditional refutation 1 nodes {'direct': 1} sec 0.0
+checked 100 of 519 sec 3.8
+checked 200 of 519 sec 8.5
+checked 300 of 519 sec 15.1
+checked 400 of 519 sec 19.5
+checked 500 of 519 sec 25.0
+VERIFIED conditional refutation 519 nodes {'tight moves': 43146, 'child refutations': 714, 'direct': 4} sec 25.79
+checked 100 of 284 sec 10.4
+checked 200 of 284 sec 19.7
+VERIFIED conditional refutation 284 nodes {'tight moves': 23632, 'child refutations': 448} sec 22.47
+VERIFIED conditional refutation 1 nodes {'direct': 1} sec 0.0
+VERIFIED conditional refutation 1 nodes {'tight moves': 72} sec 0.04
+VERIFIED conditional upper proof: 85 {'external upper leaves': 42, 'comparison joins': 43} root 8 15 budget 15
+VERIFIED conditional upper proof: 96 {'external upper leaves': 49, 'comparison joins': 47} root 8 15 budget 15
+VERIFIED CHECKPOINT MERGE: lower 48826 -> 49631 upper 1858 -> 1954

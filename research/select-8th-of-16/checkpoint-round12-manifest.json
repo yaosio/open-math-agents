@@ -1,0 +1,15 @@
+{
+  "proof": "prefix-case-38-projected-no.json",
+  "proof_sha256": "5259564ccb19e08a39d0a49897ac5f4cbb3df99da7d36f96b2a79cd95201e13a",
+  "log_sha256": "918c55a7847c233213f5a87ce6ae4d7685dcf5a98fa871d232d4fefdab822f8f",
+  "nodes": 8896,
+  "kind": "no",
+  "lower_records": [
+    78069,
+    86402
+  ],
+  "upper_records": [
+    6077,
+    6077
+  ]
+}

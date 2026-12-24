@@ -308,7 +308,7 @@ int audit(){
 #ifndef DFPN_LIBRARY
 int main(int argc,char**argv){
  load("oracle.bin");loadSym();loadUpper();loadBack();loadForward();
- string mode=argc>1?argv[1]:"quarter";orbitPrune=getenv("SELECTION_NO_ORBIT")==nullptr;compactSolved=getenv("SELECTION_COMPACT")!=nullptr;scanAllMasks=getenv("SELECTION_SCAN_ALL_MASKS")!=nullptr;useIdealMasks=getenv("SELECTION_IDEAL_MASKS")!=nullptr;if(mode=="audit")return audit();if(argc>2)poolLimit=stoull(argv[2]);int sec=argc>3?stoi(argv[3]):120;if(argc>4)usetight=stoi(argv[4])!=0;if(argc>5)usemodel=stoi(argv[5])!=0;if(argc>6)weakAND=stoi(argv[6])!=0;
+ string mode=argc>1?argv[1]:"quarter";orbitPrune=getenv("SELECTION_NO_ORBIT")==nullptr;compactSolved=getenv("SELECTION_COMPACT")!=nullptr;scanAllMasks=getenv("SELECTION_SCAN_ALL_MASKS")!=nullptr;useIdealMasks=getenv("SELECTION_IDEAL_MASKS")!=nullptr;adaptiveIdealMasks=getenv("SELECTION_ADAPTIVE_IDEALS")!=nullptr;if(mode=="audit")return audit();if(argc>2)poolLimit=stoull(argv[2]);int sec=argc>3?stoi(argv[3]):120;if(argc>4)usetight=stoi(argv[4])!=0;if(argc>5)usemodel=stoi(argv[5])!=0;if(argc>6)weakAND=stoi(argv[6])!=0;
  P p;int b;
  if(mode=="case"){const char*fn=getenv("SELECTION_CASE");assert(fn);ifstream f(fn);assert(f);f>>p.n>>p.k>>b;for(int i=0;i<p.n;i++){unsigned a;f>>a;p.a[i]=U(a);}p.transpose();}
  else if(mode=="quarter"){p.n=16;p.k=8;b=16;for(int i=0;i<4;i++){int w=4*i;p=p.child(w,w+1).child(w+2,w+3).child(w,w+2);}}

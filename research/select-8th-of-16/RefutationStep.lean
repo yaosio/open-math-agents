@@ -66,7 +66,28 @@ theorem refutation_step {n : ℕ} (P : Fin n → Fin n → Prop) (k b : ℕ)
       simp only [Tree.run,Tree.trace,hh,if_false,List.length_cons] at hr hc
       exact ⟨hr,by omega⟩
 
+
+/-- Any collection of rigorous first-move exclusions, whether proved
+by a hard child, a tight projection, or another theorem, can be
+combined to refute an entire comparison state. -/
+theorem noSelection_of_forbidden_first {n : ℕ}
+    (P : Fin n → Fin n → Prop) (k b : ℕ)
+    (hLeaf : ∀ x : Fin n, ¬ selectsWithin (.leaf x) P k (b+1))
+    (hForbidden : ∀ x y : Fin n, x ≠ y → ¬ P x y → ¬ P y x →
+      ∀ a c : Tree n, ¬ selectsWithin (.cmp x y a c) P k (b+1)) :
+    ¬ ∃ t : Tree n, selectsWithin t P k (b+1) := by
+  classical
+  apply refutation_step P k b hLeaf
+  intro x y hne hxy hyx
+  by_cases hA : ∃ a : Tree n, selectsWithin a (leftBranch P x y) k b
+  · right
+    rintro ⟨c,hc⟩
+    obtain ⟨a,ha⟩ := hA
+    exact hForbidden x y hne hxy hyx a c (selectsWithin_join P x y hne a c k b ha hc)
+  · exact Or.inl hA
+
 #print axioms selectsWithin_strengthen
 #print axioms noSelection_weaken
 #print axioms refutation_step
+#print axioms noSelection_of_forbidden_first
 end SelectionProjection

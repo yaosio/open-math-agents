@@ -1,0 +1,6 @@
+checked 100 of 514 sec 2.2
+checked 200 of 514 sec 4.2
+checked 300 of 514 sec 6.4
+checked 400 of 514 sec 7.7
+checked 500 of 514 sec 9.0
+VERIFIED conditional refutation 514 nodes {'tight moves': 42761, 'child refutations': 713, 'direct': 4} sec 9.12

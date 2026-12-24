@@ -1,0 +1,11 @@
+checked 100 of 868 sec 1.9
+checked 200 of 868 sec 2.9
+checked 300 of 868 sec 4.1
+checked 400 of 868 sec 5.4
+checked 500 of 868 sec 7.0
+checked 600 of 868 sec 8.1
+checked 700 of 868 sec 9.3
+checked 800 of 868 sec 10.3
+VERIFIED conditional refutation 868 nodes {'tight moves': 63706, 'child refutations': 1616, 'direct': 94} sec 11.28
+VERIFIED conditional upper proof: 760 {'external upper leaves': 371, 'comparison joins': 389} root 8 15 budget 15
+VERIFIED CHECKPOINT MERGE: lower 77236 -> 78069 upper 5318 -> 6077

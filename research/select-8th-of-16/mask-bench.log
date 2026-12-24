@@ -1,0 +1,13 @@
+n 14 edges 10-19 count 100 fixed-us 20.0393 ideal-us 11.7858 ratio 0.588132
+n 14 edges 20-29 count 100 fixed-us 21.2766 ideal-us 6.25176 ratio 0.293832
+n 14 edges 30-39 count 100 fixed-us 20.6669 ideal-us 3.18473 ratio 0.154098
+n 14 edges 40-49 count 5 fixed-us 16.4788 ideal-us 1.6744 ratio 0.101609
+n 15 edges 10-19 count 100 fixed-us 46.2674 ideal-us 17.8029 ratio 0.384783
+n 15 edges 20-29 count 100 fixed-us 44.9294 ideal-us 11.4593 ratio 0.255051
+n 15 edges 30-39 count 100 fixed-us 39.6793 ideal-us 7.8876 ratio 0.198784
+n 15 edges 40-49 count 22 fixed-us 27.9251 ideal-us 2.77782 ratio 0.0994738
+n 16 edges 0-9 count 17 fixed-us 292.893 ideal-us 389.649 ratio 1.33034
+n 16 edges 10-19 count 31 fixed-us 96.2918 ideal-us 72.2612 ratio 0.75044
+n 16 edges 20-29 count 110 fixed-us 70.4481 ideal-us 22.4775 ratio 0.319065
+n 16 edges 30-39 count 100 fixed-us 70.7132 ideal-us 12.0724 ratio 0.170724
+n 16 edges 40-49 count 100 fixed-us 71.6884 ideal-us 5.52387 ratio 0.0770539

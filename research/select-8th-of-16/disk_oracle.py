@@ -3,17 +3,20 @@ Coarse invariant index only narrows candidates; a full isomorphism
 check establishes identity. No trust in hash collisions. Uses SQLite
 with bounded cache, not a huge in-memory canonical-state table.
 """
-import sqlite3,lzma,struct,time,sys
+import sqlite3,lzma,struct,time,sys,os
 from functools import lru_cache
 from projection_bound import below,reduce,solved
+NO_COLOR_CACHE=bool(os.environ.get("SELECTION_NO_COLOR_CACHE"))
 
 def dual(P):return below(P)
 def normalize(P,k):
  P,k=reduce(P,k)
  if k>len(P)+1-k:P,k=dual(P),len(P)+1-k
  return P,k
-def degree_key(P,k):
+def _degree_key(P,k):
  B=below(P);return bytes([len(P),k]+sorted((P[i].bit_count()<<4)|B[i].bit_count() for i in range(len(P))))
+cached_degree_key=lru_cache(maxsize=150000)(_degree_key)
+def degree_key(P,k):return _degree_key(tuple(P),k) if NO_COLOR_CACHE else cached_degree_key(tuple(P),k)
 def canonical_bucket(P,k):
  P,k=normalize(P,k)
  a=degree_key(P,k)
@@ -24,7 +27,7 @@ def canonical_bucket(P,k):
 
 # Explicit graph-isomorphism test; identical degree signatures are
 # NOT taken as proof of isomorphism.
-def colors(P):
+def _colors(P):
  B=below(P);n=len(P)
  def label(s):
   d={h:i for i,h in enumerate(sorted(set(s)))}
@@ -38,12 +41,14 @@ def colors(P):
   c=c2
  sig=tuple(sorted((c[x],P[x].bit_count(),B[x].bit_count(),tuple(sorted(c[y] for y in bits(P[x]))),tuple(sorted(c[y] for y in bits(B[x])))) for x in range(n)))
  return c,sig
+cached_colors=lru_cache(maxsize=60000)(_colors)
+def colors(P):return _colors(tuple(P)) if NO_COLOR_CACHE else cached_colors(tuple(P))
 def iso(P,Q):
  if P==Q:return True
  c,s=colors(P);d,t=colors(Q)
  if s!=t:return False
  n=len(P);cand=[[j for j in range(n) if d[j]==c[i]] for i in range(n)]
- order=sorted(range(n),key=lambda i:(len(cand[i]),-((P[i]|below(P)[i]).bit_count())))
+ B=below(P);order=sorted(range(n),key=lambda i:(len(cand[i]),-((P[i]|B[i]).bit_count())))
  M={}
  def rec(k,used):
   if k==n:return True

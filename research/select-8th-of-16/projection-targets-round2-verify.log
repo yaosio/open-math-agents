@@ -1,0 +1,35 @@
+checked 100 of 2678 sec 6.4
+checked 200 of 2678 sec 13.1
+checked 300 of 2678 sec 17.1
+checked 400 of 2678 sec 22.0
+checked 500 of 2678 sec 26.3
+checked 600 of 2678 sec 31.4
+checked 700 of 2678 sec 40.1
+checked 800 of 2678 sec 45.6
+checked 900 of 2678 sec 52.4
+checked 1000 of 2678 sec 56.7
+checked 1100 of 2678 sec 60.3
+checked 1200 of 2678 sec 66.9
+checked 1300 of 2678 sec 71.2
+checked 1400 of 2678 sec 78.7
+checked 1500 of 2678 sec 84.9
+checked 1600 of 2678 sec 93.4
+checked 1700 of 2678 sec 97.6
+checked 1800 of 2678 sec 102.4
+checked 1900 of 2678 sec 106.5
+checked 2000 of 2678 sec 110.2
+checked 2100 of 2678 sec 113.3
+checked 2200 of 2678 sec 118.4
+checked 2300 of 2678 sec 123.7
+checked 2400 of 2678 sec 128.2
+checked 2500 of 2678 sec 131.3
+checked 2600 of 2678 sec 137.2
+VERIFIED conditional refutation 2678 nodes {'tight moves': 206214, 'child refutations': 4402, 'direct': 38} sec 142.15
+checked 100 of 341 sec 4.2
+checked 200 of 341 sec 7.3
+checked 300 of 341 sec 9.5
+VERIFIED conditional refutation 341 nodes {'tight moves': 26937, 'child refutations': 539, 'direct': 1} sec 10.34
+VERIFIED conditional upper proof: 63 {'external upper leaves': 31, 'comparison joins': 32} root 8 15 budget 15
+VERIFIED conditional upper proof: 42 {'external upper leaves': 21, 'comparison joins': 21} root 8 15 budget 15
+VERIFIED conditional upper proof: 205 {'external upper leaves': 117, 'comparison joins': 88} root 8 15 budget 12
+VERIFIED CHECKPOINT MERGE: lower 49631 -> 52622 upper 1954 -> 2264
