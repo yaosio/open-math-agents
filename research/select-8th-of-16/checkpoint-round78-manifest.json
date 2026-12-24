@@ -1,0 +1,15 @@
+{
+  "proof": "depth7-14-partial-no.json",
+  "proof_sha256": "9a3d0f68fb915bb393b51075259152416f786d47db69af9843b558fcdd684525",
+  "log_sha256": "109ee0a4d4e07649bcef6bbb34f6fe97b999b4238d80e6bac2e6251dd4a45488",
+  "nodes": 2367,
+  "kind": "no",
+  "lower_records": [
+    765296,
+    767655
+  ],
+  "upper_records": [
+    19621,
+    19621
+  ]
+}
