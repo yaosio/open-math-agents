@@ -1,0 +1,15 @@
+{
+  "proof": "depth8-hard-priority-no.json",
+  "proof_sha256": "d74be3123daf5910f06f909c158e2f8c9bb529b98dc3a8d701cd33b30cd118fb",
+  "log_sha256": "ec2e6f0646e7b85ed3ef7893a7196d70d3402c70ae65ccd13e97d048187fc838",
+  "nodes": 12188,
+  "kind": "no",
+  "lower_records": [
+    647810,
+    659958
+  ],
+  "upper_records": [
+    19308,
+    19308
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "proof": "depth8-hard1717-max-no.json",
+  "proof_sha256": "554e86a3effecc4f9359d50070e0871938b48fba520aa6a0516c9d3003fca7ac",
+  "log_sha256": "7eda20d17826074affeea97fc3b0f5a3e22d207e83ac87b1a57cbc640abedce7",
+  "nodes": 617,
+  "kind": "no",
+  "lower_records": [
+    647810,
+    648426
+  ],
+  "upper_records": [
+    19308,
+    19308
+  ]
+}
