@@ -1,0 +1,7 @@
+{"n": 96, "m": 56064, "status": "connected", "statesA": 19, "statesB": 18, "moves": [[2, 1], [2, 1], [7, 1], [2, 3], [2, 3], [73, 1], [3, 1], [7, -1]], "reverse": 1}
+{"n": 108, "m": 14256, "status": "connected", "statesA": 27, "statesB": 23, "moves": [[2, 1], [3, 1], [3, 1], [3, 1], [3, 1], [11, 1], [2, 1], [2, 1], [2, 1]], "reverse": 0}
+{"n": 210, "m": 210, "status": "connected", "statesA": 14, "statesB": 13, "moves": [[2, 1], [3, 1], [5, 1], [7, 1]], "reverse": 0}
+{"n": 1, "m": 6, "status": "disconnected", "statesA": 1, "statesB": 1}
+{"n": 1, "m": 28, "status": "disconnected", "statesA": 1, "statesB": 1}
+{"n": 1, "m": 120, "status": "disconnected", "statesA": 1, "statesB": 1}
+{"n": 1, "m": 672, "status": "disconnected", "statesA": 1, "statesB": 1}
