@@ -1,0 +1,15 @@
+{
+  "proof": "split-choice-7-maxlocks-no.json",
+  "proof_sha256": "87ea7df15433b0aae933353eed87a966c2e7efe77eed0614987cace852410b21",
+  "log_sha256": "a30573f239b69639c5ee7f8205ed3080b1ccca5c708189f210d78f7092a978b2",
+  "nodes": 20970,
+  "kind": "no",
+  "lower_records": [
+    208739,
+    226936
+  ],
+  "upper_records": [
+    12514,
+    12514
+  ]
+}
