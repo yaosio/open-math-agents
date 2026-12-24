@@ -1,0 +1,5 @@
+Counter({'direct': 6750, 'branches': 5000, 'direct to project': 82, 'retained': 77, 'extra': 5}) sec 3.5
+Counter({'direct': 14128, 'branches': 10000, 'direct to project': 149, 'retained': 137, 'extra': 12}) sec 3.6
+Counter({'direct': 21757, 'branches': 15000, 'direct to project': 238, 'retained': 224, 'extra': 14}) sec 3.6
+Counter({'direct': 28798, 'branches': 20000, 'direct to project': 310, 'retained': 293, 'extra': 17}) sec 3.7
+before 47308 after 47111 Counter({'direct': 32737, 'branches': 21700, 'direct to project': 375, 'retained': 350, 'extra': 25}) sec 5.629725966995466
