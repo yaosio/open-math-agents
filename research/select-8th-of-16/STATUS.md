@@ -76,3 +76,5 @@ runs pass in 9.193 wall/7.665 CPU and 32,763 B. Full segmented parent
 proof and every other rule type have actual verified representative
 fixtures, but all batch definitions must be checked. See
 EXACT-CANDIDATE-MANIFEST.md for reproducibility and hashes.
+
+2026-12-24 17:54 UTC: the complete slim generated candidate is 68,173,286 bytes (65.02 MiB), down from 97,684,862 bytes. LTS's actual code linter passed the entire candidate with zero errors in 105.297 seconds. This resolves the previously observed source/linter obstacle, not the kernel-runtime or official statement obstacle. The full proof has not yet been checked. The latest single-core estimate remains roughly 2.5–3 hours for grouped checks alone, plus fallback steps; a complete checker measurement is still missing.

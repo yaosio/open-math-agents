@@ -40,3 +40,12 @@ once, then use split_full_batches.py and run_exact_batch_chunks.py, with
 disjoint ranges and reasonable memory limits. The final GlobalProofTree
 soundness theorem discharges earlier dependencies by one global induction
 only after every batch and the cover are checked.
+
+## Slim candidate v2 (2026-12-24 17:54 UTC)
+
+68173286 bytes; SHA256 b80db2f49a67d7615beb26bdb326e7db80329ede77598a4d9a1760bf4a24178c. LTS code lint passed in 105.297 seconds, zero errors. The kernel proof is not yet fully checked. After reconstructing v1 source above:
+- python slim_zero_batches.py ExactZeroBatches.lean ExactSlimZeroBatches.lean
+- python emit_full_other_batches.py --compact-mixed
+- python assemble_global_exact.py --slim
+- python flatten_checked_modules.py ExactSlimCompleteCandidate.lean ExactSlimGlobalRoot
+- python lts-lint-current.py --code ExactSlimCompleteCandidate.lean

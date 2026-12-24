@@ -1,0 +1,86 @@
+batches 25 entries 800 bytes 91975 types Counter({'base': 800}) seconds 0.2
+batches 50 entries 1600 bytes 196662 types Counter({'base': 1600}) seconds 0.5
+batches 75 entries 2400 bytes 310528 types Counter({'base': 2400}) seconds 1.0
+batches 100 entries 2816 bytes 390716 types Counter({'base': 2706, 'project': 74, 'mixed': 36}) seconds 1.6
+batches 125 entries 3053 bytes 458052 types Counter({'base': 2706, 'project': 267, 'mixed': 80}) seconds 1.7
+batches 150 entries 3492 bytes 562722 types Counter({'base': 2706, 'project': 676, 'mixed': 110}) seconds 1.8
+batches 175 entries 4139 bytes 714837 types Counter({'base': 2706, 'project': 1294, 'mixed': 139}) seconds 2.1
+batches 200 entries 4628 bytes 838645 types Counter({'base': 2706, 'project': 1745, 'mixed': 177}) seconds 2.3
+batches 225 entries 5188 bytes 974983 types Counter({'base': 2706, 'project': 2280, 'mixed': 202}) seconds 2.5
+batches 250 entries 5806 bytes 1121931 types Counter({'project': 2873, 'base': 2706, 'mixed': 227}) seconds 2.8
+batches 275 entries 6006 bytes 1189978 types Counter({'project': 3019, 'base': 2706, 'mixed': 281}) seconds 2.9
+batches 300 entries 6337 bytes 1288649 types Counter({'project': 3304, 'base': 2706, 'mixed': 327}) seconds 3.4
+batches 325 entries 6864 bytes 1423533 types Counter({'project': 3808, 'base': 2706, 'mixed': 350}) seconds 3.8
+batches 350 entries 7075 bytes 1499149 types Counter({'project': 3967, 'base': 2706, 'mixed': 402}) seconds 4.0
+batches 375 entries 7534 bytes 1619497 types Counter({'project': 4395, 'base': 2706, 'mixed': 433}) seconds 4.3
+batches 400 entries 7756 bytes 1712824 types Counter({'project': 4548, 'base': 2706, 'mixed': 498, 'opening': 3, 'adjacent-median': 1}) seconds 4.4
+batches 425 entries 7974 bytes 1802479 types Counter({'project': 4712, 'base': 2706, 'mixed': 552, 'opening': 3, 'adjacent-median': 1}) seconds 4.5
+batches 450 entries 8094 bytes 1906997 types Counter({'project': 4749, 'base': 2706, 'mixed': 635, 'opening': 3, 'adjacent-median': 1}) seconds 4.5
+batches 475 entries 8420 bytes 2029324 types Counter({'project': 5022, 'base': 2706, 'mixed': 688, 'opening': 3, 'adjacent-median': 1}) seconds 4.6
+batches 500 entries 8643 bytes 2128470 types Counter({'project': 5178, 'base': 2706, 'mixed': 754, 'opening': 4, 'adjacent-median': 1}) seconds 4.7
+batches 525 entries 8815 bytes 2220388 types Counter({'project': 5281, 'base': 2706, 'mixed': 823, 'opening': 4, 'adjacent-median': 1}) seconds 4.8
+batches 550 entries 9267 bytes 2344968 types Counter({'project': 5696, 'base': 2706, 'mixed': 858, 'opening': 6, 'adjacent-median': 1}) seconds 5.0
+batches 575 entries 9504 bytes 2434461 types Counter({'project': 5884, 'base': 2706, 'mixed': 907, 'opening': 6, 'adjacent-median': 1}) seconds 5.2
+batches 600 entries 9681 bytes 2522080 types Counter({'project': 6000, 'base': 2706, 'mixed': 968, 'opening': 6, 'adjacent-median': 1}) seconds 5.3
+batches 625 entries 9834 bytes 2616778 types Counter({'project': 6077, 'base': 2706, 'mixed': 1043, 'opening': 7, 'adjacent-median': 1}) seconds 5.6
+batches 650 entries 9986 bytes 2700211 types Counter({'project': 6171, 'base': 2706, 'mixed': 1101, 'opening': 7, 'adjacent-median': 1}) seconds 5.7
+batches 675 entries 10325 bytes 2818131 types Counter({'project': 6454, 'base': 2706, 'mixed': 1157, 'opening': 7, 'adjacent-median': 1}) seconds 5.8
+batches 700 entries 10667 bytes 2948858 types Counter({'project': 6739, 'base': 2706, 'mixed': 1212, 'opening': 9, 'adjacent-median': 1}) seconds 6.0
+batches 725 entries 10842 bytes 3045730 types Counter({'project': 6831, 'base': 2706, 'mixed': 1293, 'opening': 11, 'adjacent-median': 1}) seconds 6.2
+batches 750 entries 11068 bytes 3158487 types Counter({'project': 6986, 'base': 2706, 'mixed': 1362, 'opening': 13, 'adjacent-median': 1}) seconds 6.3
+batches 775 entries 11242 bytes 3248480 types Counter({'project': 7090, 'base': 2706, 'mixed': 1432, 'opening': 13, 'adjacent-median': 1}) seconds 6.4
+batches 800 entries 11635 bytes 3368046 types Counter({'project': 7446, 'base': 2706, 'mixed': 1467, 'opening': 15, 'adjacent-median': 1}) seconds 6.6
+batches 825 entries 11981 bytes 3490475 types Counter({'project': 7736, 'base': 2706, 'mixed': 1521, 'opening': 17, 'adjacent-median': 1}) seconds 6.9
+batches 850 entries 12289 bytes 3607551 types Counter({'project': 7993, 'base': 2706, 'mixed': 1572, 'opening': 17, 'adjacent-median': 1}) seconds 7.3
+batches 875 entries 12507 bytes 3713806 types Counter({'project': 8152, 'base': 2706, 'mixed': 1626, 'opening': 22, 'adjacent-median': 1}) seconds 7.5
+batches 900 entries 12747 bytes 3814193 types Counter({'project': 8342, 'base': 2706, 'mixed': 1675, 'opening': 23, 'adjacent-median': 1}) seconds 7.9
+batches 925 entries 12911 bytes 3917755 types Counter({'project': 8425, 'base': 2706, 'mixed': 1751, 'opening': 28, 'adjacent-median': 1}) seconds 8.0
+batches 950 entries 13100 bytes 4036251 types Counter({'project': 8536, 'base': 2706, 'mixed': 1829, 'opening': 28, 'adjacent-median': 1}) seconds 8.2
+batches 975 entries 13256 bytes 4127546 types Counter({'project': 8618, 'base': 2706, 'mixed': 1899, 'opening': 32, 'adjacent-median': 1}) seconds 8.6
+batches 1000 entries 13408 bytes 4230807 types Counter({'project': 8690, 'base': 2706, 'mixed': 1975, 'opening': 36, 'adjacent-median': 1}) seconds 8.8
+batches 1025 entries 13535 bytes 4324940 types Counter({'project': 8728, 'base': 2706, 'mixed': 2064, 'opening': 36, 'adjacent-median': 1}) seconds 8.9
+batches 1050 entries 13643 bytes 4425751 types Counter({'project': 8738, 'base': 2706, 'mixed': 2160, 'opening': 38, 'adjacent-median': 1}) seconds 9.0
+batches 1075 entries 13761 bytes 4517251 types Counter({'project': 8768, 'base': 2706, 'mixed': 2246, 'opening': 40, 'adjacent-median': 1}) seconds 9.2
+batches 1100 entries 13881 bytes 4614719 types Counter({'project': 8802, 'base': 2706, 'mixed': 2330, 'opening': 42, 'adjacent-median': 1}) seconds 9.4
+batches 1125 entries 14002 bytes 4697582 types Counter({'project': 8846, 'base': 2706, 'mixed': 2405, 'opening': 44, 'adjacent-median': 1}) seconds 9.5
+batches 1150 entries 14122 bytes 4779131 types Counter({'project': 8897, 'base': 2706, 'mixed': 2473, 'opening': 45, 'adjacent-median': 1}) seconds 9.7
+batches 1175 entries 14265 bytes 4882550 types Counter({'project': 8954, 'base': 2706, 'mixed': 2558, 'opening': 46, 'adjacent-median': 1}) seconds 10.0
+batches 1200 entries 14377 bytes 4966479 types Counter({'project': 8986, 'base': 2706, 'mixed': 2637, 'opening': 47, 'adjacent-median': 1}) seconds 10.1
+batches 1225 entries 14490 bytes 5051382 types Counter({'project': 9023, 'mixed': 2713, 'base': 2706, 'opening': 47, 'adjacent-median': 1}) seconds 10.2
+batches 1250 entries 14684 bytes 5156953 types Counter({'project': 9148, 'mixed': 2782, 'base': 2706, 'opening': 47, 'adjacent-median': 1}) seconds 10.2
+batches 1275 entries 14907 bytes 5250503 types Counter({'project': 9317, 'mixed': 2836, 'base': 2706, 'opening': 47, 'adjacent-median': 1}) seconds 10.3
+batches 1300 entries 15149 bytes 5357061 types Counter({'project': 9494, 'mixed': 2901, 'base': 2706, 'opening': 47, 'adjacent-median': 1}) seconds 10.4
+batches 1325 entries 15276 bytes 5434600 types Counter({'project': 9550, 'mixed': 2972, 'base': 2706, 'opening': 47, 'adjacent-median': 1}) seconds 10.4
+batches 1350 entries 15438 bytes 5530690 types Counter({'project': 9641, 'mixed': 3043, 'base': 2706, 'opening': 47, 'adjacent-median': 1}) seconds 10.5
+batches 1375 entries 15624 bytes 5636430 types Counter({'project': 9754, 'mixed': 3115, 'base': 2706, 'opening': 48, 'adjacent-median': 1}) seconds 10.6
+batches 1400 entries 15853 bytes 5740907 types Counter({'project': 9928, 'mixed': 3170, 'base': 2706, 'opening': 48, 'adjacent-median': 1}) seconds 10.7
+batches 1425 entries 16061 bytes 5835514 types Counter({'project': 10079, 'mixed': 3227, 'base': 2706, 'opening': 48, 'adjacent-median': 1}) seconds 10.7
+batches 1450 entries 16216 bytes 5927303 types Counter({'project': 10164, 'mixed': 3297, 'base': 2706, 'opening': 48, 'adjacent-median': 1}) seconds 10.8
+batches 1475 entries 16514 bytes 6044652 types Counter({'project': 10411, 'mixed': 3348, 'base': 2706, 'opening': 48, 'adjacent-median': 1}) seconds 11.0
+batches 1500 entries 16633 bytes 6142525 types Counter({'project': 10447, 'mixed': 3431, 'base': 2706, 'opening': 48, 'adjacent-median': 1}) seconds 11.0
+batches 1525 entries 16865 bytes 6238868 types Counter({'project': 10622, 'mixed': 3488, 'base': 2706, 'opening': 48, 'adjacent-median': 1}) seconds 11.1
+batches 1550 entries 17056 bytes 6335743 types Counter({'project': 10745, 'mixed': 3555, 'base': 2706, 'opening': 49, 'adjacent-median': 1}) seconds 11.2
+batches 1575 entries 17229 bytes 6445288 types Counter({'project': 10842, 'mixed': 3631, 'base': 2706, 'opening': 49, 'adjacent-median': 1}) seconds 11.2
+batches 1600 entries 17438 bytes 6557732 types Counter({'project': 10989, 'mixed': 3692, 'base': 2706, 'opening': 50, 'adjacent-median': 1}) seconds 11.3
+batches 1625 entries 17785 bytes 6690441 types Counter({'project': 11279, 'mixed': 3747, 'base': 2706, 'opening': 52, 'adjacent-median': 1}) seconds 11.5
+batches 1650 entries 17902 bytes 6779211 types Counter({'project': 11306, 'mixed': 3829, 'base': 2706, 'opening': 60, 'adjacent-median': 1}) seconds 11.6
+batches 1675 entries 18020 bytes 6868857 types Counter({'project': 11332, 'mixed': 3921, 'base': 2706, 'opening': 60, 'adjacent-median': 1}) seconds 11.6
+batches 1700 entries 18122 bytes 6949681 types Counter({'project': 11344, 'mixed': 4011, 'base': 2706, 'opening': 60, 'adjacent-median': 1}) seconds 11.7
+batches 1725 entries 18234 bytes 7041262 types Counter({'project': 11370, 'mixed': 4096, 'base': 2706, 'opening': 61, 'adjacent-median': 1}) seconds 11.7
+batches 1750 entries 18344 bytes 7129278 types Counter({'project': 11396, 'mixed': 4178, 'base': 2706, 'opening': 63, 'adjacent-median': 1}) seconds 11.7
+batches 1775 entries 18452 bytes 7217053 types Counter({'project': 11416, 'mixed': 4265, 'base': 2706, 'opening': 64, 'adjacent-median': 1}) seconds 11.8
+batches 1800 entries 18574 bytes 7297873 types Counter({'project': 11464, 'mixed': 4339, 'base': 2706, 'opening': 64, 'adjacent-median': 1}) seconds 11.8
+batches 1825 entries 18742 bytes 7391053 types Counter({'project': 11566, 'mixed': 4405, 'base': 2706, 'opening': 64, 'adjacent-median': 1}) seconds 12.3
+batches 1850 entries 18857 bytes 7483208 types Counter({'project': 11596, 'mixed': 4489, 'base': 2706, 'opening': 65, 'adjacent-median': 1}) seconds 12.3
+batches 1875 entries 18964 bytes 7587774 types Counter({'project': 11609, 'mixed': 4582, 'base': 2706, 'opening': 66, 'adjacent-median': 1}) seconds 12.4
+batches 1900 entries 19089 bytes 7690282 types Counter({'project': 11650, 'mixed': 4664, 'base': 2706, 'opening': 68, 'adjacent-median': 1}) seconds 12.5
+batches 1925 entries 19230 bytes 7794101 types Counter({'project': 11711, 'mixed': 4744, 'base': 2706, 'opening': 68, 'adjacent-median': 1}) seconds 12.5
+batches 1950 entries 19456 bytes 7913422 types Counter({'project': 11865, 'mixed': 4814, 'base': 2706, 'opening': 70, 'adjacent-median': 1}) seconds 12.6
+batches 1975 entries 19578 bytes 8004479 types Counter({'project': 11917, 'mixed': 4880, 'base': 2706, 'opening': 74, 'adjacent-median': 1}) seconds 12.7
+batches 2000 entries 19748 bytes 8103233 types Counter({'project': 12011, 'mixed': 4955, 'base': 2706, 'opening': 75, 'adjacent-median': 1}) seconds 12.7
+batches 2025 entries 19884 bytes 8206327 types Counter({'project': 12062, 'mixed': 5039, 'base': 2706, 'opening': 76, 'adjacent-median': 1}) seconds 12.8
+batches 2050 entries 19991 bytes 8299250 types Counter({'project': 12069, 'mixed': 5127, 'base': 2706, 'opening': 88, 'adjacent-median': 1}) seconds 12.8
+batches 2075 entries 20101 bytes 8386540 types Counter({'project': 12092, 'mixed': 5206, 'base': 2706, 'opening': 96, 'adjacent-median': 1}) seconds 12.9
+batches 2100 entries 20235 bytes 8479521 types Counter({'project': 12151, 'mixed': 5280, 'base': 2706, 'opening': 97, 'adjacent-median': 1}) seconds 12.9
+batches 2125 entries 20425 bytes 8585461 types Counter({'project': 12278, 'mixed': 5343, 'base': 2706, 'opening': 97, 'adjacent-median': 1}) seconds 13.0
+finished 2138 entries 20488 bytes 8641178 types Counter({'project': 12293, 'mixed': 5382, 'base': 2706, 'opening': 106, 'adjacent-median': 1}) seconds 13.073853750000126

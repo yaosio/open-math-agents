@@ -14,7 +14,7 @@ baseid={(tag,tuple(P),k,v):i for tag,P,k,v,i in ix['bases']}
 nodeid={(s,i):idx for s,i,idx in ix['nodes']}
 meta={};chosen=[];cts=collections.Counter()
 limits={'base':16,'project':12,'opening':2,'adjacent-median':1,'mixed':2}
-if len(sys.argv)>1:limits[sys.argv[1]]=int(sys.argv[2])
+if len(sys.argv)>2 and not sys.argv[1].startswith('--'):limits[sys.argv[1]]=int(sys.argv[2])
 def getref(r):
  if r[0]=='base':
   _,tag,P,k,v=r;P=tuple(P);return baseid[tag,P,k,v],P,k,v
@@ -44,19 +44,29 @@ def ref(P,k,v,r,D=0,U=0,c=0):
   C0,_,_,cc=cutData(P,D,U,k);assert c<=cc;cut='some '+C0
  return f'⟨{rid},{arr(f)},{str(rev).lower()},{cut},{c}⟩'
 def mixed(P,k,v,groups):
- n=len(P);B=below(P);cl=[(P[x],B[x])for x in range(n)];cls=[cl.index(x)for x in cl]
- G=[];cover=0
+ if '--compact-mixed' not in sys.argv:
+  n=len(P);B=below(P);cl=[(P[x],B[x])for x in range(n)];cls=[cl.index(x)for x in cl]
+  G=[];cover=0
+  for D,U,c,rev,f,rr,ps in groups:
+   C0,Q,j,cc=cutData(P,D,U,k);assert c==cc
+   rid,T,h,tv=getref(rr);assert tv>=v-1-c and len(T)==len(Q)
+   assert h==(len(Q)+1-j if rev else j)
+   # The original grouped rule stores the same verified retained
+   # permutation, cut and representative pairs.
+   R=f'⟨{rid},{arr(f)},{str(rev).lower()},none,0⟩'
+   pairs='['+', '.join(f'({x},{y})'for x,y in ps)+']'
+   G.append(f'⟨⟨{C0},{c},{R}⟩,{pairs}⟩')
+   for x,y in ps:cover|=1<<(n*cls[x]+cls[y])|1<<(n*cls[y]+cls[x])
+  return f'.direct (.grouped ['+', '.join(G)+f'] {arr(cls)} {cover})'
+ G=[]
  for D,U,c,rev,f,rr,ps in groups:
-  C0,Q,j,cc=cutData(P,D,U,k);assert c==cc
-  rid,T,h,tv=getref(rr);assert tv>=v-1-c and len(T)==len(Q)
-  assert h==(len(Q)+1-j if rev else j)
-  # The original grouped rule stores the same verified retained
-  # permutation, cut and representative pairs.
-  R=f'⟨{rid},{arr(f)},{str(rev).lower()},none,0⟩'
-  pairs='['+', '.join(f'({x},{y})'for x,y in ps)+']'
-  G.append(f'⟨⟨{C0},{c},{R}⟩,{pairs}⟩')
-  for x,y in ps:cover|=1<<(n*cls[x]+cls[y])|1<<(n*cls[y]+cls[x])
- return f'.direct (.grouped ['+', '.join(G)+f'] {arr(cls)} {cover})'
+  rid,T,h,tv=getref(rr)
+  assert tv>=v-1-c
+  perm=sum(x<<(4*i)for i,x in enumerate(f))
+  pairs=sum((16*x+y)<<(8*i)for i,(x,y)in enumerate(ps))
+  G.append(f'⟨{D},{U},{c},{rid},{str(rev).lower()},{perm},{pairs},{len(ps)}⟩')
+ return '.mixed ['+', '.join(G)+']'
+
 for tag,P,k,v,i in ix['bases']:
  if cts['base']>=limits['base']:break
  P=tuple(P);chosen.append((i,'.direct (.other ('+analytic(P,k,v)+'))'));cts['base']+=1
@@ -87,5 +97,7 @@ o=['import GlobalOtherSteps','import GlobalCompactClaims','namespace SelectionPr
    'theorem batchSound {i:ℕ} (hi:(globalOtherMask entries).testBit i=true) (he:∀ j,j<i→(T.claim j).Sound):(T.claim i).Sound :=',
    '  globalOtherBatch_sound hCapacity checked hi he',
    '#print axioms batchSound','end SelectionProjection.Certificate.WideGeneral.GlobalOtherBench']
+if '--compact-mixed' in sys.argv:
+ o=[x.replace('import GlobalOtherSteps','import GlobalCompactOtherSteps').replace('List GlobalOtherEntry','List CompactOther.GlobalOtherEntry').replace('globalOtherBatchCheck','CompactOther.globalOtherBatchCheck').replace('globalOtherMask','CompactOther.globalOtherMask').replace('globalOtherBatch_sound','CompactOther.globalOtherBatch_sound') for x in o]
 open('GlobalOtherBench.lean','w').write('\n'.join(o)+'\n')
 print('entries',len(chosen),'source',sum(len(x)+1 for x in o),flush=True)

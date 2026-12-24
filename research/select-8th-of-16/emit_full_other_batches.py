@@ -43,24 +43,33 @@ def ref(P,k,v,r,D=0,U=0,c=0):
   C0,_,_,cc=cutData(P,D,U,k);assert c<=cc;cut='some '+C0
  return f'⟨{rid},{arr(f)},{str(rev).lower()},{cut},{c}⟩'
 def mixed(P,k,v,groups):
- n=len(P);B=below(P);cl=[(P[x],B[x])for x in range(n)];cls=[cl.index(x)for x in cl]
- G=[];cover=0
+ if '--compact-mixed' not in sys.argv:
+  n=len(P);B=below(P);cl=[(P[x],B[x])for x in range(n)];cls=[cl.index(x)for x in cl]
+  G=[];cover=0
+  for D,U,c,rev,f,rr,ps in groups:
+   C0,Q,j,cc=cutData(P,D,U,k);assert c==cc
+   rid,T,h,tv=getref(rr);assert tv>=v-1-c and len(T)==len(Q)
+   assert h==(len(Q)+1-j if rev else j)
+   # The original grouped rule stores the same verified retained
+   # permutation, cut and representative pairs.
+   R=f'⟨{rid},{arr(f)},{str(rev).lower()},none,0⟩'
+   pairs='['+', '.join(f'({x},{y})'for x,y in ps)+']'
+   G.append(f'⟨⟨{C0},{c},{R}⟩,{pairs}⟩')
+   for x,y in ps:cover|=1<<(n*cls[x]+cls[y])|1<<(n*cls[y]+cls[x])
+  return f'.direct (.grouped ['+', '.join(G)+f'] {arr(cls)} {cover})'
+ G=[]
  for D,U,c,rev,f,rr,ps in groups:
-  C0,Q,j,cc=cutData(P,D,U,k);assert c==cc
-  rid,T,h,tv=getref(rr);assert tv>=v-1-c and len(T)==len(Q)
-  assert h==(len(Q)+1-j if rev else j)
-  # The original grouped rule stores the same verified retained
-  # permutation, cut and representative pairs.
-  R=f'⟨{rid},{arr(f)},{str(rev).lower()},none,0⟩'
-  pairs='['+', '.join(f'({x},{y})'for x,y in ps)+']'
-  G.append(f'⟨⟨{C0},{c},{R}⟩,{pairs}⟩')
-  for x,y in ps:cover|=1<<(n*cls[x]+cls[y])|1<<(n*cls[y]+cls[x])
- return f'.direct (.grouped ['+', '.join(G)+f'] {arr(cls)} {cover})'
+  rid,T,h,tv=getref(rr)
+  assert tv>=v-1-c
+  perm=sum(x<<(4*i)for i,x in enumerate(f))
+  pairs=sum((16*x+y)<<(8*i)for i,(x,y)in enumerate(ps))
+  G.append(f'⟨{D},{U},{c},{rid},{str(rev).lower()},{perm},{pairs},{len(ps)}⟩')
+ return '.mixed ['+', '.join(G)+']'
 
 # Emit compact batches of actual analytic and non-zero/other graph rules.
 import time
 t0=time.monotonic();chosen=[];manifest=[];count=0;bytesout=0;ids=[]
-LIMIT=int(sys.argv[1])if len(sys.argv)>1 else 0
+LIMIT=int(sys.argv[1])if len(sys.argv)>1 and not sys.argv[1].startswith('--') else 0
 def flush(out):
  global chosen,count,bytesout
  if not chosen:return
@@ -71,14 +80,17 @@ def flush(out):
     'theorem checked : globalOtherBatchCheck BT T.count entries=true := by decide +kernel',
     'theorem batchSound {i:ℕ} (hi:(globalOtherMask entries).testBit i=true) (he:∀ j,j<i→(T.claim j).Sound):(T.claim i).Sound :=',
     '  globalOtherBatch_sound hCapacity checked hi he',f'end {ns}']
- s='\n'.join(o)+'\n';out.write(s);out.flush();bytesout+=len(s.encode())
+ s='\n'.join(o)+'\n'
+ if '--compact-mixed' in sys.argv:s=s.replace('List GlobalOtherEntry','List CompactOther.GlobalOtherEntry').replace('globalOtherBatchCheck','CompactOther.globalOtherBatchCheck').replace('globalOtherMask','CompactOther.globalOtherMask').replace('globalOtherBatch_sound','CompactOther.globalOtherBatch_sound')
+ out.write(s);out.flush();bytesout+=len(s.encode())
  bIDs=[i for i,r in chosen];manifest.append({'name':name,'parents':bIDs});ids.extend(bIDs)
  chosen=[];count+=1
  if count%25==0:
   print('batches',count,'entries',len(ids),'bytes',bytesout,'types',cts,'seconds',round(time.monotonic()-t0,1),flush=True)
-  open('ExactOtherBatches.json','w').write(json.dumps({'batches':manifest,'types':dict(cts),'bytes':bytesout,'completed':False},separators=(',',':')))
-with open('ExactOtherBatches.lean','w')as out:
- out.write('import GlobalExactClaims\nimport GlobalProofTree\n')
+  open(('ExactCompactOther' if '--compact-mixed' in sys.argv else 'ExactOther')+'Batches.json','w').write(json.dumps({'batches':manifest,'types':dict(cts),'bytes':bytesout,'completed':False},separators=(',',':')))
+prefix='ExactCompactOther' if '--compact-mixed' in sys.argv else 'ExactOther'
+with open(prefix+'Batches.lean','w')as out:
+ out.write('import GlobalExactClaims\nimport GlobalProofTree\n'+('import GlobalCompactOtherSteps\n'if '--compact-mixed' in sys.argv else ''))
  for tag,P,k,v,i in ix['bases']:
   P=tuple(P);chosen.append((i,'.direct (.other ('+analytic(P,k,v)+'))'));cts['base']+=1
   if len(chosen)>=32:flush(out)
@@ -107,5 +119,5 @@ with open('ExactOtherBatches.lean','w')as out:
   if LIMIT and count>=LIMIT:break
  flush(out)
 assert len(ids)==len(set(ids))
-open('ExactOtherBatches.json','w').write(json.dumps({'batches':manifest,'types':dict(cts),'bytes':bytesout,'completed':not bool(LIMIT)},separators=(',',':')))
+open(('ExactCompactOther' if '--compact-mixed' in sys.argv else 'ExactOther')+'Batches.json','w').write(json.dumps({'batches':manifest,'types':dict(cts),'bytes':bytesout,'completed':not bool(LIMIT)},separators=(',',':')))
 print('finished',count,'entries',len(ids),'bytes',bytesout,'types',cts,'seconds',time.monotonic()-t0,flush=True)

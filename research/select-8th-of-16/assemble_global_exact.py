@@ -1,9 +1,9 @@
 """Assemble the generated *candidate* proof. This does not assert that
 Lean has checked it; use the official checker/linter after completion."""
-import json,pathlib,hashlib
-root=pathlib.Path('.')
+import json,pathlib,hashlib,sys
+root=pathlib.Path('.');slim='--slim' in sys.argv
 ix=json.load(open('global-exact-index.json'))
-z=json.load(open('ExactZeroBatches.json'));o=json.load(open('ExactOtherBatches.json'))
+z=json.load(open('ExactZeroBatches.json'));o=json.load(open('ExactCompactOtherBatches.json'if slim else 'ExactOtherBatches.json'))
 assert z['completed'] and o['completed']
 ids=[i for m in (z,o)for b in m['batches']for i in b['parents']]
 assert len(ids)==len(set(ids))==ix['count']
@@ -11,9 +11,9 @@ assert sorted(ids)==list(range(ix['count']))
 prefix='SelectionProjection.Certificate.WideGeneral.'
 leaves=[]
 for b in z['batches']:
-    n=prefix+b['name'];leaves.append(f'(.leaf ⟨{n}.PR.idMask,fun i hi he=>{n}.batchSound hi he⟩)')
+    n=prefix+b['name'];leaves.append(f'(.leaf {n}.batchProof)'if slim else f'(.leaf ⟨{n}.PR.idMask,fun i hi he=>{n}.batchSound hi he⟩)')
 for b in o['batches']:
-    n=prefix+b['name'];leaves.append(f'(.leaf ⟨globalOtherMask {n}.entries,fun i hi he=>{n}.batchSound hi he⟩)')
+    n=prefix+b['name'];mask='CompactOther.globalOtherMask'if slim else 'globalOtherMask';leaves.append(f'(.leaf ⟨{mask} {n}.entries,fun i hi he=>{n}.batchSound hi he⟩)')
 def tree(xs):
     if len(xs)==1:return xs[0]
     h=len(xs)//2;return '(.join '+tree(xs[:h])+' '+tree(xs[h:])+')'
@@ -46,7 +46,9 @@ theorem no28 : ¬ ∃ t:LTSSelect16Statement.Tree,t.Selects8∧t.depth≤28 :=
 #print axioms no28
 end SelectionProjection.Certificate.WideGeneral.ExactGlobalRoot
 '''
-(root/'ExactGlobalRoot.lean').write_text(s)
+if slim:s=s.replace('import ExactZeroBatches','import ExactSlimZeroBatches').replace('import ExactOtherBatches','import ExactCompactOtherBatches')
+name='ExactSlimGlobalRoot.lean'if slim else 'ExactGlobalRoot.lean'
+(root/name).write_text(s)
 print('native dispatch complete:',ix['count'],'claims',len(z['batches']),'group batches',len(o['batches']),'other batches','root ID',rid)
-sizes={f:(root/f).stat().st_size for f in ['GlobalExactClaims.lean','ExactZeroBatches.lean','ExactOtherBatches.lean','ExactGlobalRoot.lean']}
+sizes={f:(root/f).stat().st_size for f in ['GlobalExactClaims.lean','ExactSlimZeroBatches.lean'if slim else 'ExactZeroBatches.lean','ExactCompactOtherBatches.lean'if slim else 'ExactOtherBatches.lean',name]}
 print('component sizes bytes',sizes,'subtotal',sum(sizes.values()),'MiB',sum(sizes.values())/1048576)

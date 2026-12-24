@@ -191,3 +191,6 @@ A denser benchmark at the 100,000th group showed why sample selection
 matters: 1,024 linked groups checked in 7.645 s wall/6.359 CPU; 4,096
 groups from that offset exceeded the local 2.5 GB limit. Do not infer
 full-proof runtime from the early 4,096-group sample.
+
+### Factor repeated proof wrappers and derive redundant certificate data
+The complete 147,976-claim candidate was reduced from 97.7 MB to 68.2 MB by replacing duplicated per-batch wrapper definitions with a single verified generic batch proof, and deriving charged-group metadata from compact independent encodings. The slim two-batch pilot checked in 11.270 s wall / 9.952 CPU versus 12.949 / 11.371 before; mixed fallback pilot in 6.390 / 5.582 CPU versus 7.853 / 6.694. Full source passed the LTS code linter in 105.297 s (earlier version timed out after 120 s). Kernel checking all data remains unfinished.
