@@ -1,0 +1,5 @@
+'SelectionProjection.Certificate.SparseCoverageGeneral.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m11.304s
+user	0m9.425s
+sys	0m1.814s
