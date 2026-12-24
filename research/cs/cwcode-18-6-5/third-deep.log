@@ -1,0 +1,18 @@
+third z=0 candidates=74 goal=11 cliques=241 complete=1
+third z=2 candidates=74 goal=11 cliques=286 complete=1
+third z=3 candidates=60 goal=11 cliques=124 complete=1
+third z=4 candidates=59 goal=11 cliques=123 complete=1
+third z=5 candidates=74 goal=11 cliques=799 complete=1
+third z=6 candidates=85 goal=11 cliques=876 complete=1
+third z=7 candidates=62 goal=11 cliques=170 complete=1
+third z=9 candidates=63 goal=11 cliques=157 complete=1
+third z=10 candidates=81 goal=11 cliques=713 complete=1
+third z=12 candidates=80 goal=11 cliques=1018 complete=1
+third z=13 candidates=57 goal=11 cliques=118 complete=1
+third z=14 candidates=58 goal=11 cliques=132 complete=1
+TOTAL 1 refuted 1 alive 0 nodes 114827 timeouts 0
+cliques 12 count 1
+
+real	0m0.270s
+user	0m0.257s
+sys	0m0.008s
