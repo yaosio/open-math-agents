@@ -1,7 +1,7 @@
 import TwinGeneralCheck
 import WordMasks
 import TwinFirstCheck
-import ClassFirst
+import RawClassFirst
 import WordKey
 namespace SelectionProjection.Certificate.ClassGeneral
 
@@ -43,7 +43,7 @@ def step (prior : Array PackedClaim) (c : PackedClaim) (r : Rule) : Bool :=
         (reps.map fun (i,j) => (pickFin hn i,pickFin hn j))
         (fun i j => picks[i.val*c.n+j.val]!) (fun r => choices[r]!)
     | .classFirst cuts reps cls picks choices =>
-      if c.b = 0 then false else classFirstCheck prior P c.k (c.b-1) cuts
+      if c.b = 0 then false else rawClassFirstCheck prior P c.k (c.b-1) cuts
         (reps.map fun (i,j) => (pickFin hn i,pickFin hn j))
         (fun i => pickFin hn cls[i.val]!) (fun i j => picks[i.val*c.n+j.val]!) (fun r => choices[r]!)
     | .rankTwo => decide (c.k = 1) && rankTwoCheck P c.b
@@ -84,7 +84,7 @@ theorem step_sound (prior : Array PackedClaim) (c : PackedClaim) (r : Rule)
       split at h
       · contradiction
       · rename_i hb
-        have hh := classFirstCheck_sound hp h
+        have hh := rawClassFirstCheck_sound hp h
         have he : c.b-1+1 = c.b := by omega
         simpa only [he] using hh
     case rankTwo =>
