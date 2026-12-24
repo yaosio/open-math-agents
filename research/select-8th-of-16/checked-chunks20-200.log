@@ -1,0 +1,10 @@
+start 20 external 17 nodes 40 base claims 28 claims 85 batches 13 groups 207 local wide bytes 217601
+CHECKED 20 40 inputs 17 seconds 23.475
+start 60 external 37 nodes 40 base claims 28 claims 105 batches 15 groups 228 local wide bytes 244389
+CHECKED 60 40 inputs 37 seconds 26.447
+start 100 external 49 nodes 40 base claims 22 claims 111 batches 13 groups 202 local wide bytes 241645
+CHECKED 100 40 inputs 49 seconds 28.326
+start 140 external 64 nodes 40 base claims 22 claims 126 batches 18 groups 281 local wide bytes 333798
+CHECKED 140 40 inputs 64 seconds 38.085
+start 180 external 28 nodes 20 base claims 19 claims 67 batches 7 groups 104 local wide bytes 129090
+CHECKED 180 20 inputs 28 seconds 19.343

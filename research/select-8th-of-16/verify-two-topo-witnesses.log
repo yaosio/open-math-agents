@@ -1,0 +1,7 @@
+Counter({'earlier': 20000, 'parents': 20000}) sec 1.1
+Counter({'earlier': 40000, 'parents': 40000}) sec 2.48
+Counter({'earlier': 60000, 'parents': 60000}) sec 4.39
+Counter({'earlier': 80000, 'parents': 80000}) sec 6.16
+Counter({'earlier': 100000, 'parents': 100000}) sec 8.69
+Counter({'earlier': 120000, 'parents': 120000}) sec 10.7
+VERIFIED leaf counterexamples Counter({'earlier': 132885, 'parents': 132885}) sec 12.0
