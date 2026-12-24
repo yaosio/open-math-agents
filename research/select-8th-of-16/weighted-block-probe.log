@@ -1,0 +1,7 @@
+ordinary n 3 k 2 weighted lower 1 exact ordinary 3 nodes 0 sec 0.0
+ordinary n 4 k 2 weighted lower 3 exact ordinary 4 nodes 5 sec 0.0
+ordinary n 5 k 3 weighted lower 4 exact ordinary 6 nodes 22 sec 0.01
+ordinary n 6 k 3 weighted lower 6 exact ordinary 8 nodes 69 sec 0.01
+ordinary n 7 k 4 weighted lower 8 exact ordinary 10 nodes 300 sec 0.16
+ordinary n 8 k 4 weighted lower 10 exact ordinary 12 nodes 1408 sec 2.27
+ordinary n 9 k 5 weighted lower 12 exact ordinary 14 nodes 10120 sec 25.33

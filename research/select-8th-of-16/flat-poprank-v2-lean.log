@@ -1,0 +1,929 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:129:10: warning: Unused tactic linter: `change 2 * v e + 1 < 2 * v j` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:151:10: warning: Unused tactic linter: `change 2 * v i < 2 * v e + 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:163:6: warning: Unused tactic linter: `change 2 * v e + 1 < 2 * v j` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:168:8: warning: Unused tactic linter: `change 2 * v i < 2 * v e + 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:432:28: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:1336:0: warning: automatically included section variable(s) unused in theorem `LB.SPO.le_rfl'`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:1338:0: warning: automatically included section variable(s) unused in theorem `LB.SPO.le_of_lt`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:1340:0: warning: automatically included section variable(s) unused in theorem `LB.SPO.le_trans'`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:1347:0: warning: automatically included section variable(s) unused in theorem `LB.SPO.lt_of_le_of_lt`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:1352:0: warning: automatically included section variable(s) unused in theorem `LB.SPO.lt_of_lt_of_le`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:1357:0: warning: automatically included section variable(s) unused in theorem `LB.SPO.asymm`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:1359:0: warning: automatically included section variable(s) unused in theorem `LB.SPO.ne_of_lt`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:1366:8: warning: automatically included section variable(s) unused in theorem `LB.mem_Down`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:1378:0: warning: automatically included section variable(s) unused in theorem `LB.mem_C_def`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:1396:0: warning: automatically included section variable(s) unused in theorem `LB.npred_lt`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:1410:0: warning: automatically included section variable(s) unused in theorem `LB.linExt_lt_of_npred_lt`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:1877:0: warning: automatically included section variable(s) unused in theorem `LB.not_le_of_lt_input`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:2077:0: warning: automatically included section variable(s) unused in theorem `LB.not_le_of_incomp`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:2652:0: warning: automatically included section variable(s) unused in theorem `LB.correct_lt_of_lt`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:2659:0: warning: automatically included section variable(s) unused in theorem `LB.correct_ge_of_le`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:2762:0: warning: automatically included section variable(s) unused in theorem `LB.CTree.pathLen_le_depth`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:2770:0: warning: automatically included section variable(s) unused in theorem `LB.CTree.leaves_le_two_pow_depth`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:3340:2: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:3599:43: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:3604:54: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:3599:43: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:3604:54: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:4151:4: warning: Try `simp at hh` instead of `simpa using hh`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:4162:6: warning: Try `simp at he` instead of `simpa using he`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:4660:60: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [beq_eq_false_iff_ne.mpr hne, h0, h1, Bool.or_self] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:5065:18: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:5072:12: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:5073:12: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:5228:14: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hh hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:5352:30: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hP, Nat.testBit_or]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:5379:10: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:5525:21: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hd', ha', if_true] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:5564:44: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:5579:58: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [maskList, hf, Nat.testBit_or, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:5580:58: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [maskList, hf, Nat.testBit_or, ih, List.mem_cons, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:5626:10: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:5627:10: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_or, Nat.testBit_two_pow, hj, Bool.or_comm, Bool.or_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:5627:63: warning: This simp argument is unused:
+  Bool.or_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, Nat.testBit_or, Nat.testBit_two_pow, hj, Bool.or_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:6660:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7201:12: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7203:14: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hjl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7203:18: warning: This simp argument is unused:
+  hjl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7207:14: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hjl, ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7207:18: warning: This simp argument is unused:
+  hjl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7234:48: warning: This simp argument is unused:
+  beq_iff_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.testBit_or, Nat.testBit_two_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7656:30: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, Nat.testBit_or]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7712:12: warning: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7716:17: warning: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.not_true, Bool.false_or]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7753:5: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7893:12: warning: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7900:17: warning: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.not_true, Bool.false_or]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7968:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:7982:59: warning: Variable name `h16` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h16
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8034:15: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_and, Bool.and_false, Bool.xor_false, if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8034:17: warning: This simp argument is unused:
+  Bool.false_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h, Bool.and_false, Bool.xor_false, if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8034:62: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h, Bool.false_and, Bool.and_false, Bool.xor_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8039:96: warning: This simp argument is unused:
+  hw
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [a, b]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8039:99: warning: This simp argument is unused:
+  a
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hw, b]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8039:101: warning: This simp argument is unused:
+  b
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hw, a]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8047:17: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h0, hd, decide_true, Bool.true_and, Bool.and_true, Bool.and_false, Bool.xor_false, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8047:37: warning: This simp argument is unused:
+  Bool.true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h, h0, hd, decide_true, Bool.and_true, Bool.and_false, Bool.xor_false, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8049:17: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hd, decide_false, Bool.false_and, Bool.and_true, Bool.xor_false, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8077:18: warning: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [laneSlice, Nat.testBit_shiftRight, Nat.testBit_two_pow_sub_one, Bool.and_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8077:57: warning: This simp argument is unused:
+  Nat.testBit_two_pow_sub_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [laneSlice, Nat.testBit_and, Nat.testBit_shiftRight, Bool.and_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8119:14: warning: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb, laneSlice_bit, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8119:17: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, laneSlice_bit, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8124:14: warning: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb, laneSlice_bit, he, ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8124:17: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, laneSlice_bit, he, ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8135:12: warning: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [laneSlice_bit, ht, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8151:38: warning: This simp argument is unused:
+  hd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8394:17: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8400:17: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8450:10: warning: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8456:12: warning: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8457:12: warning: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hd, hb, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8503:59: warning: This simp argument is unused:
+  Nat.one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [layoutBit, layoutValid, layoutIndex, Nat.mul_one, hmod, hdiv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8558:25: warning: This simp argument is unused:
+  Nat.one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8561:10: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8797:12: warning: This simp argument is unused:
+  hS
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hH, hi, Nat.sub_add_cancel hle]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8797:15: warning: This simp argument is unused:
+  hH
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hS, hi, Nat.sub_add_cancel hle]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8806:10: warning: This simp argument is unused:
+  hS
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hn, hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8881:16: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8881:19: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8885:16: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8885:19: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8888:14: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8907:16: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8907:19: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8910:16: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8910:19: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:8913:14: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:9426:17: warning: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hb, Bool.false_eq_true, if_false, if_true, ih (fun p hp => h p (List.mem_cons_of_mem _ hp))]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:9426:20: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ha, Bool.false_eq_true, if_false, if_true, ih (fun p hp => h p (List.mem_cons_of_mem _ hp))]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:9575:18: warning: Variable name `hm16` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm16
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:10287:17: warning: Variable name `R` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _R
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:10563:13: warning: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decide_eq_true_eq, Bool.or_eq_true] at hpair
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:10563:30: warning: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.and_eq_true, Bool.or_eq_true] at hpair
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:10966:13: warning: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decide_eq_true_eq] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:10966:30: warning: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.and_eq_true] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:11845:39: warning: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [deletedPairMask, Nat.testBit_or, fastRect_eq, rectWord_bit (D ||| U) (2 ^ n - 1) i' j',
+    rectWord_bit (2 ^ n - 1) (D ||| U) i' j', Nat.testBit_two_pow_sub_one, i', j', i.isLt, j.isLt, decide_true,
+    Bool.and_true, Bool.true_and, Bool.or_eq_true] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:12055:21: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hd', ha', if_true] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:12525:8: warning: This simp argument is unused:
+  i.isLt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [j.isLt, hh ⟨j.val, j.isLt.trans_le h16⟩]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:12630:21: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hd', ha', if_true] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:12783:14: warning: This simp argument is unused:
+  Nat.testBit_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_two_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:12783:29: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_or]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13097:10: warning: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13103:12: warning: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13104:12: warning: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hd, hb, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13149:25: warning: This simp argument is unused:
+  Nat.one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13374:66: warning: This simp argument is unused:
+  E
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [wordGroupMask, Nat.testBit_or, Nat.testBit_and, hh', hs, Q, S, rs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13433:44: warning: This simp argument is unused:
+  Nat.zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [packLaneList, laneSlice_bit, Nat.zero_add, Nat.testBit_and, Nat.testBit_or, Nat.testBit_shiftLeft,
+    Nat.testBit_two_pow_sub_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13433:57: warning: This simp argument is unused:
+  Nat.zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [packLaneList, laneSlice_bit, Nat.zero_mul, Nat.testBit_and, Nat.testBit_or, Nat.testBit_shiftLeft,
+    Nat.testBit_two_pow_sub_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13683:13: warning: This simp argument is unused:
+  hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, hlt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13688:15: warning: This simp argument is unused:
+  hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13690:17: warning: This simp argument is unused:
+  hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, if_false, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13691:52: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hie]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13856:18: warning: This simp argument is unused:
+  hp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13859:20: warning: This simp argument is unused:
+  hq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13876:24: warning: This simp argument is unused:
+  beq_false_of_ne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hc, hp', hq', Bool.false_or, if_false] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13876:48: warning: This simp argument is unused:
+  Bool.false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hc, beq_false_of_ne, hp', hq', if_false] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13876:62: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hc, beq_false_of_ne, hp', hq', Bool.false_or] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13939:13: warning: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decide_eq_true_eq, Bool.or_eq_true] at hpair
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:13939:30: warning: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.and_eq_true, Bool.or_eq_true] at hpair
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:14422:9: warning: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:14422:11: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:14543:44: warning: This simp argument is unused:
+  Nat.mod_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pop4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:14577:10: warning: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_two_pow_sub_one, not_lt.mpr hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:14577:26: warning: This simp argument is unused:
+  Nat.testBit_two_pow_sub_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_and, not_lt.mpr hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:14583:10: warning: This simp argument is unused:
+  hzero (n + i) (by omega)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:14588:8: warning: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_two_pow_sub_one, hi']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:14588:24: warning: This simp argument is unused:
+  Nat.testBit_two_pow_sub_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_and, hi']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:18371:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:18519:38: warning: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [p, C, deleteCut, Cut.fixed, Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:18520:42: warning: This simp argument is unused:
+  Ne.symm hne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [p, C, deleteCut, Cut.fixed, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:18541:38: warning: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [p, C, deleteCut, Cut.fixed, Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:18542:42: warning: This simp argument is unused:
+  Ne.symm hne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [p, C, deleteCut, Cut.fixed, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/FlatPopRank100kV2Audit.lean:18655:6: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'SelectionProjection.Certificate.WideGeneral.Chunk100000.finalClaim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	6m1.631s
+user	5m21.936s
+sys	0m22.975s

@@ -1,0 +1,7 @@
+'SelectionProjection.Certificate.WideGeneral.Assembly.finalClaim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	1m15.794s
+user	1m4.169s
+sys	0m8.219s

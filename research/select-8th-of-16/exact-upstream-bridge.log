@@ -1,0 +1,5 @@
+'OMA.S_select_8th_of_16.no28_of_checked_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.311s
+user	0m3.168s
+sys	0m1.138s
