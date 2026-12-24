@@ -1,0 +1,15 @@
+{
+  "proof": "prefix-case-25-final-no.json",
+  "proof_sha256": "2f5894b705133da5d2927b0c1a907efa161b9ebcb5c6afcdb8418b9a0de97c9e",
+  "log_sha256": "b9f83e5f3f28a5bdcc5b01f376453cc0ff6b1b860c57875cf1614e6f4a694859",
+  "nodes": 8,
+  "kind": "no",
+  "lower_records": [
+    474802,
+    474803
+  ],
+  "upper_records": [
+    18871,
+    18871
+  ]
+}

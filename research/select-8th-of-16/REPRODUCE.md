@@ -66,3 +66,5 @@ Round48 indexes final subchild281618 NO checked against round47. All10 nested ex
 Depth9 roots26 and24 independently checked against round50, indexed sequentially round51 and52. Depth9 initial direct partial NO/YES verified against round51 -> depth9-initial-merged. 
 
 Round53 = merge round52 and depth9-initial-merged. Depth9 cut-priority NO/YES checked on round51 -> depth9-cut-priority-merged; depth9-max NO/YES checked on round53 -> depth9-max-merged. Union these two with round53 yields round54. 
+
+Depth9 case25 seven full child roots independently checked against round53; combined depth9-split25-no indexed onto round54 -> round55. Mapping `SPLIT_PREFIX=depth9-case25-choice SPLIT_PARENT=prefix-case-25.txt SPLIT_ID_BASE=2500 python verify_split_choices.py depth9-split25-no.json` verifies30 raw moves. Parent25 final NO independently checked on round55 indexed round56. 
