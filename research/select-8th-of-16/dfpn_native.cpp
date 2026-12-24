@@ -89,12 +89,13 @@ void refresh(Node*n){
 }
 // Tight-cut first-move pruning: see TIGHT_CUTS.md, follows from
 // distinct skipped comparison witnesses. Only enabled with explicit flag.
+struct TightReason{int D=0,U=0,c=0,v=0,kind=0,dir=0,h=0;};
 bool usetight=true;long long tightCuts=0,tightForbidden=0;
-array<U,16> tightMasks(const P&p,int budget){
+array<U,16> tightMasks(const P&p,int budget,array<TightReason,256>*reasons=nullptr){
  array<U,16> allowed{};
  for(int i=0;i<p.n;i++)for(int j=i+1;j<p.n;j++)if(!((p.a[i]|p.b[i])&bit(j)))allowed[i]|=bit(j);
  if(!usetight)return allowed;
- int M=2;auto D=ideals(p,p.b,min(M,p.k-1));auto Uu=ideals(p,p.a,min(M,p.n-p.k));
+ int M=getenv("SELECTION_TIGHT_M")?atoi(getenv("SELECTION_TIGHT_M")):2;auto D=ideals(p,p.b,min(M,p.k-1));auto Uu=ideals(p,p.a,min(M,p.n-p.k));
  for(int s=1;s<=M&&s<p.n;s++)for(int d=0;d<=s;d++){
   int u=s-d,nn=p.n-s,kk=p.k-d;
   if(d>=int(D.size())||u>=int(Uu.size()))continue;
@@ -109,14 +110,14 @@ array<U,16> tightMasks(const P&p,int budget){
    if(v<0||v+c!=budget)continue;
    tightCuts++;array<int,16>index{};int j0=0;for(U z=S;z;z&=z-1)index[low(z)]=j0++;
    for(int i=0;i<p.n;i++)for(U z=allowed[i];z;z&=z-1){
-    int j=low(z);U m=bit(i)|bit(j);bool no=false;
-    if((m&S)==m){int x=index[i],y=index[j];int va=known(Q.child(x,y));if(va>v-1)no=true;else if(known(Q.child(y,x))>v-1)no=true;}
+    int j=low(z);U m=bit(i)|bit(j);bool no=false;int kind=1,dir=0,h=0;
+    if((m&S)==m){kind=0;int x=index[i],y=index[j];int va=known(Q.child(x,y));if(va>v-1){no=true;h=va;}else{int vb=known(Q.child(y,x));if(vb>v-1){no=true;dir=1;h=vb;}}}
     else if((m&lo)==m)no=(m&X)!=m;
     else if((m&hi)==m)no=(m&Y)!=m;
     else if((m&lo)&&(m&hi))no=true;
     else if(m&lo)no=!(m&X);
     else if(m&hi)no=!(m&Y);
-    if(no){allowed[i]&=~bit(j);tightForbidden++;}
+    if(no){allowed[i]&=~bit(j);tightForbidden++;if(reasons)(*reasons)[16*i+j]={lo,hi,c,v,kind,dir,h};}
    }
   }
  }
@@ -210,6 +211,42 @@ void saveProof(Node*n,const char*fn){
  }
  f<<"]}\n";cout<<"proof nodes "<<proof.size()<<" file saved"<<endl;
 }
+struct NoMove{int x,y,direction,child;TightReason w{};};struct NoRow{Node*n;vector<NoMove>moves;};
+vector<NoRow> noProof;unordered_map<Node*,int> noIds;
+Node* findNode(P p,int b){p=p.reduced();H h=mix(hashp(p)+mix(uint64_t(b+40)));auto it=tt.find(h);if(it!=tt.end())for(auto*n:it->second)if(n->budget==b&&equiv(n->p,p))return n;return nullptr;}
+int extractNo(Node*n){
+ auto it=noIds.find(n);if(it!=noIds.end())return it->second;
+ assert(n->dn==0);int id=noProof.size();noIds[n]=id;noProof.push_back({n,{}});
+ if(!n->expanded)return id;
+ array<TightReason,256> reasons{};auto allowed=tightMasks(n->p,n->budget,&reasons);
+ const P&p=n->p;
+ for(int x=0;x<p.n;x++)for(int y=x+1;y<p.n;y++){
+  if((p.a[x]|p.b[x])&bit(y))continue;
+  if(!(allowed[x]&bit(y))){noProof[id].moves.push_back({x,y,-1,-1,reasons[16*x+y]});continue;}
+  Node*A=findNode(p.child(x,y),n->budget-1);Node*B=findNode(p.child(y,x),n->budget-1);
+  if(A&&A->dn==0){int z=extractNo(A);noProof[id].moves.push_back({x,y,0,z});}
+  else if(B&&B->dn==0){int z=extractNo(B);noProof[id].moves.push_back({x,y,1,z});}
+  else {cerr<<"incomplete NO proof extraction"<<endl;abort();}
+ }
+ return id;
+}
+void saveNoProof(Node*n,const char*fn){
+ int root=extractNo(n);ofstream f(fn);assert(f);f<<"{\"root\":"<<root<<",\"nodes\":[";
+ for(size_t i=0;i<noProof.size();i++){auto&r=noProof[i];if(i)f<<",";f<<"{\"P\":[";
+  for(int j=0;j<r.n->p.n;j++){if(j)f<<",";f<<r.n->p.a[j];}
+  f<<"],\"k\":"<<r.n->p.k<<",\"b\":"<<r.n->budget;
+  if(!r.n->expanded){
+  int b=r.n->budget;const P&p=r.n->p;
+  if(b<0)f<<",\"terminal\":[\"budget\"]";
+  else if(known(p)>b)f<<",\"terminal\":[\"known\","<<known(p)<<"]";
+  else if(staticlb(p)>b)f<<",\"terminal\":[\"static\","<<staticlb(p)<<"]";
+  else{ProjWitness w;if(proj(p,b,maxremove,&w))f<<",\"terminal\":[\"projection\","<<w.D<<","<<w.U<<","<<w.c<<","<<w.v<<"]";else f<<",\"terminal\":true";}
+ }
+  else {f<<",\"rejects\":[";for(size_t j=0;j<r.moves.size();j++){auto&m=r.moves[j];if(j)f<<",";f<<"["<<m.x<<","<<m.y<<","<<m.direction<<","<<m.child;if(m.direction==-1){auto&w=m.w;f<<","<<w.D<<","<<w.U<<","<<w.c<<","<<w.v<<","<<w.kind<<","<<w.dir<<","<<w.h;}f<<"]";}f<<"]";}
+  f<<"}";
+ }
+ f<<"]}\n";cout<<"NO proof nodes "<<noProof.size()<<" file saved"<<endl;
+}
 int audit(){
  weakAND=getenv("SELECTION_WEAK_AND")!=nullptr;
  oracle.clear();upperDb.clear();sym.clear();forwardDb.clear();useforward=false;usesym=false;
@@ -239,4 +276,5 @@ int main(int argc,char**argv){
  cout<<mode<<" pn "<<n->pn<<" dn "<<n->dn<<" result "<<(n->pn==0?"YES":n->dn==0?"NO":"UNKNOWN")<<" nodes "<<pool.size()<<" expansions "<<expansion<<" visits "<<visits<<" hits "<<ttHits<<" yes "<<termYes<<" no "<<termNo<<" tight cuts "<<tightCuts<<" forbidden "<<tightForbidden<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
  struct rusage ru{};getrusage(RUSAGE_SELF,&ru);cout<<"peak_rss_KiB "<<ru.ru_maxrss<<endl;
  if(n->pn==0){const char*fn=getenv("SELECTION_PROOF");if(fn)saveProof(n,fn);}
+ if(n->dn==0){const char*fn=getenv("SELECTION_NO_PROOF");if(fn)saveNoProof(n,fn);}
 }

@@ -1,0 +1,5 @@
+checked 100 of 417 sec 11.5
+checked 200 of 417 sec 41.9
+checked 300 of 417 sec 55.0
+checked 400 of 417 sec 65.6
+VERIFIED conditional refutation 417 nodes {'tight moves': 6318, 'direct': 328, 'child refutations': 474} sec 67.04

@@ -1,0 +1,6 @@
+checked 100 of 529 sec 23.3
+checked 200 of 529 sec 45.8
+checked 300 of 529 sec 66.2
+checked 400 of 529 sec 84.2
+checked 500 of 529 sec 96.4
+VERIFIED conditional refutation 529 nodes {'tight moves': 13555, 'direct': 339, 'child refutations': 626} sec 100.26

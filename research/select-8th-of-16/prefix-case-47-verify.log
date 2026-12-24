@@ -1,0 +1,17 @@
+checked 100 of 1665 sec 20.2
+checked 200 of 1665 sec 34.2
+checked 300 of 1665 sec 48.3
+checked 400 of 1665 sec 65.9
+checked 500 of 1665 sec 77.7
+checked 600 of 1665 sec 90.8
+checked 700 of 1665 sec 102.6
+checked 800 of 1665 sec 110.0
+checked 900 of 1665 sec 127.5
+checked 1000 of 1665 sec 145.1
+checked 1100 of 1665 sec 163.4
+checked 1200 of 1665 sec 177.3
+checked 1300 of 1665 sec 188.1
+checked 1400 of 1665 sec 203.4
+checked 1500 of 1665 sec 222.8
+checked 1600 of 1665 sec 237.9
+VERIFIED conditional refutation 1665 nodes {'tight moves': 29904, 'direct': 1231, 'child refutations': 1933} sec 246.87

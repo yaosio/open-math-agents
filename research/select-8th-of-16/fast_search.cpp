@@ -70,8 +70,9 @@ vector<vector<U>> ideals(const P&p,const array<U,16>&B,int M){vector<vector<U>>r
 // Before an expensive oracle query, use the empty-poset upper bound
 // on the projected problem. All projected sizes <=15 here have exact
 // published values, so if even upper+c <= budget this cut cannot refute.
+struct ProjWitness{int D=0,U=0,c=0,v=-1;};
 long long cutPruned=0;
-bool proj(const P&p,int budget,int M){
+bool proj(const P&p,int budget,int M,ProjWitness*w=nullptr){
  int feasible=0;
  for(int s=1;s<=M&&s<p.n;s++)for(int d=0;d<=s;d++){
   int u=s-d,kk=p.k-d,nn=p.n-s;
@@ -93,7 +94,7 @@ bool proj(const P&p,int budget,int M){
    for(U z=hi;z;z&=z-1)c+=!(p.b[low(z)]&~lo);
    if(ub+c<=budget){cutPruned++;continue;}
    U S=p.full()&~(lo|hi);
-   int v=known(p.induced(S,kk));if(v>=0&&v+c>budget)return true;
+   int v=known(p.induced(S,kk));if(v>=0&&v+c>budget){if(w)*w={lo,hi,c,v};return true;}
   }
  }
  return false;
