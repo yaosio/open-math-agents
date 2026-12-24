@@ -88,3 +88,7 @@ Depth7 roots13,16 separately checked on75, indexed together as round76 via index
 Depth7 five initial exact child split roots verified against round77; indexed onto round78 as depth7-split14-index. Root projected priority NO/YES verified on75 -> depth7-cut-priority-merged. Max candidate YES on76. 
 
 Final depth7 child8,12 NO independently checked on78, index_verified_many import on depth7-split14-index ->79. `SPLIT_PREFIX=depth7-fast-case14-choice SPLIT_PARENT=prefix-case-14.txt SPLIT_ID_BASE=0 python verify_split_choices.py depth7-split14-no.json depth7-fast-case14-choice-8-no.json depth7-fast-case14-choice-12-no.json` validates38 raw first-move mappings. Parent14 checked on79 ->80; `python verify_prefix_refutations.py 7` checks all roots. Hard priority NO/YES checked on78 -> depth7-hard-priority-merged; root cut-priority NO/YES on75 -> depth7-cut-priority-merged; missing max YES checked on76 then indexed onto80. Round81 union of these three. 
+
+Round81 union final80 (max-yes added) and two checked depth7 priority branches. Depth6 root11 independently checked on81 ->82; 9 and10 independently check on81 and indexed sequential83/84. 
+
+Round84 indexes verified depth6 state10 onto83; `python verify_prefix_refutations.py 6` matches all three. Depth5 state8 checked on84 ->85; ten optional exact depth6 split NO DAG roots independently checked on81 and indexed onto85 ->86. State7 checked on84, index onto86 ->87. `python verify_prefix_refutations.py 5` matches both. 

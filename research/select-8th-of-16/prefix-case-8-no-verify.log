@@ -1,0 +1,13 @@
+checked 100 of 1231 sec 0.1
+checked 200 of 1231 sec 0.2
+checked 300 of 1231 sec 0.3
+checked 400 of 1231 sec 0.4
+checked 500 of 1231 sec 0.5
+checked 600 of 1231 sec 0.6
+checked 700 of 1231 sec 0.7
+checked 800 of 1231 sec 0.8
+checked 900 of 1231 sec 0.9
+checked 1000 of 1231 sec 1.0
+checked 1100 of 1231 sec 1.1
+checked 1200 of 1231 sec 1.2
+VERIFIED conditional refutation 1231 nodes {'tight moves': 2044, 'direct': 1174, 'child refutations': 4190} sec 1.34
