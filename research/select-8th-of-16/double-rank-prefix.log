@@ -1,0 +1,8 @@
+oracle 1663508 records 63 MiB
+symmetric states 545
+upper contracts 774
+verified backward upper contracts 67993
+verified forward lower 867922
+verified checkpoint lower 68377
+prefix result 0 nodes 1 weak 1 immediate hard 0 tight 0 success 0 cache 0
+budget 26 calls 1 weak 1 immediate 0

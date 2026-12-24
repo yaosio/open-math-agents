@@ -1,0 +1,21 @@
+# The adjacent-pair projection (21:40 UTC, Dec 24)
+
+After the first comparison reveals (a<b), the adversary is free to restrict to orders in which (a,b) are consecutive. Contract them to a designated key of weight two, retaining both possible original answer labels. All comparisons between different contracted keys have the same outcome as the original comparisons, and comparisons inside a block can be answered without another query. For any n, any rank, and any budget, a strategy for the original instance after the first comparison yields a strategy on n−1 contracted keys within the same remaining budget. A refutation of this weighted selection game at 27 would therefore establish the required 29 lower bound.
+
+The generic simulation and root conditional refutation are **Lean-checked**, standard axioms: `AdjacentBlockTransfer.lean`, `AdjacentBlockMap.lean`. They do not themselves prove the 16-key result. Output labels cannot simply be contracted because selecting the lower member versus the upper member of the block is a different answer.
+
+## Evidence and limitations
+
+- Small exact weighted minimax (`adjacent_block_small.cpp`) uses a separate ordered-block output condition and explicitly preserves the marker under relabeling. For full-size 8 at rank4, the contracted game requires 10 comparisons versus the unrestricted value 12 (one comparison has already been paid, so this restriction loses one more). For full-size 9 median, the contracted cost is 12 versus the unrestricted value 14. It is not a generally sharp reduction.
+- A stronger adjacent-adversary game (`adjacency_certified_small.cpp`) keeps both endpoints and requires an actual certificate in the uncontracted poset, but only considers outcomes consistent with adjacency. For a strict transitive partial order with a<b, a feasible adjacent linear extension exists exactly when no element is forced strictly between a and b. The exact small search uses this criterion. It matches the unrestricted lower bound less the first comparison on 5- and 7-key medians, but not for rank4 of 8 (cost 10). This is another possible restricted adversary, not a theorem of universal sharpness.
+- Both checked published optimal 16-key trees (Cremer) have an input path requiring more than 27 additional comparisons in the contracted game even after skipping forced comparisons and allowing early exit when the weighted answer is determined. The compiled replay `probe_adjacent_fast.cpp` with `export_adjacent_program.py` found budget-27 states still lacking a determined weighted answer in 243 and 27 function calls respectively. Thus neither known tree refutes this particular shortcut, but another tree may do so.
+- Taking an existing optimal ordinary rank7(15) or rank8(15) tree and then repairing the neighboring rank fails for all 15 choices of designated key; `probe_weighted_from_ordinary.cpp` verifies explicit long witnesses with too many possible successor/predecessor candidates.
+- A distinct candidate common-prefix adversary based on putting both pair members at the same extreme fails at the root: actual known 14-key adjacent projected ranks have lower bounds 24 and 25, not 26. The required simultaneous tightness does not follow. `double-rank-prefix.log` records this weak gate; no claim.
+- The fully indexed 15-key marked-low search from the previous route remains UNKNOWN after 3,309,091 states and 300 seconds, not a proof or counterexample.
+- New weighted DFPN pilot in progress; only return verified claims after independent replay. Any positive exact result here would rule out the proposed sufficient reduction, NOT the original 16-key result.
+
+## Checker experiments
+
+Full strict swap/route evaluation (`StrictAllRoutes.lean`) is Lean-proved equivalent to the shared-rectangle/block-local checker. Real two-batch samples: direct 20.666 CPU seconds, twin 30.927 CPU seconds vs 20.927 and 27.804 with the existing checker. No improvement overall; do not adopt. A full graph cut-shape count found 237,368 groups without any deleted keys, but only 582 groups belong to parents with exclusively such groups. Specializing that case is too small an opportunity by itself.
+
+Current best broad checker estimate remains 48.5 minutes for main grouped checks, before other phases. No full check attempted (owner requires credible under 30-minute estimate first).
