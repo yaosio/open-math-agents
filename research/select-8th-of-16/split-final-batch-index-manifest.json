@@ -1,0 +1,15 @@
+{
+  "proof": "split-final-batch-no.json",
+  "proof_sha256": "e63f7dc99c62ce7784c7f6f051d421213c4972c49e7487a6a6730cdffef3e701",
+  "log_sha256": "7ccf5943e800c78c49bce0386e0f20fd9439c341b7c2c81fe0d2e7d85fe83e15",
+  "nodes": 13212,
+  "kind": "no",
+  "lower_records": [
+    228140,
+    240421
+  ],
+  "upper_records": [
+    12514,
+    12514
+  ]
+}

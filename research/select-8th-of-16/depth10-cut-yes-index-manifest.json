@@ -1,0 +1,15 @@
+{
+  "proof": "depth10-cut-yes.json",
+  "proof_sha256": "4498de1a4ca1befa3b3d57b43abd52ecb9d940244ea996aad561855beb68c8d9",
+  "log_sha256": "722861a89351ca0ba5bfd326ea045ca1b2b5a8f9154ef4543bca1fd65f26e445",
+  "nodes": 1492,
+  "kind": "yes",
+  "lower_records": [
+    240421,
+    240421
+  ],
+  "upper_records": [
+    12514,
+    14005
+  ]
+}

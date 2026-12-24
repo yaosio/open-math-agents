@@ -1,0 +1,44 @@
+checked 100 of 4162 sec 0.9
+checked 200 of 4162 sec 1.4
+checked 300 of 4162 sec 1.9
+checked 400 of 4162 sec 2.3
+checked 500 of 4162 sec 3.0
+checked 600 of 4162 sec 4.3
+checked 700 of 4162 sec 5.3
+checked 800 of 4162 sec 5.9
+checked 900 of 4162 sec 6.3
+checked 1000 of 4162 sec 6.7
+checked 1100 of 4162 sec 8.0
+checked 1200 of 4162 sec 8.6
+checked 1300 of 4162 sec 8.9
+checked 1400 of 4162 sec 9.6
+checked 1500 of 4162 sec 10.4
+checked 1600 of 4162 sec 12.2
+checked 1700 of 4162 sec 12.9
+checked 1800 of 4162 sec 14.8
+checked 1900 of 4162 sec 15.7
+checked 2000 of 4162 sec 17.5
+checked 2100 of 4162 sec 18.2
+checked 2200 of 4162 sec 19.6
+checked 2300 of 4162 sec 20.4
+checked 2400 of 4162 sec 21.2
+checked 2500 of 4162 sec 21.9
+checked 2600 of 4162 sec 22.8
+checked 2700 of 4162 sec 25.3
+checked 2800 of 4162 sec 26.3
+checked 2900 of 4162 sec 27.4
+checked 3000 of 4162 sec 27.9
+checked 3100 of 4162 sec 28.4
+checked 3200 of 4162 sec 29.7
+checked 3300 of 4162 sec 31.3
+checked 3400 of 4162 sec 32.4
+checked 3500 of 4162 sec 33.2
+checked 3600 of 4162 sec 33.6
+checked 3700 of 4162 sec 34.3
+checked 3800 of 4162 sec 35.1
+checked 3900 of 4162 sec 35.8
+checked 4000 of 4162 sec 37.3
+checked 4100 of 4162 sec 37.9
+VERIFIED conditional refutation 4162 nodes {'direct': 1611, 'tight moves': 204495, 'child refutations': 10837} sec 38.08
+VERIFIED conditional upper proof: 11 {'external upper leaves': 6, 'comparison joins': 5} root 8 15 budget 17
+VERIFIED CHECKPOINT MERGE: lower 228140 -> 232086 upper 12514 -> 12521

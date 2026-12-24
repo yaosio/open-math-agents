@@ -10,6 +10,7 @@ from forward_lower import same
 from backward_contracts import U
 U0=U()
 for P,k,v,s in json.load(open('combined-upper.json'))+json.load(open(os.environ['SELECTION_UPPER_EXTRA_JSON'])):U0.insert(tuple(P),k,v,s)
+prefix=os.environ.get('SPLIT_PREFIX','split-choice')
 n,k,b,*P=map(int,open(sys.argv[1]).read().split());P=tuple(P)
 pairs=[tuple(map(int,l.split()[1:])) for l in open(sys.argv[2]) if l[0].isdigit()]
 B=[];edges=[];buckets=collections.defaultdict(list)
@@ -25,10 +26,10 @@ for x,y in pairs:
  i,j=put(A,a),put(C,c)
  if B[i]['lo']>b-1 or B[j]['lo']>b-1:continue
  edges.append((i,j,x,y))
-with open('split-choice-features-in.txt','w') as h:
+with open(prefix+'-features-in.txt','w') as h:
  for i,r in enumerate(B):h.write(f'{i} {len(r["P"])} {r["k"]} {r["b"]} '+' '.join(map(str,r['P']))+'\n')
-with open('split-choice-features-in.txt') as h,open('split-choice-features.csv','w') as f:subprocess.run(['./target_features'],stdin=h,stdout=f,check=True)
-F={int(r['id']):r for r in csv.DictReader(open('split-choice-features.csv'))}
+with open(prefix+'-features-in.txt') as h,open(prefix+'-features.csv','w') as f:subprocess.run(['./target_features'],stdin=h,stdout=f,check=True)
+F={int(r['id']):r for r in csv.DictReader(open(prefix+'-features.csv'))}
 gap=lambda i:float(F[i]['baseline'])-B[i]['b']
 targets=collections.defaultdict(list)
 for i,j,x,y in edges:
@@ -37,6 +38,6 @@ for i,j,x,y in edges:
  z=j if good==[i] else i if good==[j] else max((i,j),key=gap)
  targets[z].append((x,y,0 if z==i else 1))
 for z,refs in sorted(targets.items(),key=lambda x:(-len(x[1]),-gap(x[0]))):
- r=B[z];Q=r['P'];open(f'split-choice-{z}.txt','w').write(f'{len(Q)} {r["k"]} {r["b"]} '+' '.join(map(str,Q))+'\n')
+ r=B[z];Q=r['P'];open(f'{prefix}-{z}.txt','w').write(f'{len(Q)} {r["k"]} {r["b"]} '+' '.join(map(str,Q))+'\n')
  print(z,'budget',r['b'],'lo',r['lo'],'up',r['up'],'gap',gap(z),'moves',refs,flush=True)
-json.dump({'children':B,'edges':edges,'chosen':targets},open('split-choices.json','w'),separators=(',',':'))
+json.dump({'children':B,'edges':edges,'chosen':targets},open(prefix+'s.json','w'),separators=(',',':'))
