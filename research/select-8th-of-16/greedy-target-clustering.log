@@ -1,0 +1,20 @@
+cohort 0 batch 100 Counter({'groups': 102334, 'runs': 39513, 'distinct': 28953, 'batches': 100}) secs 3.9
+cohort 0 batch 200 Counter({'groups': 202623, 'runs': 88310, 'distinct': 68485, 'batches': 200}) secs 5.9
+cohort 0 batch 300 Counter({'groups': 302967, 'runs': 134914, 'distinct': 105477, 'batches': 300}) secs 8.0
+cohort 0 batch 400 Counter({'groups': 401177, 'runs': 181584, 'distinct': 143607, 'batches': 400}) secs 9.7
+cohort 0 batch 500 Counter({'groups': 496445, 'runs': 226613, 'distinct': 180206, 'batches': 500}) secs 11.5
+cohort 0 batch 600 Counter({'groups': 596627, 'runs': 265633, 'distinct': 210309, 'batches': 600}) secs 14.9
+cohort 0 batch 700 Counter({'groups': 692846, 'runs': 310716, 'distinct': 247119, 'batches': 700}) secs 16.7
+cohort 0 batch 800 Counter({'groups': 782887, 'runs': 336089, 'distinct': 264790, 'batches': 800}) secs 20.6
+cohort 0 batch 900 Counter({'groups': 879084, 'runs': 368118, 'distinct': 288546, 'batches': 900}) secs 23.5
+cohort 0 batch 1000 Counter({'groups': 979276, 'runs': 395883, 'distinct': 308737, 'batches': 1000}) secs 26.6
+cohort 0 batch 1100 Counter({'groups': 1075398, 'runs': 430954, 'distinct': 337029, 'batches': 1100}) secs 27.8
+GREEDY 0 Counter({'groups': 1119989, 'runs': 456341, 'distinct': 359305, 'batches': 1176}) secs 27.9
+cohort 1 batch 100 Counter({'groups': 98642, 'runs': 44835, 'distinct': 35379, 'batches': 100}) secs 2.4
+cohort 1 batch 200 Counter({'groups': 197891, 'runs': 90693, 'distinct': 72794, 'batches': 200}) secs 3.8
+cohort 1 batch 300 Counter({'groups': 293571, 'runs': 130223, 'distinct': 103835, 'batches': 300}) secs 4.9
+cohort 1 batch 400 Counter({'groups': 385542, 'runs': 168366, 'distinct': 134085, 'batches': 400}) secs 6.8
+cohort 1 batch 500 Counter({'groups': 474755, 'runs': 193880, 'distinct': 153103, 'batches': 500}) secs 8.9
+cohort 1 batch 600 Counter({'groups': 569045, 'runs': 229120, 'distinct': 181524, 'batches': 600}) secs 10.0
+cohort 1 batch 700 Counter({'groups': 662146, 'runs': 269891, 'distinct': 216160, 'batches': 700}) secs 10.6
+GREEDY 1 Counter({'groups': 677538, 'runs': 278233, 'distinct': 223268, 'batches': 736}) secs 10.7

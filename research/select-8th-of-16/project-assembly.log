@@ -1,0 +1,2 @@
+native dispatch complete: 147976 claims 1854 group batches 99 other batches root ID 147975
+component sizes bytes {'GlobalExactClaims.lean': 5345512, 'PartitionedSlimZeroBatches.lean': 52149624, 'ExactProjectOtherBatches.lean': 453760, 'ExactProjectGlobalRoot.lean': 187162} subtotal 58136058 MiB 55.4428653717041

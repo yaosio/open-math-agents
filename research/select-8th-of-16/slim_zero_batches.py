@@ -2,7 +2,7 @@
 Only independent certificate data and one closed check remain."""
 import re,sys,pathlib
 src=pathlib.Path(sys.argv[1]);dst=pathlib.Path(sys.argv[2])
-s=src.read_text();names=0;out=['import GlobalExactClaims','import GlobalAutoBatch']
+projection='--projection' in sys.argv;s=src.read_text();names=0;out=['import GlobalExactClaims','import GlobalProjectionBatch' if projection else 'import GlobalAutoBatch']
 blocks=re.split(r'(?=^namespace SelectionProjection\.Certificate\.WideGeneral\.GlobalBatch_)',s,flags=re.M)[1:]
 for b in blocks:
     name=b.splitlines()[0].split()[-1].split('.')[-1]
@@ -18,6 +18,10 @@ for b in blocks:
         'def batchProof : GlobalBatchProof T := batchData.proof BT hCapacity hCount checked',
         '#print axioms checked','#print axioms batchProof',
         f'end SelectionProjection.Certificate.WideGeneral.{name}'])
+    if projection:
+        out[-6:-6]=['def charge : ℕ := '+val('charge')]
+        out[-5]=out[-5].replace('batchData.check BT','batchData.checkProjection charge BT')
+        out[-4]=out[-4].replace('batchData.proof BT','batchData.proofProjection charge BT')
     names+=1
 dst.write_text('\n'.join(out)+'\n')
 print('batches',names,'before',src.stat().st_size,'after',dst.stat().st_size)

@@ -14,6 +14,7 @@ baseid={(tag,tuple(P),k):(i,v) for tag,P,k,v,i in ix['bases']}
 nodeid={(s,i):idx for s,i,idx in ix['nodes']}
 meta={};chosen=[];cts=collections.Counter()
 chargedBulk=set(map(tuple,json.load(open('charged-natural-keys.json')))) if '--charged-bulk' in sys.argv else set()
+projectionBulk='--project-bulk' in sys.argv
 
 def getref(r):
  if r[0]=='base':
@@ -88,8 +89,8 @@ def flush(out):
  chosen=[];count+=1
  if count%25==0:
   print('batches',count,'entries',len(ids),'bytes',bytesout,'types',cts,'seconds',round(time.monotonic()-t0,1),flush=True)
-  open(('ExactChargedOther' if chargedBulk else ('ExactCompactOther' if '--compact-mixed' in sys.argv else 'ExactOther'))+'Batches.json','w').write(json.dumps({'batches':manifest,'types':dict(cts),'bytes':bytesout,'completed':False},separators=(',',':')))
-prefix='ExactChargedOther' if chargedBulk else ('ExactCompactOther' if '--compact-mixed' in sys.argv else 'ExactOther')
+  open(('ExactProjectOther' if projectionBulk else ('ExactChargedOther' if chargedBulk else ('ExactCompactOther' if '--compact-mixed' in sys.argv else 'ExactOther')))+'Batches.json','w').write(json.dumps({'batches':manifest,'types':dict(cts),'bytes':bytesout,'completed':False},separators=(',',':')))
+prefix='ExactProjectOther' if projectionBulk else ('ExactChargedOther' if chargedBulk else ('ExactCompactOther' if '--compact-mixed' in sys.argv else 'ExactOther'))
 with open(prefix+'Batches.lean','w')as out:
  out.write('import GlobalExactClaims\nimport GlobalProofTree\n'+('import GlobalCompactOtherSteps\n'if '--compact-mixed' in sys.argv else ''))
  for tag,P,k,v,i in ix['bases']:
@@ -101,6 +102,8 @@ with open(prefix+'Batches.lean','w')as out:
   sid,i,r=o;P=tuple(r['P']);k=r['k'];v=r['b']+1;rid=nodeid[sid,i];tag,*w=r['rule']
   key='mixed' if tag=='grouped' and any(g[2]for g in w[0]) else tag
   if tag=='grouped'and (key!='mixed' or (sid,i)in chargedBulk):
+   meta[sid,i]=(P,k,v);continue
+  if tag=='project' and projectionBulk:
    meta[sid,i]=(P,k,v);continue
   if tag=='project':
    D,U,c,rr=w;rule='.direct (.other (.reference '+ref(P,k,v,rr,D,U,c)+'))'
@@ -120,5 +123,5 @@ with open(prefix+'Batches.lean','w')as out:
   if LIMIT and count>=LIMIT:break
  flush(out)
 assert len(ids)==len(set(ids))
-open(('ExactChargedOther' if chargedBulk else ('ExactCompactOther' if '--compact-mixed' in sys.argv else 'ExactOther'))+'Batches.json','w').write(json.dumps({'batches':manifest,'types':dict(cts),'bytes':bytesout,'completed':not bool(LIMIT)},separators=(',',':')))
+open(('ExactProjectOther' if projectionBulk else ('ExactChargedOther' if chargedBulk else ('ExactCompactOther' if '--compact-mixed' in sys.argv else 'ExactOther')))+'Batches.json','w').write(json.dumps({'batches':manifest,'types':dict(cts),'bytes':bytesout,'completed':not bool(LIMIT)},separators=(',',':')))
 print('finished',count,'entries',len(ids),'bytes',bytesout,'types',cts,'seconds',time.monotonic()-t0,flush=True)

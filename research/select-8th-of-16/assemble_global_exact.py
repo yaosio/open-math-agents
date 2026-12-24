@@ -1,11 +1,13 @@
 """Assemble the generated *candidate* proof. This does not assert that
 Lean has checked it; use the official checker/linter after completion."""
 import json,pathlib,hashlib,sys
-root=pathlib.Path('.');charged='--charged' in sys.argv;partitioned='--partitioned' in sys.argv or charged;slim='--slim' in sys.argv or partitioned
+root=pathlib.Path('.');project='--project' in sys.argv;charged='--charged' in sys.argv or project;partitioned='--partitioned' in sys.argv or charged;slim='--slim' in sys.argv or partitioned
 ix=json.load(open('global-exact-index.json'))
-z=json.load(open('PartitionedZeroBatches.json'if partitioned else 'ExactZeroBatches.json'));o=json.load(open('ExactChargedOtherBatches.json'if charged else ('ExactCompactOtherBatches.json'if slim else 'ExactOtherBatches.json')))
+z=json.load(open('PartitionedZeroBatches.json'if partitioned else 'ExactZeroBatches.json'));o=json.load(open('ExactProjectOtherBatches.json'if project else ('ExactChargedOtherBatches.json'if charged else ('ExactCompactOtherBatches.json'if slim else 'ExactOtherBatches.json'))))
 if charged:
     zc=json.load(open('ChargedFullZeroBatches.json'));assert zc['completed'];z['batches']+=zc['batches']
+if project:
+    zp=json.load(open('ProjectFullZeroBatches.json'));assert zp['completed'];z['batches']+=zp['batches']
 assert z['completed'] and o['completed']
 ids=[i for m in (z,o)for b in m['batches']for i in b['parents']]
 assert len(ids)==len(set(ids))==ix['count']
@@ -51,8 +53,9 @@ end SelectionProjection.Certificate.WideGeneral.ExactGlobalRoot
 if slim:s=s.replace('import ExactZeroBatches','import ExactSlimZeroBatches').replace('import ExactOtherBatches','import ExactCompactOtherBatches')
 if partitioned:s=s.replace('import ExactSlimZeroBatches','import PartitionedSlimZeroBatches')
 if charged:s=s.replace('import ExactCompactOtherBatches','import ChargedFullSlimBatches\nimport ExactChargedOtherBatches')
-name='ExactChargedGlobalRoot.lean'if charged else ('ExactPartitionedGlobalRoot.lean'if partitioned else ('ExactSlimGlobalRoot.lean'if slim else 'ExactGlobalRoot.lean'))
+if project:s=s.replace('import ExactChargedOtherBatches','import ProjectFullSlimBatches\nimport ExactProjectOtherBatches')
+name='ExactProjectGlobalRoot.lean'if project else ('ExactChargedGlobalRoot.lean'if charged else ('ExactPartitionedGlobalRoot.lean'if partitioned else ('ExactSlimGlobalRoot.lean'if slim else 'ExactGlobalRoot.lean')))
 (root/name).write_text(s)
 print('native dispatch complete:',ix['count'],'claims',len(z['batches']),'group batches',len(o['batches']),'other batches','root ID',rid)
-sizes={f:(root/f).stat().st_size for f in ['GlobalExactClaims.lean','PartitionedSlimZeroBatches.lean'if partitioned else ('ExactSlimZeroBatches.lean'if slim else 'ExactZeroBatches.lean'),'ExactChargedOtherBatches.lean'if charged else ('ExactCompactOtherBatches.lean'if slim else 'ExactOtherBatches.lean'),name]}
+sizes={f:(root/f).stat().st_size for f in ['GlobalExactClaims.lean','PartitionedSlimZeroBatches.lean'if partitioned else ('ExactSlimZeroBatches.lean'if slim else 'ExactZeroBatches.lean'),'ExactProjectOtherBatches.lean'if project else ('ExactChargedOtherBatches.lean'if charged else ('ExactCompactOtherBatches.lean'if slim else 'ExactOtherBatches.lean')),name]}
 print('component sizes bytes',sizes,'subtotal',sum(sizes.values()),'MiB',sum(sizes.values())/1048576)

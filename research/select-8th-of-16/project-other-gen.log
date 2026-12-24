@@ -1,0 +1,4 @@
+batches 25 entries 800 bytes 91975 types Counter({'base': 800}) seconds 0.2
+batches 50 entries 1600 bytes 196662 types Counter({'base': 1600}) seconds 0.5
+batches 75 entries 2400 bytes 310528 types Counter({'base': 2400}) seconds 0.9
+finished 99 entries 2841 bytes 453681 types Counter({'base': 2706, 'opening': 106, 'mixed': 28, 'adjacent-median': 1}) seconds 7.333620439996594

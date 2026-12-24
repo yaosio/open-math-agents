@@ -1,0 +1,1 @@
+'OMA.R_select_8th_of_16_R1.main_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

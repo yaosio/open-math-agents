@@ -62,3 +62,12 @@ only after every batch and the cover are checked.
 - python assemble_global_exact.py --charged
 - python flatten_checked_modules.py ExactChargedCompleteCandidate.lean ExactChargedGlobalRoot
 - python lts-lint-current.py --code ExactChargedCompleteCandidate.lean
+
+## V5 direct-projection bulk
+62047406 bytes; SHA256 768bc6ad555e9ded19dcaadd9b2d63207f64931029010004b5195af396dd990d. LTS code lint passed 105.548 s. Starting from v4 files:
+- python emit_projection_batches.py 10 0 root-topological-exact-cover.json.gz global-exact-index.json ProjectFull unused 1841
+- python slim_zero_batches.py ProjectFullZeroBatches.lean ProjectFullSlimBatches.lean --projection
+- python emit_full_other_batches.py --compact-mixed --charged-bulk --project-bulk
+- python assemble_global_exact.py --project
+- python flatten_checked_modules.py ExactProjectCompleteCandidate.lean ExactProjectGlobalRoot
+- python lts-lint-current.py --code ExactProjectCompleteCandidate.lean
