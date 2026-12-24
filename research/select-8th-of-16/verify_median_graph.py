@@ -1,29 +1,41 @@
-"""Independent conditional checker of extracted graph, including
-reused cuts, all twin query orbits, chronology, and exact root.
-The published/forward base lemmas remain explicit assumptions.
-Validation uses the original mathematical rules, not extraction scores.
+"""Independent checker of the complete 14-key median lower proof.
+No numerical table or earlier proof-search corpus is consulted.
+Every terminal is an analytical witness or exact rank-one/two bound.
 """
 import sys,json,gzip,collections
-from projection_bound import below,bits,add,induced,matching_cost,TABLE,solved
-from static_quick import static
-from fast_projection import known
+from projection_bound import below,bits,add,induced,static,solved
 from rank2 import exact_extreme
-from disk_oracle import normalize,iso
-from forward_lower import same
+from disk_oracle import normalize,iso,degree_key
+def same(P,k,Q,j):
+ return len(P)==len(Q) and k==j and ((degree_key(P,k)==degree_key(Q,j) and iso(P,Q)) or (k==len(P)+1-k and degree_key(below(P),k)==degree_key(Q,j) and iso(below(P),Q)))
 from symmetric_prefix_certificate import cut_data,eligible_extra
-exec(open('verify_projection_dom_pruning.py').read().split('proofmaps={}')[0].split('def inclusion(')[1].join([]) if False else 'def inclusion('+open('verify_projection_dom_pruning.py').read().split('def inclusion(')[1].split('proofmaps={}')[0])
+def inclusion(p,q):
+ n=len(p);B=below(p);C=below(q);d=[(p[i].bit_count(),B[i].bit_count())for i in range(n)];e=[(q[i].bit_count(),C[i].bit_count())for i in range(n)]
+ cand=[[j for j in range(n)if d[i][0]<=e[j][0] and d[i][1]<=e[j][1]]for i in range(n)]
+ if any(not a for a in cand):return None
+ order=sorted(range(n),key=lambda i:len(cand[i]));f=[-1]*n
+ def go(z,used):
+  if z==n:return True
+  i=order[z]
+  for j in cand[i]:
+   if used>>j&1:continue
+   if any(f[u]>=0 and ((p[i]>>u&1 and not(q[j]>>f[u]&1)) or (p[u]>>i&1 and not(q[f[u]]>>j&1)))for u in order[:z]):continue
+   f[i]=j
+   if go(z+1,used|(1<<j)):return True
+   f[i]=-1
+  return False
+ if go(0,0):return f
+ return None
+
 with gzip.open(sys.argv[1],'rt')as f:G=json.load(f)
 base={(tag,tuple(P),k):v for tag,P,k,v in G['base']}
-prior={};counts=collections.Counter();forward={}
-for f in ['forward-lower.json','forward-median15-sea.json']:
- forward[f]={(tuple(P),k):v for P,k,v,_ in json.load(open(f))}
+prior={};counts=collections.Counter()
 def verify_base(tag,P,k,v):
  if tag=='budget':assert v<=0
- elif tag=='extreme':assert exact_extreme(P,k)>=v
+ elif tag=='extreme':
+  e=exact_extreme(P,k);assert e is not None and e>=v
  elif tag=='static':assert static(P,k)>=v
- elif tag=='matching':assert matching_cost(P) is not None and TABLE[len(P)][k-1]-matching_cost(P)>=v
- elif tag=='published-corpus-or-sym':assert known(P,k,True)>=v
- else:assert forward[tag][P,k]>=v
+ else:raise ValueError(('forbidden unproved base',tag,P,k,v))
 for (tag,P,k),v in base.items():verify_base(tag,P,k,v)
 def ref(r,P,k,v):
  P,k=normalize(P,k)
@@ -67,4 +79,4 @@ for sid,i,R in G['nodes']:
  if len(prior)%1000==0:print('verified',len(prior),flush=True)
 P,k,v=prior[tuple(G['root'])];assert P==(0,)*14 and k==7 and v==25
 assert all(tag in ('static','extreme','budget')for tag,_,_ in base)
-print('VERIFIED conditional graph',len(prior),'nodes',len(base),'base contracts',counts,collections.Counter(tag for tag,_,_ in base))
+print('VERIFIED unconditional computational graph',len(prior),'nodes',len(base),'base contracts',counts,collections.Counter(tag for tag,_,_ in base))

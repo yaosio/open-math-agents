@@ -1,0 +1,18 @@
+import json,sqlite3,time
+t=time.monotonic()
+db=sqlite3.connect('proof-query-index.sqlite',uri=True)
+db.execute("attach database 'file:proof-claims.sqlite?mode=ro' as claimsdb")
+db.execute("attach database 'file:proof-costs.sqlite?mode=ro' as costdb")
+ids={f:i for i,f in db.execute('select id,file from claimsdb.sources')}
+ledger=json.load(open('root-replay-ledger.json'))
+db.execute('pragma main.journal_mode=wal');db.execute('pragma main.synchronous=normal');db.execute('pragma main.cache_size=-32768')
+db.execute('create temp table verified_order(src integer primary key,orderid integer)')
+db.executemany('insert into verified_order values(?,?)',[(ids[e['file']],j)for j,e in enumerate(ledger)])
+db.execute('drop table if exists candidates')
+db.execute('create table candidates(key blob, poset blob,k integer,v integer,src integer,node integer,orderid integer,score integer)')
+db.execute('insert into candidates select p.key,p.poset,p.k,p.v,p.src,p.node,o.orderid,c.score from claimsdb.claims p join verified_order o on p.src=o.src join costdb.costs c on p.src=c.src and p.node=c.node where c.skip=0')
+db.execute('create index lookup on candidates(key,score,orderid,v)')
+db.commit()
+print('indexed',db.execute('select count(*) from candidates').fetchone(),'sec',time.monotonic()-t,flush=True)
+print(list(db.execute('explain query plan select poset,k,v,src,node,score from candidates where key=? and v>=? and orderid<? order by score,orderid,v',(b'',1,100))),flush=True)
+db.execute('pragma wal_checkpoint(truncate)')

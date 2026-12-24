@@ -1,0 +1,42 @@
+// Exact relation inclusion up to relabeling. If the MORE constrained
+// poset Q is hard at the requested budget, P is hard too.
+// We retain a permutation witness; degrees only prune impossibilities.
+#define main old_fast_main
+#include "fast_search.cpp"
+#undef main
+struct Row{P p;int v,id,e;array<uint8_t,16> in{},out{};};
+bool degreeDominates(const Row&p,const Row&q){for(int i=0;i<p.p.n;i++)if(p.in[i]>q.in[i]||p.out[i]>q.out[i])return false;return true;}
+bool embedRec(const P&p,const P&q,const array<U,16>&cand,array<int,16>&f,U used,int depth){
+ if(depth==p.n)return true;
+ int i=-1,best=17;U opts=0;
+ for(int x=0;x<p.n;x++)if(f[x]<0){U c=cand[x]&~used;
+  for(U z=c;z;z&=z-1){int y=low(z);bool ok=true;for(int a=0;a<p.n;a++)if(f[a]>=0){if(((p.a[x]&bit(a))&&!(q.a[y]&bit(f[a])))||((p.b[x]&bit(a))&&!(q.b[y]&bit(f[a])))){ok=false;break;}}if(!ok)c&=~bit(y);}
+  int size=pc(c);if(!size)return false;if(size<best){best=size;i=x;opts=c;} }
+ for(U z=opts;z;z&=z-1){int j=low(z);f[i]=j;if(embedRec(p,q,cand,f,used|bit(j),depth+1))return true;f[i]=-1;}return false;
+}
+bool embed(const P&p,const P&q,array<int,16>&f){
+ if(p.n!=q.n||p.k!=q.k)return false;
+ array<U,16> cand{};f.fill(-1);
+ for(int i=0;i<p.n;i++){for(int j=0;j<q.n;j++)if(pc(p.a[i])<=pc(q.a[j])&&pc(p.b[i])<=pc(q.b[j]))cand[i]|=bit(j);if(!cand[i])return false;}
+ return embedRec(p,q,cand,f,0,0);
+}
+
+vector<Row> live[17][17][40];
+Row makeRow(const uint16_t*a,int n,int k,int v,int id){
+ P p;p.n=n;p.k=k;for(int i=0;i<n;i++)p.a[i]=a[i];p.transpose();Row r{p,v,id,0};
+ for(int i=0;i<n;i++){r.e+=pc(p.a[i]);r.in[i]=pc(p.b[i]);r.out[i]=pc(p.a[i]);}
+ sort(r.in.begin(),r.in.begin()+n);sort(r.out.begin(),r.out.begin()+n);return r;
+}
+extern "C" void add_claim(const uint16_t*a,int n,int k,int v,int id){
+ if(v<0||v>=40)return;live[n][k][v].push_back(makeRow(a,n,k,v,id));
+}
+extern "C" int find_claim(const uint16_t*a,int n,int k,int v,int cap){
+ if(v<0||v>=40)return -1;Row r=makeRow(a,n,k,v,-1),rev=r;rev.p=r.p.dual();swap(rev.in,rev.out);
+ array<int,16> f;int checked=0;
+ for(int b=39;b>=v;b--)for(auto&q:live[n][k][b]){
+  if(q.e<r.e)continue;
+  if(degreeDominates(r,q)){if(++checked>cap)return -1;if(embed(r.p,q.p,f))return q.id;}
+  if(n+1==2*k&&degreeDominates(rev,q)){if(++checked>cap)return -1;if(embed(rev.p,q.p,f))return q.id;}
+ }
+ return -1;
+}

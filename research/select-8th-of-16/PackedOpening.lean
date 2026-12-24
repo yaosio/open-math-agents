@@ -25,16 +25,20 @@ theorem packedOpeningCheck_sound {n : ℕ} {prior : Array PackedClaim} {P : Matr
     {k b : ℕ} {R : GeneralRef} {data : List PackedOpeningStep}
     (hp : ∀ q ∈ prior, q.Sound)
     (h : packedOpeningCheck prior P k b R data = true) : Hard P k b := by
-  unfold packedOpeningCheck at h
-  split at h
-  · simp only [Bool.and_eq_true,allFin_iff] at h
-    obtain ⟨⟨hr,hs⟩,hm⟩ := h
-    apply noSelection_weaken (Q:=rel (applyOpening (fun _ _ => false) (data.map (PackedOpeningStep.unpack ‹0<n›))))
-    · intro i j hij
-      have hh := hm i j
-      simp [rel,show P i j = true from hij] at hh
-      exact hh
-    · exact openingCheck_sound _ _ k b hs (linearGeneralRefCheck_sound hp hr)
-  · contradiction
+  by_cases hn : 0 < n
+  · simp only [packedOpeningCheck,dif_pos hn,Bool.and_eq_true,allFin_iff] at h
+    let steps := data.map (PackedOpeningStep.unpack hn)
+    let empty : Matrix n := fun _ _ => false
+    have h0 : Hard empty k (b+steps.length) := linearGeneralRefCheck_sound hp h.1.1
+    have h1 : Hard (applyOpening empty steps) k b :=
+      openingCheck_sound empty steps k b h.1.2 h0
+    apply noSelection_weaken (Q:=rel (applyOpening empty steps)) _ h1
+    intro i j hij
+    have hh := h.2 i j
+    change (!P i j || applyOpening empty steps i j) = true at hh
+    change P i j = true at hij
+    rw [hij] at hh
+    exact hh
+  · simp only [packedOpeningCheck,dif_neg hn,Bool.false_eq_true] at h
 #print axioms packedOpeningCheck_sound
 end SelectionProjection.Certificate

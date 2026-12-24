@@ -2,9 +2,10 @@
 isomorphic claims. Recheck the resulting proof independently.
 No substitution ever points to a later proof node."""
 import gzip,json,sys,collections,time
-from disk_oracle import normalize,degree_key
+from disk_oracle import degree_key
+from known_quick import normalize,same
+from chronological_dominance import remember,find as domfind
 from projection_bound import below
-from forward_lower import same
 t=time.monotonic()
 with gzip.open(sys.argv[1],'rt')as f:G=json.load(f)
 def key(P,k):
@@ -19,7 +20,7 @@ for tag,P,k,v in sorted(G['base'],key=lambda a:-a[3]):
  for Q,h,w,rr in B[kb]:
   if w>=v and same(p,j,Q,h):r=rr;break
  if r is None:
-  r=['base',tag,P,k,v];B[kb].append((p,j,v,r));base.append(r[1:])
+  r=['base',tag,P,k,v];B[kb].append((p,j,v,r));base.append(r[1:]);remember(p,j,v,r)
  bm[tag,P,k]=r
 mapping={};out=[];idx=collections.defaultdict(list);skips=collections.Counter()
 def ref(r):
@@ -45,10 +46,14 @@ for sid,i,r in G['nodes']:
    if u>=v and same(p,j,Q,h):rr=c;break
  if rr is not None:
   mapping[old]=rr;skips['iso']+=1;continue
- r=dict(r,rule=w);rr=['node',0,len(out)];mapping[old]=rr
+ rr=domfind(p,j,v,40)
+ if rr is not None:mapping[old]=rr;skips['dominance']+=1;continue
+ r=dict(r,rule=w);rr=['node',0,len(out)];mapping[old]=rr;remember(p,j,v,rr)
  out.append([0,len(out),r]);idx[kb].append((p,j,v,rr))
  if len(out)%5000==0:print('kept',len(out),'skipped',sum(skips.values()),'sec',round(time.monotonic()-t,1),flush=True)
-root=mapping[tuple(G['root'])];assert root[0]=='node'
+root=mapping[tuple(G['root'])]
+if root!=['node',0,len(out)-1]:
+ out.append([0,len(out),dict(P=[0]*14,k=7,b=24,rule=['ref',root])]);root=['node',0,len(out)-1]
 # Remove orphaned claims after merging.
 byid={i:r for _,i,r in out};needed=set();bb=set()
 def visit(r):
@@ -56,7 +61,8 @@ def visit(r):
  i=r[2]
  if i in needed:return
  needed.add(i);w=byid[i]['rule'];tag,*a=w
- if tag=='opening':visit(a[1])
+ if tag=='ref':visit(a[0])
+ elif tag=='opening':visit(a[1])
  elif tag=='project':visit(a[3])
  elif tag=='branch':
   for m in a[0]:visit(m[-1])

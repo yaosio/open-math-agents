@@ -1,0 +1,5 @@
+'SelectionProjection.Certificate.MaskGeneral.hc1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m22.818s
+user	0m17.658s
+sys	0m2.598s

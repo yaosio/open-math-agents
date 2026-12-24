@@ -1,0 +1,15 @@
+0 1850 nodes 0.1 sec
+10 53728 nodes 2.1 sec
+20 63449 nodes 2.5 sec
+30 108071 nodes 5.6 sec
+40 160891 nodes 11.6 sec
+50 230318 nodes 15.8 sec
+60 298656 nodes 22.6 sec
+70 433661 nodes 27.6 sec
+80 500008 nodes 30.3 sec
+90 678610 nodes 38.4 sec
+100 713750 nodes 39.6 sec
+110 842917 nodes 44.9 sec
+120 876825 nodes 46.2 sec
+130 972099 nodes 49.6 sec
+INDEXED (985602, 140) 50.05426535400329

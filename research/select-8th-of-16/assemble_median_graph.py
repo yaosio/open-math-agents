@@ -104,13 +104,18 @@ for f in ['no14-root-proof.json','no13-root-proof.json','no12-root-proof.json','
 f='stratified-median/corrected-matching.json'
 for j in loadD(f)['roots']:
  r=loadD(f)['nodes'][j];P,k=normalize(tuple(r['P']),r['k']);special[P,k]=(r['b']+1,f,j)
+def specialLookup(P,k,v):
+ for (Q,j),(w,f,i)in special.items():
+  if w>=v and same(P,k,Q,j):return (w,f,i)
+ return None
 @lru_cache(maxsize=200000)
 def resolve(P,k,v,layer):
  P,k=normalize(P,k)
  a=analytic(P,k,v)
  if a:return a
- if (P,k) in special and special[P,k][0]>=v:
-  _,f,j=special[P,k];return proofnode(f,j,1 if f.startswith('no')else 2,False if f.startswith('no')else True)
+ sp=specialLookup(P,k,v)
+ if sp:
+  _,f,j=sp;return proofnode(f,j,1 if f.startswith('no')else 2,False if f.startswith('no')else True)
  c=matching_cost(P)
  if c and TABLE[len(P)][k-1]>=v+c:
   r=resolve((0,)*len(P),k,v+c,layer)
@@ -125,8 +130,9 @@ def use_id(l,i):
  M=L[l];P,k,v=M.D[i]
  a=analytic(P,k,v)
  if a:return a
- if (P,k) in special and special[P,k][0]>=v:
-  _,f,j=special[P,k];return proofnode(f,j,1 if f.startswith('no')else 2,False if f.startswith('no')else True)
+ sp=specialLookup(P,k,v)
+ if sp:
+  _,f,j=sp;return proofnode(f,j,1 if f.startswith('no')else 2,False if f.startswith('no')else True)
  if i in M.map:
   tag,*args=M.map[i]
   if tag=='project':

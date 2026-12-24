@@ -1,0 +1,15 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/WordReference.lean:21:30: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hP, Nat.testBit_or]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/WordReference.lean:48:10: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.wordRefCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
