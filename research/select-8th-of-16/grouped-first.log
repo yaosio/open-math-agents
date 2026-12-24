@@ -1,0 +1,3 @@
+'SelectionProjection.Certificate.grouped_retained_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Certificate.grouped_extra_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionProjection.Certificate.grouped_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]

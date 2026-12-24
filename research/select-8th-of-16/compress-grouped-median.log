@@ -1,0 +1,11 @@
+Counter({'old query rows': 48648, 'groups': 19102, 'lifted groups': 5347, 'candidate retained': 4371, 'branches': 2000, 'candidate extra': 978, 'candidate direct': 42}) sec 10.8
+Counter({'old query rows': 109700, 'groups': 42562, 'lifted groups': 13029, 'candidate retained': 10903, 'branches': 4000, 'candidate extra': 2224, 'candidate direct': 68}) sec 16.5
+Counter({'old query rows': 177980, 'groups': 68304, 'lifted groups': 23441, 'candidate retained': 20082, 'branches': 6000, 'candidate extra': 3661, 'candidate direct': 102}) sec 26.0
+Counter({'old query rows': 248619, 'groups': 95291, 'lifted groups': 34232, 'candidate retained': 29421, 'branches': 8000, 'candidate extra': 5286, 'candidate direct': 126}) sec 31.2
+Counter({'old query rows': 322665, 'groups': 121948, 'lifted groups': 43894, 'candidate retained': 37446, 'branches': 10000, 'candidate extra': 7107, 'candidate direct': 146}) sec 41.8
+Counter({'old query rows': 398483, 'groups': 149299, 'lifted groups': 53901, 'candidate retained': 45923, 'branches': 12000, 'candidate extra': 8823, 'candidate direct': 192}) sec 48.2
+Counter({'old query rows': 476985, 'groups': 178276, 'lifted groups': 65291, 'candidate retained': 55862, 'branches': 14000, 'candidate extra': 10528, 'candidate direct': 220}) sec 56.6
+Counter({'old query rows': 556361, 'groups': 209012, 'lifted groups': 76806, 'candidate retained': 65946, 'branches': 16000, 'candidate extra': 12150, 'candidate direct': 249}) sec 65.9
+Counter({'old query rows': 643024, 'groups': 240326, 'lifted groups': 89422, 'candidate retained': 77089, 'branches': 18000, 'candidate extra': 13856, 'candidate direct': 273}) sec 77.5
+Counter({'old query rows': 726644, 'groups': 270171, 'lifted groups': 100160, 'candidate retained': 86381, 'branches': 20000, 'candidate extra': 15476, 'candidate direct': 305}) sec 84.4
+nodes 47308 -> 23059 Counter({'old query rows': 806707, 'groups': 298046, 'lifted groups': 108336, 'candidate retained': 93342, 'branches': 21700, 'candidate extra': 16754, 'candidate direct': 367}) sec 96.43981142700068

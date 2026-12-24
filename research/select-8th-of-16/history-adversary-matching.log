@@ -1,0 +1,9 @@
+depth 8 refuted by simple rule False Counter({'visit': 51, 'unclosed': 36, 'hit': 16}) sec 0.37429025799792726
+depth 9 refuted by simple rule False Counter({'visit': 126, 'unclosed': 84, 'hit': 44}) sec 0.6598843059909996
+depth 10 refuted by simple rule False Counter({'visit': 231, 'unclosed': 144, 'hit': 90}) sec 1.6741159090015572
+depth 11 refuted by simple rule False Counter({'visit': 373, 'unclosed': 218, 'hit': 159}) sec 2.8416610779968323
+depth 12 refuted by simple rule False Counter({'visit': 559, 'unclosed': 306, 'hit': 258}) sec 3.3045793950004736
+depth 13 refuted by simple rule False Counter({'visit': 797, 'unclosed': 410, 'hit': 393}) sec 3.8848208299896214
+depth 14 refuted by simple rule False Counter({'visit': 1098, 'hit': 569, 'unclosed': 536}) sec 4.54634423898824
+depth 15 refuted by simple rule False Counter({'visit': 1481, 'hit': 789, 'unclosed': 700}) sec 6.1076477829919895
+depth 16 refuted by simple rule False Counter({'visit': 1982, 'hit': 1053, 'unclosed': 938}) sec 7.465670581994345

@@ -1,0 +1,15 @@
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/GroupedCoverage.lean:21:13: warning: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decide_eq_true_eq] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/dafcb3ee3e4b/cs-select-8th-dec23/GroupedCoverage.lean:21:30: warning: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.and_eq_true] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SelectionProjection.Certificate.groupedCoverageCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

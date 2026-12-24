@@ -18,6 +18,8 @@ Target: rule out a worst-case depth-28 comparison tree for the eighth-smallest k
 
 ## Compression and limits
 
+- Full ordinary certificate and checksum manifest are backed up (65 exact XZ chunks, 38.9 MB). Grouped coverage plus merged cuts reduced the independently replayed fourteen-key graph from 47,308 to 23,059 nodes; every grouped relation mapping and base passed. Generic grouped coverage and fused reference rules are Lean checked, but the entire instantiated Lean proof remains pending. Full sixteen-key grouped reconstruction is underway.
+
 - Restartable indexing of all replayed proof nodes; native analytic and exact isomorphism lookups; cached reusable cuts; exact and dominance contraction; binary trie lookup for Lean kernel data; projected row tables and cached extra-cut results.
 - A proof-reuse experiment independently checked 200 lower targets in 217 nodes instead of 1,136 by reusing the verified fourteen-key proof; the same-size inputs came only from that proof. Greedy maximal superposets, by contrast, increased total proof-node count and are not the default.
 - A rank-conditioned adaptive projection and strict conflict matching rule are proved in Lean, generalizing comparison charges using the actual side of the selected key. Native sample tests found no runtime gain; do not replace the baseline search. A merged-rank-reduction projection variant likewise yielded no major improvement.

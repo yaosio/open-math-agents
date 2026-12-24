@@ -1,0 +1,11 @@
+Counter({'old checks': 48648, 'grouped checks': 17237, 'branches': 2000}) sec 8.4
+Counter({'old checks': 109700, 'grouped checks': 39048, 'branches': 4000}) sec 12.0
+Counter({'old checks': 177980, 'grouped checks': 63338, 'branches': 6000}) sec 15.3
+Counter({'old checks': 248619, 'grouped checks': 89159, 'branches': 8000}) sec 18.7
+Counter({'old checks': 322665, 'grouped checks': 114851, 'branches': 10000}) sec 22.1
+Counter({'old checks': 398483, 'grouped checks': 141068, 'branches': 12000}) sec 26.7
+Counter({'old checks': 476985, 'grouped checks': 169363, 'branches': 14000}) sec 31.2
+Counter({'old checks': 556361, 'grouped checks': 200052, 'branches': 16000}) sec 35.5
+Counter({'old checks': 643024, 'grouped checks': 230704, 'branches': 18000}) sec 41.3
+Counter({'old checks': 726644, 'grouped checks': 259726, 'branches': 20000}) sec 44.9
+Counter({'old checks': 806707, 'grouped checks': 286949, 'branches': 21700}) sec 50.09416940998926
