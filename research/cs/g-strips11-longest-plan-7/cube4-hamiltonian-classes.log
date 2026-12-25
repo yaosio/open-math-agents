@@ -1,0 +1,5 @@
+Hamiltonian feasible paths 96 goal weights Counter({3: 48, 1: 48}) perm classes 4 reversal classes 3
+48 end 13 flips 123412312143214
+24 end 2 flips 123412321234123
+24 end 2 flips 123432123214123
+All 96 maximal permissible guard graphs independently BFS-verified: distance15

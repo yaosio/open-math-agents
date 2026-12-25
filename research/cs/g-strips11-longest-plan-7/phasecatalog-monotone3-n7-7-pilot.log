@@ -1,0 +1,6 @@
+minreset 4 allused 1
+goal 7 nodes 875886 total 875886 best 17 windowcut 224703 propdeleted 752574 waydeleted 239261 wayclauses 375681 elapsed 299.855
+CHECKPOINT 78 states saved
+UNKNOWN interrupted or node limit
+UNKNOWN: stopped or wall-time cap
+Exit 0 elapsed 300.3231735119998

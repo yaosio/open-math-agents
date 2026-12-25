@@ -1,0 +1,8 @@
+minreset 4 allused 1
+Loaded 10080 distinct certified template relabelings, max rules 44
+BEST 49 goal 31 nodes 59
+PROGRESS nodes 1000000 best 49 windowcut 166522 propdeleted 1441345 waydeleted 161562 wayclauses 26566 templatecut 0/351358
+goal 31 nodes 1000000 total 1000000 best 49 windowcut 166522 propdeleted 1441345 waydeleted 161562 wayclauses 26566 elapsed 26.3414
+CHECKPOINT 164 states saved
+UNKNOWN interrupted or node limit
+Exit 0 elapsed 27.038435776999904

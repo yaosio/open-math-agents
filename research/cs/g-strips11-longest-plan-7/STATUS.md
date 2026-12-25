@@ -64,3 +64,6 @@ Six-variable optimum benchmark archived commit89c13ffca5f4f486e1999799a1952a68b4
 
 ### 02:34 UTC
 New n7 49-move witness (21 rules) from arbitrary-deletion lift of n6 optimum, independently BFS verified; structurally distinct from prior49 lifts (max overlap11/20), paper overlap16; paper+new49 aligned union25 exact excluded 51 in .0044s. Enlarged all-motif union44 exact search active. split_frontier.py validates saved85 n7 states split into disjoint shards 22,21,21,21 (not executed because original frontier active). User requested benchmark Markdown, sent GitHub N6-BENCHMARK.md link. No qualifying51. 
+
+### 02:55 UTC
+No >=51 witness. Exact 44-rule motif-template union excluded all 64 odd goals (74.15 s); structural phase/SCC bounds and 4-cube path catalogue validated, but catalogue pilots do not yet beat simple bounds. See PHASES-AND-SURGERY.md. Near50 pilot recovered previous witness only; old checkpoint is not exhaustive. Targeted DAG-window detours now running with exact layer matching. Global goal1/3/5 and guided 3/5 searches still active; 3-monotone coordinate searches capped or pending. Do not infer impossibility from the incomplete runs.

@@ -1,0 +1,9 @@
+catalog any length 13 patterns 44160
+catalog any length 14 patterns 12288
+catalog any length 15 patterns 1536
+minreset 4 allused 1
+PROGRESS nodes 1000000 best 17 windowcut 250233 propdeleted 857052 waydeleted 280516 wayclauses 439331 mindeleted 118671 subclauses 170344 twocuts 66005 requirecuts 23 phases 9842/881736 dag 25443/881736 catalog 7025620/7053888
+goal 7 nodes 1000000 total 1000000 best 17 windowcut 250233 propdeleted 857052 waydeleted 280516 wayclauses 439331 elapsed 200.845
+CHECKPOINT 61 states saved
+UNKNOWN interrupted or node limit
+Exit 0 elapsed 206.13190789100008
