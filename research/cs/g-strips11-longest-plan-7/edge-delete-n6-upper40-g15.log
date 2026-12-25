@@ -1,0 +1,26 @@
+minreset 4 allused 1
+PROGRESS nodes 1000000 best 36 windowcut 302614 propdeleted 940687 waydeleted 19468 wayclauses 9517
+PROGRESS nodes 2000000 best 36 windowcut 590607 propdeleted 2020797 waydeleted 37940 wayclauses 19659
+PROGRESS nodes 3000000 best 36 windowcut 849544 propdeleted 3303113 waydeleted 84989 wayclauses 39530
+PROGRESS nodes 4000000 best 36 windowcut 1144730 propdeleted 4312635 waydeleted 114455 wayclauses 52891
+PROGRESS nodes 5000000 best 36 windowcut 1447782 propdeleted 5659008 waydeleted 144662 wayclauses 65919
+PROGRESS nodes 6000000 best 36 windowcut 1765980 propdeleted 7095352 waydeleted 149426 wayclauses 70312
+PROGRESS nodes 7000000 best 36 windowcut 2104710 propdeleted 8272628 waydeleted 196534 wayclauses 93319
+PROGRESS nodes 8000000 best 36 windowcut 2441873 propdeleted 9491077 waydeleted 273014 wayclauses 116644
+PROGRESS nodes 9000000 best 36 windowcut 2783455 propdeleted 10601041 waydeleted 329540 wayclauses 142134
+BEST 38 goal 15 nodes 9648660
+PROGRESS nodes 10000000 best 38 windowcut 3135866 propdeleted 11870027 waydeleted 371387 wayclauses 160492
+PROGRESS nodes 11000000 best 38 windowcut 3448275 propdeleted 12883911 waydeleted 401769 wayclauses 173001
+PROGRESS nodes 12000000 best 38 windowcut 3808267 propdeleted 14030189 waydeleted 407360 wayclauses 177817
+PROGRESS nodes 13000000 best 38 windowcut 4123719 propdeleted 14767449 waydeleted 409937 wayclauses 182536
+PROGRESS nodes 14000000 best 38 windowcut 4497412 propdeleted 15669896 waydeleted 412048 wayclauses 185036
+PROGRESS nodes 15000000 best 38 windowcut 4878974 propdeleted 16353996 waydeleted 413381 wayclauses 187519
+PROGRESS nodes 16000000 best 38 windowcut 5247215 propdeleted 17099537 waydeleted 415436 wayclauses 191060
+PROGRESS nodes 17000000 best 38 windowcut 5613199 propdeleted 18407650 waydeleted 418380 wayclauses 193569
+PROGRESS nodes 18000000 best 38 windowcut 5990106 propdeleted 19586439 waydeleted 476258 wayclauses 214811
+PROGRESS nodes 19000000 best 38 windowcut 6377937 propdeleted 20828374 waydeleted 516042 wayclauses 226603
+PROGRESS nodes 20000000 best 38 windowcut 6761668 propdeleted 22329996 waydeleted 532146 wayclauses 231479
+PROGRESS nodes 21000000 best 38 windowcut 7183145 propdeleted 23575946 waydeleted 581483 wayclauses 243738
+goal 15 nodes 21207858 total 21207858 best 38 unreachable 3006220 guaranteed 0 windowcut 7275495 layercut 534 matchcut 695455 propdeleted 23842248 propcut 639520 waydeleted 589907 wayclauses 246858 waycut 9703 forced 3320769 invalid 129 elapsed 197.318
+EXHAUSTED all template subsets for requested goals; nodes 21207858 max 38
+Exit 0 elapsed 198.1218553609997
