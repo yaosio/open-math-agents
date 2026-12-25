@@ -97,3 +97,6 @@ User asked about multiple cores; already parallel across independent goals. New 
 
 ### 04:02 UTC
 Monotone batch3 cap29,370,145/29,806,501 visited, saved47/78 exact frontier states, resumed with capacity solver. Global goal7 batch4 cap70,144,652 saved114 states, resumed batch5 reuse-label native. Parallel same-work benchmark 1→2 workers wall13.078→9.954s identical output hashes (~24% less; user notified). No51. Paper50's 311,364 shortest words share one count vector; lift49 also unique vector. New exact count-profile Hall propagation validated 104 independently generated witnesses; four candidate normalized51 profiles from incrementing one count. See COUNT-PROFILES.md.
+
+### 04:06 UTC watchdog
+Global goal31 batch4 reached 71,531,020 visits at the 1800s cap, best45, saved95 exact frontier states. Archived immutable batch4 checkpoint and resumed with production reuse-label solver. Guided31 terminal h4 pilot capped15M visits, best partial36, checkpoint preserved (UNKNOWN). Two count-profile pilots continue; parallel guided7 and other global/phase runs continue from their active checkpoints. No >=51 result.
