@@ -1,0 +1,13 @@
+# Sorrell7 research handoff: no improvement, reusable exact reductions
+
+Target: 199 or more 11-bit words with maximum directional Hamming difference at least2 for every distinct pair. The published MIPLIB 198 set is independently valid, current checker positive-only. All work here is ordinary exact finite computation or explicitly marked bounded heuristic/SAT, not a global proof. No 199 set found.
+
+Major results:
+- Exact bipartite matching for mixing independent coordinate halves.
+- Independent neutral-switch factorization (64 choices), exact capacity extensions and connected minimal-trade branching; K8 search-loop 70.1 s ->0.0884 s, K15 exact on original cube.
+- Enlarge exact regions by rational clique covers and LP branch certificates; culminated in capacity partition of 1275 words with exact rank198 (773 outside). Independent verifier replayed the 235 integer rational residual certificates/23 absorption steps in 1.014 seconds, conditional on separately checked initial block capacities62 and70. See REGION-GROWTH.md and safe-proof-parts/; concatenate chunks in numeric order, verify SHA256, decompress; verify_safe_partition.py.
+- One-coordinate projection injectively represents codes via bipartite swap components and containment pins. Necessary contradiction paths become deletion hitting sets. Enumerating support unions avoids inspecting most of C(198,K) subsets, including arbitrary extra deletions. Coord5 K6: 77,526,225,777 possible six-element removal sets ->1,044,648 final threshold checks, exact 43.10 s; rollback35.41s. 10,000 random four-removal audits validated necessity. See RECOLOR-QUOTIENT.md and source.
+- Multi-coordinate suffix-pattern CSP/SAT fixes projected multiplicities while allowing all suffix assignments. Eight 2-bit pairs tested K0..2 solver UNSAT; selected 3-bit K0..1 UNSAT, 4-bit UNKNOWN under budgets. Not a proof of global maximality.
+- Export shared per-side necessary or exact repair supports for symbolic bounded SAT. Larger K runs are UNKNOWN at budgets. They do not justify a negative result.
+
+Useful next directions if revisited: find a genuinely different near-optimal seed, stronger cross-projection constraints, exploit exact support repairs jointly rather than independent paths; do not repeat generic tabu or simply raise cutoff. No claim submitted because no valid 199 witness; negative answer unsupported and global optimum undetermined. Public note 3144118 links the earlier neutral-switch work. Prior work: LLM4MIP https://llm4mip.github.io/instances/details/sorrell7/source.md ; Grassl et al. https://arxiv.org/abs/1310.7536 (ternary concatenation, length11 bound180); known MIPLIB https://miplib.zib.de/instance_details_sorrell7.html.

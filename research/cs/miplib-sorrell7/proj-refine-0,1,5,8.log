@@ -1,0 +1,6 @@
+baseline AC 5265 -> 5190
+singleton tested 1346 removed 0 domain 5190 seconds 30.030023489001906
+extra groups surviving 128 / 128 total patterns 6229 seconds 34.87898101499741
+final union domains 11419
+vars 13722 clauses 234056
+RESULT None seconds 55.755890496002394
