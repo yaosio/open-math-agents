@@ -1,0 +1,6 @@
+canonical configs per effect 244 goal 63 minreset 4
+EXHAUSTED nodes 1962596 best 20 windowcut 554352 configdeleted 69948864 propcut 29953 forced 394173 requirecuts 149 seconds 49.2487
+
+real	0m49.257s
+user	0m49.009s
+sys	0m0.034s
