@@ -1,0 +1,12 @@
+minreset 4 allused 1
+PROGRESS nodes 1000000 best 43 windowcut 156386 propdeleted 2292061 waydeleted 56838 wayclauses 158300 mindeleted 164612 subclauses 111739 twocuts 101407 requirecuts 1446 countcuts 2373/632200 effectcuts 22275 witnesses 686
+PROGRESS nodes 2000000 best 43 windowcut 312173 propdeleted 4628801 waydeleted 108421 wayclauses 328918 mindeleted 311160 subclauses 231259 twocuts 197867 requirecuts 3180 countcuts 4242/1254699 effectcuts 39420 witnesses 1046
+PROGRESS nodes 3000000 best 43 windowcut 439005 propdeleted 6504786 waydeleted 157719 wayclauses 476739 mindeleted 484310 subclauses 326293 twocuts 263355 requirecuts 5513 countcuts 6029/1882760 effectcuts 64937 witnesses 1912
+PROGRESS nodes 4000000 best 43 windowcut 581936 propdeleted 8469564 waydeleted 196792 wayclauses 646052 mindeleted 640145 subclauses 438458 twocuts 370692 requirecuts 8933 countcuts 9106/2513783 effectcuts 121208 witnesses 2820
+PROGRESS nodes 5000000 best 43 windowcut 706699 propdeleted 10383891 waydeleted 230535 wayclauses 799793 mindeleted 802307 subclauses 539127 twocuts 474934 requirecuts 13046 countcuts 10981/3152439 effectcuts 175208 witnesses 3220
+PROGRESS nodes 6000000 best 43 windowcut 828653 propdeleted 12217339 waydeleted 272853 wayclauses 956850 mindeleted 971537 subclauses 633347 twocuts 574375 requirecuts 15377 countcuts 12717/3790528 effectcuts 219933 witnesses 3582
+PROGRESS nodes 7000000 best 45 windowcut 977891 propdeleted 14509134 waydeleted 313778 wayclauses 1137848 mindeleted 1117220 subclauses 765550 twocuts 659806 requirecuts 20086 countcuts 15083/4418003 effectcuts 240680 witnesses 4396
+PROGRESS nodes 8000000 best 45 windowcut 1122815 propdeleted 16499015 waydeleted 364008 wayclauses 1317933 mindeleted 1279424 subclauses 889989 twocuts 744209 requirecuts 23235 countcuts 17333/5054113 effectcuts 262088 witnesses 5338
+goal 31 nodes 8000000 total 8000000 best 45 windowcut 1122815 propdeleted 16499015 waydeleted 364008 wayclauses 1317933 elapsed 313.509 countcuts 17333/5054113 effectcuts 262088 witnesses 5338
+CHECKPOINT 90 states saved
+UNKNOWN interrupted or node limit

@@ -1,0 +1,12 @@
+minreset 4 allused 1
+PROGRESS nodes 1000000 best 33 windowcut 126488 propdeleted 1593094 waydeleted 288356 wayclauses 140369 mindeleted 161668 subclauses 68371 twocuts 67421 requirecuts 1336 countcuts 1395/600326 effectcuts 33230 witnesses 105
+PROGRESS nodes 2000000 best 33 windowcut 251971 propdeleted 3235836 waydeleted 629323 wayclauses 294113 mindeleted 335481 subclauses 143062 twocuts 147145 requirecuts 2688 countcuts 3409/1212865 effectcuts 97497 witnesses 181
+PROGRESS nodes 3000000 best 33 windowcut 366253 propdeleted 5004914 waydeleted 869864 wayclauses 414454 mindeleted 526812 subclauses 197811 twocuts 239958 requirecuts 4029 countcuts 5197/1827007 effectcuts 133974 witnesses 566
+PROGRESS nodes 4000000 best 33 windowcut 482115 propdeleted 6806843 waydeleted 1149281 wayclauses 557684 mindeleted 725543 subclauses 264724 twocuts 328763 requirecuts 4979 countcuts 7687/2445969 effectcuts 191851 witnesses 937
+PROGRESS nodes 5000000 best 33 windowcut 609472 propdeleted 8470177 waydeleted 1388924 wayclauses 682147 mindeleted 925410 subclauses 320425 twocuts 414570 requirecuts 5777 countcuts 9184/3052456 effectcuts 241634 witnesses 1439
+PROGRESS nodes 6000000 best 41 windowcut 742735 propdeleted 10182272 waydeleted 1645286 wayclauses 824379 mindeleted 1122071 subclauses 385825 twocuts 509374 requirecuts 6924 countcuts 10828/3665281 effectcuts 298585 witnesses 2118
+PROGRESS nodes 7000000 best 41 windowcut 879354 propdeleted 11866166 waydeleted 1853632 wayclauses 970756 mindeleted 1313967 subclauses 457465 twocuts 605929 requirecuts 8070 countcuts 12223/4279876 effectcuts 351255 witnesses 2676
+PROGRESS nodes 8000000 best 41 windowcut 992921 propdeleted 13644952 waydeleted 1987972 wayclauses 1077389 mindeleted 1490278 subclauses 501536 twocuts 708448 requirecuts 10120 countcuts 13788/4893826 effectcuts 400339 witnesses 3052
+goal 7 nodes 8000000 total 8000000 best 41 windowcut 992922 propdeleted 13644952 waydeleted 1987972 wayclauses 1077389 elapsed 315.888 countcuts 13788/4893826 effectcuts 400339 witnesses 3052
+CHECKPOINT 79 states saved
+UNKNOWN interrupted or node limit

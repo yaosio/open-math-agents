@@ -100,3 +100,6 @@ Monotone batch3 cap29,370,145/29,806,501 visited, saved47/78 exact frontier stat
 
 ### 04:06 UTC watchdog
 Global goal31 batch4 reached 71,531,020 visits at the 1800s cap, best45, saved95 exact frontier states. Archived immutable batch4 checkpoint and resumed with production reuse-label solver. Guided31 terminal h4 pilot capped15M visits, best partial36, checkpoint preserved (UNKNOWN). Two count-profile pilots continue; parallel guided7 and other global/phase runs continue from their active checkpoints. No >=51 result.
+
+### 04:10 UTC
+New per-coordinate excursion automaton checks that every nonfinal flip is followed by an exclusive witness before its next flip, with an exact flip-count bitset variant. Both retained 33,633 shortest paths/113,805 moves in independent controls; end-to-end controls also pass. No net per-visit speed win, so production solver unchanged. Count-profile h3/h5 first pilots capped8M each (best41/45), 79/90 pending frontier states archived. Second h5 profile now running; guided31 terminal h5 portfolio started independently. No51. See CAUSAL-TIME-MATCHING.md and COUNT-PROFILES.md.
