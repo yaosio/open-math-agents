@@ -1,0 +1,6 @@
+fixed last flip 1 predecessor 3
+n 5 bound 29 goal 1 free None bridges None vars 1903 clauses 15054
+SAT verdict True seconds 27.745 stats {'restarts': 4187, 'conflicts': 116078, 'decisions': 194922, 'propagations': 26436487}
+BFS verified distance 29 actions 16 goal 1 reachable 32
+-1>-2 -1>-3 +1>+2 +1>+3 -2>-1 +2>+1 +2>+4 -3>-1 +3>+1 +3>-5 -4>-2 +4>+1 +4>+5 -5>+3 +5>+1 +5>-4
+Exit 0 elapsed 29.01990195799999
