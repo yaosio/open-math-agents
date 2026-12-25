@@ -111,3 +111,116 @@ on a proposed reachable path, not to arbitrary unreachable states.
 27,016 waypoint-based guard deletions (previous rule-support pilot
 1,140), 1.572s versus 1.266s per 50k nodes; both capped UNKNOWN,
 different trees, not yet a net end-to-end speed gain.
+
+## Sharpness for every n ≥ 2 (12:57 UTC)
+
+The upper bound is attained, not just approximate. A constructive
+regression-state evolutionary search found examples at n=3,4,5,6,7
+with D2=6,10,15,21,28. Minimizing their rules revealed the same
+alternating triangular-wave family. The following explicit construction
+uses exactly 3(n−1) actions and proves equality for all n≥2.
+
+Write P_i and N_i for the positive and negative literals of variable
+i (1≤i≤n), with initially all N_i true. Add the forward actions
+
+1. P_i → P_(i+1) for 1≤i<n, and N_n → P_1.
+2. N_i → N_(i−1) for 2≤i<n, and P_(n−1) → N_(n−1).
+3. P_(n−r+1) → P_(r+1) for 1≤r≤floor((n−1)/2).
+4. N_r → N_(n−r−1) for 1≤r≤floor((n−2)/2).
+
+Request just N_floor(n/2) and P_(floor(n/2)+1).
+
+A regression configuration consisting of P_i and N_j with i>j is
+called triangular. The initial partial target is triangular. Reverse
+the actions above. A triangular state can move inside the triangle by
+i→i−1 (if i−1>j), j→j+1 (if j+1<i), or the two shortcut moves
+i→n−i+2 and j→n−j−1 in the indicated ranges. Its ONLY possible exit
+from the triangle is (i,j)=(n,n−1), by regressing N_(n−1) to
+P_(n−1), yielding two positive tokens P_n,P_(n−1). The exit
+P_1→N_n is not available inside the triangle, because i>j≥1.
+Moving to a conflicting complement is invalid.
+
+Order all binom(n,2) triangular states as follows. For r from
+floor(n/2) down to 1, list the column
+
+    (i,r) for i=n−r,n−r−1,...,r+1
+
+(omit it when empty), then the row
+
+    (n−r+1,j) for j=r,r+1,...,n−r.
+
+Each state appears exactly once: its layer is min(j,n−i+1).
+The first state is the requested pair and the last is (n,n−1).
+Consecutive states are connected by a legal regression move: column
+descents, its bottom-to-row upward shortcut, row ascents, and the
+row-end downward shortcut into the next outer column.
+
+Every other triangular move is backward in this ordering:
+* i→i−1 advances one on its column; from a row it enters an earlier
+  column or a strictly inner (earlier) layer.
+* j→j+1 advances one on its row; from a column it enters a strictly
+  inner layer.
+* i→n−i+2 is the next move precisely at a column bottom j=i−1;
+  otherwise it goes to a larger i earlier on the same column.
+* j→n−j−1 is the next move precisely at a row end i=j+1;
+  otherwise it goes to a smaller j earlier on the same row.
+
+Thus every path from the first state to the exit needs at least
+binom(n,2) moves (including the exit). This lower bound is attained
+by following the ordered list and exiting.
+
+After the exit, follow the ancestry of the required P_n token,
+even if it merges with the other token. To attain an initially true
+literal, its only exit from the positive literal subgraph is
+P_1→N_n. All descending index moves are by one, and shortcut moves
+only increase the index. Its ancestry needs at least n moves to
+reach N_n. This is attained by moving P_n to P_(n−1), merging,
+descending to P_1, and exiting. Hence every successful regression
+route needs at least binom(n,2)+n and one attains it.
+
+Together with the upper bound this gives the exact universal value
+**D_2(n) = n(n+1)/2 for every n≥2**.
+
+Independent regression code replayed this explicit family for
+n=2..60, all distances match. Ordinary cube BFS independently
+verified the n=3..7 evolutionary maxima. The source family does
+not provide a 51-move full state example on seven variables.
+
+Novelty calibration: Edelkamp et al. 2026
+https://arxiv.org/html/2602.08708v1 explicitly models fully
+specified goals (Section STRIPS 1^1) and discusses quadratic
+families of complete-goal instances. The paper gives no
+two-literal partial-goal theorem or dominator argument. Initial
+literature search found standard regression, not this exact
+bound. This is a mathematically established result in our
+research; claim of first publication requires broader review.
+
+## Combining the source-SCC condition with exact counted projections
+
+For an exact-51 minimal representative, at least three source SCCs
+must occur in the full target-induced virtual unary literal graph.
+A local quartet retains the 12 possible directed edges between the
+four target literals. Count the full quartet validity constraints,
+semantic redundancy and controlled corridor exclusion jointly with
+these edge masks and unconditional flags. Canonicalize each
+(goal, flag mask, target edge mask) tuple under variable permutations
+by sorting the per-variable goal/flag category and minimizing the
+edge mask within equal category groups. The 24/tie-divisor weighting
+from the sorted full-row enumeration gives exact tuple-orbit counts;
+expand by their multiplicities. All 16 unconditioned target-edge
+histograms and every previous unconditional-flag count independently
+match exactly.
+
+There are 1,701 choices of three disjoint nonempty source SCC vertex
+sets on seven labeled variables (up to interchange of the three).
+For each, local bounds forbid all incoming arcs to the selected
+source sets from outside and require internal strong connectivity
+whenever a quartet contains an entire selected SCC. Use Shearer
+and a union bound. Unconditioned union is weaker than the previous
+bound; conditioning on all 14 unconditional flags and taking the
+minimum of both projections and their time-reversed flag strata
+gives only a modest further tightening:
+**224,305,589,696,458,998,009,596,296,518** necessary normalized
+minimal candidate orbits, 2.8946803475e-9 of original. Factor
+1.006326 improvement; no global solution. The general exact
+D2 theorem is more valuable than this particular numerical cut.
