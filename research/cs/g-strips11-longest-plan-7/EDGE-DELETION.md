@@ -152,3 +152,16 @@ For comparable six-variable optimality benchmark, exact length40
 requires goal weights2,4,6. Weight6 exhausted 16,749 nodes/0.193s
 algorithm time using waypoint variant and published n5 max29.
 Weight2 and weight4 running. No full new 6-variable upper bound yet.
+
+## Resumable exact search
+edge_delete_checkpoint.cpp stores unexplored disjoint branch states,
+including available guards and required-clause antichains, on node
+limit or SIGTERM/SIGINT/SIGUSR1. At unwinding a stopped branch, retain
+that frontier, then split remaining siblings by required previous
+edge orbits; equivalence ensures any discarded orbit branch maps to
+a saved representative. Flush one atomic text checkpoint, resume
+with same n,L,goal,allused using its filename. The resume state
+is neither a proof nor a negative result until frontier is empty.
+Two 500-node batches recover n5 optimum29; 30 random small controls
+agree with uninterrupted search, 4 actually split. This avoids
+restarting exact DFS after watchdog or resource caps.

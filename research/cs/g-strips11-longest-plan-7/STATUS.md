@@ -43,3 +43,6 @@ See EDGE-DELETION.md. Short-path edge disjunction (remove ALL enabled guards for
 
 ### 02:01 UTC checkpoint
 New propagation deletes all guards that can create one-edge shortcuts through guaranteed walks; forced time-layer waypoints further tighten distance labels and force effect guard clauses. Both new variants independently match all120 small exact controls. Full unrestricted n7 exact target51, weight7 (all ones) exhausted 3,965,423 nodes/55.03s using known n6<=39. Remaining weights1/3/5 active, 49 encountered on goal weight3, no51 found. Two fixed-exterior slot pairs mask6 and65 exhaust all odd goals in 161s and302s respectively, no51, mask3 ongoing. n6 proof of no exactly40 weight6 complete .193s, remaining weights2/4 active for comparable benchmark; not a complete n6 upper proof. 
+
+### 02:03 UTC checkpoint
+Resumable exact deletion implementation saves all unvisited disjoint branch states and restarts from pending states, validates 30 small controls and finds n5 29 after two 500-node batches. Active checkpoint searches n7 goal7 and31, plus previous window goal1/7/31. Older baseline and symmetry-only searches intentionally stopped (UNKNOWN), replaced with stronger propagation and checkpoints. n6 upper40 g3 and g15 continuing, g63 excluded; no complete upper proof. First two-slot exact results mask6 and65 archived, mask3 still active. No 51.
