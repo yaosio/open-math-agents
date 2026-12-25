@@ -1,0 +1,16 @@
+pattern 1 case 0 variables 31 EXACT nodes 4649 seconds 0.361185
+pattern 2 case 0 variables 31 EXACT nodes 34442 seconds 1.68101
+pattern 3 case 0 variables 31 EXACT nodes 26849 seconds 1.53976
+pattern 4 case 0 variables 31 EXACT nodes 1004 seconds 0.0435727
+pattern 5 case 1 variables 31 EXACT nodes 103 seconds 0.0149489
+pattern 6 case 1 variables 31 EXACT nodes 526 seconds 0.0468458
+pattern 7 case 1 variables 31 EXACT nodes 2374 seconds 0.165978
+pattern 8 case 1 variables 31 EXACT nodes 43345 seconds 1.52222
+pattern 9 case 1 variables 31 EXACT nodes 603 seconds 0.0538451
+pattern 10 case 1 variables 31 EXACT nodes 1237 seconds 0.118106
+pattern 11 case 1 variables 31 EXACT nodes 4069 seconds 0.514298
+pattern 12 case 1 variables 31 EXACT nodes 214 seconds 0.0166342
+pattern 13 case 1 variables 31 EXACT nodes 514 seconds 0.0215538
+pattern 14 case 1 variables 31 EXACT nodes 286 seconds 0.0284039
+pattern 15 case 1 variables 31 EXACT nodes 1192 seconds 0.144778
+pattern 16 case 1 variables 31 EXACT nodes 154 seconds 0.011203
