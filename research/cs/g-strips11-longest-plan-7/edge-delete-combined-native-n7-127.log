@@ -1,0 +1,9 @@
+minreset 4 allused 1
+PROGRESS nodes 1000000 best 29 windowcut 197636 propdeleted 1526646 waydeleted 52244 wayclauses 217476 mindeleted 296523 subclauses 152678 twocuts 34276 requirecuts 342
+PROGRESS nodes 2000000 best 29 windowcut 408605 propdeleted 3255725 waydeleted 114598 wayclauses 431723 mindeleted 574566 subclauses 297399 twocuts 68045 requirecuts 647
+goal 127 nodes 2856773 total 2856773 best 29 windowcut 620963 propdeleted 5180549 waydeleted 160088 wayclauses 614487 elapsed 93.0756
+EXHAUSTED all template subsets for requested goals; nodes 2856773 max 29
+
+real	1m33.081s
+user	1m30.127s
+sys	0m0.011s

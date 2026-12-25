@@ -1,0 +1,4 @@
+index 0 UNSAT verified True RUP steps 2305 solve 0.472 verify 0.226 vars 23539 cnf 106530
+index 1 UNSAT verified True RUP steps 2930 solve 0.476 verify 0.665 vars 28117 cnf 127819
+index 2 UNSAT verified True RUP steps 1626 solve 0.594 verify 0.351 vars 28196 cnf 128214
+index 3 UNSAT verified True RUP steps 618 solve 0.362 verify 0.086 vars 24466 cnf 111129

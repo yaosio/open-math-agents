@@ -1,0 +1,7 @@
+chunk 0 range 0:15 shift 0 distinct transforms 1
+chunk 1 range 18:32 shift 0 distinct transforms 1408
+chunk 2 range 35:50 shift 1 distinct transforms 1408
+depth 0 attempts 1 bridgecut 0 clausecut 0 survive 1
+depth 1 attempts 1408 bridgecut 110 clausecut 771 survive 527
+depth 2 attempts 742016 bridgecut 0 clausecut 675539 survive 66477
+DONE families 66477 nodes 66777 unresolved 0 attempts 743425 elapsed 1.06468

@@ -1,0 +1,9 @@
+chunk 0 range 0:10 shift 0 distinct transforms 1
+chunk 1 range 13:23 shift 0 distinct transforms 1408
+chunk 2 range 26:36 shift 0 distinct transforms 1408
+chunk 3 range 39:50 shift 1 distinct transforms 1344
+depth 0 attempts 1 bridgecut 0 clausecut 0 survive 1
+depth 1 attempts 23 bridgecut 3 clausecut 2 survive 18
+depth 2 attempts 24547 bridgecut 1919 clausecut 7765 survive 14863
+depth 3 attempts 19975429 bridgecut 0 clausecut 18628872 survive 1346557
+UNKNOWN global cap families 1346557 nodes 1345967 unresolved 0 attempts 20000000 elapsed 15.7361

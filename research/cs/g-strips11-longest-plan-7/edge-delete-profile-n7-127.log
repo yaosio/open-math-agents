@@ -1,0 +1,12 @@
+minreset 4 allused 1
+PROGRESS nodes 1000000 best 29 windowcut 197636 propdeleted 1526646 waydeleted 52244 wayclauses 217476 mindeleted 296523 subclauses 152678 twocuts 34276 requirecuts 342
+PROFILE seconds propagate 1.84638 graph 0.86714 window 12.1569 waypoint 14.7767 support 2.37464 two 0.720683 trial 0.296493 autos 0.155067 branch 0 calls 1000000 837416 639780 113469 457768
+PROGRESS nodes 2000000 best 29 windowcut 408605 propdeleted 3255725 waydeleted 114598 wayclauses 431723 mindeleted 574566 subclauses 297399 twocuts 68045 requirecuts 647
+PROFILE seconds propagate 3.57024 graph 1.73739 window 24.241 waypoint 29.1199 support 4.74232 two 1.22405 trial 0.587498 autos 0.302844 branch 0 calls 2000000 1677436 1268831 209375 912132
+goal 127 nodes 2856773 total 2856773 best 29 windowcut 620963 propdeleted 5180549 waydeleted 160088 wayclauses 614487 elapsed 98.3766
+PROFILE seconds propagate 4.87463 graph 2.49494 window 35.4992 waypoint 42.4094 support 7.02143 two 1.43926 trial 0.830698 autos 0.445877 branch 0 calls 2856773 2431347 1810384 265399 1314717
+EXHAUSTED all template subsets for requested goals; nodes 2856773 max 29
+
+real	1m38.382s
+user	1m37.481s
+sys	0m0.037s
