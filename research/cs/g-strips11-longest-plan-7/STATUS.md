@@ -70,3 +70,6 @@ No >=51 witness. Exact 44-rule motif-template union excluded all 64 odd goals (7
 
 ### 02:58 UTC
 Paper50 translated-suffix DAG surgery: all 1,491 window/bit families (widths2,4,8,12,16) exhausted in aggregate 0.816 s internal elapsed, 12,502 visits. No 51. New49 lift window widths through16 all exact excluded in ~2.4s. Wider windows in progress. See DAG-SURGERY-RESULTS.md.
+
+### 03:00 UTC
+Generalized the layered-DAG idea to an exhaustive at-most-five-type partition by first/last flipped coordinates, modulo coordinate permutations and reversing/XORing the goal. Endpoint pair constraints force two edges and impose six pairwise distances on four anchors. 48 independent small-template controls and 720 reversal checks pass. Midpoint-anchor controls 48 pass, first midpoint pilot 1M capped UNKNOWN, not a net speed result yet. Endpoint-pair pilot active. No qualifying witness.

@@ -1,0 +1,2 @@
+PROGRESS nodes 1000000 best 25 windowcut 78082 propdeleted 1697568 waydeleted 831743 wayclauses 230404 mindeleted 102001 subclauses 21346 twocuts 60749 requirecuts 2
+UNKNOWN goal 7 mid 1 at 25 nodes 1000000 best 25 seconds 75.1435
