@@ -1,0 +1,4 @@
+BEST 4 3 NE 10 covered 2 round 1 sec 0.007
+BEST 4 3 NE 3 covered 6 round 2 sec 0.02
+BEST 4 3 NE 2 covered 13 round 4 sec 0.119
+RESULT 4 3 cegis edge_targets True False rounds 5 profiles 15 vars 749 clauses 5910 seconds 0.14 stats {'restarts': 450, 'conflicts': 8253, 'decisions': 20838, 'propagations': 333127}
