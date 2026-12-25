@@ -1,0 +1,19 @@
+0 19 False nv 589 clauses 2686 secs 0.015
+0 20 False nv 641 clauses 2988 secs 0.013
+0 21 False nv 694 clauses 3298 secs 0.016
+0 22 False nv 750 clauses 3639 secs 0.017
+0 23 False nv 807 clauses 3988 secs 0.018
+0 24 False nv 867 clauses 4370 secs 0.029
+0 25 False nv 928 clauses 4760 secs 0.034
+0 26 False nv 992 clauses 5185 secs 0.036
+0 27 False nv 1057 clauses 5618 secs 0.049
+0 28 False nv 1125 clauses 6088 secs 0.086
+0 29 False nv 1194 clauses 6566 secs 0.065
+0 30 False nv 1266 clauses 7083 secs 0.116
+0 31 False nv 1339 clauses 7608 secs 0.089
+0 32 False nv 1415 clauses 8174 secs 0.192
+0 33 False nv 1492 clauses 8748 secs 0.262
+0 34 False nv 1572 clauses 9365 secs 0.255
+0 35 False nv 1653 clauses 9990 secs 0.329
+0 36 True nv 1737 clauses 10660 secs 0.136
+COUNTEREXAMPLE 232023212320212321032303132303231323 True

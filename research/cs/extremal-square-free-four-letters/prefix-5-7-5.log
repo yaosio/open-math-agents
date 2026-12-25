@@ -1,0 +1,3 @@
+B 5 L 7 goal 5 n 18 threshold 9 vars 892 clauses 3127
+result False seconds 0.025387048721313477 stats {'restarts': 15, 'conflicts': 577, 'decisions': 773, 'propagations': 87885}
+minimum length if extremal (given enough prefix and H2): 105

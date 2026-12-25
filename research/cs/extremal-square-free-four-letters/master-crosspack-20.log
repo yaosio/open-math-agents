@@ -1,0 +1,2 @@
+built 20 4 17 master True 2900 8025 sec 0.029303312301635742
+result None time 6.278200387954712 stats {'restarts': 5026, 'conflicts': 100002, 'decisions': 174796, 'propagations': 23738766}

@@ -1,0 +1,2 @@
+built 50 4 0 extremal True 33480 117722 sec 0.4319424629211426
+result False time 1.9885072708129883 stats {'restarts': 28, 'conflicts': 4045, 'decisions': 17620, 'propagations': 14504786}

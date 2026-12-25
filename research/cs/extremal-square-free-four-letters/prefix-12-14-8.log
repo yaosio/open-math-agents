@@ -1,0 +1,2 @@
+B 12 L 14 goal 8 n 39 threshold 20 vars 5772 clauses 20771
+result None seconds 21.40003275871277 stats {'restarts': 6795, 'conflicts': 200000, 'decisions': 324565, 'propagations': 99463685}
