@@ -1,0 +1,22 @@
+BEST 50 tested 1 classes 1 rules 20 start 0 goal 15
+PROGRESS attempts 0 tested 7 classes 5 best 50 sec 0.000685981
+PROGRESS attempts 50000 tested 44473 classes 2891 best 50 sec 0.466154
+PROGRESS attempts 100000 tested 86862 classes 3898 best 50 sec 0.936047
+PROGRESS attempts 150000 tested 127982 classes 4596 best 50 sec 1.38158
+PROGRESS attempts 200000 tested 168716 classes 5259 best 50 sec 1.85158
+PROGRESS attempts 250000 tested 208489 classes 5799 best 50 sec 2.41992
+PROGRESS attempts 300000 tested 248129 classes 6249 best 50 sec 2.89273
+PROGRESS attempts 350000 tested 287244 classes 6676 best 50 sec 3.36355
+PROGRESS attempts 400000 tested 325344 classes 7031 best 50 sec 3.82007
+PROGRESS attempts 450000 tested 363329 classes 7405 best 50 sec 4.43902
+PROGRESS attempts 500000 tested 400672 classes 7735 best 50 sec 4.9924
+PROGRESS attempts 550000 tested 437493 classes 8028 best 50 sec 5.56619
+PROGRESS attempts 600000 tested 474262 classes 8328 best 50 sec 6.14277
+PROGRESS attempts 650000 tested 510698 classes 8622 best 50 sec 6.65936
+PROGRESS attempts 700000 tested 546745 classes 8883 best 50 sec 7.20361
+PROGRESS attempts 750000 tested 582806 classes 9127 best 50 sec 7.7564
+PROGRESS attempts 800000 tested 618408 classes 9402 best 50 sec 8.30632
+PROGRESS attempts 850000 tested 653621 classes 9615 best 50 sec 8.86046
+PROGRESS attempts 900000 tested 688649 classes 9790 best 50 sec 9.46637
+PROGRESS attempts 950000 tested 723696 classes 10008 best 50 sec 10.7276
+UNKNOWN constructive attempts cap 1000000 tested 758863 classes 10211 updates 29893 peaks49+ 3125 duplicate 240582 known DAG skip 561 best 50 seconds 11.3039

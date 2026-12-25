@@ -1,0 +1,3 @@
+NEW MINIMAL guide-diversity-minimal-000-49.rules distance 49 goal 7 rules 20
+NEW MINIMAL guide-diversity-minimal-001-49.rules distance 49 goal 7 rules 20
+tries 2880 unique raw minimal 6 distance histogram {49: 5, 50: 1} new nonisomorphic 2
