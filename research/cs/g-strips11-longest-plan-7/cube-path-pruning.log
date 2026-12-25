@@ -1,0 +1,4 @@
+paper50 allowed/prefix coverage/suffix coverage/L (25, 97, 109, 50)
+seed49 (28, 82, 110, 49)
+seed49 (29, 110, 88, 49)
+verified cube upper distance and allowed-action soundness on 600 random tasks

@@ -1,0 +1,49 @@
+// Beam search over shortest-prefix action sets, with bidirectional bulk cuts,
+// allowed-continuation reachability upper bounds and subset dominance.
+// Heuristic beam truncation never claims global infeasibility.
+#include<bits/stdc++.h>
+using namespace std;using U=__uint128_t;
+int n,N,L,W;U full,T[14],OLD[14];long long attempted=0,cut=0,pruned=0,dups=0,dom=0;
+struct Node {array<uint16_t,14> a{};uint8_t x=0,used=0;int ecc=0,ub=0,available=0,close=0,ac=0;};
+string key(const Node&s){string z;z.resize(2*n*2+1);memcpy(z.data(),s.a.data(),2*n*2);z.back()=s.x;return z;}
+inline U bit(int i){return U(1)<<i;}
+inline int pop(U x){return __builtin_popcountll((unsigned long long)x)+__builtin_popcountll((unsigned long long)(x>>64));}
+inline int first(U x){auto lo=(unsigned long long)x;return lo?__builtin_ctzll(lo):64+__builtin_ctzll((unsigned long long)(x>>64));}
+using Mask=array<U,14>;
+Mask masks(Node const&s){Mask a{};for(int e=0;e<2*n;e++){uint16_t m=s.a[e];while(m){int p=__builtin_ctz(m);m&=m-1;a[e]|=T[p];}a[e]&=OLD[e];}return a;}
+U step(U fr,Mask const&m,bool rev=false){U nx=0;for(int i=0;i<n;i++){int z=1<<i;if(!rev)nx|=((fr&m[2*i])>>z)|((fr&m[2*i+1])<<z);else nx|=((fr<<z)&m[2*i])|((fr>>z)&m[2*i+1]);}return nx&full;}
+int distances(Mask const&m,int start,int*d,bool rev=false){fill(d,d+N,255);U fr=bit(start),seen=fr;int t=0;while(fr){U q=fr;while(q){int u=first(q);q&=q-1;d[u]=t;}fr=step(fr,m,rev)&~seen;seen|=fr;t++;}return t-1;}
+int counta(Node const&s){int r=0;for(int e=0;e<2*n;e++)r+=__builtin_popcount(s.a[e]);return r;}
+void add(Node&s,int p,int e){s.a[e]|=1u<<p;if(s.a[e]&(1u<<(e^1)))s.a[e]=1u<<(e^1);else for(int j=0;j<n;j++)if((s.a[e]>>(2*j)&3)==3){s.a[e]=1u<<(e^1);break;}s.used=max({int(s.used),p/2+1,e/2+1});}
+array<uint16_t,14> allowed(Mask const&m,int const*F,int x,int t){int R[128];distances(m,x,R,true);U bad[14]={};for(int u=0;u<N;u++)if(F[u]!=255)for(int i=0;i<n;i++){int v=u^(1<<i);if(F[u]+1+R[v]<t)bad[2*i+(v>>i&1)]|=bit(u);}array<uint16_t,14> a{};for(int e=0;e<2*n;e++)for(int p=0;p<2*n;p++)if(p!=e&&!(T[p]&OLD[e]&bad[e]))a[e]|=1u<<p;return a;}
+int ub_reach(Node const&s,int const*F,int t,array<uint16_t,14>const&allow){U good=bit(s.x);for(int u=0;u<N;u++)if(F[u]>t)good|=bit(u);Node v=s;v.a=allow;auto m=masks(v);U fr=bit(s.x),seen=fr;while(fr){fr=step(fr,m)&good&~seen;seen|=fr;}return t+pop(seen)-1;}
+string lit(int p){return string(p%2?"+":"-")+to_string(p/2+1);}
+void output(Node const&s,int g,int d){cout<<"FOUND "<<d<<" goal "<<g<<" actions "<<counta(s)<<endl;for(int e=0;e<2*n;e++)for(int p=0;p<2*n;p++)if(s.a[e]>>p&1)cout<<lit(p)<<">"<<lit(e)<<" ";cout<<endl;if(n==7&&d>=51){ofstream f("answer-prefix-beam.txt");f<<"vars 7\n";for(int e=0;e<2*n;e++)for(int p=0;p<2*n;p++)if(s.a[e]>>p&1)f<<"action "<<lit(p)<<" "<<lit(e)<<"\n";f<<"start 0000000\ngoal ";for(int i=0;i<n;i++)f<<(g>>i&1);f<<"\n";}}
+int main(int argc,char**argv){n=argc>1?atoi(argv[1]):5;L=argc>2?atoi(argv[2]):29;W=argc>3?atoi(argv[3]):2000;N=1<<n;full=N==128?~U(0):(bit(N)-1);for(int p=0;p<2*n;p++)for(int u=0;u<N;u++)if((u>>(p/2)&1)==p%2)T[p]|=bit(u);for(int e=0;e<2*n;e++)OLD[e]=T[e^1];vector<Node> beam(1);int best=0;auto start=chrono::steady_clock::now();
+for(int t=0;t<L;t++){
+ vector<Node> q;unordered_set<string> seen;
+ for(auto const&s:beam){auto m=masks(s);int F[128];distances(m,0,F);if(F[s.x]!=t)abort();auto al=allowed(m,F,s.x,t);
+   for(int i=0;i<n;i++){if(i>s.used)continue;int v=s.x^(1<<i),e=2*i+(v>>i&1);if(F[v]<=t)continue;
+     bool already=(m[e]&bit(s.x));uint16_t opts=already?0:al[e];
+     auto process=[&](Node qn){attempted++;qn.x=v;auto k=key(qn);if(!seen.insert(k).second){dups++;return;}auto mm=masks(qn);int D[128];qn.ecc=distances(mm,0,D);if(D[v]!=t+1){cut++;return;}if(qn.ecc>=L){int g=0;while(D[g]!=qn.ecc)g++;output(qn,g,qn.ecc);exit(0);}qn.close=0;for(int u=0;u<N;u++)qn.close+=D[u]<=t+1;
+      if(t+1+N-qn.close<L){pruned++;return;}
+      auto aa=allowed(mm,D,v,t+1);qn.ub=ub_reach(qn,D,t+1,aa);if(qn.ub<L){pruned++;return;}qn.available=0;for(int e=0;e<2*n;e++)qn.available+=__builtin_popcount(aa[e]);qn.ac=counta(qn);q.push_back(qn);best=max(best,qn.ecc);};
+     if(already){Node z=s;process(z);continue;}
+     int used=max(int(s.used),i+1);
+     while(opts){int p=__builtin_ctz(opts);opts&=opts-1;if(p/2>used||(s.x>>(p/2)&1)!=p%2)continue;Node z=s;add(z,p,e);process(z);}
+   }
+ }
+ // A state reachable with a subset of selected actions at equal depth dominates
+ // a superset. Cheap exact one-removal lookup; only use valid generated states.
+ unordered_set<string> valid;for(auto const&s:q)valid.insert(key(s));vector<Node> nd;nd.reserve(q.size());
+ for(auto&s:q){bool dominated=false;for(int e=0;e<2*n&&!dominated;e++){unsigned m=s.a[e];while(m){int p=__builtin_ctz(m);m&=m-1;Node z=s;z.a[e]&=~(1u<<p);if(valid.count(key(z))){dominated=true;break;}}}if(!dominated)nd.push_back(s);else dom++;}
+ // Mix high current eccentricity with sparse reached balls and high continuation UB.
+ vector<Node> out;unordered_set<string> picked;
+ auto select=[&](auto cmp,int cap){sort(nd.begin(),nd.end(),cmp);for(auto const&s:nd){if((int)out.size()>=cap)break;if(picked.insert(key(s)).second)out.push_back(s);}};
+ select([](Node const&a,Node const&b){return tie(a.ecc,a.ub,b.ac,b.close)>tie(b.ecc,b.ub,a.ac,a.close);},W/2);
+ select([](Node const&a,Node const&b){return tie(a.ub,b.close,a.ecc,b.ac)>tie(b.ub,a.close,b.ecc,a.ac);},W);
+ beam.swap(out);cout<<"depth "<<t+1<<" generated "<<q.size()<<" nondominated "<<nd.size()<<" beam "<<beam.size()<<" best eccentricity "<<best<<" attempted "<<attempted<<" shortcut "<<cut<<" upper-pruned "<<pruned<<" dedup "<<dups<<" dominance "<<dom<<" elapsed "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
+ if(beam.empty()){cout<<"Empty retained beam (not global proof)"<<endl;break;}
+}
+cout<<"UNKNOWN heuristic beam best "<<best<<endl;
+}
