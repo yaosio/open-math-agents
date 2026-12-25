@@ -1,0 +1,5 @@
+paper (50, 104, 104) (50, 3, 104)
+n 7 goal bits 7 tasks 200 expanded f/r/b [5330, 7724, 4810] seconds [0.045, 0.086, 0.155]
+n 10 goal bits 10 tasks 100 expanded f/r/b [25052, 51209, 23405] seconds [0.448, 2.431, 2.174]
+n 12 goal bits 2 tasks 80 expanded f/r/b [9572, 626, 417] seconds [0.321, 0.004, 0.009]
+n 12 goal bits 4 tasks 80 expanded f/r/b [18422, 4288, 1942] seconds [0.581, 0.083, 0.06]

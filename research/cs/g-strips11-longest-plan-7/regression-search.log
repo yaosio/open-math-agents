@@ -1,0 +1,5 @@
+paper goal105 (50, 104, 104) (50, 133, 140, 0) (50, 128, 132, 7)
+n 7 goalbits 7 tasks 200 reachable 42 forward expansions 5330 regression expansions 7724 raw regression 12558 dominance rejected 3657 seconds forward/backward 0.034 0.1
+n 10 goalbits 10 tasks 100 reachable 38 forward expansions 25052 regression expansions 51209 raw regression 0 dominance rejected 61983 seconds forward/backward 0.453 2.375
+n 12 goalbits 2 tasks 80 reachable 71 forward expansions 9572 regression expansions 626 raw regression 0 dominance rejected 343 seconds forward/backward 0.271 0.007
+n 12 goalbits 4 tasks 80 reachable 66 forward expansions 18422 regression expansions 4288 raw regression 0 dominance rejected 8205 seconds forward/backward 0.434 0.02

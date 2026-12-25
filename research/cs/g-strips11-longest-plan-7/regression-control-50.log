@@ -1,0 +1,9 @@
+paper BFS 50 105
+regression layer 1 partial states 14
+regression layer 2 partial states 92
+regression layer 3 partial states 357
+regression prefix states 463 grouped links 2394
+n 7 bound 50 goal 105 free None bridges None vars 7434 clauses 94037
+SAT verdict True seconds 0.693 stats {'restarts': 5, 'conflicts': 77, 'decisions': 1596, 'propagations': 10704}
+BFS verified distance 50 actions 20 goal 105 reachable 104
+-1>-6 +1>+2 -2>-4 +2>+3 +2>-7 -3>-2 +3>+4 -4>-3 -4>-5 +4>+3 +4>+5 -5>-1 -5>-4 +5>+4 +5>+6 -6>-5 +6>+7 -7>+1 +7>+3 +7>+6
