@@ -156,3 +156,32 @@ rules and made2857 direct cuts, remaining71 checkpoint states
 vs83 without motif. Runtime12.643s vs11.497s (slightly more
 per-visit cost); capped UNKNOWN in both, not a complete speedup
 or full proof. Targeted further experiment only if justified.
+
+## Five-variable conditional projection (12:26 UTC)
+
+Two quartets overlap the first three variables (seven distinct triple
+constraints). Add an eighth cross triple containing one shared and both
+outside variables. The local4 boundary tensor retains the projected
+triple row-pair choices, two guard digits of the chosen shared variable
+toward its outsider, and two outsider-to-shared digits. Contract the two
+tensors with the exact 3-variable compatibility counts for the remaining
+two outside-to-outside guard slots per signed row. All shared unconditional
+flags must coincide. Dropping the eighth constraint reproduces the previous
+overlap-three exact count (e.g. 17,157,250,045,685,920 for both goal-zero
+quartets); with it, 8,768,826,992,513,046 candidates. All 18 goal
+placement types evaluated. Condition on all 10 local unconditional flags;
+take the smallest count across all equivalent permutations of each flag
+stratum, then sum integer tenth roots of the products of the 21 five-subset
+projection counts over all 16,384 global unconditional flag assignments.
+Each ordered conditional slot appears exactly 10 times. Burnside with the
+same independently checked unrestricted fixed-set terms yields:
+**16,390,897,084,178,222,111,217,440,986,008** necessary normalized
+candidate orbit upper (2.115257481e-7 of original, or 0.0000211525748%).
+This is a further 1.66-fold strict improvement over the four-subset bound.
+Still nowhere near a feasible exhaustive global search. No witness yet.
+
+The sources and logs may be recovered from the archive chunks:
+`cat archive-1223/minimal-motif-sources-1223.tar.gz.part* | tar -xz`.
+The new five-projection computations are separately archived under
+archive-1227. Generated large boundary tensor files are not stored because
+they can be regenerated from the sources.
