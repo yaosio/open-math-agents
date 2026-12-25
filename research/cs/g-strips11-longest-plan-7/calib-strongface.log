@@ -1,0 +1,9 @@
+minreset 4 allused 1
+Resumed 89 states
+goal 7 nodes 200000 total 200000 best 29 windowcut 28533 propdeleted 390436 waydeleted 31708 wayclauses 28593 strongfacecuts 85 elapsed 4.29191
+CHECKPOINT 59 states saved
+UNKNOWN interrupted or node limit
+
+real	0m4.296s
+user	0m4.285s
+sys	0m0.007s

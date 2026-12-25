@@ -1,0 +1,3 @@
+one explicit family 108030011020096525951798944075947238400 all labeled 12204501403974658867369540900000000000000 fraction 0.008851652963464303
+PASS all 861 pairwise intersections independently by analytic avoidance formula
+PASS 126 actual 7-bit graphs; 2060288 reachable endpoint pairs; observed max 9

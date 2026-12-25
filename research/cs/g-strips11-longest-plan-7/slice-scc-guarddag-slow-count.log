@@ -1,0 +1,11 @@
+slow-core-22.rules
+slice reach classes 159 minimal masks 236 of 4096
+exit=124
+slow-core-23.rules
+slice reach classes 191 minimal masks 274 of 4096
+exit=124
+slow-core-24.rules
+slice reach classes 126 minimal masks 266 of 4096
+strong max 12 residual unordered slice pairs 29890 sum cut 4692 union DAG cut 4806 remaining after SCC bound 25084 remaining unordered slice pairs 0 quotient guard patterns 10241948 surviving 0 raw guards 13367263600 surviving 0 minimal guard pairs 0 evaluated minimal graphs 0 starts 0 max checked 0 max bound 94 seconds 34.7186
+COUNT only, not a proof
+exit=0

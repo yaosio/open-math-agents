@@ -1,0 +1,14 @@
+certified cores 35 additional ranks 32
+effect 3 row classes 6 intersection states 6 secs 0.8208015509990219
+effect 7 row classes 6 intersection states 12 secs 0.8208821219996025
+effect 10 row classes 6 intersection states 23 secs 0.8209077499996056
+effect 4 row classes 7 intersection states 53 secs 0.8210481909991358
+effect 6 row classes 7 intersection states 107 secs 0.8211775550007587
+effect 8 row classes 7 intersection states 191 secs 0.821354039999278
+effect 0 row classes 8 intersection states 265 secs 0.8218613120006921
+effect 2 row classes 9 intersection states 448 secs 0.8225652399996761
+effect 5 row classes 9 intersection states 765 secs 0.8239229989994783
+effect 11 row classes 9 intersection states 2070 secs 0.826170814998477
+effect 9 row classes 10 intersection states 3491 secs 0.8440688999980921
+effect 1 row classes 12 intersection states 7801 secs 0.8699211319981259
+EXACT union labeled seven-variable graphs 261317353494056933699800 all labeled 12204501403974658867369540900000000000000 seconds 0.8700698860011471
