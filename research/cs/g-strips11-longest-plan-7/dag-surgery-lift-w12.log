@@ -1,0 +1,42 @@
+seed goal 7 length 49 window 12
+BEST 49 goal 7 nodes 35
+window 0 EXACT nodes 88 best 49 total 88 unresolved 0 seconds 0.00720078
+window 1 EXACT nodes 100 best 43 total 188 unresolved 0 seconds 0.0156042
+window 2 EXACT nodes 162 best 39 total 350 unresolved 0 seconds 0.0293272
+window 3 EXACT nodes 149 best 43 total 499 unresolved 0 seconds 0.0433138
+window 4 EXACT nodes 146 best 43 total 645 unresolved 0 seconds 0.0551392
+window 5 EXACT nodes 105 best 43 total 750 unresolved 0 seconds 0.0637895
+window 6 EXACT nodes 150 best 43 total 900 unresolved 0 seconds 0.0753712
+window 7 EXACT nodes 151 best 43 total 1051 unresolved 0 seconds 0.0849114
+window 8 EXACT nodes 141 best 21 total 1192 unresolved 0 seconds 0.0958155
+window 9 EXACT nodes 140 best 19 total 1332 unresolved 0 seconds 0.10863
+window 10 EXACT nodes 143 best 11 total 1475 unresolved 0 seconds 0.119692
+window 11 EXACT nodes 80 best 9 total 1555 unresolved 0 seconds 0.125414
+window 12 EXACT nodes 55 best 15 total 1610 unresolved 0 seconds 0.129239
+window 13 EXACT nodes 55 best 15 total 1665 unresolved 0 seconds 0.133639
+window 14 EXACT nodes 55 best 15 total 1720 unresolved 0 seconds 0.137853
+window 15 EXACT nodes 57 best 23 total 1777 unresolved 0 seconds 0.141693
+window 16 EXACT nodes 49 best 7 total 1826 unresolved 0 seconds 0.145501
+window 17 EXACT nodes 71 best 7 total 1897 unresolved 0 seconds 0.150467
+window 18 EXACT nodes 84 best 21 total 1981 unresolved 0 seconds 0.156126
+window 19 EXACT nodes 216 best 29 total 2197 unresolved 0 seconds 0.171601
+window 20 EXACT nodes 163 best 29 total 2360 unresolved 0 seconds 0.183437
+window 21 EXACT nodes 204 best 25 total 2564 unresolved 0 seconds 0.197923
+window 22 EXACT nodes 202 best 25 total 2766 unresolved 0 seconds 0.212074
+window 23 EXACT nodes 212 best 25 total 2978 unresolved 0 seconds 0.227956
+window 24 EXACT nodes 286 best 29 total 3264 unresolved 0 seconds 0.251568
+window 25 EXACT nodes 659 best 29 total 3923 unresolved 0 seconds 0.301949
+window 26 EXACT nodes 394 best 29 total 4317 unresolved 0 seconds 0.332539
+window 27 EXACT nodes 259 best 13 total 4576 unresolved 0 seconds 0.377263
+window 28 EXACT nodes 474 best 23 total 5050 unresolved 0 seconds 0.430665
+window 29 EXACT nodes 305 best 23 total 5355 unresolved 0 seconds 0.451716
+window 30 EXACT nodes 179 best 11 total 5534 unresolved 0 seconds 0.46447
+window 31 EXACT nodes 313 best 11 total 5847 unresolved 0 seconds 0.48495
+window 32 EXACT nodes 315 best 11 total 6162 unresolved 0 seconds 0.503175
+window 33 EXACT nodes 312 best 19 total 6474 unresolved 0 seconds 0.51493
+window 34 EXACT nodes 227 best 15 total 6701 unresolved 0 seconds 0.52425
+window 35 EXACT nodes 204 best 19 total 6905 unresolved 0 seconds 0.532892
+window 36 EXACT nodes 61 best 15 total 6966 unresolved 0 seconds 0.536579
+BEST 49 goal 7 nodes 13
+window 37 EXACT nodes 15 best 49 total 6981 unresolved 0 seconds 0.537571
+DONE windows 0 38 unresolved 0

@@ -1,0 +1,29 @@
+seed goal 7 new goal 7 length 49 window 24 suffix XOR 0
+window 0 EXACT nodes 859 best 43 total 859 unresolved 0 seconds 0.054598
+window 1 EXACT nodes 450 best 43 total 1309 unresolved 0 seconds 0.0791757
+window 2 EXACT nodes 360 best 43 total 1669 unresolved 0 seconds 0.0998523
+window 3 EXACT nodes 369 best 43 total 2038 unresolved 0 seconds 0.12003
+window 4 EXACT nodes 296 best 43 total 2334 unresolved 0 seconds 0.133723
+BEST 49 goal 7 nodes 308
+window 5 EXACT nodes 434 best 49 total 2768 unresolved 0 seconds 0.1684
+window 6 EXACT nodes 1188 best 43 total 3956 unresolved 0 seconds 0.237151
+window 7 EXACT nodes 2442 best 43 total 6398 unresolved 0 seconds 0.379488
+window 8 EXACT nodes 4806 best 45 total 11204 unresolved 0 seconds 0.667045
+window 9 EXACT nodes 2347 best 45 total 13551 unresolved 0 seconds 0.812217
+window 10 EXACT nodes 1078 best 45 total 14629 unresolved 0 seconds 0.878147
+window 11 EXACT nodes 629 best 27 total 15258 unresolved 0 seconds 0.916778
+window 12 EXACT nodes 670 best 35 total 15928 unresolved 0 seconds 0.959529
+window 13 EXACT nodes 1375 best 45 total 17303 unresolved 0 seconds 1.04719
+window 14 EXACT nodes 3830 best 45 total 21133 unresolved 0 seconds 1.28685
+window 15 EXACT nodes 6497 best 45 total 27630 unresolved 0 seconds 1.73815
+window 16 EXACT nodes 7278 best 33 total 34908 unresolved 0 seconds 2.19499
+window 17 EXACT nodes 12578 best 33 total 47486 unresolved 0 seconds 2.99202
+window 18 EXACT nodes 18778 best 45 total 66264 unresolved 0 seconds 4.11123
+window 19 EXACT nodes 8832 best 45 total 75096 unresolved 0 seconds 4.65387
+window 20 EXACT nodes 5662 best 33 total 80758 unresolved 0 seconds 4.99878
+window 21 EXACT nodes 8210 best 33 total 88968 unresolved 0 seconds 5.50862
+window 22 EXACT nodes 10998 best 33 total 99966 unresolved 0 seconds 6.20537
+window 23 EXACT nodes 11859 best 33 total 111825 unresolved 0 seconds 6.90445
+window 24 EXACT nodes 17347 best 33 total 129172 unresolved 0 seconds 8.05016
+window 25 EXACT nodes 33795 best 37 total 162967 unresolved 0 seconds 10.169
+DONE windows 0 26 unresolved 0

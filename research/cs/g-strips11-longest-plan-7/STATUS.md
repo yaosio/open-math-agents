@@ -67,3 +67,6 @@ New n7 49-move witness (21 rules) from arbitrary-deletion lift of n6 optimum, in
 
 ### 02:55 UTC
 No >=51 witness. Exact 44-rule motif-template union excluded all 64 odd goals (74.15 s); structural phase/SCC bounds and 4-cube path catalogue validated, but catalogue pilots do not yet beat simple bounds. See PHASES-AND-SURGERY.md. Near50 pilot recovered previous witness only; old checkpoint is not exhaustive. Targeted DAG-window detours now running with exact layer matching. Global goal1/3/5 and guided 3/5 searches still active; 3-monotone coordinate searches capped or pending. Do not infer impossibility from the incomplete runs.
+
+### 02:58 UTC
+Paper50 translated-suffix DAG surgery: all 1,491 window/bit families (widths2,4,8,12,16) exhausted in aggregate 0.816 s internal elapsed, 12,502 visits. No 51. New49 lift window widths through16 all exact excluded in ~2.4s. Wider windows in progress. See DAG-SURGERY-RESULTS.md.
