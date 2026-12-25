@@ -1,0 +1,3 @@
+candidate pool 1572 incumbent 76 max remove 16 vars 75404 clauses 297815
+budget 20000 SAT None seconds 7.810904445999768
+budget 150000 SAT None seconds 52.54104477100191

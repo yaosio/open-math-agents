@@ -1,0 +1,3 @@
+parent 165 n 8 target 77 variables 7021 clauses 405809
+budget 10000 SAT None seconds 4.387460493002436
+budget 120000 SAT None seconds 35.292130490001

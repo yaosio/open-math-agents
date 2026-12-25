@@ -107,3 +107,23 @@ witness equal-code is NOT answer; keep separate and verify scalar.
 Piecewise affine trials partial UNSAT/UNKNOWN, multicolumn candidate
 trial no positive. No solution. Current repo archive head ca45b8e9
 for projection methods; latest capacity work needs archive.
+
+15:50 UTC: K12 complete exact no gain, final 6.20s (repeat5.73)
+59,737 groups after same1572 low blocker words as K11. Broad K13
+capped; sorted/staged candidate pool16020, r6 histogram and final
+search capped UNKNOWN. K11 neutral exact no exchange. Generic M<=512
+filters 180 controls;352 K13 63600->33744 candidates in Hall+hist
+(only prefilter, no exact K13). Binary gain SAT comparator 3844
+controls, 75404 vars/297815 clauses vs193496/511809; both broad
+pool searches UNKNOWN, pool guided tabu only4 conflicts. Puncture
+and quinary contraction approaches in CONSTRUCTIVE-ALTERNATIVES.md,
+no positive. Showing practical research value but repeated independent
+construction families fail. Consider pivot to a genuinely more
+tractable file-checked task after final checkpoint/lease release
+rather than extending blind local radius indefinitely. Other monitors
+15:30/15:46 unchanged. Heartbeat15:44 HTTP200, next15:51.
+15:51 UTC: wrapped current quaternary research. All candidate answer
+files absent; no new positive. K12 exact, K13 UNKNOWN. Final
+FINAL-HANDOFF.md and reproducible methods saved. No need to repeat
+searches or resume unless owner requests. Prepare next tractable
+CS positive problem after literature/prior/actual checker checks.

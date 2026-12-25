@@ -113,3 +113,35 @@ The final connected-union search had ZERO groups, exact no gain,
 local refutation via necessary fixed-point pruning, not a global
 refutation and not a positive code. All file comparisons and initial
 candidate population are archived or reproducible via source.
+
+15:42 UTC: K12 (8,5)76 completed exactly. Cascade after the 6,120
+word histogram result left 1,572 words (the EXACT same set as K11's
+pre-final pool, all 240 four-blocker and 1,332 five-blocker words).
+Final exact support/tail2 search: 59,737 representative unions,
+no saturated viability, 6.20041s (second repeat5.73232s). Total
+preprocessing longer because 126 candidate histogram nodes hit
+a cap and were kept; absence of gain still completely verified
+by subsequent uncapped local exact search. K13 staged Hall+tail2+
+tail3+histogram (5 missing) reduced 64k to 16,020 words, same
+pool as K11's three-missing stage. Raising missing budget6 did not
+finish within110s, final radius13 search capped, UNKNOWN. Do not
+imply exact K13. The 76 code has no nontrivial equal-size exchange
+within K9,10,11 under exact pair-support/tail2 search; no strict
+Hall used for neutral exchange (not valid there). Minimum outside
+blocker degree4 ensures nontrivial inclusion-minimal neutral move
+has >=2 candidates, so the two-support condition remains necessary.
+
+Generic 512-bit version transfers to arbitrary incumbent size <=512;
+180 independent controls pass. On (8,4)352 K13 candidate pool
+63,600 ->37,704 by Hall, ->33,744 by histogram, then fixed point.
+Hall matching phase .0124s over222 symmetry representatives,
+histogram .211s over125 tests; orbit indexing overhead excluded.
+This is a prefilter, NOT an exact K13 impossibility.
+
+Binary gain SAT on the low-blocker 1572 candidate pool plus 76
+incumbent: explicitly chosen outside words > removed incumbent
+words via balanced binary adders instead of huge sequential
+cardinality. 75,404 vars/297,815 clauses vs direct 193,496/511,809
+for <=16 removed baseline. Exhaustive 3844 comparator assignments
+pass. Both methods capped UNKNOWN for broader repair; no solution.
+Guided pool tabu best4 conflicts at target77; no gain.
