@@ -1,0 +1,27 @@
+BEST 14 nodes 1 rawrules 14 start 69 goal 107 seconds 0.000111507
+BEST 15 nodes 5 rawrules 14 start 90 goal 127 seconds 0.000458709
+BEST 16 nodes 9 rawrules 14 start 23 goal 54 seconds 0.000868694
+BEST 17 nodes 15 rawrules 15 start 118 goal 6 seconds 0.00249278
+BEST 19 nodes 66 rawrules 16 start 66 goal 107 seconds 0.0054041
+BEST 20 nodes 140 rawrules 15 start 16 goal 117 seconds 0.00790414
+BEST 22 nodes 391 rawrules 14 start 7 goal 91 seconds 0.015862
+BEST 25 nodes 1411 rawrules 15 start 114 goal 110 seconds 0.0477863
+tried 6204 strong 5000 unique 5000 best 25 mean rules 14.6558 elapsed 0.157033
+BEST 26 nodes 6030 rawrules 14 start 90 goal 63 seconds 0.188286
+tried 12360 strong 10000 unique 10000 best 26 mean rules 14.6574 elapsed 0.307296
+tried 18551 strong 15000 unique 15000 best 26 mean rules 14.6545 elapsed 0.458434
+tried 24738 strong 20000 unique 20000 best 26 mean rules 14.6554 elapsed 0.608052
+tried 31007 strong 25000 unique 25000 best 26 mean rules 14.655 elapsed 0.761074
+tried 37187 strong 30000 unique 30000 best 26 mean rules 14.6563 elapsed 0.910588
+tried 43425 strong 35000 unique 35000 best 26 mean rules 14.6558 elapsed 1.08549
+tried 49633 strong 40000 unique 40000 best 26 mean rules 14.6565 elapsed 1.23394
+tried 55892 strong 45000 unique 45000 best 26 mean rules 14.659 elapsed 1.39035
+tried 62006 strong 50000 unique 50000 best 26 mean rules 14.658 elapsed 1.52555
+tried 68275 strong 55000 unique 55000 best 26 mean rules 14.6576 elapsed 1.64021
+tried 74462 strong 60000 unique 60000 best 26 mean rules 14.6576 elapsed 1.77392
+tried 80686 strong 65000 unique 65000 best 26 mean rules 14.6578 elapsed 1.90628
+BEST 28 nodes 67482 rawrules 14 start 76 goal 14 seconds 1.966
+tried 86901 strong 70000 unique 70000 best 28 mean rules 14.6591 elapsed 2.0262
+tried 93099 strong 75000 unique 75000 best 28 mean rules 14.6581 elapsed 2.13756
+tried 99289 strong 80000 unique 80000 best 28 mean rules 14.6588 elapsed 2.24542
+UNKNOWN heuristic strong 80576 unique 80576 best 28 guard checks 4436568 removed 4064878 mean rules 14.6588 seconds 2.25758

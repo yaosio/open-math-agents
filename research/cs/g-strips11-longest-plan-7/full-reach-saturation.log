@@ -1,0 +1,4 @@
+guide-scc-rewire49.rules allowed rules 68 exact canonical subgraphs 208851911573504000 counts [32, 8, 4, 2, 4, 4, 2, 730, 32, 730, 32, 2, 4, 730]
+guide-fw-4.rules allowed rules 68 exact canonical subgraphs 208851911573504000 counts [4, 2, 4, 730, 2, 730, 4, 4, 32, 2, 32, 730, 32, 8]
+guide-lift-3.rules allowed rules 81 exact canonical subgraphs 152461895448657920000 counts [16, 4, 16, 730, 16, 730, 16, 4, 2, 730, 4, 730, 32, 2]
+guide-scc-8-4-7-46.rules allowed rules 68 exact canonical subgraphs 208851911573504000 counts [32, 8, 4, 730, 4, 4, 32, 2, 2, 730, 32, 2, 4, 730]

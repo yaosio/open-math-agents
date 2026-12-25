@@ -1,0 +1,4 @@
+saturated-guide-scc-rewire49.rules direct autos 1 reverse autos 0 reachable odd 5426 parity cut 586 SCC cut 0 remaining pairs 4840 orbits 4840 starts 110 SCC sizes {74: 1, 28: 1, 8: 1, 2: 1, 12: 1, 4: 1}
+saturated-guide-fw-4.rules direct autos 1 reverse autos 0 reachable odd 6010 parity cut 290 SCC cut 0 remaining pairs 5720 orbits 5720 starts 110 SCC sizes {86: 1, 16: 2, 8: 1, 2: 1}
+saturated-guide-lift-3.rules direct autos 4 reverse autos 0 reachable odd 5744 parity cut 624 SCC cut 0 remaining pairs 5120 orbits 1896 starts 41 SCC sizes {80: 1, 28: 1, 12: 1, 4: 2}
+saturated-guide-scc-8-4-7-46.rules direct autos 1 reverse autos 0 reachable odd 5502 parity cut 552 SCC cut 0 remaining pairs 4950 orbits 4950 starts 110 SCC sizes {76: 1, 26: 1, 6: 1, 2: 2, 12: 1, 4: 1}

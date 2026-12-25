@@ -1,0 +1,12 @@
+guide-scc-rewire49.rules feedback max 0 constraints 14 coarse 322 threshold bound result 322 affine calls 2
+guide-scc-rewire49.rules feedback max 1 constraints 37 coarse 322 threshold bound result 322 affine calls 2
+guide-scc-rewire49.rules feedback max 2 constraints 306 coarse 322 threshold bound result 322 affine calls 2
+guide-fw-4.rules feedback max 0 constraints 14 coarse 322 threshold bound result 322 affine calls 2
+guide-fw-4.rules feedback max 1 constraints 32 coarse 322 threshold bound result 322 affine calls 2
+guide-fw-4.rules feedback max 2 constraints 246 coarse 322 threshold bound result 322 affine calls 2
+guide-lift-3.rules feedback max 0 constraints 14 coarse 322 threshold bound result 322 affine calls 2
+guide-lift-3.rules feedback max 1 constraints 30 coarse 322 threshold bound result 322 affine calls 2
+guide-lift-3.rules feedback max 2 constraints 220 coarse 322 threshold bound result 322 affine calls 2
+strong-minimal-best-68.rules feedback max 0 constraints 15 coarse 279 threshold bound result 278 affine calls 2
+strong-minimal-best-68.rules feedback max 1 constraints 184 coarse 86 threshold bound result 51 affine calls 4
+strong-minimal-best-68.rules feedback max 2 constraints 1276 coarse 86 threshold bound result 51 affine calls 4

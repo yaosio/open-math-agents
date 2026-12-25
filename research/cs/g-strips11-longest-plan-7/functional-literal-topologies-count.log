@@ -1,0 +1,14 @@
+2 rooted trees 1 components 1 graphs 1 no 2cycles 0 time 7.312999878195114e-05
+3 rooted trees 2 components 2 graphs 2 no 2cycles 1 time 0.00019122699814033695
+4 rooted trees 4 components 5 graphs 6 no 2cycles 2 time 0.00027343100009602495
+5 rooted trees 9 components 11 graphs 13 no 2cycles 5 time 0.0003726600007212255
+6 rooted trees 20 components 31 graphs 40 no 2cycles 16 time 0.0007610430002387147
+7 rooted trees 48 components 77 graphs 100 no 2cycles 42 time 0.0015685660000599455
+8 rooted trees 115 components 214 graphs 291 no 2cycles 126 time 0.004020969998236978
+9 rooted trees 286 components 576 graphs 797 no 2cycles 363 time 0.013417613998171873
+10 rooted trees 719 components 1592 graphs 2273 no 2cycles 1057 time 0.03512816500006011
+11 rooted trees 1842 components 4375 graphs 6389 no 2cycles 3049 time 0.11955024100097944
+12 rooted trees 4766 components 12183 graphs 18264 no 2cycles 8871 time 0.2970768949999183
+13 rooted trees 12486 components 33864 graphs 51916 no 2cycles 25615 time 0.8607727159978822
+14 rooted trees 32973 components 94741 graphs 148666 no 2cycles 74218 time 2.450751519998448
+component number distribution no2 Counter({1: 64879, 2: 8983, 3: 348, 4: 8})

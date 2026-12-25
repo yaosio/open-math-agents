@@ -1,0 +1,8 @@
+saturated-guide-scc-rewire49.rules canonical graphs 208851911573504000
+saturated-guide-fw-4.rules canonical graphs 208851911573504000
+intersection sum 0 0 250484880293701968
+intersection sum 0 1 5291763896661192
+intersection sum 1 0 5291763896661192
+intersection sum 1 1 293916148258472576
+group 1290240 per-transform mass 417703823147008000 intersection denominator 554984556345496928 seconds 0.322804
+rigorous symmetry union lower 405626671907578576225339 upper 538938180777195601920000 fraction of raw upper 0.7526404444432379 amplification vs two raw boxes 971086.8070384433

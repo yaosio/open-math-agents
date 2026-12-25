@@ -1,0 +1,21 @@
+BEST 14 nodes 1 rawrules 14 start 23 goal 58 seconds 9.7837e-05
+BEST 17 nodes 3 rawrules 14 start 127 goal 43 seconds 0.000309565
+BEST 18 nodes 142 rawrules 14 start 112 goal 124 seconds 0.00559223
+BEST 20 nodes 182 rawrules 16 start 9 goal 72 seconds 0.00678329
+BEST 23 nodes 187 rawrules 14 start 3 goal 73 seconds 0.0075998
+BEST 24 nodes 867 rawrules 14 start 11 goal 42 seconds 0.0231375
+BEST 28 nodes 1147 rawrules 14 start 19 goal 118 seconds 0.0272952
+BEST 29 nodes 1633 rawrules 14 start 19 goal 54 seconds 0.0394944
+BEST 41 nodes 1812 rawrules 14 start 124 goal 102 seconds 0.0435301
+tried 6725 strong 6392 unique 5000 best 41 mean rules 14.4566 elapsed 0.132149
+tried 13783 strong 13099 unique 10000 best 41 mean rules 14.4883 elapsed 0.234116
+tried 21356 strong 20277 unique 15000 best 41 mean rules 14.5146 elapsed 0.34423
+tried 29486 strong 28002 unique 20000 best 41 mean rules 14.5267 elapsed 0.45188
+tried 38069 strong 36153 unique 25000 best 41 mean rules 14.5329 elapsed 0.566831
+tried 46980 strong 44624 unique 30000 best 41 mean rules 14.5391 elapsed 0.672881
+tried 56214 strong 53419 unique 35000 best 41 mean rules 14.5471 elapsed 0.809301
+tried 65756 strong 62506 unique 40000 best 41 mean rules 14.5503 elapsed 0.936779
+tried 75680 strong 71947 unique 45000 best 41 mean rules 14.5543 elapsed 1.11151
+tried 85685 strong 81461 unique 50000 best 41 mean rules 14.5581 elapsed 1.22883
+tried 95667 strong 90902 unique 55000 best 41 mean rules 14.5601 elapsed 1.35515
+UNKNOWN heuristic strong 95023 unique 57185 best 41 guard checks 2526281 removed 1373563 mean rules 14.5608 seconds 1.41058
