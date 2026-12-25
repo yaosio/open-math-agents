@@ -1,0 +1,14 @@
+AUT 5 size 24
+BEST 10 type 5 graph 12301664
+BEST 11 type 5 graph 12301739
+BEST 13 type 5 graph 12302168
+BEST 15 type 5 graph 14255289
+BEST 16 type 5 graph 14255418
+BEST 17 type 5 graph 24004585
+BEST 19 type 5 graph 24007364
+BEST 20 type 5 graph 33713587
+BEST 21 type 5 graph 33800833
+BEST 22 type 5 graph 229025912
+BEST 24 type 5 graph 229025962
+PART 5 count 244140625 dag 0 functional 0 freebit 0 goalcut 96347352 envcut 13525 refined 103289 refinedqueries 1936498 capcut 280639 capqueries 2641828 goalqueries 1339642 symmetry 147284497 checked 111323 observed 24 seconds 0.354252
+DONE 5 6 graphs 244140625 dag 0 functional 0 freebit 0 goalcut 96347352 envcut 13525 refined 103289 refinedqueries 1936498 capcut 280639 capqueries 2641828 goalqueries 1339642 symmetry 147284497 checked 111323 centers 186217 skips 1153425 observed 24 seconds 0.354525

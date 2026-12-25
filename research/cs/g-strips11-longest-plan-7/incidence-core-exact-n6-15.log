@@ -1,0 +1,23 @@
+AUT 15 size 8
+BEST 2 type 15 graph 177233144
+BEST 4 type 15 graph 177233145
+BEST 6 type 15 graph 177233146
+BEST 7 type 15 graph 177233227
+BEST 8 type 15 graph 177234134
+BEST 9 type 15 graph 177241003
+BEST 10 type 15 graph 177646583
+BEST 11 type 15 graph 177646590
+BEST 13 type 15 graph 177882770
+BEST 14 type 15 graph 178302690
+BEST 15 type 15 graph 178342985
+BEST 16 type 15 graph 178814730
+BEST 17 type 15 graph 179196178
+BEST 18 type 15 graph 568066546
+BEST 19 type 15 graph 568066554
+BEST 20 type 15 graph 959425005
+BEST 21 type 15 graph 1760738814
+BEST 22 type 15 graph 2890324922
+BEST 23 type 15 graph 2890325048
+BEST 25 type 15 graph 2896485915
+FOUND 25 goal 13 actions 15
++1>-1 +5>+1 -1>-2 +4>+2 +1>-3 -6>-3 -4>+3 +3>-4 -5>+4 +6>+4 +2>-5 +4>-5 -3>+5 -3>-6 +4>+6 

@@ -1,0 +1,13 @@
+AUT 3 size 4
+BEST 9 type 3 graph 81194684
+BEST 12 type 3 graph 81194857
+BEST 13 type 3 graph 81200982
+BEST 14 type 3 graph 81200985
+BEST 15 type 3 graph 81255863
+BEST 16 type 3 graph 81256157
+BEST 17 type 3 graph 81409282
+BEST 18 type 3 graph 81562223
+BEST 19 type 3 graph 82524807
+BEST 20 type 3 graph 83400840
+PART 3 count 172265625 dag 0 functional 0 freebit 0 goalcut 142066413 envcut 24335 refined 186508 refinedqueries 2692214 capcut 1556072 capqueries 7068286 goalqueries 1575573 symmetry 28289037 checked 143260 observed 20 seconds 1.07812
+DONE 3 4 graphs 172265625 dag 0 functional 0 freebit 0 goalcut 142066413 envcut 24335 refined 186508 refinedqueries 2692214 capcut 1556072 capqueries 7068286 goalqueries 1575573 symmetry 28289037 checked 143260 centers 269912 skips 1305661 observed 20 seconds 1.0784

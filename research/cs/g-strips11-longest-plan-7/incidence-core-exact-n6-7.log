@@ -1,0 +1,11 @@
+AUT 7 size 4
+BEST 8 type 7 graph 33113438
+BEST 9 type 7 graph 33212448
+BEST 10 type 7 graph 33477048
+BEST 11 type 7 graph 105823333
+BEST 13 type 7 graph 105844988
+BEST 14 type 7 graph 105845388
+BEST 15 type 7 graph 322497732
+BEST 16 type 7 graph 322497857
+PART 7 count 651015225 dag 0 functional 0 freebit 0 goalcut 620415341 envcut 32512 refined 871035 refinedqueries 13500923 capcut 2146504 capqueries 18272850 goalqueries 9196680 symmetry 26486450 checked 1063383 observed 16 seconds 3.98567
+DONE 7 8 graphs 651015225 dag 0 functional 0 freebit 0 goalcut 620415341 envcut 32512 refined 871035 refinedqueries 13500923 capcut 2146504 capqueries 18272850 goalqueries 9196680 symmetry 26486450 checked 1063383 centers 2172601 skips 7024079 observed 16 seconds 3.98946

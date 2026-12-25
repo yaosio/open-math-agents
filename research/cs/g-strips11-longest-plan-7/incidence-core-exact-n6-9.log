@@ -1,0 +1,18 @@
+AUT 9 size 2
+BEST 6 type 9 graph 24853919
+BEST 7 type 9 graph 24853920
+BEST 8 type 9 graph 24854000
+BEST 9 type 9 graph 24854171
+BEST 10 type 9 graph 24854900
+BEST 11 type 9 graph 25705491
+BEST 12 type 9 graph 26481994
+BEST 14 type 9 graph 29762494
+BEST 16 type 9 graph 29775616
+BEST 17 type 9 graph 31415199
+BEST 18 type 9 graph 162005872
+BEST 20 type 9 graph 338948953
+BEST 21 type 9 graph 435793464
+BEST 22 type 9 graph 436023839
+BEST 25 type 9 graph 440068830
+FOUND 25 goal 32 actions 15
++3>-1 -2>+1 +1>-2 -4>+2 +5>+2 -6>-3 +4>+3 +4>-4 -1>+4 +5>-5 +6>+5 -3>-6 -5>-6 +2>+6 +5>+6 

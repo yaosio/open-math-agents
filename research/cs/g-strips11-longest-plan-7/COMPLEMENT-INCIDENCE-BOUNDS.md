@@ -29,3 +29,124 @@ r4 all771291 base core graphs, only316 phase graph sequences survive diameter/st
 
 ## Exact disjoint graph-family count
 Count weighted weak-connected canonical local guard graphs inside bins via inclusion-exclusion. Sum over incidence topology with edge-label and sign orientation factor 7!2^7 / (vertex automorphisms * parallel-edge factorials * loop flip factors). Actual conditional weak partition unique so all different incidence topology classes disjoint as labeled graph sets. Count overlap with conditional DAG via source-set recurrence for bin with p full complementary pairs and q remaining singles. Full independent variable-component connected graph recurrence agrees with incidence sum and connected-DAG incidence sum for all n<=7. Exact broader bridge-block+rank<=2 count with D table excludes751/1211 connected incidence types. Connected rank<=2 mass123,605,801,700,865,211,762,176. Include proven conditional DAG class and disconnected graphs, subtract overlaps exactly: **4,185,248,749,516,717,248,645,567,618,032** distinct labeled graphs excluded (3.429266473887824e-10 of unrestricted uniform canonical graphs). This absolute graph count is distinct from earlier graph-goal orbit exclusion estimates. Do not add overlapping other bounds.
+
+## General earliest-trigger bridge theorem (11:27 UTC)
+
+In the bridge-block rearrangement above, consider a core segment before
+the next inward activation of an incident bridge. Choose a guard
+literal that permits that inward activation (or an unconditional
+rule). Move the activation, including its own delayed external
+excursion if initially inward, to the earliest moment after the
+previous inward event when this chosen guard is true. The external
+subtree action sequence is independent of internal block variables,
+and can move with this event; the favorable inward orientation only
+enables additional block moves, so all original subsequent block
+actions remain legal. Earlier activating a bridge does not disable
+any other core guard. This reorders, not shortens, the original
+geodesic; every segment is still shortest within its frozen slice.
+
+If the selected guard is a boundary literal or unconditional, it is
+constant in the core segment, so the activation can occur immediately.
+If the selected guard is an internal variable's literal, it is false
+until the final core move before activation. All prior moves in the
+segment therefore freeze that internal variable, yielding a planning
+system on the remaining internal variable edges. Its conditional
+edges are still internal to the partition obtained by deleting that
+variable's edge; frozen true-literal guards become unconditional.
+The phase length is at most 1 plus the diameter bound on the smaller
+partition. This can be applied recursively (strictly fewer variables).
+
+For a bridgeless core B of r edges and k incident bridges, let D(B)
+bound its raw frozen diameter (conditional edges may be any subset
+within its bins). Define
+  P(B)=min(D(B),1+max over internal variable edges e of D(B-e)),
+with P(empty)=0. Then total internal moves in the selected block
+are at most D(B)+k P(B), rather than (k+1)D(B).
+The global bound is 2b+sum_B[D(B)+deg_B P(B)]. This also applies to
+disconnected projected partitions by summing their component bounds.
+The proof uses exact geodesic rearrangement, not a heuristic. In
+particular no assumption that a short arbitrary literal-activation
+route can reach the final goal is needed.
+
+Using the previous rank-two frozen diameter table and known smaller
+general bounds, plus exact rank3 four-core raw max 10,15,14 in the
+three completed templates, this refutes 103 additional connected
+seven-variable incidence topology shapes (45 rank3,45 rank4,12 rank5,
+1 rank6), beyond the previous 751. Exact disjoint labeled count of
+these new shapes minus their conditional-DAG overlap:
+384,926,423,071,635,735,774,393,070,448. Separately the 38 rank3
+bridgeless topology proof adds 52,546,545,150,489,600 non-DAG labeled
+graphs. There are now 892 of 1211 shapes excluded by these particular
+structural theorems, 319 still not covered. (These are topology classes,
+not percentages of uniformly sampled graphs or global goal pairs.)
+The residual bridged rank3 shapes number 100, with core r5/k2 or
+r6/k1. Independent 3000 random raw subgraph/slice topology tests,
+158705 exact BFS endpoint distances, all passed.
+
+The threshold for a raw bridgeless core of r5 to settle its r5/k2
+bridge templates is to show D<=18; early trigger projects to rank2
+r4 cap13. For r6 cores, projected phase caps are 18,20,24; respective
+D targets <=30,28,24. A target above the maximum projected diameter
+forces use of all internal variables, even if below the generic
+L(r-1). This motivates core-restricted exact search, with raw
+configurations (not just weak-connected bins) and goal-conditioned
+minimal rule bounds. A high-diameter raw core witness is not itself
+a seven-variable 51 example.
+
+### Attachment-local triggers and exact core projections
+
+The preceding max over deleted core edges can be limited to the edges
+incident to the specific attachment bin of each bridge: its inward
+rule's guard is an internal literal in that bin. If the bin contains
+no internal literals, an activation can occur without internal moves.
+This gives a bridge-specific phase cap P(B,j). Independent general
+early-trigger controls and the exact projection bound permit searching
+raw core graph families at thresholds below the generic L(r-1):
+if threshold exceeds every edge-deleted projected bound, every core
+variable must change. We can therefore use reach-minimality,
+signed-symmetry and terminal occurrence-cap pruning on raw graph
+configurations including disconnected conditional subgraphs within
+bins. With a fixed topology, test every subset of low-count variables
+against the recursive bound on the edge-deleted projected topology,
+rather than just the globally sorted window counts.
+
+All 9 rank3 core templates on five variables and all 21 on six were
+investigated at the specific sufficient thresholds. Six of the nine
+r5 and seventeen of the twenty-one r6 templates have now been
+**exhaustively** refuted at those thresholds, raw configurations
+including split bins; the remaining seven yielded smaller-core
+counterexamples to their requested upper bound, not 51 witnesses.
+Small templates use incidence_core_small_solver.cpp and the larger
+ones use incidence_core_large_boxes.py and incidence_core_large_solver.cpp
+with exact orbit, row-domain and macro proofs. The proof counts and
+thresholds are in the actual logs; no cap results included as exact.
+Recount (incidence_core_bound_recount.py): 176 additional topology
+types beyond the initial 751, including 118 rank3 (rather than45
+from earliest-trigger alone), 45 rank4,12 rank5,1 rank6. Together
+with the 38 bridgeless rank3 result, 965 of the 1211 topology types
+are now excluded through this structural partition. ONLY 27 of
+the 145 initially residual bridged rank3 remain; their conservative
+upper bounds are 59,61,65. New non-DAG labeled graph count from
+these 176 types is 384926430753780862542689153648; do not double
+count the earlier 103. This is a restricted classification, not
+a near-complete global proof weighted by graph count.
+
+Constructive test: 25 exact/heuristic high core guides from these
+specific templates, all 35,026 possible one/two-leaf update
+choices with trigger in the same actual conditional bin and resets
+unconditional, all-start BFS center search, best29, no51. This
+only rules out the sampled guides and prescribed lifts. Do not
+repeat blindly. See incidence_core_lift.cpp and logs.
+
+Next potential phase shortcut: every effective inward activation
+must convert at least one previously conditional core row to
+unconditional; an activation with no new update cannot separate
+two core phases. For r5/k2 both updates are necessary (one-phase
+break bound D5+P5+4<=47); for r6/k1 at least one update necessary
+(D6+2<=41). Thus the final core graph has at least k distinct
+unconditional rows, in the actual attachment bins. One can seek
+lower raw maxima under this condition, but must preserve those
+unconditional rows when minimizing graphs. Only conditional
+rules are then required to have exclusive uses / be essential.
+The unrestricted minimality cap cannot be used blindly for
+protected unconditionals. This has not yet been checked.

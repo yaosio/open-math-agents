@@ -1,0 +1,16 @@
+PART 0 raw 1279488 nodes 17818 seconds 0.0224268
+PART 1 raw 1279488 nodes 13359 seconds 0.0382273
+PART 2 raw 1399440 nodes 56233 seconds 0.124638
+PART 3 raw 1492736 nodes 24048 seconds 0.15116
+PART 4 raw 2998800 nodes 273493 seconds 0.344139
+PART 5 raw 3198720 nodes 123635 seconds 0.39569
+PART 6 raw 3411968 nodes 41193 seconds 0.410251
+PART 7 raw 6854400 nodes 157090 seconds 0.491905
+PART 8 raw 7140000 nodes 364 seconds 0.492096
+PART 9 raw 7996800 nodes 128111 seconds 0.563948
+PART 10 raw 8330000 nodes 1 seconds 0.563994
+PART 11 raw 17136000 nodes 420540 seconds 0.810937
+PART 12 raw 17850000 nodes 306451 seconds 1.01786
+PART 13 raw 18278400 nodes 326003 seconds 1.13288
+PART 14 raw 19040000 nodes 1 seconds 1.1329
+DONE 0 15 nodes 1888340 macro 864506 essential 184318 slots 551137 corridor 250 lowcut 0 upcut 198572 raw 117686240 seconds 1.13291

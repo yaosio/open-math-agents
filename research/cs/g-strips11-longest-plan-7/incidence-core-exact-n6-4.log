@@ -1,0 +1,15 @@
+AUT 4 size 16
+BEST 8 type 4 graph 2520414
+BEST 9 type 4 graph 2520489
+BEST 10 type 4 graph 2520918
+BEST 11 type 4 graph 2567318
+BEST 12 type 4 graph 2927168
+BEST 13 type 4 graph 12692793
+BEST 14 type 4 graph 14255293
+BEST 16 type 4 graph 24005292
+BEST 17 type 4 graph 24099368
+BEST 18 type 4 graph 33786533
+BEST 19 type 4 graph 72927167
+BEST 20 type 4 graph 229083408
+PART 4 count 244140625 dag 0 functional 0 freebit 0 goalcut 135407891 envcut 23888 refined 110684 refinedqueries 2645474 capcut 520298 capqueries 4364878 goalqueries 1933922 symmetry 107934127 checked 143737 observed 20 seconds 0.458098
+DONE 4 5 graphs 244140625 dag 0 functional 0 freebit 0 goalcut 135407891 envcut 23888 refined 110684 refinedqueries 2645474 capcut 520298 capqueries 4364878 goalqueries 1933922 symmetry 107934127 checked 143737 centers 272932 skips 1660990 observed 20 seconds 0.45837

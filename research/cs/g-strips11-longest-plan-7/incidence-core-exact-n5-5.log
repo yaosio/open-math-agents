@@ -1,0 +1,19 @@
+AUT 5 size 12
+BEST 2 type 5 graph 5577701
+BEST 4 type 5 graph 5577702
+BEST 5 type 5 graph 5577703
+BEST 6 type 5 graph 5577784
+BEST 7 type 5 graph 5578655
+BEST 8 type 5 graph 5578657
+BEST 9 type 5 graph 5637582
+BEST 10 type 5 graph 5695886
+BEST 11 type 5 graph 6287000
+BEST 12 type 5 graph 7009303
+BEST 13 type 5 graph 49675295
+BEST 14 type 5 graph 51505902
+BEST 16 type 5 graph 178221497
+BEST 17 type 5 graph 187551302
+BEST 18 type 5 graph 187551950
+BEST 19 type 5 graph 211305888
+FOUND 19 goal 19 actions 13
++1>-1 -2>+1 +1>-2 +3>+2 +4>+2 -1>-3 +2>+3 -1>-4 -5>-4 +2>+4 +5>+4 -4>-5 -5>+5 

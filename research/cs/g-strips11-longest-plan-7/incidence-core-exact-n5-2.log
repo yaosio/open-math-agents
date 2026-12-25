@@ -1,0 +1,12 @@
+AUT 2 size 8
+BEST 3 type 2 graph 1041507
+BEST 5 type 2 graph 1041508
+BEST 6 type 2 graph 1041749
+BEST 8 type 2 graph 1042973
+BEST 9 type 2 graph 1141962
+BEST 10 type 2 graph 1142198
+BEST 11 type 2 graph 10068763
+BEST 12 type 2 graph 34147407
+BEST 13 type 2 graph 34147557
+PART 2 count 72335025 dag 0 functional 0 freebit 0 goalcut 39551605 envcut 177 refined 89469 refinedqueries 2470785 capcut 172822 capqueries 2840253 goalqueries 2072780 symmetry 32253031 checked 267921 observed 13 seconds 0.413469
+DONE 2 3 graphs 72335025 dag 0 functional 0 freebit 0 goalcut 39551605 envcut 177 refined 89469 refinedqueries 2470785 capcut 172822 capqueries 2840253 goalqueries 2072780 symmetry 32253031 checked 267921 centers 487641 skips 1585139 observed 13 seconds 0.414183

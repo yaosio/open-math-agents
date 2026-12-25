@@ -1,0 +1,13 @@
+AUT 1 size 8
+BEST 7 type 1 graph 1148287
+BEST 8 type 1 graph 1760957
+BEST 9 type 1 graph 1877332
+BEST 10 type 1 graph 1880834
+BEST 11 type 1 graph 1882098
+BEST 12 type 1 graph 1882273
+BEST 13 type 1 graph 2648712
+BEST 14 type 1 graph 5564635
+BEST 15 type 1 graph 5717563
+BEST 17 type 1 graph 17966112
+PART 1 count 19140625 dag 0 functional 0 freebit 0 goalcut 10749329 envcut 2950 refined 31190 refinedqueries 666727 capcut 88594 capqueries 850375 goalqueries 536899 symmetry 8200614 checked 67948 observed 17 seconds 0.133078
+DONE 1 2 graphs 19140625 dag 0 functional 0 freebit 0 goalcut 10749329 envcut 2950 refined 31190 refinedqueries 666727 capcut 88594 capqueries 850375 goalqueries 536899 symmetry 8200614 checked 67948 centers 115462 skips 421437 observed 17 seconds 0.133377

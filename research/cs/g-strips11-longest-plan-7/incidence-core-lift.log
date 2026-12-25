@@ -1,0 +1,39 @@
+BEST 11 guide 0 node 1
+BEST 12 guide 0 node 25
+BEST 13 guide 0 node 96
+BEST 14 guide 0 node 104
+BEST 15 guide 0 node 105
+BEST 16 guide 0 node 244
+BEST 17 guide 0 node 418
+BEST 21 guide 0 node 484
+GUIDE 0 core 5 options 72 nodes 2628 best 21 seconds 0.00222701
+GUIDE 1 core 5 options 112 nodes 6328 best 21 seconds 0.00768137
+BEST 22 guide 2 node 9494
+GUIDE 2 core 5 options 180 nodes 16290 best 22 seconds 0.0197041
+BEST 23 guide 3 node 25637
+GUIDE 3 core 5 options 80 nodes 3240 best 23 seconds 0.022925
+GUIDE 4 core 5 options 80 nodes 3240 best 23 seconds 0.0255171
+BEST 26 guide 5 node 31728
+GUIDE 5 core 6 options 140 nodes 140 best 26 seconds 0.0256741
+GUIDE 6 core 6 options 76 nodes 76 best 26 seconds 0.025918
+GUIDE 7 core 6 options 76 nodes 76 best 26 seconds 0.0260402
+BEST 28 guide 8 node 32172
+GUIDE 8 core 6 options 196 nodes 196 best 28 seconds 0.0263691
+GUIDE 9 core 6 options 404 nodes 404 best 28 seconds 0.0267942
+GUIDE 10 core 6 options 108 nodes 108 best 28 seconds 0.0268758
+GUIDE 11 core 6 options 108 nodes 108 best 28 seconds 0.0270186
+GUIDE 12 core 6 options 404 nodes 404 best 28 seconds 0.0275515
+GUIDE 13 core 6 options 108 nodes 108 best 28 seconds 0.0276487
+GUIDE 14 core 6 options 84 nodes 84 best 28 seconds 0.0277827
+GUIDE 15 core 6 options 140 nodes 140 best 28 seconds 0.0279795
+GUIDE 16 core 6 options 200 nodes 200 best 28 seconds 0.0282555
+GUIDE 17 core 6 options 108 nodes 108 best 28 seconds 0.0283692
+GUIDE 18 core 6 options 408 nodes 408 best 28 seconds 0.0287673
+BEST 29 guide 19 node 34379
+GUIDE 19 core 6 options 200 nodes 200 best 29 seconds 0.028989
+GUIDE 20 core 6 options 108 nodes 108 best 29 seconds 0.0291496
+GUIDE 21 core 6 options 76 nodes 76 best 29 seconds 0.0292247
+GUIDE 22 core 6 options 88 nodes 88 best 29 seconds 0.029361
+GUIDE 23 core 6 options 72 nodes 72 best 29 seconds 0.0294499
+GUIDE 24 core 6 options 196 nodes 196 best 29 seconds 0.0298088
+DONE guides 25 candidate graphs 35026 centers 106301 best 29

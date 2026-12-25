@@ -1,0 +1,17 @@
+AUT 3 size 8
+BEST 4 type 3 graph 1063733
+BEST 6 type 3 graph 1063734
+BEST 7 type 3 graph 1063816
+BEST 8 type 3 graph 1064725
+BEST 9 type 3 graph 1892705
+BEST 10 type 3 graph 3559199
+BEST 11 type 3 graph 5988204
+BEST 12 type 3 graph 10100712
+BEST 13 type 3 graph 10892981
+BEST 14 type 3 graph 10903916
+BEST 15 type 3 graph 10923599
+BEST 16 type 3 graph 10943282
+BEST 17 type 3 graph 25718783
+BEST 19 type 3 graph 29799635
+FOUND 19 goal 8 actions 13
+-4>-1 +2>+1 +2>-2 -3>+2 +1>-3 -2>+3 +4>+3 -1>-4 -5>-4 +3>+4 +5>+4 -1>-5 +4>+5 

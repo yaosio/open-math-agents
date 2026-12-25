@@ -1,0 +1,15 @@
+AUT 10 size 8
+BEST 7 type 10 graph 24841766
+BEST 8 type 10 graph 24880248
+BEST 9 type 10 graph 25661894
+BEST 10 type 10 graph 25865283
+BEST 11 type 10 graph 25865289
+BEST 13 type 10 graph 29801007
+BEST 14 type 10 graph 30621983
+BEST 15 type 10 graph 34689681
+BEST 16 type 10 graph 132809421
+BEST 17 type 10 graph 136910046
+BEST 18 type 10 graph 444456920
+BEST 19 type 10 graph 506287967
+PART 10 count 922640625 dag 0 functional 0 freebit 0 goalcut 592626083 envcut 27803 refined 758514 refinedqueries 23356114 capcut 1309145 capqueries 26513886 goalqueries 19407033 symmetry 326141068 checked 1778012 observed 19 seconds 9.89731
+DONE 10 11 graphs 922640625 dag 0 functional 0 freebit 0 goalcut 592626083 envcut 27803 refined 758514 refinedqueries 23356114 capcut 1309145 capqueries 26513886 goalqueries 19407033 symmetry 326141068 checked 1778012 centers 3528651 skips 15878382 observed 19 seconds 9.89832

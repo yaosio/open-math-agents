@@ -1,0 +1,14 @@
+AUT 6 size 8
+BEST 4 type 6 graph 33190352
+BEST 6 type 6 graph 33190403
+BEST 7 type 6 graph 33191627
+BEST 8 type 6 graph 33192852
+BEST 9 type 6 graph 33289632
+BEST 10 type 6 graph 33289834
+BEST 11 type 6 graph 33300859
+BEST 12 type 6 graph 34209809
+BEST 13 type 6 graph 111899112
+BEST 14 type 6 graph 114874632
+BEST 15 type 6 graph 328899287
+PART 6 count 651015225 dag 0 functional 0 freebit 0 goalcut 401251958 envcut 366594 refined 641759 refinedqueries 7817127 capcut 1504243 capqueries 11953584 goalqueries 4136960 symmetry 246683584 checked 567087 observed 15 seconds 2.26429
+DONE 6 7 graphs 651015225 dag 0 functional 0 freebit 0 goalcut 401251958 envcut 366594 refined 641759 refinedqueries 7817127 capcut 1504243 capqueries 11953584 goalqueries 4136960 symmetry 246683584 checked 567087 centers 885388 skips 3251572 observed 15 seconds 2.26498

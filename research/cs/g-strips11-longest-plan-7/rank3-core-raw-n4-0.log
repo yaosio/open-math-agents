@@ -1,0 +1,12 @@
+BEST 1 u 0 strong 0 type 0 graph 2
+BEST 2 u 0 strong 0 type 0 graph 27
+BEST 3 u 0 strong 0 type 0 graph 57
+BEST 4 u 0 strong 0 type 0 graph 247
+BEST 5 u 0 strong 0 type 0 graph 1472
+BEST 6 u 0 strong 0 type 0 graph 12782
+BEST 7 u 0 strong 0 type 0 graph 12882
+BEST 8 u 0 strong 0 type 0 graph 70457
+BEST 9 u 0 strong 0 type 0 graph 88688
+BEST 10 u 0 strong 0 type 0 graph 371807
+PART 0 graphs 1500625 exact max so far 10 seconds 1.0214
+DONE n 4 types 4 graphs 1500625 exact max 10 centers 7866342 skips 16143766 seconds 1.02159
