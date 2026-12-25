@@ -245,3 +245,18 @@ checkpoint, both cap50,000 nodes: baseline triple-motif1.281 seconds,
 191 triple cuts; new 2.034 seconds, 310 motif cuts of which162 direct
 four-cuts and27,388 new rule deletions. Search trees diverge and both are
 UNKNOWN; no measured end-to-end speed win yet.
+
+A generic local4 boundary tensor was computed from the same exact sorted
+representatives and all variable permutations (24.82s); 205,748 boundary
+triple types, 1,386,759,977 distinct eligible local4 graphs across any
+goal. Two overlapping exact4 blocks plus the eighth cross triple produce
+1,437,014,588,806,193 raw local5 candidates, 1,414,221,227,993,649 after
+flag-stratum permutation minima. Alone the generic five-variable bound is
+weaker than the goal-specific exact4 bound. Per-stratum minima of both
+improve it only 0.0001396%, to 240,430,159,252,621,330,080,985,957,529.
+Do not spend further time on this particular weak join.
+
+Three heuristic 200k CSP row mutation runs, filtering every output for
+local4 semantic redundancy: 62,542 /63,411 /63,122 distinct valid
+candidates, best50 in each, no51. Early partial-CSP quartet pruning
+implemented separately for investigation.
