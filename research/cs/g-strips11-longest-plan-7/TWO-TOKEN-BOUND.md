@@ -264,3 +264,33 @@ solver same 83-state starting frontier/50,000 cap: source window
 85015 tightened states in 1.800s; new regression forbidden 37,978
 forbidden-state occurrences and 370 direct cuts in 2.151s. Both
 UNKNOWN. No end-to-end speed claim.
+
+## Adaptive guaranteed-graph refinement (13:25 UTC)
+
+If two initially false literals p,c have a common reachable initially
+true terminal in the reverse dependency graph, with false-only
+interiors, their pair can also be achieved in <=n. Choose two paths
+forming an in-arborescence toward that terminal and merge when they
+meet. If their first meeting is the terminal and its complement lies
+on one branch, move that branch first; the other avoids its complement.
+If there is an earlier meeting, merge there before moving to the
+terminal. Traversed false vertices are distinct except at the merge,
+so at most n moves.
+
+For any guaranteed graph subset A, a coordinate pair can contribute
+no hard configuration to the upper-bound count if (a) p can reach an
+initially true literal in regression while avoiding c, (b) c can
+similarly avoid p, and (c) they have a common reachable terminal as
+above. Each test remains true after adding actual rules. Let H be
+the number of coordinate pairs not discharged by this test. The
+same proof as before gives D2<=n+H in any actual completion, and
+individual mixed or both-false easy pairs have bound n. Both-true
+pairs have bound 0. Compute reach tests by deleting each false
+literal in turn and compute common terminal sets by false-only
+closure from each initially true literal in the forward graph.
+
+Independent actual random graphs and random guaranteed subsets:
+553,448 reachable pair checks, 8,508 improved graph-specific
+bounds among 18,000 trials n2..7. All pass. In a sparse ongoing
+solver frontier the adaptive test made no further cut in the
+50k sample, overhead, so it is optional rather than default.
