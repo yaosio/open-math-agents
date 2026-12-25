@@ -1,0 +1,30 @@
+BEST 9 topology 296 checked 8
+BEST 10 topology 296 checked 16
+BEST 11 topology 296 checked 24
+BEST 12 topology 296 checked 152
+BEST 13 topology 296 checked 264
+BEST 14 topology 296 checked 2752
+BEST 15 topology 296 checked 2832
+BEST 17 topology 296 checked 6672
+BEST 18 topology 296 checked 14400
+BEST 19 topology 296 checked 18304
+BEST 20 topology 296 checked 50944
+BEST 21 topology 296 checked 125856
+BEST 22 topology 296 checked 289024
+BEST 23 topology 296 checked 342784
+BEST 24 topology 296 checked 1087744
+BEST 29 topology 296 checked 1467192
+BEST 30 topology 296 checked 1469816
+BEST 31 topology 296 checked 1469824
+PART 296 rawmatch 135135 canonicalmatch 34965 orientations 4475520 evaluated 4475520 best 31 seconds 0.190668
+BEST 33 topology 297 checked 6602192
+PART 297 rawmatch 135135 canonicalmatch 45045 orientations 5765760 evaluated 5765760 best 33 seconds 0.46018
+BEST 36 topology 298 checked 14756040
+BEST 37 topology 298 checked 14756552
+BEST 38 topology 298 checked 15261832
+PART 298 rawmatch 135135 canonicalmatch 72765 orientations 9313920 evaluated 9313920 best 38 seconds 0.850012
+PART 299 rawmatch 135135 canonicalmatch 135135 orientations 17297280 evaluated 17297280 best 35 seconds 1.59376
+PART 300 rawmatch 135135 canonicalmatch 45045 orientations 5765760 evaluated 5765760 best 33 seconds 1.89163
+PART 301 rawmatch 135135 canonicalmatch 72765 orientations 9313920 evaluated 9313920 best 37 seconds 2.32138
+PART 302 rawmatch 135135 canonicalmatch 135135 orientations 17297280 evaluated 17297280 best 38 seconds 3.13491
+DONE topologies 296 303 rawmatch 945945 canonicalmatch 540855 orientations 69229440 evaluated 69229440 best 38 seconds 3.13495
