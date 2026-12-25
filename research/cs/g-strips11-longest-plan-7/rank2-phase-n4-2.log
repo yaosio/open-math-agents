@@ -1,0 +1,16 @@
+PROGRESS base 60000 high 5330 seq 0 BFS 0 seconds 0.0686768
+PROGRESS base 80000 high 9325 seq 0 BFS 0 seconds 0.101273
+PROGRESS base 120000 high 23900 seq 0 BFS 0 seconds 0.153217
+PROGRESS base 150000 high 31459 seq 0 BFS 0 seconds 0.210942
+PROGRESS base 170000 high 39433 seq 0 BFS 0 seconds 0.234922
+PROGRESS base 200000 high 44198 seq 0 BFS 0 seconds 0.265143
+PROGRESS base 240000 high 56494 seq 0 BFS 0 seconds 0.305017
+PROGRESS base 260000 high 58929 seq 0 BFS 0 seconds 0.318196
+PROGRESS base 320000 high 71283 seq 0 BFS 0 seconds 0.36887
+PROGRESS base 340000 high 78511 seq 0 BFS 0 seconds 0.388425
+PROGRESS base 360000 high 84870 seq 0 BFS 0 seconds 0.404736
+PROGRESS base 380000 high 88323 seq 0 BFS 0 seconds 0.422675
+PROGRESS base 410000 high 99426 seq 0 BFS 0 seconds 0.458067
+PROGRESS base 450000 high 107911 seq 0 BFS 0 seconds 0.494062
+PROGRESS base 500000 high 119423 seq 0 BFS 0 seconds 0.521146
+DONE type 2 begin 0 end 531441 base 531441 high 130178 seq 0 tests 0 strongcut 10212 diametercut 1933440 abstract 0 seconds 0.533885

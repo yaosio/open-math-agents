@@ -1,0 +1,10 @@
+1 complement forest graphs 4 C [0, 2] tree [0, 4]
+explicit match 4
+2 complement forest graphs 96 C [0, 2, 5] tree [0, 4, 80]
+explicit match 96
+3 complement forest graphs 8992 C [0, 2, 5, 87] tree [0, 4, 80, 7968]
+explicit match 8992
+4 complement forest graphs 2366208 C [0, 2, 5, 87, 5654] tree [0, 4, 80, 7968, 2211584]
+5 complement forest graphs 1858356224 C [0, 2, 5, 87, 5654, 1354305] tree [0, 4, 80, 7968, 2211584, 1806039040]
+6 complement forest graphs 5811205933056 C [0, 2, 5, 87, 5654, 1354305, 1274303570] tree [0, 4, 80, 7968, 2211584, 1806039040, 5763865640960]
+7 complement forest graphs 82623737612009472 C [0, 2, 5, 87, 5654, 1354305, 1274303570, 4884105187857] tree [0, 4, 80, 7968, 2211584, 1806039040, 5763865640960, 82457986765242368]

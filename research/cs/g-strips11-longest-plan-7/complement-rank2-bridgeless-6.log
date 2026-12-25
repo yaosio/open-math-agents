@@ -1,0 +1,15 @@
+BEST 5 type 6 graph 16
+BEST 6 type 6 graph 63
+BEST 7 type 6 graph 671
+BEST 8 type 6 graph 6415
+BEST 9 type 6 graph 13932
+BEST 10 type 6 graph 17798
+BEST 12 type 6 graph 69271
+BEST 13 type 6 graph 351971
+BEST 14 type 6 graph 1058721
+BEST 15 type 6 graph 1823611
+BEST 16 type 6 graph 2472857
+BEST 17 type 6 graph 8844589
+BEST 18 type 6 graph 8891111
+PART 6 count 17668750 dag 1196032 functional 512678 freebit 2726966 checked 13233074 observed 18 seconds 124.741
+DONE 6 7 graphs 17668750 dag 1196032 functional 512678 freebit 2726966 checked 13233074 centers 446017808 skips 1247815664 observed 18 seconds 124.742

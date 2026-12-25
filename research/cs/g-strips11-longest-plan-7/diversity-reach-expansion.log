@@ -1,0 +1,38 @@
+saturated-guide-diversity-minimal-000-49.rules base rules 80 base choices 76230947724328960000 new raw actions 102 distinct new reach classes 6
+0 choices 152461895448657920000 rules 81 reachable pairs 11488 SCC [80, 28, 12, 4, 4] adds [(9, 12)] full False
+1 choices 4878780654357053440000 rules 86 reachable pairs 12704 SCC [92, 28, 4, 4] adds [(8, 1), (13, 1), (8, 7), (13, 7), (8, 10), (13, 10)] full False
+2 choices 4878780654357053440000 rules 86 reachable pairs 14048 SCC [108, 12, 4, 4] adds [(1, 8), (7, 8), (10, 8), (1, 13), (7, 13), (10, 13)] full False
+3 choices 10155868010573725696000000 rules 104 reachable pairs 14096 SCC [108, 16, 4] adds [(0, 8), (2, 8), (3, 8), (4, 8), (5, 8), (6, 8), (9, 8), (11, 8), (12, 8), (0, 13), (2, 13), (3, 13), (4, 13), (5, 13), (6, 13), (9, 13), (11, 13), (12, 13)] full False
+4 choices 463361477982426234880000000 rules 113 reachable pairs 12816 SCC [92, 32, 4] adds [(0, 1), (2, 1), (3, 1), (4, 1), (5, 1), (6, 1), (9, 1), (11, 1), (12, 1), (0, 7), (2, 7), (3, 7), (4, 7), (5, 7), (6, 7), (9, 7), (11, 7), (12, 7), (0, 10), (2, 10), (3, 10), (4, 10), (5, 10), (6, 10), (9, 10), (11, 10), (12, 10)] full False
+5 choices 15071126197316585728000000000 rules 125 reachable pairs 11856 SCC [84, 28, 12, 4] adds [(1, 0), (3, 0), (5, 0), (7, 0), (8, 0), (9, 0), (10, 0), (11, 0), (13, 0), (1, 2), (3, 2), (5, 2), (7, 2), (8, 2), (9, 2), (10, 2), (11, 2), (13, 2), (1, 4), (3, 4), (5, 4), (7, 4), (8, 4), (9, 4), (10, 4), (11, 4), (13, 4), (1, 6), (3, 6), (5, 6), (7, 6), (8, 6), (9, 6), (10, 6), (11, 6), (13, 6), (1, 12), (3, 12), (5, 12), (7, 12), (8, 12), (10, 12), (11, 12), (13, 12)] full False
+budget 1000000000000000000 classes 0 maximal []
+budget 100000000000000000000 classes 0 maximal []
+budget 10000000000000000000000 classes 3 maximal [0, 1, 2]
+budget 1000000000000000000000000 classes 3 maximal [0, 1, 2]
+budget 100000000000000000000000000 classes 4 maximal [0, 1, 3]
+budget 1000000000000000000000000000000 classes 6 maximal [3, 4, 5]
+saturated-guide-diversity-minimal-001-49.rules base rules 77 base choices 9528868465541120000 new raw actions 105 distinct new reach classes 18
+0 choices 38115473862164480000 rules 79 reachable pairs 11500 SCC [82, 20, 12, 8, 4, 2] adds [(3, 11), (8, 11)] full False
+1 choices 304923790897315840000 rules 82 reachable pairs 12756 SCC [94, 16, 8, 4, 4, 2] adds [(9, 1), (12, 1), (12, 7), (9, 10), (12, 10)] full False
+2 choices 304923790897315840000 rules 82 reachable pairs 13428 SCC [102, 16, 8, 2] adds [(6, 9), (4, 12), (6, 12)] full False
+3 choices 609847581794631680000 rules 83 reachable pairs 12788 SCC [94, 16, 8, 4, 4, 2] adds [(5, 7)] full False
+4 choices 1739018494961254400000 rules 88 reachable pairs 11596 SCC [82, 24, 12, 4, 4, 2] adds [(10, 4), (0, 6), (1, 6), (2, 6), (3, 6), (5, 6), (7, 6), (8, 6), (10, 6), (11, 6), (13, 6)] full False
+5 choices 19835679708151808000000 rules 95 reachable pairs 11600 SCC [84, 16, 12, 8, 4, 4] adds [(0, 2), (1, 2), (3, 2), (4, 2), (7, 2), (9, 2), (11, 2), (13, 2), (9, 4), (9, 11), (0, 13), (1, 13), (2, 13), (4, 13), (7, 13), (9, 13), (11, 13), (12, 13)] full False
+6 choices 27824295919380070400000 rules 92 reachable pairs 11692 SCC [82, 28, 12, 4, 2] adds [(3, 4), (8, 4)] full False
+7 choices 445188734710081126400000 rules 96 reachable pairs 14324 SCC [110, 12, 4, 2] adds [(10, 9), (1, 12), (7, 12), (10, 12)] full False
+8 choices 1269483501321715712000000 rules 101 reachable pairs 12852 SCC [94, 20, 8, 4, 2] adds [(0, 1), (2, 1), (3, 1), (4, 1), (5, 1), (6, 1), (8, 1), (11, 1), (13, 1), (0, 10), (2, 10), (3, 10), (4, 10), (5, 10), (6, 10), (8, 10), (11, 10), (13, 10)] full False
+9 choices 1269483501321715712000000 rules 101 reachable pairs 12944 SCC [96, 16, 8, 4, 4] adds [(9, 7)] full False
+10 choices 1810005773368852480000000 rules 105 reachable pairs 11664 SCC [84, 20, 12, 8, 4] adds [(1, 7), (0, 11), (1, 11), (2, 11), (4, 11), (7, 11), (10, 11), (13, 11)] full False
+11 choices 20311736021147451392000000 rules 105 reachable pairs 12932 SCC [94, 24, 8, 2] adds [(3, 7), (8, 7)] full False
+12 choices 28960092373901639680000000 rules 109 reachable pairs 13632 SCC [104, 16, 8] adds [(4, 9)] full False
+13 choices 162493888169179611136000000 rules 108 reachable pairs 14372 SCC [110, 16, 2] adds [(3, 9), (5, 9), (0, 12), (2, 12), (3, 12), (5, 12), (8, 12), (11, 12), (13, 12)] full False
+14 choices 15071126197316585728000000000 rules 125 reachable pairs 11856 SCC [84, 28, 12, 4] adds [(0, 4), (1, 4), (2, 4), (5, 4), (7, 4), (11, 4), (13, 4)] full False
+15 choices 964552076628261486592000000000 rules 131 reachable pairs 14544 SCC [112, 12, 4] adds [(1, 9), (7, 9)] full False
+16 choices 11001922124041107581440000000000 rules 138 reachable pairs 13120 SCC [96, 24, 8] adds [(0, 7), (2, 7), (4, 7), (6, 7), (11, 7), (13, 7)] full False
+17 choices 2007850787637502133612800000000000 rules 149 reachable pairs 14592 SCC [112, 16] adds [(0, 9), (2, 9), (8, 9), (11, 9), (13, 9)] full False
+budget 1000000000000000000 classes 0 maximal []
+budget 100000000000000000000 classes 1 maximal [0]
+budget 10000000000000000000000 classes 5 maximal [2, 3, 4]
+budget 1000000000000000000000000 classes 8 maximal [2, 3, 5, 7]
+budget 100000000000000000000000000 classes 13 maximal [7, 9, 11, 12]
+budget 1000000000000000000000000000000 classes 16 maximal [9, 11, 12, 13, 15]

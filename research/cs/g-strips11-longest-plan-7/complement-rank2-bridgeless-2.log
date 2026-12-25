@@ -1,0 +1,20 @@
+BEST 5 type 2 graph 6
+BEST 6 type 2 graph 28
+BEST 7 type 2 graph 115
+BEST 8 type 2 graph 1681
+BEST 9 type 2 graph 9250
+BEST 10 type 2 graph 11872
+BEST 11 type 2 graph 24475
+BEST 12 type 2 graph 26990
+BEST 13 type 2 graph 92244
+BEST 14 type 2 graph 92248
+BEST 15 type 2 graph 93031
+BEST 16 type 2 graph 282277
+BEST 17 type 2 graph 658705
+BEST 19 type 2 graph 659227
+BEST 20 type 2 graph 660380
+BEST 22 type 2 graph 660706
+BEST 23 type 2 graph 2381861
+BEST 24 type 2 graph 2442150
+PART 2 count 4730625 dag 451584 functional 339556 freebit 725357 checked 3214128 observed 24 seconds 32.4286
+DONE 2 3 graphs 4730625 dag 451584 functional 339556 freebit 725357 checked 3214128 centers 113005212 skips 298403172 observed 24 seconds 32.4288

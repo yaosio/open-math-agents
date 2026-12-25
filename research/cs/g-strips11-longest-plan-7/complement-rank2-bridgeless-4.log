@@ -1,0 +1,21 @@
+BEST 5 type 4 graph 6
+BEST 6 type 4 graph 28
+BEST 7 type 4 graph 115
+BEST 8 type 4 graph 376
+BEST 9 type 4 graph 398
+BEST 10 type 4 graph 1964
+BEST 11 type 4 graph 16554
+BEST 12 type 4 graph 16558
+BEST 13 type 4 graph 17341
+BEST 14 type 4 graph 93031
+BEST 15 type 4 graph 291270
+BEST 16 type 4 graph 480495
+BEST 17 type 4 graph 660675
+BEST 18 type 4 graph 1076675
+BEST 19 type 4 graph 1077001
+BEST 20 type 4 graph 1455451
+BEST 22 type 4 graph 2370462
+BEST 23 type 4 graph 2372310
+BEST 26 type 4 graph 2374029
+PART 4 count 4730625 dag 451584 functional 339556 freebit 725983 checked 3213502 observed 26 seconds 32.0474
+DONE 4 5 graphs 4730625 dag 451584 functional 339556 freebit 725983 checked 3213502 centers 112790612 skips 298537644 observed 26 seconds 32.0476

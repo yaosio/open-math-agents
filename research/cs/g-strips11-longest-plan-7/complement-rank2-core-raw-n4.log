@@ -1,0 +1,88 @@
+BEST 1 u 0 strong 0 type 0 graph 2
+BEST 1 u 1 strong 0 type 0 graph 5
+BEST 1 u 2 strong 0 type 0 graph 25
+BEST 2 u 0 strong 0 type 0 graph 27
+BEST 2 u 1 strong 0 type 0 graph 30
+BEST 2 u 2 strong 0 type 0 graph 50
+BEST 3 u 0 strong 0 type 0 graph 57
+BEST 3 u 1 strong 0 type 0 graph 60
+BEST 3 u 2 strong 0 type 0 graph 75
+BEST 2 u 3 strong 0 type 0 graph 175
+BEST 4 u 1 strong 0 type 0 graph 247
+BEST 4 u 2 strong 0 type 0 graph 250
+BEST 3 u 3 strong 0 type 0 graph 350
+BEST 4 u 0 strong 0 type 0 graph 457
+BEST 4 u 3 strong 0 type 0 graph 525
+BEST 3 u 4 strong 0 type 0 graph 1225
+BEST 5 u 1 strong 0 type 0 graph 1472
+BEST 5 u 2 strong 0 type 0 graph 1475
+BEST 5 u 0 strong 0 type 0 graph 1687
+BEST 5 u 3 strong 0 type 0 graph 2700
+BEST 4 u 4 strong 0 type 0 graph 2800
+BEST 3 u 5 strong 0 type 0 graph 3675
+BEST 6 u 1 strong 0 type 0 graph 5147
+BEST 6 u 2 strong 0 type 0 graph 5150
+BEST 6 u 0 strong 0 type 0 graph 5362
+BEST 6 u 3 strong 0 type 0 graph 6375
+BEST 5 u 4 strong 0 type 0 graph 6475
+BEST 6 u 4 strong 0 type 0 graph 6650
+BEST 4 u 5 strong 0 type 0 graph 7350
+BEST 5 u 5 strong 0 type 0 graph 7350
+BEST 4 u 6 strong 0 type 0 graph 11025
+BEST 7 u 1 strong 0 type 0 graph 17238
+BEST 7 u 2 strong 0 type 0 graph 17240
+BEST 7 u 3 strong 0 type 0 graph 17485
+BEST 8 u 1 strong 0 type 0 graph 17638
+BEST 8 u 2 strong 0 type 0 graph 17648
+BEST 8 u 3 strong 0 type 0 graph 18290
+BEST 7 u 4 strong 0 type 0 graph 28575
+BEST 6 u 5 strong 0 type 0 graph 28700
+BEST 5 u 6 strong 0 type 0 graph 29400
+BEST 4 u 7 strong 0 type 0 graph 33075
+BEST 7 u 0 strong 0 type 0 graph 38437
+BEST 9 u 1 strong 0 type 0 graph 50713
+BEST 9 u 2 strong 0 type 0 graph 50723
+BEST 9 u 3 strong 0 type 0 graph 51365
+BEST 10 u 1 strong 0 type 0 graph 53307
+BEST 10 u 2 strong 0 type 0 graph 53310
+BEST 10 u 3 strong 0 type 0 graph 53360
+BEST 6 u 3 strong 1 type 0 graph 61497
+BEST 7 u 3 strong 1 type 0 graph 61497
+BEST 5 u 4 strong 1 type 0 graph 61500
+BEST 6 u 4 strong 1 type 0 graph 61500
+BEST 7 u 4 strong 1 type 0 graph 61500
+BEST 5 u 5 strong 1 type 0 graph 61600
+BEST 6 u 5 strong 1 type 0 graph 61600
+BEST 6 u 2 strong 1 type 0 graph 61712
+BEST 7 u 2 strong 1 type 0 graph 61712
+BEST 4 u 6 strong 1 type 0 graph 62475
+BEST 5 u 6 strong 1 type 0 graph 62475
+BEST 7 u 5 strong 1 type 0 graph 64225
+BEST 9 u 2 strong 1 type 0 graph 64332
+BEST 9 u 3 strong 1 type 0 graph 64335
+BEST 9 u 4 strong 1 type 0 graph 64385
+BEST 6 u 6 strong 1 type 0 graph 64925
+BEST 4 u 7 strong 1 type 0 graph 66150
+BEST 5 u 7 strong 1 type 0 graph 66150
+BEST 4 u 8 strong 1 type 0 graph 99225
+PART 0 graphs 99225 exact max so far 10 seconds 0.1676
+BEST 8 u 4 strong 0 type 1 graph 144799
+BEST 11 u 2 strong 0 type 1 graph 179049
+BEST 12 u 2 strong 0 type 1 graph 182174
+BEST 13 u 2 strong 0 type 1 graph 182174
+BEST 11 u 1 strong 0 type 1 graph 182642
+BEST 10 u 3 strong 1 type 1 graph 182958
+BEST 12 u 3 strong 1 type 1 graph 191549
+BEST 8 u 5 strong 1 type 1 graph 229848
+PART 1 graphs 140625 exact max so far 13 seconds 0.363219
+PART 2 graphs 531441 exact max so far 13 seconds 0.988759
+DONE n 4 types 3 graphs 771291 exact max 13 centers 4847466 skips 7493791 seconds 0.989223
+CATEGORY 0 weak 91136 7 strong 0 0
+CATEGORY 1 weak 230912 11 strong 0 0
+CATEGORY 2 weak 245388 13 strong 180 9
+CATEGORY 3 weak 137094 10 strong 5434 12
+CATEGORY 4 weak 41570 8 strong 7710 9
+CATEGORY 5 weak 6794 6 strong 3638 8
+CATEGORY 6 weak 616 5 strong 720 6
+CATEGORY 7 weak 24 4 strong 72 5
+CATEGORY 8 weak 0 0 strong 3 4

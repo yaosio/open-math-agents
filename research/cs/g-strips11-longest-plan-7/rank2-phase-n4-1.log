@@ -1,0 +1,8 @@
+PROGRESS base 20000 high 2124 seq 7 BFS 840 seconds 0.0200872
+PROGRESS base 30000 high 2919 seq 7 BFS 840 seconds 0.0279113
+PROGRESS base 50000 high 8838 seq 27 BFS 3336 seconds 0.0800798
+PROGRESS base 80000 high 17557 seq 88 BFS 10848 seconds 0.133278
+PROGRESS base 100000 high 23103 seq 133 BFS 18288 seconds 0.182719
+PROGRESS base 110000 high 26930 seq 291 BFS 41520 seconds 0.259526
+PROGRESS base 140000 high 35848 seq 316 BFS 46464 seconds 0.293356
+DONE type 1 begin 0 end 140625 base 140625 high 36036 seq 316 tests 46464 strongcut 3073 diametercut 411037 abstract 0 seconds 0.293575

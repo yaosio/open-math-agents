@@ -1,0 +1,18 @@
+BEST 1 u 0 strong 0 type 4 graph 2
+BEST 2 u 0 strong 0 type 4 graph 11
+BEST 3 u 0 strong 0 type 4 graph 92
+BEST 4 u 0 strong 0 type 4 graph 936
+BEST 5 u 0 strong 0 type 4 graph 7632
+BEST 6 u 0 strong 0 type 4 graph 27209
+BEST 7 u 0 strong 0 type 4 graph 28053
+BEST 8 u 0 strong 0 type 4 graph 87102
+BEST 9 u 0 strong 0 type 4 graph 264249
+BEST 10 u 0 strong 0 type 4 graph 801573
+BEST 11 u 0 strong 0 type 4 graph 2395896
+BEST 12 u 0 strong 0 type 4 graph 7181322
+BEST 13 u 0 strong 0 type 4 graph 7705143
+BEST 14 u 0 strong 0 type 4 graph 21503973
+BEST 15 u 0 strong 0 type 4 graph 21530229
+BEST 16 u 0 strong 0 type 4 graph 21530229
+PART 4 graphs 43046721 exact max so far 16 seconds 200.178
+DONE n 6 types 6 graphs 43046721 exact max 16 centers 937706946 skips 1817283271 seconds 200.179

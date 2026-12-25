@@ -1,0 +1,15 @@
+BEST 5 type 5 graph 16
+BEST 6 type 5 graph 63
+BEST 7 type 5 graph 224
+BEST 8 type 5 graph 851
+BEST 9 type 5 graph 12731
+BEST 10 type 5 graph 17798
+BEST 11 type 5 graph 74338
+BEST 12 type 5 graph 357038
+BEST 13 type 5 graph 804408
+BEST 14 type 5 graph 1087108
+BEST 15 type 5 graph 2189638
+BEST 16 type 5 graph 2472338
+BEST 18 type 5 graph 8840225
+PART 5 count 17668750 dag 1196032 functional 512678 freebit 2734800 checked 13225240 observed 18 seconds 125.917
+DONE 5 6 graphs 17668750 dag 1196032 functional 512678 freebit 2734800 checked 13225240 centers 469890153 skips 1222940567 observed 18 seconds 125.917

@@ -1,0 +1,21 @@
+BEST 5 type 3 graph 6
+BEST 6 type 3 graph 20
+BEST 7 type 3 graph 28
+BEST 8 type 3 graph 115
+BEST 9 type 3 graph 2464
+BEST 10 type 3 graph 15514
+BEST 11 type 3 graph 17102
+BEST 12 type 3 graph 18581
+BEST 13 type 3 graph 92509
+BEST 14 type 3 graph 92531
+BEST 15 type 3 graph 290012
+BEST 16 type 3 graph 302433
+BEST 17 type 3 graph 491665
+BEST 18 type 3 graph 665513
+BEST 19 type 3 graph 2296437
+BEST 20 type 3 graph 2298351
+BEST 21 type 3 graph 2371269
+BEST 23 type 3 graph 2371356
+BEST 24 type 3 graph 2374128
+PART 3 count 4730625 dag 451584 functional 339556 freebit 711110 checked 3228375 observed 24 seconds 32.5454
+DONE 3 4 graphs 4730625 dag 451584 functional 339556 freebit 711110 checked 3228375 centers 113270881 skips 299961119 observed 24 seconds 32.5455

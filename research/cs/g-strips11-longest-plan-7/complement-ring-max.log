@@ -1,0 +1,6 @@
+1 ring graphs 9 exact max 1 seconds 2.9995e-05
+2 ring graphs 81 exact max 3 seconds 3.515e-06
+3 ring graphs 729 exact max 5 seconds 6.9714e-05
+4 ring graphs 6561 exact max 7 seconds 0.00163717
+5 ring graphs 59049 exact max 9 seconds 0.0418265
+6 ring graphs 531441 exact max 11 seconds 0.919594

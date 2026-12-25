@@ -1,0 +1,11 @@
+explicit match 1 1 4
+1 topologies 2 graphs 4 bridge bound cut shapes 2 graphs 4
+explicit match 2 4 240
+2 topologies 4 graphs 240 bridge bound cut shapes 4 graphs 240
+explicit match 3 11 997056
+3 topologies 11 graphs 997056 bridge bound cut shapes 11 graphs 997056
+4 topologies 30 graphs 377785849344 bridge bound cut shapes 30 graphs 377785849344
+5 topologies 95 graphs 13744795575322997760 bridge bound cut shapes 95 graphs 13744795575322997760
+6 topologies 328 graphs 44532585751292496751185100800 bridge bound cut shapes 286 graphs 44455308465040144539835625568
+7 topologies 1211 graphs 12204501402727746392428107188100201824256 bridge bound cut shapes 634 graphs 184258261435476817987224136
+topology by rank {(1, 7): 1, (2, 6): 16, (3, 5): 94, (4, 4): 274, (5, 3): 387, (6, 2): 298, (7, 1): 118, (8, 0): 23} excluded weights 184258261435476817987224136

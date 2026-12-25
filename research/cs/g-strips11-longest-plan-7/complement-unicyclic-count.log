@@ -1,0 +1,13 @@
+cycle 1 topologies 48 raw sums 225326582498900228 min 4251528 max 225235630132801600
+cycle 2 topologies 37 raw sums 1419121435782402 min 14762250 max 1411841632500000
+cycle 3 topologies 18 raw sums 1718367897690 min 14762250 max 1673742487824
+cycle 4 topologies 9 raw sums 9807749658 min 14762250 max 8280606024
+cycle 5 topologies 4 raw sums 278074134 min 14762250 max 172186884
+cycle 6 topologies 1 raw sums 14762250 min 14762250 max 14762250
+cycle 7 topologies 1 raw sums 4782969 min 4782969 max 4782969
+cap 10000000 types 2 raw sum 9034497 cycles {1: 1, 7: 1}
+cap 100000000 types 42 raw sum 1798036947 cycles {1: 21, 7: 1, 2: 7, 3: 5, 4: 4, 5: 3, 6: 1}
+cap 1000000000 types 78 raw sum 13956652283 cycles {1: 29, 7: 1, 2: 22, 3: 13, 4: 8, 5: 4, 6: 1}
+cap 10000000000 types 100 raw sum 103152632099 cycles {1: 40, 7: 1, 2: 29, 3: 16, 4: 9, 5: 4, 6: 1}
+cap 100000000000 types 107 raw sum 323960584563 cycles {1: 42, 7: 1, 2: 33, 3: 17, 4: 9, 5: 4, 6: 1}
+cap 1000000000000 types 111 raw sum 1366237401427 cycles {1: 45, 7: 1, 2: 34, 3: 17, 4: 9, 5: 4, 6: 1}
