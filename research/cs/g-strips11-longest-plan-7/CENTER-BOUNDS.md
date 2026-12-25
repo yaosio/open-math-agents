@@ -12,3 +12,9 @@ All 79,944 remaining size3/4 exception core types of 16-action balanced positive
 17-action balanced exception core size1/2: all 11,363 types, 78,376,619,648 reps, 1,640,767,353 centers, 76,735,852,295 other starts, wall123.069s, observed31.
 Literal SCC profile6/3/5, exactly one complement pair within smaller SCC (3 or5), all other pairs cross: all191,070 types, 201,424,835,072 reps, 5,459,280,870 centers, 195,965,554,202 other starts, wall340.206s, observed31.
 Each completed portfolio is an exact no-51 threshold result only for the named family. Observed center eccentricities are not certified maxima. Counts are representatives, not disjoint counts across different families.
+
+### Redistributed 20-rule SCC profiles (07:26 UTC)
+Same SCC sizes6/3/5, cross-complement pairing only, one arc3→5, different internal arc budgets:
+* 7/3/9 all27,830 types/33,844,663,296 representatives completed, 948,613,720 centers,32,896,049,576 other starts, observed max33, wall62.394s.
+* 7/4/8 all57,900 types/62,719,611,904 representatives completed,1,785,796,264 centers,60,933,815,640 other starts, observed max35, wall120.854s.
+Both no51 exact threshold only. Count-only for 8/4/7 in progress; no repeats.
