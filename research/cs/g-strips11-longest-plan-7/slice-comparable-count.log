@@ -1,0 +1,15 @@
+edge39.rules
+weak masks 624 comparable weak ordered pairs 42954 residual incomparable pairs 346422
+slices 280 strong 3472 connectivity tests 639 max nonstrong diameter 39 setup seconds 0.0260417
+eligible ordered pairs 661 endpoint pairs 30702 count seconds 0.0261435
+EXACT no51 within fixed core one-pivot family; endpoint pairs 30702 / 30702 seconds 0.0325451
+edge39-alt.rules
+weak masks 624 comparable weak ordered pairs 42954 residual incomparable pairs 346422
+slices 280 strong 3472 connectivity tests 639 max nonstrong diameter 39 setup seconds 0.039388
+eligible ordered pairs 661 endpoint pairs 30692 count seconds 0.0396789
+EXACT no51 within fixed core one-pivot family; endpoint pairs 30692 / 30692 seconds 0.0413126
+beam39.rules
+weak masks 608 comparable weak ordered pairs 42646 residual incomparable pairs 327018
+slices 259 strong 3488 connectivity tests 617 max nonstrong diameter 39 setup seconds 0.0373729
+eligible ordered pairs 571 endpoint pairs 22819 count seconds 0.0374596
+EXACT no51 within fixed core one-pivot family; endpoint pairs 22819 / 22819 seconds 0.0392851

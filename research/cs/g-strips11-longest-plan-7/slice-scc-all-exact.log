@@ -1,0 +1,6 @@
+edge39.rules
+strong max 20 residual unordered slice pairs 194376 sum cut 191892 union DAG cut 191904 remaining after SCC bound 2472 remaining unordered slice pairs 1414 quotient guard patterns 33434 surviving 13821 raw guards 1317328800 surviving 456872346 minimal guard pairs 600409 evaluated minimal graphs 600409 starts 76852352 max checked 40 max bound 90 seconds 12.7555
+edge39-alt.rules
+strong max 20 residual unordered slice pairs 194376 sum cut 191892 union DAG cut 191904 remaining after SCC bound 2472 remaining unordered slice pairs 1414 quotient guard patterns 33434 surviving 13781 raw guards 1317328800 surviving 456868514 minimal guard pairs 600081 evaluated minimal graphs 600081 starts 76810368 max checked 40 max bound 90 seconds 15.0693
+beam39.rules
+strong max 22 residual unordered slice pairs 184528 sum cut 181302 union DAG cut 181302 remaining after SCC bound 3226 remaining unordered slice pairs 1352 quotient guard patterns 58554 surviving 19407 raw guards 1719135400 surviving 454257368 minimal guard pairs 332842 evaluated minimal graphs 332842 starts 42603776 max checked 40 max bound 90 seconds 7.98597

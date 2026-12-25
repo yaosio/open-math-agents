@@ -1,0 +1,6 @@
+edge39.rules
+strong max 20 residual incomparable 346422 sum cut 343998 union DAG cut 344016 remain 2406 remaining unordered slice pairs 445 quotient guard patterns 15090 surviving 2911 raw guards 641078700 surviving 82270024 minimal guard pairs 116859 evaluated minimal graphs 116859 starts 14957952 max checked 34 max bound 79 seconds 2.2347
+edge39-alt.rules
+strong max 20 residual incomparable 346422 sum cut 343998 union DAG cut 344016 remain 2406 remaining unordered slice pairs 445 quotient guard patterns 15090 surviving 2879 raw guards 641078700 surviving 82266440 minimal guard pairs 116571 evaluated minimal graphs 116571 starts 14921088 max checked 34 max bound 79 seconds 3.01656
+beam39.rules
+strong max 22 residual incomparable 327018 sum cut 323656 union DAG cut 323656 remain 3362 remaining unordered slice pairs 521 quotient guard patterns 29049 surviving 4694 raw guards 895804900 surviving 120827134 minimal guard pairs 82888 evaluated minimal graphs 82888 starts 10609664 max checked 32 max bound 78 seconds 2.14481

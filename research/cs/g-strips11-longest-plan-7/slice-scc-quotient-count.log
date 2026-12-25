@@ -1,0 +1,6 @@
+edge39.rules
+strong max 20 residual incomparable 346422 sum cut 343998 union DAG cut 344016 remain 2406 unordered residual raw guard pairs 641078700 quotient guard pairs 15090 max patterns 4 max cross edges 3 max bound 79 seconds 0.102386
+edge39-alt.rules
+strong max 20 residual incomparable 346422 sum cut 343998 union DAG cut 344016 remain 2406 unordered residual raw guard pairs 641078700 quotient guard pairs 15090 max patterns 4 max cross edges 3 max bound 79 seconds 0.0558577
+beam39.rules
+strong max 22 residual incomparable 327018 sum cut 323656 union DAG cut 323656 remain 3362 unordered residual raw guard pairs 895804900 quotient guard pairs 29049 max patterns 5 max cross edges 3 max bound 78 seconds 0.144085
