@@ -1,0 +1,6 @@
+minreset 4 allused 1
+PROGRESS nodes 1000000 best 45 windowcut 142146 propdeleted 850666 waydeleted 64623 wayclauses 32381
+BEST 49 goal 7 nodes 1130825
+FOUND 49 goal 7 actions 21
+-2>-1 +4>+1 -7>-2 +5>+2 +6>+2 -4>-3 -7>-3 +5>+3 -3>-4 -6>+4 +7>-5 +2>+5 +3>+5 +1>-6 -4>+6 +5>+6 -1>-7 -2>-7 -3>-7 +5>-7 -5>+7 
+Exit 0 elapsed 44.03686750799989

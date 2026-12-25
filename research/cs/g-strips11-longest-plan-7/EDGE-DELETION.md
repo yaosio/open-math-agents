@@ -165,3 +165,11 @@ is neither a proof nor a negative result until frontier is empty.
 Two 500-node batches recover n5 optimum29; 30 random small controls
 agree with uninterrupted search, 4 actually split. This avoids
 restarting exact DFS after watchdog or resource caps.
+The split_frontier.py utility partitions a saved exact pending frontier
+into disjoint worker shards while verifying every original index exactly
+once. It balances by available rule count (heuristic only), writes an
+index/hash manifest, refuses to overwrite existing shards. Only every
+shard exhausted proves the original frontier exhausted; never resume
+the original and its shards simultaneously. Validated 85 saved n7
+states into 4 shards 22,21,21,21. No shard run started (existing
+whole-frontier resume remains active).
