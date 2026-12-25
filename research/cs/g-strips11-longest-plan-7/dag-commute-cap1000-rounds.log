@@ -1,0 +1,2 @@
+ROUND 22 cap 1000 input 45341 additional exact 35088 unresolved 10253 nodes 24369683 wall 62.93529951600067 output dag-commute-r22-c1000-unresolved.txt
+LAST dag-commute-r22-c1000-unresolved.txt

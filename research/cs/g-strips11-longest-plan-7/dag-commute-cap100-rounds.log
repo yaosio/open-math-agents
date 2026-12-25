@@ -1,0 +1,4 @@
+ROUND 16 cap 100 input 118383 additional exact 27459 unresolved 90924 nodes 10119594 wall 27.909881605999544 output dag-commute-r16-c100-unresolved.txt
+ROUND 17 cap 100 input 90924 additional exact 14984 unresolved 75940 nodes 7990744 wall 25.521151462002308 output dag-commute-r17-c100-unresolved.txt
+ROUND 18 cap 100 input 75940 additional exact 10057 unresolved 65883 nodes 6799592 wall 28.417453936999664 output dag-commute-r18-c100-unresolved.txt
+LAST dag-commute-r18-c100-unresolved.txt

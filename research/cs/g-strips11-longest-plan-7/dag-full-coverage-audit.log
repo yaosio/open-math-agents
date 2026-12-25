@@ -1,0 +1,30 @@
+Initial distinct order/terminal/start triples 903680
+dag-root-unresolved.txt: additional exact 345865, unresolved 557815
+dag-cap100-unresolved.txt: additional exact 350431, unresolved 207384
+dag-commute-r1-unresolved.txt: additional exact 55899, unresolved 151485
+dag-commute-r2-c1-unresolved.txt: additional exact 20272, unresolved 131213
+dag-commute-r3-c1-unresolved.txt: additional exact 7839, unresolved 123374
+dag-commute-r4-c1-unresolved.txt: additional exact 2996, unresolved 120378
+dag-commute-r5-c1-unresolved.txt: additional exact 1209, unresolved 119169
+dag-commute-r6-c1-unresolved.txt: additional exact 448, unresolved 118721
+dag-commute-r7-c1-unresolved.txt: additional exact 186, unresolved 118535
+dag-commute-r8-c1-unresolved.txt: additional exact 82, unresolved 118453
+dag-commute-r9-c1-unresolved.txt: additional exact 38, unresolved 118415
+dag-commute-r10-c1-unresolved.txt: additional exact 17, unresolved 118398
+dag-commute-r11-c1-unresolved.txt: additional exact 8, unresolved 118390
+dag-commute-r12-c1-unresolved.txt: additional exact 4, unresolved 118386
+dag-commute-r13-c1-unresolved.txt: additional exact 2, unresolved 118384
+dag-commute-r14-c1-unresolved.txt: additional exact 1, unresolved 118383
+dag-commute-r15-c1-unresolved.txt: additional exact 0, unresolved 118383
+dag-commute-r16-c100-unresolved.txt: additional exact 27459, unresolved 90924
+dag-commute-r17-c100-unresolved.txt: additional exact 14984, unresolved 75940
+dag-commute-r18-c100-unresolved.txt: additional exact 10057, unresolved 65883
+dag-commute-r19-c100-unresolved.txt: additional exact 8572, unresolved 57311
+dag-commute-r20-c100-unresolved.txt: additional exact 6591, unresolved 50720
+dag-commute-r21-c100-unresolved.txt: additional exact 5379, unresolved 45341
+dag-commute-r22-c1000-unresolved.txt: additional exact 35088, unresolved 10253
+dag-commute-r23-c1000-unresolved.txt: additional exact 8569, unresolved 1684
+dag-commute-r24-c1000-unresolved.txt: additional exact 1305, unresolved 379
+dag-commute-r25-c1000-unresolved.txt: additional exact 261, unresolved 118
+dag-commute-r26-c1000-unresolved.txt: additional exact 118, unresolved 0
+ALL 903680 exact by finite partition; monotone unresolved subset and unique coverage independently audited; no positive output.

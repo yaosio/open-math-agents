@@ -1,0 +1,15 @@
+ROUND 2 cap 1 input 151485 additional exact 20272 unresolved 131213 nodes 151485 wall 1.1121144319986342 output dag-commute-r2-c1-unresolved.txt
+ROUND 3 cap 1 input 131213 additional exact 7839 unresolved 123374 nodes 131213 wall 0.9462578570019105 output dag-commute-r3-c1-unresolved.txt
+ROUND 4 cap 1 input 123374 additional exact 2996 unresolved 120378 nodes 123374 wall 0.7732071239952347 output dag-commute-r4-c1-unresolved.txt
+ROUND 5 cap 1 input 120378 additional exact 1209 unresolved 119169 nodes 120378 wall 0.725295519005158 output dag-commute-r5-c1-unresolved.txt
+ROUND 6 cap 1 input 119169 additional exact 448 unresolved 118721 nodes 119169 wall 1.3252371130001848 output dag-commute-r6-c1-unresolved.txt
+ROUND 7 cap 1 input 118721 additional exact 186 unresolved 118535 nodes 118721 wall 0.9161916149969329 output dag-commute-r7-c1-unresolved.txt
+ROUND 8 cap 1 input 118535 additional exact 82 unresolved 118453 nodes 118535 wall 1.23868952900375 output dag-commute-r8-c1-unresolved.txt
+ROUND 9 cap 1 input 118453 additional exact 38 unresolved 118415 nodes 118453 wall 1.2888474589999532 output dag-commute-r9-c1-unresolved.txt
+ROUND 10 cap 1 input 118415 additional exact 17 unresolved 118398 nodes 118415 wall 0.9500794969935669 output dag-commute-r10-c1-unresolved.txt
+ROUND 11 cap 1 input 118398 additional exact 8 unresolved 118390 nodes 118398 wall 0.8840608280006563 output dag-commute-r11-c1-unresolved.txt
+ROUND 12 cap 1 input 118390 additional exact 4 unresolved 118386 nodes 118390 wall 0.8179858380026417 output dag-commute-r12-c1-unresolved.txt
+ROUND 13 cap 1 input 118386 additional exact 2 unresolved 118384 nodes 118386 wall 0.9716164339988609 output dag-commute-r13-c1-unresolved.txt
+ROUND 14 cap 1 input 118384 additional exact 1 unresolved 118383 nodes 118384 wall 0.9224608040021849 output dag-commute-r14-c1-unresolved.txt
+ROUND 15 cap 1 input 118383 additional exact 0 unresolved 118383 nodes 118383 wall 0.7177281019976363 output dag-commute-r15-c1-unresolved.txt
+LAST dag-commute-r15-c1-unresolved.txt

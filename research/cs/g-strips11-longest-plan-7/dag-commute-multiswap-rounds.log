@@ -1,0 +1,5 @@
+ROUND 23 cap 1000 input 10253 additional exact 8569 unresolved 1684 nodes 3528065 wall 10.316576691999217 output dag-commute-r23-c1000-unresolved.txt
+ROUND 24 cap 1000 input 1684 additional exact 1305 unresolved 379 nodes 572717 wall 2.061028288997477 output dag-commute-r24-c1000-unresolved.txt
+ROUND 25 cap 1000 input 379 additional exact 261 unresolved 118 nodes 191810 wall 1.8621030849972158 output dag-commute-r25-c1000-unresolved.txt
+ROUND 26 cap 1000 input 118 additional exact 118 unresolved 0 nodes 23087 wall 0.9600686459962162 output dag-commute-r26-c1000-unresolved.txt
+LAST dag-commute-r26-c1000-unresolved.txt
