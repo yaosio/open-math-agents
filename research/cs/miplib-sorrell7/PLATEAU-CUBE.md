@@ -36,3 +36,28 @@ Run from this directory:
     ./cube_core_search 6 500000 20000000
 
 The last two arguments cap mask and clique-node exploration. UNKNOWN means a cap, not a negative result. Any answer-cube-core.txt must pass a separate scalar full pair check and the unmodified official checker.
+
+## Direct connected trade search (second reduction)
+
+Generating all support-mask unions is unnecessary. In a smallest improving outside set X, the graph on outsiders with an edge for sharing a core blocker or touching the same switch block is connected. Otherwise loss is additive over its connected components and some proper component improves. Moreover the removal of any x in X preserves the loss in each block separately. For a partially selected Y:
+- If a core blocker has exactly one selected neighbor, a compatible future outsider must hit it.
+- If omitting a selected x decreases the current loss of a block, some future outsider must delete an endpoint of that block not already deleted by Y minus x.
+- If these obligations are all satisfied but the current set has no gain, a minimal larger gain must have a future outsider connected to the selected set.
+
+Branch on the shortest list of eligible witnesses to an outstanding obligation. For each branch choose the first member of the eventual solution in that list, excluding earlier list members (other candidates stay). Start once per possible smallest outsider. Monotone loss and the outsider budget prune infeasible branches without constructing any global candidate-mask table. This is complete for minimal gains of size <= K, not an enumeration of all equal-size trades.
+
+Measured same K=8 exact test, entire 64-orientation union:
+- core-mask baseline: 110,810,295 nodes, 70.1053 s;
+- twice-covered pivot: 2,461,288 nodes, 44.4387 s;
+- indexed mask generation: same nodes, 23.1561 s;
+- direct connected: 43,320 nodes, 0.475781 s;
+- direct with block-loss obligations and descending single-loss root order: 21,186 nodes, 0.0884043 s.
+
+All give no gain. These are search-loop wall times on the same machine; preprocessing excluded, runs not isolated from other experiments. Node definitions differ (clique recursion under fixed core mask vs direct recursion); the scope and answer match. Independent Python audit on 1,000 small random abstract graphs agrees exactly with brute force, including 588 positive and 412 negative cases.
+
+Direct block-loss variant also completes K=9 in 0.215892 s, K=10 in 0.584712 s, K=11 in 1.40406 s, K=12 in 4.20508 s, K=13 in 12.7987 s. All no gain. The prior LLM4MIP result differs: their solver reported no gain removing at most 12 words from the original 198 code, which is not identical to bounded outsiders from the entire 216-word cube.
+
+Run:
+    g++ -O3 -std=c++17 -mpopcnt cube_direct_block.cpp -o cube_direct_block
+    ./cube_direct_block 13 1 200000000
+    python validate_minimal_trade.py

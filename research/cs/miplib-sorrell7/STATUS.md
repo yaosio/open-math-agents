@@ -14,3 +14,5 @@ Independent literature/data: https://llm4mip.github.io/instances/details/sorrell
 4. SAT experiments with up to 4,6,8,10,12 outsiders reached conflict budgets; UNKNOWN, not infeasible.
 
 No 199-word witness or global bound yet. Search timing excludes preprocessing when explicitly stated. Codeword lists use 11-bit integers or binary words as documented in respective tools.
+
+Update: direct connected search with core and toggle-block obligations avoids materializing candidate groups. Exact K=8 search 70.1 s -> 0.0884 s; K=13 now complete in 12.8 s. No gain. 1,000 independent small abstract graph brute-force tests agree (588 positive, 412 negative). Prior published local radius certificate is a solver result (COPT infeasible at 12 removals); its scope is different. See PLATEAU-CUBE.md.

@@ -1,0 +1,20 @@
+K 8 candidates 1832 core patterns 1746
+root 100 of 1832 nodes 101 seconds 0.00121383
+root 200 of 1832 nodes 359 seconds 0.00286577
+root 300 of 1832 nodes 670 seconds 0.00458866
+root 400 of 1832 nodes 1010 seconds 0.00630642
+root 500 of 1832 nodes 1284 seconds 0.00790518
+root 600 of 1832 nodes 1606 seconds 0.00959047
+root 700 of 1832 nodes 2324 seconds 0.0138114
+root 800 of 1832 nodes 3648 seconds 0.0222158
+root 900 of 1832 nodes 4600 seconds 0.0268367
+root 1000 of 1832 nodes 5948 seconds 0.0319647
+root 1100 of 1832 nodes 6835 seconds 0.0358952
+root 1200 of 1832 nodes 7608 seconds 0.040952
+root 1300 of 1832 nodes 12147 seconds 0.0604307
+root 1400 of 1832 nodes 16637 seconds 0.0752258
+root 1500 of 1832 nodes 18988 seconds 0.080683
+root 1600 of 1832 nodes 20010 seconds 0.0833799
+root 1700 of 1832 nodes 20695 seconds 0.0847095
+root 1800 of 1832 nodes 21149 seconds 0.0883696
+EXACT roots 1832 nodes 21186 seconds 0.0884043
