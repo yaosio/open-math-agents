@@ -1,0 +1,38 @@
+BEST join 39 pairs 770310940 pass1 33 pass2 1
+completed permutation 0 pairs 900000000 pass1 237 pass2 3 best 39 seconds 4.47136
+completed permutation 1 pairs 1800000000 pass1 237 pass2 3 best 39 seconds 8.33072
+completed permutation 2 pairs 2700000000 pass1 237 pass2 3 best 39 seconds 11.9477
+completed permutation 3 pairs 3600000000 pass1 237 pass2 3 best 39 seconds 15.7393
+completed permutation 4 pairs 4500000000 pass1 237 pass2 3 best 39 seconds 19.6876
+completed permutation 5 pairs 5400000000 pass1 237 pass2 3 best 39 seconds 23.4648
+completed permutation 6 pairs 6300000000 pass1 237 pass2 3 best 39 seconds 27.1144
+completed permutation 7 pairs 7200000000 pass1 244 pass2 3 best 39 seconds 30.7714
+completed permutation 8 pairs 8100000000 pass1 244 pass2 3 best 39 seconds 34.2467
+completed permutation 9 pairs 9000000000 pass1 244 pass2 3 best 39 seconds 38.1763
+completed permutation 10 pairs 9900000000 pass1 328 pass2 3 best 39 seconds 41.8232
+completed permutation 11 pairs 10800000000 pass1 328 pass2 3 best 39 seconds 45.3805
+completed permutation 12 pairs 11700000000 pass1 340 pass2 3 best 39 seconds 48.9379
+completed permutation 13 pairs 12600000000 pass1 340 pass2 3 best 39 seconds 52.4214
+completed permutation 14 pairs 13500000000 pass1 340 pass2 3 best 39 seconds 55.9402
+completed permutation 15 pairs 14400000000 pass1 340 pass2 3 best 39 seconds 59.4307
+completed permutation 16 pairs 15300000000 pass1 340 pass2 3 best 39 seconds 62.7506
+completed permutation 17 pairs 16200000000 pass1 424 pass2 3 best 39 seconds 66.3126
+completed permutation 18 pairs 17100000000 pass1 424 pass2 3 best 39 seconds 69.6904
+completed permutation 19 pairs 18000000000 pass1 424 pass2 3 best 39 seconds 73.1637
+completed permutation 20 pairs 18900000000 pass1 424 pass2 3 best 39 seconds 76.7561
+completed permutation 21 pairs 19800000000 pass1 424 pass2 3 best 39 seconds 80.7744
+completed permutation 22 pairs 20700000000 pass1 424 pass2 3 best 39 seconds 84.6666
+completed permutation 23 pairs 21600000000 pass1 424 pass2 3 best 39 seconds 88.5838
+completed permutation 24 pairs 22500000000 pass1 424 pass2 3 best 39 seconds 92.5187
+completed permutation 25 pairs 23400000000 pass1 424 pass2 3 best 39 seconds 96.194
+completed permutation 26 pairs 24300000000 pass1 424 pass2 3 best 39 seconds 99.7171
+completed permutation 27 pairs 25200000000 pass1 424 pass2 3 best 39 seconds 103.249
+completed permutation 28 pairs 26100000000 pass1 424 pass2 3 best 39 seconds 106.758
+completed permutation 29 pairs 27000000000 pass1 424 pass2 3 best 39 seconds 110.253
+completed permutation 30 pairs 27900000000 pass1 424 pass2 3 best 39 seconds 113.83
+completed permutation 31 pairs 28800000000 pass1 424 pass2 3 best 39 seconds 117.433
+completed permutation 32 pairs 29700000000 pass1 424 pass2 3 best 39 seconds 121.191
+completed permutation 33 pairs 30600000000 pass1 424 pass2 3 best 39 seconds 124.956
+completed permutation 34 pairs 31500000000 pass1 434 pass2 3 best 39 seconds 128.756
+UNKNOWN retained prefixes only
+Exit 0 elapsed 129.1121499589999

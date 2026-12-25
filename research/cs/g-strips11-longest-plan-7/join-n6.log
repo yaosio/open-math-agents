@@ -1,0 +1,16 @@
+BEST join 17 pairs 60098416 pass1 128 pass2 1
+completed permutation 0 pairs 100000000 pass1 411 pass2 3 best 17 seconds 0.611451
+completed permutation 1 pairs 200000000 pass1 411 pass2 3 best 17 seconds 1.05946
+completed permutation 2 pairs 300000000 pass1 411 pass2 3 best 17 seconds 1.51137
+completed permutation 3 pairs 400000000 pass1 411 pass2 3 best 17 seconds 1.93872
+completed permutation 4 pairs 500000000 pass1 420 pass2 3 best 17 seconds 2.30056
+completed permutation 5 pairs 600000000 pass1 420 pass2 3 best 17 seconds 2.83705
+completed permutation 6 pairs 700000000 pass1 420 pass2 3 best 17 seconds 3.29897
+completed permutation 7 pairs 800000000 pass1 476 pass2 3 best 17 seconds 3.78358
+completed permutation 8 pairs 900000000 pass1 543 pass2 3 best 17 seconds 4.13921
+completed permutation 9 pairs 1000000000 pass1 543 pass2 3 best 17 seconds 4.4763
+UNKNOWN retained prefixes only
+
+real	0m4.541s
+user	0m4.515s
+sys	0m0.014s

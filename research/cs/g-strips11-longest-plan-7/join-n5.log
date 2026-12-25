@@ -1,0 +1,25 @@
+completed permutation 0 pairs 202906 pass1 0 pass2 0 best 0 seconds 0.00833234
+completed permutation 1 pairs 405812 pass1 0 pass2 0 best 0 seconds 0.0147048
+completed permutation 2 pairs 608718 pass1 0 pass2 0 best 0 seconds 0.0206407
+completed permutation 3 pairs 811624 pass1 64 pass2 0 best 0 seconds 0.0280054
+completed permutation 4 pairs 1014530 pass1 65 pass2 0 best 0 seconds 0.0345489
+completed permutation 5 pairs 1217436 pass1 129 pass2 0 best 0 seconds 0.041761
+completed permutation 6 pairs 1420342 pass1 132 pass2 0 best 0 seconds 0.0473434
+completed permutation 7 pairs 1623248 pass1 132 pass2 0 best 0 seconds 0.0502047
+completed permutation 8 pairs 1826154 pass1 132 pass2 0 best 0 seconds 0.0532448
+completed permutation 9 pairs 2029060 pass1 132 pass2 0 best 0 seconds 0.0563479
+completed permutation 10 pairs 2231966 pass1 132 pass2 0 best 0 seconds 0.059188
+completed permutation 11 pairs 2434872 pass1 132 pass2 0 best 0 seconds 0.0648806
+completed permutation 12 pairs 2637778 pass1 132 pass2 0 best 0 seconds 0.0705857
+completed permutation 13 pairs 2840684 pass1 132 pass2 0 best 0 seconds 0.0763216
+completed permutation 14 pairs 3043590 pass1 132 pass2 0 best 0 seconds 0.0825218
+completed permutation 15 pairs 3246496 pass1 132 pass2 0 best 0 seconds 0.0894623
+completed permutation 16 pairs 3449402 pass1 142 pass2 0 best 0 seconds 0.0986782
+completed permutation 17 pairs 3652308 pass1 142 pass2 0 best 0 seconds 0.106999
+completed permutation 18 pairs 3855214 pass1 146 pass2 0 best 0 seconds 0.111935
+completed permutation 19 pairs 4058120 pass1 163 pass2 0 best 0 seconds 0.116221
+UNKNOWN retained prefixes only
+
+real	0m0.126s
+user	0m0.123s
+sys	0m0.000s
