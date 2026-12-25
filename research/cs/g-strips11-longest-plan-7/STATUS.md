@@ -114,3 +114,11 @@ Greedy retained-rule core extraction finished five exact motifs, one retaining14
 
 ### 04:27 UTC
 Guided7 parallel capped at157,945,129 new visits, 10033 pending states (grew from3619), 134 exhausted jobs. Checkpoint archived; **do not resume broad portfolio by default**. Finite k3 retention ongoing, dependency triangle35 and incident7 exact structured templates now running, cap per template. Deterministic screen of all4,845 k4 templates: 296,419 goal root queries, 30,308 refuted, 266,111 surviving, none entire template, max surviving available distance13, 13.46s. No positive or strong global tractability indication yet. Decision window remains 05:20–05:50 UTC.
+
+04:34 UTC owner asked measured pruning. First779 k3 exact templates, five new retained-rule cores would skip27 and229,288/39,663,829 visits (0.5781%), no global estimate. Owner informed. Paper/lift triangle35 all exact (3,796,514/2,295,556 visits,83.184/45.873s), no51. Positive structural rewiring finished paper1,720,320 trials/761,516 unique per pair 0.804s max50; lift2,211,840 trials/826,606 unique1.015s max49. No new witness.
+
+### 04:36 UTC
+All remaining broad branches reached their planned caps and are now stopped, not resumed: global g7 batch5 71,552,675 visits/89 frontier states; g31 batch5 79,342,664/81; g1 batch4 78,259,135/61; monotone3 g7/g31 batch4 23,021,405/22,638,098 visits,55/51 pending. All UNKNOWN, no51. Exact retention lift49 all-but-one21 and all-but-two210 complete (2,933/438,512 visits,0.068/8.520s), zero unresolved. Paper incident7 all capped4M per, UNKNOWN. No further broad search unless a decisive tractability reduction. Owner explicitly reaffirmed reasonable scope only.
+
+### 04:38 UTC
+All 1,140 k3 exact fixed-retention paper templates completed, 51,086,258 visits/921.544s, zero unresolved. Thus any >=51 witness must omit at least four original paper rules regardless of additions. Owner informed. Final learned-core savings 59 templates/429,160 visits (0.8401%). No51.

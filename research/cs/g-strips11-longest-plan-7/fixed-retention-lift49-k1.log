@@ -1,0 +1,23 @@
+base rules 21 remove 1 templates 21
+template 0 goals 25 removed 0 EXACT nodes 97 best 17 total 97 unresolved 0 seconds 0.00187267
+template 1 goals 46 removed 1 EXACT nodes 190 best 11 total 287 unresolved 0 seconds 0.0132971
+template 2 goals 32 removed 2 EXACT nodes 110 best 13 total 397 unresolved 0 seconds 0.0147209
+template 3 goals 2 removed 3 EXACT nodes 2 best 0 total 399 unresolved 0 seconds 0.0147396
+template 4 goals 54 removed 4 EXACT nodes 322 best 11 total 721 unresolved 0 seconds 0.0238593
+template 5 goals 53 removed 5 EXACT nodes 608 best 11 total 1329 unresolved 0 seconds 0.0400284
+template 6 goals 27 removed 6 EXACT nodes 27 best 0 total 1356 unresolved 0 seconds 0.0401866
+template 7 goals 18 removed 7 EXACT nodes 18 best 3 total 1374 unresolved 0 seconds 0.0402857
+template 8 goals 8 removed 8 EXACT nodes 8 best 0 total 1382 unresolved 0 seconds 0.0403473
+template 9 goals 60 removed 9 EXACT nodes 116 best 7 total 1498 unresolved 0 seconds 0.0424008
+template 10 goals 54 removed 10 EXACT nodes 54 best 0 total 1552 unresolved 0 seconds 0.0426445
+template 11 goals 43 removed 11 EXACT nodes 43 best 0 total 1595 unresolved 0 seconds 0.042761
+template 12 goals 17 removed 12 EXACT nodes 17 best 0 total 1612 unresolved 0 seconds 0.042834
+template 13 goals 39 removed 13 EXACT nodes 39 best 5 total 1651 unresolved 0 seconds 0.0429814
+template 14 goals 33 removed 14 EXACT nodes 72 best 13 total 1723 unresolved 0 seconds 0.0446198
+template 15 goals 0 removed 15 EXACT nodes 0 best 0 total 1723 unresolved 0 seconds 0.0446428
+template 16 goals 55 removed 16 EXACT nodes 168 best 7 total 1891 unresolved 0 seconds 0.0471984
+template 17 goals 58 removed 17 EXACT nodes 334 best 9 total 2225 unresolved 0 seconds 0.055118
+template 18 goals 40 removed 18 EXACT nodes 278 best 11 total 2503 unresolved 0 seconds 0.0599811
+template 19 goals 13 removed 19 EXACT nodes 13 best 0 total 2516 unresolved 0 seconds 0.0600676
+template 20 goals 33 removed 20 EXACT nodes 417 best 11 total 2933 unresolved 0 seconds 0.0682754
+DONE range 0 21 unresolved 0
