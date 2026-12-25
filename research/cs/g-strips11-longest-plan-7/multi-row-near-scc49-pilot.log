@@ -1,0 +1,32 @@
+NEAR BEST 49 goal 76 start 0 actions 20 nodes 1
+TEMPLATE 0 effects 1 0 2 minrows 111 116 124 leaf 103580 branches 114334 covered_subtrees 0 sourcecovers 0 cachehits 5204 centers 726835 skips 9469436 observed 49 seconds 1.27324
+TEMPLATE 1 effects 3 1 0 minrows 81 111 116 leaf 38508 branches 40555 covered_subtrees 0 sourcecovers 0 cachehits 1366 centers 273105 skips 4162984 observed 49 seconds 1.44869
+TEMPLATE 2 effects 3 0 2 minrows 83 114 124 leaf 69330 branches 72629 covered_subtrees 0 sourcecovers 0 cachehits 2332 centers 391660 skips 7531750 observed 49 seconds 1.7458
+TEMPLATE 3 effects 3 1 2 minrows 83 106 124 leaf 46415 branches 48443 covered_subtrees 0 sourcecovers 0 cachehits 1435 centers 296457 skips 4517650 observed 49 seconds 2.02376
+TEMPLATE 4 effects 1 4 0 minrows 56 85 92 leaf 35985 branches 38470 covered_subtrees 0 sourcecovers 0 cachehits 2030 centers 186464 skips 4033889 observed 49 seconds 2.22302
+TEMPLATE 5 effects 4 0 2 minrows 166 197 198 leaf 109233 branches 120860 covered_subtrees 0 sourcecovers 0 cachehits 6363 centers 887954 skips 11091418 observed 49 seconds 3.81446
+TEMPLATE 6 effects 4 1 2 minrows 166 176 198 leaf 56741 branches 62450 covered_subtrees 0 sourcecovers 0 cachehits 3329 centers 450840 skips 4992184 observed 49 seconds 4.47515
+TEMPLATE 7 effects 3 4 0 minrows 119 166 197 leaf 44046 branches 47672 covered_subtrees 0 sourcecovers 0 cachehits 2209 centers 279129 skips 4825863 observed 49 seconds 4.84451
+TEMPLATE 8 effects 3 4 1 minrows 119 166 176 leaf 14727 branches 18353 covered_subtrees 0 sourcecovers 0 cachehits 2209 centers 153581 skips 1314205 observed 49 seconds 5.11972
+TEMPLATE 9 effects 3 2 4 minrows 75 113 122 leaf 29954 branches 36911 covered_subtrees 0 sourcecovers 0 cachehits 3858 centers 246073 skips 3140183 observed 49 seconds 5.7279
+TEMPLATE 10 effects 1 0 5 minrows 56 92 95 leaf 44239 branches 48746 covered_subtrees 0 sourcecovers 0 cachehits 2639 centers 213120 skips 3288114 observed 49 seconds 6.13212
+TEMPLATE 11 effects 0 2 5 minrows 197 198 198 leaf 130297 branches 139730 covered_subtrees 0 sourcecovers 0 cachehits 3052 centers 966186 skips 9020845 observed 49 seconds 7.66126
+TEMPLATE 12 effects 1 2 5 minrows 176 198 198 leaf 106097 branches 113485 covered_subtrees 0 sourcecovers 0 cachehits 3294 centers 623017 skips 11112620 observed 49 seconds 8.86023
+TEMPLATE 13 effects 3 0 5 minrows 119 197 198 leaf 36676 branches 42099 covered_subtrees 0 sourcecovers 0 cachehits 2488 centers 350364 skips 2724903 observed 49 seconds 9.45737
+TEMPLATE 14 effects 3 1 5 minrows 119 176 198 leaf 26356 branches 28965 covered_subtrees 0 sourcecovers 0 cachehits 1504 centers 222110 skips 2654572 observed 49 seconds 9.73145
+TEMPLATE 15 effects 3 2 5 minrows 75 113 143 leaf 46886 branches 53843 covered_subtrees 0 sourcecovers 0 cachehits 3858 centers 300573 skips 5419714 observed 49 seconds 10.4852
+TEMPLATE 16 effects 4 0 5 minrows 85 92 95 leaf 51029 branches 53410 covered_subtrees 0 sourcecovers 0 cachehits 1692 centers 211597 skips 3359753 observed 49 seconds 11.0182
+TEMPLATE 17 effects 1 4 5 minrows 56 85 95 leaf 28032 branches 29273 covered_subtrees 0 sourcecovers 0 cachehits 817 centers 145132 skips 2894472 observed 49 seconds 11.1515
+TEMPLATE 18 effects 2 4 5 minrows 113 122 143 leaf 100744 branches 103757 covered_subtrees 0 sourcecovers 0 cachehits 2012 centers 776196 skips 10533666 observed 49 seconds 11.726
+TEMPLATE 19 effects 3 4 5 minrows 73 122 143 leaf 33073 branches 34524 covered_subtrees 0 sourcecovers 0 cachehits 1000 centers 320678 skips 3244949 observed 49 seconds 11.9807
+TEMPLATE 20 effects 0 6 1 minrows 112 114 135 leaf 46259 branches 49785 covered_subtrees 0 sourcecovers 0 cachehits 2253 centers 282323 skips 4908243 observed 49 seconds 12.2637
+TEMPLATE 21 effects 0 6 2 minrows 150 183 198 leaf 74243 branches 83265 covered_subtrees 0 sourcecovers 0 cachehits 5221 centers 620427 skips 9203175 observed 49 seconds 13.3894
+TEMPLATE 22 effects 6 1 2 minrows 183 187 198 leaf 64894 branches 69424 covered_subtrees 0 sourcecovers 0 cachehits 2223 centers 467800 skips 6650585 observed 49 seconds 13.9123
+TEMPLATE 23 effects 0 3 6 minrows 150 181 183 leaf 53904 branches 59862 covered_subtrees 0 sourcecovers 0 cachehits 2921 centers 452487 skips 3546390 observed 49 seconds 14.598
+TEMPLATE 24 effects 3 6 1 minrows 181 183 187 leaf 41891 branches 49893 covered_subtrees 0 sourcecovers 0 cachehits 4932 centers 289824 skips 4841377 observed 49 seconds 15.3463
+TEMPLATE 25 effects 3 2 6 minrows 92 112 120 leaf 55683 branches 66080 covered_subtrees 0 sourcecovers 0 cachehits 4117 centers 432976 skips 4325369 observed 49 seconds 16.5726
+TEMPLATE 26 effects 4 6 0 minrows 160 164 182 leaf 35262 branches 39749 covered_subtrees 0 sourcecovers 0 cachehits 2431 centers 270470 skips 4086182 observed 49 seconds 17.1278
+TEMPLATE 27 effects 4 6 1 minrows 160 164 185 leaf 23779 branches 28266 covered_subtrees 0 sourcecovers 0 cachehits 2431 centers 194101 skips 2027795 observed 49 seconds 17.5827
+TEMPLATE 28 effects 4 6 2 minrows 161 176 189 leaf 38817 branches 45047 covered_subtrees 0 sourcecovers 0 cachehits 3194 centers 379184 skips 4734374 observed 49 seconds 18.2916
+TEMPLATE 29 effects 4 6 3 minrows 161 176 196 leaf 31989 branches 38219 covered_subtrees 0 sourcecovers 0 cachehits 3194 centers 290458 skips 2401166 observed 49 seconds 18.9102
+DONE templates 30 raw per template 389017000 leaf 1618669 branches 1778099 covered_subtrees 0 sourcecovers 0 cachehits 85608 centers 11701121 skips 156057826 shadowpruned 4088651 shadowupdates 344062 shadowqueries 12887232 partialchecks 155762 deltaskips 155762 deltasources 79305757 monotoneskips 2682842 preparedquick 11030753 preparedbfs 1856479 nearseen 166 nearseeds 97 nearnodes 97 nearbest 49 observed 49 seconds 18.9117

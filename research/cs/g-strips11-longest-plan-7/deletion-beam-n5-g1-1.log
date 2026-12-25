@@ -1,0 +1,43 @@
+BEST 3 epoch 0 raw 85 dag 10 ub 31 tried 1
+epoch 0 beam 1 next 1 best 3 tried 1 live 1 dup 0 seconds 0.000295333
+epoch 1 beam 3 next 3 best 3 tried 4 live 4 dup 0 seconds 0.000374502
+epoch 2 beam 6 next 6 best 3 tried 13 live 10 dup 3 seconds 0.000413531
+epoch 3 beam 10 next 10 best 3 tried 31 live 20 dup 11 seconds 0.000477507
+BEST 5 epoch 4 raw 77 dag 16 ub 31 tried 33
+epoch 4 beam 12 next 12 best 5 tried 61 live 32 dup 26 seconds 0.000908444
+epoch 5 beam 45 next 45 best 5 tried 121 live 77 dup 35 seconds 0.00108442
+epoch 6 beam 148 next 148 best 5 tried 346 live 225 dup 86 seconds 0.00177131
+BEST 7 epoch 7 raw 69 dag 24 ub 31 tried 349
+epoch 7 beam 494 next 494 best 7 tried 1086 live 719 dup 230 seconds 0.00650488
+epoch 8 beam 1604 next 1604 best 7 tried 3626 live 2323 dup 752 seconds 0.0172833
+BEST 9 epoch 9 raw 54 dag 27 ub 31 tried 3630
+epoch 9 beam 5014 next 5014 best 9 tried 12288 live 7337 dup 2706 seconds 0.0543143
+epoch 10 beam 10000 next 16083 best 9 tried 41790 live 23420 dup 9167 seconds 0.174828
+BEST 11 epoch 11 raw 44 dag 32 ub 31 tried 41810
+epoch 11 beam 10000 next 34705 best 11 tried 112862 live 58125 dup 21382 seconds 0.554144
+epoch 12 beam 10000 next 30036 best 11 tried 193349 live 88161 dup 32770 seconds 0.776009
+epoch 13 beam 10000 next 25812 best 11 tried 283420 live 113973 dup 40753 seconds 1.00234
+BEST 13 epoch 14 raw 38 dag 27 ub 31 tried 283421
+epoch 14 beam 10000 next 18983 best 13 tried 375119 live 132956 dup 48523 seconds 1.23291
+epoch 15 beam 10000 next 20947 best 13 tried 474036 live 153903 dup 55151 seconds 1.47333
+BEST 15 epoch 16 raw 31 dag 23 ub 31 tried 506998
+epoch 16 beam 10000 next 20212 best 15 tried 581820 live 174115 dup 60744 seconds 1.75339
+epoch 17 beam 10000 next 16441 best 15 tried 690232 live 190556 dup 66325 seconds 2.00109
+BEST 17 epoch 18 raw 33 dag 25 ub 31 tried 690268
+epoch 18 beam 10000 next 16065 best 17 tried 802814 live 206621 dup 72632 seconds 2.28884
+BEST 19 epoch 19 raw 26 dag 25 ub 31 tried 802826
+epoch 19 beam 10000 next 15060 best 19 tried 921676 live 221681 dup 78525 seconds 2.65076
+epoch 20 beam 10000 next 13898 best 19 tried 1043590 live 235579 dup 84398 seconds 2.95397
+BEST 21 epoch 21 raw 22 dag 27 ub 31 tried 1043626
+epoch 21 beam 10000 next 11820 best 21 tried 1165686 live 247399 dup 91267 seconds 3.24151
+BEST 23 epoch 22 raw 20 dag 24 ub 31 tried 1166713
+epoch 22 beam 10000 next 11935 best 23 tried 1290141 live 259334 dup 98766 seconds 3.52037
+BEST 25 epoch 23 raw 19 dag 26 ub 31 tried 1290154
+epoch 23 beam 10000 next 11491 best 25 tried 1417626 live 270825 dup 106913 seconds 3.81677
+epoch 24 beam 10000 next 10177 best 25 tried 1548114 live 281002 dup 115753 seconds 4.11435
+epoch 25 beam 8681 next 8681 best 25 tried 1681729 live 289683 dup 126010 seconds 4.40861
+epoch 26 beam 5820 next 5820 best 25 tried 1800233 live 295503 dup 136116 seconds 4.69298
+BEST 27 epoch 27 raw 18 dag 32 ub 31 tried 1800962
+epoch 27 beam 2863 next 2863 best 27 tried 1881458 live 298366 dup 143106 seconds 4.899
+FOUND 29 goal 1 actions 16
+-4>-1 -5>-1 +2>+1 +3>+1 +4>+1 +5>+1 +3>-2 +5>+2 +4>-3 +2>+3 -1>-4 +1>+4 -3>+4 -1>-5 -2>-5 +1>+5 

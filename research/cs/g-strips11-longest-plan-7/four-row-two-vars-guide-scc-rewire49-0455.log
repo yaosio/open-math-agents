@@ -1,0 +1,2 @@
+TEMPLATE 455 effects 3 2 11 10 minrows 57 100 106 126 leaf 1407245 branches 1540273 covered_subtrees 0 sourcecovers 0 cachehits 6785 centers 12176270 skips 158558322 observed 49 seconds 20.8427
+DONE templates 1 raw per template 283982410000 leaf 1407245 branches 1540273 covered_subtrees 0 sourcecovers 0 cachehits 6785 centers 12176270 skips 158558322 shadowpruned 3844690 shadowupdates 521527 shadowqueries 13723152 partialchecks 128241 deltaskips 128241 deltasources 42222464 monotoneskips 2699484 preparedquick 11677178 preparedbfs 2045974 observed 49 seconds 20.8468

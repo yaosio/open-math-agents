@@ -1,0 +1,2 @@
+TEMPLATE 464 effects 10 4 5 11 minrows 59 67 74 80 leaf 879870 branches 1008435 covered_subtrees 0 sourcecovers 0 cachehits 84455 centers 4174060 skips 99037023 observed 49 seconds 9.25847
+DONE templates 1 raw per template 283982410000 leaf 879870 branches 1008435 covered_subtrees 0 sourcecovers 0 cachehits 84455 centers 4174060 skips 99037023 shadowpruned 4050019 shadowupdates 461028 shadowqueries 11116725 partialchecks 124552 deltaskips 124552 deltasources 41297589 monotoneskips 2823836 preparedquick 10260533 preparedbfs 856192 observed 49 seconds 9.26141

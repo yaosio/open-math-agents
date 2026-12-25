@@ -1,0 +1,2 @@
+TEMPLATE 9 effects 0 1 4 5 minrows 48 61 75 79 leaf 496511 branches 565525 covered_subtrees 0 sourcecovers 0 cachehits 43365 centers 2306702 skips 56017625 observed 50 seconds 4.82977
+DONE templates 1 raw per template 283982410000 leaf 496511 branches 565525 covered_subtrees 0 sourcecovers 0 cachehits 43365 centers 2306702 skips 56017625 shadowpruned 1309790 shadowupdates 225069 shadowqueries 5450946 partialchecks 66037 deltaskips 66037 deltasources 22134553 monotoneskips 726928 preparedquick 4951712 preparedbfs 499234 observed 50 seconds 4.83286

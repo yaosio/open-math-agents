@@ -1,0 +1,3 @@
+new49 26 boxes sum 16754962190000 exact union labeled 16752559377511 cache CacheInfo(hits=196, misses=632, maxsize=None, currsize=632)
+paper50 21 boxes sum 11359296400000 exact union labeled 11359255899637 cache CacheInfo(hits=119, misses=374, maxsize=None, currsize=374)
+combined 47 boxes sum 28114258590000 exact union labeled 28111815277148 cache CacheInfo(hits=421, misses=1164, maxsize=None, currsize=1164)
