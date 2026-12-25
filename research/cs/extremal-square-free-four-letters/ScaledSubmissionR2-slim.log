@@ -1,0 +1,25 @@
+ScaledSubmissionR2Audit.lean:115:44: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ScaledSubmissionR2Audit.lean:139:5: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ScaledSubmissionR2Audit.lean:139:16: warning: Variable name `hi'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ScaledSubmissionR2Audit.lean:140:5: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'OMA.R_extremal_square_free_four_letters_R2.main' depends on axioms: [propext, Classical.choice, Quot.sound]

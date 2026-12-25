@@ -2,9 +2,97 @@ import SquareFreeH2
 import Orig8Root
 /- Research extension of nlhoahiep PR359333 using kernel-checked chunked prefix computations. -/
 namespace SadieShort207
-open OMA_ExtremalSquareFree_R1_H2 (Code Good scan_spec code_succ endsq_spec left_end rename sure_spec)
+open OMA_ExtremalSquareFree_R1_H2 (Code Good code_succ left_end rename sure_spec dig dig_mod dig_div)
 open OMA.R_extremal_square_free_four_letters_R1 (sq_iff ins_get)
 def P8 : List (ℕ × ℕ) := [(0,0),(0,1),(0,2),(0,3),(1,0),(1,1),(1,2),(1,3),(2,0),(2,1),(2,2),(2,3),(3,0),(3,1),(3,2),(3,3),(4,0),(4,1),(4,2),(4,3),(5,0),(5,1),(5,2),(5,3),(6,0),(6,1),(6,2),(6,3),(7,0),(7,1),(7,2),(7,3),(8,0),(8,1),(8,2),(8,3)]
+lemma noSq_eq (X n b a : ℕ) : ∀ k, OrigPrefix.noSq X n b a k = OMA_ExtremalSquareFree_R1_H2.noSq X n b a k := by
+  intro k
+  induction k with
+  | zero => rfl
+  | succ k ih => simp only [OrigPrefix.noSq, OMA_ExtremalSquareFree_R1_H2.noSq, ih]; rfl
+
+lemma noSqs_eq (X n b L : ℕ) : ∀ a, OrigPrefix.noSqs X n b L a = OMA_ExtremalSquareFree_R1_H2.noSqs X n b L a := by
+  intro a
+  induction a with
+  | zero => exact noSq_eq _ _ _ _ _
+  | succ a ih => simp only [OrigPrefix.noSqs, OMA_ExtremalSquareFree_R1_H2.noSqs, ih, noSq_eq]
+
+lemma sure_eq (L W m b c : ℕ) : OrigPrefix.sure L W m b c = OMA_ExtremalSquareFree_R1_H2.sure L W m b c := by
+  simp only [OrigPrefix.sure, OMA_ExtremalSquareFree_R1_H2.sure, noSqs_eq]
+
+lemma endsq_spec_new (w : List (Fin 4)) (m W : ℕ) (hw : Code w m W) : ∀ k, OrigPrefix.endsq W m k = true →
+    ∃ i l, 1 ≤ l ∧ i + 2 * l ≤ w.length ∧ ∀ j, i ≤ j → j < i + l → w[j]? = w[j + l]? := by
+  intro k
+  induction k with
+  | zero => intro h; simp [OrigPrefix.endsq] at h
+  | succ k ih =>
+    intro h
+    simp only [OrigPrefix.endsq, Bool.and_eq_true, Bool.or_eq_true] at h
+    rcases h with ⟨h1, h2⟩ | h
+    · have h1 := Nat.le_of_ble_eq_true h1
+      have h2 := Nat.eq_of_beq_eq_true h2
+      refine ⟨m - 2 * (k + 1), k + 1, by omega, by have := hw.1; omega, fun j hj1 hj2 => ?_⟩
+      obtain ⟨t, rfl⟩ : ∃ t, j = m - 2 * (k + 1) + t := ⟨j - (m - 2 * (k + 1)), by omega⟩
+      have e := congrArg (fun x => dig x t) h2
+      simp only [dig_mod _ _ _ (show t < k + 1 by omega), dig_div] at e
+      have e1 := hw.2.2 (m - 2 * (k + 1) + t) (by omega)
+      have e2 := hw.2.2 (m - (k + 1) + t) (by omega)
+      rw [e, ← e2] at e1
+      rw [show m - 2 * (k + 1) + t + (k + 1) = m - (k + 1) + t by omega]
+      exact Option.map_injective Fin.val_injective e1
+    · exact ih h
+
+lemma scan_spec_new (L : ℕ) (w : List (Fin 4)) (m W : ℕ) (hw : Code w m W)
+    (K : List (ℕ × ℕ) → ℕ → Bool) : ∀ P rest k, 1 ≤ k → (P ++ rest).Nodup →
+      OrigPrefix.scan L W m K P rest k = true →
+      ∃ S : Finset (ℕ × ℕ), (∀ p ∈ S, p ∈ P ∧ Good L w p) ∧ (k ≤ S.card ∨
+        ∃ P' k', K P' k' = true ∧ 1 ≤ k' ∧ k ≤ S.card + k' ∧ P'.Nodup ∧ (∀ p ∈ P', p ∈ P ++ rest) ∧
+          ∀ p ∈ P', p ∉ S) := by
+  intro P
+  induction P with
+  | nil =>
+    intro rest k hk hnd h
+    exact ⟨∅, by simp, Or.inr ⟨rest, k, h, hk, by simp, by simpa using hnd, by simp, by simp⟩⟩
+  | cons p P ih =>
+    intro rest k hk hnd h
+    simp only [OrigPrefix.scan] at h
+    have hnd' : p ∉ P ++ rest ∧ (P ++ rest).Nodup := by simpa using hnd
+    cases hs : OrigPrefix.sure L W m p.1 p.2 with
+    | false =>
+      rw [hs, cond_false] at h
+      obtain ⟨S, h1, h2⟩ := ih (p :: rest) k hk (List.nodup_middle.2 (by simpa using hnd)) h
+      refine ⟨S, fun q hq => ⟨List.mem_cons_of_mem _ (h1 q hq).1, (h1 q hq).2⟩, ?_⟩
+      rcases h2 with h2 | ⟨P', k', a1, a2, a3, a4, a5, a6⟩
+      · exact Or.inl h2
+      · refine Or.inr ⟨P', k', a1, a2, a3, a4, fun q hq => ?_, a6⟩
+        have := a5 q hq
+        simp only [List.mem_append, List.mem_cons] at this ⊢
+        tauto
+    | true =>
+      rw [hs, cond_true] at h
+      have hsOld : OMA_ExtremalSquareFree_R1_H2.sure L W m p.1 p.2 = true := by rwa [← sure_eq]
+      cases hk1 : Nat.beq k 1 with
+      | true =>
+        have := Nat.eq_of_beq_eq_true hk1
+        exact ⟨{p}, by simpa using ⟨m, W, hw, hsOld⟩, Or.inl (by simp [this])⟩
+      | false =>
+        have hk2 := Nat.ne_of_beq_eq_false hk1
+        rw [hk1, cond_false] at h
+        obtain ⟨S, h1, h2⟩ := ih rest (k - 1) (by omega) hnd'.2 h
+        have hpS : p ∉ S := fun hp => hnd'.1 (List.mem_append_left _ (h1 p hp).1)
+        refine ⟨insert p S, fun q hq => ?_, ?_⟩
+        · rcases Finset.mem_insert.1 hq with rfl | hq
+          · exact ⟨List.mem_cons_self, m, W, hw, hsOld⟩
+          · exact ⟨List.mem_cons_of_mem _ (h1 q hq).1, (h1 q hq).2⟩
+        · rw [Finset.card_insert_of_notMem hpS]
+          rcases h2 with h2 | ⟨P', k', a1, a2, a3, a4, a5, a6⟩
+          · exact Or.inl (by omega)
+          · refine Or.inr ⟨P', k', a1, a2, by omega, a4, fun q hq => ?_, fun q hq hq' => ?_⟩
+            · exact List.mem_cons_of_mem _ (a5 q hq)
+            · rcases Finset.mem_insert.1 hq' with rfl | h9
+              · exact hnd'.1 (a5 q hq)
+              · exact a6 q hq h9
+
 lemma chk_spec (L : ℕ) (w : List (Fin 4))
     (hsq : ∀ i l, 1 ≤ l → i + 2 * l ≤ w.length →
       ¬ ∀ j, i ≤ j → j < i + l → w[j]? = w[j + l]?) :
@@ -16,7 +104,7 @@ lemma chk_spec (L : ℕ) (w : List (Fin 4))
   | succ f ih =>
     intro m W P k hk hnd hw h
     simp only [OrigPrefix.chk] at h
-    obtain ⟨S, h1, h2⟩ := scan_spec L w m W hw _ P [] k hk (by simpa using hnd) h
+    obtain ⟨S, h1, h2⟩ := scan_spec_new L w m W hw _ P [] k hk (by simpa using hnd) h
     rcases h2 with h2 | ⟨P', k', a1, a2, a3, a4, a5, a6⟩
     · exact Or.inr ⟨S, h2, h1⟩
     rcases Nat.lt_or_ge m w.length with hm | hm
@@ -33,7 +121,7 @@ lemma chk_spec (L : ℕ) (w : List (Fin 4))
       · exact a1.2.2.1
       · exact a1.2.2.2
     rcases Bool.or_eq_true_iff.1 key with h5 | h5
-    · obtain ⟨i, l, b1, b2, b3⟩ := endsq_spec w _ _ hc ((m+1)/2) h5
+    · obtain ⟨i, l, b1, b2, b3⟩ := endsq_spec_new w _ _ hc ((m+1)/2) h5
       exact absurd b3 (hsq i l b1 b2)
     · rcases ih (m + 1) _ P' k' a2 a4 hc h5 with h6 | ⟨S', h6, h7⟩
       · exact Or.inl (by omega)
