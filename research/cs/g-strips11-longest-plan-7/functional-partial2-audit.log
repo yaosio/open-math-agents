@@ -1,0 +1,1 @@
+All 92600 unique indices; identities passed. {'matches': 5940969232, 'coarse': 5907974087, 'fine': 7472171, 'evaluated': 3266940672, 'unanchored': 24798285, 'certcalls': 9072021, 'symbolicfirst': 7335259, 'windowcuts': 224828763, 'centers': 751151152, 'skips': 2515789520}

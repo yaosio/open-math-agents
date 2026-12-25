@@ -1,0 +1,4 @@
+2 literal vertices cumulative 1 orders 2 explicit graphs PASS
+4 literal vertices cumulative 4 orders 74 explicit graphs PASS
+6 literal vertices cumulative 19 orders 38474 explicit graphs PASS
+8 literal vertices cumulative 124 orders 311752394 explicit graphs PASS
