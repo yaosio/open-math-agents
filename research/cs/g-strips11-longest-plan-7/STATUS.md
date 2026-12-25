@@ -31,3 +31,6 @@ Lazy rank/shortcut hybrid (`rank_sat_lazy.py`): retain tight path and selected e
 
 ### 01:32 UTC checkpoint: shortest-prefix beam
 Exact bulk shortcut sensitivity and induced continuation reachability bound, subset dominance, and bit-packed BFS implemented in prefix_beam.cpp; see PREFIX_BEAM.md. Five-switch target29 found in 0.182 s wall, independently verified. Six-switch width10k reached best38 (target39); heuristic exhaustion only. Wider six-switch and seven-switch target51 tests active, alongside prior SAT experiments. No qualifying 51 witness yet. Mathematical bounds valid independently of heuristic ranking. 
+
+### 01:38 UTC checkpoint: deadline and isomorphism pruning
+Known n6 optimum39 independently recovered by width50k prefix beam in 125s wall (prior 15min SAT capped UNKNOWN). Fresh plain/parity/deadline n7 beams best47, no new record. Deadline and alternating capacity theorem validated on 1,679 controls; on paper prefix45 upper bound52→50. All 5 nondominated depth12 seed pairs of known50 geodesics (forward/reverse) exhaustively checked with no beam truncation; no extension preserving those rules and prefix can reach51. Restricted exclusion only. Exact relabeling canonical keys pass 20,000 random relabel tests. New iso n7 beam and lifted n6 seed tests underway. See PREFIX-DEADLINES.md.
