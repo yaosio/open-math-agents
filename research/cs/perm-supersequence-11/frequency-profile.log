@@ -1,0 +1,2 @@
+basic Counter({5: 10560, 6: 3460, 7: 720})
+recursive Counter({5: 9548, 6: 3320, 7: 678}) CacheInfo(hits=1006613, misses=130241, maxsize=None, currsize=130241)

@@ -1,0 +1,3 @@
+raw templates 429 by type {'base': 1, 'single transfer': 84, 'adjacent swap multiset': 229, 'delete one from 101': 115}
+length-cuts survive 321 seconds 3.0775391169954673
+frequency-cuts survive 43 seconds 5.912077176995808 cache CacheInfo(hits=2466850, misses=1676, maxsize=None, currsize=1676)

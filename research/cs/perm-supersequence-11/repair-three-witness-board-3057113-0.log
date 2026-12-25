@@ -1,0 +1,12 @@
+seed witness total 2396
+progress pairs 65153 feasible 1000 complete 10225 delnodes 10876 tests 982 fast 1085967 learned 100 sec 0.0885388
+progress pairs 138893 feasible 2000 complete 21138 delnodes 22432 tests 1828 fast 2240078 learned 111 sec 0.188826
+progress pairs 213309 feasible 3000 complete 32542 delnodes 34482 tests 2761 fast 3443499 learned 123 sec 0.287178
+progress pairs 306955 feasible 4000 complete 44998 delnodes 47838 tests 3878 fast 4777082 learned 138 sec 0.408909
+progress pairs 415316 feasible 5000 complete 59741 delnodes 63497 tests 5275 fast 6340627 learned 185 sec 0.542573
+progress pairs 451394 feasible 6000 complete 74989 delnodes 79462 tests 6335 fast 7935350 learned 192 sec 0.641861
+progress pairs 489638 feasible 7000 complete 90090 delnodes 95047 tests 7079 fast 9492622 learned 198 sec 0.839796
+progress pairs 526445 feasible 8000 complete 106412 delnodes 112427 tests 8532 fast 11228111 learned 213 sec 0.952349
+progress pairs 561440 feasible 9000 complete 120961 delnodes 128026 tests 9880 fast 12785613 learned 213 sec 1.05719
+progress pairs 600643 feasible 10000 complete 131847 delnodes 139647 tests 10832 fast 13946026 learned 213 sec 1.1393
+EXACT no radius3 repair: pairs 622160 feasible 10912 complete augmentations 137418 deletion nodes 146139 tests 12094 fast 14593043 learned 213 sec 1.20229

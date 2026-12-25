@@ -1,0 +1,8 @@
+tan-13-s2.txt n 13 L 145 exact shortest projected window 102 checked 1518 seconds 0.0141112
+tan-14-s3.txt n 14 L 170 exact shortest projected window 103 checked 10554 seconds 0.0518346
+tan-16-s2.txt n 16 L 225 exact shortest projected window 102 checked 214852 seconds 0.209743
+schoenfield16.txt n 16 L 227 exact shortest projected window 103 checked 215283 seconds 0.251352
+tan-14-s1.txt n 14 L 172 exact shortest projected window 103 checked 10912 seconds 0.031822
+tan-16-s1.txt n 16 L 228 exact shortest projected window 103 checked 220220 seconds 0.216452
+tan-19-s2.txt n 19 L 323 exact shortest projected window 102 checked 6042751 seconds 1.99356
+tan-19-s3.txt n 19 L 323 exact shortest projected window 103 checked 6029793 seconds 2.09838

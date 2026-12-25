@@ -1,0 +1,12 @@
+END greedy-b-projection-1.txt best valid 101 eval 63585 seconds 0.635173
+END greedy-b-projection-5.txt best valid 101 eval 63840 seconds 1.60154
+END greedy-b-projection-9.txt best valid 101 eval 63372 seconds 1.25807
+END greedy-b-projection-13.txt best valid 101 eval 63578 seconds 0.966068
+END greedy-b-projection-17.txt best valid 101 eval 63958 seconds 0.966368
+END greedy-b-projection-21.txt best valid 101 eval 64242 seconds 0.765028
+END greedy-b-projection-25.txt best valid 101 eval 63948 seconds 1.09921
+END greedy-b-projection-29.txt best valid 101 eval 63552 seconds 1.01149
+END greedy-b-projection-33.txt best valid 101 eval 64092 seconds 1.18094
+END greedy-b-projection-37.txt best valid 101 eval 64296 seconds 0.750264
+END greedy-b-projection-41.txt best valid 101 eval 64260 seconds 0.550441
+END greedy-b-projection-45.txt best valid 101 eval 64261 seconds 0.876136

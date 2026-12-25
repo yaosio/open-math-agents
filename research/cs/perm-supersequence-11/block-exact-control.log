@@ -1,0 +1,2 @@
+template valid 101 control blocks [10, 11, 13, 13, 12, 12, 13, 10] vars 101483 clauses 282983 cache CacheInfo(hits=313427, misses=57644, maxsize=None, currsize=57644) buildsec 1.8135331709927414
+CONTROL True ('seconds', 2.596339336989331) 101

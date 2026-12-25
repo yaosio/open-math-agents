@@ -1,6 +1,6 @@
 """Batch exact two-symbol projection families, canonical relabel/reverse."""
 from pathlib import Path
-import sys,json,time,itertools,concurrent.futures
+import sys,json,time,itertools,concurrent.futures,os
 from two_insert_gap import solve
 from single_insert import dp
 def canon(w):
@@ -20,7 +20,7 @@ if __name__=='__main__':
    except Exception:pass
  for src in paths:
   w=list(map(int,Path(src).read_text().split()))
-  for a,b in itertools.combinations(sorted(set(w)),2):
+  for a,b in ([tuple(map(int,os.environ["PAIR"].split(",")))] if "PAIR"in os.environ else itertools.combinations(sorted(set(w)),2)):
    K=key([v for v in w if v not in(a,b)])
    if K not in prior:seen.setdefault(K,(src,a,b,target,budget))
  jobs=sorted(seen.values(),key=lambda q:(-sum(v in(q[1],q[2])for v in list(map(int,Path(q[0]).read_text().split()))),q[0],q[1],q[2]))

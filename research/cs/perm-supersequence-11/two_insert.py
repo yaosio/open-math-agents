@@ -13,6 +13,7 @@ from pysat.formula import CNF,IDPool
 from pysat.card import CardEnc,EncType
 from pysat.solvers import Solver
 from single_insert import dp
+from interval_subsumption import minimal as interval_minimal
 
 def all_dp(seq,alphabet):
  n=len(alphabet);L=len(seq);idx={v:i for i,v in enumerate(alphabet)};M=1<<n
@@ -63,9 +64,7 @@ def cuts(base,alphabet):
   if (f,g)in empty:
    for t in range(a,last+1):add(interval(a,t-1),interval(t+1,last))
  if 0 in raw:return None,None
- minimal=[]
- for c in sorted(raw,key=lambda x:(x.bit_count(),x)):
-  if not any(c&w==w for w in minimal):minimal.append(c)
+ minimal=interval_minimal(raw,slots,2)
  info=(len(Q),len(empty),len(raw),len(minimal))
  return minimal,info
 
