@@ -260,3 +260,55 @@ Three heuristic 200k CSP row mutation runs, filtering every output for
 local4 semantic redundancy: 62,542 /63,411 /63,122 distinct valid
 candidates, best50 in each, no51. Early partial-CSP quartet pruning
 implemented separately for investigation.
+
+## Source-block activation, disjoint-plan filters and fractional covers (13:45 UTC)
+
+The exact D2 theorem (TWO-TOKEN-BOUND.md) implies every long
+reachable target needs ≥3 source SCCs of its induced target-literal
+graph. Additionally at least one source SCC must consist entirely
+of initially false target literals: otherwise choose an initially
+true representative from each source and establish all targets via
+a spanning forest in ≤n moves. Restrict the 1,701 chosen triple-source
+partitions to those containing such a source. For normalized goal
+weights1/3/5 the counts of source partitions become301/1061/1701.
+The exact target-edge local4 histogram conditioned on unconditional
+flags was computed using a canonical tuple quotient (all marginal
+histograms match independent preceding counts). Combining the
+source-count and initially-false-source restrictions with entropy
+and normalized reversal gives upper212199507140511841341353892258.
+
+Additional necessary condition: for any complementary variable
+partition into blocks sizes4 and3, not both induced projected
+targets may be reachable. Otherwise execute the two independent
+local plans, length≤15+7=22. In particular if all mismatched
+coordinates are in a quartet (weight1 or3), its local target must
+be unreachable. Exact local4 reachability flags hist counted in
+same sorted enumeration; local3 exact1M. Apply quartet-specific
+unreachable counts and also Shearer over 35 joint 4+3 projections,
+each conditional slot appearing 15 times. Min by global flag
+stratum and reverse; upper191698337334007929488646159660.
+
+General fractional projection cover: solve a tiny linear program
+with log of exact projection counts as objective, and a weight
+covering each of21 unordered variable pairs (each covers both
+ordered guard slots). Available constraints are 35 quartets,
+35 triples and35 joint bipartitions. LP proposes weights only;
+round to rational weights, check all coverage inequalities
+EXACTLY, calculate product of integer counts to integer powers
+and verify integer-root inequality. Thus no trust in floating
+point solver. All1596 flag-group exact cover witnesses can be
+independently replayed. Combined with earlier source inequalities
+upper188323793698061540677178359226.
+
+Final refinement: exact local3 validity additionally excludes
+target-dependent two-variable literal-complete SCC corridors,
+a pair controllable in both contexts of third variable, and
+both direction unconditional on one bit. Exact local4 also
+excludes pairs controllable in all four contexts of the other
+two variables. New local4 count still ~1.30B; recompute local
+reachability and fractional covers. Upper184183823063295004831371521272
+(2.3769059597201855e-9 of initial raw count). The refined bound alone
+need not combine every previous source filter. Use further
+per-flag minimum if available. These are rigorous bounds on
+necessary minimal representative families, not actual survivors;
+still intractable for global brute. No 51.
