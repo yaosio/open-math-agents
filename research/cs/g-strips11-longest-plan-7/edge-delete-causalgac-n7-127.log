@@ -1,0 +1,9 @@
+minreset 4 allused 1
+PROGRESS nodes 1000000 best 29 windowcut 198026 propdeleted 1529232 waydeleted 52203 wayclauses 209727 mindeleted 300567 subclauses 150366 twocuts 34364 requirecuts 342 causalGAC 4193/638242 causalEffects 1184939 causalEdges 74 forced 12983 causalDomains 939686
+PROGRESS nodes 2000000 best 29 windowcut 407920 propdeleted 3264956 waydeleted 114260 wayclauses 416417 mindeleted 591747 subclauses 292778 twocuts 67933 requirecuts 648 causalGAC 7062/1264900 causalEffects 2516715 causalEdges 109 forced 16979 causalDomains 1879862
+goal 127 nodes 2843345 total 2843345 best 29 windowcut 617523 propdeleted 5174324 waydeleted 159223 wayclauses 588825 elapsed 104.368 causalGAC 9395/1796683 causalEffects 3710919 causalEdges 183 forced 20132 causalDomains 2697070
+EXHAUSTED all template subsets for requested goals; nodes 2843345 max 29
+
+real	1m44.379s
+user	1m30.212s
+sys	0m0.040s

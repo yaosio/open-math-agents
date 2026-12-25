@@ -1,0 +1,7 @@
+PROGRESS nodes 1000000 best 26 windowcut 207273 propdeleted 1991293 waydeleted 102409 wayclauses 248780 mindeleted 326319 subclauses 169225 twocuts 45679 requirecuts 655
+PROGRESS nodes 2000000 best 26 windowcut 426025 propdeleted 4446508 waydeleted 199843 wayclauses 480794 mindeleted 657457 subclauses 332088 twocuts 88920 requirecuts 937
+EXHAUSTED exact partial target nodes 2226568 best 26 mask 63 bits 63 elapsed 91.0419
+
+real	1m31.053s
+user	0m45.807s
+sys	0m0.012s

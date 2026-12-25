@@ -88,3 +88,6 @@ Monotone batch2 caps16,295,675/17,673,962 saved63/65 exact pending states, resum
 
 ### 03:33 UTC
 Global goal7 batch3 cap49,826,122 visits, saved87 exact frontier states, resumed batch4 optimized native. Goal1 batch2 cap50,928,559 visits, saved85 states, resumed batch3 optimized native. New 4-bit unconditional-effect caps generated and 73,385 independently checked reachable endpoint pairs, no underestimate; integration slower than simple capacity, not adopted. No51.
+
+### 03:46 UTC
+Goal31 batch3 cap51,855,150 visits, saved66 frontier states, resumed batch4 optimized native. New terminal-pair reduction: 51 iff some reachable six-literal partial goal distance>=50 permits its even→odd endpoint edge; all six positive-count classes cover exact51. h6 exact excluded in45.807 CPU s (previous full all-ones60.683 CPU), h5/h2 running. Partial45 mask15 bits3 capped15M best40, target50 full g63/g3 capped15M best44/30, no51. New causal time-matching, strict final-slot quotas and GAC controls pass33,633 independent paths, but no demonstrated net speed win for heavy versions. See TERMINAL-PAIR.md, CAUSAL-TIME-MATCHING.md.
