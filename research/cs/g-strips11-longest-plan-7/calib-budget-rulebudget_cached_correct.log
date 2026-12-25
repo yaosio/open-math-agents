@@ -1,0 +1,8 @@
+minreset 4 allused 1
+goal 31 nodes 200000 total 200000 best 43 windowcut 34006 propdeleted 482288 waydeleted 15854 wayclauses 32185 elapsed 5.47675 rowhits 549588 rowmiss 10947 rowcuts 0 rowremoved 16
+CHECKPOINT 69 states saved
+UNKNOWN interrupted or node limit
+
+real	0m5.483s
+user	0m4.873s
+sys	0m0.003s

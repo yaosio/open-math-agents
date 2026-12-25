@@ -91,3 +91,6 @@ Global goal7 batch3 cap49,826,122 visits, saved87 exact frontier states, resumed
 
 ### 03:46 UTC
 Goal31 batch3 cap51,855,150 visits, saved66 frontier states, resumed batch4 optimized native. New terminal-pair reduction: 51 iff some reachable six-literal partial goal distance>=50 permits its even→odd endpoint edge; all six positive-count classes cover exact51. h6 exact excluded in45.807 CPU s (previous full all-ones60.683 CPU), h5/h2 running. Partial45 mask15 bits3 capped15M best40, target50 full g63/g3 capped15M best44/30, no51. New causal time-matching, strict final-slot quotas and GAC controls pass33,633 independent paths, but no demonstrated net speed win for heavy versions. See TERMINAL-PAIR.md, CAUSAL-TIME-MATCHING.md.
+
+### 03:57 UTC
+User asked about multiple cores; already parallel across independent goals. New exact two-worker work-balanced scheduler validated, guided g7 fast batch capped72,392,250 visits/3619 frontier states, resumed same frontier parallel (no duplicate). See SEARCH-SPEEDUPS.md. Terminal checkpoint transfer controls pass; guided31 h4 converted portfolio active. Restricted guard-budget and bridge patterns tested (budget22/20 both capped8M UNKNOWN), exact local hitting-set cache 200k byte-identical 17% CPU reduction; see GUARD-BUDGET.md. Label reuse production-like same200k checkpoint another4.5% CPU reduction. No qualifying51.

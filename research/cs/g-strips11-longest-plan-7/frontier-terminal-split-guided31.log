@@ -1,0 +1,3 @@
+h 4 states 6940 file guided31-terminal-h4.ckpt
+h 5 states 3109 file guided31-terminal-h5.ckpt
+DONE input 3520 feasible terminal classes 10481 blocked edge 14159 zero goal 0 duplicate 432 output 10049 elapsed 1.61403

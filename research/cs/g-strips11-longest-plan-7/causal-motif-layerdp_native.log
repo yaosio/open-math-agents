@@ -1,0 +1,71 @@
+minreset 4 allused 1
+goal 127 nodes 730 total 730 best 17 windowcut 157 propdeleted 394 waydeleted 27 wayclauses 237 elapsed 0.0144951
+goal 47 nodes 35494 total 36224 best 31 windowcut 7496 propdeleted 17988 waydeleted 1575 wayclauses 12046 elapsed 0.78244
+goal 55 nodes 15321 total 51545 best 31 windowcut 10915 propdeleted 25979 waydeleted 2217 wayclauses 16529 elapsed 1.19577
+goal 122 nodes 6317 total 57862 best 43 windowcut 12011 propdeleted 28951 waydeleted 2568 wayclauses 18669 elapsed 1.39652
+goal 56 nodes 14385 total 72247 best 43 windowcut 14856 propdeleted 34837 waydeleted 3561 wayclauses 23257 elapsed 1.78733
+goal 59 nodes 921 total 73168 best 43 windowcut 15055 propdeleted 35415 waydeleted 3603 wayclauses 23494 elapsed 1.8098
+goal 61 nodes 6692 total 79860 best 43 windowcut 16344 propdeleted 38295 waydeleted 4146 wayclauses 25468 elapsed 1.97889
+goal 62 nodes 6260 total 86120 best 43 windowcut 17537 propdeleted 41174 waydeleted 4410 wayclauses 27827 elapsed 2.14763
+goal 124 nodes 19146 total 105266 best 43 windowcut 21068 propdeleted 49734 waydeleted 5497 wayclauses 34640 elapsed 2.558
+goal 73 nodes 16153 total 121419 best 47 windowcut 24197 propdeleted 57905 waydeleted 6495 wayclauses 39267 elapsed 2.91204
+goal 74 nodes 18576 total 139995 best 47 windowcut 27600 propdeleted 67032 waydeleted 7299 wayclauses 44664 elapsed 3.37551
+goal 79 nodes 64033 total 204028 best 47 windowcut 38197 propdeleted 104387 waydeleted 10574 wayclauses 65166 elapsed 4.84444
+goal 84 nodes 23325 total 227353 best 47 windowcut 41878 propdeleted 117362 waydeleted 12241 wayclauses 71543 elapsed 5.25795
+goal 87 nodes 28329 total 255682 best 47 windowcut 46625 propdeleted 135148 waydeleted 13598 wayclauses 80149 elapsed 5.79257
+goal 88 nodes 15420 total 271102 best 47 windowcut 49586 propdeleted 142199 waydeleted 14281 wayclauses 84531 elapsed 6.16023
+goal 91 nodes 9801 total 280903 best 47 windowcut 51852 propdeleted 146789 waydeleted 14641 wayclauses 87260 elapsed 6.39189
+goal 93 nodes 23438 total 304341 best 47 windowcut 56600 propdeleted 158414 waydeleted 15801 wayclauses 95442 elapsed 6.97285
+goal 94 nodes 15433 total 319774 best 47 windowcut 59628 propdeleted 167605 waydeleted 16704 wayclauses 100250 elapsed 7.36208
+goal 103 nodes 47647 total 367421 best 47 windowcut 68951 propdeleted 194841 waydeleted 18969 wayclauses 113629 elapsed 8.54207
+goal 107 nodes 16403 total 383824 best 47 windowcut 72090 propdeleted 203043 waydeleted 19764 wayclauses 119196 elapsed 8.97168
+goal 109 nodes 32103 total 415927 best 47 windowcut 78300 propdeleted 220722 waydeleted 21596 wayclauses 129158 elapsed 9.77503
+goal 110 nodes 35301 total 451228 best 47 windowcut 84132 propdeleted 238523 waydeleted 23127 wayclauses 139695 elapsed 10.6431
+goal 112 nodes 9166 total 460394 best 47 windowcut 85896 propdeleted 243295 waydeleted 23731 wayclauses 142142 elapsed 10.8612
+goal 115 nodes 4099 total 464493 best 47 windowcut 86734 propdeleted 245436 waydeleted 23927 wayclauses 143395 elapsed 10.9597
+goal 117 nodes 8389 total 472882 best 47 windowcut 88499 propdeleted 250169 waydeleted 24384 wayclauses 145702 elapsed 11.1559
+goal 118 nodes 26311 total 499193 best 47 windowcut 92622 propdeleted 264907 waydeleted 26325 wayclauses 154329 elapsed 11.7115
+goal 121 nodes 2930 total 502123 best 47 windowcut 93390 propdeleted 266100 waydeleted 26453 wayclauses 155318 elapsed 11.7855
+goal 52 nodes 53951 total 556074 best 47 windowcut 102245 propdeleted 290135 waydeleted 31567 wayclauses 172161 elapsed 13.2982
+goal 44 nodes 79006 total 635080 best 47 windowcut 116173 propdeleted 324716 waydeleted 36941 wayclauses 197668 elapsed 15.4842
+goal 42 nodes 9523 total 644603 best 47 windowcut 118082 propdeleted 329384 waydeleted 37563 wayclauses 200229 elapsed 15.8344
+goal 41 nodes 7067 total 651670 best 47 windowcut 119488 propdeleted 333603 waydeleted 38036 wayclauses 202107 elapsed 16.0276
+goal 8 nodes 13841 total 665511 best 47 windowcut 122616 propdeleted 340118 waydeleted 39094 wayclauses 206115 elapsed 16.3798
+goal 11 nodes 7889 total 673400 best 47 windowcut 124467 propdeleted 344089 waydeleted 39585 wayclauses 208590 elapsed 16.5776
+goal 38 nodes 84988 total 758388 best 47 windowcut 138846 propdeleted 387377 waydeleted 44063 wayclauses 231594 elapsed 18.9543
+goal 37 nodes 31868 total 790256 best 47 windowcut 145994 propdeleted 403961 waydeleted 46598 wayclauses 240948 elapsed 19.7818
+goal 35 nodes 5948 total 796204 best 47 windowcut 147590 propdeleted 406872 waydeleted 46787 wayclauses 242353 elapsed 19.9333
+goal 28 nodes 56743 total 852947 best 47 windowcut 159197 propdeleted 432102 waydeleted 49846 wayclauses 259850 elapsed 21.2371
+goal 31 nodes 5401 total 858348 best 47 windowcut 160382 propdeleted 435020 waydeleted 50009 wayclauses 261347 elapsed 21.3673
+goal 98 nodes 15662 total 874010 best 47 windowcut 163380 propdeleted 442305 waydeleted 50859 wayclauses 265196 elapsed 21.7493
+goal 50 nodes 4398 total 878408 best 47 windowcut 164059 propdeleted 444689 waydeleted 51061 wayclauses 266176 elapsed 21.867
+goal 100 nodes 57127 total 935535 best 47 windowcut 173409 propdeleted 478111 waydeleted 54285 wayclauses 280730 elapsed 23.3124
+goal 21 nodes 14316 total 949851 best 47 windowcut 175812 propdeleted 488598 waydeleted 54966 wayclauses 284361 elapsed 23.6032
+goal 104 nodes 11482 total 961333 best 47 windowcut 177341 propdeleted 494480 waydeleted 55971 wayclauses 287796 elapsed 23.9037
+goal 19 nodes 1743 total 963076 best 47 windowcut 177673 propdeleted 495377 waydeleted 56034 wayclauses 288228 elapsed 23.9674
+goal 16 nodes 8470 total 971546 best 47 windowcut 179526 propdeleted 499857 waydeleted 56602 wayclauses 290036 elapsed 24.181
+PROGRESS nodes 1000000 best 47 windowcut 183912 propdeleted 515904 waydeleted 58687 wayclauses 297851 mindeleted 109489 subclauses 159280 twocuts 60370 requirecuts 1169
+goal 14 nodes 42202 total 1013748 best 47 windowcut 186443 propdeleted 526192 waydeleted 59006 wayclauses 300799 elapsed 25.1452
+goal 13 nodes 36559 total 1050307 best 47 windowcut 192320 propdeleted 549072 waydeleted 60634 wayclauses 309501 elapsed 26.0678
+goal 7 nodes 27830 total 1078137 best 47 windowcut 197908 propdeleted 566312 waydeleted 61666 wayclauses 316987 elapsed 26.7423
+goal 4 nodes 49398 total 1127535 best 47 windowcut 208964 propdeleted 592824 waydeleted 64426 wayclauses 329523 elapsed 27.7973
+goal 97 nodes 4560 total 1132095 best 47 windowcut 210167 propdeleted 595357 waydeleted 64627 wayclauses 330573 elapsed 27.9271
+goal 22 nodes 25009 total 1157104 best 47 windowcut 214692 propdeleted 610878 waydeleted 65957 wayclauses 338011 elapsed 28.5787
+goal 25 nodes 4945 total 1162049 best 47 windowcut 215804 propdeleted 613203 waydeleted 66353 wayclauses 339407 elapsed 28.7023
+goal 26 nodes 4785 total 1166834 best 47 windowcut 217155 propdeleted 615307 waydeleted 66516 wayclauses 340707 elapsed 28.804
+goal 32 nodes 14376 total 1181210 best 47 windowcut 220636 propdeleted 624081 waydeleted 67507 wayclauses 343351 elapsed 29.1916
+goal 82 nodes 6603 total 1187813 best 47 windowcut 221862 propdeleted 628794 waydeleted 67710 wayclauses 344853 elapsed 29.3784
+goal 81 nodes 5437 total 1193250 best 47 windowcut 223001 propdeleted 632192 waydeleted 68160 wayclauses 346260 elapsed 29.534
+goal 76 nodes 51301 total 1244551 best 47 windowcut 230343 propdeleted 660940 waydeleted 71174 wayclauses 361178 elapsed 30.8289
+goal 70 nodes 26504 total 1271055 best 47 windowcut 234236 propdeleted 678811 waydeleted 72533 wayclauses 367857 elapsed 31.4093
+goal 69 nodes 22720 total 1293775 best 47 windowcut 238681 propdeleted 692137 waydeleted 74261 wayclauses 374696 elapsed 32.0187
+goal 67 nodes 11148 total 1304923 best 47 windowcut 241411 propdeleted 698462 waydeleted 74858 wayclauses 377699 elapsed 32.4137
+goal 49 nodes 1764 total 1306687 best 47 windowcut 241792 propdeleted 699140 waydeleted 75029 wayclauses 378195 elapsed 32.4508
+goal 64 nodes 3099 total 1309786 best 47 windowcut 242616 propdeleted 701078 waydeleted 75191 wayclauses 378771 elapsed 32.5468
+goal 1 nodes 421 total 1310207 best 47 windowcut 242716 propdeleted 701279 waydeleted 75229 wayclauses 378874 elapsed 32.5575
+goal 2 nodes 1612 total 1311819 best 47 windowcut 243015 propdeleted 702184 waydeleted 75487 wayclauses 379392 elapsed 32.5957
+EXHAUSTED all template subsets for requested goals; nodes 1311819 max 47
+
+real	0m32.606s
+user	0m28.781s
+sys	0m0.019s

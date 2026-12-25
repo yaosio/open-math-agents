@@ -1,0 +1,3 @@
+h 4 states 88 file calib-terminal-split-g31-h4.ckpt
+h 5 states 102 file calib-terminal-split-g31-h5.ckpt
+DONE input 66 feasible terminal classes 230 blocked edge 232 zero goal 0 duplicate 40 output 190 elapsed 0.0598616

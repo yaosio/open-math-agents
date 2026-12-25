@@ -1,0 +1,3 @@
+h 2 states 11 file calib-terminal-split-g7-h2.ckpt
+h 3 states 99 file calib-terminal-split-g7-h3.ckpt
+DONE input 87 feasible terminal classes 141 blocked edge 468 zero goal 0 duplicate 31 output 110 elapsed 0.0373089

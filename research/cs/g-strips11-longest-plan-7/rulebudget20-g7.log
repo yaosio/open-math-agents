@@ -1,0 +1,12 @@
+minreset 4 allused 1
+PROGRESS nodes 1000000 best 33 windowcut 126480 propdeleted 1592417 waydeleted 288572 wayclauses 142030 mindeleted 162021 subclauses 69200 twocuts 67380 requirecuts 1332 rowhits 68607176 rowmiss 18184 rowcuts 34 rowremoved 25604
+PROGRESS nodes 2000000 best 33 windowcut 251888 propdeleted 3226505 waydeleted 629556 wayclauses 298241 mindeleted 335304 subclauses 145219 twocuts 147057 requirecuts 2677 rowhits 136929034 rowmiss 28245 rowcuts 204 rowremoved 111490
+PROGRESS nodes 3000000 best 33 windowcut 364651 propdeleted 4997553 waydeleted 872777 wayclauses 422142 mindeleted 525539 subclauses 201436 twocuts 239604 requirecuts 4034 rowhits 207530058 rowmiss 38992 rowcuts 344 rowremoved 184152
+PROGRESS nodes 4000000 best 33 windowcut 480110 propdeleted 6791342 waydeleted 1148078 wayclauses 568692 mindeleted 725780 subclauses 270262 twocuts 328692 requirecuts 4989 rowhits 277366427 rowmiss 46089 rowcuts 478 rowremoved 251556
+PROGRESS nodes 5000000 best 33 windowcut 606747 propdeleted 8450753 waydeleted 1390166 wayclauses 695017 mindeleted 924836 subclauses 327153 twocuts 414605 requirecuts 5780 rowhits 347211033 rowmiss 52237 rowcuts 666 rowremoved 350400
+PROGRESS nodes 6000000 best 41 windowcut 740243 propdeleted 10175618 waydeleted 1647578 wayclauses 840760 mindeleted 1122980 subclauses 394481 twocuts 509139 requirecuts 6917 rowhits 416345701 rowmiss 60048 rowcuts 707 rowremoved 379246
+PROGRESS nodes 7000000 best 41 windowcut 876721 propdeleted 11848998 waydeleted 1856122 wayclauses 987773 mindeleted 1317382 subclauses 466838 twocuts 605516 requirecuts 8126 rowhits 484603398 rowmiss 67180 rowcuts 800 rowremoved 426596
+PROGRESS nodes 8000000 best 41 windowcut 991668 propdeleted 13591773 waydeleted 1987219 wayclauses 1095266 mindeleted 1491886 subclauses 511234 twocuts 710288 requirecuts 10143 rowhits 557380669 rowmiss 73582 rowcuts 985 rowremoved 492976
+goal 7 nodes 8000000 total 8000000 best 41 windowcut 991668 propdeleted 13591773 waydeleted 1987219 wayclauses 1095266 elapsed 260.302 rowhits 557380669 rowmiss 73582 rowcuts 985 rowremoved 492976
+CHECKPOINT 90 states saved
+UNKNOWN interrupted or node limit
