@@ -85,3 +85,6 @@ Goal31 batch2 capped48,306,748 visits and 92 pending states, resumed batch3. Gui
 
 ### 03:30 UTC
 Monotone batch2 caps16,295,675/17,673,962 saved63/65 exact pending states, resumed with phase-fast batch3. New phase corridor parity capacity controls passed; optional next variant. Partial-anchor propagation reduces 3-piece splice families 66,477→54,177, all exact; 4/5-piece global caps UNKNOWN. Broad-order chunk positive pilot running. No51. 
+
+### 03:33 UTC
+Global goal7 batch3 cap49,826,122 visits, saved87 exact frontier states, resumed batch4 optimized native. Goal1 batch2 cap50,928,559 visits, saved85 states, resumed batch3 optimized native. New 4-bit unconditional-effect caps generated and 73,385 independently checked reachable endpoint pairs, no underestimate; integration slower than simple capacity, not adopted. No51.

@@ -1,0 +1,10 @@
+catalog patterns 32112
+unconditional directions 0 max 15 distribution Counter({15: 1})
+unconditional directions 1 max 15 distribution Counter({15: 8})
+unconditional directions 2 max 15 distribution Counter({14: 12, 15: 12, 13: 4})
+unconditional directions 3 max 14 distribution Counter({12: 24, 14: 24, 13: 4, 11: 4})
+unconditional directions 4 max 13 distribution Counter({12: 37, 11: 16, 13: 10, 10: 6, 8: 1})
+unconditional directions 5 max 11 distribution Counter({11: 28, 10: 24, 8: 4})
+unconditional directions 6 max 10 distribution Counter({10: 18, 8: 6, 9: 4})
+unconditional directions 7 max 9 distribution Counter({9: 4, 8: 4})
+unconditional directions 8 max 7 distribution Counter({7: 1})
