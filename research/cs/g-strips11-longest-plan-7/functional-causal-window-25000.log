@@ -1,0 +1,16 @@
+PART 25000 matches 135135 coarse 122348 fine 10060 evaluated 0 observed 0 sec 0.422851
+PART 25001 matches 135135 coarse 129498 fine 4206 evaluated 0 observed 0 sec 0.729229
+PART 25002 matches 135135 coarse 126744 fine 6482 evaluated 0 observed 0 sec 0.980721
+PART 25003 matches 135135 coarse 121272 fine 10866 evaluated 0 observed 0 sec 1.46702
+PART 25004 matches 135135 coarse 123790 fine 8861 evaluated 0 observed 0 sec 1.80937
+PART 25005 matches 135135 coarse 118921 fine 12636 evaluated 0 observed 0 sec 2.32414
+PART 25006 matches 72765 coarse 62835 fine 7839 evaluated 0 observed 0 sec 2.61596
+PART 25007 matches 135135 coarse 119265 fine 12239 evaluated 0 observed 0 sec 3.17231
+PART 25008 matches 135135 coarse 125027 fine 7960 evaluated 0 observed 0 sec 3.54684
+PART 25009 matches 135135 coarse 127637 fine 5685 evaluated 0 observed 0 sec 3.87579
+PART 25010 matches 135135 coarse 119738 fine 11796 evaluated 0 observed 0 sec 4.46047
+PART 25011 matches 135135 coarse 125554 fine 7433 evaluated 0 observed 0 sec 4.78527
+PART 25012 matches 135135 coarse 119395 fine 12046 evaluated 0 observed 0 sec 5.23547
+PART 25013 matches 135135 coarse 127962 fine 5360 evaluated 0 observed 0 sec 5.48416
+PART 25014 matches 135135 coarse 124809 fine 8025 evaluated 0 observed 0 sec 5.8611
+DONE matches 1964655 coarse 1794795 fine 131494 evaluated 0 unanchored 163650 certcalls 4135195 symbolicfirst 127674 windowcuts 152505 observed 0 centers 0 skips 0 seconds 5.86112

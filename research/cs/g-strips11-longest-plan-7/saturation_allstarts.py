@@ -7,7 +7,7 @@ from collections import defaultdict
 import json,sys,time,subprocess,concurrent.futures,re
 template=sys.argv[1];guide=sys.argv[2];workers=int(sys.argv[3]);cap=int(sys.argv[4]);wall=int(sys.argv[5])
 root=Path(template.replace('.rules','-allstarts'));root.mkdir(exist_ok=True)
-R=json.loads(Path(template.replace('.rules','-pair-orbits.json')).read_text())
+R=json.loads(Path(sys.argv[6] if len(sys.argv)>6 else template.replace('.rules','-pair-orbits.json')).read_text())
 G=defaultdict(list);mult={}
 for s,t,m in R:G[s].append(s^t);mult[s,s^t]=m
 def normalize(file,s):

@@ -1,0 +1,5 @@
+saturated-guide-scc-rewire49-reachup-000.rules regions 9 candidate orbits 4840 transferred 3608 pairs 3608 of 4840 remaining 1232 starts 28 via {'saturated-guide-scc-rewire49.rules': 3608}
+saturated-guide-scc-rewire49-reachup-001.rules regions 8 candidate orbits 6600 transferred 0 pairs 0 of 6600 remaining 6600 starts 110 via {}
+saturated-guide-scc-rewire49-reachup-002.rules regions 8 candidate orbits 5544 transferred 0 pairs 0 of 5544 remaining 5544 starts 126 via {}
+saturated-guide-scc-rewire49-reachup-000.rules regions 9 candidate orbits 4840 transferred 3608 pairs 3608 of 4840 remaining 1232 starts 28 via {'saturated-guide-scc-rewire49.rules': 3608}
+saturated-guide-scc-rewire49-reachup-001.rules regions 8 candidate orbits 6600 transferred 0 pairs 0 of 6600 remaining 6600 starts 110 via {}

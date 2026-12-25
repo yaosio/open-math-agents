@@ -1,0 +1,8 @@
+saturated-guide-scc-rewire49-reachup-002.rules canonical graphs 3341630585176064000
+saturated-guide-fw-4.rules canonical graphs 208851911573504000
+intersection sum 0 0 3793802767034188472
+intersection sum 0 1 13463677125296936
+intersection sum 1 0 13463677125296936
+intersection sum 1 1 293916148258472576
+group 1290240 per-transform mass 3550482496749568000 intersection denominator 4114646269543254920 seconds 0.637911
+rigorous symmetry union lower 3952871971198899282572724 upper 4580974536606162616320000 raw upper fraction 0.8628888765069198

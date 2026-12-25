@@ -1,0 +1,7 @@
+COVER region 0 via saturated-guide-scc-rewire49-reachup-002.rules reverse 0 complement 0 perm 0123456 orbits 2738
+COVER region 1 via saturated-guide-scc-rewire49-reachup-002.rules reverse 0 complement 0 perm 0123456 orbits 444
+COVER region 2 via saturated-guide-scc-rewire49-reachup-002.rules reverse 0 complement 0 perm 0123456 orbits 74
+COVER region 6 via saturated-guide-scc-rewire49-reachup-002.rules reverse 0 complement 0 perm 0123456 orbits 296
+COVER region 7 via saturated-guide-scc-rewire49-reachup-002.rules reverse 0 complement 0 perm 0123456 orbits 48
+COVER region 8 via saturated-guide-scc-rewire49-reachup-002.rules reverse 0 complement 0 perm 0123456 orbits 8
+DONE regions 6 of 9 orbits 3608 pairs 3608

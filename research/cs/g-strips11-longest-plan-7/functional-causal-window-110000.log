@@ -1,0 +1,16 @@
+PART 110000 matches 20265 coarse 19394 fine 871 evaluated 0 observed 0 sec 0.0169883
+PART 110001 matches 14070 coarse 13059 fine 1011 evaluated 0 observed 0 sec 0.024313
+PART 110002 matches 2658 coarse 2502 fine 156 evaluated 0 observed 0 sec 0.0257133
+PART 110003 matches 8778 coarse 8509 fine 269 evaluated 0 observed 0 sec 0.0300477
+PART 110004 matches 8778 coarse 8461 fine 317 evaluated 0 observed 0 sec 0.0338512
+PART 110005 matches 8778 coarse 8406 fine 372 evaluated 0 observed 0 sec 0.0377496
+PART 110006 matches 8778 coarse 8658 fine 120 evaluated 0 observed 0 sec 0.0410848
+PART 110007 matches 8778 coarse 8466 fine 312 evaluated 0 observed 0 sec 0.0448687
+PART 110008 matches 8778 coarse 8412 fine 366 evaluated 0 observed 0 sec 0.0487207
+PART 110009 matches 8778 coarse 8544 fine 234 evaluated 0 observed 0 sec 0.0523034
+PART 110010 matches 8778 coarse 8301 fine 477 evaluated 0 observed 0 sec 0.0563917
+PART 110011 matches 4607 coarse 4286 fine 321 evaluated 0 observed 0 sec 0.0588737
+PART 110012 matches 23670 coarse 23112 fine 558 evaluated 0 observed 0 sec 0.0681116
+PART 110013 matches 23670 coarse 23265 fine 405 evaluated 0 observed 0 sec 0.0771049
+PART 110014 matches 23670 coarse 23335 fine 335 evaluated 0 observed 0 sec 0.0858874
+DONE matches 182834 coarse 176710 fine 6124 evaluated 0 unanchored 0 certcalls 6124 symbolicfirst 6124 windowcuts 0 observed 0 centers 0 skips 0 seconds 0.0858987
