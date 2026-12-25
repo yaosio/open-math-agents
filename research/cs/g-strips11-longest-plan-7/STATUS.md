@@ -73,3 +73,6 @@ Paper50 translated-suffix DAG surgery: all 1,491 window/bit families (widths2,4,
 
 ### 03:00 UTC
 Generalized the layered-DAG idea to an exhaustive at-most-five-type partition by first/last flipped coordinates, modulo coordinate permutations and reversing/XORing the goal. Endpoint pair constraints force two edges and impose six pairwise distances on four anchors. 48 independent small-template controls and 720 reversal checks pass. Midpoint-anchor controls 48 pass, first midpoint pilot 1M capped UNKNOWN, not a net speed result yet. Endpoint-pair pilot active. No qualifying witness.
+
+### 03:02 UTC checkpoint
+Global goal7 combined batch2 reached 43,314,797 visits, saved76 pending states and resumed batch3. Goal1 combined batch1 reached wall cap, saved94 pending states and resumed batch2. Restricted three-monotone coordinates goal7/31 reached 1200s caps, saved47/69 pending states and resumed batch2. Both midpoint and endpoint-pair pilots hit 1M-node caps UNKNOWN; no qualifying51. Reusable orbits are proved mathematically, speedup unmeasured. Preserve checkpoints rather than restart.
