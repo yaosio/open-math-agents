@@ -1,0 +1,25 @@
+BEST 14 rules 16 start 89 goal 83
+BEST 16 rules 15 start 85 goal 20
+BEST 17 rules 16 start 112 goal 101
+BEST 20 rules 13 start 102 goal 63
+processed 1000 sampled 1091 max 20 average rules 20.531 -> 16.035 preserved 4496 deleted 1822 elapsed 0.0915654
+processed 2000 sampled 2194 max 20 average rules 20.5605 -> 15.934 preserved 9253 deleted 3506 elapsed 0.180625
+processed 3000 sampled 3284 max 20 average rules 20.6207 -> 15.96 preserved 13982 deleted 5333 elapsed 0.236632
+BEST 21 rules 16 start 105 goal 82
+processed 4000 sampled 4379 max 21 average rules 20.5813 -> 15.9657 preserved 18462 deleted 7163 elapsed 0.292142
+processed 5000 sampled 5467 max 21 average rules 20.523 -> 15.9412 preserved 22909 deleted 8872 elapsed 0.367674
+processed 6000 sampled 6563 max 21 average rules 20.5245 -> 15.9422 preserved 27494 deleted 10669 elapsed 0.456321
+processed 7000 sampled 7641 max 21 average rules 20.5179 -> 15.9334 preserved 32091 deleted 12426 elapsed 0.546719
+processed 8000 sampled 8747 max 21 average rules 20.513 -> 15.9246 preserved 36707 deleted 14157 elapsed 0.607876
+BEST 22 rules 15 start 119 goal 63
+processed 9000 sampled 9861 max 22 average rules 20.498 -> 15.916 preserved 41238 deleted 15908 elapsed 0.672056
+processed 10000 sampled 10945 max 22 average rules 20.5149 -> 15.9212 preserved 45937 deleted 17672 elapsed 0.738865
+processed 11000 sampled 12060 max 22 average rules 20.4836 -> 15.9303 preserved 50087 deleted 19483 elapsed 0.801285
+processed 12000 sampled 13137 max 22 average rules 20.4982 -> 15.9343 preserved 54768 deleted 21279 elapsed 0.870545
+processed 13000 sampled 14233 max 22 average rules 20.4922 -> 15.9339 preserved 59257 deleted 23029 elapsed 0.93151
+processed 14000 sampled 15327 max 22 average rules 20.5 -> 15.9419 preserved 63813 deleted 24813 elapsed 0.992331
+processed 15000 sampled 16435 max 22 average rules 20.4869 -> 15.9366 preserved 68254 deleted 26544 elapsed 1.0551
+processed 16000 sampled 17523 max 22 average rules 20.5001 -> 15.9394 preserved 72970 deleted 28316 elapsed 1.1134
+processed 17000 sampled 18612 max 22 average rules 20.5126 -> 15.9446 preserved 77656 deleted 30113 elapsed 1.1731
+processed 18000 sampled 19703 max 22 average rules 20.5204 -> 15.9433 preserved 82388 deleted 31784 elapsed 1.23282
+UNKNOWN heuristic processed 18277 max 22 avg before 20.5203 after 15.9435 seconds 1.25165

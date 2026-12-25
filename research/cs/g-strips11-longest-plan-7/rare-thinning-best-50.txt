@@ -1,0 +1,17 @@
+vars 7
+action +5 -1
+action +2 +1
+action +7 -2
+action +5 +2
+action +4 -3
+action -6 +3
+action +6 -4
+action -3 +4
+action -4 -5
+action +3 +5
+action +1 -6
+action +2 +6
+action -5 -7
+action -5 +7
+start 1000010
+goal 0000100

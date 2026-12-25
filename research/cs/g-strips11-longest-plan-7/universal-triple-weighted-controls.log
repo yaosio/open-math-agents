@@ -1,0 +1,4 @@
+PASS direct full-guard joint moments ((0, 1, 2), 3) ((0, 4, 5), 6)
+PASS direct full-guard joint moments ((0, 1, 2), 3) ((0, 3, 4), 5)
+PASS direct full-guard joint moments ((0, 1, 2), 3) ((0, 1, 3), 2)
+PASS independent conditional marginal moments match slice-histogram moments

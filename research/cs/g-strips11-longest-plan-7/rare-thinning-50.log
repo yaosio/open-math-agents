@@ -1,0 +1,9 @@
+BEST 11 rules 18 start 76 goal 12
+BEST 12 rules 16 start 72 goal 106
+BEST 13 rules 14 start 17 goal 64
+BEST 16 rules 15 start 92 goal 86
+BEST 19 rules 14 start 63 goal 28
+BEST 20 rules 15 start 113 goal 24
+BEST 21 rules 14 start 33 goal 16
+processed 1000 sampled 14527 max 21 average rules 37.125 -> 15.14 preserved 21985 deleted 803 elapsed 0.130691
+UNKNOWN heuristic processed 1370 max 21 avg before 37.192 after 15.1321 seconds 0.180626

@@ -1,0 +1,19 @@
+BEST 14 rules 15 start 52 goal 35
+BEST 15 rules 15 start 33 goal 38
+BEST 16 rules 15 start 95 goal 54
+BEST 17 rules 14 start 38 goal 20
+BEST 20 rules 13 start 27 goal 12
+processed 1000 sampled 1864 max 20 average rules 27.39 -> 16.016 preserved 11374 deleted 1404 elapsed 0.103777
+BEST 22 rules 13 start 118 goal 32
+processed 2000 sampled 3763 max 22 average rules 27.459 -> 15.9845 preserved 22949 deleted 2789 elapsed 0.211296
+BEST 26 rules 14 start 47 goal 103
+processed 3000 sampled 5697 max 26 average rules 27.4053 -> 15.9963 preserved 34227 deleted 4196 elapsed 0.31668
+processed 4000 sampled 7599 max 26 average rules 27.45 -> 15.9812 preserved 45875 deleted 5540 elapsed 0.414067
+processed 5000 sampled 9505 max 26 average rules 27.4418 -> 15.9798 preserved 57310 deleted 6921 elapsed 0.51336
+processed 6000 sampled 11427 max 26 average rules 27.4198 -> 15.9772 preserved 68656 deleted 8291 elapsed 0.613117
+processed 7000 sampled 13259 max 26 average rules 27.405 -> 15.9796 preserved 79978 deleted 9691 elapsed 0.712952
+processed 8000 sampled 15075 max 26 average rules 27.4254 -> 15.9735 preserved 91615 deleted 11107 elapsed 0.791724
+processed 9000 sampled 16801 max 26 average rules 27.4241 -> 15.9802 preserved 102995 deleted 12543 elapsed 0.887346
+BEST 27 rules 14 start 20 goal 19
+processed 10000 sampled 18670 max 27 average rules 27.4266 -> 15.9823 preserved 114443 deleted 13892 elapsed 0.948247
+UNKNOWN heuristic processed 10699 max 27 avg before 27.43 after 15.9822 seconds 0.996039
