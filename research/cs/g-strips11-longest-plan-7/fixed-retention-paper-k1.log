@@ -1,0 +1,22 @@
+base rules 20 remove 1 templates 20
+template 0 goals 57 removed 0 EXACT nodes 1367 best 15 total 1367 unresolved 0 seconds 0.0290906
+template 1 goals 63 removed 1 EXACT nodes 1568 best 11 total 2935 unresolved 0 seconds 0.0724264
+template 2 goals 42 removed 2 EXACT nodes 910 best 11 total 3845 unresolved 0 seconds 0.0900248
+template 3 goals 62 removed 3 EXACT nodes 488 best 9 total 4333 unresolved 0 seconds 0.0977116
+template 4 goals 45 removed 4 EXACT nodes 1150 best 19 total 5483 unresolved 0 seconds 0.12236
+template 5 goals 49 removed 5 EXACT nodes 1133 best 17 total 6616 unresolved 0 seconds 0.14369
+template 6 goals 61 removed 6 EXACT nodes 2627 best 9 total 9243 unresolved 0 seconds 0.198003
+template 7 goals 51 removed 7 EXACT nodes 1762 best 11 total 11005 unresolved 0 seconds 0.23065
+template 8 goals 31 removed 8 EXACT nodes 101 best 9 total 11106 unresolved 0 seconds 0.232143
+template 9 goals 32 removed 9 EXACT nodes 102 best 9 total 11208 unresolved 0 seconds 0.23374
+template 10 goals 60 removed 10 EXACT nodes 1250 best 11 total 12458 unresolved 0 seconds 0.256245
+template 11 goals 60 removed 11 EXACT nodes 2158 best 17 total 14616 unresolved 0 seconds 0.310055
+template 12 goals 54 removed 12 EXACT nodes 717 best 13 total 15333 unresolved 0 seconds 0.322941
+template 13 goals 36 removed 13 EXACT nodes 215 best 9 total 15548 unresolved 0 seconds 0.326783
+template 14 goals 59 removed 14 EXACT nodes 671 best 9 total 16219 unresolved 0 seconds 0.338708
+template 15 goals 56 removed 15 EXACT nodes 1386 best 13 total 17605 unresolved 0 seconds 0.384559
+template 16 goals 58 removed 16 EXACT nodes 339 best 11 total 17944 unresolved 0 seconds 0.391654
+template 17 goals 64 removed 17 EXACT nodes 1579 best 9 total 19523 unresolved 0 seconds 0.423286
+template 18 goals 46 removed 18 EXACT nodes 673 best 9 total 20196 unresolved 0 seconds 0.43494
+template 19 goals 48 removed 19 EXACT nodes 380 best 11 total 20576 unresolved 0 seconds 0.44229
+DONE range 0 20 unresolved 0
