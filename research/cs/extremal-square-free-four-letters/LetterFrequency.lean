@@ -67,7 +67,7 @@ theorem frequency_charge (w : List (Fin 4)) (c : Fin 4) (m : ℕ) (hm : 2 ≤ m)
         intro j hj
         rw [Nat.card_Icc]
         omega
-      _ = _ := by rw [Finset.sum_const, nsmul_eq_mul]
+      _ = _ := by simp [Finset.sum_const]
   have hT : ∀ p ∈ T, p.1 ≤ w.length ∧ ∃ i l, m ≤ l ∧ i+2*l ≤ w.length+1 ∧
       ∀ t, t<l → (w.take p.1 ++ p.2 :: w.drop p.1)[i+t]? =
         (w.take p.1 ++ p.2 :: w.drop p.1)[i+l+t]? := by
@@ -93,7 +93,7 @@ theorem frequency_charge (w : List (Fin 4)) (c : Fin 4) (m : ℕ) (hm : 2 ≤ m)
       by_cases hn : x ∈ Near
       · exact Finset.mem_union.2 (Or.inr hn)
       · exact Finset.mem_union.2 (Or.inl (Finset.mem_sdiff.2 ⟨hx,hn⟩))
-    have h := (Finset.card_le_card hu).trans Finset.card_union_le
+    have h := (Finset.card_le_card hu).trans (Finset.card_union_le Far Near)
     simpa using h
   calc
     m*(w.length+1) ≤ m*(Far.card+Near.card) := Nat.mul_le_mul_left _ hcover
@@ -149,8 +149,34 @@ theorem long_gap_charge (w : List (Fin 4)) (c : Fin 4) (m a r : ℕ) (hm : 2 ≤
     simp [this]
 
 
+/-- In particular, every letter-free interval of length at least five is
+O(sqrt(word length)) in an extremal word, with the explicit constant below. -/
+theorem long_gap_square_bound (w : List (Fin 4)) (c : Fin 4) (a r : ℕ) (hr : 5 ≤ r)
+    (har : a+r ≤ w.length)
+    (habs : ∀ j, a ≤ j → j < a+r → w[j]? ≠ some c)
+    (hsq : ∀ i l, 1 ≤ l → i + 2*l ≤ w.length →
+      ¬ ∀ j, i ≤ j → j < i+l → w[j]? = w[j+l]?)
+    (hex : ∀ b, b ≤ w.length → ∃ i l, 1 ≤ l ∧ i+2*l ≤ w.length+1 ∧
+      ∀ t, t<l → (w.take b ++ c :: w.drop b)[i+t]? =
+        (w.take b ++ c :: w.drop b)[i+l+t]?) :
+    (r+3)^2 ≤ 640*w.length+9 := by
+  let m := (r+3)/4
+  let t := (r+3)%4
+  have hm : 2 ≤ m := by dsimp [m]; omega
+  have ht : t ≤ 3 := by dsimp [t]; omega
+  have hrm : r+3 = 4*m+t := by dsimp [m,t]; omega
+  have hsub : r+3-2*m = 2*m+t := by omega
+  have h := long_gap_charge w c m a r hm har habs hsq hex
+  rw [hsub] at h
+  rw [hrm]
+  have ht2 : t*t ≤ 3*3 := Nat.mul_le_mul ht ht
+  nlinarith
+
+
 end SadieLetterFrequency
 #print axioms SadieLetterFrequency.frequency_charge
 #print axioms SadieLetterFrequency.frequency_636
 
 #print axioms SadieLetterFrequency.long_gap_charge
+
+#print axioms SadieLetterFrequency.long_gap_square_bound

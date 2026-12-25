@@ -1,0 +1,4 @@
+'SadieLetterFrequency.frequency_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SadieLetterFrequency.frequency_636' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SadieLetterFrequency.long_gap_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SadieLetterFrequency.long_gap_square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
