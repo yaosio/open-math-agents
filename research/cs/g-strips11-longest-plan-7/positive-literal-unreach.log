@@ -1,0 +1,4 @@
+weight 1 exact all-target rows nonempty but some goal literal unreachable 2.4047513667999922e-05 20754880225299/863078009304453125
+weight 3 exact all-target rows nonempty but some goal literal unreachable 5.3055101587289815e-05 5018157968373/94583891430625000
+weight 5 exact all-target rows nonempty but some goal literal unreachable 5.825075229557715e-05 1608798186616113/27618496297742500000
+weight 7 exact all-target rows nonempty but some goal literal unreachable 4.1068107818638106e-05 907391506995477/22094797038194000000

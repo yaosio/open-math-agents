@@ -1,0 +1,4 @@
+goal 1 samples 1000000 empty 1400 failed actual <=9 repairs 52 max residual 0
+goal 3 samples 1000000 empty 4193 failed actual <=9 repairs 148 max residual 7
+goal 5 samples 1000000 empty 6943 failed actual <=9 repairs 203 max residual 7
+seconds 0.247104

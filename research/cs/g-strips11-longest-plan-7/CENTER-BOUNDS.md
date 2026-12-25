@@ -6,3 +6,9 @@ New exact finite family: all remaining positive-in/out **16-action** literal dep
 
 ### Bidirectional row/column cover
 One selected center's forward and reverse BFS can certify both source rows and target columns of the ordered distance matrix; reverse everything for target coverage. If either axis is completely covered, no distance reaches threshold. This is exactly the user's two-ended pruning idea applied to all pairs. centers4_controls.cpp passed 20,000 exact threshold classifications. Same 74.2M testcase centers4 needed fewer centers (2.635M vs3.393M), but CPU1.811 vs1.801s under load; not adopted over centers2. Counts of certified rows+columns in centers4 are not numbers of BFS starts. 
+
+## Completed threshold portfolios (07:19 UTC)
+All 79,944 remaining size3/4 exception core types of 16-action balanced positive-in/out skeletons: 774,467,242,496 orientation representatives covered, 19,632,913,388 actual center BFS starts and 754,834,329,108 logically covered other starts, wall 1312.388s, largest observed center eccentricity38. Together with completed r<=2 covers the specified 16-action family. 
+17-action balanced exception core size1/2: all 11,363 types, 78,376,619,648 reps, 1,640,767,353 centers, 76,735,852,295 other starts, wall123.069s, observed31.
+Literal SCC profile6/3/5, exactly one complement pair within smaller SCC (3 or5), all other pairs cross: all191,070 types, 201,424,835,072 reps, 5,459,280,870 centers, 195,965,554,202 other starts, wall340.206s, observed31.
+Each completed portfolio is an exact no-51 threshold result only for the named family. Observed center eccentricities are not certified maxima. Counts are representatives, not disjoint counts across different families.
