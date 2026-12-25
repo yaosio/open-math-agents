@@ -1,0 +1,8 @@
+state 1 of 10 masks cumulative 59395 moves 9 time 0.281514
+state 11 of 36 masks cumulative 612093 moves 99 time 3.22462
+state 21 of 50 masks cumulative 1135180 moves 189 time 6.23498
+state 31 of 58 masks cumulative 1687818 moves 279 time 9.26225
+state 41 of 60 masks cumulative 2202541 moves 369 time 12.0931
+state 51 of 64 masks cumulative 2730367 moves 459 time 15.2321
+state 61 of 64 masks cumulative 3247905 moves 549 time 18.3518
+EXACT plateau complete K 6 states 64 moves 576 masks 3413968 clique nodes 4195680 seconds 19.2964

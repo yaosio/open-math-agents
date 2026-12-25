@@ -1,0 +1,6 @@
+K 6 candidates 1691 core patterns 1605
+support masks 7112
+masks 10000 total 30549 nodes 388986 seconds 0.117828
+masks 20000 total 32357 nodes 810869 seconds 0.227393
+masks 30000 total 32801 nodes 1190433 seconds 0.331211
+EXACT masks 32809 cliques 32809 nodes 1311611 seconds 0.359961

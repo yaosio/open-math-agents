@@ -1,0 +1,29 @@
+K 7 candidates 1832 core patterns 1746
+support masks 19960
+masks 10000 total 159651 nodes 490351 seconds 0.545602
+masks 20000 total 198416 nodes 959183 seconds 0.98348
+masks 30000 total 202940 nodes 1382901 seconds 1.18813
+masks 40000 total 206751 nodes 1812358 seconds 1.43076
+masks 50000 total 222837 nodes 2372453 seconds 1.71742
+masks 60000 total 227327 nodes 2815958 seconds 1.9234
+masks 70000 total 233346 nodes 3358657 seconds 2.14726
+masks 80000 total 237569 nodes 3855389 seconds 2.34693
+masks 90000 total 240434 nodes 4313021 seconds 2.52743
+masks 100000 total 242617 nodes 4754403 seconds 2.70236
+masks 110000 total 246505 nodes 5230912 seconds 2.89326
+masks 120000 total 249345 nodes 5717375 seconds 3.07831
+masks 130000 total 252275 nodes 6191853 seconds 3.29514
+masks 140000 total 254394 nodes 6636201 seconds 3.5036
+masks 150000 total 255887 nodes 7083690 seconds 3.68276
+masks 160000 total 257475 nodes 7516458 seconds 3.85854
+masks 170000 total 259256 nodes 7949699 seconds 4.02256
+masks 180000 total 260335 nodes 8346327 seconds 4.18555
+masks 190000 total 261344 nodes 8661556 seconds 4.32709
+masks 200000 total 262008 nodes 9025785 seconds 4.4767
+masks 210000 total 262222 nodes 9514202 seconds 4.65333
+masks 220000 total 262804 nodes 10033544 seconds 4.82617
+masks 230000 total 262929 nodes 10514550 seconds 4.96483
+masks 240000 total 263014 nodes 11071643 seconds 5.11687
+masks 250000 total 263137 nodes 11595977 seconds 5.26521
+masks 260000 total 263193 nodes 12066489 seconds 5.39605
+EXACT masks 263197 cliques 263197 nodes 12190039 seconds 5.46829
