@@ -55,3 +55,6 @@ Pair group coverage complete 861/861 exact (all extra rules in at most2 groups),
 
 ### 02:22 UTC
 Triple group cover complete 12,341/12,341 exact, 45,027,073 nodes/484.649s, no51; all extra rules in <=3 groups excluded. N6 length40 weight2 checkpoint1 100M visited, 59 pending states saved, UNKNOWN, resumed with combined stronger variant without losing prior coverage. Other two weight classes exact excluded. Fixed lifts of both newly found6-switch records excluded, deletable 68-rule lifts now running. Active full goal1/3/5 n7, no51. 
+
+### 02:28 UTC milestone: six-variable calibration complete
+Full ordinary exact computation reproduces published optimum39: exact length40 excluded for all even goal weights2,4,6. Successful runs total ~1369.316s algorithm time (~23min wall aggregate), plus previous abandoned600s; paper reports ~2 weeks including upper proof. Proof uses known n5 max29 and validated exact reductions; no Lean or external acceptance claim. See N6-BENCHMARK.md, replay commands, exact saved59-frontier/empty checkpoint and logs. Seven-variable problem still open; goal weights1/3/5 running, OR-prefix, OR-seeded and deletable n6-lift experiments ongoing. New factored canonical guard domains solver n5 29 in .032 CPU, n6 39 in .348 CPU; not a large speedup yet.

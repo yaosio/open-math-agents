@@ -1,0 +1,11 @@
+minreset 4 allused 1
+Resumed 59 states
+PROGRESS nodes 1000000 best 30 windowcut 271272 propdeleted 1286589 waydeleted 79878 wayclauses 120839 mindeleted 59795 subclauses 55132 twocuts 132220 requirecuts 1981
+PROGRESS nodes 2000000 best 30 windowcut 558288 propdeleted 2157632 waydeleted 149550 wayclauses 256937 mindeleted 115090 subclauses 117957 twocuts 259255 requirecuts 3224
+PROGRESS nodes 3000000 best 32 windowcut 839746 propdeleted 3412685 waydeleted 283113 wayclauses 398161 mindeleted 179186 subclauses 178073 twocuts 394102 requirecuts 5012
+PROGRESS nodes 4000000 best 32 windowcut 1141456 propdeleted 4658351 waydeleted 433475 wayclauses 557469 mindeleted 238528 subclauses 246180 twocuts 514095 requirecuts 5953
+PROGRESS nodes 5000000 best 34 windowcut 1443150 propdeleted 5747917 waydeleted 532431 wayclauses 700463 mindeleted 295969 subclauses 308517 twocuts 653644 requirecuts 7712
+PROGRESS nodes 6000000 best 34 windowcut 1740938 propdeleted 7374925 waydeleted 662859 wayclauses 855702 mindeleted 364154 subclauses 375917 twocuts 776507 requirecuts 8844
+goal 3 nodes 6550524 total 6550524 best 34 windowcut 1921398 propdeleted 8172748 waydeleted 732423 wayclauses 946525 elapsed 202.537
+EXHAUSTED all template subsets for requested goals; nodes 6550524 max 34
+Exit 0 elapsed 203.15637634799987

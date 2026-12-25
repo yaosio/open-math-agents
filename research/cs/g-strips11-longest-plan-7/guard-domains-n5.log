@@ -1,0 +1,9 @@
+canonical configs per effect 82 goal 1 minreset 4
+BEST 29 nodes 2039
+FOUND 29 goal 1 actions 16
+-4>-1 -5>-1 +2>+1 +3>+1 +4>+1 +5>+1 +4>-2 +3>+2 +2>-3 +5>+3 -1>-4 +1>+4 -2>+4 -1>-5 -3>-5 +1>+5 
+FOUND nodes 2039 best 29 windowcut 643 configdeleted 9620 propcut 90 forced 255 requirecuts 0 seconds 0.0297148
+
+real	0m0.032s
+user	0m0.032s
+sys	0m0.000s

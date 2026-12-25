@@ -1,0 +1,36 @@
+depth 1 candidates 1 beam 1 best available ecc 6 generated 1 cut 0 dup 0 elapsed 7.3911e-05
+depth 2 candidates 1 beam 1 best available ecc 6 generated 2 cut 0 dup 0 elapsed 0.00014663
+depth 3 candidates 2 beam 2 best available ecc 6 generated 4 cut 0 dup 0 elapsed 0.000179059
+depth 4 candidates 4 beam 4 best available ecc 6 generated 8 cut 0 dup 0 elapsed 0.000220972
+depth 5 candidates 12 beam 12 best available ecc 6 generated 20 cut 0 dup 0 elapsed 0.00033929
+depth 6 candidates 37 beam 37 best available ecc 6 generated 57 cut 0 dup 0 elapsed 0.00075235
+depth 7 candidates 138 beam 138 best available ecc 6 generated 195 cut 0 dup 0 elapsed 0.00658241
+depth 8 candidates 538 beam 538 best available ecc 6 generated 742 cut 6 dup 3 elapsed 0.0163638
+depth 9 candidates 2254 beam 2254 best available ecc 7 generated 3034 cut 34 dup 13 elapsed 0.0949868
+depth 10 candidates 9489 beam 9489 best available ecc 7 generated 12759 cut 214 dup 69 elapsed 0.249796
+depth 11 candidates 39761 beam 10000 best available ecc 13 generated 54239 cut 1555 dup 447 elapsed 0.921724
+depth 12 candidates 39063 beam 10000 best available ecc 15 generated 97428 cut 5195 dup 933 elapsed 1.44814
+depth 13 candidates 35841 beam 10000 best available ecc 17 generated 139435 cut 11115 dup 1179 elapsed 1.93722
+depth 14 candidates 32706 beam 10000 best available ecc 18 generated 182256 cut 20856 dup 1553 elapsed 2.43499
+depth 15 candidates 26298 beam 10000 best available ecc 20 generated 220590 cut 32450 dup 1995 elapsed 2.79812
+depth 16 candidates 21808 beam 10000 best available ecc 21 generated 256204 cut 45793 dup 2458 elapsed 3.09877
+depth 17 candidates 19831 beam 10000 best available ecc 22 generated 291194 cut 60455 dup 2955 elapsed 3.40388
+depth 18 candidates 20214 beam 10000 best available ecc 25 generated 326403 cut 75059 dup 3346 elapsed 3.78374
+depth 19 candidates 19180 beam 10000 best available ecc 26 generated 362887 cut 91926 dup 3783 elapsed 4.16132
+depth 20 candidates 19210 beam 10000 best available ecc 31 generated 399397 cut 108813 dup 4196 elapsed 4.51964
+depth 21 candidates 16391 beam 10000 best available ecc 31 generated 436776 cut 129451 dup 4546 elapsed 4.88628
+depth 22 candidates 15717 beam 10000 best available ecc 31 generated 474094 cut 150692 dup 4906 elapsed 5.2343
+depth 23 candidates 12551 beam 10000 best available ecc 35 generated 512290 cut 175883 dup 5360 elapsed 5.60459
+depth 24 candidates 11588 beam 10000 best available ecc 35 generated 549463 cut 200968 dup 5860 elapsed 6.00532
+depth 25 candidates 8048 beam 8048 best available ecc 35 generated 586647 cut 229703 dup 6261 elapsed 6.3698
+depth 26 candidates 5626 beam 5626 best available ecc 35 generated 614921 cut 252158 dup 6454 elapsed 6.61636
+depth 27 candidates 2502 beam 2502 best available ecc 35 generated 634164 cut 268752 dup 6601 elapsed 6.80977
+depth 28 candidates 1048 beam 1048 best available ecc 35 generated 642185 cut 275661 dup 6665 elapsed 6.85857
+depth 29 candidates 315 beam 315 best available ecc 35 generated 645278 cut 278406 dup 6698 elapsed 6.88582
+depth 30 candidates 94 beam 94 best available ecc 35 generated 646213 cut 279229 dup 6716 elapsed 6.89109
+depth 31 candidates 45 beam 45 best available ecc 35 generated 646471 cut 279431 dup 6727 elapsed 6.89246
+depth 32 candidates 22 beam 22 best available ecc 35 generated 646604 cut 279542 dup 6727 elapsed 6.89319
+depth 33 candidates 8 beam 8 best available ecc 35 generated 646658 cut 279588 dup 6727 elapsed 6.8935
+depth 34 candidates 0 beam 0 best available ecc 35 generated 646674 cut 279604 dup 6727 elapsed 6.89356
+UNKNOWN retained OR-prefix beam
+Exit 0 elapsed 7.009300964999966
