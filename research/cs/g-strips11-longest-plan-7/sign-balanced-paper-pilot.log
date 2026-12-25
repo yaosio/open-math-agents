@@ -1,0 +1,15 @@
+topologies 76 range 0 1 complement margins 0
+outgoing 56448 range 0 100
+BEST 11 topology 0 tested 1
+BEST 12 topology 0 tested 3
+BEST 14 topology 0 tested 15
+BEST 16 topology 0 tested 8065
+BEST 17 topology 0 tested 8077
+BEST 19 topology 0 tested 8091
+BEST 22 topology 0 tested 21529
+BEST 23 topology 0 tested 88735
+BEST 24 topology 0 tested 317220
+BEST 25 topology 0 tested 1219092
+BEST 26 topology 0 tested 3091848
+topology 0 tested 3204096 best 26 total 3204096 globalbest 26 seconds 1.68416
+DONE topologies 0 1 tested 3204096 best 26 seconds 1.68488
