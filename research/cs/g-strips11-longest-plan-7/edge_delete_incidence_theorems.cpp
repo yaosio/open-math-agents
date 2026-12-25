@@ -1,0 +1,281 @@
+// Exact edge-based deletion search over unary OR guards.
+// A required edge is a monotone OR clause in the guards of its effect.
+// Disabling an optional edge removes ALL its enabled guards simultaneously.
+// Branch on the first disabled edge of a short path, require predecessor
+// edges in the branch order. Guaranteed edges are those whose enabled-guard
+// mask contains a required clause; this is exact implication for a monotone
+// OR-clause family on one effect. No graph-subset enumeration.
+#define main collect_main
+#include "prefix_collect.cpp"
+#undef main
+struct S{uint16_t a[14]={},cl[14][64]={};uint8_t k[14]={};};
+U UNI[16384],INT[16384];uint16_t truth[128];int goal;uint16_t guide[14]={};bool guided=false;
+long long nodes=0,unreachable=0,guaranteedcut=0,forced=0,invalid=0;int best=0;long long windowcut=0,layercut=0,matchcut=0,propdeleted=0,propcut=0,waydeleted=0,wayclauses=0,waycut=0;long long limit=0;bool stopped=false,allused=false;volatile sig_atomic_t interrupted=0;vector<S> pending;int minreset=0;
+Mask avail(S const&s){Mask m{};for(int e=0;e<2*n;e++)m[e]=UNI[s.a[e]]&OLD[e];return m;}
+Mask guaranteed(S const&s){Mask m{};for(int e=0;e<2*n;e++){for(int j=0;j<s.k[e];j++)m[e]|=INT[s.cl[e][j]];m[e]&=OLD[e];}return m;}
+int gd(Mask const&m){U fr=1,seen=1;int d=0;while(fr){if(fr&bit(goal))return d;fr=step(fr,m)&~seen;seen|=fr;d++;}return 255;}
+bool addcl(S&s,int e,uint16_t mask){mask&=s.a[e];if(!mask)return false;for(int j=0;j<s.k[e];j++)if((s.cl[e][j]&mask)==s.cl[e][j])return true;int k=0;for(int j=0;j<s.k[e];j++)if((s.cl[e][j]&mask)!=mask)s.cl[e][k++]=s.cl[e][j];if(k>=64)abort();s.cl[e][k]=mask;s.k[e]=k+1;return true;}
+bool del(S&s,int e,uint16_t mask){s.a[e]&=~mask;uint16_t old[64];int k=s.k[e];copy(s.cl[e],s.cl[e]+k,old);s.k[e]=0;for(int j=0;j<k;j++)if(!addcl(s,e,old[j]))return false;return true;}
+
+// Canonical row feasibility: non-tautological masks choose at most
+// one literal per other variable, represented by an assignment of 128
+// possible sign choices. Unconditional is a separate singleton.
+long long canonicalDeleted=0,canonicalCut=0;
+bool canonical(S&s){
+ for(int e=0;e<2*n;e++)if(s.k[e]){
+  unsigned u=1u<<(e^1),a=s.a[e],other=a&~u;bool un=bool(a&u);U sign=full;
+  for(int j=0;j<s.k[e];j++){unsigned c=s.cl[e][j];un&=bool(c&u);sign&=UNI[c&~u];}
+  unsigned keep=un?u:0;
+  for(unsigned q=other;q;q&=q-1){int p=__builtin_ctz(q);if(sign&T[p])keep|=1u<<p;}
+  if(!keep){canonicalCut++;return false;}
+  if(a&~keep){canonicalDeleted+=__builtin_popcount(a&~keep);if(!del(s,e,a&~keep)){canonicalCut++;return false;}}
+ }
+ return true;
+}
+
+
+// Proven n7 necessary classes: a >=51 task has a conditional dependency
+// cycle and at least one canonical row with >=2 independent guards.
+#include "complement_bridge_refined.hpp"
+long long incidenceCut=0,bridgeBlockCut=0;long long acyclicCut=0,functionalCut=0,structUnits=0,structDels=0;
+int structural(S&s){
+ if(n!=7||L!=51)return 0;if(incidence_low_rank(s,n)){incidenceCut++;return -1;}if(complement_bridge_upper(s,goal,n)<L){bridgeBlockCut++;return -1;}
+ int out[14]{},multi=0,last=-1;for(int e=0;e<14;e++){
+  unsigned q=s.a[e]&~(1u<<(e^1));unsigned vars=0;while(q){int p=__builtin_ctz(q);q&=q-1;out[p]|=1<<e;vars|=1<<(p/2);}
+  if(__builtin_popcount(vars)>=2){multi++;last=e;}
+ }
+ if(!multi){functionalCut++;return -1;}
+ int changed=0;
+ if(multi==1){int e=last;unsigned u=1u<<(e^1);if(s.a[e]&u){if(!del(s,e,u))return -1;structDels++;changed=1;}
+  for(int j=0;j<7;j++)if(s.a[e]>>(2*j)&3){unsigned c=s.a[e]&~(3u<<(2*j));bool have=false;for(int k=0;k<s.k[e];k++)have|=(s.cl[e][k]&c)==s.cl[e][k];
+   if(!have){if(!addcl(s,e,c))return -1;structUnits++;changed=1;}}
+ }
+ int R[14];copy(out,out+14,R);for(int j=0;j<14;j++)for(int i=0;i<14;i++)if(R[i]>>j&1)R[i]|=R[j];
+ int v=-1;for(int i=0;i<14;i++)if(R[i]>>i&1){v=i;break;}if(v<0){acyclicCut++;return -1;}
+ // Find one cycle. Only an arc on this cycle can be in every cycle.
+ vector<pair<int,int>>cycle;int at=v;do{int next=-1;for(int j=0;j<14;j++)if((out[at]>>j&1)&&(j==v||(R[j]>>v&1))){next=j;break;}if(next<0)abort();cycle.emplace_back(at,next);at=next;if(cycle.size()>14){cycle.clear();break;}}while(at!=v);
+ // A non-simple greedy walk may loop elsewhere; no mandatory-arc claim
+ // in that case. A found closed walk is sufficient for the following test.
+ if(!cycle.empty()&&cycle.size()<=14)for(auto[p,e]:cycle){bool have=false;for(int j=0;j<s.k[e];j++)have|=s.cl[e][j]==(1u<<p);if(have)continue;
+  int A[14];copy(out,out+14,A);A[p]&=~(1<<e);for(int j=0;j<14;j++)for(int i=0;i<14;i++)if(A[i]>>j&1)A[i]|=A[j];bool dag=true;for(int i=0;i<14;i++)if(A[i]>>i&1){dag=false;break;}
+  if(dag){if(!addcl(s,e,1u<<p))return -1;structUnits++;changed=1;}
+ }
+ return changed;
+}
+
+Node node(S const&s){Node b;copy(s.a,s.a+2*n,b.a.begin());return b;}
+struct Move{int e;uint16_t g;int score;};
+vector<Move> support(S const&s,Mask const&a,Mask const&m,int const*D){
+ int c[128],par[128],pe[128];fill(c,c+N,1000);c[0]=0;
+ for(int h=1;h<=D[goal];h++)for(int v=0;v<N;v++)if(D[v]==h){
+  for(int i=0;i<n;i++){int u=v^(1<<i),e=2*i+(v>>i&1);if(D[u]!=h-1||!(a[e]&bit(u)))continue;int cost=c[u]+(!(m[e]&bit(u)));if(cost<c[v]){c[v]=cost;par[v]=u;pe[v]=e;}}
+ }
+ vector<Move>z;int v=goal;while(v){int u=par[v],e=pe[v];if(!(m[e]&bit(u))){uint16_t g=s.a[e]&truth[u];bool duplicate=false;for(auto&q:z)duplicate|=q.e==e&&q.g==g;if(!duplicate)z.push_back({e,g,0});}v=u;}
+ return z;
+}
+
+uint16_t swapmask(uint16_t x,int i,int j){unsigned a=(x>>(2*i))&3,b=(x>>(2*j))&3;return x^((a^b)<<(2*i))^((a^b)<<(2*j));}
+int swape(int e,int i,int j){return e/2==i?2*j+e%2:e/2==j?2*i+e%2:e;}
+vector<pair<int,int>> autos(S const&s){
+ vector<pair<int,int>>z;
+ for(int i=0;i<n;i++)for(int j=i+1;j<n;j++)if((goal>>i&1)==(goal>>j&1)){
+  bool ok=true;for(int e=0;e<2*n;e++){int q=swape(e,i,j);if(s.k[e]!=s.k[q]||swapmask(s.a[e],i,j)!=s.a[q]){ok=false;break;}}
+  if(!ok)continue;
+  for(int e=0;e<2*n&&ok;e++){int q=swape(e,i,j);for(int k=0;k<s.k[e]&&ok;k++){uint16_t c=swapmask(s.cl[e][k],i,j);bool hit=false;for(int l=0;l<s.k[q];l++)hit|=s.cl[q][l]==c;if(!hit)ok=false;}}
+  if(ok)z.push_back({i,j});
+ }
+ return z;
+}
+bool require_orbit(S&s,int e,uint16_t g,vector<pair<int,int>>const&H){
+ if(H.empty())return addcl(s,e,g);
+ vector<pair<int,uint16_t>>q={{e,g}};unordered_set<int>seen;seen.insert((e<<14)|g);
+ for(int k=0;k<(int)q.size();k++){auto [a,b]=q[k];if(!addcl(s,a,b))return false;for(auto [i,j]:H){int ee=swape(a,i,j);uint16_t gg=swapmask(b,i,j);if(seen.insert((ee<<14)|gg).second)q.push_back({ee,gg});}}
+ return true;
+}
+
+// Available graph gives lower distances; guaranteed graph gives upper
+// distances in every satisfying subgraph. For a length-L geodesic, each
+// vertex has a legal time interval [max(F,L-J),min(H,L-R)].
+bool windowok(Mask const&a,Mask const&m,int const*F,U*domains){
+ int R[128],H[128],J[128];distances(a,goal,R,true);
+ // Cheap parity capacity of available start->goal corridor.
+ int same=0,opp=0;
+ for(int u=0;u<N;u++)if(F[u]!=255&&R[u]!=255){if(__builtin_popcount(u)%2)opp++;else same++;}
+ if(min(2*same-1,2*opp)<L)return false;
+ distances(m,0,H);distances(m,goal,J,true);
+ U add_at[130]={},remove_at[130]={};int lo[128],hi[128];U parity[2]={};
+ for(int u=0;u<N;u++){
+  parity[__builtin_popcount(u)%2]|=bit(u);
+  lo[u]=max(F[u],L-J[u]);hi[u]=min(H[u],L-R[u]);
+  if(u==0)lo[u]=hi[u]=0;else if(u==goal)lo[u]=hi[u]=L;
+  else{lo[u]=max(1,lo[u]);hi[u]=min(L-1,hi[u]);}
+  if(lo[u]<=hi[u]&&hi[u]>=0&&lo[u]<=L){add_at[lo[u]]|=bit(u);remove_at[hi[u]+1]|=bit(u);}
+ }
+ // Assign distinct vertices to all positions using interval matching.
+ // Earliest-deadline eligible choice for each parity is optimal.
+ U active=0,used=0;U layers[129]={},allowed_at[129]={};
+ for(int j=0;j<=L;j++){
+  active|=add_at[j];active&=~remove_at[j];allowed_at[j]=active&parity[j%2];
+  U opts=allowed_at[j]&~used;if(!opts)return false;
+  int u=-1,h=1000;while(opts){int v=first(opts);opts&=opts-1;if(hi[v]<h){u=v;h=hi[v];}}
+  used|=bit(u);
+ }
+ // Repeatedly enforce exact-layer walks and generalized arc consistency
+ // of the all-different constraint via support in some full matching.
+ // Every actual path survives both relaxations. Alternating right graph:
+ // assigned right r -> each other candidate v of r's assigned layer.
+ // Edge r->v belongs to some full matching iff v can reach an unmatched
+ // right vertex, or v can reach r (an alternating cycle).
+ while(true){
+  layers[0]=1;for(int j=1;j<=L;j++){layers[j]=step(layers[j-1],a)&allowed_at[j];if(!layers[j]){layercut++;return false;}}
+  U back[129]={};back[L]=bit(goal);for(int j=L-1;j>=1;j--)back[j]=step(back[j+1],a,true)&layers[j];
+  int matched[128];fill(matched,matched+N,-1);vector<pair<int,int>>order;for(int j=1;j<L;j++)order.emplace_back(pop(back[j]),j);sort(order.begin(),order.end());
+  auto aug=[&](auto&&self,int j,U&seen)->bool{U q=back[j]&~seen;while(q){int v=first(q);q&=q-1;if(seen&bit(v))continue;seen|=bit(v);if(matched[v]<0||self(self,matched[v],seen)){matched[v]=j;return true;}}return false;};
+  for(auto [num,j]:order){U seen=0;if(!aug(aug,j,seen)){matchcut++;return false;}}
+  U revAdj[128]={},free=0,assigned=0;
+  for(int r=0;r<N;r++)if(matched[r]<0)free|=bit(r);else{assigned|=bit(r);U v=back[matched[r]];while(v){int u=first(v);v&=v-1;revAdj[u]|=bit(r);}}
+  auto reverseReach=[&](U seed){U front=seed,seen=front;while(front){U nx=0;while(front){int v=first(front);front&=front-1;nx|=revAdj[v];}front=nx&~seen;seen|=front;}return seen;};
+  U toFree=reverseReach(free);bool changed=false;
+  for(int r=0;r<N;r++)if(matched[r]>=0){
+   int j=matched[r];U supported=back[j]&(toFree|reverseReach(bit(r)));
+   if(!supported)abort();
+   if(supported!=back[j])changed=true;
+   allowed_at[j]=supported;
+  }
+  if(!changed){for(int j=0;j<=L;j++)domains[j]=back[j];domains[0]=1;break;}
+ }
+ return true;
+}
+
+// Unit-style propagation of every one-edge shortcut through guaranteed
+// walks, not only the edges of one currently short available path.
+// If adding an edge would compose guaranteed prefix/suffix into <L,
+// ALL its enabling guards are forbidden in every completion.
+bool propagate(S&s){
+ while(true){
+  if(!canonical(s))return false;int st=structural(s);if(st<0)return false;if(st>0)continue;
+  auto m=guaranteed(s);int F[128],R[128];distances(m,0,F);
+  if(F[goal]<L)return false;
+  distances(m,goal,R,true);
+  uint16_t bad[14]={};
+  for(int u=0;u<N;u++)if(F[u]<255)for(int i=0;i<n;i++){
+   int v=u^(1<<i),e=2*i+(v>>i&1);
+   if(F[u]+1+R[v]<L)bad[e]|=truth[u];
+  }
+  bool changed=false;
+  for(int e=0;e<2*n;e++)if(bad[e]&s.a[e]){
+   changed=true;propdeleted+=__builtin_popcount(bad[e]&s.a[e]);
+   if(!del(s,e,bad[e]))return false;
+  }
+  if(!changed)return true;
+  // Clause shrinkage can imply further edges, thus rerun to fixed point.
+ }
+}
+
+int waypoint(S&s,Mask const&m,U const*domain){
+ int H[128],J[128];distances(m,0,H);distances(m,goal,J,true);
+ vector<pair<int,int>>fixed;
+ // A layer need not be a singleton. Its true vertex is some member
+ // of the domain. A guaranteed path from EVERY member to v gives a
+ // valid upper distance to v, using the worst member's distance.
+ int FF[128][128],RR[128][128];bool cached[128]={};
+ for(int j=1;j<L;j++)if(pop(domain[j])<=3){int maxF[128]={},maxR[128]={};U q=domain[j];if(!q)return -1;if(pop(q)==1)fixed.push_back({first(q),j});
+  while(q){int u=first(q);q&=q-1;if(!cached[u]){distances(m,u,FF[u]);distances(m,u,RR[u],true);cached[u]=true;}
+   for(int v=0;v<N;v++){maxF[v]=max(maxF[v],FF[u][v]);maxR[v]=max(maxR[v],RR[u][v]);}}
+  for(int v=0;v<N;v++){H[v]=min(H[v],j+maxF[v]);J[v]=min(J[v],L-j+maxR[v]);}
+ }
+ if(H[goal]<L||J[0]<L)return -1;
+ for(auto[u,j]:fixed)if(H[u]<j||J[u]<L-j)return -1;
+ bool changed=false;
+ uint16_t bad[14]={};
+ for(int u=0;u<N;u++)if(H[u]<255)for(int i=0;i<n;i++){int v=u^(1<<i),e=2*i+(v>>i&1);if(H[u]+1+J[v]<L)bad[e]|=truth[u];}
+ for(int e=0;e<2*n;e++)if(bad[e]&s.a[e]){changed=true;waydeleted+=__builtin_popcount(bad[e]&s.a[e]);if(!del(s,e,bad[e]))return -1;}
+ // Every layer-to-layer transition must use one edge. If all remaining
+ // choices have the same effect, their union of guards is a required OR.
+ auto a=avail(s);
+ for(int j=0;j<L;j++){
+  int which=-1;uint16_t guards=0;
+  for(int i=0;i<n;i++){int d=1<<i;
+   U sources=domain[j]&a[2*i]& (domain[j+1]<<d);
+   if(sources){if(which>=0&&which!=2*i){which=-2;break;}which=2*i;while(sources){int u=first(sources);sources&=sources-1;guards|=truth[u];}}
+   sources=domain[j]&a[2*i+1]& (domain[j+1]>>d);
+   if(sources){if(which>=0&&which!=2*i+1){which=-2;break;}which=2*i+1;while(sources){int u=first(sources);sources&=sources-1;guards|=truth[u];}}
+  }
+  if(which==-1)return -1;
+  if(which>=0){guards&=s.a[which];bool implied=false;for(int k=0;k<s.k[which];k++)if((s.cl[which][k]&guards)==s.cl[which][k])implied=true;if(!implied){if(!addcl(s,which,guards))return -1;changed=true;wayclauses++;}}
+ }
+ return changed?1:0;
+}
+
+long long equiv50=0;string known50;
+array<uint16_t,14> normalize(array<uint16_t,14>a){
+ for(int e=0;e<2*n;e++){bool unconditional=a[e]>>(e^1)&1;for(int i=0;i<n;i++)if((a[e]>>(2*i)&3)==3)unconditional=true;if(unconditional)a[e]=1u<<(e^1);}return a;
+}
+array<uint16_t,14> reverse_goal(array<uint16_t,14>const&a){
+ array<uint16_t,14>b{};auto ren=[&](int p){return p^((goal>>(p/2))&1);};
+ for(int e=0;e<2*n;e++)for(int p=0;p<2*n;p++)if(a[e]>>p&1){int q=p;if(p/2==e/2)q^=1;b[ren(e^1)]|=1u<<ren(q);}return normalize(b);
+}
+string canon50(array<uint16_t,14>a){
+ a=normalize(a);string best;
+ for(int rev=0;rev<2;rev++){auto b=rev?reverse_goal(a):a;vector<int>p(n);iota(p.begin(),p.end(),0);
+  do{bool match=true;for(int i=0;i<n;i++)if((goal>>i&1)!=(goal>>p[i]&1)){match=false;break;}if(!match)continue;
+   array<uint16_t,14>c{};for(int e=0;e<2*n;e++)for(int q=0;q<2*n;q++)if(b[e]>>q&1)c[2*p[e/2]+e%2]|=1u<<(2*p[q/2]+q%2);
+   string z;for(int e=0;e<2*n;e++){z.push_back(c[e]&255);z.push_back(c[e]>>8);}if(best.empty()||z<best)best=move(z);
+  }while(next_permutation(p.begin(),p.end()));
+ }
+ return best;
+}
+bool dfs(S const&);
+bool nearleaf(S const&s,int d){assert(d>=L);output(node(s),goal,d);return true;}
+bool dfs(S const&input){
+ S s=input;if(allused){for(int i=0;i<n;i++)if(!addcl(s,2*i+1,s.a[2*i+1])||(!(goal>>i&1)&&!addcl(s,2*i,s.a[2*i])))return false;}
+ int reset=0;for(int i=0;i<n;i++)reset+=s.a[2*i]!=0;if(reset<minreset)return false;if(reset==minreset)for(int i=0;i<n;i++)if(s.a[2*i]&&!addcl(s,2*i,s.a[2*i]))return false;
+ if(stopped||interrupted||(limit&&nodes>=limit)){stopped=true;pending.push_back(s);return false;}nodes++;if(!propagate(s)){propcut++;return false;}if(nodes%1000000==0)cout<<"PROGRESS nodes "<<nodes<<" best "<<best<<" windowcut "<<windowcut<<" propdeleted "<<propdeleted<<" waydeleted "<<waydeleted<<" wayclauses "<<wayclauses<<endl;
+ auto a=avail(s);int D[128];distances(a,0,D);int d=D[goal];if(d==255){unreachable++;return false;}if(d>best){best=d;if(best>=L-2)cout<<"BEST "<<best<<" goal "<<goal<<" nodes "<<nodes<<endl;}
+ if(d>=L)return nearleaf(s,d);
+ auto m=guaranteed(s);if(gd(m)<L){guaranteedcut++;return false;}U domains[129]={};if(!windowok(a,m,D,domains)){windowcut++;return false;}int wp=waypoint(s,m,domains);if(wp<0){waycut++;return false;}if(wp>0)return dfs(s);
+ auto opts=support(s,a,m,D);if(opts.empty())abort();
+ S parent=s;auto H=autos(s);vector<Move>live;
+ for(auto op:opts){S child=parent;if(!del(child,op.e,op.g)||gd(avail(child))==255){forced++;if(!require_orbit(parent,op.e,op.g,H)){invalid++;return false;}continue;}
+  int nd=gd(avail(child));if(nd>=L){op.score=nd*32+__builtin_popcount(op.g);live.push_back(op);continue;}
+  op.score=nd*32+__builtin_popcount(op.g)-(guided?1024*__builtin_popcount(op.g&guide[op.e]):0);live.push_back(op);
+ }
+ sort(live.begin(),live.end(),[](Move const&a,Move const&b){return a.score>b.score;});
+ for(auto op:live){
+  S child=parent;
+  // Once interrupted, save every unvisited partition of this branch.
+  // The orbit representative is saved rather than proved impossible;
+  // requiring the full orbit in other siblings loses no solution modulo
+  // the parent automorphisms, just separates the regions.
+  if(del(child,op.e,op.g)){if(stopped)pending.push_back(child);else if(dfs(child))return true;}else invalid++;
+  if(!require_orbit(parent,op.e,op.g,H)){invalid++;return false;}
+ }
+ return false;
+}
+
+void stop_signal(int){interrupted=1;}
+void save_pending(string const&path,vector<S>const&states){
+ string tmp=path+".tmp";ofstream f(tmp);f<<n<<" "<<L<<" "<<goal<<" "<<allused<<" "<<states.size()<<"\n";
+ for(auto&s:states){for(int e=0;e<2*n;e++){f<<s.a[e]<<" "<<int(s.k[e]);for(int i=0;i<s.k[e];i++)f<<" "<<s.cl[e][i];f<<"\n";}}
+ f.close();if(!f)abort();if(rename(tmp.c_str(),path.c_str()))abort();
+}
+vector<S> load_pending(string const&path,int g){
+ ifstream f(path);int nn,ll,gg,au,ss;f>>nn>>ll>>gg>>au>>ss;if(!f||nn!=n||ll!=L||gg!=g||au!=allused||ss<0)abort();vector<S>v(ss);
+ for(auto&s:v)for(int e=0;e<2*n;e++){int k;f>>s.a[e]>>k;if(k<0||k>64)abort();s.k[e]=k;for(int i=0;i<k;i++)f>>s.cl[e][i];}if(!f)abort();return v;
+}
+int main(int argc,char**argv){
+ n=atoi(argv[1]);L=atoi(argv[2]);N=1<<n;full=N==128?~U(0):(bit(N)-1);for(int u=0;u<N;u++)for(int p=0;p<2*n;p++)if((u>>(p/2)&1)==p%2){T[p]|=bit(u);truth[u]|=1u<<p;}for(int e=0;e<2*n;e++)OLD[e]=T[e^1];
+ INT[0]=full;for(int m=1;m<(1<<(2*n));m++){int p=__builtin_ctz(m),a=m&(m-1);UNI[m]=UNI[a]|T[p];INT[m]=INT[a]&T[p];}
+ S s;if(string(argv[3])=="full"){for(int e=0;e<2*n;e++)s.a[e]=((1u<<(2*n))-1)&~(1u<<e);}else{ifstream f(argv[3]);int p,e;while(f>>p>>e)s.a[e]|=1u<<p;}
+ if(argc>10){ifstream q(argv[10]);unsigned e,c;while(q>>e>>c)if(!addcl(s,e,c)){cout<<"EXHAUSTED impossible initial clause"<<endl;return 0;}}
+ auto start=chrono::steady_clock::now();vector<int>gs;for(int g=1;g<N;g++)if(__builtin_popcount(g)%2==L%2)gs.push_back(g);if(argc>4&&atoi(argv[4])>=0){gs.clear();gs.push_back(atoi(argv[4]));}if(argc>5)limit=atoll(argv[5]);long long pergoal=limit;bool portfolio=argc>9;if(portfolio){gs.clear();ifstream list(argv[9]);int g;while(list>>g){assert(g>0&&g<N&&__builtin_popcount((unsigned)g)%2==L%2);gs.push_back(g);}}allused=argc>6&&atoi(argv[6]);while(minreset<n&&((n-minreset+1)*(1<<minreset)-1)<L)minreset++;cout<<"minreset "<<minreset<<" allused "<<allused<<endl;
+ int fullD[128];distances(avail(s),0,fullD);sort(gs.begin(),gs.end(),[&](int a,int b){return fullD[a]>fullD[b];});
+ if(argc>8){ifstream f(argv[8]);int p,e;while(f>>p>>e){guide[e]|=1u<<p;guided=true;}}string ck=argc>7?argv[7]:"";if(!ck.empty()&&gs.size()!=1)abort();signal(SIGTERM,stop_signal);signal(SIGINT,stop_signal);signal(SIGUSR1,stop_signal);
+ int done=0,unknown=0;for(int g:gs){if(interrupted)break;if(portfolio){stopped=false;pending.clear();limit=pergoal?nodes+pergoal:0;}goal=g;array<uint16_t,14>gg{};copy(guide,guide+2*n,gg.begin());known50=canon50(gg);long long old=nodes;vector<S>work={s};if(!ck.empty()&&ifstream(ck).good()){work=load_pending(ck,g);cout<<"Resumed "<<work.size()<<" states"<<endl;}
+  for(int i=0;i<(int)work.size();i++){if(stopped)pending.push_back(work[i]);else if(dfs(work[i]))return 0;}
+  cout<<"goal "<<g<<" nodes "<<nodes-old<<" total "<<nodes<<" best "<<best<<" windowcut "<<windowcut<<" propdeleted "<<propdeleted<<" waydeleted "<<waydeleted<<" wayclauses "<<wayclauses<<" canonicaldels "<<canonicalDeleted<<" canonicalcuts "<<canonicalCut<<" acycliccuts "<<acyclicCut<<" functionalcuts "<<functionalCut<<" incidencecuts "<<incidenceCut<<" bridgeblockcuts "<<bridgeBlockCut<<" structunits "<<structUnits<<" structdels "<<structDels<<" elapsed "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
+  if(stopped){if(portfolio){unknown++;cout<<"UNKNOWN GOAL "<<g<<endl;continue;}if(!ck.empty()){save_pending(ck,pending);cout<<"CHECKPOINT "<<pending.size()<<" states saved"<<endl;}cout<<"UNKNOWN interrupted or node limit"<<endl;return 0;}if(portfolio){done++;cout<<"EXACT GOAL "<<g<<endl;}
+  if(!ck.empty())save_pending(ck,{});
+ }
+ if(portfolio){cout<<"PORTFOLIO DONE "<<done<<" unknown "<<unknown<<" requested "<<gs.size()<<" nodes "<<nodes<<" observed "<<best<<endl;return 0;}cout<<"EXHAUSTED all template subsets for requested goals; nodes "<<nodes<<" max "<<best<<endl;
+}

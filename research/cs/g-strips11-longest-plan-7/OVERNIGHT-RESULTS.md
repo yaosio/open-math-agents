@@ -1,0 +1,18 @@
+# Overnight research checkpoint — Dec 25, 05:01 Central
+**The requested 51-action shortest plan is still not found.** The published 50 remains the official record. None of the following restricted impossibility proofs establishes that 50 is the global maximum.
+
+## Exact structural discoveries
+- At most one effective guard per effect direction: every 7-variable graph in this class is ruled out, including absent and unconditional rows. Roughly 29.1 billion canonical pairing representatives, plus the separately treated balanced-permutation class. General causal feedback and exact count/phase bounds remove most without full shortest-path search.
+- Acyclic conditional dependency: **every graph whose conditional-literal dependency graph has no directed cycle is ruled out**, even if unconditional rows make its canonical graph cyclic. Exactly 2,938,152,641,971,471,600,412,167,560,448 canonical labeled graphs in that family. Initial 23.18 million order/goal/start possibilities reduced, then all 8.31 million residual cases exactly discharged.
+- For the canonical acyclic subclass, a first complete search required 26 progressing rounds. The new exact endpoint flip balance and reusable weighted causal bounds independently repeated the full 903,680-case proof in **12.292 seconds wall** (two rounds), excluding compilation and initial order/term generation.
+- **New general bridge theorem:** when the two signs of a variable connect otherwise separate conditional components, a shortest plan flips that variable at most twice (once if initial/final differ). The proof rearranges independent side actions; it isn't empirical.
+- Bridge decomposition plus frozen-cycle upper bounds and exact small core/phase checks rule out **all incidence graphs with cycle rank 0, 1 or 2**. Any 51-action example must have at least three independent cycles in the complement-incidence multigraph, at least one conditional dependency cycle, and at least one effect direction with two independent guards.
+- Exactly counted disjoint union of conditional DAG, disconnected-variable and bridge/rank incidence exclusions: 4,185,248,749,516,717,248,645,567,618,032 distinct labeled graphs. This is *not* a percentage of the remaining unrestricted search and must not be added to overlapping bounds.
+
+## Constructive searches
+- New diversity-directed search retained different SCC structures and 49+ peaks rather than only the single best graph. Several million evaluated graphs produced two verified, genuinely nonisomorphic new minimal distance-49 guides (20 actions each). Neither improves the existing record. Both all-three-effect-row neighborhoods were exhausted. One new semantic reachability saturation covers 9,528,868,465,541,120,000 canonical graphs and is completely ruled out across all starts/goals.
+- Other larger new reach signatures sampled by SCC witness-based thinning: 583,077 unique-within-run graphs, no 51. These heuristic samples are not negative proofs.
+- Current exact pilots: two smallest bridgeless cycle-rank-three topology classes; and a two-bin incidence template (six cross variables, one loop) containing the published 50, with signed symmetry reducing endpoint pairs from 8,192 to 84. These remain ongoing or capped unknown.
+
+## Reproducibility
+See STATUS.md, ACYCLIC-ORDER-BOUNDS.md, COMPLEMENT-INCIDENCE-BOUNDS.md, FUNCTIONAL-CAUSAL-BOUNDS.md and REACHABILITY-LATTICE.md. Exact coverage logs, independent control scripts, generators and native solvers are committed. All claimed complete cases have zero unresolved; numerical node caps in other experiments remain explicitly unknown. No submission has been made for the still-open 51 target.
