@@ -82,3 +82,6 @@ Goal31 batch2 capped48,306,748 visits and 92 pending states, resumed batch3. Gui
 
 ### 03:27 UTC
 15.85M overlapping splice families exact excluded (570.261s aggregate), plus chunk splice trials, no51. See SPLICE-BENCHMARK.md. Profile-guided algorithm improvements (lazy guard unions, range OR sparse tables, SCC all-different filtering, deadline buckets, layer DP) give actual same-checkpoint 200,000-node CPU6.426→4.364s, byte-identical final checkpoint; monotone 100,000 nodes 8.448→6.165s, also byte-identical. Native both builds n7 g127 all 2,856,773 nodes CPU90.127→60.683s. User notified; use optimized layerdp native/monotone_fast for upcoming resumes. Dual-rank SAT with sparse two-direction distance labels, saturation and independently RUP-checked easy cases, no net win on hard branches; guided screen/orbit compression saved. See SEARCH-SPEEDUPS.md and FRONTIER-HYBRID.md. Guided fast g7 resumed screened 4,256 states.
+
+### 03:30 UTC
+Monotone batch2 caps16,295,675/17,673,962 saved63/65 exact pending states, resumed with phase-fast batch3. New phase corridor parity capacity controls passed; optional next variant. Partial-anchor propagation reduces 3-piece splice families 66,477→54,177, all exact; 4/5-piece global caps UNKNOWN. Broad-order chunk positive pilot running. No51. 
