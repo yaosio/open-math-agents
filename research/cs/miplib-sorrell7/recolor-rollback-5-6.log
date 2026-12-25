@@ -1,0 +1,4 @@
+support keys 18261 support nodes 197289 preprocessing 0.0784468
+support unions 300000 of 1182501 checked removals 416037 seconds 13.817
+support unions 800000 of 1577504 checked removals 956192 seconds 30.2443
+EXACT support unions 1604882 union visits 5858152 threshold survivors 1044648 nodes 2381389 seconds 35.407

@@ -1,0 +1,10 @@
+configs [3, 3]
+pair 0 0 residual 96 lower 66 upper 66 target 67
+pair 0 1 residual 96 lower 66 upper 66 target 67
+pair 0 2 residual 97 lower 66 upper 66 target 67
+pair 1 0 residual 90 lower 66 upper 66 target 67
+pair 1 1 residual 90 lower 66 upper 66 target 67
+pair 1 2 residual 94 lower 66 upper 66 target 67
+pair 2 0 residual 96 lower 66 upper 66 target 67
+pair 2 1 residual 96 lower 66 upper 66 target 67
+pair 2 2 residual 97 lower 66 upper 66 target 67

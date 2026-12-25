@@ -1,0 +1,12 @@
+parents 347
+trials 1000000 greedy rejects 385412 exact 0 seconds 0.413162
+trials 2000000 greedy rejects 771252 exact 0 seconds 0.771448
+trials 3000000 greedy rejects 1156645 exact 0 seconds 1.13834
+trials 4000000 greedy rejects 1542268 exact 0 seconds 1.75097
+trials 5000000 greedy rejects 1928403 exact 0 seconds 2.11101
+trials 6000000 greedy rejects 2314591 exact 0 seconds 2.47118
+trials 7000000 greedy rejects 2700168 exact 0 seconds 2.7996
+trials 8000000 greedy rejects 3085636 exact 0 seconds 3.17881
+trials 9000000 greedy rejects 3471219 exact 0 seconds 3.57076
+trials 10000000 greedy rejects 3858376 exact 0 seconds 3.90399
+DONE 10000000 trials greedy rejects 3858376 exact 0 seconds 3.90403
