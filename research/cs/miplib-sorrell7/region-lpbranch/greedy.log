@@ -1,0 +1,27 @@
+step 0 union 586 groups 71
+block 268 lower 61 rational upper 62
+LP branch EXACT 61 nodes 5 LPs 5 seconds 0.11129701600293629
+block 271 alpha 67 rational clique cover 67.95807 seconds 0.06529890299862018
+region 35 added 23 alpha 198
+EXPANDED 609
+step 1 union 609 groups 70
+block 288 lower 62 rational upper 63
+LP branch EXACT 62 nodes 9 LPs 9 seconds 0.2520877510032733
+region 524 added 19 alpha 198
+EXPANDED 628
+step 2 union 628 groups 69
+block 289 lower 68 rational upper 69
+LP branch EXACT 68 nodes 5 LPs 5 seconds 0.20416736999322893
+region 1991 added 17 alpha 198
+EXPANDED 645
+step 3 union 645 groups 68
+block 310 lower 69 rational upper 70
+LP branch EXACT 69 nodes 11 LPs 11 seconds 0.4272848580003483
+region 831 added 20 alpha 198
+EXPANDED 665
+step 4 union 665 groups 67
+block 340 lower 70 rational upper 71
+LP branch EXACT 70 nodes 81 LPs 81 seconds 3.213638463996176
+region 1151 added 29 alpha 198
+EXPANDED 694
+step 5 union 694 groups 66
