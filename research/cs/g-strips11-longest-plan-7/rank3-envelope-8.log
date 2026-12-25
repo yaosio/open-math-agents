@@ -1,0 +1,18 @@
+AUT 8 size 8
+BEST 8 type 8 graph 7911337
+BEST 10 type 8 graph 7911342
+BEST 11 type 8 graph 7911544
+BEST 12 type 8 graph 7918899
+BEST 13 type 8 graph 7920726
+BEST 14 type 8 graph 7943445
+BEST 15 type 8 graph 8049411
+BEST 16 type 8 graph 8064549
+BEST 17 type 8 graph 12674070
+BEST 18 type 8 graph 15307560
+BEST 19 type 8 graph 122606982
+BEST 20 type 8 graph 124573707
+BEST 21 type 8 graph 124575534
+BEST 22 type 8 graph 124664533
+BEST 23 type 8 graph 128596998
+PART 8 count 286448805 dag 466222 functional 168729 freebit 3950247 goalcut 20892208 envcut 956251 goalqueries 382170247 symmetry 239640854 checked 20374294 observed 23 seconds 24.278
+DONE 8 9 graphs 286448805 dag 466222 functional 168729 freebit 3950247 goalcut 20892208 envcut 956251 goalqueries 382170247 symmetry 239640854 checked 20374294 centers 67092066 skips 315078181 observed 23 seconds 24.2782

@@ -1,0 +1,17 @@
+AUT 9 size 4
+BEST 11 type 9 graph 8047581
+BEST 12 type 9 graph 8047584
+BEST 13 type 9 graph 8053093
+BEST 14 type 9 graph 8532029
+BEST 16 type 9 graph 8532039
+BEST 17 type 9 graph 10576326
+BEST 18 type 9 graph 10598958
+BEST 19 type 9 graph 10599033
+BEST 20 type 9 graph 11166708
+BEST 21 type 9 graph 13315584
+BEST 23 type 9 graph 13440170
+BEST 24 type 9 graph 124755474
+BEST 25 type 9 graph 127528726
+BEST 27 type 9 graph 127543863
+PART 9 count 286448805 dag 898722 functional 333863 freebit 7722648 goalcut 27103351 envcut 3293474 capcut 28579555 capqueries 710740292 goalqueries 187879000 symmetry 208904741 checked 9612451 observed 27 seconds 15.1618
+DONE 9 10 graphs 286448805 dag 898722 functional 333863 freebit 7722648 goalcut 27103351 envcut 3293474 capcut 28579555 capqueries 710740292 goalqueries 187879000 symmetry 208904741 checked 9612451 centers 24344306 skips 163534694 observed 27 seconds 15.162

@@ -1,0 +1,17 @@
+AUT 5 size 2
+BEST 8 type 5 graph 893653
+BEST 9 type 5 graph 896380
+BEST 10 type 5 graph 899096
+BEST 11 type 5 graph 1088528
+BEST 12 type 5 graph 1117192
+BEST 13 type 5 graph 1312538
+BEST 14 type 5 graph 1312744
+BEST 15 type 5 graph 6462942
+BEST 16 type 5 graph 11477302
+BEST 18 type 5 graph 11478584
+BEST 19 type 5 graph 58715938
+BEST 20 type 5 graph 63855289
+BEST 21 type 5 graph 65195075
+BEST 22 type 5 graph 65195710
+PART 5 count 128483775 dag 1221987 functional 511504 freebit 6743146 goalcut 38098828 envcut 1993707 goalqueries 706323575 symmetry 44330473 checked 35584130 observed 22 seconds 42.6044
+DONE 5 6 graphs 128483775 dag 1221987 functional 511504 freebit 6743146 goalcut 38098828 envcut 1993707 goalqueries 706323575 symmetry 44330473 checked 35584130 centers 118612225 skips 587711350 observed 22 seconds 42.6049

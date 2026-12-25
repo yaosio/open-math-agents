@@ -1,0 +1,12 @@
+AUT 12 size 4
+BEST 9 type 12 graph 27275642
+BEST 10 type 12 graph 27399899
+BEST 11 type 12 graph 27418232
+BEST 12 type 12 graph 46613562
+BEST 13 type 12 graph 50320902
+BEST 15 type 12 graph 54244172
+BEST 16 type 12 graph 180980897
+BEST 17 type 12 graph 242261366
+BEST 19 type 12 graph 243992482
+PART 12 count 479883250 dag 1676797 functional 385439 freebit 12333218 goalcut 116463528 envcut 5821985 capcut 57453057 capqueries 1578781095 goalqueries 313539351 symmetry 273527506 checked 12221720 observed 19 seconds 33.2023
+DONE 12 13 graphs 479883250 dag 1676797 functional 385439 freebit 12333218 goalcut 116463528 envcut 5821985 capcut 57453057 capqueries 1578781095 goalqueries 313539351 symmetry 273527506 checked 12221720 centers 36945022 skips 276594329 observed 19 seconds 33.2034

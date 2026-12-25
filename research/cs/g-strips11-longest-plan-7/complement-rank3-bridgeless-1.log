@@ -1,0 +1,16 @@
+BEST 5 type 1 graph 19
+BEST 6 type 1 graph 89
+BEST 7 type 1 graph 113
+BEST 8 type 1 graph 3508
+BEST 9 type 1 graph 10977
+BEST 10 type 1 graph 65976
+BEST 11 type 1 graph 988271
+BEST 12 type 1 graph 3231581
+BEST 13 type 1 graph 3260773
+BEST 14 type 1 graph 3264168
+BEST 15 type 1 graph 3387746
+BEST 16 type 1 graph 17204060
+BEST 17 type 1 graph 27941374
+BEST 18 type 1 graph 28674694
+PART 1 count 57630125 dag 4326400 functional 938356 freebit 6416770 checked 45948599 observed 18 seconds 356.253
+DONE 1 2 graphs 57630125 dag 4326400 functional 938356 freebit 6416770 checked 45948599 centers 1139059881 skips 4742360791 observed 18 seconds 356.253

@@ -1,0 +1,18 @@
+BEST 5 type 0 graph 19
+BEST 6 type 0 graph 21
+BEST 7 type 0 graph 89
+BEST 8 type 0 graph 797
+BEST 9 type 0 graph 49686
+BEST 10 type 0 graph 74337
+BEST 11 type 0 graph 996419
+BEST 12 type 0 graph 2384024
+BEST 13 type 0 graph 2384206
+BEST 14 type 0 graph 3306288
+BEST 15 type 0 graph 8032807
+BEST 16 type 0 graph 28645497
+BEST 17 type 0 graph 28701854
+BEST 18 type 0 graph 28709323
+BEST 19 type 0 graph 28710002
+BEST 20 type 0 graph 28779939
+PART 0 count 57630125 dag 4326400 functional 938356 freebit 6970975 checked 45394394 observed 20 seconds 347.623
+DONE 0 1 graphs 57630125 dag 4326400 functional 938356 freebit 6970975 checked 45394394 centers 1108956209 skips 4701526223 observed 20 seconds 347.624

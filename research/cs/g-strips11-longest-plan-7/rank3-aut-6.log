@@ -1,0 +1,20 @@
+AUT 6 size 8
+BEST 4 type 6 graph 19
+BEST 5 type 6 graph 21
+BEST 6 type 6 graph 89
+BEST 7 type 6 graph 792
+BEST 8 type 6 graph 6903
+BEST 9 type 6 graph 15051
+BEST 10 type 6 graph 74124
+BEST 11 type 6 graph 136577
+BEST 12 type 6 graph 963587
+BEST 13 type 6 graph 1327672
+BEST 14 type 6 graph 11010901
+BEST 15 type 6 graph 11240312
+BEST 16 type 6 graph 11240403
+BEST 17 type 6 graph 11602310
+BEST 18 type 6 graph 11897675
+BEST 19 type 6 graph 37249476
+BEST 20 type 6 graph 62634592
+PART 6 count 128483775 dag 982896 functional 182398 freebit 1998386 symmetry 111793515 checked 13526580 observed 20 seconds 98.6564
+DONE 6 7 graphs 128483775 dag 982896 functional 182398 freebit 1998386 symmetry 111793515 checked 13526580 centers 373893010 skips 1357509230 observed 20 seconds 98.6566

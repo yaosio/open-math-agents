@@ -1,0 +1,15 @@
+AUT 13 size 8
+BEST 6 type 13 graph 8133274
+BEST 7 type 13 graph 8133294
+BEST 8 type 13 graph 8307098
+BEST 9 type 13 graph 8307100
+BEST 10 type 13 graph 8307118
+BEST 11 type 13 graph 8643902
+BEST 12 type 13 graph 8669704
+BEST 13 type 13 graph 38851938
+BEST 14 type 13 graph 39019651
+BEST 15 type 13 graph 46536860
+BEST 17 type 13 graph 47062406
+BEST 18 type 13 graph 242305471
+PART 13 count 479883250 dag 878093 functional 195969 freebit 5665479 goalcut 63539115 envcut 5091768 capcut 29895341 capqueries 776687788 goalqueries 117285982 symmetry 369782099 checked 4835386 observed 18 seconds 17.066
+DONE 13 14 graphs 479883250 dag 878093 functional 195969 freebit 5665479 goalcut 63539115 envcut 5091768 capcut 29895341 capqueries 776687788 goalqueries 117285982 symmetry 369782099 checked 4835386 centers 14350351 skips 102935631 observed 18 seconds 17.0668

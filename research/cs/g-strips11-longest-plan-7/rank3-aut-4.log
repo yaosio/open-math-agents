@@ -1,0 +1,19 @@
+AUT 4 size 8
+BEST 5 type 4 graph 19
+BEST 6 type 4 graph 89
+BEST 7 type 4 graph 113
+BEST 8 type 4 graph 1471
+BEST 9 type 4 graph 12999
+BEST 10 type 4 graph 74337
+BEST 11 type 4 graph 251450
+BEST 12 type 4 graph 269778
+BEST 13 type 4 graph 1096800
+BEST 14 type 4 graph 10587205
+BEST 15 type 4 graph 10591366
+BEST 16 type 4 graph 11398588
+BEST 17 type 4 graph 11477223
+BEST 18 type 4 graph 11477283
+BEST 19 type 4 graph 11477374
+BEST 21 type 4 graph 114677745
+PART 4 count 128483775 dag 976104 functional 181698 freebit 2044995 symmetry 111936339 checked 13344639 observed 21 seconds 85.5386
+DONE 4 5 graphs 128483775 dag 976104 functional 181698 freebit 2044995 symmetry 111936339 checked 13344639 centers 346403973 skips 1361709819 observed 21 seconds 85.5389

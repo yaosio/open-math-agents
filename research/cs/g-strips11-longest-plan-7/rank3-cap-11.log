@@ -1,0 +1,14 @@
+AUT 11 size 4
+BEST 6 type 11 graph 27275642
+BEST 8 type 11 graph 27275650
+BEST 9 type 11 graph 27280395
+BEST 10 type 11 graph 27280415
+BEST 11 type 11 graph 27280511
+BEST 12 type 11 graph 27317740
+BEST 13 type 11 graph 27322493
+BEST 14 type 11 graph 27864335
+BEST 15 type 11 graph 47245031
+BEST 16 type 11 graph 65708425
+BEST 17 type 11 graph 258087165
+PART 11 count 479883250 dag 1681310 functional 382416 freebit 12394147 goalcut 81670167 envcut 5760458 capcut 57627196 capqueries 1555288657 goalqueries 293948672 symmetry 308734789 checked 11632767 observed 17 seconds 26.9126
+DONE 11 12 graphs 479883250 dag 1681310 functional 382416 freebit 12394147 goalcut 81670167 envcut 5760458 capcut 57627196 capqueries 1555288657 goalqueries 293948672 symmetry 308734789 checked 11632767 centers 32086603 skips 261862069 observed 17 seconds 26.9136

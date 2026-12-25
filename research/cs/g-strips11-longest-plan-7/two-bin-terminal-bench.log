@@ -1,0 +1,4 @@
+minreset 4 allused 1
+goal 67 nodes 300000 total 300000 best 43 windowcut 33419 propdeleted 218556 waydeleted 27077 wayclauses 9562 canonicaldels 6190 canonicalcuts 0 acycliccuts 0 functionalcuts 0 incidencecuts 0 bridgeblockcuts 0 balancecap 14248 balancefeedback 12685 structunits 0 structdels 0 elapsed 7.58837
+UNKNOWN GOAL 67
+PORTFOLIO DONE 0 unknown 1 requested 1 nodes 300000 observed 43

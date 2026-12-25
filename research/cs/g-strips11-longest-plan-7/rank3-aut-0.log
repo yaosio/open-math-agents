@@ -1,0 +1,15 @@
+AUT 0 size 8
+BEST 5 type 0 graph 19
+BEST 6 type 0 graph 21
+BEST 7 type 0 graph 89
+BEST 8 type 0 graph 1005
+BEST 9 type 0 graph 49779
+BEST 10 type 0 graph 74337
+BEST 11 type 0 graph 996419
+BEST 12 type 0 graph 2384196
+BEST 13 type 0 graph 2384206
+BEST 14 type 0 graph 3306288
+BEST 15 type 0 graph 28645297
+BEST 16 type 0 graph 51829665
+PART 0 count 57630125 dag 609408 functional 140913 freebit 921761 symmetry 50016690 checked 5941353 observed 16 seconds 44.3651
+DONE 0 1 graphs 57630125 dag 609408 functional 140913 freebit 921761 symmetry 50016690 checked 5941353 centers 145671157 skips 614822027 observed 16 seconds 44.3654

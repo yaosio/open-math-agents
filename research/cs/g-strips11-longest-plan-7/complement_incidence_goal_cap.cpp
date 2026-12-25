@@ -1,0 +1,175 @@
+#define main collect_main
+#include "prefix_collect.cpp"
+#undef main
+#include <immintrin.h>
+int eccentricity(Mask const&m){U fr=1,seen=1;int t=0;while((fr=step(fr,m)&~seen)){seen|=fr;t++;}return t;}
+
+using V=__m512i;
+template<int S> inline void rstep(V &l,V &h,V fl,V fh,V ml,V mh){
+ V a=fl&ml,b=fh&mh;
+ if constexpr(S==64)l=l|b;else{l=l|_mm512_srli_epi64(a,S)|_mm512_slli_epi64(b,64-S);h=h|_mm512_srli_epi64(b,S);}
+}
+template<int S> inline void lstep(V &l,V &h,V fl,V fh,V ml,V mh){
+ V a=fl&ml,b=fh&mh;
+ if constexpr(S==64)h=h|a;else{h=h|_mm512_slli_epi64(b,S)|_mm512_srli_epi64(a,64-S);l=l|_mm512_slli_epi64(a,S);}
+}
+int batch_ecc(const array<Mask,8>&g){
+ V ml[14],mh[14];
+ for(int e=0;e<14;e++){
+  ml[e]=_mm512_set_epi64((uint64_t)g[7][e],(uint64_t)g[6][e],(uint64_t)g[5][e],(uint64_t)g[4][e],(uint64_t)g[3][e],(uint64_t)g[2][e],(uint64_t)g[1][e],(uint64_t)g[0][e]);
+  mh[e]=_mm512_set_epi64((uint64_t)(g[7][e]>>64),(uint64_t)(g[6][e]>>64),(uint64_t)(g[5][e]>>64),(uint64_t)(g[4][e]>>64),(uint64_t)(g[3][e]>>64),(uint64_t)(g[2][e]>>64),(uint64_t)(g[1][e]>>64),(uint64_t)(g[0][e]>>64));
+ }
+ V sl=_mm512_set1_epi64(1),sh=_mm512_setzero_si512(),fl=sl,fh=sh;int t=0;
+ while(true){V l=_mm512_setzero_si512(),h=l;
+#define S(I,Z) rstep<Z>(l,h,fl,fh,ml[2*I],mh[2*I]);lstep<Z>(l,h,fl,fh,ml[2*I+1],mh[2*I+1]);
+ S(0,1) S(1,2) S(2,4) S(3,8) S(4,16) S(5,32) S(6,64)
+#undef S
+  fl=_mm512_andnot_si512(sl,l);fh=_mm512_andnot_si512(sh,h);
+  if(!(_mm512_test_epi64_mask(fl,fl)|_mm512_test_epi64_mask(fh,fh)))return t;
+  sl=sl|fl;sh=sh|fh;t++;
+ }
+}
+
+int batch_start(const Mask&g,int first){V ml[14],mh[14];for(int e=0;e<14;e++){ml[e]=_mm512_set1_epi64((uint64_t)g[e]);mh[e]=_mm512_set1_epi64((uint64_t)(g[e]>>64));}
+ alignas(64) uint64_t l[8]{},h[8]{};for(int j=0;j<8;j++){int i=first+j;if(i<64)l[j]=1ULL<<i;else h[j]=1ULL<<(i-64);}
+ V sl=_mm512_load_si512(l),sh=_mm512_load_si512(h),fl=sl,fh=sh;int t=0;
+ while(true){V l=_mm512_setzero_si512(),h=l;
+#define S(I,Z) rstep<Z>(l,h,fl,fh,ml[2*I],mh[2*I]);lstep<Z>(l,h,fl,fh,ml[2*I+1],mh[2*I+1]);
+ S(0,1) S(1,2) S(2,4) S(3,8) S(4,16) S(5,32) S(6,64)
+#undef S
+  fl=_mm512_andnot_si512(sl,l);fh=_mm512_andnot_si512(sh,h);
+  if(!(_mm512_test_epi64_mask(fl,fl)|_mm512_test_epi64_mask(fh,fh)))return t;
+  sl=sl|fl;sh=sh|fh;t++;
+ }
+}
+
+// Directed SCC-center bound: x,s mutually reachable imply same reachable
+// goal set; ecc(x)<=d(x,s)+ecc(s). Two-ended BFS covers many starts.
+long long actualCenters=0,centerExcluded=0;
+int centersearch(Mask const&g,int threshold,int&source){U pending=full,covered[128]{};int best=0;while(pending){int s=first(pending);U f=bit(s),seen=f;int d=0;while((f=step(f,g)&~seen)){seen|=f;d++;}actualCenters++;best=max(best,d);if(d>=threshold){source=s;return d;}
+ int cap=threshold-1-d;U back=bit(s),bf=back;for(int t=0;t<cap;t++){bf=step(bf,g,true)&~back;if(!bf)break;back|=bf;}
+ U cut=pending&seen&back;
+ // A union of forward-reachable sets is forward closed. If the
+ // complement has at most threshold states, every route to a goal
+ // outside the covered union can stay in that complement and be
+ // shortened to <=threshold-1 edges.
+ if(pop(seen)>=N-threshold)cut=pending&back;
+ else{U q=pending&back&~cut;while(q){int x=first(q);q&=q-1;covered[x]|=seen;if(pop(covered[x])>=N-threshold||(covered[x]&bit(x)))cut|=bit(x);}}
+ centerExcluded+=pop(cut)-1;pending&=~cut;
+ }return best;}
+
+
+
+int goalcenter(Mask const&g,U pending,int threshold,int&target){
+ int best=0;U covered[128]{};
+ while(pending){int s=first(pending);U f=bit(s),seen=f;int d=0;while((f=step(f,g,true)&~seen)){seen|=f;d++;}actualCenters++;best=max(best,d);if(d>=threshold){target=s;return d;}
+ int cap=threshold-1-d;U back=bit(s),bf=back;for(int t=0;t<cap;t++){bf=step(bf,g)&~back;if(!bf)break;back|=bf;}
+ U cut=pending&seen&back;
+ if(pop(seen)>=N-threshold)cut=pending&back;
+ else{U q=pending&back&~cut;while(q){int x=first(q);q&=q-1;covered[x]|=seen;if(pop(covered[x])>=N-threshold||(covered[x]&bit(x)))cut|=bit(x);}}
+ centerExcluded+=pop(cut)-1;pending&=~cut;
+ }return best;
+}
+struct Cfg{Node a;Mask m;bool cycle,multi,uncond;U goalok;array<U,4>mono;array<array<uint8_t,128>,6>cap;};
+struct Topo{unsigned long long count,raw;int cycle;vector<vector<int>>B;};
+vector<Cfg> configs(vector<int>const&B){
+ int k=B.size();assert(k<=6);vector<vector<unsigned>>opts(k);
+ for(int i=0;i<k;i++){
+  int e=B[i];for(int m=0;m<(1<<k);m++){unsigned q=0;bool valid=true;for(int j=0;j<k;j++)if(m>>j&1){int p=B[j];if(p/2==e/2||q>>(p^1)&1){valid=false;break;}q|=1<<p;}
+   if(valid)opts[i].push_back(q);}
+  opts[i].push_back(1u<<(e^1));
+ }
+ vector<Cfg>out;Node a;
+ auto rec=[&](auto&&self,int i)->void{if(i<k){for(auto q:opts[i]){a.a[B[i]]=q;self(self,i+1);}return;}
+  int ds[14],R[14]{};iota(ds,ds+14,0);auto root=[&](int x){while(ds[x]!=x)x=ds[x];return x;};
+  bool multi=false;for(int e:B){unsigned q=a.a[e]&~(1u<<(e^1));multi|=__builtin_popcount(q)>=2;while(q){int p=__builtin_ctz(q);q&=q-1;ds[root(p)]=root(e);R[p]|=1<<e;}}
+  int x=root(B[0]);for(int e:B)if(root(e)!=x)return;
+  for(int p:B)for(int e:B)if(R[e]>>p&1)R[e]|=R[p];bool cyc=false;for(int e:B)cyc|=bool(R[e]>>e&1);
+  bool uncond=false;U goalok=0;array<U,4>mono{};array<array<uint8_t,128>,6>cap{};for(int e:B)uncond|=bool(a.a[e]>>(e^1)&1);
+  for(int g=0;g<128;g++){
+   int term=0;for(int i=0;i<7;i++)term|=1<<(2*i+(g>>i&1));bool ok=true;int count=0;
+   for(int e:B){if(term>>e&1){if(!a.a[e]){ok=false;break;}}
+    else if(!a.a[e]||!(R[e]&term))count++;
+   }
+   for(int i=0;i<k;i++){int e=B[i],t=__builtin_popcount((unsigned)((R[e]|(1<<e))&term));cap[i][g]=!a.a[e]||!t?0:(R[e]>>e&1)?51:t;}
+   if(ok){goalok|=bit(g);for(int k=0;k<min(4,count);k++)mono[k]|=bit(g);}
+  }
+  out.push_back({a,masks(a),cyc,multi,uncond,goalok,mono,cap});
+ };rec(rec,0);return out;
+}
+struct Auto{array<int,14>inv;array<uint16_t,1<<14>m;};
+vector<Auto> automorphisms(Topo const&t){
+ int bin[14];for(int i=0;i<(int)t.B.size();i++)for(int e:t.B[i])bin[e]=i;
+ array<int,7>P; iota(P.begin(),P.end(),0);vector<Auto> out;
+ do{for(int flips=0;flips<128;flips++){
+  int forward[14],to[14],from[14];fill(to,to+14,-1);fill(from,from+14,-1);bool ok=true,ident=true;
+  for(int e=0;e<14;e++){
+   int f=2*P[e/2]+((e%2)^(flips>>(e/2)&1));forward[e]=f;ident&=e==f;
+   int a=bin[e],b=bin[f];
+   if((to[a]>=0&&to[a]!=b)||(from[b]>=0&&from[b]!=a)){ok=false;break;}to[a]=b;from[b]=a;
+  }
+  if(!ok||ident)continue;
+  Auto a;for(int e=0;e<14;e++)a.inv[forward[e]]=e;a.m[0]=0;
+  for(int q=1;q<(1<<14);q++)a.m[q]=a.m[q&(q-1)]|(1<<forward[__builtin_ctz(q)]);
+  out.push_back(move(a));
+ }}while(next_permutation(P.begin(),P.end()));return out;
+}
+bool noncanon(Node const&a,vector<Auto>const&A,unsigned assigned){
+ for(auto&g:A){for(int e=0;e<14;e++){
+  int j=g.inv[e];if(!(assigned>>e&1)||!(assigned>>j&1))break;
+  unsigned x=a.a[e],y=g.m[a.a[j]];if(x<y)break;if(x>y)return true;
+ }}return false;
+}
+U boundgoals(U good,const uint8_t*const*cap){
+ U result=0;
+ for(int h=0;h<2;h++){
+  uint64_t valid=(uint64_t)(good>>(64*h));if(!valid)continue;
+  V q[7];for(int i=0;i<7;i++){
+   V a=_mm512_loadu_si512(cap[2*i]+64*h),b=_mm512_loadu_si512(cap[2*i+1]+64*h);
+   uint64_t g=(uint64_t)(T[2*i+1]>>(64*h));V f=_mm512_mask_blend_epi8(g,a,b),o=_mm512_mask_blend_epi8(g,b,a);
+   V m=_mm512_min_epu8(f,o);q[i]=_mm512_add_epi8(m,m);
+   q[i]=_mm512_mask_add_epi8(q[i],_mm512_cmpgt_epu8_mask(f,o),q[i],_mm512_set1_epi8(1));
+  }
+  for(int i=1;i<7;i++)for(int j=i;j>0;j--){V a=q[j-1],b=q[j];q[j-1]=_mm512_min_epu8(a,b);q[j]=_mm512_max_epu8(a,b);}
+  // qsum plus windows on remaining r variables: (qsum+1)M(r)+qsum < 51.
+  // For k=4,5,6,7 respectively reject sums <=5,11,24,50.
+  V sum=_mm512_setzero_si512();for(int i=0;i<7;i++){
+   sum=_mm512_adds_epu8(sum,q[i]);
+   if(i>=3){constexpr int cuts[]={5,11,24,50};valid&=_mm512_cmpgt_epu8_mask(sum,_mm512_set1_epi8(cuts[i-3]));if(!valid)break;}
+  }
+  result|=U(valid)<<(64*h);
+ }
+ return result;
+}
+long long capSkip=0,capQueries=0;
+long long all=0,dagSkip=0,funcSkip=0,freeSkip=0,checked=0,symSkip=0,goalSkip=0,envSkip=0,goalQueries=0;int best=0;
+int main(int argc,char**argv){n=7;N=128;full=~U(0);L=51;
+ for(int p=0;p<14;p++)for(int u=0;u<128;u++)if((u>>(p/2)&1)==p%2)T[p]|=bit(u);for(int e=0;e<14;e++)OLD[e]=T[e^1];
+ ifstream f(argv[1]);int nT;f>>nT;vector<Topo>V(nT);for(auto&t:V){int k;f>>t.count>>t.raw>>t.cycle>>k;t.B.resize(k);for(auto&b:t.B){int d;f>>d;b.resize(d);for(int&x:b)f>>x;}}
+ int begin=atoi(argv[2]),end=min(nT,atoi(argv[3]));auto t0=chrono::steady_clock::now();
+ ifstream ef(string(argv[1])+".goal-envelope");int cnt;ef>>cnt;assert(cnt==nT);vector<vector<U>>envelope(nT);
+ for(int t=0;t<nT;t++){int k;ef>>k;envelope[t].resize(k);for(int i=0;i<k;i++)for(int g=0;g<128;g++){int b;ef>>b;if(b>=51)envelope[t][i]|=bit(g);}}
+ for(int ix=begin;ix<end;ix++){auto&t=V[ix];vector<vector<Cfg>>A;unsigned long long count=1;for(auto&B:t.B){auto c=configs(B);count*=c.size();A.push_back(move(c));}assert(count==t.count);
+  auto autos=automorphisms(t);cout<<"AUT "<<ix<<" size "<<autos.size()+1<<endl;
+  vector<unsigned>assigned(A.size()+1);vector<unsigned long long>remain(A.size()+1,1);
+  for(int d=0;d<(int)A.size();d++){assigned[d+1]=assigned[d];for(int e:t.B[d])assigned[d+1]|=1u<<e;}
+  for(int d=(int)A.size()-1;d>=0;d--)remain[d]=remain[d+1]*A[d].size();
+  long long o=all,d0=dagSkip,f0=funcSkip,u0=freeSkip,c0=checked,y0=symSkip,z0=goalSkip,w0=envSkip,q0=goalQueries,v0=capSkip,b0=capQueries;Node node;Mask M{};const uint8_t*cap[14]{};
+  auto rec=[&](auto&&self,int d,bool cyc,bool multi,unsigned uncond,U valid,array<U,4>mono)->bool{
+   if(!(valid&~mono[3])){all+=remain[d];goalSkip+=remain[d];return false;}
+   if(noncanon(node,autos,assigned[d])){all+=remain[d];symSkip+=remain[d];return false;}
+   if(d==(int)A.size()){
+    all++;if(!cyc){dagSkip++;return false;}if(!multi){funcSkip++;return false;}
+    for(int i=0;i<7;i++)if((node.a[2*i]>>(2*i+1)&1)&&(node.a[2*i+1]>>(2*i)&1)){freeSkip++;return false;}
+    U goals=valid&~mono[3]&envelope[ix][uncond];if(!goals){envSkip++;return false;}
+    capQueries+=pop(goals);goals=boundgoals(goals,cap);if(!goals){capSkip++;return false;}
+    int g=-1,dd=goalcenter(M,goals,L,g);goalQueries+=pop(goals);checked++;
+    if(dd>best){best=dd;cout<<"BEST "<<best<<" type "<<ix<<" graph "<<all<<endl;}if(dd>=L){int s=0,q=0;for(;s<128;s++){int D[128];distances(M,s,D);if(D[g]>=L){q=D[g];break;}}assert(s<128);Node a;for(int e=0;e<14;e++)for(int p=0;p<14;p++)if(node.a[e]>>p&1)add(a,p^(s>>(p/2)&1),e^(s>>(e/2)&1));output(a,g^s,q);return true;}return false;
+   }
+   for(auto&x:A[d]){for(int i=0;i<(int)t.B[d].size();i++){int e=t.B[d][i];node.a[e]=x.a.a[e];M[e]=x.m[e];cap[e]=x.cap[i].data();}array<U,4>next;for(int k=0;k<4;k++){next[k]=mono[k]|x.mono[k];for(int j=0;j<k;j++)next[k]|=mono[j]&x.mono[k-1-j];}
+    if(self(self,d+1,cyc||x.cycle,multi||x.multi,uncond|(unsigned(x.uncond)<<d),valid&x.goalok,next))return true;}return false;
+  };
+  if(rec(rec,0,false,false,0,full,{}))return 0;assert((unsigned long long)(all-o)==count);cout<<"PART "<<ix<<" count "<<count<<" dag "<<dagSkip-d0<<" functional "<<funcSkip-f0<<" freebit "<<freeSkip-u0<<" goalcut "<<goalSkip-z0<<" envcut "<<envSkip-w0<<" capcut "<<capSkip-v0<<" capqueries "<<capQueries-b0<<" goalqueries "<<goalQueries-q0<<" symmetry "<<symSkip-y0<<" checked "<<checked-c0<<" observed "<<best<<" seconds "<<chrono::duration<double>(chrono::steady_clock::now()-t0).count()<<endl;
+ }
+ cout<<"DONE "<<begin<<" "<<end<<" graphs "<<all<<" dag "<<dagSkip<<" functional "<<funcSkip<<" freebit "<<freeSkip<<" goalcut "<<goalSkip<<" envcut "<<envSkip<<" capcut "<<capSkip<<" capqueries "<<capQueries<<" goalqueries "<<goalQueries<<" symmetry "<<symSkip<<" checked "<<checked<<" centers "<<actualCenters<<" skips "<<centerExcluded<<" observed "<<best<<" seconds "<<chrono::duration<double>(chrono::steady_clock::now()-t0).count()<<endl;
+}
