@@ -1,0 +1,2 @@
+ROUND 1 cap 10 input 8308381 additional exact 5947629 unresolved 2360752 nodes 38091371 wall 123.2988258530022 output conditional-dag-r1-c10-unresolved.txt
+LAST conditional-dag-r1-c10-unresolved.txt

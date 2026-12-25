@@ -1,0 +1,2 @@
+ROUND 8 cap 1000 input 170 additional exact 170 unresolved 0 nodes 420 wall 0.6751241399979335 output conditional-dag-r8-c1000-unresolved.txt
+LAST conditional-dag-r8-c1000-unresolved.txt

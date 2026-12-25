@@ -1,0 +1,8 @@
+BEST 50 tested 1 classes 1 rules 20 start 0 goal 15
+PROGRESS attempts 0 tested 7 classes 5 best 50 sec 0.00641798
+PROGRESS attempts 50000 tested 43499 classes 3244 best 50 sec 0.852019
+PROGRESS attempts 100000 tested 83509 classes 4330 best 50 sec 1.44945
+PROGRESS attempts 150000 tested 120631 classes 5151 best 50 sec 2.03435
+PROGRESS attempts 200000 tested 155429 classes 5829 best 50 sec 2.73823
+PROGRESS attempts 250000 tested 188519 classes 6463 best 50 sec 3.22357
+UNKNOWN constructive attempts cap 300000 tested 220241 classes 6972 updates 16485 duplicate 79589 known DAG skip 176 best 50 seconds 3.61799

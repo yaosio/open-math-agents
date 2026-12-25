@@ -1,0 +1,4 @@
+ROUND 5 cap 100 input 236292 additional exact 208894 unresolved 27398 nodes 7214140 wall 20.073616734996904 output conditional-dag-r5-c100-unresolved.txt
+ROUND 6 cap 100 input 27398 additional exact 24919 unresolved 2479 nodes 569308 wall 2.758080715997494 output conditional-dag-r6-c100-unresolved.txt
+ROUND 7 cap 100 input 2479 additional exact 2309 unresolved 170 nodes 35040 wall 0.4902002819944755 output conditional-dag-r7-c100-unresolved.txt
+LAST conditional-dag-r7-c100-unresolved.txt

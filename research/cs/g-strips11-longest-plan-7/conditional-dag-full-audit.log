@@ -1,0 +1,10 @@
+Initial unique endpoint cases 8308381.
+round 1 cap10: additional exact 5947629, unresolved 2360752
+round 2 cap10: additional exact 1358829, unresolved 1001923
+round 3 cap10: additional exact 536993, unresolved 464930
+round 4 cap10: additional exact 228638, unresolved 236292
+round 5 cap100: additional exact 208894, unresolved 27398
+round 6 cap100: additional exact 24919, unresolved 2479
+round 7 cap100: additional exact 2309, unresolved 170
+round 8 cap1000: additional exact 170, unresolved 0
+All static-survivor endpoint cases exhausted; every per-shard range covered and every later unresolved list is a unique subsequence of the prior. PASS.

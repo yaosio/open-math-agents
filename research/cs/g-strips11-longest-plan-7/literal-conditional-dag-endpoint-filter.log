@@ -1,0 +1,13 @@
+PROGRESS 5000 endpoint reps 2293184 coarse 1319386 dual 312988 remaining 660810 orders 5000 sec 0.631209
+PROGRESS 10000 endpoint reps 4526400 coarse 2716032 dual 404862 remaining 1405506 orders 10000 sec 1.19592
+PROGRESS 15000 endpoint reps 6654848 coarse 4075456 dual 478164 remaining 2101228 orders 15000 sec 1.65294
+PROGRESS 20000 endpoint reps 8681856 coarse 5350335 dual 535108 remaining 2796413 orders 20000 sec 2.17923
+PROGRESS 25000 endpoint reps 10577280 coarse 6529880 dual 586772 remaining 3460628 orders 25000 sec 2.67341
+PROGRESS 30000 endpoint reps 12412288 coarse 7653857 dual 630190 remaining 4128241 orders 30000 sec 3.13485
+PROGRESS 35000 endpoint reps 14170112 coarse 8691651 dual 686936 remaining 4791525 orders 35000 sec 3.53918
+PROGRESS 40000 endpoint reps 15909696 coarse 9689860 dual 752198 remaining 5467638 orders 40000 sec 4.00911
+PROGRESS 45000 endpoint reps 17639552 coarse 10658514 dual 824525 remaining 6156513 orders 45000 sec 4.60104
+PROGRESS 50000 endpoint reps 19367680 coarse 11631454 dual 902697 remaining 6833529 orders 50000 sec 5.10251
+PROGRESS 55000 endpoint reps 21078208 coarse 12601589 dual 981326 remaining 7495293 orders 55000 sec 5.54117
+PROGRESS 60000 endpoint reps 22815616 coarse 13599849 dual 1053803 remaining 8161964 orders 60000 sec 5.98652
+DONE 61120 endpoint reps 23175680 coarse 13797345 dual 1069954 remaining 8308381 orders 61120 sec 6.07424

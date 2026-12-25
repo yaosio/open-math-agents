@@ -1,0 +1,4 @@
+ROUND 2 cap 10 input 2360752 additional exact 1358829 unresolved 1001923 nodes 13581785 wall 56.436202917997434 output conditional-dag-r2-c10-unresolved.txt
+ROUND 3 cap 10 input 1001923 additional exact 536993 unresolved 464930 nodes 5901762 wall 28.646514745996683 output conditional-dag-r3-c10-unresolved.txt
+ROUND 4 cap 10 input 464930 additional exact 228638 unresolved 236292 nodes 2861520 wall 15.954478951003694 output conditional-dag-r4-c10-unresolved.txt
+LAST conditional-dag-r4-c10-unresolved.txt
