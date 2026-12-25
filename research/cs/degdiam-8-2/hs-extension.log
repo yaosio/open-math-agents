@@ -1,0 +1,10 @@
+star9-0 sizes [0, 6, 5, 5, 6, 7, 7, 7, 7] vars 5114 clauses 10229
+RESULT star9-0 False seconds 1.7382180040003732
+star9-1 sizes [0, 4, 6, 6, 6, 7, 7, 7, 7] vars 5110 clauses 10221
+RESULT star9-1 False seconds 1.207726061998983
+star9-2 sizes [0, 5, 5, 5, 7, 7, 7, 7, 7] vars 5110 clauses 10221
+RESULT star9-2 False seconds 0.8502408540007309
+star9-3 sizes [0, 6, 5, 6, 6, 6, 7, 7, 7] vars 5118 clauses 10237
+RESULT star9-3 False seconds 1.5812736860025325
+star9-4 sizes [0, 6, 6, 6, 6, 6, 6, 7, 7] vars 5122 clauses 10245
+RESULT star9-4 False seconds 0.5587520639965078

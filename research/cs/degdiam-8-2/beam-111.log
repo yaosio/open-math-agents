@@ -1,0 +1,22 @@
+init 9 width 24 depth 4 mode 0
+epoch 0 current 12 global 9 eval 186875 seconds 0.462392
+epoch 5 current 11 global 9 eval 1127042 seconds 2.06879
+epoch 10 current 11 global 9 eval 2081056 seconds 3.23741
+epoch 15 current 39 global 9 eval 3020321 seconds 4.59632
+epoch 20 current 13 global 9 eval 3978858 seconds 5.75022
+epoch 25 current 12 global 9 eval 4934921 seconds 6.92799
+epoch 30 current 12 global 9 eval 5877795 seconds 8.10859
+epoch 35 current 12 global 9 eval 6835235 seconds 9.34544
+epoch 40 current 12 global 9 eval 7787579 seconds 10.6858
+epoch 45 current 15 global 9 eval 8729945 seconds 11.7917
+epoch 50 current 12 global 9 eval 9688231 seconds 12.9178
+epoch 55 current 45 global 9 eval 10631263 seconds 13.9896
+epoch 60 current 13 global 9 eval 11588848 seconds 15.1173
+epoch 65 current 12 global 9 eval 12545102 seconds 16.204
+epoch 70 current 12 global 9 eval 13489436 seconds 17.4316
+epoch 75 current 12 global 9 eval 14447271 seconds 18.5549
+epoch 80 current 15 global 9 eval 15406585 seconds 19.682
+epoch 85 current 12 global 9 eval 16352957 seconds 20.7394
+epoch 90 current 12 global 9 eval 17309194 seconds 21.8676
+epoch 95 current 39 global 9 eval 18255365 seconds 22.9
+end 9

@@ -1,0 +1,3 @@
+K 7 bad matching 9 other vertices 40
+edge-union states 46193684 visits 107766329 touched sets 45000001
+UNKNOWN sets 45000001 fast reject 35917530 isolated 0 edge bound 0 external fail 0 domain fail 9081272 CSP nodes 1198 seconds 103.014
