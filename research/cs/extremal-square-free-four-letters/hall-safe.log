@@ -1,0 +1,24 @@
+min slack 23 n 43 pairs 20 2120102310130323031202132010231013032303120
+tested 5 seed 0
+min slack 15 n 21 pairs 6 032021302103202130121
+min slack 10 n 17 pairs 7 31320302313210302
+min slack 9 n 19 pairs 10 3101213123101213102
+min slack 8 n 13 pairs 5 1312301312130
+min slack 7 n 15 pairs 8 202102320210203
+min slack 6 n 9 pairs 3 310131201
+min slack 4 n 9 pairs 5 232123201
+tested 4694 seed 1000
+tested 9407 seed 2000
+tested 14134 seed 3000
+tested 18800 seed 4000
+tested 23495 seed 5000
+tested 28196 seed 6000
+tested 32919 seed 7000
+tested 37608 seed 8000
+tested 42370 seed 9000
+tested 47065 seed 10000
+tested 51780 seed 11000
+tested 56455 seed 12000
+tested 61139 seed 13000
+tested 65944 seed 14000
+all 70702 tower cases passed

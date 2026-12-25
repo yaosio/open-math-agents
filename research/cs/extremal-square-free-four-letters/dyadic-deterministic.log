@@ -1,0 +1,6 @@
+1000 comparisons exact
+1000 364 dyadic 0.000536216 matches 5046 intervals 5046 gaps 34895 bitset 0.000600042 ratio 1.11903 peak_kb 2288
+4000 1370 dyadic 0.00279804 matches 20581 intervals 20581 gaps 186081 bitset 0.00569027 ratio 2.03367 peak_kb 3312
+16000 5376 dyadic 0.0210547 matches 82803 intervals 82803 gaps 930807 bitset 0.0980284 ratio 4.6559 peak_kb 8128
+64000 21382 dyadic 0.12017 matches 331775 intervals 331775 gaps 4469693 bitset 1.71847 ratio 14.3004 peak_kb 29556
+256000 85388 dyadic 0.6192 matches 1327747 intervals 1327747 gaps 20865219 peak_kb 123792

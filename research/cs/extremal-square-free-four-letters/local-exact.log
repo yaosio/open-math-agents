@@ -1,0 +1,15 @@
+m 1 result 1 prefixes 1 root_pruned 1 suffix_nodes 0 suffix_pruned 0 raw_patterns 1 unique_patterns 1 seconds 4.3766e-05
+m 2 result 1 prefixes 2 root_pruned 1 suffix_nodes 3 suffix_pruned 2 raw_patterns 7 unique_patterns 7 seconds 6.0682e-05
+m 3 result 1 prefixes 4 root_pruned 1 suffix_nodes 13 suffix_pruned 9 raw_patterns 22 unique_patterns 21 seconds 4.3225e-05
+m 4 result 1 prefixes 11 root_pruned 1 suffix_nodes 53 suffix_pruned 35 raw_patterns 103 unique_patterns 90 seconds 6.6681e-05
+m 5 result 1 prefixes 29 root_pruned 0 suffix_nodes 179 suffix_pruned 118 raw_patterns 397 unique_patterns 325 seconds 0.00109544
+m 6 result 1 prefixes 77 root_pruned 0 suffix_nodes 599 suffix_pruned 389 raw_patterns 1463 unique_patterns 1138 seconds 0.00139813
+m 7 result 1 prefixes 202 root_pruned 0 suffix_nodes 1874 suffix_pruned 1213 raw_patterns 5030 unique_patterns 3768 seconds 0.00211278
+m 8 result 1 prefixes 532 root_pruned 0 suffix_nodes 5993 suffix_pruned 3861 raw_patterns 16936 unique_patterns 12219 seconds 0.00452348
+m 9 result 1 prefixes 1395 root_pruned 0 suffix_nodes 18466 suffix_pruned 11878 raw_patterns 54931 unique_patterns 38533 seconds 0.0350876
+m 10 result 1 prefixes 3664 root_pruned 0 suffix_nodes 57030 suffix_pruned 36600 raw_patterns 175029 unique_patterns 119823 seconds 0.0925553
+m 11 result 1 prefixes 9605 root_pruned 0 suffix_nodes 171588 suffix_pruned 109913 raw_patterns 546105 unique_patterns 366506 seconds 0.234772
+m 12 result 1 prefixes 25192 root_pruned 0 suffix_nodes 514542 suffix_pruned 329005 raw_patterns 1681984 unique_patterns 1108901 seconds 0.770406
+m 13 result 1 prefixes 66047 root_pruned 0 suffix_nodes 1523107 suffix_pruned 972280 raw_patterns 5112594 unique_patterns 3319603 seconds 2.55975
+COUNTEREXAMPLE m=14 w=010212010210120212010210132 certain=15
+m 14 result 0 prefixes 17367 root_pruned 0 suffix_nodes 469451 suffix_pruned 297286 raw_patterns 1560851 unique_patterns 998036 seconds 0.866159

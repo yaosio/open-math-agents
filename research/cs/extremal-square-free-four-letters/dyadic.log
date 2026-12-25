@@ -1,0 +1,6 @@
+1000 comparisons exact
+1000 364 dyadic 0.00525645 matches 5046 intervals 2460 gaps 10397 bitset 0.00153538 ratio 0.292095
+4000 1370 dyadic 0.0648821 matches 20581 intervals 10011 gaps 54886 bitset 0.0112572 ratio 0.173503
+16000 5376 dyadic 0.0890709 matches 82803 intervals 40249 gaps 272839 bitset 0.123992 ratio 1.39206
+64000 21382 dyadic 0.389917 matches 331775 intervals 161237 gaps 1304648
+256000 85388 dyadic 2.19237 matches 1327747 intervals 645225 gaps 6071881

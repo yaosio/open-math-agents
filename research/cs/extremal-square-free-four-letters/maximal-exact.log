@@ -1,0 +1,4 @@
+m 14 result 1 prefixes 173183 root_pruned 0 suffix_nodes 4480871 suffix_pruned 2856067 raw_patterns 15384180 unique_patterns 9854617 exact_max_checks 99 seconds 9.07057
+m 15 result 1 prefixes 453998 root_pruned 0 suffix_nodes 13086420 suffix_pruned 8330270 raw_patterns 45850994 unique_patterns 29026394 exact_max_checks 0 seconds 27.0829
+m 16 result 1 prefixes 1190259 root_pruned 0 suffix_nodes 38027441 suffix_pruned 24176882 raw_patterns 135605866 unique_patterns 84941367 exact_max_checks 0 seconds 89.2691
+m 17 result 1 prefixes 3120294 root_pruned 0 suffix_nodes 109892545 suffix_pruned 69788850 raw_patterns 398198383 unique_patterns 247078817 exact_max_checks 0 seconds 279.783
