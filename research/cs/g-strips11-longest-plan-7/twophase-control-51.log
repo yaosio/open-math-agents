@@ -1,0 +1,4 @@
+paper BFS 50 105
+two-phase pairs 5587 intersection clauses 21276
+n 7 bound 51 goal 73 free None bridges None vars 10500 clauses 127382
+SAT verdict False seconds 0.532 stats {'restarts': 0, 'conflicts': 21, 'decisions': 566, 'propagations': 9279}

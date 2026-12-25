@@ -1,0 +1,7 @@
+two-phase pairs 651 intersection clauses 1792
+three-phase block size 3 middle regions 10 max shortcut length 21
+n 5 bound 29 goal 1 free None bridges None vars 3251 clauses 21138
+SAT verdict True seconds 17.792 stats {'restarts': 2243, 'conflicts': 67427, 'decisions': 120285, 'propagations': 22666652}
+BFS verified distance 29 actions 16 goal 1 reachable 32
+-1>-2 -1>-3 +1>+2 +1>+3 -2>-1 +2>+1 +2>-5 -3>-1 +3>+1 +3>+4 -4>-3 +4>+1 +4>+5 -5>+2 +5>+1 +5>-4
+Exit 0 elapsed 18.018369913000242

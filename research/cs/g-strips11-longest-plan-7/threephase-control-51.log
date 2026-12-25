@@ -1,0 +1,5 @@
+paper BFS 50 105
+two-phase pairs 5587 intersection clauses 21276
+three-phase block size 4 middle regions 35 max shortcut length 45
+n 7 bound 51 goal 73 free None bridges None vars 15108 clauses 155440
+SAT verdict False seconds 0.702 stats {'restarts': 0, 'conflicts': 21, 'decisions': 1514, 'propagations': 13887}
