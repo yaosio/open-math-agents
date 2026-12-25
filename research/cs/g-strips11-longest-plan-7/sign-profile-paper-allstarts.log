@@ -1,0 +1,20 @@
+profiles 2592 1728 ordered total 4478976
+BEST 8 start 0 tested 1
+BEST 9 start 101 tested 1
+BEST 10 start 109 tested 7
+BEST 12 start 100 tested 13
+BEST 13 start 101 tested 13
+BEST 14 start 117 tested 13
+BEST 15 start 101 tested 85
+BEST 18 start 5 tested 86
+BEST 19 start 37 tested 86
+BEST 21 start 5 tested 5622
+BEST 27 start 20 tested 5622
+BEST 28 start 22 tested 5622
+BEST 29 start 21 tested 77044
+BEST 35 start 7 tested 136806
+BEST 36 start 39 tested 136806
+BEST 42 start 7 tested 138533
+BEST 49 start 20 tested 138533
+BEST 50 start 84 tested 138533
+DONE tested 387072 starts 21200257 landmark 157320 best 50 seconds 7.50283

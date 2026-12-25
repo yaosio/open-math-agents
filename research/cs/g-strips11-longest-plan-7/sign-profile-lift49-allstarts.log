@@ -1,0 +1,20 @@
+profiles 1620 1620 ordered total 2624400
+BEST 8 start 0 tested 1
+BEST 10 start 4 tested 1
+BEST 15 start 6 tested 1
+BEST 16 start 90 tested 61
+BEST 17 start 43 tested 708
+BEST 18 start 9 tested 6683
+BEST 19 start 101 tested 6685
+BEST 20 start 106 tested 7881
+BEST 21 start 0 tested 24080
+BEST 22 start 7 tested 264091
+BEST 23 start 70 tested 340718
+BEST 24 start 86 tested 340718
+BEST 25 start 94 tested 356315
+BEST 26 start 14 tested 371867
+BEST 27 start 94 tested 387279
+BEST 37 start 0 tested 387284
+BEST 46 start 0 tested 418433
+BEST 49 start 0 tested 839147
+DONE tested 839808 starts 64629472 landmark 252872 best 49 seconds 22.6022

@@ -122,3 +122,6 @@ All remaining broad branches reached their planned caps and are now stopped, not
 
 ### 04:38 UTC
 All 1,140 k3 exact fixed-retention paper templates completed, 51,086,258 visits/921.544s, zero unresolved. Thus any >=51 witness must omit at least four original paper rules regardless of additions. Owner informed. Final learned-core savings 59 templates/429,160 visits (0.8401%). No51.
+
+### 04:43 UTC
+New counterfactual causal sign cap removes reset rules that cannot be paid by any possible excursion witness, formal mathematical necessary rule. 120 exhaustive/32,164 direct minimal geodesic controls pass. Full n7 allones exact comparison44.018→41.402 CPU s, nodes−0.284%; 200k pilot per-visit slightly slower, no big speed claim. Degree-sign margin topology synthesis (explicit finite structured family) original paper/lift all starts max50/49; all76/100 single-switch topologies with base sign margins and start0 exact in~90/82s, no51. Arbitrary start margin quotient paper32/lift64; paper topology0 106M row products/41s max50. Six-worker all75 changed paper topology finite search and two-worker top5 lift variants running, no broad global jobs. See STRUCTURED-NEIGHBORHOODS.md.

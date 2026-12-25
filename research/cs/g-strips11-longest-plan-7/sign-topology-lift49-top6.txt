@@ -1,0 +1,6 @@
+topology 0 tested 2309472 best 49 total 2309472 globalbest 49 seconds 0.784916
+topology 43 tested 1889568 best 38 total 94019616 globalbest 49 seconds 34.7217
+topology 44 tested 2309472 best 36 total 96329088 globalbest 49 seconds 35.6865
+topology 30 tested 1889568 best 35 total 65862720 globalbest 49 seconds 22.8583
+topology 31 tested 2309472 best 33 total 68172192 globalbest 49 seconds 23.8366
+topology 26 tested 2134512 best 31 total 57713472 globalbest 49 seconds 20.1779

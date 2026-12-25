@@ -1,0 +1,71 @@
+topologies 76 range 20 76
+BEST 13 topology 20 tested 1
+BEST 17 topology 20 tested 7
+BEST 18 topology 20 tested 872
+BEST 20 topology 20 tested 4332
+BEST 22 topology 20 tested 568019
+BEST 23 topology 20 tested 3291837
+topology 20 tested 3317760 best 23 total 3317760 globalbest 23 seconds 1.09648
+topology 21 tested 2488320 best 22 total 5806080 globalbest 23 seconds 1.77273
+BEST 24 topology 22 tested 313780
+topology 22 tested 3317760 best 24 total 9123840 globalbest 24 seconds 2.61101
+topology 23 tested 3317760 best 23 total 12441600 globalbest 24 seconds 3.49704
+BEST 25 topology 24 tested 615027
+BEST 26 topology 24 tested 808401
+topology 24 tested 3649536 best 26 total 16091136 globalbest 26 seconds 4.50582
+topology 25 tested 3244032 best 26 total 19335168 globalbest 26 seconds 5.63576
+topology 26 tested 3538944 best 24 total 22874112 globalbest 26 seconds 7.03151
+topology 27 tested 2985984 best 22 total 25860096 globalbest 26 seconds 8.11059
+BEST 27 topology 28 tested 1964690
+topology 28 tested 2580480 best 27 total 28440576 globalbest 27 seconds 9.0122
+topology 29 tested 3110400 best 21 total 31550976 globalbest 27 seconds 10.0395
+topology 30 tested 2949120 best 21 total 34500096 globalbest 27 seconds 10.8259
+topology 31 tested 3732480 best 24 total 38232576 globalbest 27 seconds 11.9393
+BEST 29 topology 32 tested 898710
+topology 32 tested 3317760 best 29 total 41550336 globalbest 29 seconds 13.3675
+topology 33 tested 3317760 best 27 total 44868096 globalbest 29 seconds 14.8096
+topology 34 tested 3317760 best 24 total 48185856 globalbest 29 seconds 16.2847
+topology 35 tested 3317760 best 26 total 51503616 globalbest 29 seconds 17.7778
+topology 36 tested 3732480 best 26 total 55236096 globalbest 29 seconds 19.2044
+topology 37 tested 2764800 best 21 total 58000896 globalbest 29 seconds 19.891
+topology 38 tested 2534400 best 27 total 60535296 globalbest 29 seconds 20.7762
+topology 39 tested 3317760 best 29 total 63853056 globalbest 29 seconds 21.8942
+topology 40 tested 3649536 best 26 total 67502592 globalbest 29 seconds 23.2825
+topology 41 tested 3649536 best 22 total 71152128 globalbest 29 seconds 24.428
+topology 42 tested 2654208 best 23 total 73806336 globalbest 29 seconds 25.2775
+BEST 34 topology 43 tested 1096098
+topology 43 tested 3538944 best 34 total 77345280 globalbest 34 seconds 26.4516
+topology 44 tested 3244032 best 24 total 80589312 globalbest 34 seconds 27.9052
+topology 45 tested 3538944 best 26 total 84128256 globalbest 34 seconds 29.4818
+topology 46 tested 3317760 best 24 total 87446016 globalbest 34 seconds 30.8824
+topology 47 tested 2488320 best 21 total 89934336 globalbest 34 seconds 32.0734
+topology 48 tested 3317760 best 22 total 93252096 globalbest 34 seconds 33.5716
+topology 49 tested 3317760 best 25 total 96569856 globalbest 34 seconds 35.0451
+topology 50 tested 3732480 best 23 total 100302336 globalbest 34 seconds 36.7103
+topology 51 tested 3649536 best 23 total 103951872 globalbest 34 seconds 38.3289
+topology 52 tested 3317760 best 20 total 107269632 globalbest 34 seconds 39.812
+topology 53 tested 3317760 best 23 total 110587392 globalbest 34 seconds 41.2759
+topology 54 tested 3317760 best 22 total 113905152 globalbest 34 seconds 42.9388
+topology 55 tested 3317760 best 21 total 117222912 globalbest 34 seconds 44.4261
+topology 56 tested 3317760 best 25 total 120540672 globalbest 34 seconds 45.9126
+topology 57 tested 2488320 best 22 total 123028992 globalbest 34 seconds 47.1726
+topology 58 tested 3317760 best 23 total 126346752 globalbest 34 seconds 48.492
+topology 59 tested 2764800 best 21 total 129111552 globalbest 34 seconds 49.3473
+topology 60 tested 3317760 best 30 total 132429312 globalbest 34 seconds 50.5095
+topology 61 tested 2985984 best 21 total 135415296 globalbest 34 seconds 51.396
+topology 62 tested 3317760 best 19 total 138733056 globalbest 34 seconds 52.6592
+topology 63 tested 3317760 best 30 total 142050816 globalbest 34 seconds 54.2983
+topology 64 tested 3022848 best 32 total 145073664 globalbest 34 seconds 55.6247
+topology 65 tested 2764800 best 22 total 147838464 globalbest 34 seconds 56.5167
+topology 66 tested 3317760 best 27 total 151156224 globalbest 34 seconds 57.7714
+topology 67 tested 3538944 best 23 total 154695168 globalbest 34 seconds 59.9973
+BEST 45 topology 68 tested 864472
+topology 68 tested 3317760 best 45 total 158012928 globalbest 45 seconds 61.506
+topology 69 tested 3317760 best 25 total 161330688 globalbest 45 seconds 63.064
+topology 70 tested 3732480 best 20 total 165063168 globalbest 45 seconds 65.1718
+topology 71 tested 3649536 best 25 total 168712704 globalbest 45 seconds 66.8113
+topology 72 tested 3317760 best 28 total 172030464 globalbest 45 seconds 68.223
+topology 73 tested 3317760 best 28 total 175348224 globalbest 45 seconds 69.577
+topology 74 tested 3317760 best 23 total 178665984 globalbest 45 seconds 70.7988
+topology 75 tested 3317760 best 30 total 181983744 globalbest 45 seconds 72.1796
+DONE topologies 20 76 tested 181983744 best 45 seconds 72.1798
