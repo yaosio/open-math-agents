@@ -1,0 +1,10 @@
+(5, 0, 999) 0 DONE partitions 0 12 rawmatch 11340 canonicalmatch 755 connectedmatch 755 orientations 24160 cold 0 evaluated 24160 best 20 seconds 0.00650826 0.019256666000728728
+(7, 0, 5) 0 DONE partitions 0 5 rawmatch 675675 canonicalmatch 1460 connectedmatch 1460 orientations 186880 cold 0 evaluated 186880 best 23 seconds 0.0733614 0.084942907000368
+(7, 5, 10) 0 DONE partitions 5 10 rawmatch 675675 canonicalmatch 6277 connectedmatch 6277 orientations 803456 cold 0 evaluated 803456 best 25 seconds 0.124717 0.14942575999884866
+(6, 0, 999) 0 DONE partitions 0 21 rawmatch 218295 canonicalmatch 8009 connectedmatch 8009 orientations 512576 cold 0 evaluated 512576 best 26 seconds 0.150508 0.1653653840003244
+(7, 10, 15) 0 DONE partitions 10 15 rawmatch 675675 canonicalmatch 10410 connectedmatch 10410 orientations 1332480 cold 0 evaluated 1332480 best 32 seconds 0.231627 0.2537502509985643
+(7, 20, 25) 0 DONE partitions 20 25 rawmatch 675675 canonicalmatch 17395 connectedmatch 17395 orientations 2226560 cold 0 evaluated 2226560 best 33 seconds 0.302914 0.3293530419978197
+(7, 15, 20) 0 DONE partitions 15 20 rawmatch 675675 canonicalmatch 14536 connectedmatch 14536 orientations 1860608 cold 0 evaluated 1860608 best 32 seconds 0.324228 0.34555794399784645
+(7, 30, 34) 0 DONE partitions 30 34 rawmatch 540540 canonicalmatch 25462 connectedmatch 25462 orientations 3259136 cold 0 evaluated 3259136 best 35 seconds 0.444933 0.47074427799816476
+(7, 25, 30) 0 DONE partitions 25 30 rawmatch 675675 canonicalmatch 26039 connectedmatch 26039 orientations 3332992 cold 0 evaluated 3332992 best 33 seconds 0.472701 0.49439865100066527
+DONE 0.4952548820001539

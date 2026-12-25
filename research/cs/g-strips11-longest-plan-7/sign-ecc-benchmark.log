@@ -1,0 +1,3 @@
+sign_global_rows CPU 3.700507 wall 4.276302673999453 DONE unique graphs 10000000 range 0 10000000 best 49 seconds 4.26852
+sign_global_rows_eccentric CPU 1.8008889999999997 wall 2.064337643001636 DONE unique graphs 10000000 range 0 10000000 best 49 seconds 2.05799
+sign_global_rows_unrolled CPU 1.8221870000000004 wall 2.07926654199764 DONE unique graphs 10000000 range 0 10000000 best 49 seconds 2.07266

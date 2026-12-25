@@ -1,0 +1,22 @@
+n 1 labeled normalized graphs 4 switch-permutation orbits 4
+n 2 labeled normalized graphs 256 switch-permutation orbits 136
+n 3 labeled normalized graphs 1000000 switch-permutation orbits 167500
+n 4 labeled normalized graphs 377801998336 switch-permutation orbits 15743791140
+n 5 labeled normalized graphs 13744803133596058624 switch-permutation orbits 114540296708901004
+n 6 labeled normalized graphs 44532586081169051256761614336 switch-permutation orbits 61850816537181884836842328
+cycle type (1, 1, 1, 1, 1, 1, 1) permutations 1 fixed graphs 12204501403974658867369540900000000000000
+cycle type (1, 1, 1, 1, 1, 2) permutations 21 fixed graphs 398606139523229431179929190400
+cycle type (1, 1, 1, 1, 3) permutations 70 fixed graphs 1089322663577236710400
+cycle type (1, 1, 1, 2, 2) permutations 105 fixed graphs 86332547207065651840000
+cycle type (1, 1, 1, 4) permutations 210 fixed graphs 256799343001600
+cycle type (1, 1, 2, 3) permutations 420 fixed graphs 246059129257984
+cycle type (1, 1, 5) permutations 504 fixed graphs 5329000000
+cycle type (1, 2, 2, 2) permutations 105 fixed graphs 118646033410576000000
+cycle type (1, 2, 4) permutations 630 fixed graphs 358321960000
+cycle type (1, 3, 3) permutations 280 fixed graphs 28398241000000
+cycle type (1, 6) permutations 840 fixed graphs 8526400
+cycle type (2, 2, 3) permutations 210 fixed graphs 304006671424
+cycle type (2, 5) permutations 504 fixed graphs 5953600
+cycle type (3, 4) permutations 420 fixed graphs 5271616
+cycle type (7,) permutations 720 fixed graphs 532900
+n 7 labeled normalized graphs 12204501403974658867369540900000000000000 switch-permutation orbits 2421528058005039077576468486443574796
