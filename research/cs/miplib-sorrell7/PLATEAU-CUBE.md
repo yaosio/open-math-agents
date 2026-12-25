@@ -61,3 +61,9 @@ Run:
     g++ -O3 -std=c++17 -mpopcnt cube_direct_block.cpp -o cube_direct_block
     ./cube_direct_block 13 1 200000000
     python validate_minimal_trade.py
+
+## Grow the union, not the brute-force neighborhood
+
+For an inclusion-minimal **neutral or positive** outsider set, the same individual loss-preservation and connectivity rules hold: each proper nonempty subset has strictly negative gain, so every single removal preserves loss. A single outsider is handled directly. The neutral search instead allows |X| >= L(X) and cost <= K. Union its checked code with the existing gadget union and split into graph connected components. A component need not be bipartite; compute its exact alpha and define loss(D)=alpha(G)-alpha(G-D). Every graph independent set extends to a maximal independent set, so alpha(G-D)=max_M |M-D| over the maximal independent sets M of G. Alternatively evaluate it by memoized induced-subgraph MIS: isolated or leaf vertices can always be included in some optimum, disconnected components add, and general branching chooses include/exclude of a maximum degree vertex. Save a witness at each calculation.
+
+The initial 216-word union grows to 225 (72 maximum codes), 227, 228, 234, 243, 244, 245, 246 through neutral moves, maintaining exact union alpha 198. At 246, two disjoint 43-vertex gadgets each have alpha 19; 160 isolated words are fixed. This is not a global bound. The 43-vertex gadget maximal-set enumeration had 63,951 sets, but the degree-one/decomposition MIS algorithm proved its alpha with just 195 memo entries. This supports larger gadgets without enumerating their maximal sets.
