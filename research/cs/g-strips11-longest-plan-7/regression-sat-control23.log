@@ -1,0 +1,3 @@
+control expected 22
+regression nodes 99 links 1603 variables 23184 clauses 115062
+SAT verdict False seconds 0.7986658230001922 stats {'restarts': 25, 'conflicts': 572, 'decisions': 1070, 'propagations': 302380}

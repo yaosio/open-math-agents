@@ -1,0 +1,5 @@
+control expected 22
+regression nodes 99 links 1603 variables 23184 clauses 115033
+SAT verdict True seconds 2.6067743389999123 stats {'restarts': 669, 'conflicts': 6569, 'decisions': 30163, 'propagations': 3325744}
+verified partial 22 full diameter 49 actions 20 goal 52
+-1>-3 +1>+2 +1>+4 -2>-7 +2>+3 -3>-2 -3>-4 +3>+1 -4>-1 -4>-5 +4>+3 +4>+6 -5>-4 +5>+7 -6>+5 +6>+2 -7>-1 +7>+2 +7>+5 +7>-6
