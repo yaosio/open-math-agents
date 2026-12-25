@@ -1,0 +1,9 @@
+B 1 L 2 K 2 result 1 bits 40 nodes 3 pruned 1 leaves 0 cachehits 0 cachemiss 2 seconds 8.4707e-05
+B 2 L 4 K 2 result 1 bits 144 nodes 12 pruned 6 leaves 0 cachehits 0 cachemiss 11 seconds 8.8883e-05
+B 3 L 6 K 2 result 1 bits 368 nodes 73 pruned 44 leaves 0 cachehits 39 cachemiss 33 seconds 0.000163966
+B 4 L 8 K 2 result 1 bits 740 nodes 506 pruned 314 leaves 0 cachehits 413 cachemiss 92 seconds 0.000649365
+B 5 L 10 K 2 result 1 bits 1320 nodes 3489 pruned 2168 leaves 0 cachehits 3240 cachemiss 248 seconds 0.00159758
+B 6 L 12 K 2 result 1 bits 2128 nodes 24067 pruned 14944 leaves 0 cachehits 23395 cachemiss 671 seconds 0.00690378
+B 7 L 14 K 2 result 1 bits 3232 nodes 165791 pruned 102939 leaves 0 cachehits 163960 cachemiss 1830 seconds 0.0818601
+B 8 L 16 K 2 result 1 bits 4644 nodes 1139998 pruned 707770 leaves 0 cachehits 1135085 cachemiss 4912 seconds 0.533148
+B 9 L 18 K 2 result 1 bits 6440 nodes 7836466 pruned 4865162 leaves 0 cachehits 7823412 cachemiss 13053 seconds 5.47781
