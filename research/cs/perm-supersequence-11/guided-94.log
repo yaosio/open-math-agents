@@ -1,0 +1,37 @@
+initial 6
+step 0 current 6 best 6 weights 6 profiles 12 eval 10812 seconds 0.0682124
+step 10 current 7 best 6 weights 24 profiles 132 eval 118932 seconds 0.75552
+step 20 current 7 best 6 weights 36 profiles 252 eval 227052 seconds 1.39292
+step 30 current 8 best 6 weights 55 profiles 372 eval 335172 seconds 2.02416
+step 40 current 7 best 6 weights 71 profiles 492 eval 443292 seconds 2.67783
+step 50 current 7 best 6 weights 87 profiles 612 eval 551412 seconds 3.32006
+step 60 current 9 best 6 weights 104 profiles 732 eval 659532 seconds 3.95238
+step 70 current 6 best 6 weights 111 profiles 852 eval 767652 seconds 4.82144
+step 80 current 6 best 6 weights 114 profiles 972 eval 875772 seconds 5.47793
+step 90 current 6 best 6 weights 117 profiles 1092 eval 983892 seconds 6.11764
+step 100 current 6 best 6 weights 121 profiles 1212 eval 1092012 seconds 6.81526
+step 110 current 6 best 6 weights 125 profiles 1332 eval 1200132 seconds 7.47468
+step 120 current 7 best 6 weights 133 profiles 1452 eval 1308252 seconds 8.1255
+step 130 current 7 best 6 weights 91 profiles 1572 eval 1416372 seconds 8.76773
+step 140 current 9 best 6 weights 100 profiles 1692 eval 1524492 seconds 9.46304
+step 150 current 13 best 6 weights 113 profiles 1812 eval 1632612 seconds 10.0943
+step 160 current 6 best 6 weights 125 profiles 1932 eval 1740732 seconds 10.7339
+step 170 current 8 best 6 weights 137 profiles 2052 eval 1848852 seconds 11.4103
+step 180 current 11 best 6 weights 151 profiles 2172 eval 1956972 seconds 12.0602
+step 190 current 10 best 6 weights 163 profiles 2292 eval 2065092 seconds 12.7013
+step 200 current 6 best 6 weights 172 profiles 2412 eval 2173212 seconds 13.3667
+step 210 current 8 best 6 weights 177 profiles 2532 eval 2281332 seconds 14.0312
+step 220 current 7 best 6 weights 186 profiles 2652 eval 2389452 seconds 14.6907
+step 230 current 8 best 6 weights 199 profiles 2772 eval 2497572 seconds 15.347
+step 240 current 9 best 6 weights 208 profiles 2892 eval 2605692 seconds 15.9789
+step 250 current 6 best 6 weights 117 profiles 3012 eval 2713812 seconds 16.6102
+step 260 current 6 best 6 weights 119 profiles 3132 eval 2821932 seconds 17.2447
+step 270 current 9 best 6 weights 124 profiles 3252 eval 2930052 seconds 17.8983
+step 280 current 7 best 6 weights 133 profiles 3372 eval 3038172 seconds 18.5226
+step 290 current 7 best 6 weights 138 profiles 3492 eval 3146292 seconds 19.1513
+step 300 current 6 best 6 weights 151 profiles 3612 eval 3254412 seconds 19.7328
+step 310 current 10 best 6 weights 155 profiles 3732 eval 3362532 seconds 20.3664
+step 320 current 9 best 6 weights 169 profiles 3852 eval 3470652 seconds 20.9979
+step 330 current 6 best 6 weights 173 profiles 3972 eval 3578772 seconds 21.6482
+step 340 current 6 best 6 weights 183 profiles 4092 eval 3686892 seconds 22.2903
+END best 6 eval 3784200 seconds 22.8641

@@ -1,0 +1,7 @@
+minimal feature-cost implications 130
+exact pair-cut prerequisites 15324
+special [4, 6, 8] base 73 budget 27 types 47 vars 3700 clauses 61239
+round 0 bad partitions/orders 4625 raw 15006 minimal 2376 total 2376 sec 2.7210915539981215
+round 5 bad partitions/orders 512 raw 1980 minimal 732 total 10854 sec 6.227457720997336
+round 10 bad partitions/orders 1263 raw 4176 minimal 1494 total 17124 sec 31.254474677996768
+RESULT board-3040106-0.txt [4, 6, 8] 100 None ('rounds', 11, 'learned', 17124, 'seconds', 44.49669050100056)

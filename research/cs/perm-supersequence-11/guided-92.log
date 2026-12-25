@@ -1,0 +1,27 @@
+initial 6
+step 0 current 6 best 6 weights 6 profiles 20 eval 18020 seconds 0.0951981
+step 10 current 6 best 6 weights 19 profiles 220 eval 198220 seconds 1.19184
+step 20 current 6 best 6 weights 34 profiles 420 eval 378420 seconds 2.23977
+step 30 current 6 best 6 weights 42 profiles 620 eval 558620 seconds 3.36181
+step 40 current 7 best 6 weights 54 profiles 820 eval 738820 seconds 4.43006
+step 50 current 6 best 6 weights 61 profiles 1020 eval 919020 seconds 5.73022
+step 60 current 6 best 6 weights 64 profiles 1220 eval 1099220 seconds 6.84234
+step 70 current 8 best 6 weights 75 profiles 1420 eval 1279420 seconds 7.91809
+step 80 current 8 best 6 weights 91 profiles 1620 eval 1459620 seconds 9.04349
+step 90 current 6 best 6 weights 104 profiles 1820 eval 1639820 seconds 10.1034
+step 100 current 8 best 6 weights 110 profiles 2020 eval 1820020 seconds 11.2137
+step 110 current 11 best 6 weights 132 profiles 2220 eval 2000220 seconds 12.2825
+step 120 current 7 best 6 weights 143 profiles 2420 eval 2180420 seconds 13.404
+step 130 current 11 best 6 weights 88 profiles 2620 eval 2360620 seconds 14.5225
+step 140 current 7 best 6 weights 103 profiles 2820 eval 2540820 seconds 15.6106
+step 150 current 6 best 6 weights 112 profiles 3020 eval 2721020 seconds 16.6449
+step 160 current 6 best 6 weights 116 profiles 3220 eval 2901220 seconds 17.7177
+step 170 current 6 best 6 weights 117 profiles 3420 eval 3081420 seconds 18.7653
+step 180 current 8 best 6 weights 122 profiles 3620 eval 3261620 seconds 19.8501
+step 190 current 8 best 6 weights 131 profiles 3820 eval 3441820 seconds 20.9074
+step 200 current 6 best 6 weights 141 profiles 4020 eval 3622020 seconds 21.9992
+step 210 current 8 best 6 weights 155 profiles 4220 eval 3802220 seconds 23.0683
+step 220 current 7 best 6 weights 167 profiles 4420 eval 3982420 seconds 24.1117
+step 230 current 7 best 6 weights 171 profiles 4620 eval 4162620 seconds 25.2176
+step 240 current 7 best 6 weights 178 profiles 4820 eval 4342820 seconds 26.3548
+END best 6 eval 4505000 seconds 27.2628

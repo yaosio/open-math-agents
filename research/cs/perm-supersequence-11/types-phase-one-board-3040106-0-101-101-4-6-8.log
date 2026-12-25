@@ -1,0 +1,4 @@
+minimal feature-cost implications 130
+special [4, 6, 8] base 73 budget 28 types 47 vars 3774 clauses 47189
+RESULT one-board-3040106-0-101.txt [4, 6, 8] 101 True ('rounds', 0, 'learned', 0, 'seconds', 0.7696796570016886)
+types-one-board-3040106-0-101-DFH-101.txt

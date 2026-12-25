@@ -1,0 +1,24 @@
+families 110 previous exact skipped 0
+progress {'False': 5} seconds 3.6593650089998846
+progress {'False': 10} seconds 6.308051000996784
+progress {'False': 15} seconds 9.185550270995009
+progress {'False': 20} seconds 11.437347195998882
+progress {'False': 25} seconds 15.478438073994766
+progress {'False': 30} seconds 18.442921993999335
+progress {'False': 35} seconds 24.607597898997483
+progress {'False': 39, 'None': 1} seconds 28.874974081998516
+progress {'False': 44, 'None': 1} seconds 31.87591883499408
+progress {'False': 49, 'None': 1} seconds 36.991822797994246
+progress {'False': 54, 'None': 1} seconds 41.7205886199954
+progress {'False': 59, 'None': 1} seconds 47.36846474799677
+progress {'False': 64, 'None': 1} seconds 51.37342183699366
+progress {'False': 69, 'None': 1} seconds 55.217496556993865
+progress {'False': 74, 'None': 1} seconds 60.579325620994496
+progress {'False': 79, 'None': 1} seconds 65.85870551199332
+progress {'False': 84, 'None': 1} seconds 70.1272656719957
+progress {'False': 89, 'None': 1} seconds 74.95936550799524
+progress {'False': 94, 'None': 1} seconds 80.78626610199717
+progress {'False': 99, 'None': 1} seconds 84.84291150499485
+progress {'False': 104, 'None': 1} seconds 89.30915355699835
+progress {'False': 109, 'None': 1} seconds 92.95875221499591
+END {'False': 109, 'None': 1} seconds 92.97163828099292
