@@ -1,0 +1,30 @@
+candidate pair orbits 1232 starts 28 pair multiplicity 1232
+START 2 rc 0 exact 44 of 44 total orbits 44 of 1232 pairs 44 nodes 0 wall 0.007189666997874156
+START 3 rc 0 exact 44 of 44 total orbits 88 of 1232 pairs 88 nodes 0 wall 0.007706783995672595
+START 6 rc 0 exact 44 of 44 total orbits 132 of 1232 pairs 132 nodes 0 wall 0.008859795998432674
+START 7 rc 0 exact 44 of 44 total orbits 176 of 1232 pairs 176 nodes 0 wall 0.010014329993282445
+START 18 rc 0 exact 44 of 44 total orbits 220 of 1232 pairs 220 nodes 0 wall 0.010487599996849895
+START 19 rc 0 exact 44 of 44 total orbits 264 of 1232 pairs 264 nodes 0 wall 0.011195462997420691
+START 22 rc 0 exact 44 of 44 total orbits 308 of 1232 pairs 308 nodes 0 wall 0.011666611993859988
+START 23 rc 0 exact 44 of 44 total orbits 352 of 1232 pairs 352 nodes 0 wall 0.012558690999867395
+START 34 rc 0 exact 44 of 44 total orbits 396 of 1232 pairs 396 nodes 0 wall 0.013137019996065646
+START 35 rc 0 exact 44 of 44 total orbits 440 of 1232 pairs 440 nodes 0 wall 0.013576840996393003
+START 38 rc 0 exact 44 of 44 total orbits 484 of 1232 pairs 484 nodes 0 wall 0.014353165999636985
+START 39 rc 0 exact 44 of 44 total orbits 528 of 1232 pairs 528 nodes 0 wall 0.014729030997841619
+START 50 rc 0 exact 44 of 44 total orbits 572 of 1232 pairs 572 nodes 0 wall 0.015474499996344093
+START 51 rc 0 exact 44 of 44 total orbits 616 of 1232 pairs 616 nodes 0 wall 0.017311649993644096
+START 54 rc 0 exact 44 of 44 total orbits 660 of 1232 pairs 660 nodes 0 wall 0.018005120997258928
+START 55 rc 0 exact 44 of 44 total orbits 704 of 1232 pairs 704 nodes 6792932 wall 23.33921466999891
+START 70 rc 0 exact 44 of 44 total orbits 748 of 1232 pairs 748 nodes 6792932 wall 23.339279417996295
+START 71 rc 0 exact 44 of 44 total orbits 792 of 1232 pairs 792 nodes 6792932 wall 23.339289361996634
+START 86 rc 0 exact 44 of 44 total orbits 836 of 1232 pairs 836 nodes 6792932 wall 23.33929797499877
+START 87 rc 0 exact 44 of 44 total orbits 880 of 1232 pairs 880 nodes 6792932 wall 23.340155482997943
+START 98 rc 0 exact 44 of 44 total orbits 924 of 1232 pairs 924 nodes 6792932 wall 23.340852760993585
+START 99 rc 0 exact 44 of 44 total orbits 968 of 1232 pairs 968 nodes 6792932 wall 23.342042186995968
+START 102 rc 0 exact 44 of 44 total orbits 1012 of 1232 pairs 1012 nodes 6792932 wall 23.342607545993815
+START 103 rc 0 exact 44 of 44 total orbits 1056 of 1232 pairs 1056 nodes 6792932 wall 23.344197113998234
+START 114 rc 0 exact 44 of 44 total orbits 1100 of 1232 pairs 1100 nodes 6792932 wall 23.344813469993824
+START 115 rc 0 exact 44 of 44 total orbits 1144 of 1232 pairs 1144 nodes 6792932 wall 23.345168201994966
+START 118 rc 0 exact 44 of 44 total orbits 1188 of 1232 pairs 1188 nodes 6792932 wall 23.34563871899445
+START 119 rc 0 exact 44 of 44 total orbits 1232 of 1232 pairs 1232 nodes 6792932 wall 23.346096936998947
+DONE orbits 1232 of 1232 pairs 1232 of 1232 nodes 6792932 wall 23.346827474997554

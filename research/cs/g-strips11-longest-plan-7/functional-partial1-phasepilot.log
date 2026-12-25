@@ -1,0 +1,40 @@
+BEST 9 topology 10000 matching 17
+BEST 10 topology 10000 matching 19
+BEST 11 topology 10000 matching 229
+BEST 12 topology 10000 matching 2224
+BEST 13 topology 10000 matching 2778
+BEST 14 topology 10000 matching 26828
+PART 10000 matches 27720 coarse 25855 fine 1135 evaluated 93440 observed 14 sec 0.0309217
+PART 10001 matches 135135 coarse 128700 fine 4860 evaluated 201600 observed 13 sec 0.130365
+PART 10002 matches 72765 coarse 69315 fine 2550 evaluated 115200 observed 12 sec 0.193307
+PART 10003 matches 72765 coarse 69195 fine 2670 evaluated 115200 observed 12 sec 0.238154
+PART 10004 matches 27720 coarse 26301 fine 954 evaluated 59520 observed 12 sec 0.256628
+BEST 15 topology 10005 matching 350183
+PART 10005 matches 71505 coarse 68362 fine 1652 evaluated 190848 observed 15 sec 0.300211
+PART 10006 matches 61530 coarse 59164 fine 1064 evaluated 166656 observed 15 sec 0.326926
+PART 10007 matches 99225 coarse 92964 fine 3572 evaluated 344192 observed 15 sec 0.40795
+PART 10008 matches 135135 coarse 123600 fine 7272 evaluated 545664 observed 15 sec 0.489603
+PART 10009 matches 135135 coarse 123288 fine 7476 evaluated 559488 observed 15 sec 0.610312
+PART 10010 matches 135135 coarse 123672 fine 7248 evaluated 539520 observed 15 sec 0.715225
+PART 10011 matches 72765 coarse 66667 fine 3874 evaluated 284672 observed 15 sec 0.752821
+PART 10012 matches 42945 coarse 41671 fine 392 evaluated 112896 observed 15 sec 0.766723
+PART 10013 matches 73500 coarse 69539 fine 1815 evaluated 274688 observed 15 sec 0.832862
+PART 10014 matches 106785 coarse 98265 fine 4836 evaluated 471552 observed 15 sec 0.916234
+PART 10015 matches 106785 coarse 98075 fine 4963 evaluated 479616 observed 15 sec 0.986634
+PART 10016 matches 106785 coarse 98383 fine 4781 evaluated 463488 observed 15 sec 1.04368
+PART 10017 matches 57330 coarse 52940 fine 2515 evaluated 240000 observed 15 sec 1.09343
+PART 10018 matches 135135 coarse 121323 fine 8781 evaluated 643968 observed 15 sec 1.19153
+PART 10019 matches 135135 coarse 121806 fine 8406 evaluated 630144 observed 15 sec 1.26487
+PART 10020 matches 72765 coarse 65636 fine 4589 evaluated 325120 observed 15 sec 1.31843
+PART 10021 matches 135135 coarse 121677 fine 8475 evaluated 637824 observed 15 sec 1.40264
+PART 10022 matches 135135 coarse 121578 fine 8562 evaluated 639360 observed 15 sec 1.49036
+PART 10023 matches 72765 coarse 65517 fine 4697 evaluated 326528 observed 15 sec 1.54156
+PART 10024 matches 72765 coarse 65533 fine 4628 evaluated 333312 observed 15 sec 1.59304
+PART 10025 matches 135135 coarse 121842 fine 8346 evaluated 633216 observed 15 sec 1.67231
+PART 10026 matches 72765 coarse 65505 fine 4615 evaluated 338560 observed 15 sec 1.72365
+PART 10027 matches 72765 coarse 65749 fine 4479 evaluated 324736 observed 15 sec 1.77022
+PART 10028 matches 72765 coarse 65404 fine 4801 evaluated 327680 observed 15 sec 1.8278
+PART 10029 matches 27720 coarse 24873 fine 1805 evaluated 133376 observed 15 sec 1.84458
+PART 10030 matches 135135 coarse 119424 fine 10008 evaluated 729984 observed 14 sec 1.93135
+PART 10031 matches 73710 coarse 64917 fine 5734 evaluated 391552 observed 14 sec 1.9885
+DONE matches 2889495 coarse 2646740 fine 151555 evaluated 11673600 unanchored 89669 certcalls 154786 symbolicfirst 151469 phasecuts 0 windowcuts 124291 observed 15 centers 552577 skips 11121023 seconds 1.98853

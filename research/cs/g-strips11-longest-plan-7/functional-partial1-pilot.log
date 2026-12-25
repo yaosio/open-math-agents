@@ -1,0 +1,42 @@
+BEST 13 topology 0 matching 1
+BEST 14 topology 0 matching 2
+BEST 15 topology 0 matching 17
+BEST 16 topology 0 matching 962
+BEST 17 topology 0 matching 1997
+PART 0 matches 135135 coarse 0 fine 130299 evaluated 619008 observed 17 sec 0.487245
+BEST 18 topology 1 matching 155978
+BEST 19 topology 1 matching 156276
+BEST 26 topology 1 matching 156398
+PART 1 matches 135135 coarse 0 fine 116512 evaluated 2383744 observed 26 sec 1.01897
+PART 2 matches 135135 coarse 0 fine 127500 evaluated 977280 observed 23 sec 1.58368
+PART 3 matches 135135 coarse 0 fine 125388 evaluated 1247616 observed 22 sec 1.95258
+PART 4 matches 135135 coarse 0 fine 129800 evaluated 682880 observed 17 sec 2.3384
+PART 5 matches 135135 coarse 0 fine 128016 evaluated 911232 observed 17 sec 2.71636
+PART 6 matches 135135 coarse 0 fine 99576 evaluated 4551552 observed 25 sec 3.34691
+PART 7 matches 135135 coarse 0 fine 113760 evaluated 2736000 observed 19 sec 3.76039
+PART 8 matches 135135 coarse 0 fine 110600 evaluated 3140480 observed 19 sec 4.22838
+PART 9 matches 135135 coarse 0 fine 114540 evaluated 2636160 observed 26 sec 4.63714
+PART 10 matches 135135 coarse 0 fine 122724 evaluated 1588608 observed 19 sec 5.02697
+PART 11 matches 135135 coarse 0 fine 119880 evaluated 1952640 observed 18 sec 5.5861
+PART 12 matches 135135 coarse 0 fine 125850 evaluated 1188480 observed 17 sec 5.93714
+PART 13 matches 135135 coarse 0 fine 120160 evaluated 1916800 observed 17 sec 6.32013
+PART 14 matches 135135 coarse 0 fine 80304 evaluated 7018368 observed 18 sec 7.04521
+PART 15 matches 135135 coarse 0 fine 95328 evaluated 5095296 observed 17 sec 7.91546
+PART 16 matches 135135 coarse 0 fine 93280 evaluated 5357440 observed 19 sec 8.47652
+PART 17 matches 135135 coarse 0 fine 108540 evaluated 3404160 observed 17 sec 8.91139
+PART 18 matches 135135 coarse 0 fine 101376 evaluated 4321152 observed 17 sec 9.38596
+PART 19 matches 135135 coarse 0 fine 110160 evaluated 3196800 observed 16 sec 9.8303
+PART 20 matches 135135 coarse 0 fine 59520 evaluated 9678720 observed 16 sec 10.7388
+PART 21 matches 135135 coarse 0 fine 70848 evaluated 8228736 observed 16 sec 11.4871
+PART 22 matches 135135 coarse 0 fine 86832 evaluated 6182784 observed 14 sec 12.2805
+PART 23 matches 135135 coarse 0 fine 34560 evaluated 12873600 observed 12 sec 13.5102
+BEST 27 topology 24 matching 3249507
+PART 24 matches 135135 coarse 106536 fine 18204 evaluated 1330560 observed 27 sec 13.656
+PART 25 matches 135135 coarse 98590 fine 25950 evaluated 1356160 observed 27 sec 13.7922
+PART 26 matches 135135 coarse 95660 fine 17740 evaluated 2782080 observed 26 sec 13.9952
+PART 27 matches 135135 coarse 102276 fine 22464 evaluated 1330560 observed 24 sec 14.1066
+PART 28 matches 135135 coarse 104224 fine 16736 evaluated 1814400 observed 24 sec 14.2367
+PART 29 matches 135135 coarse 103985 fine 20755 evaluated 1330560 observed 24 sec 14.3799
+PART 30 matches 135135 coarse 105624 fine 16416 evaluated 1676160 observed 21 sec 14.4923
+PART 31 matches 135135 coarse 91280 fine 22120 evaluated 2782080 observed 26 sec 14.6779
+DONE matches 4324320 coarse 808175 fine 2685738 evaluated 106292096 unanchored 563157 certcalls 3419878 symbolicfirst 2535732 windowcuts 0 observed 27 centers 15566715 skips 90725381 seconds 14.678
