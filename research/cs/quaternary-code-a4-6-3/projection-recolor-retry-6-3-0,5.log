@@ -1,0 +1,6 @@
+verified projection automorphisms 4 candidates 92 -> 29
+removed columns (0, 5) existing 164 candidates 29
+base vars 3960 clauses 61470 full line anchor [6, 50, 120, 134]
+pass budget 10000 NO 22 UNKNOWN 7 time 5.43418233400007
+pass budget 100000 NO 29 UNKNOWN 0 time 5.436373283002467
+DONE NO 29 UNKNOWN 0 time 5.438337371997477 unresolved []

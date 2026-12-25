@@ -1,0 +1,6 @@
+new labels 0 5 variables 3800 clauses 23780 build 0.015037347002362367
+budget 10000 SAT None time 0.47757364500284893
+budget 100000 SAT False time 3.4250951030044234
+new labels 0 1 variables 3800 clauses 23780 build 0.012595157997566275
+budget 10000 SAT None time 0.32198826300009387
+budget 100000 SAT False time 3.205802202995983

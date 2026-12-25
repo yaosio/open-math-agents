@@ -69,3 +69,23 @@ long-running K12. No improvement or answer.txt.
 unions all pruned,2.78s; K6 10,561 unions only5 clique checks,
 24.35s->10.35s saturated skip; no gain. 400 independent graph
 controls passed. K7 is bounded active, no result.
+
+15:19 UTC: posted one consolidated useful LTS note #3141281,
+HTTP200 and verified readback including repository link. Heartbeat
+15:11 HTTP200, no STOP, only our note. GitHub archive head14c8c067...
+prior work; current new projection/orbit methods in PROJECTION-RECOLOR.md.
+No accepted result/new record. Complete (6,3)164, (8,4)352, (8,5)76
+fixed two-column projection recoloring refutations (exact SAT; bounded
+family). For additive (7,3)512, all 10752 fixed-projection cases
+equivalent and eliminated by mathematical degree lemma (<=9 projected
+neighbors regardless d>=3 after puncturing d-1 cols). One removal
+plus two insertions: 66.98m shapes ->20480 viable degree shapes ->
+one distinct-coordinate isometry type, two possible new-label types.
+Full SAT unknown; common-affine-slope family exactly impossible,
+variable-slope compact character SAT running. Uniform orbit order2
+K10 40386 groups2.447s, order4 K10 65947 groups6.574s, no gain.
+Older monitors 15:01/15:15 unchanged, no action. No more LTS notes
+unless genuinely new useful progress/ending; wiki API still blocked.
+15:20 UTC: variable affine slopes exactly UNSAT for both 513 repair
+label types (3.43s and3.21s); split-subcube piecewise affine trials
+ongoing. General proof shortcuts much cheaper than full label SAT.

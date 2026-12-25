@@ -1,0 +1,4 @@
+fixed 145 free 25 patterns 3062 support masks 7195 budget 6
+free alpha 19
+connected support components 10430 profitable capacity 5 sizes [6]
+EXACT profitable unions 6 pruned by free alpha capacity 1 clique checks 5 seconds 8.011473601000034

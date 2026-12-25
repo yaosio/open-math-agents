@@ -1,0 +1,46 @@
+symmetry group 2 blocker orbits 41
+raw candidates 1838 unique patterns 1838 peeled 0
+root blocker 0 raw support 534 minimal 534
+root blocker 1 raw support 798 minimal 796
+root blocker 2 raw support 633 minimal 630
+root blocker 3 raw support 1341 minimal 1339
+root blocker 5 raw support 1154 minimal 1152
+root blocker 7 raw support 757 minimal 757
+root blocker 8 raw support 815 minimal 809
+root blocker 9 raw support 1199 minimal 1196
+root blocker 10 raw support 856 minimal 855
+root blocker 15 raw support 715 minimal 712
+root blocker 17 raw support 1139 minimal 1127
+root blocker 22 raw support 1383 minimal 1368
+root blocker 23 raw support 2390 minimal 2361
+root blocker 24 raw support 1276 minimal 1263
+root blocker 26 raw support 1877 minimal 1818
+root blocker 28 raw support 1408 minimal 1395
+root blocker 29 raw support 1352 minimal 1343
+root blocker 30 raw support 1525 minimal 1510
+root blocker 31 raw support 1659 minimal 1641
+root blocker 33 raw support 1871 minimal 1854
+root blocker 37 raw support 1969 minimal 1949
+root blocker 42 raw support 2132 minimal 2101
+root blocker 43 raw support 1735 minimal 1714
+root blocker 44 raw support 1391 minimal 1369
+root blocker 45 raw support 1315 minimal 1305
+root blocker 46 raw support 2039 minimal 2014
+root blocker 47 raw support 1680 minimal 1601
+root blocker 50 raw support 1298 minimal 1289
+root blocker 51 raw support 1712 minimal 1678
+root blocker 54 raw support 1530 minimal 1499
+root blocker 55 raw support 1668 minimal 1645
+root blocker 62 raw support 1698 minimal 1675
+root blocker 63 raw support 1835 minimal 1792
+root blocker 64 raw support 2054 minimal 2034
+root blocker 65 raw support 1269 minimal 1248
+root blocker 66 raw support 1376 minimal 1353
+root blocker 68 raw support 1427 minimal 1406
+root blocker 70 raw support 1951 minimal 1925
+root blocker 72 raw support 1422 minimal 1411
+root blocker 74 raw support 1364 minimal 1356
+root blocker 80 raw support 1793 minimal 1748
+precomputed compatible-pair choices 123685 raw support 59340 minimal 58572 seconds 0.985241
+closed 0 deficient 40386
+DONE? EXACT unions 40386 capacity 0 degree 0 canon calls 47863 canon maps 49732 support prune 40307 support calls 79 support branches 148 avoided expansions 0 clique calls 0 clique nodes 0 hist 1:0 2:0 3:0 4:0 5:0 6:0 7:31 8:741 9:7126 10:32488 seconds 2.4474
