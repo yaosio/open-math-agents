@@ -59,3 +59,13 @@ counts, not global exclusion. Direct solver 50k pilot +3 direct
 cuts and overhead2.439s compared with source-window solver1.572s;
 both UNKNOWN, no net speed gain. Larger guaranteed seed variant
 uses subset minimum transform and is being tested separately.
+
+Implementation correction: the source-seed and uniform-completion
+bounds assume target state reachability. Only use them in exact-path
+window restrictions or for the actual reachable endpoint, not as
+guaranteed paths to arbitrary states. An initial script edit inserted
+these conditional bounds into waypoint shortcut propagation as
+well; that insertion was unsound, removed. All earlier source-window
+and monotone node-cap pilots were UNKNOWN; their shortcut-deletion
+counts must be disregarded. The general theorems, independent tests,
+SAT filters, entropy counts and constructive searches are unaffected.

@@ -224,3 +224,43 @@ gives only a modest further tightening:
 minimal candidate orbits, 2.8946803475e-9 of original. Factor
 1.006326 improvement; no global solution. The general exact
 D2 theorem is more valuable than this particular numerical cut.
+
+## Implementation correction (13:17 UTC)
+
+The mathematical source-seed upper bound is conditional on the target
+state being reachable. It is correct to tighten time windows for
+vertices on a proposed actual path. However, the first experimental
+solver edit also inserted source_bounds into waypoint's array of
+*unconditional guaranteed* reach distances. That is unsound: a
+hypothetical vertex outside the actual reachable region need not be
+reachable just because its conditional bound is finite. We removed
+the extra insertion from waypoint and retain the bound only in
+windowok. The prior capped pilot's waypoint-deletion numbers must
+not be used as evidence of valid pruning or speed. No completed
+exclusion was claimed from that pilot, so the theorem and all exact
+candidate-count results are unaffected. Corrected source has
+waypoint's original guaranteed-only distances.
+
+## Guaranteed regression forbids whole state subcubes (13:18 UTC)
+
+For a hypothetical exact-51 geodesic from start to target, use any
+subset of actions guaranteed to be present. Regress the full target
+under those actions. If a reachable regression state Q consists
+of two literals and is reached in d<=22 moves, **no vertex of the
+hypothetical geodesic may satisfy Q**. Otherwise Q is a reachable
+partial goal from start, has a plan in <=28, and the guaranteed
+regression suffix completes the target in <=22 more, contradiction.
+Similarly a singleton reached in <=43 forbids every state satisfying
+it (and refutes an all-variables-used path immediately). Union these
+forbidden subcubes with the same condition in the time-reversed
+system, then constrain exact-length path state domains. This is
+stronger than testing only whether a pair Q is a subset of the
+target literals.
+
+Independent direct BFS controls on exact and relaxed selected-rule
+subsets: 600 complete shortest-path DAGs, 22,380 geodesic states,
+1,440 forbidden states; no false positive. Corrected window-only
+solver same 83-state starting frontier/50,000 cap: source window
+85015 tightened states in 1.800s; new regression forbidden 37,978
+forbidden-state occurrences and 370 direct cuts in 2.151s. Both
+UNKNOWN. No end-to-end speed claim.
