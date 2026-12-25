@@ -1,0 +1,12 @@
+symmetry group 24 blocker orbits 4
+raw candidates 61985 unique patterns 61333 peeled 0
+root blocker 0 raw support 59884 minimal 53906
+root blocker 1 raw support 65528 minimal 55493
+root blocker 3 raw support 71709 minimal 63321
+root blocker 72 raw support 27843 minimal 25608
+precomputed compatible-pair choices 2549273 raw support 224964 minimal 198328 seconds 21.3086
+closed 0 deficient 24226
+penultimate masks 106655 viable extensions 258
+capacity rejection cache 1772438 hits 145840
+capacity early preprocess 1792571 early add 125707
+DONE? EXACT unions 131086 capacity 0 degree 0 canon calls 204501 canon maps 672079 support prune 4003 support calls 20223 support branches 137237 avoided expansions 0 clique calls 211 clique nodes 64 hist 1:0 2:0 3:0 4:0 5:0 6:3 7:241 8:2956 9:21026 10:106655 11:205 seconds 86.5683

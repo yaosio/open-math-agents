@@ -1,0 +1,5 @@
+patterns 1500 reps 63 maximum missing 8
+round 0 removed total 1308 words 1380 tested reps 63 capped 8 seconds 5.32375
+round 1 removed total 1500 words 1572 tested reps 71 capped 8 seconds 5.37602
+round 2 removed total 1500 words 1572 tested reps 71 capped 8 seconds 5.37606
+safe necessary peel 1500 patterns 1572 words remain 0 scans 56388 compat tests 56317 bound prunes 1030582 dfs 1049979 capped 8 seconds 5.37606

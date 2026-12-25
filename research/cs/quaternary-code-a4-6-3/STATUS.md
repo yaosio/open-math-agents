@@ -89,3 +89,21 @@ unless genuinely new useful progress/ending; wiki API still blocked.
 15:20 UTC: variable affine slopes exactly UNSAT for both 513 repair
 label types (3.43s and3.21s); split-subcube piecewise affine trials
 ongoing. General proof shortcuts much cheaper than full label SAT.
+
+15:39 UTC: CAPACITY-FILTERS.md documents multiple verified speedups.
+Record and checker unchanged 15:25, no result PR; last heartbeat15:36
+HTTP200 no STOP/no new notes. K11 76 local exact no gain achieved
+first in86.57s (prior761s UNKNOWN), then52.31s,44.42s,43.24s;
+symmetry Hall match 20,040 words removed in.153s (4.04s unquotiented).
+Candidate-tail2 removed10,436 in1.41s, tail3 additional15,489 in3.95s,
+histogram bound leaves1572 of61985 (3.20s), then cascade eliminates
+ALL1572 in5.38s; final exact 0 groups/.0177s. Ordinary local theorem
+only, no positive code. K12 Hall/tail/hist starts64569 leaves6120 in
+successive verified passes; cascade active session6937, check logs.
+Sorted direct prefilter wide K12/13 session65538 active, actual
+blockers-8-5-wide.txt up to15. Other K12 older variants capped/stopped,
+no duplicates. Neutral tail2 trial session65034 active, any neutral
+witness equal-code is NOT answer; keep separate and verify scalar.
+Piecewise affine trials partial UNSAT/UNKNOWN, multicolumn candidate
+trial no positive. No solution. Current repo archive head ca45b8e9
+for projection methods; latest capacity work needs archive.

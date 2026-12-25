@@ -1,0 +1,4 @@
+patterns 41509 reps 1738 missing1 312356 missing2 994784 build 1.31396
+round 0 removed total 10244 words 10436 tested reps 429 seconds 1.41402
+round 1 removed total 10244 words 10436 tested reps 429 seconds 1.41412
+EXACT necessary peel 10244 patterns 10436 words remain 31509 queries 219648 compat tests 41812 seconds 1.41412
