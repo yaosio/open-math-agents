@@ -1,0 +1,10 @@
+PROGRESS 8500 pairs 12544 exact 2560 unknown 9984 nodes 12544 sec 0.44274
+PROGRESS 8600 pairs 26048 exact 6808 unknown 19240 nodes 26048 sec 0.985018
+PROGRESS 8700 pairs 41536 exact 12882 unknown 28654 nodes 41536 sec 1.29231
+PROGRESS 8800 pairs 55104 exact 15885 unknown 39219 nodes 55104 sec 2.13213
+PROGRESS 8900 pairs 68096 exact 19223 unknown 48873 nodes 68096 sec 2.53116
+PROGRESS 9000 pairs 82752 exact 25378 unknown 57374 nodes 82752 sec 3.09903
+PROGRESS 9100 pairs 98240 exact 30111 unknown 68129 nodes 98240 sec 3.51587
+PROGRESS 9200 pairs 110528 exact 33170 unknown 77358 nodes 110528 sec 3.8495
+PROGRESS 9300 pairs 123520 exact 36957 unknown 86563 nodes 123520 sec 4.159
+DONE 8400 9316 pairs 125440 exact 37550 unknown 87890 nodes 125440 canonicaldels 1094272 canonicalcuts 0 seconds 4.20442
