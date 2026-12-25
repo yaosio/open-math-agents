@@ -39,3 +39,33 @@ beyond local replacement radii via more distinct parents, puncturing/
 shortening larger published codes, algebraic constructions. No blind
 unreasonable brute. 30min watchdog 6b2e7d1e37f48191997401b4b0f583da
 next 14:55. Two older monitor tasks unchanged 14:30/14:45. 
+
+15:01 UTC: record/checker exact SHAs rechecked unchanged, no result PR.
+Heartbeat at14:56 HTTP200 no STOP/no new notes. Closure crossover
+tested 2k pairs each 512/352/76, no gain; puncturing eight different
+coordinates of 9,6,76 produces 160k tested parent pairs, no gain.
+New MATCHING-CROSSOVER.md: general exact implication closure, matches
+8000 independent controls; one deletion and two outsiders exact in 500
+sampled 76-parent pairs, 35146 strong-graph skips, 2854 nontrivial cases,
+38.22s, no gain. Further controls in closure-deletion-controls.log.
+C5 targeted orbit-level tabu reconstruction underway (baseline only),
+rather than repeat naive 4096-word selection. 2000 preprint from
+https://aeb.win.tue.nl/preprints/quaternary.tex.gz attributes (6,3)164
+bound to Hamalainen/Kabatyanskii-Panchenko 1988.
+
+New 164-word C5 baseline reconstructed in 990 steps of orbit-level
+tabu, verified scalar and official equal-record verdict. Histogram
+matches previous board 164; no claim of new record. Group20, every
+outside word blocked by >=5. Exact K10 6838 groups in0.210s,
+K12 47579 groups in10.923s both no gain. K14/16 capped/unfinished.
+Near 165 C5 =33 orbits: 3 conflicting orbit-pairs, 25 word-pair
+conflicts involving20 words; keep145, residual25, exact alpha19.
+General incomplete-incumbent repair bound and support union method
+in ORBIT-CAVITY.md; K4 exact141 support unions, all capacity-pruned,
+0.674s. Higher trials capped. 76 K11 unknown (300k cap), stopped
+long-running K12. No improvement or answer.txt.
+15:04 UTC: clean timed repeat 164 reconstruction 0.14045s elapsed,
+0.13893 CPU,8704 KiB RSS; same exact file. K5 incomplete cavity 1491
+unions all pruned,2.78s; K6 10,561 unions only5 clique checks,
+24.35s->10.35s saturated skip; no gain. 400 independent graph
+controls passed. K7 is bounded active, no result.
