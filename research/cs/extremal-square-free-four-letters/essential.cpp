@@ -1,0 +1,5 @@
+#include "halllib.hpp"
+struct D{vector<int>p;int r=0;D(int n):p(n){iota(p.begin(),p.end(),0);}int f(int x){return p[x]==x?x:p[x]=f(p[x]);}void u(int a,int b){a=f(a);b=f(b);if(a!=b){p[a]=b;r++;}}};
+bool check(string const&w){auto v=intervals(w);int n=w.size();vector<vector<pair<int,int>>>E;for(auto q:v){vector<pair<int,int>>z;for(int i=q.a;i<q.b;i++)z.emplace_back(i,i+q.l-(i<q.g));E.push_back(move(z));}
+ vector<int>active(E.size());iota(active.begin(),active.end(),0);while(!active.empty()){D d(n);for(int i:active)for(auto[a,b]:E[i])d.u(a,b);bool found=false;for(int k=0;k<(int)active.size();k++){D t(n);for(int i:active)if(i!=active[k])for(auto[a,b]:E[i])t.u(a,b);if(t.r<d.r){active.erase(active.begin()+k);found=true;break;}}if(!found){cout<<"NO ESSENTIAL WITNESS "<<w<<" subset "<<active.size()<<" rank "<<d.r<<endl;for(int i:active){auto q=v[i];cout<<q.g<<" "<<q.c<<" "<<q.l<<" "<<q.a<<" "<<q.b<<endl;}return false;}}return true;}
+int main(){mt19937_64 r(234);for(int j=0;j<2000;j++){auto w=safeGen(r,5+r()%120);if(!check(w))return 1;}cout<<"all passed"<<endl;}

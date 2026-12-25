@@ -1,0 +1,6 @@
+'OrigPrefix.node_012' depends on axioms: [propext]
+'OrigPrefix.node_0102' depends on axioms: [propext]
+
+real	0m32.302s
+user	0m28.538s
+sys	0m3.510s

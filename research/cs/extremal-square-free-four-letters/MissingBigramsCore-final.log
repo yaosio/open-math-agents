@@ -1,0 +1,4 @@
+'SadieSquareFree.missing_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SadieSquareFree.missing_trans' depends on axioms: [propext, Quot.sound]
+'SadieSquareFree.missing_antisym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SadieSquareFree.missing_last' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+PackedCompact5.lean:64:19: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PackedPrefix.node_root' depends on axioms: [propext, Quot.sound]
+
+real	0m9.130s
+user	0m8.999s
+sys	0m0.606s
