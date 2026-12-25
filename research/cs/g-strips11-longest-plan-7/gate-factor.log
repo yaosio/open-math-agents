@@ -1,0 +1,57 @@
+SEED 0 val 37
+RECTANGLES 34
+BEST 13 start 0 goal 84 actions 23 tested 1
++1>+2 +1>+3 -2>-1 -2>-4 +2>+1 +2>+5 -3>-6 +3>+1 -4>-2 +4>+6 -5>+4 +5>+3 -6>-1 +6>+3 +6>-5 -1>-7 -7>-2 -7>-3 -7>+4 -1>+7 +7>-2 +7>-3 +7>+4 
+BEST 15 start 0 goal 115 actions 22 tested 9
++1>+2 +1>+3 -2>-1 -2>-4 +2>+1 +2>+5 -3>-6 +3>+1 -4>-2 +4>+6 -5>+4 +5>+3 -6>-1 +6>+3 +6>-5 -1>-7 -7>-2 -7>-3 -7>+4 -1>+7 +7>-2 +7>+4 
+BEST 16 start 64 goal 115 actions 22 tested 10
++1>+2 +1>+3 -2>-1 -2>-4 +2>+1 +2>+5 -3>-6 +3>+1 -4>-2 +4>+6 -5>+4 +5>+3 -6>-1 +6>+3 +6>-5 -1>-7 -7>-2 -7>-3 -7>+4 -1>+7 +7>-2 +7>+4 
+BEST 17 start 0 goal 115 actions 21 tested 13
++1>+2 +1>+3 -2>-1 -2>-4 +2>+1 +2>+5 -3>-6 +3>+1 -4>-2 +4>+6 -5>+4 +5>+3 -6>-1 +6>+3 +6>-5 -1>-7 -7>-2 -7>-3 -7>+4 -1>+7 +7>+4 
+BEST 18 start 64 goal 115 actions 21 tested 14
++1>+2 +1>+3 -2>-1 -2>-4 +2>+1 +2>+5 -3>-6 +3>+1 -4>-2 +4>+6 -5>+4 +5>+3 -6>-1 +6>+3 +6>-5 -1>-7 -7>-2 -7>-3 -7>+4 -1>+7 +7>+4 
+BEST 31 start 0 goal 70 actions 20 tested 69
++1>+2 +1>+3 -2>-1 -2>-4 +2>+1 +2>+5 -3>-6 -4>-2 +4>+6 -5>+4 +5>+3 -6>-1 +6>+3 +6>-5 -1>-7 -7>-2 -7>-3 -7>+4 +3>+7 +7>+1 
+BEST 47 start 0 goal 112 actions 20 tested 73
++1>+2 +1>+3 -2>-1 -2>-4 +2>+5 -3>-6 -4>-2 +4>+6 -5>+4 +5>+3 -6>-1 +6>+3 +6>-5 -1>-7 -7>-2 -7>-3 -7>+4 +2>+7 +3>+7 +7>+1 
+GATE SEED 0 evaluated 2380 best 47
+SEED 1 val 37
+RECTANGLES 34
+GATE SEED 1 evaluated 4760 best 47
+SEED 2 val 37
+RECTANGLES 34
+GATE SEED 2 evaluated 7140 best 47
+SEED 3 val 37
+RECTANGLES 32
+GATE SEED 3 evaluated 9252 best 47
+SEED 4 val 39
+RECTANGLES 34
+BEST 49 start 0 goal 88 actions 20 tested 9309
++1>+2 +1>+3 -2>-1 -2>-4 +2>+5 -3>-6 -4>-2 +4>+6 -5>+4 +5>+3 -6>-1 +6>+3 +6>+4 +6>-5 -1>-7 -7>-2 -7>-3 +2>+7 +3>+7 +7>+1 
+GATE SEED 4 evaluated 11632 best 49
+SEED 5 val 39
+RECTANGLES 34
+GATE SEED 5 evaluated 14012 best 49
+SEED 6 val 37
+RECTANGLES 34
+GATE SEED 6 evaluated 16392 best 49
+SEED 7 val 37
+RECTANGLES 32
+GATE SEED 7 evaluated 18504 best 49
+SEED 8 val 37
+RECTANGLES 36
+GATE SEED 8 evaluated 21168 best 49
+SEED 9 val 37
+RECTANGLES 36
+GATE SEED 9 evaluated 23832 best 49
+SEED 10 val 35
+RECTANGLES 34
+GATE SEED 10 evaluated 26212 best 49
+SEED 11 val 35
+RECTANGLES 34
+GATE SEED 11 evaluated 28592 best 49
+DONE 28592 best 49
+
+real	0m0.014s
+user	0m0.010s
+sys	0m0.004s

@@ -1,0 +1,1 @@
+{"checker": "chains", "checker_version": "1", "direction": "above", "file_sha256": "ccf412e699a0ffbf38354c51beb5d0e7bb939777bb83c2c4dab34f116918b334", "problem": "g-strips11-longest-plan-7", "reason": "no improvement: the shortest plan has 50 actions, the record is 50", "record": 50, "value": 50, "verdict": "refused"}

@@ -1,0 +1,5 @@
+n 4 bound 15 goal None free None bridges None vars 904 clauses 3703
+SAT verdict True seconds 0.023 stats {'restarts': 40, 'conflicts': 916, 'decisions': 1694, 'propagations': 123041}
+BFS verified distance 15 actions 14 goal 2 reachable 16
+-1>-2 -1>-3 +1>+2 +1>-4 -2>-1 -2>+1 +2>-3 +2>+3 -3>+1 -3>-2 +3>+2 +3>+4 -4>-3 +4>+2
+Exit 0 elapsed 1.0165092030074447

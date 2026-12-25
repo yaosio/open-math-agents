@@ -1,0 +1,5 @@
+paper BFS 50 105
+n 7 bound 50 goal None free None bridges None vars 11357 clauses 66334
+SAT verdict True seconds 0.475 stats {'restarts': 52, 'conflicts': 1597, 'decisions': 4401, 'propagations': 471092}
+BFS verified distance 50 actions 20 goal 105 reachable 104
+-1>-6 +1>+2 -2>-4 +2>+3 +2>-7 -3>-2 +3>+4 -4>-3 -4>-5 +4>+3 +4>+5 -5>-1 -5>-4 +5>+4 +5>+6 -6>-5 +6>+7 -7>+1 +7>+3 +7>+6

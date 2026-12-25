@@ -1,0 +1,21 @@
+BEST 39 start 0 goal 41 actions 18 tested 1
++1>+2 +2>+1 +2>+3 +3>+4 +4>+3 +4>+5 +5>+4 +5>+6 +6>+3 -1>-5 -5>-1 -2>-4 -3>-2 -4>-3 -4>-5 -5>-4 +2>-6 -6>+1 
+BEST 40 start 64 goal 41 actions 19 tested 4
++1>+2 +2>+1 +2>+3 +3>+4 +4>+3 +4>+5 +5>+4 +5>+6 +6>+3 -1>-5 -5>-1 -2>-4 -3>-2 -4>-3 -4>-5 -5>-4 +2>-6 -6>+1 -1>-7 
+BEST 46 start 0 goal 105 actions 20 tested 1129
++1>+2 +2>+1 +2>+3 +3>+4 +4>+3 +4>+5 +5>+4 +5>+6 +6>+3 -7>-5 -5>-7 -2>-4 -3>-2 -4>-3 -4>-5 -5>-4 +2>-6 -6>+1 -1>+7 +7>-1 
+SPLIT 1 slots 5 evaluated 2946 best 46
+SPLIT 2 slots 6 evaluated 8834 best 46
+SPLIT 3 slots 6 evaluated 14722 best 46
+BEST 47 start 0 goal 41 actions 20 tested 28425
++1>+2 +2>+1 +2>+3 +3>+4 +4>+3 +7>+5 +5>+4 +5>+6 +6>+3 -1>-5 -5>-1 -2>-7 -3>-2 -4>-3 -4>-5 -5>-7 +2>-6 -6>+1 -7>-4 +4>+7 
+BEST 49 start 0 goal 41 actions 20 tested 28609
++1>+2 +2>+1 +2>+3 +3>+4 +7>+3 +7>+5 +5>+4 +5>+6 +6>+3 -1>-5 -5>-1 -2>-7 -3>-2 -4>-3 -4>-5 -5>-7 +2>-6 -6>+1 -7>-4 +4>+7 
+SPLIT 4 slots 8 evaluated 38274 best 49
+SPLIT 5 slots 7 evaluated 50050 best 49
+SPLIT 6 slots 4 evaluated 51522 best 49
+DONE 51522 best 49
+
+real	0m0.019s
+user	0m0.015s
+sys	0m0.005s
