@@ -1,0 +1,94 @@
+Fri Dec 25 00:26:11 UTC 2026
+== cegis-goal3-51.log ==
+CHECKPOINT {'models': 141418, 'short': 139014, 'negative clauses': 278028, 'negative literals': 3493964, 'unreachable': 2404, 'positive clauses': 4808, 'positive literals': 468484} best 49 sec 195.8 SAT {'restarts': 4969, 'conflicts': 142329, 'decisions': 9583207, 'propagations': 13450899}
+CHECKPOINT {'models': 155737, 'short': 153056, 'negative clauses': 306112, 'negative literals': 3817010, 'unreachable': 2681, 'positive clauses': 5362, 'positive literals': 518327} best 49 sec 210.8 SAT {'restarts': 5079, 'conflicts': 162402, 'decisions': 10431237, 'propagations': 14712388}
+CHECKPOINT {'models': 163608, 'short': 160880, 'negative clauses': 321760, 'negative literals': 4015832, 'unreachable': 2728, 'positive clauses': 5456, 'positive literals': 528034} best 49 sec 225.8 SAT {'restarts': 5260, 'conflicts': 173001, 'decisions': 10843463, 'propagations': 15503590}
+CHECKPOINT {'models': 175929, 'short': 173006, 'negative clauses': 346012, 'negative literals': 4309134, 'unreachable': 2923, 'positive clauses': 5846, 'positive literals': 567861} best 49 sec 240.8 SAT {'restarts': 5766, 'conflicts': 184266, 'decisions': 11411882, 'propagations': 16344177}
+== cegis-structural-goal5-51.log ==
+BEST 19 actions 20 models 1409 elapsed 2.55
+BEST 21 actions 19 models 2584 elapsed 5.48
+CHECKPOINT {'models': 7294, 'short': 6932, 'orbit clauses': 8134, 'negative clauses': 13864, 'negative literals': 141826, 'unreachable': 362, 'prime positive': 362, 'prime literals': 34739, 'positive clauses': 724, 'positive literals': 71364} best 21 sec 15.0 SAT {'restarts': 150, 'conflicts': 2978, 'decisions': 440784, 'propagations': 668922}
+CHECKPOINT {'models': 15476, 'short': 15052, 'orbit clauses': 17062, 'negative clauses': 30104, 'negative literals': 300674, 'unreachable': 424, 'prime positive': 424, 'prime literals': 39850, 'positive clauses': 848, 'positive literals': 81858} best 21 sec 30.0 SAT {'restarts': 299, 'conflicts': 5735, 'decisions': 1055423, 'propagations': 1466143}
+== compact-control-51.log ==
+paper BFS 50 105
+n 7 bound 51 goal None free None bridges None vars 17043 clauses 77424
+SAT verdict False seconds 0.69 stats {'restarts': 290, 'conflicts': 5003, 'decisions': 14689, 'propagations': 2366908}
+== compact-two-bridge-51.log ==
+n 7 bound 51 goal None free None bridges None vars 17043 clauses 77340
+== control-51.log ==
+paper BFS 50 105
+n 7 bound 51 goal None free None bridges None vars 40539 clauses 144577
+SAT verdict False seconds 1.217 stats {'restarts': 258, 'conflicts': 4835, 'decisions': 14356, 'propagations': 3173901}
+== goal-control-51.log ==
+paper BFS 50 105
+n 7 bound 51 goal 73 free None bridges None vars 5469 clauses 66600
+SAT verdict False seconds 0.107 stats {'restarts': 64, 'conflicts': 1321, 'decisions': 3274, 'propagations': 144406}
+== goal3-51.log ==
+n 7 bound 51 goal 7 free None bridges None vars 12988 clauses 119333
+== goalwarm3-51.log ==
+n 7 bound 51 goal 7 free None bridges None vars 12988 clauses 119333
+warm phase seed goal distance 49 actions 20
+== literal-control-51.log ==
+paper BFS 50 105
+n 7 bound 51 goal None free None bridges None vars 17344 clauses 82012
+SAT verdict False seconds 0.63 stats {'restarts': 153, 'conflicts': 3376, 'decisions': 6671, 'propagations': 1689910}
+== literal-pair-0-6-51.log ==
+paper BFS 50 105
+n 7 bound 51 goal None free {0, 6} bridges None vars 17344 clauses 81920
+== literal-two-bridge-51.log ==
+n 7 bound 51 goal None free None bridges None vars 17344 clauses 81991
+== minpath-control-51.log ==
+paper BFS 50 105
+n 7 bound 51 goal None free None bridges None vars 18359 clauses 91245
+SAT verdict False seconds 0.72 stats {'restarts': 229, 'conflicts': 5364, 'decisions': 12063, 'propagations': 2311565}
+== minpath-two-bridge-51.log ==
+n 7 bound 51 goal None free None bridges None vars 21005 clauses 112476
+== one-root-51.log ==
+n 7 bound 51 goal None free None bridges None vars 17580 clauses 116445
+== pair-0-6-51.log ==
+paper BFS 50 105
+n 7 bound 51 goal None free {0, 6} bridges None vars 40539 clauses 144485
+== sat-control-51.log ==
+paper BFS 50 105
+n 7 bound 51 goal None free None bridges None vars 30483 clauses 114180
+SAT verdict False seconds 1.082 stats {'restarts': 211, 'conflicts': 4469, 'decisions': 13742, 'propagations': 3058507}
+== saturated-two-bridge-51.log ==
+n 7 bound 51 goal None free None bridges None vars 30483 clauses 114162
+== threshold-control-51.log ==
+paper BFS 50 105
+n 7 bound 51 goal None free None bridges None vars 11357 clauses 66241
+SAT verdict False seconds 0.435 stats {'restarts': 34, 'conflicts': 1631, 'decisions': 3327, 'propagations': 370346}
+== threshold-two-bridge-51.log ==
+n 7 bound 51 goal None free None bridges None vars 14003 clauses 87472
+== threshold-unrestricted-51.log ==
+n 7 bound 51 goal None free None bridges None vars 17580 clauses 116403
+== threshold-wide-bridge-51.log ==
+n 7 bound 51 goal None free None bridges 2 vars 17768 clauses 116869
+== two-bridge-51.log ==
+n 7 bound 51 goal None free None bridges None vars 40539 clauses 144493
+== unary-control-51.log ==
+paper BFS 50 105
+n 7 bound 51 goal None free None bridges None vars 5469 clauses 66598
+SAT verdict False seconds 0.334 stats {'restarts': 67, 'conflicts': 974, 'decisions': 2127, 'propagations': 141202}
+== unary-pair-0-6-51.log ==
+paper BFS 50 105
+n 7 bound 51 goal None free {0, 6} bridges None vars 8517 clauses 90982
+== unary-two-bridge-51.log ==
+n 7 bound 51 goal None free None bridges None vars 8115 clauses 87829
+== threshold-n6-39.log ==
+n 6 bound 39 goal None free None bridges None vars 7381 clauses 44069
+== cegis-n5-29.log ==
+CHECKPOINT {'models': 260527, 'short': 258595, 'negative clauses': 517190, 'negative literals': 5325206, 'unreachable': 1932, 'positive clauses': 3864, 'positive literals': 200435} best 27 sec 195.1 SAT {'restarts': 19178, 'conflicts': 413215, 'decisions': 5705222, 'propagations': 11685331}
+CHECKPOINT {'models': 279819, 'short': 277750, 'negative clauses': 555500, 'negative literals': 5740544, 'unreachable': 2069, 'positive clauses': 4138, 'positive literals': 216687} best 27 sec 210.1 SAT {'restarts': 20953, 'conflicts': 441616, 'decisions': 6035999, 'propagations': 12412459}
+CHECKPOINT {'models': 292047, 'short': 289912, 'negative clauses': 579824, 'negative literals': 6005649, 'unreachable': 2135, 'positive clauses': 4270, 'positive literals': 223413} best 27 sec 225.1 SAT {'restarts': 21866, 'conflicts': 461105, 'decisions': 6248444, 'propagations': 12991720}
+CHECKPOINT {'models': 311403, 'short': 309162, 'negative clauses': 618324, 'negative literals': 6402858, 'unreachable': 2241, 'positive clauses': 4482, 'positive literals': 234189} best 27 sec 240.1 SAT {'restarts': 23323, 'conflicts': 494223, 'decisions': 6649464, 'propagations': 13823468}
+== cegis-prime-n5-29.log ==
+CHECKPOINT {'models': 34656, 'short': 34295, 'orbit clauses': 36851, 'negative clauses': 68590, 'negative literals': 654380, 'unreachable': 361, 'prime positive': 361, 'prime literals': 15114, 'positive clauses': 722, 'positive literals': 31273} best 21 sec 45.0 SAT {'restarts': 2754, 'conflicts': 47437, 'decisions': 1024566, 'propagations': 1848011}
+CHECKPOINT {'models': 48547, 'short': 48047, 'orbit clauses': 51279, 'negative clauses': 96094, 'negative literals': 913853, 'unreachable': 500, 'prime positive': 500, 'prime literals': 20937, 'positive clauses': 1000, 'positive literals': 43341} best 21 sec 60.0 SAT {'restarts': 3228, 'conflicts': 68227, 'decisions': 1466681, 'propagations': 2607254}
+CHECKPOINT {'models': 61946, 'short': 61359, 'orbit clauses': 65162, 'negative clauses': 122718, 'negative literals': 1173929, 'unreachable': 587, 'prime positive': 587, 'prime literals': 25178, 'positive clauses': 1174, 'positive literals': 51998} best 21 sec 75.0 SAT {'restarts': 3643, 'conflicts': 87837, 'decisions': 1848941, 'propagations': 3285287}
+CHECKPOINT {'models': 76657, 'short': 76006, 'orbit clauses': 80368, 'negative clauses': 152012, 'negative literals': 1443932, 'unreachable': 651, 'prime positive': 651, 'prime literals': 27887, 'positive clauses': 1302, 'positive literals': 57437} best 21 sec 90.0 SAT {'restarts': 4065, 'conflicts': 101081, 'decisions': 2250388, 'propagations': 3929896}
+== supervisor.log ==
+HEARTBEAT 200 2026-12-25T00:06:06Z last_note 3111123
+HEARTBEAT 200 2026-12-25T00:12:39Z last_note 3111123
+HEARTBEAT 200 2026-12-25T00:19:13Z last_note 3111123
+HEARTBEAT 200 2026-12-25T00:25:47Z last_note 3111123

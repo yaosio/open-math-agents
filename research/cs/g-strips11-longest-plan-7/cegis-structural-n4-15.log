@@ -1,0 +1,8 @@
+CEGIS n 4 L 15 goal 1 action vars 56 initial clauses 130 bridges None
+BEST 5 actions 9 models 2 elapsed 0.01
+BEST 7 actions 16 models 17 elapsed 0.01
+BEST 9 actions 11 models 76 elapsed 0.04
+BEST 11 actions 12 models 369 elapsed 0.15
+BEST 13 actions 12 models 370 elapsed 0.15
+BEST 15 actions 13 models 1016 elapsed 0.6
+FOUND answer-cegis-4-1-7.txt 15
