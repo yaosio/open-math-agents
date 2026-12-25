@@ -1,0 +1,5 @@
+PAIR 0 effects 0,1 rows 55,39 tested 2145 best observed 49 total 2145 centers 10811 skips 263749 seconds 0.00845396
+PAIR 1 effects 0,2 rows 114,124 tested 14136 best observed 49 total 16281 centers 81672 skips 2002296 seconds 0.049723
+PAIR 2 effects 0,3 rows 114,81 tested 9234 best observed 49 total 25515 centers 113491 skips 3152429 seconds 0.0721451
+PAIR 3 effects 0,4 rows 92,85 tested 7820 best observed 49 total 33335 centers 144420 skips 4122460 seconds 0.0961233
+DONE raw 2131600 tested 33335 observed best 49 centers 144420 skips 4122460 seconds 0.0961404

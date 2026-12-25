@@ -1,0 +1,9 @@
+BEST 18 topology 138795 checked 8
+BEST 20 topology 138795 checked 248
+BEST 21 topology 138795 checked 256
+BEST 23 topology 138795 checked 1016
+BEST 24 topology 138795 checked 1024
+BEST 34 topology 138795 checked 180488
+BEST 49 topology 138795 checked 1157128
+FOUND 49 goal 76 actions 20
+-2>-1 -6>-1 +3>+1 -3>-2 -4>-2 +1>+2 -1>-3 +2>+3 +5>+3 -2>-4 +6>+4 -7>+4 -3>-5 +1>+5 +6>+5 +7>+5 -5>-6 +4>+6 +6>-7 +2>+7 

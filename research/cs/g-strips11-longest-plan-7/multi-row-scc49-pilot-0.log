@@ -1,0 +1,7 @@
+TEMPLATE 0 effects 1 0 2 minrows 111 116 124 leaf 1596624 branches 1609612 covered_subtrees 0 sourcecovers 0 cachehits 0 centers 7671436 skips 196696436 observed 49 seconds 3.13597
+TEMPLATE 1 effects 3 1 0 minrows 81 111 116 leaf 1042956 branches 1052029 covered_subtrees 0 sourcecovers 0 cachehits 0 centers 3417577 skips 130080791 observed 49 seconds 4.73774
+TEMPLATE 2 effects 3 0 2 minrows 83 114 124 leaf 1173288 branches 1182834 covered_subtrees 0 sourcecovers 0 cachehits 0 centers 4876463 skips 145304401 observed 49 seconds 6.77964
+TEMPLATE 3 effects 3 1 2 minrows 83 106 124 leaf 1090952 branches 1099834 covered_subtrees 0 sourcecovers 0 cachehits 0 centers 4224652 skips 135417204 observed 49 seconds 8.44659
+TEMPLATE 4 effects 1 4 0 minrows 56 85 92 leaf 437920 branches 442737 covered_subtrees 0 sourcecovers 0 cachehits 0 centers 1898650 skips 54155110 observed 49 seconds 9.1681
+TEMPLATE 5 effects 4 0 2 minrows 166 197 198 leaf 6474996 branches 6507865 covered_subtrees 0 sourcecovers 0 cachehits 0 centers 28025738 skips 800773750 observed 49 seconds 22.2041
+DONE templates 6 raw per template 389017000 leaf 11816736 branches 11894911 covered_subtrees 0 sourcecovers 0 cachehits 0 centers 50114516 skips 1462427692 observed 49 seconds 22.2042

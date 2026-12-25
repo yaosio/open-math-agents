@@ -1,0 +1,21 @@
+PAIR 0 effects 0,1 rows 55,39 tested 1754 best observed 49 total 1754 centers 9360 skips 215152 seconds 0.00857946
+PAIR 1 effects 0,2 rows 114,124 tested 6771 best observed 49 total 8525 centers 52650 skips 1038550 seconds 0.0730275
+PAIR 2 effects 0,3 rows 114,81 tested 2917 best observed 49 total 11442 centers 67588 skips 1396988 seconds 0.0964322
+PAIR 3 effects 0,4 rows 92,85 tested 2295 best observed 49 total 13737 centers 78520 skips 1679816 seconds 0.121215
+PAIR 4 effects 0,5 rows 92,95 tested 2891 best observed 49 total 16628 centers 88012 skips 2040372 seconds 0.141817
+PAIR 5 effects 0,6 rows 108,114 tested 3925 best observed 49 total 20553 centers 104762 skips 2526022 seconds 0.188383
+PAIR 6 effects 0,7 rows 108,102 tested 4435 best observed 49 total 24988 centers 131869 skips 3066595 seconds 0.216714
+PAIR 7 effects 0,8 rows 106,127 tested 4229 best observed 49 total 29217 centers 152900 skips 3586876 seconds 0.265276
+PAIR 8 effects 0,9 rows 106,133 tested 6024 best observed 49 total 35241 centers 188592 skips 4322256 seconds 0.301821
+PAIR 9 effects 0,10 rows 93,93 tested 2016 best observed 49 total 37257 centers 199012 skips 4569884 seconds 0.325992
+PAIR 10 effects 0,11 rows 93,79 tested 3800 best observed 49 total 41057 centers 208582 skips 5046714 seconds 0.351116
+PAIR 11 effects 0,12 rows 70,98 tested 2251 best observed 49 total 43308 centers 215697 skips 5327727 seconds 0.370698
+PAIR 12 effects 0,13 rows 70,63 tested 1832 best observed 49 total 45140 centers 224678 skips 5553242 seconds 0.385798
+PAIR 13 effects 1,2 rows 106,124 tested 4646 best observed 49 total 49786 centers 252597 skips 6120011 seconds 0.436387
+PAIR 14 effects 1,3 rows 106,81 tested 1937 best observed 49 total 51723 centers 262948 skips 6357596 seconds 0.452782
+PAIR 15 effects 1,4 rows 56,85 tested 1176 best observed 49 total 52899 centers 269185 skips 6501887 seconds 0.465737
+PAIR 16 effects 1,5 rows 56,95 tested 1968 best observed 49 total 54867 centers 276354 skips 6746622 seconds 0.479153
+PAIR 17 effects 1,6 rows 121,114 tested 5008 best observed 49 total 59875 centers 297405 skips 7366595 seconds 0.532494
+PAIR 18 effects 1,7 rows 121,102 tested 3183 best observed 49 total 63058 centers 319933 skips 7751491 seconds 0.557515
+PAIR 19 effects 1,8 rows 116,127 tested 4649 best observed 49 total 67707 centers 341713 skips 8324783 seconds 0.604571
+DONE raw 10658000 tested 67707 observed best 49 centers 341713 skips 8324783 seconds 0.604593

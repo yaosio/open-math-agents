@@ -1,0 +1,156 @@
+dependency groups 28 templates 406 incident 0
+template 102 groups 3,24 EXACT nodes 13535 best 41 total 13535 unresolved 0 seconds 0.618955
+BEST 49 goal 76 nodes 1770
+template 103 groups 3,25 EXACT nodes 4490 best 49 total 18025 unresolved 0 seconds 0.863212
+BEST 49 goal 76 nodes 23558
+template 104 groups 3,26 EXACT nodes 30174 best 49 total 48199 unresolved 0 seconds 2.60249
+BEST 49 goal 76 nodes 2501
+template 105 groups 3,27 EXACT nodes 2710 best 49 total 50909 unresolved 0 seconds 2.7529
+template 106 groups 4,4 EXACT nodes 1784 best 43 total 52693 unresolved 0 seconds 2.83696
+template 107 groups 4,5 EXACT nodes 27781 best 41 total 80474 unresolved 0 seconds 4.23369
+template 108 groups 4,6 EXACT nodes 13055 best 35 total 93529 unresolved 0 seconds 5.0308
+template 109 groups 4,7 EXACT nodes 3072 best 43 total 96601 unresolved 0 seconds 5.14617
+template 110 groups 4,8 EXACT nodes 49532 best 43 total 146133 unresolved 0 seconds 7.87509
+template 111 groups 4,9 EXACT nodes 14372 best 43 total 160505 unresolved 0 seconds 8.55687
+template 112 groups 4,10 EXACT nodes 13503 best 43 total 174008 unresolved 0 seconds 9.15667
+template 113 groups 4,11 EXACT nodes 66367 best 43 total 240375 unresolved 0 seconds 12.269
+template 114 groups 4,12 EXACT nodes 49034 best 43 total 289409 unresolved 0 seconds 14.4581
+template 115 groups 4,13 EXACT nodes 2825 best 41 total 292234 unresolved 0 seconds 14.5999
+template 116 groups 4,14 EXACT nodes 63057 best 43 total 355291 unresolved 0 seconds 17.5924
+template 117 groups 4,15 EXACT nodes 21559 best 43 total 376850 unresolved 0 seconds 18.4441
+template 118 groups 4,16 EXACT nodes 13683 best 35 total 390533 unresolved 0 seconds 19.0001
+template 119 groups 4,17 EXACT nodes 23772 best 43 total 414305 unresolved 0 seconds 19.8792
+template 120 groups 4,18 EXACT nodes 4003 best 43 total 418308 unresolved 0 seconds 20.0474
+template 121 groups 4,19 EXACT nodes 11787 best 43 total 430095 unresolved 0 seconds 20.575
+template 122 groups 4,20 EXACT nodes 92156 best 43 total 522251 unresolved 0 seconds 24.9754
+template 123 groups 4,21 EXACT nodes 46483 best 41 total 568734 unresolved 0 seconds 27.0968
+template 124 groups 4,22 EXACT nodes 1842 best 43 total 570576 unresolved 0 seconds 27.1647
+template 125 groups 4,23 EXACT nodes 20436 best 43 total 591012 unresolved 0 seconds 28.028
+template 126 groups 4,24 EXACT nodes 12064 best 41 total 603076 unresolved 0 seconds 28.4908
+template 127 groups 4,25 EXACT nodes 4517 best 43 total 607593 unresolved 0 seconds 28.6595
+template 128 groups 4,26 EXACT nodes 33235 best 43 total 640828 unresolved 0 seconds 30
+template 129 groups 4,27 EXACT nodes 3099 best 41 total 643927 unresolved 0 seconds 30.1267
+BEST 49 goal 76 nodes 2771
+template 130 groups 5,5 EXACT nodes 3863 best 49 total 647790 unresolved 0 seconds 30.3764
+BEST 49 goal 76 nodes 9316
+template 131 groups 5,6 EXACT nodes 32861 best 49 total 680651 unresolved 0 seconds 31.7381
+BEST 49 goal 76 nodes 1686
+template 132 groups 5,7 EXACT nodes 7524 best 49 total 688175 unresolved 0 seconds 32.1352
+template 133 groups 5,8 EXACT nodes 82394 best 37 total 770569 unresolved 0 seconds 36.2303
+BEST 49 goal 76 nodes 5960
+template 134 groups 5,9 EXACT nodes 32144 best 49 total 802713 unresolved 0 seconds 37.7555
+BEST 49 goal 76 nodes 18170
+template 135 groups 5,10 EXACT nodes 51489 best 49 total 854202 unresolved 0 seconds 40.041
+BEST 49 goal 76 nodes 8485
+template 136 groups 5,11 EXACT nodes 45709 best 49 total 899911 unresolved 0 seconds 42.1505
+template 137 groups 5,12 EXACT nodes 104848 best 41 total 1004759 unresolved 0 seconds 46.6972
+BEST 49 goal 76 nodes 3092
+template 138 groups 5,13 EXACT nodes 4362 best 49 total 1009121 unresolved 0 seconds 46.8627
+BEST 49 goal 76 nodes 39884
+template 139 groups 5,14 EXACT nodes 107486 best 49 total 1116607 unresolved 0 seconds 52.0413
+BEST 49 goal 76 nodes 32402
+template 140 groups 5,15 EXACT nodes 61306 best 49 total 1177913 unresolved 0 seconds 53.2577
+template 141 groups 5,16 EXACT nodes 13018 best 41 total 1190931 unresolved 0 seconds 53.5374
+template 142 groups 5,17 EXACT nodes 44736 best 39 total 1235667 unresolved 0 seconds 54.4027
+BEST 49 goal 76 nodes 3763
+template 143 groups 5,18 EXACT nodes 10282 best 49 total 1245949 unresolved 0 seconds 54.6261
+template 144 groups 5,19 EXACT nodes 37558 best 33 total 1283507 unresolved 0 seconds 55.4562
+BEST 49 goal 76 nodes 27187
+template 145 groups 5,20 EXACT nodes 70390 best 49 total 1353897 unresolved 0 seconds 57.0532
+template 146 groups 5,21 EXACT nodes 123050 best 47 total 1476947 unresolved 0 seconds 59.6978
+BEST 49 goal 76 nodes 3694
+template 147 groups 5,22 EXACT nodes 7335 best 49 total 1484282 unresolved 0 seconds 59.8796
+BEST 49 goal 76 nodes 14929
+template 148 groups 5,23 EXACT nodes 28427 best 49 total 1512709 unresolved 0 seconds 60.4284
+template 149 groups 5,24 EXACT nodes 43441 best 41 total 1556150 unresolved 0 seconds 61.1992
+BEST 49 goal 76 nodes 2800
+template 150 groups 5,25 EXACT nodes 3933 best 49 total 1560083 unresolved 0 seconds 61.267
+BEST 49 goal 76 nodes 9266
+template 151 groups 5,26 EXACT nodes 32111 best 49 total 1592194 unresolved 0 seconds 61.8972
+BEST 49 goal 76 nodes 1850
+template 152 groups 5,27 EXACT nodes 6374 best 49 total 1598568 unresolved 0 seconds 62.0174
+BEST 49 goal 76 nodes 880
+template 153 groups 6,6 EXACT nodes 1519 best 49 total 1600087 unresolved 0 seconds 62.0461
+BEST 49 goal 76 nodes 649
+template 154 groups 6,7 EXACT nodes 2792 best 49 total 1602879 unresolved 0 seconds 62.1116
+template 155 groups 6,8 EXACT nodes 37186 best 35 total 1640065 unresolved 0 seconds 62.8987
+BEST 49 goal 76 nodes 9180
+template 156 groups 6,9 EXACT nodes 10773 best 49 total 1650838 unresolved 0 seconds 63.1521
+BEST 49 goal 76 nodes 4335
+template 157 groups 6,10 EXACT nodes 20393 best 49 total 1671231 unresolved 0 seconds 63.6203
+BEST 49 goal 76 nodes 5700
+template 158 groups 6,11 EXACT nodes 56994 best 49 total 1728225 unresolved 0 seconds 64.8981
+BEST 49 goal 76 nodes 3867
+template 159 groups 6,12 EXACT nodes 19440 best 49 total 1747665 unresolved 0 seconds 65.3632
+BEST 49 goal 76 nodes 1293
+template 160 groups 6,13 EXACT nodes 2069 best 49 total 1749734 unresolved 0 seconds 65.4191
+template 161 groups 6,14 EXACT nodes 48262 best 47 total 1797996 unresolved 0 seconds 66.6939
+BEST 49 goal 76 nodes 13239
+template 162 groups 6,15 EXACT nodes 30708 best 49 total 1828704 unresolved 0 seconds 67.3918
+BEST 49 goal 76 nodes 3338
+template 163 groups 6,16 EXACT nodes 10869 best 49 total 1839573 unresolved 0 seconds 67.5937
+BEST 49 goal 76 nodes 8591
+template 164 groups 6,17 EXACT nodes 14570 best 49 total 1854143 unresolved 0 seconds 67.8912
+BEST 49 goal 76 nodes 3451
+template 165 groups 6,18 EXACT nodes 3768 best 49 total 1857911 unresolved 0 seconds 67.967
+template 166 groups 6,19 EXACT nodes 13677 best 33 total 1871588 unresolved 0 seconds 68.2704
+BEST 49 goal 76 nodes 59369
+template 167 groups 6,20 EXACT nodes 83857 best 49 total 1955445 unresolved 0 seconds 69.9771
+BEST 49 goal 76 nodes 20800
+template 168 groups 6,21 EXACT nodes 22481 best 49 total 1977926 unresolved 0 seconds 70.4481
+BEST 49 goal 76 nodes 1086
+template 169 groups 6,22 EXACT nodes 3165 best 49 total 1981091 unresolved 0 seconds 70.5312
+BEST 49 goal 76 nodes 9636
+template 170 groups 6,23 EXACT nodes 28475 best 49 total 2009566 unresolved 0 seconds 71.0622
+BEST 49 goal 76 nodes 4749
+template 171 groups 6,24 EXACT nodes 13984 best 49 total 2023550 unresolved 0 seconds 71.3309
+BEST 49 goal 76 nodes 1330
+template 172 groups 6,25 EXACT nodes 4171 best 49 total 2027721 unresolved 0 seconds 71.4102
+template 173 groups 6,26 EXACT nodes 24151 best 47 total 2051872 unresolved 0 seconds 71.8634
+BEST 49 goal 76 nodes 965
+template 174 groups 6,27 EXACT nodes 1628 best 49 total 2053500 unresolved 0 seconds 71.9183
+BEST 49 goal 76 nodes 6
+template 175 groups 7,7 EXACT nodes 241 best 49 total 2053741 unresolved 0 seconds 71.9244
+BEST 49 goal 76 nodes 909
+template 176 groups 7,8 EXACT nodes 2186 best 49 total 2055927 unresolved 0 seconds 71.9747
+BEST 49 goal 76 nodes 240
+template 177 groups 7,9 EXACT nodes 959 best 49 total 2056886 unresolved 0 seconds 72.0068
+BEST 49 goal 76 nodes 114
+template 178 groups 7,10 EXACT nodes 1956 best 49 total 2058842 unresolved 0 seconds 72.0508
+BEST 49 goal 76 nodes 159
+template 179 groups 7,11 EXACT nodes 3135 best 49 total 2061977 unresolved 0 seconds 72.1449
+BEST 49 goal 76 nodes 320
+template 180 groups 7,12 EXACT nodes 2444 best 49 total 2064421 unresolved 0 seconds 72.2133
+template 181 groups 7,13 EXACT nodes 378 best 47 total 2064799 unresolved 0 seconds 72.2234
+BEST 49 goal 76 nodes 1673
+template 182 groups 7,14 EXACT nodes 5799 best 49 total 2070598 unresolved 0 seconds 72.3639
+BEST 49 goal 76 nodes 1297
+template 183 groups 7,15 EXACT nodes 4780 best 49 total 2075378 unresolved 0 seconds 72.477
+template 184 groups 7,16 EXACT nodes 1727 best 43 total 2077105 unresolved 0 seconds 72.5113
+BEST 49 goal 76 nodes 701
+template 185 groups 7,17 EXACT nodes 2883 best 49 total 2079988 unresolved 0 seconds 72.5498
+BEST 49 goal 76 nodes 99
+template 186 groups 7,18 EXACT nodes 405 best 49 total 2080393 unresolved 0 seconds 72.5556
+template 187 groups 7,19 EXACT nodes 1783 best 35 total 2082176 unresolved 0 seconds 72.5926
+BEST 49 goal 76 nodes 1358
+template 188 groups 7,20 EXACT nodes 9969 best 49 total 2092145 unresolved 0 seconds 72.7921
+template 189 groups 7,21 EXACT nodes 4415 best 39 total 2096560 unresolved 0 seconds 72.9122
+template 190 groups 7,22 EXACT nodes 428 best 47 total 2096988 unresolved 0 seconds 72.9201
+template 191 groups 7,23 EXACT nodes 4077 best 47 total 2101065 unresolved 0 seconds 73.0007
+template 192 groups 7,24 EXACT nodes 2493 best 47 total 2103558 unresolved 0 seconds 73.0429
+BEST 49 goal 76 nodes 49
+template 193 groups 7,25 EXACT nodes 640 best 49 total 2104198 unresolved 0 seconds 73.0548
+BEST 49 goal 76 nodes 887
+template 194 groups 7,26 EXACT nodes 4973 best 49 total 2109171 unresolved 0 seconds 73.1515
+template 195 groups 7,27 EXACT nodes 425 best 47 total 2109596 unresolved 0 seconds 73.1652
+template 196 groups 8,8 EXACT nodes 2341 best 39 total 2111937 unresolved 0 seconds 73.2909
+template 197 groups 8,9 EXACT nodes 9375 best 47 total 2121312 unresolved 0 seconds 73.4963
+BEST 49 goal 76 nodes 3871
+template 198 groups 8,10 EXACT nodes 22956 best 49 total 2144268 unresolved 0 seconds 73.997
+template 199 groups 8,11 EXACT nodes 26340 best 39 total 2170608 unresolved 0 seconds 74.4172
+BEST 49 goal 76 nodes 4639
+template 200 groups 8,12 EXACT nodes 24600 best 49 total 2195208 unresolved 0 seconds 74.927
+template 201 groups 8,13 EXACT nodes 2512 best 39 total 2197720 unresolved 0 seconds 74.981
+template 202 groups 8,14 EXACT nodes 29856 best 43 total 2227576 unresolved 0 seconds 75.6014
+template 203 groups 8,15 EXACT nodes 34207 best 47 total 2261783 unresolved 0 seconds 76.3405
+DONE range 102 204 unresolved 0

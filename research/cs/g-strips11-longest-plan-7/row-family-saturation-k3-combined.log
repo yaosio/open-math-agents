@@ -1,0 +1,3 @@
+guide-scc-rewire49.rules templates 364 max box 12448544000 sum boxes 325607229000 union labeled 324283714084 cache CacheInfo(hits=722, misses=3114, maxsize=None, currsize=3114) seconds 1.4401929519990517
+guide-fw-4.rules templates 364 max box 3112136000 sum boxes 245858744000 union labeled 244890148771 cache CacheInfo(hits=364, misses=2500, maxsize=None, currsize=2500) seconds 2.7655398129973037
+combined exact union labeled 569173862855 boxes 728 cache CacheInfo(hits=1309, misses=5497, maxsize=None, currsize=5497) seconds 3.5777656200007186

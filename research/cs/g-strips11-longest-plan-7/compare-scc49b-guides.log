@@ -1,0 +1,20 @@
+guide-fw-1.rules direct None reverse None
+guide-fw-3.rules direct None reverse None
+guide-fw-4.rules direct None reverse None
+guide-fw-5.rules direct None reverse None
+guide-fw-7.rules direct None reverse None
+guide-lift-1.rules direct None reverse None
+guide-lift-3.rules direct None reverse None
+guide-lift-5.rules direct None reverse None
+guide-liftrev-1.rules direct None reverse None
+guide-liftrev-3.rules direct None reverse None
+guide-liftrev-5.rules direct None reverse None
+guide-rev-1.rules direct None reverse None
+guide-rev-3.rules direct None reverse None
+guide-rev-5.rules direct None reverse None
+guide-rev-7.rules direct None reverse None
+guide-scc-8-4-7-46.rules direct None reverse None
+guide-scc-8-4-7-49.rules direct (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13) reverse None
+guide-scc-rewire49.rules direct (2, 3, 0, 1, 6, 7, 4, 5, 8, 9, 10, 11, 12, 13) reverse None
+lift-edge39-49.rules direct None reverse None
+paper-newlift49.rules direct None reverse None
