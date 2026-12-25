@@ -111,3 +111,6 @@ Owner wants a bounded 60–90 minute window of genuinely targeted research rathe
 Required-edge root refutation cores: 12 formerly unreachable odd paper50 goals all excluded with arbitrary rule representations satisfying selected transitions. Forward/reverse tree seeds 110–118 edges, greedy exact removal to 20–49 each in9.151s, 150 independent template controls. See STRUCTURED-NEIGHBORHOODS.md. User informed k2 retention and core size. Core mask search/k3 under way. Earlier tasks unchanged. No qualifying51.
 
 Greedy retained-rule core extraction finished five exact motifs, one retaining14 and four retaining15 original rules, with arbitrary additions, 178.549s. Useful negative clauses for future global pruning. No51.
+
+### 04:27 UTC
+Guided7 parallel capped at157,945,129 new visits, 10033 pending states (grew from3619), 134 exhausted jobs. Checkpoint archived; **do not resume broad portfolio by default**. Finite k3 retention ongoing, dependency triangle35 and incident7 exact structured templates now running, cap per template. Deterministic screen of all4,845 k4 templates: 296,419 goal root queries, 30,308 refuted, 266,111 surviving, none entire template, max surviving available distance13, 13.46s. No positive or strong global tractability indication yet. Decision window remains 05:20–05:50 UTC.
