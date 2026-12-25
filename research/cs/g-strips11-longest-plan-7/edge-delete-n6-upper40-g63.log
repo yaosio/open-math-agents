@@ -1,0 +1,4 @@
+minreset 4 allused 1
+goal 63 nodes 16749 total 16749 best 20 unreachable 1866 guaranteed 0 windowcut 5574 layercut 0 matchcut 308 propdeleted 34120 propcut 186 waydeleted 51 wayclauses 55 waycut 0 forced 3380 invalid 1 elapsed 0.193404
+EXHAUSTED all template subsets for requested goals; nodes 16749 max 20
+Exit 0 elapsed 1.0025816749994192

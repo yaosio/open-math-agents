@@ -1,0 +1,90 @@
+Free slots mask 65
+minreset 4 allused 1
+goal 127 nodes 179 total 179 best 9 unreachable 0 guaranteed 5 windowcut 36 layercut 0 matchcut 3 forced 30 invalid 0 elapsed 0.00344551
+goal 47 nodes 271214 total 271393 best 35 unreachable 0 guaranteed 19782 windowcut 77326 layercut 1144 matchcut 7718 forced 29078 invalid 0 elapsed 3.69653
+goal 115 nodes 51664 total 323057 best 35 unreachable 0 guaranteed 23418 windowcut 92499 layercut 1213 matchcut 8878 forced 35461 invalid 0 elapsed 4.37471
+goal 55 nodes 248953 total 572010 best 37 unreachable 0 guaranteed 45032 windowcut 166778 layercut 1878 matchcut 14342 forced 66422 invalid 0 elapsed 7.95217
+goal 59 nodes 292557 total 864567 best 37 unreachable 0 guaranteed 68081 windowcut 259199 layercut 2979 matchcut 22988 forced 102499 invalid 0 elapsed 11.5498
+goal 61 nodes 71370 total 935937 best 37 unreachable 0 guaranteed 71214 windowcut 286418 layercut 3076 matchcut 24483 forced 111254 invalid 0 elapsed 12.4295
+goal 62 nodes 14721 total 950658 best 37 unreachable 0 guaranteed 72194 windowcut 291112 layercut 3131 matchcut 24654 forced 114372 invalid 0 elapsed 12.6115
+goal 117 nodes 15258 total 965916 best 37 unreachable 0 guaranteed 73125 windowcut 296304 layercut 3161 matchcut 25094 forced 116050 invalid 0 elapsed 12.7992
+goal 79 nodes 4376 total 970292 best 37 unreachable 0 guaranteed 73428 windowcut 297478 layercut 3177 matchcut 25115 forced 116756 invalid 0 elapsed 12.8576
+PROGRESS nodes 1000000 best 37 windowcut 306585
+goal 87 nodes 179758 total 1150050 best 37 unreachable 0 guaranteed 88593 windowcut 347545 layercut 3638 matchcut 29516 forced 140721 invalid 0 elapsed 15.1785
+goal 91 nodes 140607 total 1290657 best 37 unreachable 0 guaranteed 100955 windowcut 387127 layercut 4048 matchcut 33889 forced 161155 invalid 4 elapsed 16.8379
+goal 93 nodes 86966 total 1377623 best 37 unreachable 0 guaranteed 106888 windowcut 412743 layercut 4359 matchcut 36370 forced 173163 invalid 4 elapsed 17.8067
+goal 94 nodes 23236 total 1400859 best 37 unreachable 0 guaranteed 108455 windowcut 420404 layercut 4420 matchcut 36526 forced 177007 invalid 4 elapsed 18.0521
+goal 103 nodes 70597 total 1471456 best 37 unreachable 0 guaranteed 111515 windowcut 440796 layercut 4514 matchcut 37963 forced 181786 invalid 4 elapsed 18.8473
+PROGRESS nodes 2000000 best 37 windowcut 613425
+goal 107 nodes 1338936 total 2810392 best 37 unreachable 0 guaranteed 203267 windowcut 846329 layercut 8118 matchcut 73021 forced 373737 invalid 4 elapsed 34.7199
+goal 109 nodes 89208 total 2899600 best 37 unreachable 0 guaranteed 209427 windowcut 876133 layercut 8349 matchcut 75905 forced 380991 invalid 4 elapsed 35.8095
+PROGRESS nodes 3000000 best 37 windowcut 903507
+goal 110 nodes 228702 total 3128302 best 37 unreachable 0 guaranteed 225999 windowcut 936138 layercut 8906 matchcut 81223 forced 404448 invalid 4 elapsed 38.8419
+goal 124 nodes 80631 total 3208933 best 37 unreachable 0 guaranteed 231127 windowcut 965102 layercut 9063 matchcut 83193 forced 412750 invalid 4 elapsed 39.7931
+goal 122 nodes 311239 total 3520172 best 37 unreachable 0 guaranteed 255673 windowcut 1058770 layercut 10002 matchcut 90852 forced 446230 invalid 4 elapsed 43.6256
+goal 118 nodes 255394 total 3775566 best 39 unreachable 0 guaranteed 276483 windowcut 1134405 layercut 10433 matchcut 95384 forced 476358 invalid 4 elapsed 47.2772
+goal 31 nodes 25317 total 3800883 best 39 unreachable 0 guaranteed 277874 windowcut 1143941 layercut 10497 matchcut 95640 forced 480865 invalid 4 elapsed 47.59
+goal 121 nodes 13597 total 3814480 best 39 unreachable 0 guaranteed 278751 windowcut 1148363 layercut 10532 matchcut 96068 forced 482448 invalid 4 elapsed 47.7767
+PROGRESS nodes 4000000 best 39 windowcut 1213458
+goal 21 nodes 323391 total 4137871 best 39 unreachable 0 guaranteed 303331 windowcut 1268002 layercut 11666 matchcut 102587 forced 526067 invalid 4 elapsed 51.3889
+goal 37 nodes 150440 total 4288311 best 39 unreachable 0 guaranteed 313801 windowcut 1321502 layercut 12019 matchcut 106463 forced 540493 invalid 4 elapsed 53.0104
+goal 81 nodes 106714 total 4395025 best 39 unreachable 0 guaranteed 319977 windowcut 1359068 layercut 12328 matchcut 110134 forced 557268 invalid 4 elapsed 54.4095
+goal 82 nodes 477134 total 4872159 best 39 unreachable 0 guaranteed 373983 windowcut 1502052 layercut 14187 matchcut 121679 forced 619821 invalid 4 elapsed 61.0839
+PROGRESS nodes 5000000 best 39 windowcut 1546479
+goal 84 nodes 357388 total 5229547 best 39 unreachable 0 guaranteed 403327 windowcut 1625175 layercut 15484 matchcut 131141 forced 670675 invalid 4 elapsed 66.0149
+goal 19 nodes 639322 total 5868869 best 39 unreachable 0 guaranteed 478843 windowcut 1820456 layercut 17314 matchcut 145394 forced 753108 invalid 4 elapsed 74.631
+PROGRESS nodes 6000000 best 39 windowcut 1869648
+goal 88 nodes 311935 total 6180804 best 39 unreachable 0 guaranteed 505080 windowcut 1928581 layercut 18299 matchcut 154220 forced 797720 invalid 4 elapsed 79.0424
+goal 14 nodes 38709 total 6219513 best 39 unreachable 0 guaranteed 509228 windowcut 1942347 layercut 18380 matchcut 154552 forced 803768 invalid 4 elapsed 79.5463
+goal 13 nodes 376757 total 6596270 best 39 unreachable 0 guaranteed 546376 windowcut 2073644 layercut 19537 matchcut 164043 forced 844489 invalid 4 elapsed 84.8108
+goal 97 nodes 11932 total 6608202 best 39 unreachable 0 guaranteed 547267 windowcut 2077004 layercut 19580 matchcut 164351 forced 845486 invalid 4 elapsed 84.973
+goal 98 nodes 261376 total 6869578 best 39 unreachable 0 guaranteed 568628 windowcut 2150196 layercut 20179 matchcut 170998 forced 868600 invalid 4 elapsed 88.8527
+PROGRESS nodes 7000000 best 39 windowcut 2189922
+goal 100 nodes 163010 total 7032588 best 39 unreachable 0 guaranteed 582998 windowcut 2201749 layercut 20635 matchcut 174451 forced 884844 invalid 4 elapsed 90.7894
+goal 11 nodes 861794 total 7894382 best 39 unreachable 0 guaranteed 678372 windowcut 2477812 layercut 23772 matchcut 194917 forced 993253 invalid 4 elapsed 103.033
+PROGRESS nodes 8000000 best 39 windowcut 2505376
+PROGRESS nodes 9000000 best 41 windowcut 2807021
+goal 104 nodes 1901809 total 9796191 best 41 unreachable 0 guaranteed 843947 windowcut 3048569 layercut 30845 matchcut 242735 forced 1270131 invalid 4 elapsed 128.483
+goal 7 nodes 47136 total 9843327 best 41 unreachable 0 guaranteed 848386 windowcut 3065375 layercut 31027 matchcut 243119 forced 1277306 invalid 4 elapsed 129.206
+goal 112 nodes 70016 total 9913343 best 41 unreachable 0 guaranteed 853245 windowcut 3090229 layercut 31160 matchcut 244991 forced 1284810 invalid 4 elapsed 130.163
+PROGRESS nodes 10000000 best 41 windowcut 3115109
+goal 74 nodes 562165 total 10475508 best 41 unreachable 0 guaranteed 915653 windowcut 3256869 layercut 33220 matchcut 258818 forced 1355310 invalid 4 elapsed 137.838
+goal 35 nodes 273490 total 10748998 best 41 unreachable 0 guaranteed 935465 windowcut 3340512 layercut 33885 matchcut 266576 forced 1383744 invalid 4 elapsed 141.508
+PROGRESS nodes 11000000 best 41 windowcut 3406254
+goal 38 nodes 387904 total 11136902 best 41 unreachable 0 guaranteed 963295 windowcut 3453548 layercut 35016 matchcut 277632 forced 1422789 invalid 4 elapsed 147.026
+PROGRESS nodes 12000000 best 41 windowcut 3708536
+PROGRESS nodes 13000000 best 41 windowcut 3999657
+goal 41 nodes 2326248 total 13463150 best 41 unreachable 0 guaranteed 1162613 windowcut 4170039 layercut 43820 matchcut 331699 forced 1777829 invalid 4 elapsed 180.039
+PROGRESS nodes 14000000 best 41 windowcut 4317173
+PROGRESS nodes 15000000 best 41 windowcut 4569077
+goal 42 nodes 2366470 total 15829620 best 41 unreachable 0 guaranteed 1435097 windowcut 4768727 layercut 56040 matchcut 384665 forced 2075044 invalid 4 elapsed 215.126
+PROGRESS nodes 16000000 best 41 windowcut 4821909
+goal 44 nodes 1064321 total 16893941 best 41 unreachable 0 guaranteed 1540571 windowcut 5107682 layercut 63117 matchcut 419042 forced 2154670 invalid 4 elapsed 230.433
+goal 49 nodes 72725 total 16966666 best 41 unreachable 0 guaranteed 1543918 windowcut 5135867 layercut 63249 matchcut 421010 forced 2162905 invalid 4 elapsed 231.392
+PROGRESS nodes 17000000 best 41 windowcut 5146524
+goal 50 nodes 449919 total 17416585 best 41 unreachable 0 guaranteed 1583427 windowcut 5279812 layercut 64718 matchcut 430423 forced 2233717 invalid 4 elapsed 237.564
+goal 52 nodes 306405 total 17722990 best 41 unreachable 0 guaranteed 1610209 windowcut 5379052 layercut 65762 matchcut 438413 forced 2262576 invalid 4 elapsed 241.812
+goal 56 nodes 247518 total 17970508 best 41 unreachable 0 guaranteed 1630846 windowcut 5461808 layercut 66406 matchcut 444408 forced 2286144 invalid 4 elapsed 245.328
+PROGRESS nodes 18000000 best 41 windowcut 5474207
+goal 28 nodes 617125 total 18587633 best 41 unreachable 0 guaranteed 1710115 windowcut 5651927 layercut 68653 matchcut 458021 forced 2351713 invalid 4 elapsed 253.365
+PROGRESS nodes 19000000 best 41 windowcut 5790712
+goal 26 nodes 790732 total 19378365 best 41 unreachable 0 guaranteed 1814614 windowcut 5896050 layercut 70512 matchcut 476597 forced 2446163 invalid 4 elapsed 264.862
+goal 25 nodes 327969 total 19706334 best 41 unreachable 0 guaranteed 1842339 windowcut 6011045 layercut 71294 matchcut 484352 forced 2488172 invalid 4 elapsed 269.447
+PROGRESS nodes 20000000 best 41 windowcut 6110729
+goal 22 nodes 602321 total 20308655 best 41 unreachable 0 guaranteed 1915667 windowcut 6201188 layercut 73580 matchcut 498378 forced 2555611 invalid 4 elapsed 278.19
+goal 67 nodes 15801 total 20324456 best 41 unreachable 0 guaranteed 1917798 windowcut 6205558 layercut 73647 matchcut 498506 forced 2557610 invalid 4 elapsed 278.416
+goal 69 nodes 117993 total 20442449 best 41 unreachable 0 guaranteed 1926914 windowcut 6245097 layercut 74030 matchcut 502542 forced 2573383 invalid 4 elapsed 280.048
+goal 70 nodes 43731 total 20486180 best 41 unreachable 0 guaranteed 1931840 windowcut 6259233 layercut 74232 matchcut 502881 forced 2580073 invalid 4 elapsed 280.619
+goal 73 nodes 140738 total 20626918 best 41 unreachable 0 guaranteed 1941869 windowcut 6308534 layercut 74720 matchcut 506939 forced 2599433 invalid 6 elapsed 282.469
+PROGRESS nodes 21000000 best 41 windowcut 6435784
+goal 76 nodes 380256 total 21007174 best 41 unreachable 0 guaranteed 1981032 windowcut 6438203 layercut 76044 matchcut 517194 forced 2646764 invalid 6 elapsed 287.37
+goal 64 nodes 55940 total 21063114 best 41 unreachable 0 guaranteed 1985851 windowcut 6460408 layercut 76349 matchcut 517787 forced 2654565 invalid 6 elapsed 288.021
+goal 1 nodes 40798 total 21103912 best 41 unreachable 0 guaranteed 1990240 windowcut 6476735 layercut 76507 matchcut 518148 forced 2659004 invalid 6 elapsed 288.514
+goal 32 nodes 70688 total 21174600 best 41 unreachable 0 guaranteed 1994511 windowcut 6500383 layercut 76864 matchcut 519871 forced 2664679 invalid 6 elapsed 289.475
+goal 16 nodes 238446 total 21413046 best 41 unreachable 0 guaranteed 2020725 windowcut 6576591 layercut 77586 matchcut 526074 forced 2688792 invalid 6 elapsed 292.842
+goal 8 nodes 305491 total 21718537 best 41 unreachable 0 guaranteed 2054550 windowcut 6676025 layercut 78372 matchcut 533160 forced 2719140 invalid 6 elapsed 296.737
+PROGRESS nodes 22000000 best 41 windowcut 6763178
+goal 4 nodes 341304 total 22059841 best 41 unreachable 0 guaranteed 2094828 windowcut 6784485 layercut 79609 matchcut 541918 forced 2749722 invalid 6 elapsed 301.48
+goal 2 nodes 46296 total 22106137 best 41 unreachable 0 guaranteed 2100520 windowcut 6801400 layercut 79742 matchcut 542355 forced 2756441 invalid 6 elapsed 302.089
+EXHAUSTED all template subsets for requested goals; nodes 22106137 max 41
+Exit 0 elapsed 302.21585876100016

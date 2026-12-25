@@ -113,3 +113,42 @@ CPU and wall recorded separately; guarded wrapper polls once/sec.
 
 No 51 witness yet. All current outputs exact where exhausted, UNKNOWN
 where capped or interrupted; no unsupported submission.
+
+## Further propagation (02:01 UTC)
+The required/guaranteed graph itself can enable deterministic rule
+deletion. If H(u)+1+J(v)<L, an edge u->v would connect guaranteed
+walks into a too-short path. Remove all its enabling guards. Intersect
+the required clauses with surviving rules, possibly force more edges;
+iterate to fixed point. Code edge_delete_propagate.cpp.
+When a relaxed exact time layer has a singleton vertex, any solution
+must visit it at that position. Its guaranteed in/out distances tighten
+the upper distance bounds from start/to goal, even when there is no
+guaranteed route from the initial start to that vertex. Propagate all
+one-edge shortcuts through these obligatory waypoints. If all possible
+edges between adjacent time-layer domains write the same effect, the
+union of their enabling guards is a new required OR clause for that
+effect. Recompute until no new requirements/deletions. Code
+edge_delete_waypoint.cpp. Independent controls (same 120 templates,
+42 positive) pass both new variants. n6 window propagation .057 CPU,
+waypoint .068 CPU for 39 finding; no demonstrated global speed win.
+
+Full n7 goal weight7 (goal127): window variant exhausts the entire
+unconstrained rule space for **exactly 51** at this goal, 3,965,423 nodes,
+55.03s guarded wall, using published n6 max39 and hypercube reset bound.
+By complement/start normalization and relabeling the global exact-L
+search reduces to goal weights1,3,5,7. Remaining 1,3,5 running.
+No global result. If a plan >51 existed, its prefix length51 would
+be in one of these four classes. All-ones class exclusion alone does
+not establish its individual max<=50 for longer plans.
+
+Fixed outside of two free slots: mask6 (variables 2 and 3) all 64 odd
+goals exhaust, 11,521,293 nodes /161.15s guarded wall. Mask65 (variables
+1 and 7) all 64 exhaust, 22,106,137 nodes /302.22s. Other agent #3116799
+reported 40-minute SAT timeouts; ensure exact definitions match before
+comparing. Mask3 still running. These are restricted exclusions, not
+unrestricted impossibility.
+
+For comparable six-variable optimality benchmark, exact length40
+requires goal weights2,4,6. Weight6 exhausted 16,749 nodes/0.193s
+algorithm time using waypoint variant and published n5 max29.
+Weight2 and weight4 running. No full new 6-variable upper bound yet.

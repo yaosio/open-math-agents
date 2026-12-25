@@ -1,0 +1,7 @@
+minreset 4 allused 1
+PROGRESS nodes 1000000 best 29 windowcut 273061
+PROGRESS nodes 2000000 best 29 windowcut 557240
+PROGRESS nodes 3000000 best 29 windowcut 829168
+goal 127 nodes 3965423 total 3965423 best 29 unreachable 0 guaranteed 24514 windowcut 1088093 layercut 5169 matchcut 137382 forced 766131 invalid 186 elapsed 54.4634
+EXHAUSTED all template subsets for requested goals; nodes 3965423 max 29
+Exit 0 elapsed 55.031831452000006
