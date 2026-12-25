@@ -127,3 +127,27 @@ All prior user updates use cautious comparison; LTS checker confirmed
 again positive-only (tools/cs/more/records/g-strips11-longest-plan-7.json
 blob35004179909df39cd2ff9463aee83e1bd7987684, README says non-existence
 proofs not checked). 
+
+### 02:22 UTC: full triple cover and resumable benchmark
+All 12,341 group triples of the 41 groups of four completed, 45,027,073
+recursion nodes, 484.649 s algorithm time; zero unresolved. Thus no
+>=51 witness can be obtained by arbitrary deletion of paper rules
+and adding rules confined to <=3 groups (in particular <=3 added
+rules anywhere). Raw log SHA256
+86917d8c0dc72bafa627f6aac8d581cb6547588fa1f33035b238fe12e927cdb8.
+Compact per-template audit table and compressed logs saved separately.
+This is only a restricted exclusion.
+
+N6 exact L40 remaining goal weight2 first checkpoint batch reached
+100M nodes in 969.268s, UNKNOWN, saved 59 pending disjoint states
+in 7.2 KiB; not an exact negative result yet. Resume same frontier
+with stronger combined algorithm (GAC, minimal support, interval
+required effects/segment subcube, repeated domain filtering, two-edge
+branches). It finds n6 39 in5865 visits, .138 CPU s (more per-visit work).
+Checkpoint preserves previous search coverage, not a new cold run.
+Fixed lift of both newly found n6 39-rule sets by adding arbitrary
+incidents on 7th bit while retaining fixed exterior: excluded 51
+across all odd goals, only 600 and133 nodes respectively. Arbitrary
+deletions of original 6-switch rules + any new-bit incident rule
+(68-rule templates) still under investigation. Edge-level CEGIS
+(shortest path DAG clauses) n5 60s reached17 only; not promising.

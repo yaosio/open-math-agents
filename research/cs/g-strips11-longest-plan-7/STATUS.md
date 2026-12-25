@@ -52,3 +52,6 @@ Exact all <=2 nonpaper-rule additions + arbitrary original deletions excluded in
 
 ### 02:18 UTC
 Pair group coverage complete 861/861 exact (all extra rules in at most2 groups), triple coverage >6,775/12,341, no unresolved so far. Full n7 1/3/5 and independent guided variants continue; best49, no51. Minimal-support exclusive-edge cuts and guaranteed mutual-radius ball packing explored; 120 independent small template controls for minimal, memo, two-cut passed. Comparable n6 length40 benchmark weight2 74M checkpoint nodes, weight4/6 exact excluded. User asked negative submission route: confirmed no legitimate checker path. No new LTS note after #3117184 yet; readback confirmed. 
+
+### 02:22 UTC
+Triple group cover complete 12,341/12,341 exact, 45,027,073 nodes/484.649s, no51; all extra rules in <=3 groups excluded. N6 length40 weight2 checkpoint1 100M visited, 59 pending states saved, UNKNOWN, resumed with combined stronger variant without losing prior coverage. Other two weight classes exact excluded. Fixed lifts of both newly found6-switch records excluded, deletable 68-rule lifts now running. Active full goal1/3/5 n7, no51. 
