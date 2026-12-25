@@ -1,0 +1,7 @@
+2000 independent scalar equality tests passed
+100 score 123 scalar 4.28207e-05 bitset 3.2292e-05 ratio 1.32605
+250 score 293 scalar 0.000331573 bitset 0.000289915 ratio 1.14369
+500 score 610 scalar 0.00160127 bitset 0.000363718 ratio 4.4025
+1000 score 1177 scalar 0.00719984 bitset 0.0012205 ratio 5.8991
+2000 score 2392 scalar 0.0246701 bitset 0.00207862 ratio 11.8685
+4000 score 4769 scalar 0.130843 bitset 0.00545179 ratio 24

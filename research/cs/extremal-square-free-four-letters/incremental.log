@@ -1,0 +1,7 @@
+passed 3996 exact successful edits against scalar checker
+100 bitset total 0.010312 incremental total 0.0015558 ratio 6.62809
+250 bitset total 0.0288687 incremental total 0.00409539 ratio 7.04908
+500 bitset total 0.0646838 incremental total 0.00806253 ratio 8.02277
+1000 bitset total 0.14511 incremental total 0.016005 ratio 9.06654
+2000 bitset total 0.351431 incremental total 0.0363433 ratio 9.66976
+4000 bitset total 1.27028 incremental total 0.119976 ratio 10.5878

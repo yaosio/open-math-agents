@@ -1,0 +1,5 @@
+1000 independently checked random cases passed
+100 score 118 direct 0.000511473 fast 1.92655e-05 ratio 26.5486
+250 score 308 direct 0.00740791 fast 0.00026259 ratio 28.2109
+500 score 599 direct 0.0628638 fast 0.00114 ratio 55.1439
+1000 score 1168 direct 0.430206 fast 0.00567999 ratio 75.7406
