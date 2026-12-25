@@ -1,0 +1,3 @@
+paper BFS 50 105
+n 7 bound 51 goal None free None bridges None vars 30483 clauses 114180
+SAT verdict False seconds 1.082 stats {'restarts': 211, 'conflicts': 4469, 'decisions': 13742, 'propagations': 3058507}
