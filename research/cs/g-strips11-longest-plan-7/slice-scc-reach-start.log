@@ -1,0 +1,12 @@
+edge39.rules
+slice reach classes 4 minimal masks 24 of 4096
+strong max 20 residual unordered slice pairs 36 sum cut 12 union DAG cut 12 remaining after SCC bound 24 remaining unordered slice pairs 19 quotient guard patterns 328 surviving 199 raw guards 12789600 surviving 8511362 minimal guard pairs 9709 evaluated minimal graphs 9709 starts 318311 max checked 39 max bound 84 seconds 0.280301
+EXACT no51 for every pivot guard and all endpoints
+edge39-alt.rules
+slice reach classes 4 minimal masks 24 of 4096
+strong max 20 residual unordered slice pairs 36 sum cut 12 union DAG cut 12 remaining after SCC bound 24 remaining unordered slice pairs 19 quotient guard patterns 328 surviving 199 raw guards 12789600 surviving 8511362 minimal guard pairs 9709 evaluated minimal graphs 9709 starts 317401 max checked 39 max bound 84 seconds 0.271408
+EXACT no51 for every pivot guard and all endpoints
+beam39.rules
+slice reach classes 4 minimal masks 16 of 4096
+strong max 22 residual unordered slice pairs 21 sum cut 6 union DAG cut 6 remaining after SCC bound 15 remaining unordered slice pairs 14 quotient guard patterns 295 surviving 249 raw guards 7993500 surviving 5875775 minimal guard pairs 4222 evaluated minimal graphs 4222 starts 173759 max checked 40 max bound 90 seconds 0.199884
+EXACT no51 for every pivot guard and all endpoints

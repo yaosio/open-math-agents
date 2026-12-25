@@ -1,0 +1,6 @@
+edge39.rules core rules 18 counts [8, 2, 8, 28, 4, 82, 8, 2, 2, 28, 2, 28] distinct core supergraphs same reachability 58984497152 distinct 7-bit graph lift family 34964928308796850000000 saturation graph valid reach True
+greedy minimal core rules 18 counts [8, 2, 8, 28, 4, 82, 8, 2, 2, 28, 2, 28] distinct supergraphs 58984497152 distinct seven graphs 34964928308796850000000
+edge39-alt.rules core rules 19 counts [8, 28, 8, 2, 4, 82, 8, 2, 2, 28, 2, 10] distinct core supergraphs same reachability 21065891840 distinct 7-bit graph lift family 11939243812759900000000 saturation graph valid reach True
+greedy minimal core rules 18 counts [8, 28, 8, 2, 4, 82, 8, 2, 2, 28, 2, 28] distinct supergraphs 58984497152 distinct seven graphs 34964928308796850000000
+beam39.rules core rules 18 counts [4, 2, 82, 2, 8, 28, 1, 82, 4, 10, 4, 82] distinct core supergraphs same reachability 316176465920 distinct 7-bit graph lift family 191343282458638535680000 saturation graph valid reach True
+greedy minimal core rules 18 counts [4, 2, 82, 2, 8, 28, 1, 82, 4, 10, 4, 82] distinct supergraphs 316176465920 distinct seven graphs 191343282458638535680000
