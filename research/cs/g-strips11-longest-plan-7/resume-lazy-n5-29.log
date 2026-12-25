@@ -1,0 +1,7 @@
+n 5 bound 29 goal 1 free None bridges None vars 2319 clauses 13795
+BEST 7 iterations 1
+BEST 13 iterations 5
+BEST 29 iterations 7
+SAT verdict True elapsed 262.072 iterations 7 lazy edges 105 BFS 29 actions 16 goal 1
+-1>-2 -1>-3 +1>+2 +1>+3 -2>-1 +2>+1 +2>-5 -3>-1 +3>+1 +3>+4 -4>-3 +4>+1 +4>+5 -5>+2 +5>+1 +5>-4
+Exit 0 elapsed 262.15470435000003

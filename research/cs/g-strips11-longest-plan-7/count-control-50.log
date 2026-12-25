@@ -1,0 +1,6 @@
+paper BFS 50 105
+flip count template [7, 6, 6, 9, 8, 7, 7]
+n 7 bound 50 goal 105 free None bridges None vars 17396 clauses 92430
+SAT verdict True seconds 0.389 stats {'restarts': 0, 'conflicts': 20, 'decisions': 400, 'propagations': 31933}
+BFS verified distance 50 actions 20 goal 105 reachable 104
+-1>-6 +1>+2 -2>-4 +2>+3 +2>-7 -3>-2 +3>+4 -4>-3 -4>-5 +4>+3 +4>+5 -5>-1 -5>-4 +5>+4 +5>+6 -6>-5 +6>+7 -7>+1 +7>+3 +7>+6

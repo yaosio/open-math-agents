@@ -1,0 +1,4 @@
+paper exact distance 50
+source-only (Fraction(134, 1), 433)
+matching (Fraction(132, 1), 433)
+rational certificates 78 /80 below51 77 all-used BFS comparisons 75
