@@ -94,3 +94,6 @@ Goal31 batch3 cap51,855,150 visits, saved66 frontier states, resumed batch4 opti
 
 ### 03:57 UTC
 User asked about multiple cores; already parallel across independent goals. New exact two-worker work-balanced scheduler validated, guided g7 fast batch capped72,392,250 visits/3619 frontier states, resumed same frontier parallel (no duplicate). See SEARCH-SPEEDUPS.md. Terminal checkpoint transfer controls pass; guided31 h4 converted portfolio active. Restricted guard-budget and bridge patterns tested (budget22/20 both capped8M UNKNOWN), exact local hitting-set cache 200k byte-identical 17% CPU reduction; see GUARD-BUDGET.md. Label reuse production-like same200k checkpoint another4.5% CPU reduction. No qualifying51.
+
+### 04:02 UTC
+Monotone batch3 cap29,370,145/29,806,501 visited, saved47/78 exact frontier states, resumed with capacity solver. Global goal7 batch4 cap70,144,652 saved114 states, resumed batch5 reuse-label native. Parallel same-work benchmark 1→2 workers wall13.078→9.954s identical output hashes (~24% less; user notified). No51. Paper50's 311,364 shortest words share one count vector; lift49 also unique vector. New exact count-profile Hall propagation validated 104 independently generated witnesses; four candidate normalized51 profiles from incrementing one count. See COUNT-PROFILES.md.

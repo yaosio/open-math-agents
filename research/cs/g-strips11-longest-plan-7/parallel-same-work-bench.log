@@ -1,0 +1,2 @@
+workers 1 jobs 4 node cap per job 100000 wall 13.078 user CPU 8.924 system CPU 0.052 output hash 22fe904d827d0ca9429c8fa9324c56dfaa32c847470855682330d2c7970476c6
+workers 2 jobs 4 node cap per job 100000 wall 9.954 user CPU 8.804 system CPU 0.012 output hash 22fe904d827d0ca9429c8fa9324c56dfaa32c847470855682330d2c7970476c6
