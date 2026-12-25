@@ -1,0 +1,25 @@
+goal 22 initial 110 EXACT nodes 1 best 0 elapsed 0.008150551999278832
+core 22 from 110 to 38
+goal 50 initial 110 EXACT nodes 1 best 0 elapsed 0.7104095869999583
+core 50 from 110 to 38
+goal 67 initial 118 EXACT nodes 1 best 0 elapsed 1.3663104729985207
+core 67 from 118 to 35
+goal 69 initial 118 EXACT nodes 1 best 0 elapsed 2.076194272000066
+core 69 from 118 to 38
+goal 73 initial 118 EXACT nodes 1 best 0 elapsed 2.9367569149999326
+core 73 from 118 to 27
+goal 79 initial 118 EXACT nodes 1 best 0 elapsed 3.573973257000034
+core 79 from 118 to 20
+goal 81 initial 118 EXACT nodes 1 best 0 elapsed 4.380020427999625
+core 81 from 118 to 49
+goal 82 initial 110 EXACT nodes 1 best 0 elapsed 5.210226285998942
+core 82 from 110 to 41
+goal 87 initial 118 EXACT nodes 1 best 0 elapsed 5.958180134999566
+core 87 from 118 to 25
+goal 91 initial 118 EXACT nodes 1 best 0 elapsed 6.942731254999671
+core 91 from 118 to 27
+goal 93 initial 118 EXACT nodes 1 best 0 elapsed 7.590372602999196
+core 93 from 118 to 23
+goal 118 initial 110 EXACT nodes 1 best 0 elapsed 8.34641972099962
+core 118 from 110 to 41
+DONE 12 exact cores 9.150802999998632
