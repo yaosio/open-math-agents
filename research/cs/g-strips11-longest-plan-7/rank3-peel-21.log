@@ -1,0 +1,17 @@
+AUT 21 size 4
+BEST 9 type 21 graph 9993364
+BEST 10 type 21 graph 9993372
+BEST 11 type 21 graph 39488340
+BEST 12 type 21 graph 39492923
+BEST 13 type 21 graph 93862704
+BEST 14 type 21 graph 93862995
+BEST 15 type 21 graph 95406537
+BEST 16 type 21 graph 300952080
+BEST 17 type 21 graph 302495475
+BEST 18 type 21 graph 309382194
+BEST 19 type 21 graph 310365843
+BEST 20 type 21 graph 438752895
+BEST 21 type 21 graph 524343180
+BEST 22 type 21 graph 527145836
+PART 21 count 1069878150 dag 2588476 functional 511062 freebit 27209859 goalcut 222188118 envcut 18253452 refined 25709786 refinedqueries 829692227 capcut 117049701 capqueries 3322656233 goalqueries 278267135 symmetry 644691357 checked 11676339 observed 22 seconds 96.5045
+DONE 21 22 graphs 1069878150 dag 2588476 functional 511062 freebit 27209859 goalcut 222188118 envcut 18253452 refined 25709786 refinedqueries 829692227 capcut 117049701 capqueries 3322656233 goalqueries 278267135 symmetry 644691357 checked 11676339 centers 38979937 skips 239287198 observed 22 seconds 96.5069

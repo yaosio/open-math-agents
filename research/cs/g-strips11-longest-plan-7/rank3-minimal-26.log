@@ -1,0 +1,12 @@
+AUT 26 size 8
+BEST 9 type 26 graph 448210135
+BEST 10 type 26 graph 448210346
+BEST 12 type 26 graph 448210356
+BEST 14 type 26 graph 448278202
+BEST 15 type 26 graph 455679135
+BEST 16 type 26 graph 547241331
+BEST 17 type 26 graph 552154657
+BEST 18 type 26 graph 2054941422
+BEST 19 type 26 graph 3589087677
+PART 26 count 3995964500 dag 16682 functional 113203 freebit 1465246 goalcut 2201262099 envcut 5177113 refined 5259899 refinedqueries 116445223 capcut 3603266 capqueries 136089405 goalqueries 64131715 symmetry 1774401478 checked 4665514 observed 19 seconds 23.5634
+DONE 26 27 graphs 3995964500 dag 16682 functional 113203 freebit 1465246 goalcut 2201262099 envcut 5177113 refined 5259899 refinedqueries 116445223 capcut 3603266 capqueries 136089405 goalqueries 64131715 symmetry 1774401478 checked 4665514 centers 10329281 skips 53802434 observed 19 seconds 23.565

@@ -1,0 +1,5 @@
+AUT 0 size 8
+BEST 11 type 0 graph 28636358
+BEST 12 type 0 graph 28680607
+PART 0 count 57630125 dag 193858 functional 95368 freebit 780404 goalcut 8270210 envcut 240593 refined 469087 refinedqueries 12370015 capcut 3282337 capqueries 81342286 goalqueries 275549 symmetry 44292619 checked 5649 observed 12 seconds 1.95646
+DONE 0 1 graphs 57630125 dag 193858 functional 95368 freebit 780404 goalcut 8270210 envcut 240593 refined 469087 refinedqueries 12370015 capcut 3282337 capqueries 81342286 goalqueries 275549 symmetry 44292619 checked 5649 centers 25259 skips 250290 observed 12 seconds 1.95755

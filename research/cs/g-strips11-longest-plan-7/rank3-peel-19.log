@@ -1,0 +1,17 @@
+AUT 19 size 4
+BEST 7 type 19 graph 10290873
+BEST 10 type 19 graph 10291495
+BEST 11 type 19 graph 10292011
+BEST 12 type 19 graph 10292873
+BEST 13 type 19 graph 10308457
+BEST 14 type 19 graph 10308458
+BEST 16 type 19 graph 10308528
+BEST 17 type 19 graph 12768018
+BEST 18 type 19 graph 98359855
+BEST 20 type 19 graph 105884592
+BEST 21 type 19 graph 445570410
+BEST 22 type 19 graph 541982413
+BEST 23 type 19 graph 965626178
+BEST 25 type 19 graph 965716642
+PART 19 count 1069878150 dag 2543718 functional 508179 freebit 27579634 goalcut 114258334 envcut 17810043 refined 27180338 refinedqueries 829163443 capcut 113966473 capqueries 3218930663 goalqueries 239474894 symmetry 756406728 checked 9624703 observed 25 seconds 60.6199
+DONE 19 20 graphs 1069878150 dag 2543718 functional 508179 freebit 27579634 goalcut 114258334 envcut 17810043 refined 27180338 refinedqueries 829163443 capcut 113966473 capqueries 3218930663 goalqueries 239474894 symmetry 756406728 checked 9624703 centers 31517927 skips 207956967 observed 25 seconds 60.6209

@@ -1,0 +1,4 @@
+30 goal-prefixes 544 nonempty 544 raw upper summed boxes 1999835136 max 8785296 hist Counter({7: 544})
+35 goal-prefixes 738 nonempty 738 raw upper summed boxes 14284970528 max 106250000 hist Counter({8: 384, 7: 326, 9: 28})
+36 goal-prefixes 648 nonempty 648 raw upper summed boxes 7445852032 max 43520000 hist Counter({7: 344, 8: 304})
+37 goal-prefixes 786 nonempty 786 raw upper summed boxes 60032811300 max 645141024 hist Counter({8: 578, 9: 152, 7: 56})

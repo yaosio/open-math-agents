@@ -1,0 +1,20 @@
+AUT 23 size 2
+BEST 9 type 23 graph 215202269
+BEST 10 type 23 graph 215202277
+BEST 11 type 23 graph 215202381
+BEST 12 type 23 graph 215202394
+BEST 13 type 23 graph 215210422
+BEST 14 type 23 graph 215212072
+BEST 15 type 23 graph 215213434
+BEST 16 type 23 graph 215220955
+BEST 17 type 23 graph 215221613
+BEST 18 type 23 graph 215225303
+BEST 19 type 23 graph 215647947
+BEST 20 type 23 graph 217541821
+BEST 21 type 23 graph 217545511
+BEST 22 type 23 graph 221013428
+BEST 23 type 23 graph 800084964
+BEST 24 type 23 graph 800093233
+BEST 26 type 23 graph 802985061
+PART 23 count 1577016375 dag 56646 functional 349094 freebit 1438417 goalcut 1532080053 envcut 5659746 refined 7736665 refinedqueries 99892613 capcut 5179622 capqueries 123491950 goalqueries 27960028 symmetry 22468161 checked 2047971 observed 26 seconds 93.7724
+DONE 23 24 graphs 1577016375 dag 56646 functional 349094 freebit 1438417 goalcut 1532080053 envcut 5659746 refined 7736665 refinedqueries 99892613 capcut 5179622 capqueries 123491950 goalqueries 27960028 symmetry 22468161 checked 2047971 centers 3295821 skips 24664207 observed 26 seconds 93.778

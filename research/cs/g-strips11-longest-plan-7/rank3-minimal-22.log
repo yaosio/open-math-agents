@@ -1,0 +1,13 @@
+AUT 22 size 4
+BEST 12 type 22 graph 116458183
+BEST 13 type 22 graph 116459025
+BEST 15 type 22 graph 116469511
+BEST 16 type 22 graph 180390554
+BEST 17 type 22 graph 217530693
+BEST 18 type 22 graph 217531351
+BEST 19 type 22 graph 482484262
+BEST 20 type 22 graph 797907441
+BEST 21 type 22 graph 911429984
+BEST 22 type 22 graph 911452620
+PART 22 count 1577016375 dag 28530 functional 166271 freebit 1324731 goalcut 1391753333 envcut 3940913 refined 5354267 refinedqueries 78192226 capcut 2951187 capqueries 91623706 goalqueries 29727528 symmetry 168712671 checked 2784472 observed 22 seconds 67.3796
+DONE 22 23 graphs 1577016375 dag 28530 functional 166271 freebit 1324731 goalcut 1391753333 envcut 3940913 refined 5354267 refinedqueries 78192226 capcut 2951187 capqueries 91623706 goalqueries 29727528 symmetry 168712671 checked 2784472 centers 4565666 skips 25161862 observed 22 seconds 67.3871

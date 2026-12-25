@@ -1,0 +1,18 @@
+AUT 29 size 12
+BEST 10 type 29 graph 93393871
+BEST 11 type 29 graph 93398046
+BEST 13 type 29 graph 93398167
+BEST 14 type 29 graph 93437629
+BEST 16 type 29 graph 253655141
+BEST 17 type 29 graph 387454706
+BEST 18 type 29 graph 388341068
+BEST 19 type 29 graph 388900147
+BEST 21 type 29 graph 388902089
+BEST 22 type 29 graph 389172128
+BEST 23 type 29 graph 2011497184
+BEST 24 type 29 graph 3583737922
+BEST 25 type 29 graph 3584149950
+BEST 27 type 29 graph 3584274891
+BEST 28 type 29 graph 3584276831
+PART 29 count 3995964500 dag 9654 functional 71542 freebit 533423 goalcut 1014405170 envcut 2233844 refined 2275585 refinedqueries 47180491 capcut 1377249 capqueries 53393871 goalqueries 24143949 symmetry 2973425931 checked 1632102 observed 28 seconds 14.2709
+DONE 29 30 graphs 3995964500 dag 9654 functional 71542 freebit 533423 goalcut 1014405170 envcut 2233844 refined 2275585 refinedqueries 47180491 capcut 1377249 capqueries 53393871 goalqueries 24143949 symmetry 2973425931 checked 1632102 centers 2686487 skips 21457462 observed 28 seconds 14.2737

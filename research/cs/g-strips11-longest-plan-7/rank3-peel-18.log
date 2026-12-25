@@ -1,0 +1,14 @@
+AUT 18 size 4
+BEST 10 type 18 graph 20779043
+BEST 14 type 18 graph 20779889
+BEST 15 type 18 graph 93511131
+BEST 16 type 18 graph 93607249
+BEST 17 type 18 graph 93720329
+BEST 18 type 18 graph 95706990
+BEST 20 type 18 graph 95762863
+BEST 22 type 18 graph 95831300
+BEST 23 type 18 graph 312017105
+BEST 24 type 18 graph 523292994
+BEST 26 type 18 graph 526958107
+PART 18 count 1069878150 dag 2510842 functional 500877 freebit 27535582 goalcut 157745952 envcut 19427057 refined 30342304 refinedqueries 797173477 capcut 110309831 capqueries 3175776940 goalqueries 172239467 symmetry 714594762 checked 6910943 observed 26 seconds 66.418
+DONE 18 19 graphs 1069878150 dag 2510842 functional 500877 freebit 27535582 goalcut 157745952 envcut 19427057 refined 30342304 refinedqueries 797173477 capcut 110309831 capqueries 3175776940 goalqueries 172239467 symmetry 714594762 checked 6910943 centers 17898135 skips 154341332 observed 26 seconds 66.4199

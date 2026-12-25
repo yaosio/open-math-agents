@@ -109,3 +109,91 @@ All results are ordinary exact computational work, not a global
 51-impossibility proof. Goal cap files are regenerable using the
 topology input and Python script, so the large derived table is not
 needed in the archive.
+
+## Reach-minimal representative reduction; large-bin domain solver
+
+Given any reachable pair at distance >=51, repeatedly delete any action
+whose deletion preserves reachability. Distances cannot decrease. The
+result is inclusion-minimal for reaching this endpoint pair. Every selected
+action is the *only* enabled rule for its effect at some step on every
+plan, including every geodesic of this minimal graph; otherwise that plan
+would survive the deletion. Thus the number of selected rules in a row
+is a lower bound on its effect occurrence count. Compare with the upper
+caps above, including the opposite-sign cap plus at most one for the
+goal sign. Deletion can split weak conditional bins but cannot merge
+them, so the complement-incidence cycle rank cannot increase if still
+connected. If connected and rank stays equal, the bin partition and its
+bridgeless topology are unchanged. A disconnected minimal graph or
+rank<=2 graph has already been proved impossible. This is why the
+rank-three proof may restrict to reach-minimal graphs without omitting
+a possible witness of the original family. For any distance >=51,
+an odd distance >=51 can be chosen (a length-51 subpath of a shortest
+path), then minimized. It is not correct to report minimal-only
+measurement as an identical full raw-graph scan.
+
+On topology 0, restricting to reach-minimal candidates reduces the
+complete enumeration to 0.230s, just 616 final graph candidates and
+785 reverse centers. Compared with 347.624s original all-graph scan,
+roughly 1,510x wall speed in proving the same no-51 statement via the
+rank-reduction argument. For the two-way peeling refinement alone,
+same raw-graph case reached only 5,649 check graphs and 25,259 centers,
+but overhead made it 1.958s, slightly slower than SIMD caps alone.
+
+For big bins, explicitly constructing all local configurations is
+unreasonable (type37 has 1.274 billion possible connected six-sign
+bin configurations). Instead enumerate all small-bin configurations,
+precompute remaining goals using an optimistic unknown bin cap, and
+restrict each large-bin row by the fixed opposite sign's occurrence
+cap plus one. Enumerate only one representative of each (small-bin
+prefix, goal) under exact signed incidence automorphisms. Starts are
+all odd-distance parity candidates; any variable with nonfinal cap
+zero must start opposite its goal because all variables change.
+
+Search each remaining row-domain product without storing it:
+* the intersection of allowed transitions per unassigned row is a
+  lower graph, the union an upper graph. Any start candidate outside
+  upper reverse reach or inside lower reverse ball of radius 50 is
+  impossible. Fewer than 52 upper-reachable states cannot support a
+  geodesic of length 51.
+* Each selected essential rule must have an exclusive enabled
+  transition with both endpoints in upper reverse reach.
+* For a shortest path of length >=51 traced backwards from goal,
+  the state at distance t cannot lie in the lower graph's reverse
+  ball of radius t-1. The path has distinct states and alternating
+  parity. Count eligible states of each parity; if there are fewer
+  than the number of remaining slots t..51, the entire row subtree
+  is impossible. This is a cheap necessary Hall/slot bound.
+* A fixed selected rule is redundant if every transition it solely
+  enables is reproducible with a three-flip macro: flip another bit,
+  use an alternative guard for the desired effect, restore the
+  other bit. Bitset shifts test all unique source states at once.
+  The path uses only lower graph transitions excluding the rule.
+  Redundancy persists under every completion; a minimal graph
+  cannot contain this rule.
+
+699 independent random reach-minimal path tests and 360 independent
+three-flip macro redundancy tests passed. The already-validated
+goal-envelope, full exact computations and this additional
+minimal representative argument now exclude **all 38 rank-three
+bridgeless incidence topologies**. Their raw connected-bin graph
+counts sum to 1,029,809,283,490 (topology representative counts, not
+global labeled counts). First thirty types' partition counters
+account for 36,806,455,365 raw graphs. Eight large-bin types were
+covered by 14,915 signed-orbit endpoint boxes, a total overlapping
+raw domain upper of 15,429,586,068, using 146,922,412 actual row
+nodes. Every box was exhausted and its explicit partition weight
+audited; no 51. Most extreme type37 (796,439,731,250 raw graphs)
+was reduced to 76 goal-prefix orbit boxes and 15,950,157 row nodes
+in 12.669s wall. This is a complete restricted topology result,
+NOT a global solution. The rank-three incidence cases with bridges
+are still open and must not be claimed covered.
+
+Separate new general consequence: a bridge variable flips at most
+once in each direction on any geodesic. In a reach-minimal graph,
+each of its two rows therefore has at most one selected action.
+The exact count for the 145 still-unresolved bridged rank-three
+topology shapes drops from 228,980,107,924,369,323,860 raw connected
+configurations to 80,793,085,604,231,798 with the bridge-minimal rule
+(about 2,834x smaller, still far too many to scan). See
+incidence_bridge_minimal_counts.py. Further structural bridge-block
+or phase reasoning is needed.

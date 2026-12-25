@@ -1,0 +1,16 @@
+AUT 27 size 4
+BEST 10 type 27 graph 415931449
+BEST 11 type 27 graph 415931515
+BEST 12 type 27 graph 416016333
+BEST 14 type 27 graph 416310486
+BEST 16 type 27 graph 417029027
+BEST 18 type 27 graph 422449659
+BEST 19 type 27 graph 544430085
+BEST 20 type 27 graph 544430152
+BEST 21 type 27 graph 544543044
+BEST 23 type 27 graph 547556814
+BEST 24 type 27 graph 547692419
+BEST 25 type 27 graph 2049322436
+BEST 26 type 27 graph 2049322444
+PART 27 count 3995964500 dag 29436 functional 207732 freebit 3173752 goalcut 2396117452 envcut 10345724 refined 11145451 refinedqueries 219555963 capcut 6947467 capqueries 254956278 goalqueries 112814594 symmetry 1559408881 checked 8588605 observed 26 seconds 37.2634
+DONE 27 28 graphs 3995964500 dag 29436 functional 207732 freebit 3173752 goalcut 2396117452 envcut 10345724 refined 11145451 refinedqueries 219555963 capcut 6947467 capqueries 254956278 goalqueries 112814594 symmetry 1559408881 checked 8588605 centers 14034546 skips 98780048 observed 26 seconds 37.265

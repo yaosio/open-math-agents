@@ -1,0 +1,16 @@
+AUT 28 size 8
+BEST 6 type 28 graph 78607186
+BEST 7 type 28 graph 78607187
+BEST 8 type 28 graph 78607249
+BEST 9 type 28 graph 79636214
+BEST 10 type 28 graph 79636215
+BEST 11 type 28 graph 79636277
+BEST 12 type 28 graph 387452736
+BEST 13 type 28 graph 388333288
+BEST 14 type 28 graph 388333343
+BEST 15 type 28 graph 421048512
+BEST 17 type 28 graph 453016175
+BEST 18 type 28 graph 1986315756
+BEST 19 type 28 graph 2305815027
+PART 28 count 3995964500 dag 16936 functional 120322 freebit 679801 goalcut 2212040521 envcut 3348395 refined 2868173 refinedqueries 78320537 capcut 2122421 capqueries 88938342 goalqueries 46852961 symmetry 1771783500 checked 2984431 observed 19 seconds 29.0167
+DONE 28 29 graphs 3995964500 dag 16936 functional 120322 freebit 679801 goalcut 2212040521 envcut 3348395 refined 2868173 refinedqueries 78320537 capcut 2122421 capqueries 88938342 goalqueries 46852961 symmetry 1771783500 checked 2984431 centers 7410535 skips 39442426 observed 19 seconds 29.0185

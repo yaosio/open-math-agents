@@ -1,0 +1,19 @@
+AUT 17 size 2
+BEST 9 type 17 graph 19641609
+BEST 10 type 17 graph 19641616
+BEST 11 type 17 graph 19658647
+BEST 13 type 17 graph 20150481
+BEST 14 type 17 graph 20779889
+BEST 15 type 17 graph 93932309
+BEST 16 type 17 graph 94902002
+BEST 17 type 17 graph 95898738
+BEST 19 type 17 graph 95899227
+BEST 21 type 17 graph 146237666
+BEST 22 type 17 graph 152632340
+BEST 23 type 17 graph 517631728
+BEST 24 type 17 graph 521817914
+BEST 26 type 17 graph 525993994
+BEST 27 type 17 graph 526932739
+BEST 29 type 17 graph 526933387
+PART 17 count 1069878150 dag 31638 functional 297096 freebit 1545743 goalcut 976514892 envcut 5022093 refined 6637713 refinedqueries 119495387 capcut 4050675 capqueries 139260276 goalqueries 54461259 symmetry 71942396 checked 3835904 observed 29 seconds 16.6026
+DONE 17 18 graphs 1069878150 dag 31638 functional 297096 freebit 1545743 goalcut 976514892 envcut 5022093 refined 6637713 refinedqueries 119495387 capcut 4050675 capqueries 139260276 goalqueries 54461259 symmetry 71942396 checked 3835904 centers 6929767 skips 47531492 observed 29 seconds 16.6039

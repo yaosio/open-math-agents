@@ -1,0 +1,21 @@
+AUT 20 size 2
+BEST 8 type 20 graph 39465513
+BEST 10 type 20 graph 39465520
+BEST 11 type 20 graph 39466026
+BEST 12 type 20 graph 39466160
+BEST 13 type 20 graph 39466375
+BEST 14 type 20 graph 39494414
+BEST 15 type 20 graph 39494925
+BEST 16 type 20 graph 53103583
+BEST 17 type 20 graph 63420657
+BEST 18 type 20 graph 95706990
+BEST 19 type 20 graph 95762791
+BEST 21 type 20 graph 95762863
+BEST 23 type 20 graph 95764805
+BEST 24 type 20 graph 108059615
+BEST 25 type 20 graph 108064764
+BEST 27 type 20 graph 531097031
+BEST 29 type 20 graph 531097044
+BEST 30 type 20 graph 748004157
+PART 20 count 1069878150 dag 30826 functional 296546 freebit 1279126 goalcut 709312086 envcut 3405654 refined 5962290 refinedqueries 112323396 capcut 3695467 capqueries 129577994 goalqueries 55665492 symmetry 342148585 checked 3747570 observed 30 seconds 14.6924
+DONE 20 21 graphs 1069878150 dag 30826 functional 296546 freebit 1279126 goalcut 709312086 envcut 3405654 refined 5962290 refinedqueries 112323396 capcut 3695467 capqueries 129577994 goalqueries 55665492 symmetry 342148585 checked 3747570 centers 6295122 skips 49370370 observed 30 seconds 14.6934
