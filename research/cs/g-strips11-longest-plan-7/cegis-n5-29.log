@@ -1,0 +1,36 @@
+CEGIS n 5 L 29 goal 1 action vars 90 initial clauses 125 bridges None
+BEST 1 actions 34 models 1 elapsed 0.0
+BEST 3 actions 37 models 5 elapsed 0.0
+BEST 5 actions 36 models 10 elapsed 0.0
+BEST 7 actions 33 models 15 elapsed 0.0
+BEST 9 actions 27 models 30 elapsed 0.0
+BEST 11 actions 15 models 741 elapsed 0.2
+BEST 13 actions 14 models 1648 elapsed 0.5
+BEST 15 actions 14 models 3300 elapsed 0.96
+BEST 17 actions 14 models 3306 elapsed 0.96
+BEST 19 actions 14 models 9045 elapsed 3.77
+BEST 21 actions 14 models 13790 elapsed 6.31
+CHECKPOINT {'models': 33549, 'short': 33095, 'negative clauses': 66190, 'negative literals': 604947, 'unreachable': 454, 'positive clauses': 908, 'positive literals': 40898} best 21 sec 15.0 SAT {'restarts': 1906, 'conflicts': 37191, 'decisions': 893955, 'propagations': 1592681}
+BEST 23 actions 16 models 51389 elapsed 24.54
+CHECKPOINT {'models': 58968, 'short': 58282, 'negative clauses': 116564, 'negative literals': 1106923, 'unreachable': 686, 'positive clauses': 1372, 'positive literals': 64497} best 23 sec 30.0 SAT {'restarts': 3678, 'conflicts': 73535, 'decisions': 1525029, 'propagations': 2749393}
+BEST 25 actions 15 models 61057 elapsed 31.35
+CHECKPOINT {'models': 79322, 'short': 78479, 'negative clauses': 156958, 'negative literals': 1524804, 'unreachable': 843, 'positive clauses': 1686, 'positive literals': 81235} best 25 sec 45.0 SAT {'restarts': 4992, 'conflicts': 93162, 'decisions': 1935813, 'propagations': 3525261}
+CHECKPOINT {'models': 102220, 'short': 101326, 'negative clauses': 202652, 'negative literals': 1996380, 'unreachable': 894, 'positive clauses': 1788, 'positive literals': 86449} best 25 sec 60.0 SAT {'restarts': 6195, 'conflicts': 125197, 'decisions': 2413241, 'propagations': 4479404}
+CHECKPOINT {'models': 120964, 'short': 119964, 'negative clauses': 239928, 'negative literals': 2376592, 'unreachable': 1000, 'positive clauses': 2000, 'positive literals': 97468} best 25 sec 75.0 SAT {'restarts': 7647, 'conflicts': 157139, 'decisions': 2855493, 'propagations': 5413104}
+CHECKPOINT {'models': 141513, 'short': 140448, 'negative clauses': 280896, 'negative literals': 2806688, 'unreachable': 1065, 'positive clauses': 2130, 'positive literals': 104918} best 25 sec 90.0 SAT {'restarts': 8499, 'conflicts': 178761, 'decisions': 3245854, 'propagations': 6174359}
+CHECKPOINT {'models': 157342, 'short': 156230, 'negative clauses': 312460, 'negative literals': 3152006, 'unreachable': 1112, 'positive clauses': 2224, 'positive literals': 110540} best 25 sec 105.0 SAT {'restarts': 10651, 'conflicts': 213800, 'decisions': 3545562, 'propagations': 6882229}
+BEST 27 actions 16 models 161962 elapsed 110.37
+CHECKPOINT {'models': 170306, 'short': 169188, 'negative clauses': 338376, 'negative literals': 3449432, 'unreachable': 1118, 'positive clauses': 2236, 'positive literals': 111342} best 27 sec 120.0 SAT {'restarts': 11742, 'conflicts': 249610, 'decisions': 3784303, 'propagations': 7513857}
+CHECKPOINT {'models': 186753, 'short': 185564, 'negative clauses': 371128, 'negative literals': 3783513, 'unreachable': 1189, 'positive clauses': 2378, 'positive literals': 118977} best 27 sec 135.0 SAT {'restarts': 12210, 'conflicts': 271524, 'decisions': 4165786, 'propagations': 8261890}
+CHECKPOINT {'models': 202956, 'short': 201746, 'negative clauses': 403492, 'negative literals': 4114674, 'unreachable': 1210, 'positive clauses': 2420, 'positive literals': 121331} best 27 sec 150.0 SAT {'restarts': 13474, 'conflicts': 304287, 'decisions': 4552049, 'propagations': 9153607}
+CHECKPOINT {'models': 220711, 'short': 219483, 'negative clauses': 438966, 'negative literals': 4502520, 'unreachable': 1228, 'positive clauses': 2456, 'positive literals': 123318} best 27 sec 165.1 SAT {'restarts': 15088, 'conflicts': 355279, 'decisions': 4940867, 'propagations': 10099626}
+CHECKPOINT {'models': 241003, 'short': 239210, 'negative clauses': 478420, 'negative literals': 4911835, 'unreachable': 1793, 'positive clauses': 3586, 'positive literals': 184150} best 27 sec 180.1 SAT {'restarts': 16641, 'conflicts': 380528, 'decisions': 5374688, 'propagations': 10933140}
+CHECKPOINT {'models': 260527, 'short': 258595, 'negative clauses': 517190, 'negative literals': 5325206, 'unreachable': 1932, 'positive clauses': 3864, 'positive literals': 200435} best 27 sec 195.1 SAT {'restarts': 19178, 'conflicts': 413215, 'decisions': 5705222, 'propagations': 11685331}
+CHECKPOINT {'models': 279819, 'short': 277750, 'negative clauses': 555500, 'negative literals': 5740544, 'unreachable': 2069, 'positive clauses': 4138, 'positive literals': 216687} best 27 sec 210.1 SAT {'restarts': 20953, 'conflicts': 441616, 'decisions': 6035999, 'propagations': 12412459}
+CHECKPOINT {'models': 292047, 'short': 289912, 'negative clauses': 579824, 'negative literals': 6005649, 'unreachable': 2135, 'positive clauses': 4270, 'positive literals': 223413} best 27 sec 225.1 SAT {'restarts': 21866, 'conflicts': 461105, 'decisions': 6248444, 'propagations': 12991720}
+CHECKPOINT {'models': 311403, 'short': 309162, 'negative clauses': 618324, 'negative literals': 6402858, 'unreachable': 2241, 'positive clauses': 4482, 'positive literals': 234189} best 27 sec 240.1 SAT {'restarts': 23323, 'conflicts': 494223, 'decisions': 6649464, 'propagations': 13823468}
+CHECKPOINT {'models': 330454, 'short': 328098, 'negative clauses': 656196, 'negative literals': 6801420, 'unreachable': 2356, 'positive clauses': 4712, 'positive literals': 246140} best 27 sec 255.1 SAT {'restarts': 24727, 'conflicts': 522050, 'decisions': 7058176, 'propagations': 14636539}
+CHECKPOINT {'models': 350124, 'short': 347695, 'negative clauses': 695390, 'negative literals': 7222518, 'unreachable': 2429, 'positive clauses': 4858, 'positive literals': 253886} best 27 sec 270.1 SAT {'restarts': 26213, 'conflicts': 547578, 'decisions': 7442907, 'propagations': 15411906}
+CHECKPOINT {'models': 371037, 'short': 368577, 'negative clauses': 737154, 'negative literals': 7635419, 'unreachable': 2460, 'positive clauses': 4920, 'positive literals': 256804} best 27 sec 285.1 SAT {'restarts': 27430, 'conflicts': 567522, 'decisions': 7979633, 'propagations': 16324702}
+UNKNOWN wall budget {'models': 387484, 'short': 384997, 'negative clauses': 769994, 'negative literals': 7990387, 'unreachable': 2487, 'positive clauses': 4974, 'positive literals': 259612} best 27 elapsed 300.0001090489968
+Exit 0 elapsed 300.4953328850097
