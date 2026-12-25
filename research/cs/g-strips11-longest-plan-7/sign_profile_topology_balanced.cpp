@@ -38,6 +38,7 @@ int main(int argc,char**argv){
      if(d>=target){int g=0;while(goalD[g]!=d)g++;Node s;for(int i=0;i<n;i++){s.a[2*i]=cur[i].a0;s.a[2*i+1]=cur[i].a1;}output(s,g,d);return true;}return false;}
     for(auto r:rows[i]){cur[i]=r;graph[2*i]=r.m0;graph[2*i+1]=r.m1;if(self(self,i+1))return true;}return false;
    };if(rec(rec,0))return 0;
+   if((oi+1)%200==0)cout<<"OUTER "<<oi+1<<" tested "<<tested<<" best "<<local<<" seconds "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
   }
   total+=tested;cout<<"topology "<<ti<<" tested "<<tested<<" best "<<local<<" total "<<total<<" globalbest "<<best<<" seconds "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
  }

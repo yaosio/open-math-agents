@@ -128,3 +128,6 @@ New counterfactual causal sign cap removes reset rules that cannot be paid by an
 
 ### 04:45 UTC
 Record still50, checker unchanged main (tools/cs/more/records/g-strips11-longest-plan-7.json SHA350041799...). New balanced-sign synthesis on original paper topology has exactly56,448 outgoing labels and at most3.186B ordered products (row dedup further). First100 labels3.204M/1.685s, 15 exhaustive controls. Shard0 0..7056 running session8967 (300s cap); additional seven disjoint shards only once CPU slots free. Paper arbitrary-start topology scheduler6 workers and lift top5 scheduler2 workers ongoing. No51. Owner asked to question all assumptions but confirmed only reasonable search.
+
+### 05:00 UTC
+All targeted sign-topology jobs finished exactly; no qualifying witness. All 75 changed paper topologies across arbitrary starts and retained/complemented margins: 7,789,510,656 row products, 532.090 s wall with six workers, max45. Top five changed lift49 topologies: 674,085,888 products, 159.031 s wall with two workers, max40. All eight balanced-sign original-paper shards finished, 2,092,400,640 row products, max50. All broad search is stopped; no claim beyond these finite families. No answer*.txt. Full logs archived.
