@@ -1,0 +1,10 @@
+PREFIX 4 small configs 57760 unknown connected configs 28726461
+AUT 4 size 4
+GROUP bin 0 rows 2 signatures 2
+GROUP bin 1 rows 2 signatures 2
+GROUP bin 2 rows 5 signatures 5
+GROUP bin 3 rows 2888 signatures 1352
+GROUP bin 4 rows 0 signatures 0
+BOXES 71232 raw 1178332616576
+PART 4 count 1659240387360 dag 0 functional 0 freebit 0 partial 280772429814 goalcut 970322399658 envcut 0 refined 0 refinedqueries 0 capcut 0 capqueries 0 goalqueries 0 symmetry 107551869984 checked 300593687904 observed 0 seconds 2.28703
+DONE 4 5 graphs 1659240387360 dag 0 functional 0 freebit 0 partial 280772429814 goalcut 970322399658 envcut 0 refined 0 refinedqueries 0 capcut 0 capqueries 0 goalqueries 0 symmetry 107551869984 checked 300593687904 centers 0 skips 0 observed 0 seconds 2.28752

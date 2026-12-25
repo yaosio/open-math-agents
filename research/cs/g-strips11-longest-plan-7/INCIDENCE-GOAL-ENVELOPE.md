@@ -197,3 +197,37 @@ configurations to 80,793,085,604,231,798 with the bridge-minimal rule
 (about 2,834x smaller, still far too many to scan). See
 incidence_bridge_minimal_counts.py. Further structural bridge-block
 or phase reasoning is needed.
+
+### Direct bridge-residual phase search (partial)
+
+For the remaining directly attached one/two-leaf shapes, if a leaf
+starts inward, never activates, or activates unconditionally or via
+another already activated leaf, one fewer core-move phase suffices.
+Using D6<=39/P6<=24 for one leaf, and D5<=29/P5<=14 for two,
+that cannot reach 51. Thus the only candidates have every leaf
+initially outward and exactly one inward core-literal guarded move
+per leaf; its outward rule is unconditional iff required by the
+final outward endpoint, otherwise the outward row is empty in a
+reach-minimal graph. Enumerate all inward orders, postpone resets,
+and use the phase graph with only the prefix flag subsets active,
+no outward moves. Let r be # eventual outward resets: a valid
+original length>=51 implies a phase shortest path >=51-r. An
+abstract candidate is not necessarily a real candidate and must
+be verified in the actual original state graph.
+
+The final core segment must have length at least (51-r)-k-kP,
+where k is number of leaves, P=24 for the residual six-core type
+and P=14 for the five-core types. Its entry state is a legal
+destination of the final inward move, within the final phase.
+For an unassigned row domain, require an entry in upper final
+reverse reach that is outside the lower final reverse ball
+through required_length-1. If no such entry exists (or too few
+reachable final states), the whole subtree is impossible. This
+is a necessary condition; it does not claim the chosen entry can
+be reached by the earlier phases. Phase row-domain solver only
+uses macro and exclusive-action checks on non-outward actions.
+Four bounded pilots stopped after 289/899/176/135 complete phase
+boxes respectively, all with additional capped UNKNOWN boxes,
+no global rank-three bridge proof. See incidence_bridge_phase_*.*
+and incidence-bridge-phase-final-*.log. The large derived box
+files are reproducible and intentionally not uploaded.

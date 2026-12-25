@@ -150,3 +150,21 @@ unconditional rows when minimizing graphs. Only conditional
 rules are then required to have exclusive uses / be essential.
 The unrestricted minimality cap cannot be used blindly for
 protected unconditionals. This has not yet been checked.
+
+Correction to the proposed final-phase shortcut: a leaf activation
+with no effective row update can still require a core waypoint if the
+leaf is inward in the final goal. It is not sound to require k
+new unconditional rows for all k activations. The valid version is
+conditional on reset leaves. A leaf that starts outward and ends
+outward but activates inward must enable some subsequent core action
+(otherwise its two flips can be deleted). In a reach-minimal graph,
+after postponing all outward resets to the end, each such leaf's
+guard must be exclusively used in some core row. An earlier inward
+leaf with a guard in that row would already enable it, so reset
+leaves require distinct newly-unconditional rows. With r reset
+leaves among k activations, the final frozen core therefore has at
+least r distinct unconditional rows, and the bridge moves total
+k+r, not 2k. In any proposed conditional maximum calculation preserve
+unconditional rows while minimizing; only conditional rules are
+necessarily essential under that constraint. This refined conditional
+bound remains a proposed next test, not a completed exclusion.

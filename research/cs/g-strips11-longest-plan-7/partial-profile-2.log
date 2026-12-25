@@ -1,0 +1,10 @@
+FULLBEST 49 k 2 tested 1
+PROFILE 2 value 9 full 49 D 4 9 11 28 46 48 49 tested 1
+PROFILE 2 value 10 full 49 D 4 10 13 30 46 48 49 tested 2
+FULLBEST 50 k 2 tested 4
+PROFILE 2 value 19 full 50 D 7 19 27 42 49 50 50 tested 4
+PROFILE 2 value 20 full 36 D 7 20 23 28 35 36 36 tested 8018
+PROGRESS 50000 tested 37061 categories 4764 best target 20 full 50 sec 0.395946
+PROGRESS 100000 tested 72172 categories 6865 best target 20 full 50 sec 0.820802
+PROGRESS 150000 tested 106635 categories 8445 best target 20 full 50 sec 1.33655
+HEURISTIC DONE tested 140777 categories 9800 best D2 20 full 50 seconds 1.72202

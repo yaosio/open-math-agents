@@ -11,10 +11,15 @@ def load_core_bounds():
   for E,a in connected_topologies(n).items():
    if n-len(set(x for e in E for x in e))+1==3 and not bridges(E):R.append((prod(total(tuple(b))for b in bins(E)),E))
   R.sort()
+  f=open(f'incidence-core-small-n{n}.txt');nn,nt=map(int,next(f).split());assert nn==n and nt==len(R)
+  thresholds=[]
+  for _ in R:
+   raw,L,k,z=map(int,next(f).split());thresholds.append(L)
+   for j in range(z+k):next(f)
   for i,(raw,E) in enumerate(R):
    p=Path(f'incidence-core-exact-n{n}-{i}.log')
    if p.exists() and re.search(r'DONE ',p.read_text()):
-    P=1+max(bound(norm(E[:j]+E[j+1:]))for j in range(n));threshold=51-2*(7-n)-(7-n)*P
+    threshold=thresholds[i]
     proved[E]=threshold-1
  return proved
 if __name__=='__main__':

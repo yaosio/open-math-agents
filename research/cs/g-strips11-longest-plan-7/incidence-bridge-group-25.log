@@ -1,0 +1,20 @@
+AUT 25 size 8
+GROUP bin 0 rows 2 signatures 2
+GROUP bin 1 rows 2 signatures 2
+GROUP bin 2 rows 2888 signatures 1352
+GROUP bin 3 rows 2888 signatures 1352
+GROUP bin 4 rows 5654 signatures 2153
+BEST 8 type 25 graph 8739297941
+BEST 9 type 25 graph 8739298178
+BEST 10 type 25 graph 8739299316
+BEST 11 type 25 graph 8739302687
+BEST 12 type 25 graph 8739881678
+BEST 13 type 25 graph 8739885050
+BEST 14 type 25 graph 8756147665
+BEST 16 type 25 graph 8756206628
+BEST 17 type 25 graph 8756212282
+BEST 19 type 25 graph 9882637632
+BEST 21 type 25 graph 9883044832
+BEST 22 type 25 graph 11434171756
+BEST 23 type 25 graph 11646550048
+BEST 25 type 25 graph 12413823815

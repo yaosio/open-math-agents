@@ -1,0 +1,20 @@
+FULLBEST 49 k 3 tested 1
+PROFILE 3 value 11 full 49 D 4 9 11 28 46 48 49 tested 1
+PROFILE 3 value 13 full 49 D 4 10 13 30 46 48 49 tested 2
+FULLBEST 50 k 3 tested 4
+PROFILE 3 value 27 full 50 D 7 19 27 42 49 50 50 tested 4
+PROFILE 3 value 28 full 29 D 6 17 28 29 29 29 29 tested 22476
+PROFILE 3 value 29 full 30 D 6 18 29 30 30 30 30 tested 22958
+PROFILE 3 value 30 full 32 D 6 18 30 31 32 32 32 tested 23201
+PROFILE 3 value 35 full 35 D 7 19 35 35 35 35 35 tested 23488
+PROFILE 3 value 35 full 36 D 7 19 35 36 36 36 36 tested 23810
+PROFILE 3 value 37 full 43 D 7 19 37 42 43 43 43 tested 23928
+PROFILE 3 value 37 full 45 D 7 19 37 45 45 45 45 tested 23968
+PROFILE 3 value 37 full 49 D 7 19 37 46 49 49 49 tested 23972
+PROFILE 3 value 39 full 39 D 7 20 39 39 39 39 39 tested 24762
+PROFILE 3 value 39 full 43 D 7 20 39 42 43 43 43 tested 24910
+PROFILE 3 value 39 full 49 D 7 20 39 46 49 49 49 tested 35229
+PROGRESS 50000 tested 37700 categories 4862 best target 39 full 50 sec 0.65468
+PROGRESS 100000 tested 73640 categories 6978 best target 39 full 50 sec 1.18326
+PROGRESS 150000 tested 108276 categories 8595 best target 39 full 50 sec 1.58753
+HEURISTIC DONE tested 142547 categories 9940 best D3 39 full 50 seconds 2.02004

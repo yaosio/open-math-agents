@@ -1,0 +1,31 @@
+multislice-five-cores/core-00.rules
+slice classes 126 minimal masks 193 strong masks 260
+UNKNOWN tuple estimate 1387488001
+multislice-five-cores/core-01.rules
+slice classes 134 minimal masks 196 strong masks 240
+UNKNOWN tuple estimate 1475789056
+multislice-five-cores/core-02.rules
+slice classes 129 minimal masks 199 strong masks 156
+UNKNOWN tuple estimate 1568239201
+multislice-five-cores/core-03.rules
+slice classes 236 minimal masks 296 strong masks 120
+UNKNOWN tuple estimate 7676563456
+multislice-five-cores/core-04.rules
+slice classes 371 minimal masks 437 strong masks 66
+UNKNOWN tuple estimate 36469158961
+multislice-five-cores/core-05.rules
+slice classes 53 minimal masks 107 strong masks 346
+DONE tuples 16695531 strong 2211 weighted cut 52898 residual 16640422 max upper 119 seconds 0.517448
+UNKNOWN residual tuples not solved
+multislice-five-cores/core-06.rules
+slice classes 222 minimal masks 322 strong masks 102
+UNKNOWN tuple estimate 10750371856
+multislice-five-cores/core-07.rules
+slice classes 310 minimal masks 380 strong masks 56
+UNKNOWN tuple estimate 20851360000
+multislice-five-cores/core-08.rules
+slice classes 243 minimal masks 315 strong masks 139
+UNKNOWN tuple estimate 9845600625
+multislice-five-cores/core-09.rules
+slice classes 250 minimal masks 320 strong masks 78
+UNKNOWN tuple estimate 10485760000

@@ -1,0 +1,12 @@
+AUT 16 size 8
+BEST 10 type 16 graph 521531207
+BEST 11 type 16 graph 521531418
+BEST 13 type 16 graph 521533154
+BEST 15 type 16 graph 523007832
+BEST 16 type 16 graph 566295836
+BEST 19 type 16 graph 566295915
+BEST 20 type 16 graph 822573678
+BEST 22 type 16 graph 863439054
+BEST 25 type 16 graph 866373381
+PART 16 count 5306595624 dag 0 functional 0 freebit 0 partial 256636710 goalcut 3271224116 envcut 0 refined 9303658 refinedqueries 441843563 capcut 0 capqueries 441843563 goalqueries 298484546 symmetry 1754600782 checked 14830358 observed 25 seconds 109.675
+DONE 16 17 graphs 5306595624 dag 0 functional 0 freebit 0 partial 256636710 goalcut 3271224116 envcut 0 refined 9303658 refinedqueries 441843563 capcut 0 capqueries 441843563 goalqueries 298484546 symmetry 1754600782 checked 14830358 centers 25999027 skips 272485519 observed 25 seconds 109.676

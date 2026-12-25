@@ -1,0 +1,14 @@
+AUT 26 size 24
+GROUP bin 0 rows 2 signatures 2
+GROUP bin 1 rows 2 signatures 2
+GROUP bin 2 rows 1398 signatures 792
+GROUP bin 3 rows 5654 signatures 2153
+GROUP bin 4 rows 5654 signatures 2153
+BEST 10 type 26 graph 9625703792
+BEST 13 type 26 graph 9625704017
+BEST 14 type 26 graph 9626569334
+BEST 16 type 26 graph 9817572738
+BEST 17 type 26 graph 9818099592
+BEST 18 type 26 graph 10393812484
+BEST 19 type 26 graph 13270402716
+BEST 21 type 26 graph 13270906928

@@ -1,0 +1,22 @@
+TOTAL distinct new cores 20 deletions 0 through 0
+1 EXACT minimal slices 18 graphs 456 starts 749 checked max 22 done 1 total graphs 456 total starts 749 wall 0.0852990490020602
+0 EXACT minimal slices 63 graphs 0 starts 0 checked max 0 done 2 total graphs 456 total starts 749 wall 0.10181400700093945
+2 EXACT minimal slices 27 graphs 0 starts 0 checked max 0 done 3 total graphs 456 total starts 749 wall 0.14443063500220887
+3 EXACT minimal slices 36 graphs 5216 starts 44519 checked max 29 done 4 total graphs 5672 total starts 45268 wall 0.2564259549981216
+5 EXACT minimal slices 64 graphs 4370 starts 11674 checked max 21 done 5 total graphs 10042 total starts 56942 wall 0.3760381640022388
+4 EXACT minimal slices 216 graphs 30468 starts 154746 checked max 22 done 6 total graphs 40510 total starts 211688 wall 0.3964528189972043
+7 EXACT minimal slices 48 graphs 2180 starts 10501 checked max 21 done 7 total graphs 42690 total starts 222189 wall 0.43846355300047435
+8 EXACT minimal slices 48 graphs 1044 starts 5264 checked max 19 done 8 total graphs 43734 total starts 227453 wall 0.48843070899602026
+9 EXACT minimal slices 72 graphs 244 starts 1220 checked max 20 done 9 total graphs 43978 total starts 228673 wall 0.523917293001432
+6 EXACT minimal slices 75 graphs 4414 starts 22773 checked max 25 done 10 total graphs 48392 total starts 251446 wall 0.5506415849959012
+11 EXACT minimal slices 9 graphs 314 starts 734 checked max 20 done 11 total graphs 48706 total starts 252180 wall 0.591510685000685
+10 EXACT minimal slices 60 graphs 2991 starts 7771 checked max 19 done 12 total graphs 51697 total starts 259951 wall 0.6020625449964427
+13 EXACT minimal slices 12 graphs 490 starts 2846 checked max 26 done 13 total graphs 52187 total starts 262797 wall 0.649470135998854
+12 EXACT minimal slices 75 graphs 7831 starts 56481 checked max 28 done 14 total graphs 60018 total starts 319278 wall 0.670289468995179
+15 EXACT minimal slices 12 graphs 878 starts 4356 checked max 25 done 15 total graphs 60896 total starts 323634 wall 0.6910924659969169
+14 EXACT minimal slices 48 graphs 912 starts 2404 checked max 19 done 16 total graphs 61808 total starts 326038 wall 0.7019114880022244
+16 EXACT minimal slices 12 graphs 438 starts 4170 checked max 25 done 17 total graphs 62246 total starts 330208 wall 0.7174128920014482
+18 EXACT minimal slices 15 graphs 30 starts 120 checked max 19 done 18 total graphs 62276 total starts 330328 wall 0.7568840919993818
+19 EXACT minimal slices 25 graphs 160 starts 264 checked max 16 done 19 total graphs 62436 total starts 330592 wall 0.7926120240008458
+17 EXACT minimal slices 96 graphs 16608 starts 115326 checked max 29 done 20 total graphs 79044 total starts 445918 wall 0.8395892030021059
+DONE 20 of 20 graphs 79044 starts 445918 seconds 0.8399248779969639
