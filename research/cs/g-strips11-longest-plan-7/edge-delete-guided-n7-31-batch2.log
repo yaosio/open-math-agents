@@ -1,0 +1,52 @@
+minreset 4 allused 1
+Resumed 159 states
+PROGRESS nodes 1000000 best 35 windowcut 161851 propdeleted 2057205 waydeleted 164615 wayclauses 217445 mindeleted 126925 subclauses 143363 twocuts 128320 requirecuts 3572 covercut 0
+PROGRESS nodes 3000000 best 37 windowcut 411527 propdeleted 5745646 waydeleted 434676 wayclauses 695887 mindeleted 452811 subclauses 444618 twocuts 342689 requirecuts 13529 covercut 0
+PROGRESS nodes 4000000 best 37 windowcut 546251 propdeleted 7494215 waydeleted 524478 wayclauses 884176 mindeleted 599523 subclauses 567111 twocuts 461736 requirecuts 18936 covercut 0
+PROGRESS nodes 5000000 best 39 windowcut 715276 propdeleted 9182752 waydeleted 564262 wayclauses 1078233 mindeleted 755018 subclauses 702722 twocuts 592888 requirecuts 21377 covercut 0
+PROGRESS nodes 6000000 best 39 windowcut 850014 propdeleted 10980824 waydeleted 607015 wayclauses 1273301 mindeleted 884909 subclauses 838687 twocuts 719942 requirecuts 23480 covercut 0
+PROGRESS nodes 7000000 best 39 windowcut 980736 propdeleted 12987051 waydeleted 646131 wayclauses 1450935 mindeleted 1015454 subclauses 962495 twocuts 863441 requirecuts 25360 covercut 0
+PROGRESS nodes 8000000 best 39 windowcut 1119074 propdeleted 14996089 waydeleted 703013 wayclauses 1628932 mindeleted 1168255 subclauses 1083534 twocuts 989777 requirecuts 26693 covercut 0
+PROGRESS nodes 9000000 best 39 windowcut 1272365 propdeleted 16700726 waydeleted 759477 wayclauses 1824548 mindeleted 1333215 subclauses 1213756 twocuts 1105137 requirecuts 28958 covercut 0
+PROGRESS nodes 10000000 best 39 windowcut 1466935 propdeleted 18429445 waydeleted 837243 wayclauses 2001939 mindeleted 1460735 subclauses 1335237 twocuts 1258372 requirecuts 32522 covercut 0
+PROGRESS nodes 11000000 best 39 windowcut 1621743 propdeleted 20440252 waydeleted 910383 wayclauses 2171710 mindeleted 1609866 subclauses 1449545 twocuts 1391663 requirecuts 35286 covercut 0
+PROGRESS nodes 12000000 best 39 windowcut 1764652 propdeleted 22420268 waydeleted 979403 wayclauses 2366007 mindeleted 1768981 subclauses 1580135 twocuts 1519469 requirecuts 38854 covercut 0
+PROGRESS nodes 13000000 best 39 windowcut 1944706 propdeleted 24244882 waydeleted 1019356 wayclauses 2526945 mindeleted 1914993 subclauses 1695177 twocuts 1647054 requirecuts 41959 covercut 0
+PROGRESS nodes 14000000 best 39 windowcut 2097840 propdeleted 26415401 waydeleted 1084879 wayclauses 2678644 mindeleted 2062690 subclauses 1796232 twocuts 1755541 requirecuts 47862 covercut 0
+PROGRESS nodes 15000000 best 39 windowcut 2246068 propdeleted 28477974 waydeleted 1179398 wayclauses 2860735 mindeleted 2223400 subclauses 1911111 twocuts 1876134 requirecuts 50540 covercut 0
+PROGRESS nodes 17000000 best 39 windowcut 2528428 propdeleted 31714480 waydeleted 1308500 wayclauses 3244683 mindeleted 2575613 subclauses 2150880 twocuts 2099914 requirecuts 57193 covercut 0
+PROGRESS nodes 18000000 best 39 windowcut 2681633 propdeleted 33487871 waydeleted 1393301 wayclauses 3432798 mindeleted 2735753 subclauses 2281424 twocuts 2219976 requirecuts 58633 covercut 0
+PROGRESS nodes 19000000 best 39 windowcut 2830769 propdeleted 35543273 waydeleted 1456088 wayclauses 3599030 mindeleted 2894374 subclauses 2391688 twocuts 2350649 requirecuts 61484 covercut 0
+PROGRESS nodes 20000000 best 39 windowcut 2962047 propdeleted 37575445 waydeleted 1529502 wayclauses 3824099 mindeleted 3052354 subclauses 2529863 twocuts 2451225 requirecuts 64938 covercut 0
+PROGRESS nodes 21000000 best 39 windowcut 3095618 propdeleted 39742578 waydeleted 1608988 wayclauses 4032142 mindeleted 3220197 subclauses 2658309 twocuts 2558795 requirecuts 67018 covercut 0
+PROGRESS nodes 22000000 best 39 windowcut 3248838 propdeleted 42018046 waydeleted 1660264 wayclauses 4202639 mindeleted 3392403 subclauses 2782218 twocuts 2681476 requirecuts 68992 covercut 0
+PROGRESS nodes 23000000 best 39 windowcut 3409201 propdeleted 44076008 waydeleted 1712292 wayclauses 4356774 mindeleted 3527484 subclauses 2889652 twocuts 2830752 requirecuts 73410 covercut 0
+PROGRESS nodes 24000000 best 39 windowcut 3562530 propdeleted 46521158 waydeleted 1767045 wayclauses 4517620 mindeleted 3655057 subclauses 3009122 twocuts 2971393 requirecuts 76302 covercut 0
+PROGRESS nodes 25000000 best 39 windowcut 3718035 propdeleted 48778443 waydeleted 1806573 wayclauses 4667740 mindeleted 3762454 subclauses 3117820 twocuts 3122744 requirecuts 84298 covercut 0
+PROGRESS nodes 26000000 best 39 windowcut 3881419 propdeleted 50956623 waydeleted 1849826 wayclauses 4836005 mindeleted 3870682 subclauses 3239807 twocuts 3270656 requirecuts 88087 covercut 0
+PROGRESS nodes 27000000 best 39 windowcut 4044978 propdeleted 53191955 waydeleted 1896292 wayclauses 4992921 mindeleted 3992513 subclauses 3354069 twocuts 3404254 requirecuts 90189 covercut 0
+PROGRESS nodes 28000000 best 39 windowcut 4207554 propdeleted 55261816 waydeleted 1969762 wayclauses 5169711 mindeleted 4143246 subclauses 3474423 twocuts 3527932 requirecuts 94846 covercut 0
+PROGRESS nodes 29000000 best 39 windowcut 4365114 propdeleted 57641833 waydeleted 2025977 wayclauses 5316158 mindeleted 4286847 subclauses 3574144 twocuts 3677363 requirecuts 99657 covercut 0
+PROGRESS nodes 30000000 best 39 windowcut 4548012 propdeleted 59400250 waydeleted 2099052 wayclauses 5493648 mindeleted 4452337 subclauses 3697500 twocuts 3818479 requirecuts 103324 covercut 0
+PROGRESS nodes 31000000 best 39 windowcut 4685120 propdeleted 61553203 waydeleted 2161986 wayclauses 5652313 mindeleted 4606884 subclauses 3808695 twocuts 3953693 requirecuts 107091 covercut 0
+PROGRESS nodes 32000000 best 39 windowcut 4800726 propdeleted 63366434 waydeleted 2235482 wayclauses 5835109 mindeleted 4788978 subclauses 3928226 twocuts 4070371 requirecuts 108572 covercut 0
+PROGRESS nodes 34000000 best 41 windowcut 5120378 propdeleted 67243034 waydeleted 2339678 wayclauses 6161519 mindeleted 5124147 subclauses 4158626 twocuts 4307321 requirecuts 115247 covercut 0
+PROGRESS nodes 35000000 best 41 windowcut 5311246 propdeleted 69129556 waydeleted 2391140 wayclauses 6325516 mindeleted 5304675 subclauses 4271963 twocuts 4441497 requirecuts 117352 covercut 0
+PROGRESS nodes 36000000 best 41 windowcut 5515992 propdeleted 71082131 waydeleted 2443595 wayclauses 6464060 mindeleted 5436236 subclauses 4369224 twocuts 4599717 requirecuts 119816 covercut 0
+PROGRESS nodes 37000000 best 41 windowcut 5673344 propdeleted 73234807 waydeleted 2517655 wayclauses 6634750 mindeleted 5604724 subclauses 4485271 twocuts 4734601 requirecuts 123893 covercut 0
+PROGRESS nodes 38000000 best 41 windowcut 5868325 propdeleted 75095848 waydeleted 2552877 wayclauses 6785015 mindeleted 5764130 subclauses 4595192 twocuts 4893135 requirecuts 126581 covercut 0
+PROGRESS nodes 39000000 best 41 windowcut 6009717 propdeleted 76871383 waydeleted 2593598 wayclauses 6940740 mindeleted 5906534 subclauses 4703045 twocuts 5035198 requirecuts 128912 covercut 0
+PROGRESS nodes 40000000 best 41 windowcut 6132039 propdeleted 78737536 waydeleted 2658637 wayclauses 7109263 mindeleted 6054283 subclauses 4818023 twocuts 5166021 requirecuts 132852 covercut 0
+PROGRESS nodes 41000000 best 41 windowcut 6303309 propdeleted 80699014 waydeleted 2724355 wayclauses 7263109 mindeleted 6208116 subclauses 4928572 twocuts 5311242 requirecuts 134396 covercut 0
+PROGRESS nodes 42000000 best 41 windowcut 6468827 propdeleted 82427738 waydeleted 2781248 wayclauses 7422197 mindeleted 6364337 subclauses 5037351 twocuts 5414800 requirecuts 136879 covercut 0
+PROGRESS nodes 43000000 best 41 windowcut 6636620 propdeleted 84199563 waydeleted 2848891 wayclauses 7581839 mindeleted 6521646 subclauses 5131851 twocuts 5535628 requirecuts 142300 covercut 0
+PROGRESS nodes 44000000 best 41 windowcut 6790520 propdeleted 85872224 waydeleted 2903407 wayclauses 7759265 mindeleted 6705938 subclauses 5239162 twocuts 5667406 requirecuts 146418 covercut 0
+PROGRESS nodes 45000000 best 41 windowcut 7006133 propdeleted 87347594 waydeleted 2956355 wayclauses 7935018 mindeleted 6849745 subclauses 5355317 twocuts 5792569 requirecuts 148753 covercut 0
+PROGRESS nodes 46000000 best 41 windowcut 7189314 propdeleted 88505267 waydeleted 2988337 wayclauses 8134660 mindeleted 7004450 subclauses 5480634 twocuts 5917440 requirecuts 151358 covercut 0
+PROGRESS nodes 47000000 best 41 windowcut 7379778 propdeleted 89761948 waydeleted 3019493 wayclauses 8324830 mindeleted 7181092 subclauses 5600399 twocuts 6035196 requirecuts 156194 covercut 0
+PROGRESS nodes 48000000 best 41 windowcut 7546198 propdeleted 91381780 waydeleted 3081644 wayclauses 8483419 mindeleted 7326633 subclauses 5707407 twocuts 6163407 requirecuts 159172 covercut 0
+goal 31 nodes 48457439 total 48457439 best 41 windowcut 7618853 propdeleted 92156298 waydeleted 3113301 wayclauses 8556970 elapsed 1800.61
+CHECKPOINT 115 states saved
+UNKNOWN interrupted or node limit
+UNKNOWN: stopped or wall-time cap
+Exit 0 elapsed 1800.6140040290002

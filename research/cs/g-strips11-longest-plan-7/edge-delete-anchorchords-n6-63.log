@@ -1,0 +1,7 @@
+minreset 4 allused 1
+goal 63 nodes 16901 total 16901 best 18 windowcut 4932 propdeleted 29303 waydeleted 865 wayclauses 5011 elapsed 0.518573 anchortests 35905 removed 0 cuts 0 rules 0
+EXHAUSTED all template subsets for requested goals; nodes 16901 max 18
+
+real	0m0.523s
+user	0m0.451s
+sys	0m0.004s
