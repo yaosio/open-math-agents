@@ -1,0 +1,51 @@
+BEST 9 topology 0 covered 128
+BEST 11 topology 0 covered 384
+BEST 12 topology 0 covered 4736
+BEST 13 topology 0 covered 8192
+BEST 15 topology 0 covered 28416
+BEST 20 topology 0 covered 42240
+PART 0 rawmatch 135135 canonicalmatch 1500 orientations 192000 evaluated 192000 best 20 seconds 0.0156582
+BEST 21 topology 1 covered 295680
+BEST 22 topology 1 covered 400128
+BEST 24 topology 1 covered 607104
+BEST 25 topology 1 covered 672128
+PART 1 rawmatch 135135 canonicalmatch 4158 orientations 532224 evaluated 532224 best 25 seconds 0.0384156
+PART 2 rawmatch 135135 canonicalmatch 6485 orientations 830080 evaluated 830080 best 24 seconds 0.056182
+BEST 27 topology 3 covered 2151040
+BEST 28 topology 3 covered 2581120
+PART 3 rawmatch 135135 canonicalmatch 10395 orientations 1330560 evaluated 1330560 best 28 seconds 0.081983
+PART 4 rawmatch 135135 canonicalmatch 910 orientations 116480 evaluated 116480 best 22 seconds 0.0965026
+PART 5 rawmatch 135135 canonicalmatch 7595 orientations 972160 evaluated 972160 best 25 seconds 0.122071
+PART 6 rawmatch 135135 canonicalmatch 6993 orientations 895104 evaluated 895104 best 23 seconds 0.144975
+PART 7 rawmatch 135135 canonicalmatch 15015 orientations 1921920 evaluated 1921920 best 28 seconds 0.182147
+PART 8 rawmatch 135135 canonicalmatch 855 orientations 109440 evaluated 109440 best 17 seconds 0.194473
+PART 9 rawmatch 135135 canonicalmatch 5550 orientations 710400 evaluated 710400 best 23 seconds 0.225856
+PART 10 rawmatch 135135 canonicalmatch 4300 orientations 550400 evaluated 550400 best 22 seconds 0.251718
+PART 11 rawmatch 135135 canonicalmatch 12390 orientations 1585920 evaluated 1585920 best 28 seconds 0.302747
+PART 12 rawmatch 135135 canonicalmatch 9129 orientations 1168512 evaluated 1168512 best 24 seconds 0.336892
+PART 13 rawmatch 135135 canonicalmatch 4665 orientations 597120 evaluated 597120 best 23 seconds 0.358527
+PART 14 rawmatch 135135 canonicalmatch 16965 orientations 2171520 evaluated 2171520 best 28 seconds 0.40935
+PART 15 rawmatch 135135 canonicalmatch 6930 orientations 887040 evaluated 887040 best 22 seconds 0.448089
+BEST 30 topology 16 covered 16350720
+PART 16 rawmatch 135135 canonicalmatch 14553 orientations 1862784 evaluated 1862784 best 30 seconds 0.506208
+PART 17 rawmatch 135135 canonicalmatch 11655 orientations 1491840 evaluated 1491840 best 23 seconds 0.547581
+BEST 32 topology 18 covered 20098816
+PART 18 rawmatch 135135 canonicalmatch 19305 orientations 2471040 evaluated 2471040 best 32 seconds 0.604705
+PART 19 rawmatch 135135 canonicalmatch 4410 orientations 564480 evaluated 564480 best 25 seconds 0.633286
+PART 20 rawmatch 135135 canonicalmatch 19005 orientations 2432640 evaluated 2432640 best 24 seconds 0.680089
+PART 21 rawmatch 135135 canonicalmatch 7735 orientations 990080 evaluated 990080 best 24 seconds 0.711651
+PART 22 rawmatch 135135 canonicalmatch 22785 orientations 2916480 evaluated 2916480 best 30 seconds 0.778797
+PART 23 rawmatch 135135 canonicalmatch 24255 orientations 3104640 evaluated 3104640 best 26 seconds 0.875569
+PART 24 rawmatch 135135 canonicalmatch 27027 orientations 3459456 evaluated 3459456 best 27 seconds 0.934991
+PART 25 rawmatch 135135 canonicalmatch 20790 orientations 2661120 evaluated 2661120 best 27 seconds 0.991225
+PART 26 rawmatch 135135 canonicalmatch 34965 orientations 4475520 evaluated 4475520 best 27 seconds 1.08161
+PART 27 rawmatch 135135 canonicalmatch 45045 orientations 5765760 evaluated 5765760 best 26 seconds 1.18438
+PART 28 rawmatch 135135 canonicalmatch 72765 orientations 9313920 evaluated 9313920 best 30 seconds 1.39341
+PART 29 rawmatch 135135 canonicalmatch 135135 orientations 17297280 evaluated 17297280 best 29 seconds 1.59033
+PART 30 rawmatch 135135 canonicalmatch 855 orientations 109440 evaluated 109440 best 18 seconds 1.59938
+PART 31 rawmatch 135135 canonicalmatch 5550 orientations 710400 evaluated 710400 best 22 seconds 1.61824
+DONE topologies 0 32 rawmatch 4324320 canonicalmatch 579670 orientations 74197760 evaluated 74197760 observed best 32 centers 4181022 skips 70016738 seconds 1.61828
+
+real	0m1.627s
+user	0m1.619s
+sys	0m0.000s

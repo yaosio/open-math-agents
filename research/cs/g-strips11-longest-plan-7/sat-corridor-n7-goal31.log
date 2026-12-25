@@ -1,0 +1,2 @@
+n 7 bound 51 goal 31 free None bridges None vars 21693 clauses 265957
+SAT verdict None seconds 300.9 stats {'restarts': 4078, 'conflicts': 986784, 'decisions': 2270773, 'propagations': 1022800610}
