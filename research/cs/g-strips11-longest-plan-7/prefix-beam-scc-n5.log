@@ -1,0 +1,33 @@
+depth 1 generated 2 nondominated 2 beam 2 best eccentricity 1 attempted 2 shortcut 0 upper-pruned 0 dedup 0 dominance 0 elapsed 0.000121232
+depth 2 generated 10 nondominated 10 beam 10 best eccentricity 2 attempted 12 shortcut 0 upper-pruned 0 dedup 0 dominance 0 elapsed 0.000227662
+depth 3 generated 49 nondominated 49 beam 49 best eccentricity 3 attempted 98 shortcut 0 upper-pruned 31 dedup 6 dominance 0 elapsed 0.000378198
+depth 4 generated 103 nondominated 103 beam 103 best eccentricity 4 attempted 668 shortcut 0 upper-pruned 425 dedup 79 dominance 0 elapsed 0.000841024
+depth 5 generated 490 nondominated 490 beam 490 best eccentricity 6 attempted 2009 shortcut 9 upper-pruned 1112 dedup 234 dominance 0 elapsed 0.00670874
+depth 6 generated 747 nondominated 747 beam 747 best eccentricity 7 attempted 7281 shortcut 35 upper-pruned 4907 dedup 938 dominance 0 elapsed 0.0149346
+depth 7 generated 1485 nondominated 1485 beam 1000 best eccentricity 10 attempted 16375 shortcut 100 upper-pruned 10873 dedup 2516 dominance 0 elapsed 0.0318052
+depth 8 generated 1720 nondominated 1702 beam 1000 best eccentricity 11 attempted 26666 shortcut 246 upper-pruned 17804 dedup 4010 dominance 18 elapsed 0.0552108
+depth 9 generated 1879 nondominated 1794 beam 1000 best eccentricity 19 attempted 36692 shortcut 419 upper-pruned 24766 dedup 5022 dominance 103 elapsed 0.0955286
+depth 10 generated 1443 nondominated 1336 beam 1000 best eccentricity 19 attempted 44916 shortcut 587 upper-pruned 30800 dedup 5601 dominance 210 elapsed 0.119169
+depth 11 generated 1217 nondominated 1153 beam 1000 best eccentricity 21 attempted 52177 shortcut 923 upper-pruned 35914 dedup 6195 dominance 274 elapsed 0.136061
+depth 12 generated 947 nondominated 880 beam 880 best eccentricity 21 attempted 58607 shortcut 1268 upper-pruned 40552 dedup 6695 dominance 341 elapsed 0.15121
+depth 13 generated 886 nondominated 850 beam 850 best eccentricity 21 attempted 63568 shortcut 1574 upper-pruned 43828 dedup 7188 dominance 377 elapsed 0.165741
+depth 14 generated 624 nondominated 536 beam 536 best eccentricity 21 attempted 68185 shortcut 1814 upper-pruned 46997 dedup 7772 dominance 465 elapsed 0.187259
+depth 15 generated 481 nondominated 412 beam 412 best eccentricity 21 attempted 71424 shortcut 1918 upper-pruned 49363 dedup 8060 dominance 534 elapsed 0.190923
+depth 16 generated 372 nondominated 296 beam 296 best eccentricity 21 attempted 73546 shortcut 1979 upper-pruned 50762 dedup 8350 dominance 610 elapsed 0.197668
+depth 17 generated 209 nondominated 182 beam 182 best eccentricity 22 attempted 74842 shortcut 2015 upper-pruned 51659 dedup 8504 dominance 637 elapsed 0.199389
+depth 18 generated 143 nondominated 140 beam 140 best eccentricity 24 attempted 75477 shortcut 2071 upper-pruned 52057 dedup 8542 dominance 640 elapsed 0.20039
+depth 19 generated 57 nondominated 54 beam 54 best eccentricity 24 attempted 76075 shortcut 2097 upper-pruned 52473 dedup 8641 dominance 643 elapsed 0.20113
+depth 20 generated 34 nondominated 28 beam 28 best eccentricity 27 attempted 76241 shortcut 2097 upper-pruned 52576 dedup 8670 dominance 649 elapsed 0.201388
+depth 21 generated 13 nondominated 13 beam 13 best eccentricity 27 attempted 76329 shortcut 2097 upper-pruned 52645 dedup 8676 dominance 649 elapsed 0.201503
+depth 22 generated 2 nondominated 2 beam 2 best eccentricity 27 attempted 76363 shortcut 2097 upper-pruned 52674 dedup 8679 dominance 649 elapsed 0.205639
+depth 23 generated 2 nondominated 2 beam 2 best eccentricity 27 attempted 76375 shortcut 2097 upper-pruned 52681 dedup 8682 dominance 649 elapsed 0.205716
+depth 24 generated 1 nondominated 1 beam 1 best eccentricity 27 attempted 76383 shortcut 2097 upper-pruned 52687 dedup 8683 dominance 649 elapsed 0.205726
+depth 25 generated 1 nondominated 1 beam 1 best eccentricity 27 attempted 76384 shortcut 2097 upper-pruned 52687 dedup 8683 dominance 649 elapsed 0.205733
+depth 26 generated 1 nondominated 1 beam 1 best eccentricity 27 attempted 76385 shortcut 2097 upper-pruned 52687 dedup 8683 dominance 649 elapsed 0.205738
+depth 27 generated 1 nondominated 1 beam 1 best eccentricity 27 attempted 76386 shortcut 2097 upper-pruned 52687 dedup 8683 dominance 649 elapsed 0.205744
+FOUND 29 goal 4 actions 16
+-3>-1 -2>+1 +3>+1 +1>-2 +5>+2 -1>-3 -4>-3 +1>+3 +2>+3 +4>+3 +5>+3 -3>-4 -5>-4 +3>+4 +2>-5 +4>+5 
+
+real	0m0.211s
+user	0m0.089s
+sys	0m0.004s
