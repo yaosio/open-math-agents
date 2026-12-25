@@ -1,0 +1,2 @@
+template saturated-guide-scc-rewire49-reachup-003.rules rules 84 SCC 4 covers 3
+CONTROL 100 exact match + inclusion-minimality; naive 0.165555 fast incl independent checks 0.0541494 cheap 5245 certificate checks 3155

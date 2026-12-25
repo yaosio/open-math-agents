@@ -1,0 +1,13 @@
+template saturated-guide-fw-4-reachup-000.rules rules 82 SCC 4 covers 3
+BEST 17 unique 1 start 90 goal 94 rules 16 seconds 0.000265849
+BEST 28 unique 44 start 0 goal 90 rules 20 seconds 0.00325693
+BEST 32 unique 92 start 0 goal 113 rules 21 seconds 0.00866471
+BEST 34 unique 123 start 0 goal 15 rules 20 seconds 0.0109833
+BEST 35 unique 1568 start 118 goal 90 rules 20 seconds 0.131546
+BEST 36 unique 4788 start 115 goal 97 rules 20 seconds 0.39713
+unique 5000 best 36 cheap 112812 full 204896 elapsed 0.410108
+unique 10000 best 36 cheap 237993 full 436842 elapsed 0.915921
+unique 15000 best 36 cheap 375657 full 692417 elapsed 1.51359
+unique 20000 best 36 cheap 522354 full 971793 elapsed 2.11979
+unique 25000 best 36 cheap 683027 full 1272309 elapsed 2.77268
+UNKNOWN heuristic unique 29544 best 36 cheap 837094 full 1556423 reject 1098150 seconds 3.44304

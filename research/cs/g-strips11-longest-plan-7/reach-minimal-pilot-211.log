@@ -1,0 +1,16 @@
+template saturated-guide-scc-rewire49-reachup-011.rules rules 125 SCC 4 covers 4
+BEST 12 unique 1 start 95 goal 30 rules 14 seconds 0.000138989
+BEST 19 unique 2 start 0 goal 16 rules 20 seconds 0.000317477
+BEST 32 unique 31 start 0 goal 20 rules 19 seconds 0.00220187
+BEST 34 unique 708 start 0 goal 78 rules 20 seconds 0.0510957
+BEST 39 unique 1236 start 0 goal 76 rules 21 seconds 0.0928023
+BEST 43 unique 2819 start 0 goal 76 rules 21 seconds 0.218006
+unique 5000 best 43 cheap 174545 full 172960 elapsed 0.413273
+BEST 45 unique 7639 start 0 goal 49 rules 20 seconds 0.618129
+unique 10000 best 45 cheap 333961 full 345142 elapsed 0.752073
+unique 15000 best 45 cheap 512808 full 528887 elapsed 1.05604
+unique 20000 best 45 cheap 699115 full 721746 elapsed 1.48676
+unique 25000 best 45 cheap 901728 full 923975 elapsed 1.93014
+unique 30000 best 45 cheap 1116035 full 1131725 elapsed 2.32218
+unique 35000 best 45 cheap 1332167 full 1347190 elapsed 2.71136
+UNKNOWN heuristic unique 39301 best 45 cheap 1513591 full 1537586 reject 1019801 seconds 3.10279

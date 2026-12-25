@@ -1,0 +1,17 @@
+template saturated-guide-lift-3-reachup-000.rules rules 87 SCC 4 covers 3
+BEST 16 unique 1 start 126 goal 46 rules 18 seconds 0.000225028
+BEST 17 unique 23 start 93 goal 39 rules 17 seconds 0.00203801
+BEST 23 unique 53 start 87 goal 10 rules 22 seconds 0.00450612
+BEST 25 unique 54 start 87 goal 6 rules 22 seconds 0.00484918
+BEST 26 unique 62 start 87 goal 7 rules 22 seconds 0.00584804
+BEST 42 unique 186 start 87 goal 7 rules 22 seconds 0.0168379
+BEST 44 unique 3490 start 0 goal 39 rules 22 seconds 0.327862
+unique 5000 best 44 cheap 97394 full 201916 elapsed 0.477278
+BEST 47 unique 9606 start 64 goal 120 rules 23 seconds 0.95952
+BEST 48 unique 9909 start 0 goal 39 rules 23 seconds 0.994215
+unique 10000 best 48 cheap 215814 full 439560 elapsed 1.00414
+unique 15000 best 48 cheap 345498 full 705040 elapsed 1.62941
+unique 20000 best 48 cheap 484607 full 989949 elapsed 2.30162
+unique 25000 best 48 cheap 631804 full 1291081 elapsed 2.98518
+unique 30000 best 48 cheap 787509 full 1609781 elapsed 3.70443
+UNKNOWN heuristic unique 31591 best 48 cheap 836799 full 1709610 reject 1193395 seconds 3.9329

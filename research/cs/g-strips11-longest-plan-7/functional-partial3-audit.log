@@ -1,0 +1,1 @@
+All 38693 unique index coverage; arithmetic identities passed. {'matches': 2078565271, 'coarse': 2076546978, 'fine': 334024, 'evaluated': 215586432, 'unanchored': 1633967, 'certcalls': 443369, 'symbolicfirst': 325643, 'windowcuts': 74384272, 'centers': 65330100, 'skips': 150256332}
