@@ -1,0 +1,28 @@
+C5_C12_012301230123 order 60 EXACT nodes 15036 pruned 11902 complete 0 seconds 0.000443987
+C5_C12_020202020202 order 60 EXACT nodes 6932 pruned 6120 complete 0 seconds 0.000215023
+C5_C12_032103210321 order 60 EXACT nodes 15036 pruned 11902 complete 0 seconds 0.000411748
+C5_direct_C12 abelian skip
+C5_C6xC2_002200220022 order 60 EXACT nodes 19912 pruned 13300 complete 0 seconds 0.000521483
+C5_C6xC2_020202020202 order 60 EXACT nodes 27362 pruned 20750 complete 0 seconds 0.000702455
+C5_C6xC2_022002200220 order 60 EXACT nodes 39287 pruned 32675 complete 0 seconds 0.00110127
+C5_direct_C6xC2 abelian skip
+C5_D12_002200220022 order 60 EXACT nodes 295594 pruned 233650 complete 0 seconds 0.00887098
+C5_D12_020202020202 order 60 EXACT nodes 903592 pruned 706220 complete 0 seconds 0.0198332
+C5_D12_022002200220 order 60 EXACT nodes 386214 pruned 324270 complete 0 seconds 0.0103692
+C5_direct_D12 order 60 EXACT nodes 17873 pruned 15041 complete 0 seconds 0.000544087
+C5_Dic12_012301230123 order 60 EXACT nodes 14131 pruned 11477 complete 0 seconds 0.000381043
+C5_Dic12_020202020202 order 60 EXACT nodes 3002 pruned 2710 complete 0 seconds 8.2163e-05
+C5_Dic12_032103210321 order 60 EXACT nodes 14131 pruned 11477 complete 0 seconds 0.000380281
+C5_direct_Dic12 order 60 EXACT nodes 7223 pruned 6367 complete 0 seconds 0.000221563
+C5_direct_A4 order 60 EXACT nodes 10900 pruned 9059 complete 0 seconds 0.000344477
+C7_C9_024024024 order 63 EXACT nodes 5887 pruned 5225 complete 0 seconds 0.00017946
+C7_C9_042042042 order 63 EXACT nodes 5887 pruned 5225 complete 0 seconds 0.00019267
+C7_C3xC3_000222444 order 63 EXACT nodes 2387 pruned 2166 complete 0 seconds 6.669e-05
+C7_C3xC3_000444222 order 63 EXACT nodes 2387 pruned 2166 complete 0 seconds 6.671e-05
+C7_C3xC3_024024024 order 63 EXACT nodes 2513 pruned 2292 complete 0 seconds 9.0325e-05
+C7_C3xC3_024240402 order 63 EXACT nodes 1883 pruned 1662 complete 0 seconds 5.1878e-05
+C7_C3xC3_024402240 order 63 EXACT nodes 2345 pruned 2124 complete 0 seconds 6.4858e-05
+C7_C3xC3_042042042 order 63 EXACT nodes 2513 pruned 2292 complete 0 seconds 6.9965e-05
+C7_C3xC3_042204420 order 63 EXACT nodes 2345 pruned 2124 complete 0 seconds 8.1593e-05
+C7_C3xC3_042420204 order 63 EXACT nodes 1883 pruned 1662 complete 0 seconds 5.0596e-05
+A5 order 60 EXACT nodes 103749 pruned 82914 complete 0 seconds 0.00274908
