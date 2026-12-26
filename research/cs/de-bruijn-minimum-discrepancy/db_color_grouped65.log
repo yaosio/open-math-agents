@@ -1,0 +1,25 @@
+dbreusecore-6-5-0_2_4_12_14_15_22_24_25_62_74_75_80_82_100_177_276-10.json
+multicore attachment 17 orbits 9 cycles paired 14379 edges 564400 unreachable 0 sec 2.205
+unique color-pair contacts 280576
+incompatible required colors [-6, 20]
+UNSAT [0, 8] total sec 5.361
+dbreusecore-6-5-0_2_4_12_14_15_22_24_25_62_74_75_80_82_100_177_276-11.json
+multicore attachment 17 orbits 10 cycles paired 14380 edges 564420 unreachable 0 sec 1.515
+unique color-pair contacts 280590
+incompatible required colors [-6, 20]
+UNSAT [0, 8] total sec 9.521
+dbreusecore-6-5-0_2_4_12_14_15_22_24_25_62_74_75_80_82_100_177_276-12.json
+multicore attachment 17 orbits 11 cycles paired 14381 edges 564430 unreachable 0 sec 1.283
+unique color-pair contacts 280603
+incompatible required colors [-6, 20]
+UNSAT [0, 8] total sec 13.474
+dbreusecore-6-5-0_2_4_12_14_15_22_24_25_62_74_75_80_82_100_177_276-13.json
+multicore attachment 17 orbits 10 cycles paired 14380 edges 564410 unreachable 0 sec 1.258
+unique color-pair contacts 280589
+incompatible required colors [-6, 20]
+UNSAT [0, 8] total sec 17.707
+dbreusecore-6-5-0_2_4_12_14_15_22_24_25_62_74_75_80_82_100_177_276-15.json
+multicore attachment 17 orbits 10 cycles paired 14380 edges 564554 unreachable 0 sec 1.343
+unique color-pair contacts 280643
+incompatible required colors [-6, 20]
+UNSAT [0, 8] total sec 21.669
