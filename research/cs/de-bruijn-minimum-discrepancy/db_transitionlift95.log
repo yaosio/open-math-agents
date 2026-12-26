@@ -1,0 +1,2 @@
+core lift CSP 7 -> 9 vars 84 clauses 577 tail incompatibilities 351
+FOUND VERIFIED lifted core 0 gaps {0: 0, 2: 0, 4: 0, 74: 0, 12: 0, 14: 0, 15: 0, 82: 0, 20: 0, 22: 0, 24: 0, 62: 0} cycles [90, 180, 90, 90, 45, 45]

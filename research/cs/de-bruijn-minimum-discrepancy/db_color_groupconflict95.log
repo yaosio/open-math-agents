@@ -1,0 +1,21 @@
+dbfastcomponentcore-9-5-0_2_4_12_14_15_20_22_24_62_74_82_374-10.json adaptive iteration 0 expanded targets 64
+expanded 2586 orbits
+inherited domain restriction 3011618 -> 312182 mode only radius 1
+raw 4143594 unique 4142285 colors 312176 bytes 66276560
+packed contact build 4142285 edges 15.261 sec
+reachable 311871 of 312176 missing [] sec 17.597
+simultaneous single-parent incompatible groups 1 targets [15105, 15142, 15756]
+LOCAL_UNSAT [15105, 15142, 15756] total sec 21.618
+dbfastcomponentcore-9-5-0_2_4_12_14_15_20_22_24_62_74_82_374-10.json adaptive iteration 1 expanded targets 67
+expanded 2684 orbits
+inherited domain restriction 3011618 -> 317638 mode only radius 1
+raw 4214438 unique 4213129 colors 317632 bytes 67410064
+packed contact build 4213129 edges 8.226 sec
+reachable 317337 of 317632 missing [] sec 11.6
+SAT setup sec 22.278
+cuts 200 conflicts 2560 sec 69.109
+cuts 400 conflicts 2560 sec 71.852
+cuts 600 conflicts 3161 sec 91.219
+cuts 800 conflicts 3373 sec 95.375
+FOUND compact color attachment 9 5 cuts 926 conflicts 3489 sec 112.992
+SAT [926, 3489] total sec 135.426

@@ -1,0 +1,10 @@
+dbfastcomponentcore-9-5-0_2_4_12_14_15_20_22_24_62_74_82_374-10.json
+inherited domain restriction 3011618 -> 538346 mode near radius 1
+raw 9794012 unique 9791732 colors 538340 bytes 156667712
+packed contact build 9791732 edges 12.681 sec
+reachable 538340 of 538340 missing [] sec 22.095
+SAT setup sec 34.239
+cuts 200 conflicts 393 sec 39.592
+cuts 400 conflicts 438 sec 83.169
+FOUND compact color attachment 9 5 cuts 467 conflicts 441 sec 101.9
+SAT [467, 441] total sec 104.922

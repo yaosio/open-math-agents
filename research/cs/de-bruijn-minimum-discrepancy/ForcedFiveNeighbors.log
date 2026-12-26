@@ -1,0 +1,7 @@
+ForcedFiveNeighbors.lean:14:5: warning: Variable name `one` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _one
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ForcedFiveNeighbors.edited_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

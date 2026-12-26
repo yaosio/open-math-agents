@@ -1,0 +1,3 @@
+'OrbitSubdivision.lift_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSubdivision.cycle_of_subdivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitSubdivision.interval_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
