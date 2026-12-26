@@ -1,0 +1,2 @@
+'DBRemainingSix.completed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DBRemainingSix.H4_from_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
