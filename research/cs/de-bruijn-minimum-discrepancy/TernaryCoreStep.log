@@ -1,0 +1,19 @@
+TernaryCoreStep.lean:57:51: warning: Unused tactic linter: `grind` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryCoreStep.lean:57:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryCoreStep.lean:66:53: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+TernaryCoreStep.lean:66:69: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'TernaryCoreStep.G_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
