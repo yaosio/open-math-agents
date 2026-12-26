@@ -1,0 +1,6 @@
+'N2Final.orderTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N2Final.H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m8.282s
+user	0m2.688s
+sys	0m2.201s

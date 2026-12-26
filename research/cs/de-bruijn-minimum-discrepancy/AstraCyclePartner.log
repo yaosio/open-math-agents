@@ -1,0 +1,5 @@
+'even_perm_cycle_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m11.581s
+user	0m8.758s
+sys	0m1.962s
