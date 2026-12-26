@@ -1,0 +1,18 @@
+L 18 zero True types 146 cap 282
+FEASIBLE 18 True 0 0 0 0 0
+L 20 zero True types 180 cap 268
+FEASIBLE 20 True 0 0 0 0 0
+L 22 zero True types 190 cap 262
+FEASIBLE 22 True 0 0 0 0 0
+L 24 zero True types 194 cap 232
+FEASIBLE 24 True 0 0 0 0 0
+L 26 zero True types 194 cap 210
+FEASIBLE 26 True 0 0 0 0 0
+L 28 zero True types 188 cap 196
+FEASIBLE 28 True 0 0 0 0 0
+L 30 zero True types 178 cap 190
+FEASIBLE 30 True 0 0 0 0 0
+L 32 zero True types 166 cap 160
+FEASIBLE 32 True 0 0 0 0 0
+L 34 zero True types 150 cap 138
+ALL INFEASIBLE 34 True

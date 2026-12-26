@@ -1,0 +1,22 @@
+0 False 95022 tot 95022 secs 1.31
+1 False 103248 tot 198270 secs 4.64
+2 False 4362 tot 202632 secs 4.73
+3 False 2 tot 202634 secs 4.74
+4 False 300 tot 202934 secs 4.76
+5 False 4 tot 202938 secs 4.77
+6 False 2 tot 202940 secs 4.79
+7 False 2 tot 202942 secs 4.8
+8 False 2 tot 202944 secs 4.81
+9 False 93219 tot 296163 secs 6.52
+10 False 7128 tot 303291 secs 6.66
+11 False 8 tot 303299 secs 6.67
+12 False 89 tot 303388 secs 6.69
+13 False 2 tot 303390 secs 6.7
+14 False 84 tot 303474 secs 6.71
+15 False 8 tot 303482 secs 6.73
+16 False 4 tot 303486 secs 6.74
+17 False 5 tot 303491 secs 6.75
+18 False 84 tot 303575 secs 6.77
+19 False 7123 tot 310698 secs 6.91
+20 False 2 tot 310700 secs 6.91
+Counter({'False': 21}) 310700 unresolved []

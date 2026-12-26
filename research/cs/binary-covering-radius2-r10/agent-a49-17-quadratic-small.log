@@ -1,0 +1,3 @@
+rank2 minimum redundancy lower bound (126, 8, 8, 0)
+rank4 directions [frozenset({0, 1, 4, 5}), frozenset({0, 1, 8, 9}), frozenset({0, 2, 4, 6}), frozenset({0, 8, 2, 10}), frozenset({0, 10, 5, 15}), frozenset({0, 9, 6, 15})]
+rank4 minimum redundancy lower bound (123, (0, 0, 0, 3, 3, 3, 5, 5))

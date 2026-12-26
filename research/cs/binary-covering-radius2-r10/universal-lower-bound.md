@@ -356,3 +356,180 @@ or parity methods.
 The parity convolution argument above leaves w in {20,22,24,26}. On this interval, (w−20)(26−w)≥0, equivalently w(47−w)≥520+w. Every nonzero point lies on the 1-side of exactly 512 nonzero functionals, and at most one point of A is zero. Thus the sum of w over the 1023 nonzero functionals is at least 512·46=23552.
 
 Each unordered pair of distinct points is separated by exactly 512 functionals, so the sum of w(47−w) equals 512·C(47,2)=553472. The inequality instead forces it to be at least 520·1023+23552=555512, contradiction. This avoids any Fourier or Parseval result in the proof of the improved universal lower bound. Convolution mod 2 itself is just cancellation of distinct ordered pairs.
+
+## Conditional A49 multiplicity bound m≤9 if |W|≤11
+
+This assumes a hypothetical 49-point difference basis without any
+cuts of sizes16,17,18 (so all nontrivial Walsh amplitudes≤11).
+The unconditional bound m_g≤11 holds above. Use the quotient norm
+equation from that section, with D double fibres, t=m_g.
+
+For t=11, L=33. The norm
+W²−2X²=111−4j, 0≤j≤33, forces nontrivial |X|=11
+only if |W|≥15, and |X|=9 only if |W|≥13.
+Indeed the minimum W² for those X is 221 and141, respectively.
+Thus neither |X|11 nor |X|9 occurs. The former means D11 has
+full affine rank9. Eleven points of full affine rank9 have exactly
+one nonzero affine dependence (among augmented vectors), on an
+even-size support of at most10. A point outside that dependence
+is outside the affine span of all others, so an affine functional
+separates it from the others, forcing abs Walsh9. Contradiction.
+
+For t=10, L=54. Norm W²−2X²=153−4j implies |X|10
+forces W²≥137>121, impossible. So D10 of full affine rank9
+is an affine basis of its quotient F2^9. For a nonzero character
+whose smaller side on D has size k:
+- k=1: |X|8. W²=281−4j≤121 forces j≥40.
+- k=2: |X|6. W²=225−4j≤121 forces j≥26.
+
+The classes have 10 and45 characters, so the sums of their
+R-code weights are respectively at least400 and1170.
+Every nonzero quotient vector is uniquely the sum of an even
+subset of D's affine-basis points, of size ℓ∈{2,4,6,8,10}.
+It evaluates1 on exactly ℓ characters of k=1 class, and
+ℓ(10−ℓ) of k=2 class (choose a 2-subset with odd intersection).
+Since 4ℓ+ℓ(10−ℓ)≤48 for those five ℓ values, count each
+direction with its R multiplicity to obtain
+
+    4·400+1170 ≤48·54,
+
+which is false (2770>2592). Therefore m_g≤9 under this
+conditional Walsh cap. Pure finite norm arithmetic; no solver
+or point-set search required.
+
+## Conditional A49 multiplicity strengthened further to m≤5
+
+Continue to assume |W|≤11 for all nontrivial ambient characters.
+Use the same quotient by g, D double fibres (size t), S singleton
+fibres (size49−2t), R capacity excess L=154−t².
+For a nonzero character annihilating the direction space of D,
+|X|=t, so the norm equation simplifies independently of t:
+
+    W²=353−4j.
+
+Allowed j≥58, next 68 (corresponding magnitudes 11 and9),
+and any further j is at least76. In particular, if the annihilator
+has dimension k, its average nonzero evaluation weight is at most
+2^(k−1)L/(2^k−1), because each R-point outside the D direction
+space contributes exactly 2^(k−1) to the sum of these weights.
+
+### t=9, L=73
+
+D9 has affine rank≤8. If rank≤7, annihilator dim≥2 gives
+average≤(2/3)73<58. Thus D is affine basis of an 8-dimensional
+hyperplane H in the nine-dimensional quotient. Its unique nonzero
+annihilator has weight R_out≥58.
+
+There are nine nonzero restrictions to H separating one affine-basis
+point, each with two extensions to quotient chars. They have |X|7.
+The norm table gives possible weights j={42,52,60,66,70,72};
+the next after42 is52. For any such restriction, its two extensions'
+weights sum R_out+2 R_in_i≤146−R_out≤88. Thus both weights42,
+sum84. R_out cannot68 (that would bound sum≤78), hence R_out=58
+and R_in_i=13 for all nine restrictions. Summing gives117.
+However any R point in H is a sum of an even subset of D's affine
+basis and thus is detected by an even number of these restrictions.
+Weighted sum must be even, contradiction.
+
+### t=8, L=90
+
+D8 rank≤7; if rank≤6 then annihilator dim≥3 avg≤(4/7)90<58,
+impossible. Thus D is affine basis of a 7-space H. Three nonzero
+annihilator weights sum 2 R_out≤180; as each≥58 and next≥68,
+all must equal58. Thus exactly29 R-mass in each of the three
+outside H cosets (invert the three two-term sums).
+
+Let s_0,s_1,s_2,s_3 be singleton fibre counts in the four H cosets,
+total33. For each nonzero H-quotient shift i, summed pair capacity
+P equals 2·128+29=285. The double fibres all lie in H, so
+
+    (16+s0)s_i+s_j s_k=285   for {i,j,k}={1,2,3}.
+
+Subtract two equations. Either all three external counts equal s
+or some unequal pair forces the third equal16+s0.
+If all equal, s0=33−3s gives 49s−2s²=285, with roots9.5,15
+(the latter impossible s0<0). If unequal, say s3=16+s0 then
+s1+s2=17−2s0, giving285=(16+s0)(17−2s0)≤272 for s0≥0.
+Contradiction.
+
+### t=7, L=105
+
+D7 rank≤6; if rank≤5, annihilator dim≥4 avg≤(8/15)105=56<58.
+Thus rank6, annihilator dim3. Seven nonzero weight values sum
+4 R_out≤420, min406, next increments≥10. The sum must be divisible4,
+so exactly one weight68 and six58. (Any next weight≥76 would exceed420.)
+Hence their full A Walsh magnitudes are six11 and one9.
+Translate D into H=its affine direction space. On the quotient by H,
+let w0 be the full A occupancy in the zero cell (double fibres count
+two each), so w0≥14. Fourier inversion at0 gives
+
+    w0 = (49 + sum of six signed11 and one signed9)/8.
+
+Maximum numerator124; changing any sign subtracts at least18, leaving
+≤106<112. Thus all positive, but 124/8 not integral. Contradiction.
+
+### t=6, L=118
+
+D6 rank≤5, annihilator dim d≥4. Translate D into its span direction
+H in the nine-dimensional quotient; project full A occupancies
+(including two per double fibre) to the quotient by H. Denote by w0
+its zero-cell occupancy, at least12, and by s its projected XOR
+centroid. Every nontriv Walsh magnitude≤11; since total49 odd, signed
+W≡1−2χ_lin(s) mod4. If s=0, max positive W is9 and
+w0≤9+40/2^d≤11.5, impossible. If s≠0, half the chars have
+positive max11, half max9, so w0≤10+40/2^d. This implies d=4
+(rank5), w0=12. Hence no singleton lies in H.
+
+The maximal signed Fourier values on nonzero chars are11 when
+χ(s)=−1 and9 when χ(s)=+1. Their sum plus49 is200; since
+16 w0=192, total deficit from these maxima is exactly8, each
+deficit a multiple4. The baseline spectrum (10−χ(s) at every
+frequency except zero, zero value replaced by49) inverts to
+
+    w_base(v)=10δ_0(v)−δ_s(v)+2.5.
+
+Actual occupancies are obtained by subtracting
+(1/16) times the sum of deficit coefficients times chars at v.
+That sum is bounded by8 in absolute value. To obtain an integer
+from a half-integer baseline it must equal ±8 for every v.
+If two distinct chars carry positive deficit, choose v where
+their signs differ; would give a smaller absolute sum, impossible.
+Hence exactly one nontriv char τ has deficit8. Thus
+
+    w(v)=10δ_0(v)−δ_s(v)+2.5−0.5χ_τ(v).
+
+We must have χ_τ(s)=−1. Indeed baseline squared Fourier values
+are101−20χ(s), except zero where replace81 by2401. If τ(s)=+1,
+its W is reduced9→1 so squared reduction80. Inverse squared
+spectrum at s gives w*w(s)=145−20−5=120. The unordered full-A
+pair count for that quotient shift would be60, below required64
+(the fiber of this quotient on ambient F2^10 has size64).
+Hence χ_τ(s)=−1. The 15 outside H-coset singleton populations
+are consequently eight size2 (including s), seven size3.
+For all nonzero q inside H, total upper pair capacity P(q)
+must be ≥2 per q, hence ≥2(32−1)=62. But all double fibres
+lie in H, no singleton in H, so total P over nonzero H shifts is
+
+    2C(6,2) +8C(2,2)+7C(3,2)=30+8+21=59,
+
+contradiction.
+
+Therefore t=6,7,8,9,10,11 all impossible under the stated cap,
+so **m_g≤5 for every g** and excess per syndrome≤4.
+These arguments are exact and use no enumeration of point sets.
+
+### If A49 has |W|≤13 then all pair multiplicities are at most10
+
+The unconditional norm bound gives t≤11. Suppose t=11, so L=33. Restricting the norm equation by |W|≤13 gives the following exact allowed character weights j of R for |X|:
+
+    1: 8,16,22,26,28
+    3: 2,12,20,26,30,32
+    5: 10,20,28
+    7: 10,22,32
+    9: 26
+    11: none
+
+These are obtained simply by substituting odd |W| from1 through13 into
+j=(N−4+2L+2X²−W²)/4 and keeping integers in [0,L] (Y bound may only restrict further).
+
+Since no nonzero character can have |X|11, D11 has full affine rank9. Its unique affine dependence has even cardinality ≤10; at least one point is outside the affine span of the other ten. Choose a character λ separating that point from the rest, so |X|9 and jλ=26. Thus R mass on ker λ is only 7. There is a character χ distinct from0 and λ annihilating the support of this inside mass (dimension of annihilator at least2). Consequently jχ+jχ+λ=26. Since λ separates just one D point, |Xχ| and |Xχ+λ| differ by2 or both equal1, unless one is11 (already impossible). But no two allowed entries from neighboring rows in the table, including the pair of rows (1,1), sum to26. Contradiction. This proves the stated conditional cap10 without any search over sets.
