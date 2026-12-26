@@ -109,3 +109,41 @@ The seven nonzero twisted-difference signatures with their intervening zero-run 
     U':   ((2,0),(2,0),(2,0),(2,N−5),(3,0))
 
 The all-order proof uses precisely the same monotone edge subdivision and pumping as Section5, now adding 0s in the selected final block of the six forced/core templates and adding 4s in the uniform free exit. The same-tail contact at s→U' edits the first of the final pumped block's 4s, not the coordinate chosen to duplicate (the last such 4); their remaining equal tails align under pumping. The base N=5 has s=(4,4,1,5,3), so this distinction is concrete. All-other swap positions are outside the selected final pumped block. Full safety follows from the finite certificate and monotonic actual-count interpolation, as before. Exact sample replays N=5,6,7,8,10,30,100 each passed with one cycle on all 7KN states; separate coexistence checks N=5,6,7,8,10,30 found zero overlap with the previous 9-orbit family. The switch pattern was found by trying the small finite choice of two distinct tail edits, following an exact cycle-path DFS; successful variant needed2,851 nodes.
+
+## 7. Overlap-free alternative for the sole-zero family
+
+For global future integration, the first square (Section2) has a limitation: its W01 is itself an ordinary uniform-w template for a different binary x, but receives nonconstant colors here. The unique-one square likewise overlaps an ordinary template at W'10. These do not conflict with each other, but one must not blindly add every ordinary binary pair gadget. At N=5, checking all 64 possible marked x/y swap subsets and all safe initial reservoir compositions found no way to attach the separate x/y pair of either overlapping w template to the already fixed square via marked compatible contacts alone. Likewise the small exact four-orbit DFS found no solution with both w tags prescribed uniform at opposite-parity marked phases for these two fixed edit choices. These finite negatives concern restricted constructions only.
+
+A better sole-zero square **avoids all ordinary binary marker overlaps** by editing both positions to exotic symbols. Let
+
+    W''uv=(2, [4 if u=1 else 0], [5 if v=1 else 1], 1^(N−3)),
+
+with switch cuts i=1, j=2. The both-edited tag is free (missing0,3 with witnesses5 before1 and2 before4). Use the switch table
+
+    q    i/v0 i/v1 j/u0 j/u1
+    0      1    0    0    0
+    1      1    0    1    0
+    2      0    1    0    1
+    3      0    0    0    1
+    4      0    0    0    1
+    5      0    1    0    1
+
+The exact base cycle is safe, and W''00 is uniform at marked phases q=0,3, so the original X,Y pair joins as before. At tag01 phase1 the word is s=(0,5,1^(N−3),3), buffer (1,0,1,2,1,1). Change its head0 to3 to obtain V=(3,5,1^(N−3),3), star anchor3, depth4. It is free: missing0,2,4 have witnesses5 before1, 1 before final3, and first3 before5. Three subsequent free edits give
+
+    V1=(3,5,4,1^(N−4),3), star anchor3 depth1;
+    V2=(2,5,4,1^(N−4),3), star anchor3 depth0;
+    U =(2,5,4,1^(N−4),0), uniform.
+
+The first edit replaces the first 1 by4 (delta +3), leaving at least one1; missing0,2 retain their witnesses. The second replaces first3 by2 (delta −1), leaving only missing0. The last replaces final3 by0 (delta −3), leaving only missing3 with witness2 before4. Exact equal-tail joins are obtained at cut2 with translation+2, head cut with translation+3, and last cut with translation+2 respectively, giving the indicated buffer transfers.
+
+All auxiliary words (the three non-original square tags, V,V1,V2,U) have exactly three cyclic nonzero twisted differences outside {1,5}. Every ordinary binary x/y/w representative (h,T), h∈{1,2,3}, T binary, has at most two such differences because all internal tail differences lie in {0,1,5}; only the two head boundary differences can differ. This is invariant under F orbit and pumping. Thus the auxiliary orbits do not overlap any ordinary binary-marker orbit. Their nonzero signatures respectively are
+
+    W''01=(1,4,4,2)
+    W''10=(3,4,4)
+    W''11=(4,4,4,5)
+    V    =(4,4,4,5)
+    V1   =(1,3,4,5,4)
+    V2   =(1,3,4,3)
+    U    =(1,3,1,3,3).
+
+All are primitive. W''11 and V have the same nonzero sequence but distinct affine zero-run arrangements: canonical pairs are respectively ((4,0),(4,0),(5,0),(4,N−4)) and ((4,0),(4,N−4),(4,0),(5,0)); N−4>0. Hence all these auxiliary orbits are pairwise disjoint. Pump the selected final 1 coordinate in square/paired tags and corresponding 1 run in the free contacts; all swapped heads lie outside that coordinate, and the same elementary monotone safety/subdivision proof from Section5 applies. Standalone exact checker `sparse-square-k6-sole0-disjoint.py` passed N=5,6,7,8,10,30,100 (one cycle on10KN states) and uses no search. The fixed switch pattern was found after297 tiny exact DFS path nodes. This version is preferable for future whole-binary-family integration. The analogous overlap-free unique-one construction is not yet obtained.
