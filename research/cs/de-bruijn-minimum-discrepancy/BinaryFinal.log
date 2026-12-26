@@ -1,0 +1,19 @@
+BinaryFinal.lean:56:78: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [State]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+BinaryFinal.lean:60:68: warning: This simp argument is unused:
+  card_state
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'BinaryFinal.H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m49.678s
+user	0m10.151s
+sys	0m12.100s
