@@ -1,0 +1,12 @@
+6 1 963 bad 0 [] seconds 0.0482
+7 1 1125 bad 1 [('V', 'V', 3, True)] seconds 0.1109
+7 2 1125 bad 1 [('V', 'V', 3, True)] seconds 0.116
+8 2 1287 bad 0 [] seconds 0.2776
+10 3 1611 bad 2 [('W11', 'V1', 1, True), ('V1', 'W11', 8, True)] seconds 0.2405
+12 4 1935 bad 2 [('W11', 'V1', 1, True), ('V1', 'W11', 10, True)] seconds 0.2369
+14 5 2259 bad 6 [('W11', 'V1', 1, True), ('V', 'V', 3, True), ('V', 'V', 10, True)] seconds 0.3284
+16 6 2583 bad 14 [('W11', 'V1', 1, True), ('V', 'V', 3, True), ('V', 'V', 4, True)] seconds 0.4659
+20 8 3231 bad 30 [('W11', 'V1', 1, True), ('V', 'V', 3, True), ('V', 'V', 4, True)] seconds 0.5752
+30 13 4851 bad 70 [('W11', 'V1', 1, True), ('V', 'V', 3, True), ('V', 'V', 4, True)] seconds 0.8802
+42 19 6795 bad 118 [('W11', 'V1', 1, True), ('V', 'V', 3, True), ('V', 'V', 4, True)] seconds 1.4776
+64 30 10359 bad 206 [('W11', 'V1', 1, True), ('V', 'V', 3, True), ('V', 'V', 4, True)] seconds 4.0177

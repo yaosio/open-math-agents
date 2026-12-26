@@ -1,0 +1,12 @@
+Exact equality to support DFA 6 1
+Exact equality to support DFA 7 1
+Exact equality to support DFA 7 2
+Exact equality to support DFA 8 2
+Exact equality to support DFA 10 3
+all-length exact stage-safety 12 segments 96 sec 0.071
+all-length exact stage-safety 14 segments 112 sec 0.097
+all-length exact stage-safety 16 segments 128 sec 0.146
+all-length exact stage-safety 20 segments 160 sec 0.329
+all-length exact stage-safety 30 segments 240 sec 1.259
+all-length exact stage-safety 42 segments 336 sec 3.975
+all-length exact stage-safety 64 segments 512 sec 16.464

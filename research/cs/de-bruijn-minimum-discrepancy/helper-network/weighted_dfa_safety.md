@@ -74,3 +74,10 @@ These two generic proof interfaces should turn arbitrary regular
 template safety/disjointness into finite local checks without needing
 Lean to implement BFS, shortest paths, or search. They are a proof
 plan, not yet kernel-checked modules.
+
+A reachability-only bitset experiment (orbit_dfa_bitset.py) matched
+every collision result of the original tuple-carrying BFS for K6/7/8,
+including both K7 collisions. On these tiny DFAs it was slower
+(0.25–0.46× throughput); do not replace the original by default.
+Its value is a simpler Boolean reachability formulation, not measured
+runtime improvement on these templates.
