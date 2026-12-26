@@ -1,0 +1,5 @@
+dbreusecore-5-5-0_2_4_12_14_15_20_22_24_56_71-11.json
+multicore attachment 11 orbits 5 cycles paired 2039 edges 52618 unreachable 0 sec 0.465
+unique color-pair contacts 52612
+FOUND color-only attachment 5 5 cuts 83 conflicts 2493 sec 9.457
+SAT [83, 2493] total sec 9.578

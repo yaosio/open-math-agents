@@ -1,0 +1,120 @@
+dbreusecore-5-5-0_2_4_12_14_15_22_56_71-2.json
+multicore attachment 9 orbits 4 cycles paired 2040 edges 52610 unreachable 0 sec 0.163
+incompatible required components [20, 24]
+UNSAT [0, 180] total sec 1.26
+dbreusecore-5-5-0_2_4_12_14_18_22_56_71-3.json
+multicore attachment 9 orbits 4 cycles paired 2040 edges 52610 unreachable 0 sec 0.134
+incompatible required components [20, 24]
+UNSAT [0, 9] total sec 1.882
+dbreusecore-5-5-0_2_4_12_14_22_56_60_71-3.json
+multicore attachment 9 orbits 4 cycles paired 2040 edges 52650 unreachable 0 sec 0.117
+incompatible required components [20, 24]
+UNSAT [0, 9] total sec 2.503
+dbreusecore-5-5-0_2_4_5_6_12_14_22_56_71-11.json
+multicore attachment 10 orbits 6 cycles paired 2041 edges 52658 unreachable 0 sec 0.105
+incompatible required components [20, 24]
+UNSAT [0, 21] total sec 3.072
+dbreusecore-5-5-0_2_4_5_6_12_14_22_56_71-13.json
+multicore attachment 10 orbits 5 cycles paired 2040 edges 52660 unreachable 0 sec 0.116
+incompatible required components [20, 24]
+UNSAT [0, 9] total sec 3.844
+dbreusecore-5-5-0_2_4_5_6_12_14_22_56_71-15.json
+multicore attachment 10 orbits 5 cycles paired 2040 edges 52654 unreachable 0 sec 0.103
+incompatible required components [20, 24]
+UNSAT [0, 21] total sec 4.399
+dbreusecore-5-5-0_2_4_5_6_12_14_22_56_71-17.json
+multicore attachment 10 orbits 6 cycles paired 2041 edges 52658 unreachable 0 sec 0.111
+incompatible required components [20, 24]
+UNSAT [0, 21] total sec 4.966
+dbreusecore-5-5-0_2_4_5_6_12_14_22_56_71-18.json
+multicore attachment 10 orbits 5 cycles paired 2040 edges 52654 unreachable 0 sec 0.109
+incompatible required components [20, 24]
+UNSAT [0, 21] total sec 5.719
+dbreusecore-5-5-0_2_4_5_6_12_14_22_56_71-20.json
+multicore attachment 10 orbits 5 cycles paired 2040 edges 52654 unreachable 0 sec 0.113
+incompatible required components [20, 24]
+UNSAT [0, 21] total sec 6.371
+dbreusecore-5-5-0_2_4_5_6_12_14_22_56_71-3.json
+multicore attachment 10 orbits 6 cycles paired 2041 edges 52658 unreachable 0 sec 0.119
+incompatible required components [20, 24]
+UNSAT [0, 18] total sec 6.96
+dbreusecore-5-5-0_2_4_5_6_12_14_22_56_71-4.json
+multicore attachment 10 orbits 5 cycles paired 2040 edges 52654 unreachable 0 sec 0.122
+incompatible required components [20, 24]
+UNSAT [0, 21] total sec 7.548
+dbreusecore-5-5-0_2_4_5_6_12_14_22_56_71-5.json
+multicore attachment 10 orbits 6 cycles paired 2041 edges 52658 unreachable 0 sec 0.131
+incompatible required components [20, 24]
+UNSAT [0, 21] total sec 8.333
+dbreusecore-5-5-0_2_4_5_6_12_14_22_56_71-7.json
+multicore attachment 10 orbits 5 cycles paired 2040 edges 52654 unreachable 0 sec 0.111
+incompatible required components [20, 24]
+UNSAT [0, 20] total sec 8.905
+dbreusecore-5-5-0_2_4_5_6_12_14_22_56_71-9.json
+multicore attachment 10 orbits 6 cycles paired 2041 edges 52658 unreachable 0 sec 0.137
+incompatible required components [20, 24]
+UNSAT [0, 19] total sec 9.575
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-10.json
+multicore attachment 10 orbits 2 cycles paired 2037 edges 52610 unreachable 0 sec 0.145
+incompatible required components [20, 24]
+UNSAT [0, 100] total sec 10.372
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-11.json
+multicore attachment 10 orbits 3 cycles paired 2038 edges 52618 unreachable 0 sec 0.137
+incompatible required components [20, 24]
+UNSAT [0, 69] total sec 10.978
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-12.json
+multicore attachment 10 orbits 2 cycles paired 2037 edges 52610 unreachable 0 sec 0.117
+incompatible required components [20, 24]
+UNSAT [0, 98] total sec 11.583
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-13.json
+multicore attachment 10 orbits 3 cycles paired 2038 edges 52616 unreachable 0 sec 0.104
+incompatible required components [20, 24]
+UNSAT [0, 94] total sec 12.161
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-14.json
+multicore attachment 10 orbits 4 cycles paired 2039 edges 52620 unreachable 0 sec 0.151
+incompatible required components [20, 24]
+UNSAT [0, 65] total sec 12.86
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-15.json
+multicore attachment 10 orbits 3 cycles paired 2038 edges 52616 unreachable 0 sec 0.128
+incompatible required components [20, 24]
+UNSAT [0, 70] total sec 13.446
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-16.json
+multicore attachment 10 orbits 2 cycles paired 2037 edges 52610 unreachable 0 sec 0.123
+incompatible required components [20, 24]
+UNSAT [0, 98] total sec 14.102
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-17.json
+multicore attachment 10 orbits 3 cycles paired 2038 edges 52616 unreachable 0 sec 0.119
+incompatible required components [20, 24]
+UNSAT [0, 114] total sec 14.941
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-18.json
+multicore attachment 10 orbits 4 cycles paired 2039 edges 52620 unreachable 0 sec 0.13
+incompatible required components [20, 24]
+UNSAT [0, 114] total sec 15.645
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-19.json
+multicore attachment 10 orbits 3 cycles paired 2038 edges 52616 unreachable 0 sec 0.12
+incompatible required components [20, 24]
+UNSAT [0, 114] total sec 16.266
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-2.json
+multicore attachment 10 orbits 3 cycles paired 2038 edges 52616 unreachable 0 sec 0.129
+incompatible required components [20, 24]
+UNSAT [0, 90] total sec 17.024
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-20.json
+multicore attachment 10 orbits 4 cycles paired 2039 edges 52620 unreachable 0 sec 0.131
+incompatible required components [20, 24]
+UNSAT [0, 114] total sec 17.697
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-21.json
+multicore attachment 10 orbits 3 cycles paired 2038 edges 52618 unreachable 0 sec 0.113
+incompatible required components [20, 24]
+UNSAT [0, 94] total sec 18.326
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-22.json
+multicore attachment 10 orbits 2 cycles paired 2037 edges 52610 unreachable 0 sec 0.129
+incompatible required components [20, 24]
+UNSAT [0, 70] total sec 18.931
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-23.json
+multicore attachment 10 orbits 3 cycles paired 2038 edges 52616 unreachable 0 sec 0.226
+incompatible required components [20, 24]
+UNSAT [0, 70] total sec 19.656
+dbreusecore-5-5-0_2_4_6_10_12_14_22_56_71-24.json
+multicore attachment 10 orbits 2 cycles paired 2037 edges 52610 unreachable 0 sec 0.125
+incompatible required components [20, 24]
+UNSAT [0, 68] total sec 20.338

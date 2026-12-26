@@ -1,0 +1,8 @@
+lifted templates 11 -> 11 of 527 core ids [0, 2, 4, 12, 14, 15, 22, 25, 62, 80, 82]
+outside largest paired-state component [0, 2, 4, 14, 74] core after 12 [0, 2, 4, 12, 14, 15, 22, 25, 62, 74, 80, 82]
+reservoir core 6 5 5 [0, 2] bad 1 core 12 of 527 states 345
+buffer placements 23870 -> 9890 reduction 2.414 pure 1
+component cover 1 components 1 reachable touch
+cnf 25116 48296 nondefault 275
+result False conflicts 6649 sec 1.3286479350063019
+finished best 0 of 527
