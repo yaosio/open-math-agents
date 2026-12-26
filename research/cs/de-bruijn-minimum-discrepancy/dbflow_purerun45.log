@@ -1,0 +1,13 @@
+4 5 (1, 1, 1, 1) missing-label [] seconds 0.098
+preprocess 1 edges 7462 false 0 true 32 classes 41
+pure run path choices 44
+SAT instance [7490, 7462, 7421, 114168, 1]
+4 5 (1, 1, 2) CAP [7490, 7462, 7421, 114168, 1, 0, 100000] seconds 56.599
+preprocess 1 edges 7462 false 0 true 32 classes 41
+pure run path choices 44
+SAT instance [7490, 7462, 7421, 114168, 1]
+4 5 (1, 2, 1) CAP [7490, 7462, 7421, 114168, 1, 0, 100003] seconds 112.68
+preprocess 1 edges 7462 false 0 true 32 classes 41
+pure run path choices 44
+SAT instance [7490, 7462, 7421, 114168, 1]
+4 5 (2, 1, 1) CAP [7490, 7462, 7421, 114168, 1, 0, 100000] seconds 168.094

@@ -1,0 +1,14 @@
+VoltageConnectivity.lean:26:11: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+VoltageConnectivity.lean:30:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+VoltageConnectivity.lean:32:71: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+VoltageConnectivity.lean:42:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'VoltageConnectivity.loop_span_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoltageConnectivity.all_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'PackedDB4x5.certified' depends on axioms: [propext, Quot.sound]
+
+real	0m28.540s
+user	0m52.493s
+sys	0m3.001s

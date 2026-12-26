@@ -1,0 +1,17 @@
+prior-order relabelled cycles 480
+4 5 (1, 1, 1, 1) missing-label [] sec 0.089
+compatible prior-order cycles 0 of 480
+locked cycles 0 labels 0 vars 7421 edges 7462
+4 5 (1, 1, 2) CAP [0, 0, 0, 0, 0, 150000] sec 14.613
+compatible prior-order cycles 0 of 480
+locked cycles 0 labels 0 vars 7421 edges 7462
+4 5 (1, 2, 1) CAP [0, 0, 0, 0, 0, 150000] sec 29.783
+compatible prior-order cycles 0 of 480
+locked cycles 0 labels 0 vars 7421 edges 7462
+4 5 (2, 1, 1) CAP [0, 0, 0, 0, 0, 150000] sec 45.138
+compatible prior-order cycles 80 of 480
+locked cycles 1 labels 125 vars 14753 edges 14761
+4 5 (2, 2) CAP [1, 0, 0, 1, 0, 150000] sec 127.13
+compatible prior-order cycles 42 of 480
+locked cycles 1 labels 125 vars 17776 edges 17776
+4 5 (1, 3) CAP [1, 0, 0, 1, 0, 150000] sec 227.282

@@ -1,0 +1,25 @@
+preprocess 1 edges 3673 false 0 true 97 classes 185
+pure run path choices 28
+SAT instance [4017, 3673, 3488, 49788, 1]
+3 8 6 CAP [4017, 3673, 3488, 49788, 1, 0, 80000] seconds 19.01
+preprocess 1 edges 3322 false 0 true 101 classes 202
+pure run path choices 25
+SAT instance [3694, 3322, 3120, 43747, 1]
+3 8 5 CAP [3694, 3322, 3120, 43747, 1, 0, 80001] seconds 37.517
+preprocess 1 edges 3322 false 0 true 101 classes 202
+pure run path choices 25
+SAT instance [3694, 3322, 3120, 43747, 1]
+3 8 10 CAP [3694, 3322, 3120, 43747, 1, 3, 80000] seconds 53.085
+preprocess 1 edges 3840 false 0 true 61 classes 210
+pure run path choices 25
+SAT instance [4060, 3840, 3630, 53275, 1]
+3 8 21 CAP [4060, 3840, 3630, 53275, 1, 0, 80000] seconds 72.252
+3 8 1047 missing-label [] seconds 72.339
+preprocess 1 edges 2412 false 0 true 178 classes 240
+pure run path choices 22
+SAT instance [2968, 2412, 2172, 28236, 1]
+3 8 1 UNSAT [2968, 2412, 2172, 28236, 1, 22, 1299] seconds 72.767
+3 8 0 missing-label [] seconds 72.799
+preprocess 1 edges 23590 false 0 true 8 classes 0
+pure run path choices 94
+SAT instance [23590, 23590, 23590, 441976, 1]

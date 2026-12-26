@@ -1,0 +1,8 @@
+preprocess 1 edges 2580 false 0 true 45 classes 108
+pure run path choices 26
+SAT instance [2720, 2580, 2472, 35562, 1]
+3 7 6 CAP [2720, 2580, 2472, 35562, 1, 2, 30000] seconds 5.164
+preprocess 1 edges 2290 false 0 true 49 classes 122
+pure run path choices 23
+SAT instance [2454, 2290, 2168, 30594, 1]
+3 7 5 SAT [2454, 2290, 2168, 30594, 1, 0, 8092] seconds 6.701
