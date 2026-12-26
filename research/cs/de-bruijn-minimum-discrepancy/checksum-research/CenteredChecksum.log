@@ -1,0 +1,4 @@
+CenteredChecksum.lean:22:2: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'CenteredChecksum.unique_phase' depends on axioms: [propext, Classical.choice, Quot.sound]

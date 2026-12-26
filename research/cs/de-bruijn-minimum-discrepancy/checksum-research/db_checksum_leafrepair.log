@@ -1,0 +1,18 @@
+8 0 forced 2170 initial seed 2866 remaining 1275 unmatched 71 helpers 1275 sec 0.35
+8 0 leaf repair 0 21 -> 21
+8 0 remaining 21 total chosen 7726 sec 1.85
+8 1 forced 2170 initial seed 2866 remaining 1275 unmatched 71 helpers 1275 sec 0.24
+8 1 leaf repair 0 22 -> 22
+8 1 remaining 22 total chosen 7725 sec 1.51
+8 2 forced 2170 initial seed 2866 remaining 1275 unmatched 71 helpers 1275 sec 0.18
+8 2 leaf repair 0 25 -> 25
+8 2 remaining 25 total chosen 7722 sec 1.33
+9 0 forced 6544 initial seed 4696 remaining 5189 unmatched 82 helpers 5189 sec 0.62
+9 0 leaf repair 0 32 -> 32
+9 0 remaining 32 total chosen 27924 sec 8.4
+9 1 forced 6544 initial seed 4696 remaining 5189 unmatched 82 helpers 5189 sec 0.59
+9 1 leaf repair 0 34 -> 34
+9 1 remaining 34 total chosen 27922 sec 7.79
+9 2 forced 6544 initial seed 4696 remaining 5189 unmatched 82 helpers 5189 sec 0.56
+9 2 leaf repair 0 46 -> 46
+9 2 remaining 46 total chosen 27910 sec 9.01
