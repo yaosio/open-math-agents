@@ -1,0 +1,2 @@
+'TernaryGreedy.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernaryGreedy.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]

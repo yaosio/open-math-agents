@@ -1,0 +1,22 @@
+TernaryRegister.lean:42:72: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+TernaryRegister.lean:50:17: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryRegister.lean:85:31: warning: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [changeHead, translate, add_comm, add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TernaryRegister.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernaryRegister.translate_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
