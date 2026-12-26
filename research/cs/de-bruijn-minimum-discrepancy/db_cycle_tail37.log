@@ -1,0 +1,74 @@
+start excess 13 pressure 36 max 4
+best 12 pressure 36 max 4 trials 863 valid 637 seconds 0.00834115
+best 11 pressure 32 max 4 trials 1249 valid 936 seconds 0.0113963
+best 10 pressure 31 max 4 trials 2933 valid 2203 seconds 0.0228875
+best 10 pressure 29 max 4 trials 3271 valid 2465 seconds 0.0254497
+best 9 pressure 30 max 4 trials 5336 valid 4052 seconds 0.039791
+best 9 pressure 28 max 4 trials 5789 valid 4405 seconds 0.0432659
+best 9 pressure 27 max 4 trials 6059 valid 4617 seconds 0.0454831
+best 8 pressure 28 max 4 trials 7855 valid 5973 seconds 0.0577789
+best 8 pressure 25 max 4 trials 14548 valid 11041 seconds 0.103122
+best 8 pressure 24 max 4 trials 14750 valid 11198 seconds 0.105054
+best 8 pressure 23 max 4 trials 43916 valid 33583 seconds 0.314282
+best 7 pressure 25 max 4 trials 78196 valid 59994 seconds 0.600559
+best 7 pressure 23 max 4 trials 96667 valid 74144 seconds 0.724767
+tail exact nodes 2461 pruned 1718 leaves 54 improved 0 current 7 24 seconds 1.41862
+tail exact nodes 2041 pruned 1408 leaves 53 improved 0 current 7 24 seconds 3.05049
+tail exact nodes 1913 pruned 1332 leaves 55 improved 1 current 8 29 seconds 4.47102
+best 7 pressure 22 max 4 trials 913654 valid 701080 seconds 6.69772
+tail exact nodes 2264 pruned 1569 leaves 55 improved 0 current 7 23 seconds 7.37926
+best 7 pressure 20 max 4 trials 1020162 valid 782813 seconds 7.53074
+best 6 pressure 21 max 4 trials 1089205 valid 836046 seconds 8.04406
+best 6 pressure 20 max 4 trials 1090946 valid 837370 seconds 8.05448
+best 6 pressure 19 max 4 trials 1102322 valid 846012 seconds 8.1416
+tail exact nodes 2063 pruned 1441 leaves 54 improved 1 current 6 22 seconds 8.92384
+tail exact nodes 2101 pruned 1457 leaves 55 improved 1 current 6 22 seconds 10.4401
+tail exact nodes 1774 pruned 1226 leaves 56 improved 1 current 6 25 seconds 13.6296
+tail exact nodes 2213 pruned 1551 leaves 58 improved 0 current 6 20 seconds 15.1923
+tail exact nodes 2015 pruned 1395 leaves 57 improved 1 current 7 21 seconds 18.7851
+tail exact nodes 2209 pruned 1564 leaves 51 improved 0 current 6 23 seconds 21.7575
+tail exact nodes 1851 pruned 1283 leaves 52 improved 0 current 6 23 seconds 23.2105
+tail exact nodes 1824 pruned 1260 leaves 54 improved 0 current 6 26 seconds 24.7603
+tail exact nodes 1994 pruned 1384 leaves 54 improved 0 current 6 26 seconds 27.0215
+tail exact nodes 2297 pruned 1622 leaves 54 improved 0 current 6 25 seconds 28.5189
+best 6 pressure 18 max 4 trials 3613913 valid 2774142 seconds 28.6208
+best 6 pressure 16 max 4 trials 3752694 valid 2879775 seconds 29.6472
+tail exact nodes 2072 pruned 1453 leaves 53 improved 1 current 6 15 seconds 29.9941
+tail best 6 pressure 15 max 4 seconds 29.9943
+tail exact nodes 2310 pruned 1631 leaves 51 improved 1 current 6 18 seconds 32.8181
+tail exact nodes 2998 pruned 2095 leaves 54 improved 0 current 6 18 seconds 34.3342
+tail exact nodes 2264 pruned 1584 leaves 54 improved 0 current 6 18 seconds 35.7984
+tail exact nodes 2084 pruned 1470 leaves 52 improved 0 current 6 19 seconds 37.2707
+tail exact nodes 2022 pruned 1403 leaves 53 improved 0 current 6 23 seconds 38.8442
+tail exact nodes 2244 pruned 1568 leaves 55 improved 1 current 6 21 seconds 40.3369
+tail exact nodes 2355 pruned 1649 leaves 54 improved 0 current 6 21 seconds 41.8522
+tail exact nodes 1889 pruned 1314 leaves 51 improved 0 current 6 22 seconds 43.3765
+tail exact nodes 1839 pruned 1291 leaves 53 improved 1 current 6 23 seconds 44.837
+tail exact nodes 2365 pruned 1661 leaves 53 improved 0 current 6 21 seconds 46.3556
+tail exact nodes 2085 pruned 1474 leaves 51 improved 0 current 6 23 seconds 47.8224
+best 6 pressure 14 max 4 trials 6203558 valid 4761356 seconds 47.8483
+tail exact nodes 1968 pruned 1378 leaves 51 improved 0 current 6 22 seconds 49.2461
+tail exact nodes 2013 pruned 1418 leaves 51 improved 0 current 6 22 seconds 52.2393
+tail exact nodes 2117 pruned 1478 leaves 54 improved 0 current 8 27 seconds 55.1264
+tail exact nodes 2274 pruned 1600 leaves 53 improved 0 current 8 26 seconds 56.707
+best 6 pressure 13 max 4 trials 7547171 valid 5793206 seconds 57.8471
+tail exact nodes 2180 pruned 1535 leaves 52 improved 0 current 6 14 seconds 58.2526
+tail exact nodes 1928 pruned 1356 leaves 49 improved 0 current 6 16 seconds 59.7549
+tail exact nodes 2061 pruned 1444 leaves 57 improved 1 current 6 18 seconds 61.2026
+tail exact nodes 2670 pruned 1891 leaves 53 improved 0 current 7 20 seconds 62.6156
+tail exact nodes 2394 pruned 1692 leaves 50 improved 0 current 6 16 seconds 64.064
+tail exact nodes 2106 pruned 1462 leaves 58 improved 1 current 6 16 seconds 65.4357
+tail exact nodes 2558 pruned 1804 leaves 53 improved 0 current 6 16 seconds 66.8868
+tail exact nodes 2646 pruned 1859 leaves 53 improved 0 current 6 18 seconds 68.2179
+tail exact nodes 2436 pruned 1685 leaves 55 improved 0 current 6 18 seconds 69.6473
+tail exact nodes 2128 pruned 1495 leaves 49 improved 0 current 6 19 seconds 70.9919
+tail exact nodes 2442 pruned 1711 leaves 55 improved 0 current 6 17 seconds 74.9829
+tail exact nodes 2297 pruned 1609 leaves 54 improved 1 current 6 14 seconds 76.5145
+tail exact nodes 1987 pruned 1380 leaves 54 improved 1 current 6 16 seconds 79.4648
+tail exact nodes 2780 pruned 1950 leaves 50 improved 0 current 7 17 seconds 80.9339
+tail exact nodes 2009 pruned 1403 leaves 52 improved 0 current 6 22 seconds 83.6952
+tail exact nodes 2590 pruned 1778 leaves 59 improved 1 current 6 18 seconds 85.0372
+tail exact nodes 2272 pruned 1589 leaves 55 improved 0 current 6 20 seconds 86.4491
+tail exact nodes 1903 pruned 1320 leaves 55 improved 0 current 6 25 seconds 87.8025
+tail exact nodes 2354 pruned 1641 leaves 57 improved 0 current 6 14 seconds 89.22
+final best 6 press 13 max 4 trials 12124204 valid 9300552 accept 16156 restarts 18 time 90

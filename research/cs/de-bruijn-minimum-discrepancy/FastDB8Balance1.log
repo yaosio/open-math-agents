@@ -1,0 +1,5 @@
+'FastDB8.balance_128_128' depends on axioms: [propext, Quot.sound]
+
+real	1m22.835s
+user	1m18.968s
+sys	0m3.216s

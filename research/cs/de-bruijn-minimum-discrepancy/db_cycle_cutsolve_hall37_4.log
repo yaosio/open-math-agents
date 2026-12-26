@@ -1,0 +1,31 @@
+start 5 13
+progress 1000/29841 nodes 53921 capped 0 seconds 0.0623268
+progress 2000/29841 nodes 103948 capped 0 seconds 0.119992
+progress 3000/29841 nodes 151902 capped 0 seconds 0.176465
+progress 4000/29841 nodes 200228 capped 0 seconds 0.232865
+progress 5000/29841 nodes 255149 capped 0 seconds 0.293019
+progress 6000/29841 nodes 300520 capped 0 seconds 0.347992
+progress 7000/29841 nodes 350598 capped 0 seconds 0.405074
+progress 8000/29841 nodes 407733 capped 0 seconds 0.465393
+progress 9000/29841 nodes 459673 capped 0 seconds 0.517451
+progress 10000/29841 nodes 505889 capped 0 seconds 0.577416
+progress 11000/29841 nodes 557450 capped 0 seconds 0.63532
+progress 12000/29841 nodes 619168 capped 0 seconds 0.689465
+progress 13000/29841 nodes 662015 capped 0 seconds 0.73518
+progress 14000/29841 nodes 714492 capped 0 seconds 0.81726
+progress 15000/29841 nodes 756058 capped 0 seconds 0.880033
+progress 16000/29841 nodes 796753 capped 0 seconds 0.935136
+progress 17000/29841 nodes 851163 capped 0 seconds 0.991791
+progress 18000/29841 nodes 904009 capped 0 seconds 1.04451
+progress 19000/29841 nodes 945912 capped 0 seconds 1.09802
+progress 20000/29841 nodes 991926 capped 0 seconds 1.16155
+progress 21000/29841 nodes 1044609 capped 0 seconds 1.22448
+progress 22000/29841 nodes 1094126 capped 0 seconds 1.28382
+progress 23000/29841 nodes 1141361 capped 0 seconds 1.34447
+progress 24000/29841 nodes 1186362 capped 0 seconds 1.41251
+progress 25000/29841 nodes 1241673 capped 0 seconds 1.51587
+progress 26000/29841 nodes 1299642 capped 0 seconds 1.594
+progress 27000/29841 nodes 1345183 capped 0 seconds 1.65403
+progress 28000/29841 nodes 1392626 capped 0 seconds 1.71466
+progress 29000/29841 nodes 1446730 capped 0 seconds 1.77856
+target cases 29841/29841 imp 0 nodes 1496051 rangePrune 973056 disconnected 1 equal 0 dominance 127 HallCuts 67889 degCuts 120608 leaves 0 capped 0 final 5 13 time 1.83481

@@ -1,0 +1,5 @@
+'QuaternaryAllOrders.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m8.262s
+user	0m3.480s
+sys	0m2.425s

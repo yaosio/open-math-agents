@@ -1,0 +1,5 @@
+'FastDB8.inverse_0_8192' depends on axioms: [propext, Quot.sound]
+
+real	1m44.142s
+user	1m39.177s
+sys	0m4.886s
