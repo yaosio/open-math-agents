@@ -513,3 +513,57 @@ The checker requires only the previous rare-collision pattern generator
 and its generated JSON; it does not need the large intermediate root
 network or symbolic core inputs to reconstruct the submitted seed.
 The original compressed SHA-256 is in terminal-seed-12.sha256.
+
+## Complete order-20 proof by the same compact terminal method
+
+The first special promotion of zero-padded 43304 to gap 3 fixes
+the same genuine forced-source conflict at N20. Of 4,303
+exceptional sources under this promotion, 15 are already covered
+by the symbolic core and its auxiliary bridges, 4,287 attach
+automatically, and one remained after the initial short-halo pass.
+The last source has twisted necklace
+00000000002020000023 and many available free neighbors (no genuine
+reservation obstruction). resolve_residual.py examines its full
+set of gap-compatible orientations instead of just a few: 680
+oriented starts, and a three-vertex halo path resolves it in
+0.043 seconds after generation. Thus all exceptional forced
+sources are covered. The two nonflexible free core/bridge orbits
+have 139 free-neighbor targets, 128 missing after forced attachment.
+All 128 join via one-edit halo paths, leaving zero boundary misses.
+
+The terminal builder includes the resulting star network of
+102,086 orbits (203,623 edges), 6 constant nonstar/forced core
+bridge orbits, and the actual core contacts. The FIRST exact
+five-state tree DP aligns all eight independent prescribed
+anchors (core cycles 2 and 4 have a direct compatible swap).
+The resulting seed has 106,380 ordinary whole orbits,
+20 symbolic core default orbits, 9 core successor cycles,
+and 106,388 actual equal-tail compatible swap witnesses.
+It is NOT a full word; it is a concrete initial terminal subsystem.
+
+Independent checker verify_terminal.py verifies the compressed
+artifact, including all actual swap transfers and connected parts,
+all orbit buffer safety, all 77,427 computed root conditions,
+all 4,303 exceptional forced sources, 93,884 independently
+reconstructed private colour reservations, and complete boundary
+closure for the two nonflexible free orbits (139 targets).
+It reports **VERIFIED TERMINAL SEED 20** in **18.309 seconds**.
+This, together with the proved all-order root reduction and generic
+terminal extension argument, is an ordinary exact proof that a
+five-letter order-20 de Bruijn sequence of minimum discrepancy 20
+exists. It avoids enumerating the 5^20=95,367,431,640,625-letter
+word or even the 3^20=3,486,784,401 ternary representatives.
+The checker verifies the polynomial root catalogue rather than a
+direct forced census at N20. No Lean proof is claimed; H4 still
+requires all orders and alphabets, not just these two orders.
+
+The compressed certificate (1,641,516 bytes) is stored in raw
+binary Git blobs part00..part27. Concatenate and run:
+  cat terminal-seed-20.json.gz.part* > terminal-seed-20.json.gz
+  python3 verify_terminal.py terminal-seed-20.json.gz
+The independent checker reads the promotion scope from the
+certificate and regenerates the finite root/exception catalogue.
+SHA-256 recorded in terminal-seed-20.sha256. Reconstruct from
+scratch by the same order-12 commands with N=20, inserting
+  python3 resolve_residual.py 20
+after attach_exceptions.py and before boundary coverage.

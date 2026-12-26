@@ -1,0 +1,9 @@
+core 9 cycles 20 default orbits ordinary 106380 independent safety passed 4.615
+all 106388 actual same-tail links checked; whole parts connected 7.813
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+20 inconsistent orientations 4049 orbit keys 2025 source keys 4049 sec 1.626
+20 sorted roots 13538 oriented 13569 sec 2.072
+20 near roots 64339 combined 77427 exceptions 4303 sec 4.618
+root obligations 77427 exceptional forced 4303 reserved colors consistent 93884 nonflex free 2 boundary complete 139 sec 18.309
+VERIFIED TERMINAL SEED 20 ordinary orbits 106380 core orbits 20 seconds 18.309
