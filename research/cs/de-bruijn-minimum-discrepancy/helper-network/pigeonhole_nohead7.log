@@ -1,0 +1,7 @@
+7 nohead 0 39 Counter({'source covered': 1}) sec 0.0
+7 nohead 5 39 Counter({'source covered': 4, 'cone path': 4, 'core': 1, 'cone unresolved': 1, 'source unresolved': 1}) sec 7.022
+7 nohead 15 39 Counter({'cone unresolved': 10, 'cone path': 7, 'source covered': 6, 'source unresolved': 6, 'core': 4}) sec 18.519
+7 nohead 20 39 Counter({'cone unresolved': 12, 'cone path': 8, 'source covered': 7, 'core': 7, 'source unresolved': 7}) sec 21.114
+7 nohead 30 39 Counter({'cone unresolved': 15, 'cone path': 13, 'source covered': 11, 'core': 11, 'source unresolved': 9}) sec 26.993
+7 nohead 35 39 Counter({'cone path': 19, 'cone unresolved': 17, 'source covered': 13, 'core': 12, 'source unresolved': 11}) sec 33.296
+7 nohead PIGEONHOLE Counter({'cone path': 21, 'cone unresolved': 18, 'core': 14, 'source covered': 13, 'source unresolved': 12}) sec 35.875

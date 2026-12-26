@@ -1,0 +1,19 @@
+nohead 671 signatures 11 pilot 80
+nohead 0 Counter({('nohead', 'proved'): 1}) sec 4.615
+nohead 10 Counter({('nohead', 'proved'): 10, ('nohead', 'unresolved'): 1}) sec 36.447
+nohead 20 Counter({('nohead', 'proved'): 19, ('nohead', 'unresolved'): 2}) sec 56.515
+nohead 30 Counter({('nohead', 'proved'): 29, ('nohead', 'unresolved'): 2}) sec 85.095
+nohead 40 Counter({('nohead', 'proved'): 39, ('nohead', 'unresolved'): 2}) sec 122.26
+nohead 50 Counter({('nohead', 'proved'): 48, ('nohead', 'unresolved'): 3}) sec 155.124
+nohead 60 Counter({('nohead', 'proved'): 57, ('nohead', 'unresolved'): 4}) sec 180.637
+nohead 70 Counter({('nohead', 'proved'): 66, ('nohead', 'unresolved'): 5}) sec 204.479
+collision 4618 signatures 97 pilot 80
+collision 0 Counter({('nohead', 'proved'): 74, ('nohead', 'unresolved'): 6, ('collision', 'proved'): 1}) sec 237.311
+collision 10 Counter({('nohead', 'proved'): 74, ('collision', 'proved'): 11, ('nohead', 'unresolved'): 6, ('collision', 'uses ambiguity'): 2}) sec 241.343
+collision 20 Counter({('nohead', 'proved'): 74, ('collision', 'proved'): 21, ('nohead', 'unresolved'): 6, ('collision', 'uses ambiguity'): 4}) sec 248.74
+collision 30 Counter({('nohead', 'proved'): 74, ('collision', 'proved'): 31, ('nohead', 'unresolved'): 6, ('collision', 'uses ambiguity'): 4}) sec 248.913
+collision 40 Counter({('nohead', 'proved'): 74, ('collision', 'proved'): 41, ('nohead', 'unresolved'): 6, ('collision', 'uses ambiguity'): 4}) sec 253.152
+collision 50 Counter({('nohead', 'proved'): 74, ('collision', 'proved'): 51, ('collision', 'uses ambiguity'): 7, ('nohead', 'unresolved'): 6}) sec 267.091
+collision 60 Counter({('nohead', 'proved'): 74, ('collision', 'proved'): 60, ('collision', 'uses ambiguity'): 11, ('nohead', 'unresolved'): 6, ('collision', 'unresolved'): 1}) sec 272.537
+collision 70 Counter({('nohead', 'proved'): 74, ('collision', 'proved'): 70, ('collision', 'uses ambiguity'): 11, ('nohead', 'unresolved'): 6, ('collision', 'unresolved'): 1}) sec 285.228
+7 AMBIGUOUS HALO Counter({('collision', 'proved'): 79, ('nohead', 'proved'): 74, ('collision', 'uses ambiguity'): 11, ('nohead', 'unresolved'): 6, ('collision', 'unresolved'): 1}) sec 285.315

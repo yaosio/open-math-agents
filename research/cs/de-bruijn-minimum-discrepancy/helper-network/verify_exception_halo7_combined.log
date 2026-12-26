@@ -1,0 +1,2 @@
+pigeonhole-nohead-attached-7.json 21 Counter({('pigeonhole', 'verified'): 21, ('pigeonhole', 'ambiguous edges'): 0}) sec 4.908
+ambiguous-halo-attached-7.json 153 Counter({('collision', 'verified'): 79, ('nohead', 'verified'): 74, ('pigeonhole', 'verified'): 21, ('collision', 'ambiguous edges'): 11, ('pigeonhole', 'ambiguous edges'): 0, ('nohead', 'ambiguous edges'): 0}) sec 6.19
