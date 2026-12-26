@@ -1,0 +1,70 @@
+7 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+7 missing 1
+0321032 1111111 forced False depth 0
+8 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+8 missing 3
+00320303 20112131 forced False depth 2
+01020102 13122312 forced False depth 0
+01020202 13122222 forced False depth 2
+9 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+9 missing 14
+000200303 200220131 forced False depth 2
+000303112 100131203 forced False depth 0
+000303132 100131221 forced False depth 2
+000320303 200112131 forced False depth 2
+001020303 203122131 forced False depth 0
+001200303 203320131 forced False depth 1
+002121310 302131221 forced False depth 0
+002320303 202312131 forced False depth 0
+003031103 201312011 forced False depth 2
+003031303 201312231 forced False depth 0
+003031313 201312222 forced False depth 2
+003031323 201312213 forced False depth 0
+010203202 131221122 forced False depth 2
+010303232 131131131 forced False depth 2
+10 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+10 missing 44
+0000303112 1000131203 forced False depth 0
+0000303132 1000131221 forced False depth 2
+0000320303 2000112131 forced False depth 2
+0002000303 2002200131 forced False depth 2
+0002121313 2002131222 forced False depth 2
+0002320303 2002312131 forced False depth 0
+0003002020 3001302222 forced False depth 0
+0003002022 1001302220 forced False depth 2
+0003031103 2001312011 forced False depth 2
+0003031123 2001312033 forced False depth 1
+0003031303 2001312231 forced False depth 0
+0003031312 1001312223 forced False depth 0
+0003031313 2001312222 forced False depth 2
+0003031323 2001312213 forced False depth 0
+0003031332 1001312201 forced False depth 2
+0003200303 2001120131 forced False depth 2
+0003202020 3001122222 forced False depth 2
+0003202022 1001122220 forced False depth 0
+0010200303 2031220131 forced False depth 0
+0012121313 2033131222 forced False depth 1
+0013121313 2032231222 forced False depth 0
+0013321313 2032011222 forced False depth 2
+0013323313 2032013022 forced False depth 0
+0020203110 3022221201 forced False depth 2
+0020212110 3022213101 forced False depth 0
+0021212110 3021313101 forced False depth 2
+0021213110 3021312201 forced False depth 0
+0022121310 3020131221 forced False depth 0
+0023200303 2023120131 forced False depth 0
+0023202020 3023122222 forced False depth 0
+0023202022 1023122220 forced False depth 2
+0030221213 2013201312 forced False depth 0
+0030313213 2013122112 forced False depth 2
+0030323212 1013113113 forced False depth 2
+0032020203 2011222221 forced False depth 0
+0032020212 1011222213 forced False depth 2
+0032021212 1011221313 forced False depth 0
+0032021213 2011221312 forced False depth 2
+0101020202 1313122222 forced False depth 0
+0101023202 1313123122 forced False depth 2
+0102020202 1312222222 forced False depth 2
+0102020213 2312222212 forced False depth 2
+0102020303 2312222131 forced False depth 0
+0102023202 1312223122 forced False depth 0

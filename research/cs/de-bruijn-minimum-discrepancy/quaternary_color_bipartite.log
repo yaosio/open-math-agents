@@ -1,0 +1,14 @@
+4 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+4 forced 7 miss only forced/free edges 0 root comps 1 forced comps 1
+5 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+5 forced 15 miss only forced/free edges 2 root comps 1 forced comps 3
+6 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+6 forced 31 miss only forced/free edges 12 root comps 1 forced comps 13
+7 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+7 forced 63 miss only forced/free edges 36 root comps 1 forced comps 37
+8 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+8 forced 127 miss only forced/free edges 93 root comps 1 forced comps 88
+9 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+9 forced 255 miss only forced/free edges 210 root comps 1 forced comps 187
+10 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+10 forced 511 miss only forced/free edges 456 root comps 1 forced comps 387

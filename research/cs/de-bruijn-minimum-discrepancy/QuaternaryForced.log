@@ -1,0 +1,16 @@
+QuaternaryForced.lean:17:92: warning: This simp argument is unused:
+  add_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [append, translateQ, head, add_assoc, add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryForced.lean:31:22: warning: This simp argument is unused:
+  Nat.add_mod_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.val_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'QuaternaryForced.binary_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryForced.find_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

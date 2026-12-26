@@ -1,0 +1,56 @@
+QuaternaryCoreIndex.lean:34:92: warning: This simp argument is unused:
+  add_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [append, translateQ, head, add_assoc, add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCoreIndex.lean:44:27: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternaryCoreIndex.lean:65:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuaternaryCoreIndex.lean:69:27: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternaryCoreIndex.lean:84:40: warning: This simp argument is unused:
+  add_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [translateQ, add_assoc, add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCoreIndex.lean:121:81: warning: Unused tactic linter: `(try split_ifs)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryCoreIndex.lean:129:59: warning: This simp argument is unused:
+  show 1 ≠ n - 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, start, r1, val_next (by omega : 0 < n), show 1 ≠ n by omega, show n - 1 ≠ n by omega,
+    show n - 1 + 1 = n by omega, show n ≠ 0 by omega, show n ≠ n - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCoreIndex.lean:129:79: warning: This simp argument is unused:
+  show 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, start, r1, val_next (by omega : 0 < n), show 1 ≠ n - 1 by omega, show n - 1 ≠ n by omega,
+    show n - 1 + 1 = n by omega, show n ≠ 0 by omega, show n ≠ n - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCoreIndex.lean:133:5: warning: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'QuaternaryCoreIndex.words_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryCoreIndex.marker_D' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+QuaternaryCoreSafe.lean:14:36: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'QuaternaryCoreSafe.safe_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryCoreSafe.safe_word_pure' depends on axioms: [propext, Classical.choice, Quot.sound]

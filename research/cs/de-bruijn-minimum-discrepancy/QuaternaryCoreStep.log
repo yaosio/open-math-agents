@@ -1,0 +1,20 @@
+QuaternaryCoreStep.lean:51:53: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternaryCoreStep.lean:51:69: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternaryCoreStep.lean:67:18: warning: This simp argument is unused:
+  show i.val + 1 + (n - 1) ≠ n - 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, r1, show i.val + 1 + (n - 1) - (n + 1) ≠ n - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'QuaternaryCoreStep.depth_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
