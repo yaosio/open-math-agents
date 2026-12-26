@@ -1,0 +1,7 @@
+7 boundary 5 6 Counter({'proved': 4, 'covered bridge/core': 2}) sec 9.111
+7 boundary 10 6 Counter({'proved': 8, 'covered bridge/core': 3}) sec 10.218
+7 boundary 15 6 Counter({'proved': 12, 'covered bridge/core': 4}) sec 15.394
+7 boundary 20 6 Counter({'proved': 17, 'covered bridge/core': 4}) sec 35.725
+7 boundary 25 6 Counter({'proved': 21, 'covered bridge/core': 5}) sec 42.861
+7 boundary 30 6 Counter({'proved': 26, 'covered bridge/core': 5}) sec 53.69
+7 boundary RESIDUAL Counter({'proved': 29, 'covered bridge/core': 5, 'unresolved': 1}) sec 73.978

@@ -1,0 +1,17 @@
+7 0 409 Counter({'proved': 1}) sec 0.655
+7 25 409 Counter({'proved': 24, 'possibly overlaps bridge': 2}) sec 18.525
+7 50 409 Counter({'proved': 47, 'possibly overlaps bridge': 4}) sec 35.383
+7 75 409 Counter({'proved': 70, 'possibly overlaps bridge': 6}) sec 54.97
+7 100 409 Counter({'proved': 94, 'possibly overlaps bridge': 7}) sec 72.896
+7 125 409 Counter({'proved': 117, 'possibly overlaps bridge': 9}) sec 90.516
+7 175 409 Counter({'proved': 164, 'possibly overlaps bridge': 12}) sec 126.938
+7 200 409 Counter({'proved': 186, 'possibly overlaps bridge': 14, 'unresolved': 1}) sec 149.972
+7 225 409 Counter({'proved': 204, 'possibly overlaps bridge': 15, 'unresolved': 7}) sec 192.886
+7 250 409 Counter({'proved': 227, 'possibly overlaps bridge': 16, 'unresolved': 8}) sec 223.415
+7 275 409 Counter({'proved': 251, 'possibly overlaps bridge': 17, 'unresolved': 8}) sec 267.094
+7 300 409 Counter({'proved': 275, 'possibly overlaps bridge': 18, 'unresolved': 8}) sec 307.379
+7 325 409 Counter({'proved': 297, 'possibly overlaps bridge': 19, 'unresolved': 10}) sec 342.658
+7 350 409 Counter({'proved': 320, 'possibly overlaps bridge': 21, 'unresolved': 10}) sec 382.787
+7 375 409 Counter({'proved': 344, 'possibly overlaps bridge': 22, 'unresolved': 10}) sec 437.68
+7 400 409 Counter({'proved': 367, 'possibly overlaps bridge': 23, 'unresolved': 11}) sec 516.454
+7 BOUNDARY HALO Counter({'proved': 374, 'possibly overlaps bridge': 23, 'unresolved': 12}) sec 553.633

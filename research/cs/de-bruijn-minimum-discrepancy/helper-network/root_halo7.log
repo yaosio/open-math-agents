@@ -1,0 +1,12 @@
+ROOT 7 families 93
+7 0 93 Counter({'path': 1}) sec 0.225
+7 10 93 Counter({'path': 11}) sec 1.55
+7 20 93 Counter({'path': 16, 'residue unresolved': 13, 'residue path': 12, 'split': 5}) sec 13.934
+7 30 93 Counter({'residue unresolved': 24, 'path': 22, 'residue path': 21, 'split': 9}) sec 26.553
+7 40 93 Counter({'residue unresolved': 40, 'residue path': 40, 'path': 25, 'split': 16}) sec 47.342
+7 50 93 Counter({'residue unresolved': 45, 'residue path': 45, 'path': 33, 'split': 18}) sec 51.95
+7 60 93 Counter({'residue path': 49, 'residue unresolved': 46, 'path': 42, 'split': 19}) sec 54.867
+7 70 93 Counter({'path': 52, 'residue path': 49, 'residue unresolved': 46, 'split': 19}) sec 56.953
+7 80 93 Counter({'path': 62, 'residue path': 49, 'residue unresolved': 46, 'split': 19}) sec 58.92
+7 90 93 Counter({'path': 71, 'residue unresolved': 61, 'residue path': 59, 'split': 20}) sec 74.697
+7 ROOT HALO Counter({'path': 73, 'residue unresolved': 61, 'residue path': 59, 'split': 20}) sec 75.759
