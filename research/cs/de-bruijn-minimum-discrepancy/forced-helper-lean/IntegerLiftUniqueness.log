@@ -1,0 +1,1 @@
+'IntegerLiftUniqueness.second_cut_shape' depends on axioms: [propext, Quot.sound]

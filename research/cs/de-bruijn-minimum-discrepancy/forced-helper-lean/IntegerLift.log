@@ -1,0 +1,9 @@
+IntegerLift.lean:72:17: warning: This simp argument is unused:
+  HL
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [differ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'IntegerLift.delta_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegerLift.reduce_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
