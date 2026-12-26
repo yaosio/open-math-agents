@@ -1,0 +1,11 @@
+index Counter({'direct old': 8773, 'nohead old': 2202, 'private old': 1309, 'new verified': 1098}) sec 8.211
+5 nohead 0 Counter({'source covered': 1}) sec 8.212
+5 nohead COVERAGE Counter({'residue known': 920, 'cone known': 20, 'source covered': 14, 'whole known': 14, 'source unresolved': 11, 'subcone known': 1}) unresolved distinct 496 sec 23.131
+5 collision-source 100 Counter({'source covered': 78, 'cone known': 53, 'whole known': 20, 'source unresolved': 3, 'residue known': 1}) sec 23.816
+5 collision-source 500 Counter({'residue known': 1477, 'source covered': 271, 'cone known': 254, 'whole known': 195, 'source unresolved': 35, 'subcone known': 5}) sec 39.959
+5 collision-source 600 Counter({'residue known': 1583, 'source covered': 329, 'cone known': 300, 'whole known': 227, 'source unresolved': 45, 'subcone known': 7}) sec 44.66
+5 collision-source 900 Counter({'residue known': 2003, 'source covered': 448, 'whole known': 385, 'cone known': 360, 'source unresolved': 68, 'subcone known': 8}) sec 50.599
+5 collision-source 1000 Counter({'residue known': 2003, 'source covered': 528, 'whole known': 405, 'cone known': 384, 'source unresolved': 68, 'subcone known': 8}) sec 51.033
+5 collision-source 1100 Counter({'residue known': 2003, 'source covered': 628, 'cone known': 484, 'whole known': 405, 'source unresolved': 68, 'subcone known': 8}) sec 51.552
+5 collision-source 1200 Counter({'residue known': 2075, 'source covered': 727, 'cone known': 645, 'whole known': 405, 'source unresolved': 69, 'subcone known': 8}) sec 53.12
+5 collision-source COVERAGE Counter({'residue known': 2115, 'cone known': 835, 'source covered': 808, 'whole known': 405, 'source unresolved': 74, 'subcone known': 9}) unresolved distinct 972 sec 61.663

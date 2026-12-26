@@ -28,6 +28,9 @@ def run(n,deep=False):
   if blocked(H):C['direct blocked']+=1;continue
   J.add(S);C['direct old']+=1
  for stem,k,H in json.load(open(f'merged-exception-attached-{n}.json')):J.add(cv(H[0]));C['new verified']+=1
+ if Path(f'promotion-universal-path-{n}.json').exists():
+  from connected_reuse_search import PROMO_SOURCE,PROMO_OWNER
+  J.add(PROMO_SOURCE);J.add(PROMO_OWNER);C['special promotion']+=2
  print('index',C,'sec',round(monotonic()-t,3),flush=True)
  @lru_cache(maxsize=250000)
  def covered(S):return all_core(S)or J.find(S)is not None

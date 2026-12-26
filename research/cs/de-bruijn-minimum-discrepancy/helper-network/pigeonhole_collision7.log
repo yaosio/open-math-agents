@@ -1,0 +1,36 @@
+7 50 1287 Counter({'source covered': 45, 'core': 6}) sec 0.011
+7 75 1287 Counter({'source covered': 69, 'core': 7}) sec 0.02
+7 100 1287 Counter({'source covered': 94, 'core': 7}) sec 0.027
+7 125 1287 Counter({'source covered': 119, 'core': 7}) sec 0.034
+7 150 1287 Counter({'source covered': 144, 'core': 7}) sec 0.042
+7 175 1287 Counter({'source covered': 169, 'core': 7}) sec 0.049
+7 200 1287 Counter({'source covered': 194, 'core': 7}) sec 0.056
+7 225 1287 Counter({'source covered': 219, 'core': 7}) sec 0.065
+7 250 1287 Counter({'source covered': 244, 'core': 7}) sec 0.079
+7 275 1287 Counter({'source covered': 269, 'core': 7}) sec 0.089
+7 300 1287 Counter({'source covered': 275, 'prior direct': 19, 'core': 7}) sec 0.114
+7 350 1287 Counter({'source covered': 317, 'prior direct': 25, 'cone path': 13, 'core': 8, 'cone unresolved': 1, 'source unresolved': 1}) sec 16.176
+7 375 1287 Counter({'source covered': 336, 'cone path': 32, 'prior direct': 25, 'core': 8, 'cone unresolved': 7, 'source unresolved': 7}) sec 53.116
+7 400 1287 Counter({'source covered': 361, 'cone path': 57, 'prior direct': 25, 'core': 8, 'cone unresolved': 7, 'source unresolved': 7}) sec 60.338
+7 425 1287 Counter({'source covered': 386, 'cone path': 82, 'prior direct': 25, 'core': 8, 'cone unresolved': 7, 'source unresolved': 7}) sec 74.92
+7 450 1287 Counter({'source covered': 411, 'cone path': 107, 'prior direct': 25, 'core': 8, 'cone unresolved': 7, 'source unresolved': 7}) sec 93.434
+7 475 1287 Counter({'source covered': 435, 'cone path': 131, 'prior direct': 25, 'core': 8, 'cone unresolved': 8, 'source unresolved': 8}) sec 100.149
+7 500 1287 Counter({'source covered': 460, 'cone path': 156, 'prior direct': 25, 'core': 8, 'cone unresolved': 8, 'source unresolved': 8}) sec 105.199
+7 525 1287 Counter({'source covered': 476, 'cone path': 172, 'prior direct': 25, 'cone unresolved': 17, 'source unresolved': 17, 'core': 8}) sec 169.97
+7 550 1287 Counter({'source covered': 497, 'cone path': 193, 'prior direct': 29, 'cone unresolved': 17, 'source unresolved': 17, 'core': 8}) sec 175.298
+7 600 1287 Counter({'source covered': 510, 'cone path': 206, 'prior direct': 63, 'cone unresolved': 20, 'source unresolved': 20, 'core': 8}) sec 214.6
+7 650 1287 Counter({'source covered': 546, 'cone path': 242, 'prior direct': 73, 'cone unresolved': 24, 'source unresolved': 24, 'core': 8}) sec 274.205
+7 675 1287 Counter({'source covered': 571, 'cone path': 267, 'prior direct': 73, 'cone unresolved': 24, 'source unresolved': 24, 'core': 8}) sec 277.529
+7 775 1287 Counter({'source covered': 613, 'cone path': 309, 'prior direct': 128, 'cone unresolved': 27, 'source unresolved': 27, 'core': 8}) sec 304.908
+7 800 1287 Counter({'source covered': 638, 'cone path': 334, 'prior direct': 128, 'cone unresolved': 27, 'source unresolved': 27, 'core': 8}) sec 309.037
+7 850 1287 Counter({'source covered': 663, 'cone path': 359, 'prior direct': 151, 'cone unresolved': 29, 'source unresolved': 29, 'core': 8}) sec 334.614
+7 875 1287 Counter({'source covered': 688, 'cone path': 384, 'prior direct': 151, 'cone unresolved': 29, 'source unresolved': 29, 'core': 8}) sec 346.413
+7 900 1287 Counter({'source covered': 702, 'cone path': 406, 'prior direct': 158, 'cone unresolved': 33, 'source unresolved': 33, 'core': 8}) sec 365.68
+7 950 1287 Counter({'source covered': 726, 'cone path': 462, 'prior direct': 171, 'cone unresolved': 51, 'source unresolved': 46, 'core': 8}) sec 418.553
+7 1025 1287 Counter({'source covered': 761, 'cone path': 536, 'prior direct': 204, 'cone unresolved': 60, 'source unresolved': 53, 'core': 8, 'cone reuse': 1}) sec 464.864
+7 1100 1287 Counter({'source covered': 784, 'cone path': 588, 'prior direct': 246, 'cone unresolved': 74, 'source unresolved': 63, 'core': 8, 'cone reuse': 1}) sec 521.125
+7 1125 1287 Counter({'source covered': 808, 'cone path': 636, 'prior direct': 246, 'cone unresolved': 76, 'source unresolved': 64, 'core': 8, 'cone reuse': 1}) sec 531.536
+7 1175 1287 Counter({'source covered': 832, 'cone path': 685, 'prior direct': 270, 'cone unresolved': 79, 'source unresolved': 66, 'core': 8, 'cone reuse': 1}) sec 545.001
+7 1200 1287 Counter({'source covered': 844, 'cone path': 709, 'prior direct': 276, 'cone unresolved': 93, 'source unresolved': 73, 'core': 8, 'cone reuse': 1}) sec 602.163
+7 1250 1287 Counter({'source covered': 871, 'cone path': 777, 'prior direct': 294, 'cone unresolved': 101, 'source unresolved': 78, 'core': 8, 'cone reuse': 1}) sec 649.877
+7 COLLISION PIGEONHOLE Counter({'source covered': 890, 'cone path': 837, 'prior direct': 311, 'cone unresolved': 101, 'source unresolved': 78, 'core': 8, 'cone reuse': 1}) sec 678.354

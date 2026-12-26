@@ -1,0 +1,33 @@
+unique promoted private orientation, all parameters 2
+promotion-near root families 20 exact finite census verified
+promotion/owner 3 17 True sec 0.726
+promotion/owner 3 18 True sec 2.163
+promotion/owner 3 19 True sec 2.354
+promotion/owner 3 20 False sec 8.159
+promotion/owner 3 21 True sec 10.098
+promotion/owner 0 17 True sec 10.729
+promotion/owner 0 18 True sec 11.972
+promotion/owner 0 19 True sec 12.774
+promotion/owner 0 20 True sec 12.777
+promotion/owner 0 21 True sec 14.278
+near 0 20 paths 10 unresolved 1 sec 14.308
+near 1 20 paths 11 unresolved 1 sec 14.531
+near 2 20 paths 12 unresolved 1 sec 14.542
+near 3 20 paths 13 unresolved 1 sec 14.566
+near 4 20 paths 14 unresolved 1 sec 14.589
+near 5 20 paths 15 unresolved 1 sec 14.612
+near 6 20 paths 16 unresolved 1 sec 14.635
+near 7 20 paths 17 unresolved 1 sec 14.659
+near 8 20 paths 18 unresolved 1 sec 14.747
+near 9 20 paths 19 unresolved 1 sec 14.771
+near 10 20 paths 20 unresolved 1 sec 14.795
+near 11 20 paths 21 unresolved 1 sec 14.818
+near 12 20 paths 22 unresolved 1 sec 14.842
+near 13 20 paths 23 unresolved 1 sec 14.866
+near 14 20 paths 24 unresolved 1 sec 14.911
+near 15 20 paths 25 unresolved 1 sec 15.098
+near 16 20 paths 26 unresolved 1 sec 15.11
+near 17 20 paths 27 unresolved 1 sec 15.138
+near 18 20 paths 28 unresolved 1 sec 15.184
+near 19 20 paths 29 unresolved 1 sec 15.234
+PROMOTION 5 29 1 15.242
