@@ -1,0 +1,94 @@
+QuaternaryPatternLocal.lean:20:5: warning: Variable name `A` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _A
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternaryPatternLocal.lean:41:21: warning: Variable name `B` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _B
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternaryPatternLocal.lean:63:26: warning: Variable name `hv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternaryPatternLocal.lean:66:49: warning: This simp argument is unused:
+  show (1 : Fin 3) = 1 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [show (1 : Fin 3) ≠ 0 by decide, if_false, if_true, show (1 : Fin 3) ≠ 2 by decide, and_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternLocal.lean:67:32: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryPatternLocal.lean:67:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternaryPatternLocal.lean:72:49: warning: This simp argument is unused:
+  show (1 : Fin 3) = 1 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [show (1 : Fin 3) ≠ 0 by decide, if_false, if_true, show (1 : Fin 3) ≠ 2 by decide, and_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternLocal.lean:73:32: warning: Unused tactic linter: `simp_all` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryPatternLocal.lean:73:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternaryPatternLocal.lean:97:26: warning: Variable name `hv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternaryPatternLocal.lean:100:76: warning: This simp argument is unused:
+  show (2 : Fin 3) = 2 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [show (2 : Fin 3) ≠ 0 by decide, if_false, show (2 : Fin 3) ≠ 1 by decide, and_true, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternLocal.lean:100:111: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [show (2 : Fin 3) ≠ 0 by decide, if_false, show (2 : Fin 3) ≠ 1 by decide,
+    show (2 : Fin 3) = 2 from rfl, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternLocal.lean:101:32: warning: Unused tactic linter: `simp_all` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryPatternLocal.lean:101:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternaryPatternLocal.lean:106:76: warning: This simp argument is unused:
+  show (2 : Fin 3) = 2 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [show (2 : Fin 3) ≠ 0 by decide, if_false, show (2 : Fin 3) ≠ 1 by decide, and_true, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternLocal.lean:106:111: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [show (2 : Fin 3) ≠ 0 by decide, if_false, show (2 : Fin 3) ≠ 1 by decide,
+    show (2 : Fin 3) = 2 from rfl, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternLocal.lean:107:32: warning: Unused tactic linter: `simp_all` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryPatternLocal.lean:107:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'QuaternaryPatternLocal.B_no_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryPatternLocal.C_pair_context' depends on axioms: [propext, Classical.choice, Quot.sound]

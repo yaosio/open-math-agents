@@ -1,0 +1,100 @@
+QuaternaryPatternUnique.lean:16:15: warning: This simp argument is unused:
+  show v + 1 ≠ 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spineD, show v + 1 ≠ v by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternUnique.lean:16:35: warning: This simp argument is unused:
+  show v + 1 ≠ v by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spineD, show v + 1 ≠ 0 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternUnique.lean:86:19: warning: This simp argument is unused:
+  val1 hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spineD, valm hn, show (0 : Nat) ≠ n by omega, show n ≠ v by omega, show n ≠ v + 1 by omega,
+    show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show v ≠ 0 by omega, show n ≠ 0 by omega,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternUnique.lean:86:27: warning: This simp argument is unused:
+  valm hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spineD, val1 hn, show (0 : Nat) ≠ n by omega, show n ≠ v by omega, show n ≠ v + 1 by omega,
+    show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show v ≠ 0 by omega, show n ≠ 0 by omega,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternUnique.lean:86:35: warning: This simp argument is unused:
+  show (0 : Nat) ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spineD, val1 hn, valm hn, show n ≠ v by omega, show n ≠ v + 1 by omega, show 1 ≠ v by omega,
+    show 1 ≠ v + 1 by omega, show v ≠ 0 by omega, show n ≠ 0 by omega, Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternUnique.lean:86:115: warning: This simp argument is unused:
+  show 1 ≠ v + 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spineD, val1 hn, valm hn, show (0 : Nat) ≠ n by omega, show n ≠ v by omega, show n ≠ v + 1 by omega,
+    show 1 ≠ v by omega, show v ≠ 0 by omega, show n ≠ 0 by omega, Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternUnique.lean:99:19: warning: This simp argument is unused:
+  val1 hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spineD, valm hn, show (0 : Nat) ≠ n by omega, show n ≠ v by omega, show n ≠ v + 1 by omega,
+    show n ≠ v + 2 by omega, show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show 1 ≠ v + 2 by omega, show v ≠ 0 by omega,
+    show n ≠ 0 by omega, Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternUnique.lean:99:27: warning: This simp argument is unused:
+  valm hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spineD, val1 hn, show (0 : Nat) ≠ n by omega, show n ≠ v by omega, show n ≠ v + 1 by omega,
+    show n ≠ v + 2 by omega, show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show 1 ≠ v + 2 by omega, show v ≠ 0 by omega,
+    show n ≠ 0 by omega, Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternUnique.lean:99:35: warning: This simp argument is unused:
+  show (0 : Nat) ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spineD, val1 hn, valm hn, show n ≠ v by omega, show n ≠ v + 1 by omega, show n ≠ v + 2 by omega,
+    show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show 1 ≠ v + 2 by omega, show v ≠ 0 by omega, show n ≠ 0 by omega,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternUnique.lean:99:135: warning: This simp argument is unused:
+  show 1 ≠ v + 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spineD, val1 hn, valm hn, show (0 : Nat) ≠ n by omega, show n ≠ v by omega, show n ≠ v + 1 by omega,
+    show n ≠ v + 2 by omega, show 1 ≠ v by omega, show 1 ≠ v + 2 by omega, show v ≠ 0 by omega, show n ≠ 0 by omega,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternUnique.lean:99:155: warning: This simp argument is unused:
+  show 1 ≠ v + 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spineD, val1 hn, valm hn, show (0 : Nat) ≠ n by omega, show n ≠ v by omega, show n ≠ v + 1 by omega,
+    show n ≠ v + 2 by omega, show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show v ≠ 0 by omega, show n ≠ 0 by omega,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryPatternUnique.lean:120:55: warning: Unused tactic linter: `contradiction` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryPatternUnique.lean:120:55: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'QuaternaryPatternUnique.spine_injective' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'QuaternaryCoreClassify.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+775c6213fb060eca18aee054c8d7489c33e151369d8f06b033d2c5e13bd74beb  QuaternaryCoreClassify.lean
+b11b5724f2d7f26dd15bd187c2730205cde951b18caa3693db781b643d995f4f  QuaternaryCoreClassify.log

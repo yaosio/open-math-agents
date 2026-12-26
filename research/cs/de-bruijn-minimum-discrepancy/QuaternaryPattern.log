@@ -1,0 +1,10 @@
+QuaternaryPattern.lean:139:22: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.val_add, Nat.mod_eq_of_lt (show 1 < n + 1 by omega),
+    Nat.mod_eq_of_lt (show j.val + 1 < n + 1 by omega)] at V
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'QuaternaryPattern.spine_not_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryPattern.marker_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
