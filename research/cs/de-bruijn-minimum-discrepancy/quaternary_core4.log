@@ -1,0 +1,12 @@
+core 3 0 orbits 3 of 6 states 36
+core result False sec 0.00170998799148947
+core 4 0 orbits 4 of 16 states 64
+core result False sec 0.002532812999561429
+core 5 0 orbits 4 of 52 states 80
+core result False sec 0.0022928240068722516
+core 6 0 orbits 4 of 172 states 96
+core result False sec 0.003926598001271486
+core 7 0 orbits 4 of 586 states 112
+core result False sec 0.0038236930122366175
+core 8 0 orbits 4 of 2048 states 128
+core result False sec 0.0031135059980442747

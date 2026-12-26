@@ -1,0 +1,8 @@
+core 4 1 orbits 8 of 16 states 128
+FOUND 4 core 8 joins 8 try 0 sec 0.012
+core 5 1 orbits 11 of 52 states 220
+FOUND 5 core 11 joins 41 try 6 sec 0.087
+core 6 1 orbits 14 of 172 states 336
+FOUND 6 core 14 joins 158 try 20 sec 3.18
+core 7 1 orbits 17 of 586 states 476
+core cycle 4 greedy best 585 of 586 forced 63

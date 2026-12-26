@@ -1,0 +1,11 @@
+7 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+forced count 61
+start 7 586 core comps 4
+FOUND 7 core joined at 7 orbits try 0 sec 1.358
+8 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+forced count 125
+start 8 2048 core comps 4
+FOUND 8 core joined at 7 orbits try 0 sec 44.031
+9 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+forced count 253
+start 9 7286 core comps 4

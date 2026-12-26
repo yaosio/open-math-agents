@@ -1,0 +1,8 @@
+encode 3 states 64 vars 891 clauses 1997 non-normal 160
+FOUND 3 switches 20 iters 0 conflicts 252 sec 0.008
+encode 4 states 256 vars 3955 clauses 8853 non-normal 704
+FOUND 4 switches 54 iters 6 conflicts 13634 sec 0.65
+encode 5 states 1024 vars 16611 clauses 37157 non-normal 2944
+result 5 None 0 0 40002 sec 3.8968761889991583
+encode 6 states 4096 vars 68035 clauses 152133 non-normal 12032
+result 6 None 0 0 40000 sec 8.555798771005357
