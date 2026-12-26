@@ -1,0 +1,8 @@
+concrete/formula/mandatory audit (12, 16, 3, 4, 96, 4608, 11520)
+concrete/formula/mandatory audit (14, 18, 6, 14, 112, 6272, 15680)
+concrete/formula/mandatory audit (16, 20, 2, 10, 128, 8192, 20480)
+concrete/formula/mandatory audit (18, 22, 6, 8, 144, 10368, 25920)
+independent selected unbounded SMT replay 0 0 unsat
+independent selected unbounded SMT replay 0 16 unsat
+independent selected unbounded SMT replay 1 0 unsat
+independent selected unbounded SMT replay 1 34 unsat
