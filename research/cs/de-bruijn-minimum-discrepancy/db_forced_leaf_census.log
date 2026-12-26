@@ -1,0 +1,16 @@
+raw 26360 unique 26360 colors 2044 bytes 421760
+5 5 forced 78 neighbor count [(0, 3), (1, 2), (2, 4), (3, 8), (4, 5), (5, 26), (6, 20), (7, 8), (8, 2)] isolated [2, 4, 14] single-parent groups 1 conflicting groups 1
+{'parent': 31, 'leaves': [20, 24], 'pair_conflicts': [(20, 24)], 'domains': {20: [31, 63, 72, 85, 104], 24: [28, 62, 79, 84, 102]}}
+types 04334 ['04041', '01404']
+raw 282290 unique 280690 colors 14386 bytes 4491040
+6 5 forced 240 neighbor count [(0, 4), (1, 2), (2, 4), (3, 8), (4, 16), (5, 3), (6, 20), (7, 41), (8, 63), (9, 53), (10, 26)] isolated [2, 4, 14, 74] single-parent groups 1 conflicting groups 1
+{'parent': 32, 'leaves': [20, 24], 'pair_conflicts': [(20, 24)], 'domains': {20: [31, 63, 72, 85, 104], 24: [28, 62, 79, 84, 102]}}
+types 004334 ['004104', '004014']
+raw 2351940 unique 2348680 colors 87367 bytes 37578880
+7 5 forced 725 neighbor count [(0, 4), (1, 2), (2, 4), (3, 8), (4, 16), (5, 32), (6, 2), (7, 34), (8, 57), (9, 97), (10, 152), (11, 177), (12, 140)] isolated [2, 4, 14, 74] single-parent groups 1 conflicting groups 1
+{'parent': 32, 'leaves': [20, 24], 'pair_conflicts': [(20, 24)], 'domains': {20: [31, 63, 72, 85, 104], 24: [28, 62, 79, 84, 102]}}
+types 0004334 ['0004104', '0004014']
+raw 17986980 unique 17978220 colors 530057 bytes 287651520
+8 5 forced 2183 neighbor count [(0, 5), (1, 2), (2, 4), (3, 8), (4, 16), (5, 32), (6, 64), (7, 2), (8, 66), (9, 102), (10, 158), (11, 244), (12, 409), (13, 526), (14, 545)] isolated [2, 4, 14, 74, 374] single-parent groups 1 conflicting groups 1
+{'parent': 32, 'leaves': [20, 24], 'pair_conflicts': [(20, 24)], 'domains': {20: [31, 63, 72, 85, 104], 24: [28, 62, 79, 84, 102]}}
+types 00004334 ['00004104', '00004014']

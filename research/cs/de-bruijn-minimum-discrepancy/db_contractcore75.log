@@ -1,0 +1,826 @@
+try [0, 2, 4, 12, 14, 15, 20, 22, 24, 62, 74, 82]
+reservoir core 7 5 5 [0, 2] bad 1 core 12 of 2233 states 420
+buffer placements 30155 -> 12205 reduction 2.471 pure 1
+mandatory contraction 420 -> 195 buffer assignments 12205 -> 2665 arcs 740 -> 735 rounds 6
+component cover 26 components 1 reachable touch
+cnf 9082 20097 nondefault 315
+release seed lock 14 remaining 10 conflicts 67
+release seed lock 0 remaining 9 conflicts 92
+release seed lock 2 remaining 8 conflicts 93
+release seed lock 4 remaining 7 conflicts 94
+release seed lock 62 remaining 6 conflicts 95
+release seed lock 12 remaining 5 conflicts 96
+release seed lock 15 remaining 4 conflicts 97
+model 9 cycles 6 conflicts 324
+model 11 cycles 6 conflicts 500
+release seed lock 20 remaining 3 conflicts 591
+model 13 cycles 5 conflicts 624
+model 14 cycles 5 conflicts 713
+release seed lock 22 remaining 2 conflicts 717
+model 16 cycles 7 conflicts 782
+model 17 cycles 6 conflicts 783
+model 19 cycles 7 conflicts 1202
+model 20 cycles 6 conflicts 1251
+model 22 cycles 7 conflicts 1343
+model 23 cycles 6 conflicts 1355
+model 24 cycles 6 conflicts 1365
+model 25 cycles 5 conflicts 1366
+model 26 cycles 6 conflicts 1367
+model 27 cycles 5 conflicts 1368
+model 28 cycles 7 conflicts 1369
+model 29 cycles 6 conflicts 1370
+release seed lock 24 remaining 1 conflicts 1371
+model 31 cycles 8 conflicts 1377
+model 32 cycles 7 conflicts 1378
+model 34 cycles 8 conflicts 1385
+model 35 cycles 7 conflicts 1386
+model 37 cycles 7 conflicts 1457
+model 38 cycles 6 conflicts 1458
+model 39 cycles 8 conflicts 1459
+model 40 cycles 7 conflicts 1460
+model 41 cycles 6 conflicts 1464
+model 42 cycles 5 conflicts 1466
+model 43 cycles 7 conflicts 1467
+model 44 cycles 6 conflicts 1468
+model 45 cycles 7 conflicts 1473
+model 46 cycles 6 conflicts 1474
+model 47 cycles 6 conflicts 1475
+model 48 cycles 5 conflicts 1476
+model 49 cycles 7 conflicts 1477
+model 50 cycles 8 conflicts 1478
+model 51 cycles 6 conflicts 1479
+model 52 cycles 7 conflicts 1480
+model 53 cycles 6 conflicts 1487
+model 54 cycles 5 conflicts 1488
+model 55 cycles 6 conflicts 1489
+model 56 cycles 7 conflicts 1490
+model 58 cycles 7 conflicts 1694
+model 59 cycles 6 conflicts 1695
+model 60 cycles 6 conflicts 1734
+model 62 cycles 7 conflicts 1816
+model 63 cycles 6 conflicts 1817
+model 64 cycles 8 conflicts 1818
+model 65 cycles 7 conflicts 1819
+model 66 cycles 5 conflicts 1840
+model 69 cycles 7 conflicts 1936
+model 70 cycles 6 conflicts 1937
+model 71 cycles 6 conflicts 1938
+model 72 cycles 7 conflicts 1939
+model 73 cycles 8 conflicts 1940
+model 74 cycles 7 conflicts 1941
+model 75 cycles 6 conflicts 1942
+model 76 cycles 5 conflicts 1943
+model 77 cycles 6 conflicts 1944
+model 78 cycles 5 conflicts 1945
+model 79 cycles 7 conflicts 1946
+model 80 cycles 7 conflicts 1947
+model 81 cycles 6 conflicts 1948
+model 82 cycles 6 conflicts 1949
+model 84 cycles 7 conflicts 2201
+model 85 cycles 7 conflicts 2517
+model 87 cycles 6 conflicts 2600
+model 88 cycles 6 conflicts 2606
+model 89 cycles 7 conflicts 2607
+model 90 cycles 6 conflicts 2608
+model 91 cycles 7 conflicts 2609
+model 92 cycles 7 conflicts 2628
+model 93 cycles 5 conflicts 2631
+model 94 cycles 6 conflicts 2633
+model 95 cycles 7 conflicts 2642
+model 96 cycles 6 conflicts 2678
+model 97 cycles 7 conflicts 2683
+model 100 cycles 7 conflicts 2735
+model 101 cycles 7 conflicts 2740
+model 102 cycles 6 conflicts 2744
+model 103 cycles 6 conflicts 2746
+model 104 cycles 5 conflicts 2746
+model 105 cycles 6 conflicts 2747
+model 106 cycles 5 conflicts 2766
+model 108 cycles 7 conflicts 2770
+model 109 cycles 6 conflicts 2771
+model 110 cycles 5 conflicts 2772
+model 111 cycles 6 conflicts 2773
+model 112 cycles 6 conflicts 2775
+model 113 cycles 6 conflicts 2776
+model 114 cycles 5 conflicts 2777
+model 115 cycles 7 conflicts 2778
+model 116 cycles 6 conflicts 2779
+model 117 cycles 6 conflicts 2780
+model 118 cycles 7 conflicts 2781
+model 119 cycles 6 conflicts 2782
+model 120 cycles 5 conflicts 2783
+model 122 cycles 6 conflicts 2810
+model 123 cycles 5 conflicts 2811
+model 124 cycles 6 conflicts 2813
+model 125 cycles 5 conflicts 2814
+model 126 cycles 7 conflicts 2824
+model 128 cycles 7 conflicts 2825
+model 129 cycles 7 conflicts 2826
+model 131 cycles 8 conflicts 2829
+model 132 cycles 7 conflicts 2830
+model 133 cycles 6 conflicts 2832
+model 134 cycles 6 conflicts 2833
+model 135 cycles 7 conflicts 2834
+model 136 cycles 5 conflicts 2835
+model 137 cycles 6 conflicts 2836
+model 138 cycles 5 conflicts 2838
+model 139 cycles 6 conflicts 2839
+model 140 cycles 7 conflicts 2840
+model 141 cycles 6 conflicts 2841
+model 142 cycles 6 conflicts 2846
+model 143 cycles 5 conflicts 2847
+model 144 cycles 6 conflicts 2848
+model 145 cycles 5 conflicts 2849
+model 146 cycles 6 conflicts 2850
+model 147 cycles 7 conflicts 2851
+model 148 cycles 6 conflicts 2852
+model 149 cycles 7 conflicts 2853
+finished best 0 of 2233
+try [0, 2, 4, 12, 14, 15, 20, 22, 24, 62, 74, 82, 360]
+reservoir core 7 5 5 [0, 2] bad 1 core 13 of 2233 states 455
+buffer placements 33860 -> 13810 reduction 2.452 pure 1
+mandatory contraction 455 -> 215 buffer assignments 13810 -> 3005 arcs 795 -> 790 rounds 8
+component cover 26 components 1 reachable touch
+cnf 10152 22031 nondefault 335
+model 2 cycles 6 conflicts 76
+release seed lock 14 remaining 10 conflicts 118
+release seed lock 0 remaining 9 conflicts 250
+release seed lock 2 remaining 8 conflicts 254
+release seed lock 4 remaining 7 conflicts 256
+release seed lock 62 remaining 6 conflicts 258
+release seed lock 12 remaining 5 conflicts 259
+release seed lock 15 remaining 4 conflicts 260
+model 11 cycles 7 conflicts 937
+model 14 cycles 7 conflicts 1066
+release seed lock 20 remaining 3 conflicts 1143
+model 17 cycles 5 conflicts 1164
+model 18 cycles 6 conflicts 1241
+model 19 cycles 6 conflicts 1246
+release seed lock 22 remaining 2 conflicts 1300
+model 21 cycles 8 conflicts 1497
+model 22 cycles 7 conflicts 1498
+model 24 cycles 6 conflicts 1709
+model 26 cycles 7 conflicts 1712
+model 28 cycles 7 conflicts 1740
+model 29 cycles 6 conflicts 1779
+model 30 cycles 6 conflicts 1788
+model 31 cycles 5 conflicts 1797
+model 32 cycles 8 conflicts 1841
+model 33 cycles 7 conflicts 1886
+model 34 cycles 8 conflicts 1888
+model 35 cycles 7 conflicts 1889
+model 36 cycles 8 conflicts 1979
+model 37 cycles 7 conflicts 2760
+model 38 cycles 7 conflicts 2796
+model 39 cycles 7 conflicts 2861
+model 40 cycles 6 conflicts 2866
+model 41 cycles 6 conflicts 2873
+release seed lock 24 remaining 1 conflicts 2875
+model 43 cycles 8 conflicts 2881
+model 44 cycles 7 conflicts 2889
+model 45 cycles 6 conflicts 2889
+model 46 cycles 7 conflicts 2890
+model 47 cycles 8 conflicts 2891
+model 48 cycles 7 conflicts 2892
+model 50 cycles 6 conflicts 3714
+model 52 cycles 5 conflicts 3858
+model 53 cycles 6 conflicts 3891
+model 54 cycles 7 conflicts 3892
+model 56 cycles 6 conflicts 3927
+model 58 cycles 6 conflicts 4021
+model 59 cycles 5 conflicts 4025
+model 61 cycles 7 conflicts 4027
+model 62 cycles 6 conflicts 4028
+model 63 cycles 5 conflicts 4030
+model 64 cycles 6 conflicts 4031
+model 65 cycles 5 conflicts 4032
+model 66 cycles 6 conflicts 4033
+model 67 cycles 6 conflicts 4050
+model 68 cycles 7 conflicts 4051
+model 70 cycles 7 conflicts 4093
+model 71 cycles 8 conflicts 4094
+model 72 cycles 6 conflicts 4099
+model 74 cycles 7 conflicts 4102
+model 75 cycles 8 conflicts 4103
+model 76 cycles 7 conflicts 4104
+model 77 cycles 7 conflicts 4110
+model 79 cycles 8 conflicts 4129
+model 80 cycles 7 conflicts 4130
+model 81 cycles 7 conflicts 4134
+model 82 cycles 6 conflicts 4135
+model 84 cycles 7 conflicts 4159
+model 85 cycles 8 conflicts 4168
+model 86 cycles 7 conflicts 4170
+model 87 cycles 7 conflicts 4173
+model 88 cycles 6 conflicts 4174
+model 89 cycles 7 conflicts 4208
+model 91 cycles 9 conflicts 4250
+model 92 cycles 8 conflicts 4251
+model 93 cycles 8 conflicts 4255
+model 94 cycles 7 conflicts 4271
+model 95 cycles 8 conflicts 4272
+model 96 cycles 7 conflicts 4276
+model 97 cycles 6 conflicts 4277
+model 98 cycles 5 conflicts 4278
+model 99 cycles 6 conflicts 4279
+model 100 cycles 7 conflicts 4280
+model 101 cycles 6 conflicts 4281
+model 102 cycles 8 conflicts 4295
+model 103 cycles 7 conflicts 4321
+model 104 cycles 8 conflicts 4322
+model 105 cycles 7 conflicts 4323
+model 106 cycles 8 conflicts 4324
+model 107 cycles 7 conflicts 4325
+model 108 cycles 6 conflicts 4326
+model 109 cycles 7 conflicts 4327
+model 110 cycles 9 conflicts 4330
+model 111 cycles 8 conflicts 4332
+model 113 cycles 7 conflicts 4420
+model 115 cycles 7 conflicts 4558
+model 116 cycles 6 conflicts 4559
+model 117 cycles 6 conflicts 4583
+model 118 cycles 7 conflicts 4588
+model 119 cycles 7 conflicts 4589
+model 120 cycles 8 conflicts 4597
+model 121 cycles 7 conflicts 4598
+model 122 cycles 8 conflicts 4599
+model 123 cycles 6 conflicts 4625
+model 124 cycles 5 conflicts 4626
+model 125 cycles 6 conflicts 4638
+model 126 cycles 6 conflicts 4639
+model 127 cycles 5 conflicts 4640
+model 128 cycles 7 conflicts 4641
+model 129 cycles 6 conflicts 4642
+model 130 cycles 8 conflicts 4643
+model 131 cycles 7 conflicts 4644
+model 132 cycles 7 conflicts 4645
+model 133 cycles 6 conflicts 4646
+model 135 cycles 7 conflicts 4649
+model 136 cycles 6 conflicts 4650
+model 137 cycles 7 conflicts 4651
+model 138 cycles 6 conflicts 4652
+model 139 cycles 5 conflicts 4653
+model 140 cycles 6 conflicts 4654
+model 141 cycles 5 conflicts 4655
+model 142 cycles 6 conflicts 4656
+model 143 cycles 5 conflicts 4657
+model 144 cycles 6 conflicts 4662
+model 145 cycles 7 conflicts 4663
+model 146 cycles 6 conflicts 4664
+model 147 cycles 9 conflicts 4705
+model 148 cycles 7 conflicts 4734
+model 149 cycles 9 conflicts 4737
+finished best 0 of 2233
+try [0, 2, 4, 12, 14, 15, 20, 22, 24, 62, 72, 74, 82]
+reservoir core 7 5 5 [0, 2] bad 1 core 13 of 2233 states 455
+buffer placements 33580 -> 13795 reduction 2.434 pure 1
+mandatory contraction 455 -> 210 buffer assignments 13795 -> 2965 arcs 805 -> 800 rounds 6
+component cover 26 components 1 reachable touch
+cnf 10282 22236 nondefault 345
+model 1 cycles 6 conflicts 83
+release seed lock 14 remaining 10 conflicts 173
+release seed lock 12 remaining 9 conflicts 225
+release seed lock 0 remaining 8 conflicts 226
+release seed lock 2 remaining 7 conflicts 227
+release seed lock 62 remaining 6 conflicts 228
+release seed lock 4 remaining 5 conflicts 229
+release seed lock 15 remaining 4 conflicts 230
+model 12 cycles 7 conflicts 369
+model 14 cycles 7 conflicts 744
+release seed lock 20 remaining 3 conflicts 887
+model 17 cycles 5 conflicts 905
+model 18 cycles 6 conflicts 928
+model 19 cycles 6 conflicts 944
+release seed lock 22 remaining 2 conflicts 945
+model 22 cycles 7 conflicts 1337
+model 23 cycles 6 conflicts 1338
+model 25 cycles 8 conflicts 1457
+model 26 cycles 7 conflicts 1458
+model 28 cycles 7 conflicts 1524
+model 29 cycles 6 conflicts 1533
+model 30 cycles 5 conflicts 1543
+model 31 cycles 6 conflicts 1544
+model 32 cycles 8 conflicts 1611
+model 33 cycles 7 conflicts 1664
+model 34 cycles 8 conflicts 1671
+model 35 cycles 8 conflicts 1672
+model 36 cycles 7 conflicts 1673
+model 37 cycles 7 conflicts 1674
+model 38 cycles 6 conflicts 1676
+model 39 cycles 7 conflicts 1677
+model 40 cycles 7 conflicts 1678
+model 41 cycles 6 conflicts 1679
+release seed lock 24 remaining 1 conflicts 1685
+model 43 cycles 7 conflicts 1702
+model 44 cycles 6 conflicts 1703
+model 45 cycles 5 conflicts 1704
+model 46 cycles 6 conflicts 1705
+model 48 cycles 7 conflicts 1735
+model 49 cycles 6 conflicts 1736
+model 50 cycles 8 conflicts 1737
+model 51 cycles 7 conflicts 1738
+model 52 cycles 6 conflicts 1740
+model 53 cycles 5 conflicts 1741
+model 54 cycles 7 conflicts 1767
+model 56 cycles 8 conflicts 1768
+model 57 cycles 8 conflicts 1773
+model 58 cycles 7 conflicts 1774
+model 59 cycles 9 conflicts 1777
+model 60 cycles 8 conflicts 1778
+model 61 cycles 8 conflicts 1779
+model 62 cycles 9 conflicts 1780
+model 63 cycles 7 conflicts 1781
+model 64 cycles 6 conflicts 1782
+model 65 cycles 7 conflicts 1783
+model 66 cycles 8 conflicts 1784
+model 67 cycles 8 conflicts 1785
+model 68 cycles 7 conflicts 1786
+model 70 cycles 8 conflicts 1875
+model 71 cycles 8 conflicts 1876
+model 72 cycles 7 conflicts 1877
+model 73 cycles 7 conflicts 1878
+model 74 cycles 6 conflicts 1879
+model 75 cycles 6 conflicts 1880
+model 76 cycles 7 conflicts 1882
+model 77 cycles 7 conflicts 1885
+model 79 cycles 7 conflicts 1908
+model 80 cycles 7 conflicts 1909
+model 81 cycles 8 conflicts 2954
+model 83 cycles 6 conflicts 3024
+model 84 cycles 5 conflicts 3095
+model 85 cycles 8 conflicts 3161
+model 86 cycles 7 conflicts 3162
+model 87 cycles 7 conflicts 3168
+model 88 cycles 6 conflicts 3170
+model 89 cycles 5 conflicts 3171
+model 90 cycles 6 conflicts 3172
+model 91 cycles 7 conflicts 3173
+model 92 cycles 6 conflicts 3174
+model 93 cycles 7 conflicts 3175
+model 94 cycles 6 conflicts 3176
+model 97 cycles 7 conflicts 3407
+model 98 cycles 6 conflicts 3445
+model 99 cycles 6 conflicts 3452
+model 100 cycles 9 conflicts 3466
+model 101 cycles 8 conflicts 3467
+model 102 cycles 7 conflicts 3469
+model 103 cycles 9 conflicts 3516
+model 105 cycles 8 conflicts 3539
+model 106 cycles 7 conflicts 3554
+model 108 cycles 8 conflicts 3563
+model 110 cycles 7 conflicts 3569
+model 111 cycles 6 conflicts 3570
+model 113 cycles 7 conflicts 3571
+model 114 cycles 6 conflicts 3572
+model 115 cycles 5 conflicts 3573
+model 116 cycles 6 conflicts 3574
+model 117 cycles 5 conflicts 3575
+model 118 cycles 6 conflicts 3576
+model 119 cycles 7 conflicts 3580
+model 120 cycles 7 conflicts 3590
+model 121 cycles 8 conflicts 3607
+model 123 cycles 8 conflicts 3608
+model 124 cycles 7 conflicts 3614
+model 125 cycles 7 conflicts 3626
+model 126 cycles 6 conflicts 3627
+model 127 cycles 7 conflicts 3628
+model 128 cycles 6 conflicts 3629
+model 129 cycles 6 conflicts 3630
+model 130 cycles 5 conflicts 3631
+model 131 cycles 7 conflicts 3632
+model 132 cycles 8 conflicts 3633
+model 133 cycles 9 conflicts 3634
+model 134 cycles 8 conflicts 3635
+model 135 cycles 7 conflicts 3636
+model 136 cycles 6 conflicts 3637
+model 137 cycles 8 conflicts 3638
+model 138 cycles 7 conflicts 3640
+model 139 cycles 8 conflicts 3641
+model 140 cycles 8 conflicts 3642
+model 141 cycles 7 conflicts 3643
+model 142 cycles 7 conflicts 3644
+model 143 cycles 6 conflicts 3645
+model 144 cycles 6 conflicts 3646
+model 145 cycles 7 conflicts 3647
+model 146 cycles 6 conflicts 3648
+model 147 cycles 7 conflicts 3649
+model 148 cycles 8 conflicts 3650
+model 149 cycles 7 conflicts 3651
+finished best 0 of 2233
+try [0, 2, 4, 12, 14, 15, 20, 22, 24, 62, 66, 74, 82]
+reservoir core 7 5 5 [0, 2] bad 1 core 13 of 2233 states 455
+buffer placements 33610 -> 13775 reduction 2.44 pure 1
+mandatory contraction 455 -> 210 buffer assignments 13775 -> 3310 arcs 805 -> 800 rounds 6
+component cover 26 components 1 reachable touch
+cnf 11287 24181 nondefault 345
+model 2 cycles 6 conflicts 230
+release seed lock 62 remaining 10 conflicts 354
+release seed lock 2 remaining 9 conflicts 466
+release seed lock 14 remaining 8 conflicts 519
+release seed lock 0 remaining 7 conflicts 608
+release seed lock 4 remaining 6 conflicts 653
+release seed lock 12 remaining 5 conflicts 675
+release seed lock 15 remaining 4 conflicts 703
+model 12 cycles 7 conflicts 1245
+model 14 cycles 7 conflicts 1325
+release seed lock 20 remaining 3 conflicts 1352
+model 17 cycles 5 conflicts 1433
+model 18 cycles 6 conflicts 1559
+model 19 cycles 6 conflicts 1569
+release seed lock 22 remaining 2 conflicts 1619
+model 22 cycles 7 conflicts 1896
+model 23 cycles 6 conflicts 1897
+model 25 cycles 8 conflicts 2644
+model 26 cycles 8 conflicts 2675
+model 27 cycles 7 conflicts 2772
+model 29 cycles 7 conflicts 2877
+model 30 cycles 6 conflicts 2879
+model 31 cycles 6 conflicts 2880
+model 32 cycles 5 conflicts 2881
+model 33 cycles 7 conflicts 2946
+model 34 cycles 8 conflicts 3227
+model 35 cycles 7 conflicts 3228
+model 36 cycles 8 conflicts 3233
+model 37 cycles 7 conflicts 3237
+model 38 cycles 6 conflicts 3238
+model 39 cycles 7 conflicts 3239
+model 40 cycles 6 conflicts 3240
+model 41 cycles 7 conflicts 3243
+release seed lock 24 remaining 1 conflicts 3287
+model 45 cycles 8 conflicts 3360
+model 46 cycles 7 conflicts 3361
+model 47 cycles 6 conflicts 3362
+model 48 cycles 7 conflicts 3363
+model 49 cycles 6 conflicts 3389
+model 50 cycles 7 conflicts 3390
+model 51 cycles 6 conflicts 3391
+model 52 cycles 5 conflicts 3392
+model 53 cycles 6 conflicts 3397
+model 54 cycles 5 conflicts 3401
+model 55 cycles 7 conflicts 3402
+model 56 cycles 6 conflicts 3403
+model 57 cycles 7 conflicts 3475
+model 59 cycles 8 conflicts 3476
+model 60 cycles 6 conflicts 3477
+model 61 cycles 7 conflicts 3478
+model 63 cycles 8 conflicts 3542
+model 64 cycles 9 conflicts 3543
+model 65 cycles 7 conflicts 3544
+model 66 cycles 8 conflicts 3545
+model 67 cycles 6 conflicts 3546
+model 68 cycles 7 conflicts 3547
+model 69 cycles 6 conflicts 3548
+model 70 cycles 7 conflicts 3549
+model 71 cycles 8 conflicts 3550
+model 72 cycles 7 conflicts 3551
+model 73 cycles 8 conflicts 3552
+model 74 cycles 7 conflicts 3553
+model 77 cycles 7 conflicts 3630
+model 78 cycles 6 conflicts 3640
+model 79 cycles 6 conflicts 3643
+model 80 cycles 7 conflicts 3645
+model 81 cycles 8 conflicts 3649
+model 82 cycles 7 conflicts 3650
+model 83 cycles 8 conflicts 3681
+model 84 cycles 8 conflicts 3691
+model 85 cycles 7 conflicts 3693
+model 86 cycles 6 conflicts 3696
+model 87 cycles 7 conflicts 3697
+model 88 cycles 9 conflicts 3701
+model 89 cycles 5 conflicts 3707
+model 90 cycles 6 conflicts 3708
+model 91 cycles 6 conflicts 3710
+model 92 cycles 5 conflicts 3711
+model 93 cycles 6 conflicts 3712
+model 94 cycles 7 conflicts 3713
+model 95 cycles 9 conflicts 3719
+model 96 cycles 8 conflicts 3720
+model 97 cycles 8 conflicts 3721
+model 98 cycles 7 conflicts 3722
+model 99 cycles 9 conflicts 3724
+model 100 cycles 6 conflicts 3728
+model 101 cycles 8 conflicts 3750
+model 102 cycles 7 conflicts 3751
+model 103 cycles 8 conflicts 3753
+model 104 cycles 8 conflicts 3754
+model 105 cycles 7 conflicts 3755
+model 106 cycles 6 conflicts 3756
+model 107 cycles 7 conflicts 3757
+model 108 cycles 8 conflicts 3793
+model 109 cycles 7 conflicts 3794
+model 110 cycles 8 conflicts 3795
+model 111 cycles 7 conflicts 3796
+model 114 cycles 8 conflicts 3855
+model 115 cycles 7 conflicts 3856
+model 116 cycles 6 conflicts 3857
+model 118 cycles 7 conflicts 4016
+model 120 cycles 7 conflicts 4018
+model 121 cycles 7 conflicts 4021
+model 122 cycles 6 conflicts 4022
+model 123 cycles 8 conflicts 4023
+model 124 cycles 7 conflicts 4024
+model 128 cycles 9 conflicts 4059
+model 129 cycles 8 conflicts 4060
+model 130 cycles 7 conflicts 4061
+model 131 cycles 8 conflicts 4062
+model 132 cycles 7 conflicts 4063
+model 133 cycles 7 conflicts 4065
+model 134 cycles 6 conflicts 4066
+model 135 cycles 5 conflicts 4067
+model 136 cycles 6 conflicts 4068
+model 137 cycles 7 conflicts 4072
+model 138 cycles 6 conflicts 4073
+model 139 cycles 7 conflicts 4074
+model 140 cycles 6 conflicts 4075
+model 141 cycles 5 conflicts 4079
+model 142 cycles 8 conflicts 4096
+model 143 cycles 8 conflicts 4171
+model 144 cycles 7 conflicts 4172
+model 145 cycles 6 conflicts 4176
+model 146 cycles 8 conflicts 4201
+model 147 cycles 9 conflicts 4202
+model 148 cycles 8 conflicts 4203
+model 149 cycles 7 conflicts 4204
+finished best 0 of 2233
+try [0, 2, 4, 12, 14, 15, 20, 22, 24, 62, 74, 82, 360, 429]
+reservoir core 7 5 5 [0, 2] bad 1 core 14 of 2233 states 490
+buffer placements 36725 -> 15485 reduction 2.372 pure 1
+mandatory contraction 490 -> 216 buffer assignments 15485 -> 3006 arcs 830 -> 825 rounds 8
+component cover 26 components 1 reachable touch
+cnf 10218 22131 nondefault 335
+model 2 cycles 7 conflicts 76
+release seed lock 14 remaining 10 conflicts 118
+release seed lock 0 remaining 9 conflicts 250
+release seed lock 2 remaining 8 conflicts 254
+release seed lock 4 remaining 7 conflicts 256
+release seed lock 62 remaining 6 conflicts 258
+release seed lock 12 remaining 5 conflicts 259
+release seed lock 15 remaining 4 conflicts 260
+model 11 cycles 8 conflicts 937
+model 14 cycles 8 conflicts 1066
+release seed lock 20 remaining 3 conflicts 1143
+model 17 cycles 6 conflicts 1164
+model 18 cycles 7 conflicts 1241
+model 19 cycles 7 conflicts 1246
+release seed lock 22 remaining 2 conflicts 1300
+model 21 cycles 9 conflicts 1497
+model 22 cycles 8 conflicts 1498
+model 24 cycles 7 conflicts 1709
+model 26 cycles 8 conflicts 1712
+model 28 cycles 8 conflicts 1740
+model 29 cycles 7 conflicts 1779
+model 30 cycles 7 conflicts 1788
+model 31 cycles 6 conflicts 1797
+model 32 cycles 9 conflicts 1841
+model 33 cycles 8 conflicts 1886
+model 34 cycles 9 conflicts 1888
+model 35 cycles 8 conflicts 1889
+model 36 cycles 9 conflicts 1979
+model 37 cycles 8 conflicts 2749
+model 38 cycles 8 conflicts 2786
+model 39 cycles 7 conflicts 2787
+model 40 cycles 7 conflicts 2790
+model 41 cycles 8 conflicts 2799
+release seed lock 24 remaining 1 conflicts 2826
+model 43 cycles 6 conflicts 3240
+model 44 cycles 9 conflicts 3306
+model 45 cycles 9 conflicts 3380
+model 46 cycles 7 conflicts 3535
+model 47 cycles 7 conflicts 3539
+model 48 cycles 8 conflicts 3540
+model 49 cycles 7 conflicts 3541
+model 50 cycles 6 conflicts 3542
+model 51 cycles 7 conflicts 3663
+model 52 cycles 9 conflicts 3664
+model 53 cycles 8 conflicts 3665
+model 54 cycles 10 conflicts 3767
+model 55 cycles 8 conflicts 3790
+model 56 cycles 8 conflicts 3799
+model 57 cycles 7 conflicts 3800
+model 60 cycles 8 conflicts 3956
+model 61 cycles 7 conflicts 3962
+model 62 cycles 6 conflicts 3963
+model 63 cycles 7 conflicts 3964
+model 64 cycles 7 conflicts 3992
+model 65 cycles 8 conflicts 3993
+model 67 cycles 9 conflicts 3994
+model 68 cycles 8 conflicts 3997
+model 69 cycles 8 conflicts 4008
+model 70 cycles 9 conflicts 4009
+model 71 cycles 7 conflicts 4010
+model 72 cycles 8 conflicts 4011
+model 73 cycles 9 conflicts 4012
+model 74 cycles 8 conflicts 4013
+model 75 cycles 8 conflicts 4018
+model 76 cycles 7 conflicts 4019
+model 77 cycles 8 conflicts 4020
+model 78 cycles 9 conflicts 4021
+model 79 cycles 9 conflicts 4022
+model 80 cycles 8 conflicts 4023
+model 81 cycles 9 conflicts 4024
+model 82 cycles 8 conflicts 4025
+model 83 cycles 7 conflicts 4026
+model 84 cycles 8 conflicts 4027
+model 85 cycles 9 conflicts 4028
+model 86 cycles 10 conflicts 4029
+model 89 cycles 9 conflicts 4144
+model 90 cycles 8 conflicts 4145
+model 91 cycles 9 conflicts 4147
+model 92 cycles 9 conflicts 4148
+model 93 cycles 8 conflicts 4161
+model 94 cycles 9 conflicts 4164
+model 95 cycles 8 conflicts 4165
+model 96 cycles 7 conflicts 4170
+model 97 cycles 8 conflicts 4171
+model 98 cycles 7 conflicts 4172
+model 99 cycles 8 conflicts 4173
+model 101 cycles 9 conflicts 4193
+model 102 cycles 8 conflicts 4194
+model 103 cycles 10 conflicts 4211
+model 104 cycles 9 conflicts 4215
+model 105 cycles 8 conflicts 4241
+model 106 cycles 8 conflicts 4242
+model 107 cycles 7 conflicts 4243
+model 108 cycles 7 conflicts 4244
+model 109 cycles 8 conflicts 4245
+model 110 cycles 7 conflicts 4246
+model 111 cycles 6 conflicts 4247
+model 112 cycles 7 conflicts 4248
+model 113 cycles 6 conflicts 4249
+model 114 cycles 7 conflicts 4250
+model 115 cycles 6 conflicts 4251
+model 116 cycles 8 conflicts 4261
+model 117 cycles 7 conflicts 4262
+model 118 cycles 8 conflicts 4263
+model 119 cycles 7 conflicts 4264
+model 120 cycles 8 conflicts 4270
+model 121 cycles 7 conflicts 4282
+model 122 cycles 6 conflicts 4283
+model 123 cycles 8 conflicts 4284
+model 124 cycles 7 conflicts 4286
+model 125 cycles 8 conflicts 4289
+model 126 cycles 7 conflicts 4290
+model 127 cycles 8 conflicts 4306
+model 128 cycles 10 conflicts 4308
+model 129 cycles 9 conflicts 4312
+model 130 cycles 9 conflicts 4313
+model 131 cycles 10 conflicts 4314
+model 132 cycles 9 conflicts 4347
+model 133 cycles 8 conflicts 4348
+model 134 cycles 7 conflicts 4349
+model 135 cycles 8 conflicts 4350
+model 136 cycles 8 conflicts 4352
+model 137 cycles 9 conflicts 4354
+model 138 cycles 8 conflicts 4378
+model 139 cycles 8 conflicts 4379
+model 140 cycles 7 conflicts 4380
+model 141 cycles 9 conflicts 4408
+model 142 cycles 8 conflicts 4416
+model 143 cycles 9 conflicts 4432
+model 145 cycles 9 conflicts 4463
+model 146 cycles 9 conflicts 4464
+model 147 cycles 8 conflicts 4465
+model 148 cycles 7 conflicts 4483
+model 149 cycles 9 conflicts 4485
+finished best 0 of 2233
+try [0, 2, 4, 12, 14, 15, 20, 22, 24, 62, 74, 82, 360, 429, 468, 470]
+reservoir core 7 5 5 [0, 2] bad 1 core 16 of 2233 states 560
+buffer placements 42000 -> 18520 reduction 2.268 pure 1
+mandatory contraction 560 -> 245 buffer assignments 18520 -> 3325 arcs 930 -> 925 rounds 9
+component cover 26 components 1 reachable touch
+cnf 11567 24338 nondefault 365
+model 2 cycles 8 conflicts 229
+model 4 cycles 9 conflicts 236
+model 6 cycles 7 conflicts 303
+model 8 cycles 8 conflicts 332
+release seed lock 14 remaining 10 conflicts 359
+release seed lock 82 remaining 9 conflicts 463
+release seed lock 0 remaining 8 conflicts 559
+release seed lock 2 remaining 7 conflicts 590
+release seed lock 62 remaining 6 conflicts 612
+release seed lock 4 remaining 5 conflicts 735
+release seed lock 12 remaining 4 conflicts 784
+release seed lock 15 remaining 3 conflicts 1200
+model 20 cycles 9 conflicts 3162
+model 21 cycles 10 conflicts 3246
+model 22 cycles 8 conflicts 3360
+model 23 cycles 9 conflicts 3374
+model 24 cycles 8 conflicts 3402
+model 25 cycles 9 conflicts 3403
+model 26 cycles 9 conflicts 3404
+model 27 cycles 10 conflicts 3405
+release seed lock 20 remaining 2 conflicts 3492
+model 30 cycles 6 conflicts 3820
+model 31 cycles 7 conflicts 3929
+model 32 cycles 7 conflicts 3930
+model 33 cycles 8 conflicts 3931
+model 34 cycles 8 conflicts 4072
+model 35 cycles 9 conflicts 4080
+model 36 cycles 9 conflicts 4091
+model 37 cycles 8 conflicts 4092
+model 38 cycles 8 conflicts 4100
+model 39 cycles 7 conflicts 4105
+model 40 cycles 7 conflicts 4107
+model 41 cycles 8 conflicts 4110
+release seed lock 22 remaining 1 conflicts 4133
+model 44 cycles 9 conflicts 4291
+model 46 cycles 9 conflicts 5150
+model 47 cycles 8 conflicts 5151
+model 48 cycles 10 conflicts 5219
+model 49 cycles 11 conflicts 5228
+model 50 cycles 8 conflicts 5230
+model 51 cycles 9 conflicts 5233
+model 52 cycles 7 conflicts 5238
+model 53 cycles 8 conflicts 5239
+model 54 cycles 8 conflicts 5373
+model 55 cycles 9 conflicts 5374
+model 56 cycles 10 conflicts 5375
+model 57 cycles 9 conflicts 5376
+model 58 cycles 10 conflicts 5377
+model 59 cycles 9 conflicts 5378
+model 60 cycles 10 conflicts 5379
+model 61 cycles 11 conflicts 5405
+model 62 cycles 10 conflicts 5406
+model 63 cycles 9 conflicts 5407
+model 64 cycles 10 conflicts 5408
+model 65 cycles 9 conflicts 5409
+model 66 cycles 10 conflicts 5410
+model 67 cycles 9 conflicts 5411
+model 68 cycles 8 conflicts 5412
+model 70 cycles 7 conflicts 5431
+model 71 cycles 8 conflicts 5432
+model 72 cycles 9 conflicts 5433
+model 73 cycles 8 conflicts 5434
+model 74 cycles 9 conflicts 5436
+model 75 cycles 9 conflicts 5538
+model 76 cycles 7 conflicts 5539
+model 78 cycles 9 conflicts 5559
+model 79 cycles 10 conflicts 5560
+model 80 cycles 9 conflicts 5562
+model 81 cycles 8 conflicts 5563
+model 82 cycles 9 conflicts 5564
+model 83 cycles 10 conflicts 5565
+model 84 cycles 11 conflicts 5566
+model 85 cycles 10 conflicts 5567
+model 86 cycles 11 conflicts 5570
+model 87 cycles 10 conflicts 5574
+model 88 cycles 7 conflicts 5967
+model 89 cycles 6 conflicts 5968
+model 90 cycles 7 conflicts 5969
+model 91 cycles 8 conflicts 5970
+model 93 cycles 8 conflicts 5973
+model 94 cycles 7 conflicts 5974
+model 95 cycles 6 conflicts 5977
+model 96 cycles 10 conflicts 6031
+model 97 cycles 9 conflicts 6217
+model 98 cycles 8 conflicts 6218
+model 99 cycles 7 conflicts 6219
+model 100 cycles 8 conflicts 6220
+model 102 cycles 7 conflicts 6254
+model 103 cycles 7 conflicts 6255
+model 104 cycles 8 conflicts 6256
+model 105 cycles 8 conflicts 6257
+model 106 cycles 8 conflicts 6258
+model 107 cycles 8 conflicts 6259
+model 108 cycles 9 conflicts 6260
+model 109 cycles 9 conflicts 6261
+model 110 cycles 10 conflicts 6268
+model 111 cycles 9 conflicts 6270
+model 112 cycles 8 conflicts 6271
+model 113 cycles 8 conflicts 6272
+model 114 cycles 9 conflicts 6274
+model 115 cycles 8 conflicts 6444
+model 116 cycles 8 conflicts 6445
+model 117 cycles 7 conflicts 6446
+model 118 cycles 9 conflicts 6447
+model 119 cycles 9 conflicts 6451
+model 120 cycles 8 conflicts 6452
+model 121 cycles 7 conflicts 6453
+model 122 cycles 8 conflicts 6454
+model 123 cycles 9 conflicts 6798
+model 124 cycles 8 conflicts 6885
+model 125 cycles 9 conflicts 7231
+model 126 cycles 7 conflicts 7414
+model 127 cycles 8 conflicts 7415
+model 128 cycles 9 conflicts 7416
+model 129 cycles 8 conflicts 7417
+model 130 cycles 8 conflicts 7421
+model 132 cycles 8 conflicts 7423
+model 133 cycles 9 conflicts 7424
+model 134 cycles 8 conflicts 7427
+model 135 cycles 7 conflicts 7428
+model 136 cycles 7 conflicts 7429
+model 137 cycles 7 conflicts 7454
+model 138 cycles 6 conflicts 7513
+model 139 cycles 8 conflicts 7519
+model 140 cycles 9 conflicts 7520
+model 141 cycles 10 conflicts 7521
+model 142 cycles 9 conflicts 7522
+model 143 cycles 8 conflicts 7527
+model 144 cycles 7 conflicts 7528
+model 145 cycles 9 conflicts 7529
+model 146 cycles 8 conflicts 7530
+model 147 cycles 10 conflicts 7531
+model 148 cycles 9 conflicts 7532
+model 149 cycles 8 conflicts 7533
+finished best 0 of 2233

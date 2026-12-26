@@ -1,0 +1,11 @@
+core lift CSP 5 -> 6 vars 53 clauses 340 tail incompatibilities 206
+FOUND VERIFIED lifted core 0 gaps {0: 0, 2: 0, 4: 0, 71: 0, 12: 0, 14: 0, 15: 0, 20: 0, 22: 0, 24: 0, 56: 0} cycles [60, 120, 60, 60, 30]
+FOUND VERIFIED lifted core 1 gaps {0: 0, 2: 0, 4: 0, 71: 0, 12: 0, 14: 0, 15: 0, 20: 0, 22: 0, 24: 1, 56: 0} cycles [60, 120, 60, 60, 30]
+FOUND VERIFIED lifted core 2 gaps {0: 0, 2: 0, 4: 0, 71: 0, 12: 0, 14: 0, 15: 0, 20: 0, 22: 0, 24: 0, 56: 1} cycles [60, 120, 60, 60, 30]
+FOUND VERIFIED lifted core 3 gaps {0: 0, 2: 0, 4: 0, 71: 0, 12: 0, 14: 0, 15: 0, 20: 0, 22: 1, 24: 0, 56: 1} cycles [60, 120, 60, 60, 30]
+FOUND VERIFIED lifted core 4 gaps {0: 0, 2: 0, 4: 0, 71: 0, 12: 0, 14: 0, 15: 0, 20: 0, 22: 1, 24: 1, 56: 1} cycles [60, 120, 60, 60, 30]
+FOUND VERIFIED lifted core 5 gaps {0: 0, 2: 0, 4: 0, 71: 0, 12: 0, 14: 0, 15: 0, 20: 0, 22: 0, 24: 1, 56: 1} cycles [60, 120, 60, 60, 30]
+FOUND VERIFIED lifted core 6 gaps {0: 0, 2: 0, 4: 0, 71: 0, 12: 0, 14: 0, 15: 0, 20: 0, 22: 1, 24: 1, 56: 0} cycles [60, 120, 60, 60, 30]
+FOUND VERIFIED lifted core 7 gaps {0: 0, 2: 0, 4: 0, 71: 0, 12: 0, 14: 0, 15: 0, 20: 1, 22: 1, 24: 1, 56: 0} cycles [60, 120, 60, 60, 30]
+FOUND VERIFIED lifted core 8 gaps {0: 0, 2: 0, 4: 0, 71: 0, 12: 0, 14: 0, 15: 0, 20: 1, 22: 0, 24: 1, 56: 0} cycles [60, 120, 60, 60, 30]
+FOUND VERIFIED lifted core 9 gaps {0: 0, 2: 0, 4: 0, 71: 0, 12: 0, 14: 0, 15: 0, 20: 1, 22: 1, 24: 0, 56: 0} cycles [60, 120, 60, 60, 30]

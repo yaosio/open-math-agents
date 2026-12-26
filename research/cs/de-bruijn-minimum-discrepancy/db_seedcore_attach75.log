@@ -1,0 +1,21 @@
+dbseedcore-7-5-0_2_4_12_14_15_20_22_24_62_74_82-10.json
+raw 2351869 unique 2348602 colors 87362 bytes 37577632
+packed contact build 2348602 edges 0.751 sec
+reachable 87337 of 87362 missing [] sec 1.963
+SAT setup sec 3.954
+cuts 200 conflicts 3498 sec 14.179
+cuts 400 conflicts 3894 sec 15.235
+cuts 600 conflicts 4621 sec 17.944
+cuts 800 conflicts 5385 sec 20.63
+cuts 1000 conflicts 6105 sec 21.89
+cuts 1200 conflicts 6864 sec 23.17
+cuts 1400 conflicts 7518 sec 35.876
+cuts 1600 conflicts 8433 sec 38.203
+cuts 1800 conflicts 9144 sec 40.723
+cuts 2000 conflicts 9813 sec 42.635
+cuts 2200 conflicts 10505 sec 44.955
+cuts 2400 conflicts 11220 sec 47.671
+cuts 2600 conflicts 11912 sec 51.625
+cuts 2800 conflicts 12573 sec 55.706
+FOUND compact color attachment 7 5 cuts 2932 conflicts 13043 sec 61.665
+SAT [2932, 13043] total sec 62.155

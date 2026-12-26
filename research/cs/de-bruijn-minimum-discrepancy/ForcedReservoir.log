@@ -1,0 +1,12 @@
+ForcedReservoir.lean:28:5: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ForcedReservoir.lean:43:4: warning: Unused tactic linter: `norm_num at *` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ForcedReservoir.odd_pair_eq' depends on axioms: [propext, Quot.sound]
+'ForcedReservoir.pair_lower_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForcedReservoir.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

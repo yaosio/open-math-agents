@@ -1,0 +1,9 @@
+BufferPump.lean:14:15: warning: This simp argument is unused:
+  List.singleton_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.cons_append, List.cons.injEq] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'BufferPump.commute_one' depends on axioms: [propext, Quot.sound]
+'BufferPump.pump_insert_equal' depends on axioms: [propext, Quot.sound]
