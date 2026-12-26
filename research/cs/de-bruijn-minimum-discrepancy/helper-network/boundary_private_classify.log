@@ -1,0 +1,2 @@
+5 Counter({'unresolved': 737, 'hub': 16, 'private root': 2, 'already bridge': 2}) sec 0.28
+7 Counter({'unresolved': 409, 'private root': 2}) sec 0.397

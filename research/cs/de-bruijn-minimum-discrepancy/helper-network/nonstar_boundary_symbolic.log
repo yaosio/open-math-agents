@@ -1,0 +1,10 @@
+5 nonstar bridges 2 boundary families 145 maxbase 19 dims Counter({1: 129, 2: 8, 0: 8})
+17 boundary keys 121 exact
+20 boundary keys 145 exact
+25 boundary keys 185 exact
+30 boundary keys 225 exact
+7 nonstar bridges 1 boundary families 71 maxbase 19 dims Counter({1: 63, 2: 4, 0: 4})
+17 boundary keys 59 exact
+20 boundary keys 71 exact
+25 boundary keys 91 exact
+30 boundary keys 111 exact

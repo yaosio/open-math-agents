@@ -264,3 +264,26 @@ This is an all-order *core-contact* construction for N>=17,
 NOT a complete de Bruijn proof. The remaining global forced
 attachments, nonstar boundary, symbolic core validity and
 full Lean packaging/general alphabet cases are still required.
+
+## Nonstar boundary also has a fixed finite symbolic catalogue
+
+nonstar_boundary_symbolic.py applies the same pumped-run edit
+decomposition to all free neighbors of the two base-5 and one
+base-7 nonstar bridge orbit templates. Alphabet shifts and
+twisted cuts commute with coordinate edits, so editing one
+representative covers every adjacent orbit. It produces just
+145 affine families for base-5 and 71 for base-7 (max base
+length 19). Independent explicit neighbor-key checks at
+N17,20,25,30 all give exact equality. At N30 the base-7
+boundary contains 111 distinct free orbit keys.
+
+boundary_private_classify.py identifies families whose every
+parameter value already has a consistent private orientation
+and is hence included in the normalized root network, or
+which meet the coherent ordered hub or an already chosen
+bridge. Other families require a coherent colored free path.
+boundary_halo.py begins this latter construction using
+the shared affine conflict palette. It does not yet establish
+complete boundary coverage. The actual core has no free
+default orbits at all (fixed support nonfree), so no additional
+boundary families come from the pumped core itself.
