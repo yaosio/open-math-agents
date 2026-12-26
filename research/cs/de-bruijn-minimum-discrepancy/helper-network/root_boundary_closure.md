@@ -26,12 +26,16 @@ that every parameter value of a boundary starting orbit avoid the core
 or an existing bridge: on overlap it is ALREADY connected; only off
 that overlap is its new star path needed. All *new* path vertices still
 must independently avoid the core/bridges and pass every private-color
-and palette audit. This yields 29 additional paths and 5 families
-wholly in the core/bridges. One family remains. last_boundary.py tries
+and palette audit. This yields 29 additional paths. Five families were tentatively
+identified as covered by a bridge, but the follow-up audit found those
+bridges belong to the INACTIVE base-5 variant. No such skip is valid.
+One other family remains. last_boundary.py tries
 cuts in interleaved gap classes, instead of selecting ten nearly
 identical top-scoring cuts. It finds a one-edit path for that last
 family after just four candidate cuts, 1.779 seconds including setup.
-Hence all 409 are accounted for (404 paths and 5 already connected).
+The five wrongly skipped families were then each connected by an
+explicit one-edit path with the same diverse-cut method, in 1.862s
+total. All 409 have explicit paths; none relies on an inactive bridge.
 
 The global chosen path colors are checked against the canonical and
 arbitrary nohead palettes. A direct replay independently checks exact
@@ -39,7 +43,11 @@ parametric orbit equality and fixed-coordinate edits, every new
 private-color reservation, core/bridge exclusion, and palette
 consistency. For base 7, 374 initial boundary paths, 132 root paths,
 29 boundary retry paths, 9 root retry paths, and the last boundary
-path all pass. 1,141 symbolic edit edges replay in 7.852 seconds.
+path and the five corrected paths all pass. 1,146 symbolic edit
+edges replay in 7.02 seconds. verify_coverage.py independently checks
+all 409 boundary families and all 93 root families: 73 unsplit paths,
+68 residue paths, 52 universally ambiguous residue branches, and zero
+unresolved root branches.
 The universal-ambiguity checker independently accounts for the 52
 excluded root families. These results do NOT yet connect the residual
 uniform exceptional sources, nor prove the larger alphabets.
@@ -53,8 +61,28 @@ python residual_halo.py 7 45 boundary
 python residual_halo.py 7 60 root
 python universal_ambiguity.py 7
 python last_boundary.py 7
+python last_boundary.py 7 wrong-variant-boundary-7.json corrected-boundary
 python verify_halo_paths.py 7
+python verify_coverage.py 7
 ```
 
 The boundary generator's discovery cap affects only which branches
 need retry; outputs here are from the actual archived logs and hashes.
+
+## Base-5 variant, N mod 4 in {0,1}
+
+Independent exact coverage now also closes the base-5 counterpart.
+737 outstanding boundary families: 688 initial paths, 43 retry paths,
+one last diversified-cut path, and five wholly inside an ACTIVE
+base-5 bridge. No unresolved boundary families. Unlike the earlier
+base-7 error, the active-variant check is explicit.
+
+All 93 residual root families are accounted for: 70 unsplit paths,
+74 residue paths, 56 universally ambiguous residue branches, one
+whole ambiguous family, and zero unresolved. 1,734 symbolic edit
+contacts replay in 11.81 seconds; the independent coverage checker
+verifies the full catalogue, not only the positive paths. Both base
+variants are thus complete for these conditional root/boundary
+subsystems, for N>=17. The exceptional uniform-source subsystem is
+still open, as are the overall H4 formalization and alphabet sizes
+beyond five.

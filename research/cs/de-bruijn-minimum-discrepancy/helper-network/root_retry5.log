@@ -1,0 +1,14 @@
+5 root 0 5 Counter({'unresolved': 1}) sec 0.007
+5 root 5 5 Counter({'unresolved': 3, 'proved': 3}) sec 3.493
+5 root 10 6 Counter({'unresolved': 7, 'proved': 4}) sec 4.143
+5 root 15 6 Counter({'unresolved': 12, 'proved': 4}) sec 4.259
+5 root 20 5 Counter({'unresolved': 17, 'proved': 4}) sec 4.342
+5 root 25 5 Counter({'unresolved': 18, 'proved': 8}) sec 19.919
+5 root 30 6 Counter({'unresolved': 23, 'proved': 8}) sec 20.045
+5 root 35 5 Counter({'unresolved': 28, 'proved': 8}) sec 20.173
+5 root 40 6 Counter({'unresolved': 32, 'proved': 9}) sec 23.749
+5 root 45 6 Counter({'unresolved': 37, 'proved': 9}) sec 23.888
+5 root 50 6 Counter({'unresolved': 42, 'proved': 9}) sec 23.962
+5 root 55 6 Counter({'unresolved': 47, 'proved': 9}) sec 24.108
+5 root 60 6 Counter({'unresolved': 52, 'proved': 9}) sec 24.265
+5 root RESIDUAL Counter({'unresolved': 56, 'proved': 9}) sec 24.404

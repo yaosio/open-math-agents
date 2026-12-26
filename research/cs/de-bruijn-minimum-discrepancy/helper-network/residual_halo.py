@@ -9,7 +9,7 @@ from affine_orbit_conflict import gap
 from compact_pump_contacts import compact_orient
 
 def run(n,limit,kind):
- B=json.load(open('base-nonstar-uniform.json'));I=defaultdict(list)
+ B=json.load(open('base-nonstar-uniform.json'));I=defaultdict(list);active=[cv(T)for i,e in B[str(n)]for T,z in e[-1]if tuple(z)!=(1,)*5]
  for pair in B.values():
   for i,e in pair:
    for T,z in e[-1]:
@@ -28,7 +28,7 @@ def run(n,limit,kind):
  # Store chosen start (separate from original) in both outputs.
  S={cv(s)for s in json.load(open(f'{kind}-halo-unresolved-{n}.json'))};A=[];U=[];C=Counter();t=monotonic()
  for j,S in enumerate(sorted(S,key=lambda s:(len(s[0][2]),sum(l for a,l,P in s),s))):
-  if all_core(S)or any(match_template(S,T)for T in I[signature(S)[0]]):C['covered bridge/core']+=1;continue
+  if all_core(S)or any(match_template(S,T)for T in active):C['covered bridge/core']+=1;continue
   found=None;candidates=[]
   # Boundary start is free and can choose any gap. A private root
   # start must keep its originally prescribed gap.

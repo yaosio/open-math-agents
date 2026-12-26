@@ -38,7 +38,7 @@ def main(n):
  for f in ('nohead-canonical-symbolic-attached.json','nohead-symbolic-halo-attached.json'):
   for H in json.load(open(f)):
    for s in (H[1::2]if 'canonical' in f else H[1:-1]):assert P.add(cv(s))
- specs=[('boundary',f'boundary-halo-attached-{n}.json',True),('root',f'root-halo-attached-{n}.json',False),('boundary retry',f'boundary-halo-retry-attached-{n}.json',True),('root retry',f'root-halo-retry-attached-{n}.json',True),('last boundary',f'last-boundary-attached-{n}.json',True)]
+ specs=[('boundary',f'boundary-halo-attached-{n}.json',True),('root',f'root-halo-attached-{n}.json',False),('boundary retry',f'boundary-halo-retry-attached-{n}.json',True),('root retry',f'root-halo-retry-attached-{n}.json',True),('last boundary',f'last-boundary-attached-{n}.json',True),('corrected boundary',f'corrected-boundary-attached-{n}.json',True)]
  from pathlib import Path
  for typ,f,rotate in specs:
   if not Path(f).exists():continue

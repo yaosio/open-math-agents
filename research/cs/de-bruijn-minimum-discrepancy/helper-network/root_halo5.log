@@ -1,0 +1,12 @@
+ROOT 5 families 93
+5 0 93 Counter({'path': 1}) sec 0.187
+5 10 93 Counter({'path': 10, 'unresolved': 1}) sec 1.748
+5 20 93 Counter({'path': 15, 'residue unresolved': 14, 'residue path': 11, 'split': 5, 'unresolved': 1}) sec 14.806
+5 30 93 Counter({'residue unresolved': 27, 'residue path': 23, 'path': 20, 'split': 10, 'unresolved': 1}) sec 29.739
+5 40 93 Counter({'residue unresolved': 43, 'residue path': 42, 'path': 23, 'split': 17, 'unresolved': 1}) sec 49.531
+5 50 93 Counter({'residue path': 48, 'residue unresolved': 47, 'path': 31, 'split': 19, 'unresolved': 1}) sec 54.106
+5 60 93 Counter({'residue path': 52, 'residue unresolved': 48, 'path': 40, 'split': 20, 'unresolved': 1}) sec 56.928
+5 70 93 Counter({'residue path': 55, 'residue unresolved': 50, 'path': 49, 'split': 21, 'unresolved': 1}) sec 59.957
+5 80 93 Counter({'path': 59, 'residue path': 55, 'residue unresolved': 50, 'split': 21, 'unresolved': 1}) sec 61.966
+5 90 93 Counter({'path': 68, 'residue unresolved': 65, 'residue path': 65, 'split': 22, 'unresolved': 1}) sec 78.641
+5 ROOT HALO Counter({'path': 70, 'residue unresolved': 65, 'residue path': 65, 'split': 22, 'unresolved': 1}) sec 79.625
