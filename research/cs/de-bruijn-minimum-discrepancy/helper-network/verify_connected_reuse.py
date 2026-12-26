@@ -7,6 +7,7 @@ from connected_reuse_search import *
 from verify_halo_paths import edit,endpoint
 from affine_containment import contains
 from pathlib import Path
+import os
 
 def verify(n,tag,input_file,seedtag=None,*tags):
  t=monotonic();P=Palette();C=Inclusion();J=Inclusion();B=json.load(open('base-nonstar-uniform.json'));I=defaultdict(list)
@@ -23,7 +24,8 @@ def verify(n,tag,input_file,seedtag=None,*tags):
   for H in json.load(open(f)):
    for v in H[1::2]if 'canonical' in f else H[1:-1]:add(cv(v))
    if f.startswith('nohead'):J.add(cv(H[0]))
- for stem,k,H in json.load(open(f'merged-exception-attached-{n}.json')):
+ baseline=os.environ.get('BOX_BASELINE','merged')
+ for stem,k,H in json.load(open(f'{baseline}-exception-attached-{n}.json')):
   J.add(cv(H[0]))
   for v in H[2:-1]:add(cv(v))
  assert P.add(PROMO);J.add(PROMO_SOURCE);J.add(PROMO_OWNER)
@@ -67,7 +69,7 @@ def verify(n,tag,input_file,seedtag=None,*tags):
   S,H=cv(s),cv(h);assert contains(S,H)
   if J.find(S)is not None:R.append([S,H]);K['source reuse']+=1
   else:U.append(S);K['source reuse lost']+=1
- All={V for s in json.load(open(input_file))for V in split_short_runs(cv(s))}
+ All={cv(s)for s in json.load(open(input_file))}if os.environ.get('BOX_SPLITMODE')=='broad'else {V for s in json.load(open(input_file))for V in split_short_runs(cv(s))}
  Missing=[s for s in All if not all_core(s)and J.find(s)is None]
  print(n,tag,'REPLAY',K,'coverage',len(All)-len(Missing),'of',len(All),'remaining',len(Missing),'sec',round(monotonic()-t,3),flush=True)
  json.dump(A,open(f'{tag}-verified-{n}.json','w'),separators=(',',':'));json.dump(sorted(Missing),open(f'{tag}-real-unresolved-{n}.json','w'),separators=(',',':'))

@@ -81,7 +81,7 @@ def run(n,input_file,limit,cap,tag="connected-reuse",seedtag=None,baseline="merg
   old=J.find(s)
   if old is not None:K['source reuse']+=1;R.append([s,old]);continue
   found=None
-  for V in [s]+sorted(set(compact_orient(s))-{s},key=halo_score,reverse=True)[:6]:
+  for V in [s]+sorted(set(compact_orient(s))-{s},key=halo_score,reverse=True)[:(100 if splitmode=="wide" else 6)]:
    H=SH.search_halo(V,P,limit)
    if H:found=[s]+H;break
   if found:

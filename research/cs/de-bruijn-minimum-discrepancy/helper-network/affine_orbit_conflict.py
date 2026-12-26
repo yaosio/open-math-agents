@@ -21,7 +21,8 @@ def merged(S):
   else:out.append((a,l,tuple(P)))
  return tuple(out)
 def add(A,B):return tuple(a+b for a,b in zip(A,B))
-def signature(S):
+@lru_cache(maxsize=200000)
+def _signature_cached(S):
  S=merged(S);D=[];Z=[];dim=len(S[0][2]);zero=(0,)*dim
  for i,(x,l,P)in enumerate(S):
   d=(S[i-1][0]-x-(i==0))%5
@@ -38,10 +39,16 @@ def signature(S):
  D=tuple(D);Z=tuple(Z)
  K=min(D[i:]+D[:i]for i in range(len(D)))
  return K,tuple(Z[i:]+Z[:i]for i in range(len(D))if D[i:]+D[:i]==K)
-def gap(S):
+def _immutable(S):
+ if isinstance(S,tuple)and S and isinstance(S[0],tuple)and isinstance(S[0][2],tuple):return S
+ return tuple((a,l,tuple(P))for a,l,P in S)
+def signature(S):return _signature_cached(_immutable(S))
+@lru_cache(maxsize=200000)
+def _gap_cached(S):
  g=sum((a-1)*l for a,l,P in S)
  assert all(sum((a-1)*P[i]for a,l,P in S)%5==0 for i in range(len(S[0][2])))
  return g%5
+def gap(S):return _gap_cached(_immutable(S))
 def rref(A,b):
  M=[[Fraction(x)for x in row]+[Fraction(y)]for row,y in zip(A,b)]
  d=len(A[0]) if A else 0;r=0;p=[]

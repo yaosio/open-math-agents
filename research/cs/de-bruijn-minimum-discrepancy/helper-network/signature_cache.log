@@ -1,0 +1,2 @@
+families 9044 pairs 15000
+baseline 0.8995 cached 0.3698 speedup 2.432 all match 1025 signature CacheInfo(hits=24679, misses=5321, maxsize=200000, currsize=5321)
