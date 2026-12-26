@@ -1,0 +1,34 @@
+start collision-source-exception-residue-unresolved.json 4582
+50 Counter({'unresolved': 45, 'core': 6}) sec 0.269
+100 Counter({'unresolved': 94, 'core': 7}) sec 0.608
+150 Counter({'unresolved': 144, 'core': 7}) sec 1.096
+200 Counter({'unresolved': 194, 'core': 7}) sec 1.648
+250 Counter({'unresolved': 244, 'core': 7}) sec 2.203
+300 Counter({'unresolved': 293, 'core': 7, 'proved': 1}) sec 2.72
+350 Counter({'unresolved': 341, 'core': 9, 'proved': 1}) sec 3.197
+400 Counter({'unresolved': 390, 'core': 10, 'proved': 1}) sec 3.645
+450 Counter({'unresolved': 439, 'core': 11, 'proved': 1}) sec 4.332
+500 Counter({'unresolved': 489, 'core': 11, 'proved': 1}) sec 4.818
+550 Counter({'unresolved': 539, 'core': 11, 'proved': 1}) sec 5.533
+600 Counter({'unresolved': 589, 'core': 11, 'proved': 1}) sec 6.301
+650 Counter({'unresolved': 638, 'core': 12, 'proved': 1}) sec 6.678
+700 Counter({'unresolved': 688, 'core': 12, 'proved': 1}) sec 8.239
+750 Counter({'unresolved': 738, 'core': 12, 'proved': 1}) sec 9.553
+800 Counter({'unresolved': 788, 'core': 12, 'proved': 1}) sec 10.239
+850 Counter({'unresolved': 838, 'core': 12, 'proved': 1}) sec 10.87
+900 Counter({'unresolved': 888, 'core': 12, 'proved': 1}) sec 11.713
+950 Counter({'unresolved': 938, 'core': 12, 'proved': 1}) sec 12.981
+1000 Counter({'unresolved': 988, 'core': 12, 'proved': 1}) sec 13.586
+1050 Counter({'unresolved': 1038, 'core': 12, 'proved': 1}) sec 13.975
+1100 Counter({'unresolved': 1088, 'core': 12, 'proved': 1}) sec 14.434
+1150 Counter({'unresolved': 1138, 'core': 12, 'proved': 1}) sec 15.404
+1200 Counter({'unresolved': 1188, 'core': 12, 'proved': 1}) sec 17.608
+1250 Counter({'unresolved': 1238, 'core': 12, 'proved': 1}) sec 18.156
+1300 Counter({'unresolved': 1288, 'core': 12, 'proved': 1}) sec 18.47
+1350 Counter({'unresolved': 1338, 'core': 12, 'proved': 1}) sec 19.246
+1400 Counter({'unresolved': 1388, 'core': 12, 'proved': 1}) sec 21.693
+1450 Counter({'unresolved': 1438, 'core': 12, 'proved': 1}) sec 22.713
+1500 Counter({'unresolved': 1488, 'core': 12, 'proved': 1}) sec 23.44
+1550 Counter({'unresolved': 1538, 'core': 12, 'proved': 1}) sec 27.64
+1600 Counter({'unresolved': 1588, 'core': 12, 'proved': 1}) sec 38.512
+1650 Counter({'unresolved': 1638, 'core': 12, 'proved': 1}) sec 54.778
