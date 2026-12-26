@@ -1,0 +1,11 @@
+0 190 Counter({'finite no short path': 6, 'symbolic no short path': 1}) sec 0.009
+20 190 Counter({'finite no short path': 42, 'proved': 14, 'symbolic no short path': 7}) sec 0.139
+40 190 Counter({'finite no short path': 74, 'proved': 30, 'symbolic no short path': 12}) sec 0.212
+60 190 Counter({'finite no short path': 92, 'proved': 47, 'symbolic no short path': 15}) sec 0.359
+80 190 Counter({'finite no short path': 158, 'proved': 67, 'symbolic no short path': 24}) sec 0.571
+100 190 Counter({'finite no short path': 203, 'proved': 81, 'symbolic no short path': 30}) sec 0.792
+120 190 Counter({'finite no short path': 223, 'proved': 99, 'symbolic no short path': 33}) sec 0.862
+140 190 Counter({'finite no short path': 255, 'proved': 115, 'symbolic no short path': 38}) sec 0.988
+160 190 Counter({'finite no short path': 282, 'proved': 132, 'symbolic no short path': 42}) sec 1.063
+180 190 Counter({'finite no short path': 343, 'proved': 214, 'symbolic no short path': 81}) sec 1.972
+retry 190 families Counter({'finite no short path': 356, 'proved': 248, 'symbolic no short path': 90}) sec 2.164

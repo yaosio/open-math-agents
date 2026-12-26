@@ -175,3 +175,33 @@ original logs. Each search pass treats capped discovery failure
 only as an unresolved obligation. Symbolic proof correctness
 comes from the arithmetic and free-word arguments rather than
 the empirical percentages.
+
+## Finite exceptional-source families too
+
+The prior no-head theorem says normalized sources with no free
+head replacement either have at most three tail runs or have
+only two exceptional non-mean-one letters in a consecutive-letter
+tail. nohead_symbolic.py applies the single-mean-equation
+decomposition to the <=3 runs, and splits neutral runs around
+the <=2 exceptions into zero/positive choices. This yields just
+39 affine families (max base length 8). Expansion keys match the
+prior ordinary census exactly at N8,12,20,30 (534 keys at N30).
+
+collision_source_symbolic.py recovers the normalized forced
+parent from each affine collision orientation using its fixed
+hidden head and normalized interval. It produces 1287 affine
+families, max base length 16, covering every explicit collision
+parent at N8,12,20,30 (one harmless overapproximation key).
+Together these are 1326 parameterized exceptional-source
+families, independent of N. The specially promoted collision
+is additional and explicitly tracked. The 39+1287 count is
+a generator-family count, not a count of individual orbits.
+
+The initial direct source-to-hub census bypasses rare helper
+matching entirely whenever a normalized source can change
+its head to 3 and enter the coherent marker hub. At N30 this
+handles 7265 of 15423 exceptional source keys before any
+multi-edit route; no claim of all-order exception connectivity
+yet. A second adaptive infinite-leaf retry after the weak hub
+left 90 symbolic no-short-path leaves (and finite leaves),
+against deduplicated 190 prior positive-dimensional leaves.

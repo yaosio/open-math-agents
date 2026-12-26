@@ -1,0 +1,6 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+20 loaded exact local root cache [2025, 77427, 4303, 77458] sec 0.241
+20 exception sources direct to hub Counter({None: 2408, 'coherent marker hub': 1895}) sec 1.916
+30 loaded exact local root cache [7445, 430381, 15423, 430422] sec 1.596
+30 exception sources direct to hub Counter({None: 8158, 'coherent marker hub': 7265}) sec 12.239
