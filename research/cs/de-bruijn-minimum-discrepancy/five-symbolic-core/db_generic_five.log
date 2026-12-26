@@ -1,0 +1,40 @@
+9 mod 3 orbit count 1680 all residues 0 coverage [1680, 0, 0] types 1
+9 mod 5 orbit count 1680 all residues 0 coverage [0, 0, 0, 0, 1680] types 1
+integer sum sets 1 singleton 1680 sec 0.095
+(9,) 1680
+10 mod 3 orbit count 8680 all residues 560 coverage [4200, 4200, 4200] types 7
+10 mod 5 orbit count 8680 all residues 0 coverage [4200, 4200, 0, 0, 4200] types 7
+integer sum sets 7 singleton 5320 sec 0.318
+(11,) 1960
+(9,) 1960
+(10,) 1400
+(9, 10) 1120
+(10, 11) 1120
+(9, 10, 11) 560
+(9, 11) 560
+11 mod 3 orbit count 34510 all residues 7140 coverage [19110, 19110, 20790] types 7
+11 mod 5 orbit count 34510 all residues 280 coverage [11550, 20790, 11550, 9240, 9240] types 23
+integer sum sets 23 singleton 17150 sec 1.304
+(11,) 6090
+(13,) 3640
+(9,) 3640
+(10, 11) 2800
+(11, 12) 2800
+(12,) 1890
+(10,) 1890
+(9, 10, 11) 1680
+(11, 12, 13) 1680
+(10, 11, 12) 1400
+12 mod 3 orbit count 122880 all residues 35790 coverage [78970, 74340, 74340] types 7
+12 mod 5 orbit count 122880 all residues 5900 coverage [44800, 55440, 53130, 55440, 44800] types 28
+integer sum sets 64 singleton 53860 sec 12.136
+(13,) 11920
+(11,) 11920
+(12,) 8400
+(11, 12) 6930
+(12, 13) 6930
+(11, 12, 13) 6530
+(15,) 6400
+(9,) 6400
+(13, 14) 4570
+(10, 11) 4570

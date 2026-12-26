@@ -1,0 +1,7 @@
+repair 8 0 reached 2169 replaced witnesses 2
+8 trial 0 root 0 reached 2169 of 2170 free connectors 2070 rejected overlaps 127 sec 1.405
+repair 8 1 reached 2167 replaced witnesses 0
+repair 9 0 reached 6541 replaced witnesses 0
+9 trial 0 root 0 reached 6541 of 6544 free connectors 6110 rejected overlaps 251 sec 6.647
+repair 9 1 reached 6543 replaced witnesses 0
+9 trial 1 root 1100 reached 6543 of 6544 free connectors 6135 rejected overlaps 268 sec 10.155
