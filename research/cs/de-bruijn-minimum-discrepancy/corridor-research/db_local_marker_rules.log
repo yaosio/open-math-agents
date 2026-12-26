@@ -1,0 +1,20 @@
+6 greedy 0 largest 10 components 194
+6 greedy 1 largest 9 components 195
+6 greedy 2 largest 9 components 195
+6 forced 241 unique free markers 107 aliases 21 candidate groups 75 best [((7, 194, 47), 'fixed2'), ((7, 209, 32), 'sum(3, 1, 2)'), ((8, 205, 36), 'back(3, 2, 1)'), ((13, 204, 37), 'front(2, 1, 3)'), ((14, 209, 32), 'back(1, 3, 2)')] sec 0.01
+7 greedy 0 largest 53 components 497
+7 greedy 1 largest 51 components 499
+7 greedy 2 largest 29 components 499
+7 forced 726 unique free markers 435 aliases 52 candidate groups 357 best [((19, 563, 163), 'back(3, 2, 1)'), ((21, 575, 151), 'front(3, 2, 1)'), ((28, 577, 149), 'back(1, 3, 2)'), ((33, 497, 229), 'fixed2'), ((39, 565, 161), 'front(2, 1, 3)')] sec 0.02
+8 greedy 0 largest 176 components 1287
+8 greedy 1 largest 177 components 1286
+8 greedy 2 largest 161 components 1291
+8 forced 2184 unique free markers 1577 aliases 114 candidate groups 1406 best [((53, 1574, 610), 'front(2, 3, 1)'), ((90, 1584, 600), 'front(2, 1, 3)'), ((94, 1290, 894), 'fixed2'), ((97, 1580, 604), 'front(3, 2, 1)'), ((132, 1608, 576), 'back(1, 3, 2)')] sec 0.06
+9 greedy 0 largest 505 components 3438
+9 greedy 1 largest 555 components 3433
+9 greedy 2 largest 481 components 3448
+9 forced 6557 unique free markers 5313 aliases 241 candidate groups 4953 best [((175, 4417, 2140), 'front(2, 3, 1)'), ((219, 4522, 2035), 'front(2, 1, 3)'), ((245, 3451, 3106), 'fixed2'), ((249, 4421, 2136), 'front(3, 2, 1)'), ((327, 4546, 2011), 'back(1, 3, 2)')] sec 0.21
+10 greedy 0 largest 1471 components 9448
+10 greedy 1 largest 1571 components 9468
+10 greedy 2 largest 1593 components 9468
+10 forced 19679 unique free markers 17159 aliases 495 candidate groups 16418 best [((421, 12638, 7041), 'front(2, 3, 1)'), ((485, 13098, 6581), 'front(2, 1, 3)'), ((608, 12599, 7080), 'front(3, 2, 1)'), ((628, 9505, 10174), 'fixed2'), ((938, 13059, 6620), 'back(1, 3, 2)')] sec 0.86

@@ -1,0 +1,14 @@
+FiveCorridorFree.lean:11:22: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fromList, show p.length - 1 + 1 = p.length by omega, List.take_left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiveCorridorFree.lean:14:37: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'FiveCorridorFree.all_free' depends on axioms: [propext, Classical.choice, Quot.sound]

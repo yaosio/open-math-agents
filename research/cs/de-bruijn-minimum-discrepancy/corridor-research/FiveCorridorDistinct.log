@@ -1,0 +1,59 @@
+FiveCorridorDistinct.lean:20:54: warning: This simp argument is unused:
+  B0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [nz_app, A0, B0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiveCorridorDistinct.lean:21:54: warning: This simp argument is unused:
+  B0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [nz_app, C0, B0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiveCorridorDistinct.lean:23:54: warning: This simp argument is unused:
+  D0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [nz_app, C0, D0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiveCorridorDistinct.lean:24:55: warning: This simp argument is unused:
+  D0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [nz_app, E0, D0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiveCorridorDistinct.lean:20:65: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FiveCorridorDistinct.lean:21:65: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FiveCorridorDistinct.lean:22:65: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FiveCorridorDistinct.lean:23:65: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FiveCorridorDistinct.lean:24:66: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FiveCorridorDistinct.lean:20:65: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+FiveCorridorDistinct.lean:21:65: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+FiveCorridorDistinct.lean:22:65: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+FiveCorridorDistinct.lean:23:65: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+FiveCorridorDistinct.lean:24:66: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'FiveCorridorDistinct.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
