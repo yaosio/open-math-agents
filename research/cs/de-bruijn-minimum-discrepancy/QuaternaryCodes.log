@@ -1,0 +1,134 @@
+QuaternaryCodes.lean:36:13: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:61:34: warning: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [D, coreCode, Matrix.cons_val_succ, Matrix.cons_val_fin_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:61:55: warning: This simp argument is unused:
+  Matrix.cons_val_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [D, coreCode, Matrix.cons_val_zero, Matrix.cons_val_fin_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:61:76: warning: This simp argument is unused:
+  Matrix.cons_val_fin_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [D, coreCode, Matrix.cons_val_zero, Matrix.cons_val_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:63:28: warning: This simp argument is unused:
+  List.length_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_nil, Nat.reduceAdd, val1 hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:63:45: warning: This simp argument is unused:
+  List.length_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, Nat.reduceAdd, val1 hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:63:61: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, val1 hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:69:18: warning: This simp argument is unused:
+  D
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coreCode, val1 hn, hN, h1, h2, h3, hz, show n ≠ 0 by omega, show n - 1 ≠ 0 by omega,
+    show n - 2 ≠ 0 by omega, show n - 3 ≠ 0 by omega, show n ≠ n - 1 by omega, show n ≠ n - 2 by omega,
+    show n - 1 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:69:20: warning: This simp argument is unused:
+  coreCode
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, val1 hn, hN, h1, h2, h3, hz, show n ≠ 0 by omega, show n - 1 ≠ 0 by omega, show n - 2 ≠ 0 by omega,
+    show n - 3 ≠ 0 by omega, show n ≠ n - 1 by omega, show n ≠ n - 2 by omega, show n - 1 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:69:29: warning: This simp argument is unused:
+  val1 hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, coreCode, hN, h1, h2, h3, hz, show n ≠ 0 by omega, show n - 1 ≠ 0 by omega, show n - 2 ≠ 0 by omega,
+    show n - 3 ≠ 0 by omega, show n ≠ n - 1 by omega, show n ≠ n - 2 by omega, show n - 1 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:69:52: warning: This simp argument is unused:
+  show n ≠ 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, coreCode, val1 hn, hN, h1, h2, h3, hz, show n - 1 ≠ 0 by omega, show n - 2 ≠ 0 by omega,
+    show n - 3 ≠ 0 by omega, show n ≠ n - 1 by omega, show n ≠ n - 2 by omega, show n - 1 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:69:130: warning: This simp argument is unused:
+  show n ≠ n - 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, coreCode, val1 hn, hN, h1, h2, h3, hz, show n ≠ 0 by omega, show n - 1 ≠ 0 by omega,
+    show n - 2 ≠ 0 by omega, show n - 3 ≠ 0 by omega, show n ≠ n - 2 by omega, show n - 1 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:69:150: warning: This simp argument is unused:
+  show n ≠ n - 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, coreCode, val1 hn, hN, h1, h2, h3, hz, show n ≠ 0 by omega, show n - 1 ≠ 0 by omega,
+    show n - 2 ≠ 0 by omega, show n - 3 ≠ 0 by omega, show n ≠ n - 1 by omega, show n - 1 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:69:170: warning: This simp argument is unused:
+  show n - 1 ≠ n - 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, coreCode, val1 hn, hN, h1, h2, h3, hz, show n ≠ 0 by omega, show n - 1 ≠ 0 by omega,
+    show n - 2 ≠ 0 by omega, show n - 3 ≠ 0 by omega, show n ≠ n - 1 by omega, show n ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:70:81: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.add_assoc, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:70:93: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:70:111: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, Nat.add_assoc, idx, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryCodes.lean:64:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryCodes.lean:70:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'QuaternaryCodes.boundary_noncore' depends on axioms: [propext, Classical.choice, Quot.sound]

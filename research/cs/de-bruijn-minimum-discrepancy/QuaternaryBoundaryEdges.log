@@ -1,0 +1,469 @@
+QuaternaryBoundaryEdges.lean:12:27: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternaryBoundaryEdges.lean:22:61: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mod_eq_of_lt (show n < n + 1 by omega), Fin.val_neg, Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:33:81: warning: This simp argument is unused:
+  valm hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, Fin.val_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:33:89: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, valm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:52:81: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.add_assoc, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:52:93: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:52:111: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, Nat.add_assoc, idx, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:34:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:52:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:62:89: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, valm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:81:93: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:63:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:81:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:91:81: warning: This simp argument is unused:
+  valm hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, Fin.val_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:91:89: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, valm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:110:81: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.add_assoc, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:110:93: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:110:111: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, Nat.add_assoc, idx, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:92:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:110:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:120:89: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, valm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:139:93: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:121:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:139:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:149:81: warning: This simp argument is unused:
+  valm hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, Fin.val_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:149:89: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, valm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:168:81: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.add_assoc, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:150:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:168:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:178:81: warning: This simp argument is unused:
+  valm hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, Fin.val_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:178:89: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, valm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:197:81: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.add_assoc, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:197:93: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:197:111: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, Nat.add_assoc, idx, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:179:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:197:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:207:81: warning: This simp argument is unused:
+  valm hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, Fin.val_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:207:89: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, valm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:226:81: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.add_assoc, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:226:93: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:226:111: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, Nat.add_assoc, idx, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:208:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:226:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:236:89: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, valm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:255:93: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:237:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:255:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:265:81: warning: This simp argument is unused:
+  valm hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, Fin.val_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:265:89: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, valm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:284:81: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.add_assoc, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:284:93: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:284:111: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, Nat.add_assoc, idx, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:266:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:284:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:294:81: warning: This simp argument is unused:
+  valm hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, Fin.val_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:294:89: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, valm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:313:81: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.add_assoc, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:313:93: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:313:111: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, Nat.add_assoc, idx, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:295:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:313:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:323:81: warning: This simp argument is unused:
+  valm hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, Fin.val_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:323:89: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, valm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:342:81: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.add_assoc, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:342:93: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:342:111: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, Nat.add_assoc, idx, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:324:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:342:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:352:81: warning: This simp argument is unused:
+  valm hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, Fin.val_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:352:89: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, valm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:371:81: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.add_assoc, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:371:93: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:371:111: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, Nat.add_assoc, idx, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:353:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:371:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:381:81: warning: This simp argument is unused:
+  valm hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, Fin.val_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:381:89: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons, List.length_nil, Nat.reduceAdd, ← Fin.val_inj, val1 hn, valm hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:400:81: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.add_assoc, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:400:93: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, idx, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:400:111: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [Nat.sub_sub, Nat.add_assoc, idx, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryEdges.lean:382:36: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryEdges.lean:400:145: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

@@ -1,0 +1,1 @@
+'QuaternaryAllColor.all_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]

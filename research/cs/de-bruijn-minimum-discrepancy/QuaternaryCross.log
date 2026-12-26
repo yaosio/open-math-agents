@@ -1,0 +1,2 @@
+'QuaternaryCross.spine_noncore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryCross.spine_boundary_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]

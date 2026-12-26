@@ -1,0 +1,23 @@
+QuaternaryBoundarySeed.lean:20:114: warning: This simp argument is unused:
+  Nat.min_eq_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [deltaList, List.length_zipWith]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundarySeed.lean:105:15: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundarySeed.lean:116:15: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'QuaternaryBoundarySeed.bword_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryBoundarySeed.boundary_phase_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
