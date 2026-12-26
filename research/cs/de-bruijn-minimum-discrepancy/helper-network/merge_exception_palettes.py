@@ -11,7 +11,7 @@ from pigeonhole_sources import cover
 from exception_rotate_direct import route,rotated_route
 
 
-def merge(n,donor):
+def merge(n,donor,prefix="merged"):
  t=monotonic();P=Palette();B=json.load(open('base-nonstar-uniform.json'));I=defaultdict(list)
  for pair in B.values():
   for i,e in pair:
@@ -76,7 +76,7 @@ def merge(n,donor):
    if missing:F.extend(missing);K['source unresolved']+=1
    else:K['source covered']+=1
   print(n,kind,'BROAD COVERAGE',K,'sec',round(monotonic()-t,3),flush=True)
-  json.dump(F,open(f'merged-{kind}-unresolved-{n}.json','w'),separators=(',',':'))
+  json.dump(F,open(f'{prefix}-{kind}-unresolved-{n}.json','w'),separators=(',',':'))
  print(n,'MERGED PALETTE',C,'sec',round(monotonic()-t,3),flush=True)
- json.dump(A,open(f'merged-exception-attached-{n}.json','w'),separators=(',',':'));json.dump(U,open(f'merged-exception-conflict-{n}.json','w'),separators=(',',':'))
-if __name__=='__main__':merge(int(sys.argv[1]),int(sys.argv[2]))
+ json.dump(A,open(f'{prefix}-exception-attached-{n}.json','w'),separators=(',',':'));json.dump(U,open(f'{prefix}-exception-conflict-{n}.json','w'),separators=(',',':'))
+if __name__=='__main__':merge(int(sys.argv[1]),int(sys.argv[2]),*sys.argv[3:])

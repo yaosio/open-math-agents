@@ -25,7 +25,7 @@ def split_short_runs(S,minimum=17):
   yield from split_short_runs(Z,minimum);yield from split_short_runs(V,minimum);return
  yield from (v for v in split_min(S,minimum) if sum(l for a,l,P in v)>=minimum)
 
-def run(n,input_file,limit,cap,tag="connected-reuse"):
+def run(n,input_file,limit,cap,tag="connected-reuse",seedtag=None,baseline="merged",splitmode="short"):
  B=json.load(open('base-nonstar-uniform.json'));I=defaultdict(list)
  for pair in B.values():
   for i,e in pair:
@@ -41,7 +41,7 @@ def run(n,input_file,limit,cap,tag="connected-reuse"):
   for H in json.load(open(f)):
    for v in H[1::2]if 'canonical' in f else H[1:-1]:add(cv(v))
    if f.startswith('nohead'):J.add(cv(H[0]))
- for stem,k,H in json.load(open(f'merged-exception-attached-{n}.json')):
+ for stem,k,H in json.load(open(f'{baseline}-exception-attached-{n}.json')):
   J.add(cv(H[0]))
   for v in H[2:-1]:add(cv(v))
  if Path(f'promotion-universal-path-{n}.json').exists():
@@ -56,6 +56,11 @@ def run(n,input_file,limit,cap,tag="connected-reuse"):
  for s,h in json.load(open('collision-source-exception-residue-attached.json')):
   V=cv(h)
   if not blocked(V):J.add(cv(s))
+ if seedtag and seedtag!="-":
+  # Only independently replayed prefix paths are permitted seeds.
+  for p,hit in json.load(open(f'{seedtag}-verified-{n}.json')):
+   J.add(cv(p[0]))
+   for v in p[2:-1]:add(cv(v))
  orig_terminal=SH.terminal;orig_compatible=SH.hub_compatible
  def terminal(S):
   if blocked(S):return None
@@ -67,7 +72,7 @@ def run(n,input_file,limit,cap,tag="connected-reuse"):
   if C.find(S,True)is not None:return S
   return None
  SH.terminal=terminal;SH.hub_compatible=lambda S:not blocked(S)and orig_compatible(S);SH.reserve_audit=permitted
- A=[];U=[];R=[];K=Counter();t=monotonic();S={V for s in json.load(open(input_file))for V in split_short_runs(cv(s))}
+ A=[];U=[];R=[];K=Counter();t=monotonic();S={cv(s)for s in json.load(open(input_file))}if splitmode=="broad" else {V for s in json.load(open(input_file))for V in split_short_runs(cv(s))}
  L=sorted(S,key=lambda s:(len(s[0][2]),sum(l for a,l,P in s),s))[:cap]
  def save(j):
   json.dump(A,open(f'{tag}-attached-{n}.json','w'),separators=(',',':'));json.dump(U,open(f'{tag}-unresolved-{n}.json','w'),separators=(',',':'));json.dump(R,open(f'{tag}-source-reuse-{n}.json','w'),separators=(',',':'));json.dump({'processed':j,'total':len(L),'counts':dict(K)},open(f'{tag}-progress-{n}.json','w'))

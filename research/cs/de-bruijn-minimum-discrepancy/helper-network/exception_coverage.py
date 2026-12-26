@@ -6,7 +6,7 @@ mistake failure of one broad affine inclusion test for a missing point.
 from merge_exception_palettes import *
 from exception_residue_rotate import residue_split
 
-def run(n,deep=False):
+def run(n,deep=False,prefix="merged",only="all",outprefix="exception-coverage"):
  t=monotonic();J=Inclusion();B=json.load(open('base-nonstar-uniform.json'));I=defaultdict(list)
  for pair in B.values():
   for i,e in pair:
@@ -27,14 +27,14 @@ def run(n,deep=False):
   if not r or r[0]!=H:continue
   if blocked(H):C['direct blocked']+=1;continue
   J.add(S);C['direct old']+=1
- for stem,k,H in json.load(open(f'merged-exception-attached-{n}.json')):J.add(cv(H[0]));C['new verified']+=1
+ for stem,k,H in json.load(open(f'{prefix}-exception-attached-{n}.json')):J.add(cv(H[0]));C['new verified']+=1
  if Path(f'promotion-universal-path-{n}.json').exists():
   from connected_reuse_search import PROMO_SOURCE,PROMO_OWNER
   J.add(PROMO_SOURCE);J.add(PROMO_OWNER);C['special promotion']+=2
  print('index',C,'sec',round(monotonic()-t,3),flush=True)
  @lru_cache(maxsize=250000)
  def covered(S):return all_core(S)or J.find(S)is not None
- for kind in ('nohead','collision-source'):
+ for kind in (('nohead','collision-source')if only=='all' else (only,)):
   S=[cv(s)for s in json.load(open(kind+'-symbolic-bases.json'))];F=[];C=Counter()
   for j,s in enumerate(S):
    if covered(s):C['whole known']+=1;continue
@@ -52,5 +52,5 @@ def run(n,deep=False):
    else:C['source covered']+=1
    if j%100==0:print(n,kind,j,C,'sec',round(monotonic()-t,3),flush=True)
   print(n,kind,'COVERAGE',C,'unresolved distinct',len(set(F)),'sec',round(monotonic()-t,3),flush=True)
-  json.dump(sorted(set(F)),open(f'exception-coverage-{kind}-unresolved-{n}.json','w'),separators=(',',':'))
-if __name__=='__main__':run(int(sys.argv[1]),bool(int(sys.argv[2])))
+  json.dump(sorted(set(F)),open(f'{outprefix}-{kind}-unresolved-{n}.json','w'),separators=(',',':'))
+if __name__=='__main__':run(int(sys.argv[1]),bool(int(sys.argv[2])),*sys.argv[3:])

@@ -1,0 +1,3 @@
+index Counter({'direct old': 8773, 'nohead old': 2202, 'private old': 1309, 'new verified': 1227, 'special promotion': 2}) sec 7.629
+5 nohead 0 Counter({'source covered': 1}) sec 7.63
+5 nohead COVERAGE Counter({'residue known': 1143, 'cone known': 20, 'source covered': 16, 'whole known': 14, 'source unresolved': 9, 'subcone known': 6}) unresolved distinct 218 sec 21.979
