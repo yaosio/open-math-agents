@@ -1,0 +1,4 @@
+progress 33 Counter({(4, 'UNSAT'): 49, (1, 'UNSAT'): 1}) nodes Counter({1: 2381, 4: 110}) sec 0.3639070987701416
+FINAL 33 Counter({(4, 'UNSAT'): 92, (1, 'UNSAT'): 1}) nodes Counter({1: 2381, 4: 208}) seconds 0.5508525371551514
+progress 34 Counter({(4, 'UNSAT'): 49, (1, 'UNSAT'): 1}) nodes Counter({4: 465, 1: 141}) sec 0.31702613830566406
+FINAL 34 Counter({(4, 'UNSAT'): 66, (1, 'UNSAT'): 1}) nodes Counter({4: 983, 1: 141}) seconds 0.4097120761871338

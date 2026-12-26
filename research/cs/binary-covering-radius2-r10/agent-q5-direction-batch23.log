@@ -1,0 +1,35 @@
+progress 33 Counter({(2, 'UNSAT'): 50}) nodes Counter({2: 425}) sec 0.3075449466705322
+progress 33 Counter({(2, 'UNSAT'): 100}) nodes Counter({2: 1168}) sec 0.49300456047058105
+progress 33 Counter({(2, 'UNSAT'): 150}) nodes Counter({2: 1549}) sec 0.6542966365814209
+progress 33 Counter({(2, 'UNSAT'): 200}) nodes Counter({2: 2318}) sec 0.9618396759033203
+progress 33 Counter({(2, 'UNSAT'): 250}) nodes Counter({2: 2784}) sec 1.1604735851287842
+progress 33 Counter({(2, 'UNSAT'): 256, (3, 'UNSAT'): 44}) nodes Counter({2: 2848, 3: 225}) sec 1.355159044265747
+progress 33 Counter({(2, 'UNSAT'): 256, (3, 'UNSAT'): 94}) nodes Counter({2: 2848, 3: 536}) sec 1.5672597885131836
+progress 33 Counter({(2, 'UNSAT'): 256, (3, 'UNSAT'): 144}) nodes Counter({2: 2848, 3: 806}) sec 1.7416536808013916
+progress 33 Counter({(2, 'UNSAT'): 256, (3, 'UNSAT'): 194}) nodes Counter({2: 2848, 3: 1021}) sec 1.9342148303985596
+progress 33 Counter({(2, 'UNSAT'): 256, (3, 'UNSAT'): 244}) nodes Counter({2: 2848, 3: 1264}) sec 2.090421199798584
+progress 33 Counter({(3, 'UNSAT'): 294, (2, 'UNSAT'): 256}) nodes Counter({2: 2848, 3: 1484}) sec 2.247253656387329
+progress 33 Counter({(3, 'UNSAT'): 344, (2, 'UNSAT'): 256}) nodes Counter({2: 2848, 3: 1711}) sec 2.4011120796203613
+progress 33 Counter({(3, 'UNSAT'): 394, (2, 'UNSAT'): 256}) nodes Counter({2: 2848, 3: 1995}) sec 2.5526444911956787
+progress 33 Counter({(3, 'UNSAT'): 444, (2, 'UNSAT'): 256}) nodes Counter({2: 2848, 3: 2299}) sec 2.7216131687164307
+progress 33 Counter({(3, 'UNSAT'): 494, (2, 'UNSAT'): 256}) nodes Counter({2: 2848, 3: 2572}) sec 2.932070732116699
+progress 33 Counter({(3, 'UNSAT'): 544, (2, 'UNSAT'): 256}) nodes Counter({3: 3020, 2: 2848}) sec 3.188293218612671
+progress 33 Counter({(3, 'UNSAT'): 594, (2, 'UNSAT'): 256}) nodes Counter({3: 3206, 2: 2848}) sec 3.382997751235962
+progress 33 Counter({(3, 'UNSAT'): 644, (2, 'UNSAT'): 256}) nodes Counter({3: 3524, 2: 2848}) sec 3.554407835006714
+progress 33 Counter({(3, 'UNSAT'): 694, (2, 'UNSAT'): 256}) nodes Counter({3: 3733, 2: 2848}) sec 3.758955955505371
+progress 33 Counter({(3, 'UNSAT'): 744, (2, 'UNSAT'): 256}) nodes Counter({3: 3966, 2: 2848}) sec 4.026824712753296
+progress 33 Counter({(3, 'UNSAT'): 794, (2, 'UNSAT'): 256}) nodes Counter({3: 4157, 2: 2848}) sec 4.231337785720825
+FINAL 33 Counter({(3, 'UNSAT'): 802, (2, 'UNSAT'): 256}) nodes Counter({3: 4197, 2: 2848}) seconds 4.3098530769348145
+progress 34 Counter({(2, 'UNSAT'): 50}) nodes Counter({2: 1054}) sec 0.3605475425720215
+progress 34 Counter({(2, 'UNSAT'): 100}) nodes Counter({2: 2144}) sec 0.5740976333618164
+progress 34 Counter({(2, 'UNSAT'): 150}) nodes Counter({2: 3581}) sec 0.9173431396484375
+progress 34 Counter({(2, 'UNSAT'): 200}) nodes Counter({2: 4641}) sec 1.180394172668457
+progress 34 Counter({(2, 'UNSAT'): 208, (3, 'UNSAT'): 42}) nodes Counter({2: 4832, 3: 536}) sec 1.4974451065063477
+progress 34 Counter({(2, 'UNSAT'): 208, (3, 'UNSAT'): 92}) nodes Counter({2: 4832, 3: 976}) sec 1.8145694732666016
+progress 34 Counter({(2, 'UNSAT'): 208, (3, 'UNSAT'): 142}) nodes Counter({2: 4832, 3: 2170}) sec 2.1205952167510986
+progress 34 Counter({(2, 'UNSAT'): 208, (3, 'UNSAT'): 192}) nodes Counter({2: 4832, 3: 2667}) sec 2.4247043132781982
+progress 34 Counter({(3, 'UNSAT'): 242, (2, 'UNSAT'): 208}) nodes Counter({2: 4832, 3: 3211}) sec 2.733537435531616
+progress 34 Counter({(3, 'UNSAT'): 292, (2, 'UNSAT'): 208}) nodes Counter({2: 4832, 3: 4012}) sec 3.0808980464935303
+progress 34 Counter({(3, 'UNSAT'): 342, (2, 'UNSAT'): 208}) nodes Counter({2: 4832, 3: 4525}) sec 3.2879090309143066
+progress 34 Counter({(3, 'UNSAT'): 392, (2, 'UNSAT'): 208}) nodes Counter({3: 4992, 2: 4832}) sec 3.4890289306640625
+FINAL 34 Counter({(3, 'UNSAT'): 437, (2, 'UNSAT'): 208}) nodes Counter({3: 5879, 2: 4832}) seconds 3.7606008052825928
