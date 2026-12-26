@@ -1,0 +1,2 @@
+'GenericAssembly.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericAssembly.finish' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,129 @@
+GenericTerminalAssembly.lean:13:0: warning: automatically included section variable(s) unused in theorem `BinaryJoin.cycle_reach`:
+  [Fintype A]
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+GenericTerminalAssembly.lean:31:0: warning: automatically included section variable(s) unused in theorem `BinaryJoin.reach_cycle`:
+  [Fintype A]
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+GenericTerminalAssembly.lean:190:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+GenericTerminalAssembly.lean:626:0: warning: automatically included section variable(s) unused in theorem `ReservoirTransfer.uniform_nonpure`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+GenericTerminalAssembly.lean:841:28: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [v, u]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericTerminalAssembly.lean:860:26: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [v, u]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericTerminalAssembly.lean:888:22: warning: This simp argument is unused:
+  B
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [v, u, A, C, Equiv.swap_apply_of_ne_of_ne B C]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericTerminalAssembly.lean:888:24: warning: This simp argument is unused:
+  C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [v, u, A, B, Equiv.swap_apply_of_ne_of_ne B C]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericTerminalAssembly.lean:1094:72: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+GenericTerminalAssembly.lean:1102:17: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericTerminalAssembly.lean:1128:54: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.val_add, Nat.mod_add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericTerminalAssembly.lean:1172:24: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [p, Fin.val_add, Nat.mod_eq_of_lt (show 1 < k + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericTerminalAssembly.lean:1251:14: warning: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [token, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericTerminalAssembly.lean:1399:23: warning: Variable name `hxy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hxy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+GenericTerminalAssembly.lean:1617:22: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.val_add, Nat.mod_eq_of_lt (show 1 < k + 1 by omega), Nat.mod_eq_of_lt (show 1 + 1 < k + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericTerminalAssembly.lean:1621:22: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.val_add, Nat.mod_eq_of_lt (show 1 < k + 1 by omega), Nat.mod_eq_of_lt (show 3 + 1 < k + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericTerminalAssembly.lean:1661:30: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_add, h1, Nat.mod_eq_of_lt (show j + 1 < k + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericTerminalAssembly.lean:1766:76: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [State]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GenericReservoirFinal.terminal_implies_debruijn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRegister.forced_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m18.552s
+user	0m26.436s
+sys	0m3.910s

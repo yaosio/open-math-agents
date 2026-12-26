@@ -1,0 +1,29 @@
+GenericRegister.lean:30:72: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+GenericRegister.lean:38:17: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericRegister.lean:64:54: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.val_add, Nat.mod_add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericRegister.lean:108:24: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [p, Fin.val_add, Nat.mod_eq_of_lt (show 1 < k + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GenericRegister.forced_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRegister.free_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]

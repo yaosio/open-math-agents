@@ -1,0 +1,10 @@
+FiveRichMarker.lean:25:10: warning: This simp argument is unused:
+  u
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hj.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FiveRichMarker.rich_marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveRichMarker.bridge_depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveRichMarker.consistent' depends on axioms: [propext, Classical.choice, Quot.sound]

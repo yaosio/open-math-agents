@@ -1,0 +1,22 @@
+GenericReservoirSafe.lean:50:22: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.val_add, Nat.mod_eq_of_lt (show 1 < k + 1 by omega), Nat.mod_eq_of_lt (show 1 + 1 < k + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericReservoirSafe.lean:54:22: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.val_add, Nat.mod_eq_of_lt (show 1 < k + 1 by omega), Nat.mod_eq_of_lt (show 3 + 1 < k + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericReservoirSafe.lean:94:30: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_add, h1, Nat.mod_eq_of_lt (show j + 1 < k + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GenericReservoirSafe.free_safe' depends on axioms: [propext, Classical.choice, Quot.sound]

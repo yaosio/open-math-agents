@@ -1,0 +1,9 @@
+GenericReservoirStar.lean:11:14: warning: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [token, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GenericReservoirStar.interval_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericReservoirStar.buffer_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
