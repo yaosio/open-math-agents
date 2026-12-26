@@ -1,0 +1,4 @@
+NumberedTerminalJoin.lean:19:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'NumberedTerminalJoin.numbered_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]

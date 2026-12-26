@@ -1,0 +1,2 @@
+'FiveCoreRows.core_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveCoreRows.core_maps' depends on axioms: [propext, Classical.choice, Quot.sound]

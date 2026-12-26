@@ -1,0 +1,5 @@
+'check128' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m40.053s
+user	0m40.043s
+sys	0m4.061s

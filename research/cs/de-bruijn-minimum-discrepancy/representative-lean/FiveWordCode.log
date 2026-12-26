@@ -1,0 +1,2 @@
+'FiveWordCode.decode3_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveWordCode.encode_decode' depends on axioms: [propext, Classical.choice, Quot.sound]

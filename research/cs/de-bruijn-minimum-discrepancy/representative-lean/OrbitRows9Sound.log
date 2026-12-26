@@ -1,0 +1,2 @@
+'OrbitRows9Sound.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitRows9Sound.starSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
