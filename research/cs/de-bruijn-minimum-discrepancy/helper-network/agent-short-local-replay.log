@@ -1,0 +1,5 @@
+9 6 local pairs by d [(4, 1)] all states 135
+11 6 local pairs by d [(5, 4)] all states 660
+13 6 local pairs by d [(4, 1)] all states 182
+16 6 local pairs by d [(5, 2)] all states 448
+21 20 local pairs by d [(4, 1), (5, 16)] all states 16044

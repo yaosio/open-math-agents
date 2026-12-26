@@ -226,3 +226,13 @@ for k7..9 (000114322656...) but diverge substantially. No inductive
 regularity is proved. In particular increasing k changes modular
 difference residues of negative actual increments, so naive insertion
 while preserving old difference labels is not justified.
+
+For the k5 negative control, the remaining ordinary difference-label
+graph is strongly connected. Independent one-sided layer enumeration
+of the augmented walk, without imposing any endpoint in advance,
+gives successive distinct state counts
+1,3,7,10,18,31,58,98,120,133,152,132,112,79,47,18,8,1.
+The sole state after consuming every remaining label is quotient
+vertex (6,1,4), phase0; the required suffix target is (13,2,0), phase1.
+Thus the obstruction is precisely the height/phase endpoint, not the
+ordinary Euler trail condition.
