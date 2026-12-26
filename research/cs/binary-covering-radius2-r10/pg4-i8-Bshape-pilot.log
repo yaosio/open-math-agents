@@ -1,0 +1,6 @@
+EXHAUSTED d,r 4 2 generated 112 cuts {'unique B': 12, 'B secant collision': 12, 'duplicate B': 100} sec 0.001
+EXHAUSTED d,r 4 3 generated 70 cuts {'unique B': 40, 'B secant collision': 39, 'duplicate B': 142, 'outside candidate full': 1} sec 0.001
+EXHAUSTED d,r 4 4 generated 1 cuts {'unique B': 41, 'B secant collision': 39, 'duplicate B': 142, 'outside candidate full': 2} sec 0.0
+EXHAUSTED d,r 5 3 generated 3472 cuts {'unique B': 513, 'B secant collision': 511, 'duplicate B': 3142, 'outside candidate full': 2} sec 0.01
+EXHAUSTED d,r 5 4 generated 310 cuts {'unique B': 634, 'B secant collision': 611, 'duplicate B': 3331, 'outside candidate full': 2, 'outside no cover candidates': 21} sec 0.006
+STOP d,r 6 3 n 101000 covernodes 12 cuts {'unique B': 4218, 'B secant collision': 4195, 'duplicate B': 96782, 'outside candidate full': 2, 'outside no cover candidates': 21} sec 0.47

@@ -1,0 +1,4 @@
+quotient (0, 1, 2, 4, 8, 15) SMT bytes 16874
+Error: unsat
+(error "line 140 column 258: model is not available")
+

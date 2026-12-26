@@ -1,0 +1,16 @@
+seed (0, 1, 2, 4, 8, 3, 5, 9) complements 704
+edges 13920 secs 0.823418140411377
+progress Counter({'tri': 1008, 'tri-dif': 1008}) best 0 secs 0.9733579158782959
+progress Counter({'tri': 1008, 'tri-dif': 1008}) best 0 secs 0.9735274314880371
+progress Counter({'tri': 1008, 'tri-dif': 1008}) best 0 secs 0.9735822677612305
+progress Counter({'tri': 1008, 'tri-dif': 1008}) best 0 secs 0.973670482635498
+progress Counter({'tri': 1008, 'tri-dif': 1008}) best 0 secs 0.9737226963043213
+progress Counter({'tri': 1008, 'tri-dif': 1008}) best 0 secs 0.9737820625305176
+progress Counter({'tri': 1008, 'tri-dif': 1008}) best 0 secs 0.9738950729370117
+progress Counter({'tri': 10008, 'tri-dif': 10008}) best 0 secs 2.2461366653442383
+progress Counter({'tri': 10008, 'tri-dif': 10008}) best 0 secs 2.24629282951355
+progress Counter({'tri': 10008, 'tri-dif': 10008}) best 0 secs 2.2463479042053223
+progress Counter({'tri': 18000, 'tri-dif': 18000}) best 0 secs 3.3680567741394043
+progress Counter({'tri': 72000, 'tri-dif': 72000}) best 0 secs 12.358749628067017
+progress Counter({'tri': 84000, 'tri-dif': 84000}) best 0 secs 17.555309295654297
+done Counter({'tri': 85248, 'tri-dif': 85248}) best 0 secs 19.527960538864136

@@ -1,0 +1,1 @@
+D counts {4: 1, 5: 1, 6: 2, 7: 38, 8: 840} B nodes 300000 maxB 4 holes {13: 1, 17: 8, 18: 8, 19: 48, 20: 14, 21: 52, 22: 67, 23: 56, 24: 55, 25: 117, 26: 148, 27: 124, 28: 142} cuts {'D coverage budget': 537, 'outside neighborhoods': 270824, 'B clique': 232503, 'H pair budget': 144} seconds 1.634 exhausted False

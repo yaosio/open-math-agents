@@ -1,0 +1,8 @@
+7 (0, 1, 2, 3, 4, 5, 8) labelsym 48 raw 0 canonical 0 exact? True
+7 (0, 1, 2, 3, 4, 8, 12) labelsym 72 raw 7 canonical 2 exact? True
+8 (0, 1, 2, 3, 4, 5, 6, 8) labelsym 168 raw 0 canonical 0 exact? True
+8 (0, 1, 2, 3, 4, 5, 8, 9) labelsym 384 raw 0 canonical 0 exact? True
+8 (0, 1, 2, 3, 4, 5, 8, 10) labelsym 32 raw 6 canonical 2 exact? True
+9 (0, 1, 2, 3, 4, 5, 6, 7, 8) labelsym 1344 raw 45 canonical 4 exact? True
+9 (0, 1, 2, 3, 4, 5, 6, 8, 9) labelsym 48 raw 183 canonical 21 exact? True
+9 (0, 1, 2, 3, 4, 5, 8, 10, 12) labelsym 72 raw 0 canonical 0 exact? True

@@ -1,0 +1,3 @@
+quotient (0, 1, 2, 4, 8, 15) SMT bytes 95213
+unsat
+ secs 63.21548914909363

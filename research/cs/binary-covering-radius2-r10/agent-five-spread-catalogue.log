@@ -1,0 +1,18 @@
+case 0 h=8 nodes=41 leaves-by-missing: 21:4 time=2.9565e-05
+case 0 h=9 nodes=2753 leaves-by-missing: 18:56 time=0.000369826
+case 0 h=10 nodes=454170 leaves-by-missing: 7:84 14:1008 15:1596 18:392 time=0.076711
+case 1 h=8 nodes=26 leaves-by-missing: time=3.926e-06
+case 1 h=9 nodes=2641 leaves-by-missing: time=0.000474262
+case 1 h=10 nodes=449505 leaves-by-missing: 12:24 time=0.0678373
+case 2 h=8 nodes=41 leaves-by-missing: 21:4 time=5.819e-06
+case 2 h=9 nodes=2753 leaves-by-missing: 18:56 time=0.000308233
+case 2 h=10 nodes=454170 leaves-by-missing: 7:84 14:1008 15:1596 18:392 time=0.0687569
+case 3 h=8 nodes=41 leaves-by-missing: 21:4 time=5.809e-06
+case 3 h=9 nodes=2753 leaves-by-missing: 18:56 time=0.000514593
+case 3 h=10 nodes=454170 leaves-by-missing: 7:84 14:1008 15:1596 18:392 time=0.0772037
+case 4 h=8 nodes=41 leaves-by-missing: 21:4 time=7.391e-06
+case 4 h=9 nodes=2753 leaves-by-missing: 18:56 time=0.000343857
+case 4 h=10 nodes=454170 leaves-by-missing: 7:84 14:1008 15:1596 18:392 time=0.0719825
+case 5 h=8 nodes=37 leaves-by-missing: 21:4 time=5.889e-06
+case 5 h=9 nodes=2775 leaves-by-missing: 18:56 time=0.000604258
+case 5 h=10 nodes=454474 leaves-by-missing: 7:84 14:1008 15:1596 18:392 time=0.0758497
