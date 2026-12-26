@@ -1,0 +1,10 @@
+dbcomponentcore-8-5-0_2_4_12_14_15_20_22_24_25_56_62_74_82_120_122_124_189_374_1535-100.json adaptive iteration 0 expanded targets 19
+expanded 947 orbits
+inherited domain restriction 530057 -> 64697 mode only radius 1
+raw 787534 unique 786782 colors 64658 bytes 12588512
+packed contact build 786782 edges 2.119 sec
+reachable 64593 of 64658 missing [] sec 2.556
+SAT setup sec 3.852
+cuts 200 conflicts 721 sec 4.738
+FOUND compact color attachment 8 5 cuts 374 conflicts 1153 sec 8.344
+SAT [374, 1153] total sec 8.605

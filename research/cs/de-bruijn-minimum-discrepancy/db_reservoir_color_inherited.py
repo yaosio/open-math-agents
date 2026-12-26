@@ -28,7 +28,15 @@ def solve(n,k,r,lo,data,budget=40000):
     # failure is not an unrestricted result.
     if os.environ.get('DB_INHERIT'):
         d0=json.load(open(f'dbcolor-inherit-{n}-{k}.json'));P=d0['preferred'];R=d0['radial'];radius=int(os.environ.get('DB_RADIUS','1'));mode=os.environ.get('DB_INHERIT')
-        old=sum(map(len,D));D=[sorted(set(p)|{c for c in ds if R[c]<=radius}) if (mode=='union' or not p)else p for p,ds in zip(P,D)]
+        Dfull=D;old=sum(map(len,D));D=[sorted(set(p)|{c for c in ds if R[c]<=radius}) if (mode=='union' or not p)else p for p,ds in zip(P,D)]
+        if os.environ.get('DB_EXPAND'):
+            extra={int(x)for x in os.environ['DB_EXPAND'].split(',')if int(x)>=0}
+            rel=set(extra)
+            for o in extra|core:
+                for s in O[o]:
+                    rel.update(oid[b*m+s%m]for b in range(k))
+            for o in rel:D[o]=Dfull[o]
+            print('expanded',len(rel),'orbits',flush=True)
         print('inherited domain restriction',old,'->',sum(map(len,D)),'mode',mode,'radius',radius,flush=True)
     owners=[];colors=[];groups=[]
     ids=np.full((len(O),nb),-1,np.int32);cc=np.full(L,-1,np.int32);cb=np.full(L,-1,np.int32)
@@ -83,7 +91,9 @@ def solve(n,k,r,lo,data,budget=40000):
             S.conf_budget(budget-S.accum_stats()['conflicts']);ok=S.solve_limited(assumptions=req)
             if ok is not True:
                 co=S.get_core()if ok is False else []
-                if co and cuts==0:print('incompatible required colors',sorted(rev[g]for g in co),flush=True)
+                if co and cuts==0:
+                    conflict=sorted(rev[g]for g in co);print('incompatible required colors',conflict,flush=True)
+                    return None,'LOCAL_UNSAT',conflict
                 return None,'UNSAT'if ok is False else 'CAP',[cuts,S.accum_stats()['conflicts']]
             model=np.array(S.get_model()[:C]);sel=(model>0)|fixed;sel&=reachable
             assert np.count_nonzero(sel)==N

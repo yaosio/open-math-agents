@@ -1,0 +1,9 @@
+dbcomponentcore-8-5-0_2_4_12_14_15_20_22_24_25_56_62_74_82_120_122_124_189_374_1535-100.json
+expanded 890 orbits
+inherited domain restriction 530057 -> 63406 mode only radius 1
+raw 772073 unique 771321 colors 63367 bytes 12341136
+packed contact build 771321 edges 1.755 sec
+reachable 63302 of 63367 missing [] sec 2.174
+SAT setup sec 3.136
+incompatible required colors [5133, 5134]
+UNSAT [0, 0] total sec 3.29
