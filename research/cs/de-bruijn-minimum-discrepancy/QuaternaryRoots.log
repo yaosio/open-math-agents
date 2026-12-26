@@ -1,0 +1,172 @@
+QuaternaryRoots.lean:33:26: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Fin.val_inj, val1 hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:42:83: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idx, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:42:95: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idx, Nat.sub_sub, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:42:109: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idx, Nat.sub_sub, Nat.add_assoc, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:35:37: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryRoots.lean:42:143: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryRoots.lean:49:44: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, D, tailD, pos, R_fin_index, List.length_cons, List.length_nil, Nat.reduceAdd,
+    ← Fin.val_inj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:53:83: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idx, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:53:95: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idx, Nat.sub_sub, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:53:109: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idx, Nat.sub_sub, Nat.add_assoc, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:53:143: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryRoots.lean:60:44: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, D, tailD, pos, R_fin_index, List.length_cons, List.length_nil, Nat.reduceAdd,
+    ← Fin.val_inj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:64:83: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idx, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:64:95: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idx, Nat.sub_sub, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:64:109: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idx, Nat.sub_sub, Nat.add_assoc, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:64:143: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryRoots.lean:77:26: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Fin.val_inj, val1 hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:86:83: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idx, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:79:37: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryRoots.lean:86:143: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryRoots.lean:115:62: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryRoots.lean:115:62: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternaryRoots.lean:114:100: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuaternaryRoots.lean:120:111: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryRoots.lean:121:67: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryRoots.lean:120:111: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternaryRoots.lean:121:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternaryRoots.lean:126:92: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryRoots.lean:127:68: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryRoots.lean:126:92: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternaryRoots.lean:127:68: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternaryRoots.lean:132:61: warning: This simp argument is unused:
+  show n ≠ 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [QuaternarySevenStep.depth, base, seed, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryRoots.lean:132:104: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryRoots.lean:133:62: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryRoots.lean:132:104: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternaryRoots.lean:133:62: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'QuaternaryRoots.root0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryRoots.root12' depends on axioms: [propext, Classical.choice, Quot.sound]

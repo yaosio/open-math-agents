@@ -1,0 +1,343 @@
+QuaternaryBoundaryReach.lean:36:39: warning: Unused tactic linter: `contradiction` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryReach.lean:36:39: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternaryBoundaryReach.lean:53:23: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, List.length_cons, List.length_nil, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:53:34: warning: This simp argument is unused:
+  List.length_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_nil, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:53:51: warning: This simp argument is unused:
+  List.length_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_cons, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:53:67: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_cons, List.length_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:57:91: warning: This simp argument is unused:
+  idxWrap
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap0, idx, Nat.sub_sub, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:57:99: warning: This simp argument is unused:
+  idxWrap0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idx, Nat.sub_sub, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:57:112: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idxWrap0, idx, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:64:23: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, List.length_cons, List.length_nil, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:64:34: warning: This simp argument is unused:
+  List.length_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_nil, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:64:51: warning: This simp argument is unused:
+  List.length_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_cons, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:64:67: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_cons, List.length_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:68:91: warning: This simp argument is unused:
+  idxWrap
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap0, idx, Nat.sub_sub, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:68:99: warning: This simp argument is unused:
+  idxWrap0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idx, Nat.sub_sub, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:68:112: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idxWrap0, idx, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:75:23: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, List.length_cons, List.length_nil, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:75:34: warning: This simp argument is unused:
+  List.length_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_nil, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:75:51: warning: This simp argument is unused:
+  List.length_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_cons, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:75:67: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_cons, List.length_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:79:91: warning: This simp argument is unused:
+  idxWrap
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap0, idx, Nat.sub_sub, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:79:99: warning: This simp argument is unused:
+  idxWrap0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idx, Nat.sub_sub, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:79:112: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idxWrap0, idx, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:57:172: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryReach.lean:68:172: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryReach.lean:79:172: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryReach.lean:88:21: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, List.length_cons, List.length_nil, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:88:32: warning: This simp argument is unused:
+  List.length_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_nil, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:88:49: warning: This simp argument is unused:
+  List.length_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_cons, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:88:65: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_cons, List.length_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:92:81: warning: This simp argument is unused:
+  idxLeft
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxWrap, idxWrap0, idx, Nat.sub_sub, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:92:106: warning: This simp argument is unused:
+  idx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idxWrap0, Nat.sub_sub, Nat.add_assoc, Nat.reduceAdd,
+    Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:92:110: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idxWrap0, idx, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:92:122: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idxWrap0, idx, Nat.sub_sub, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:92:170: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryReach.lean:101:21: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, List.length_cons, List.length_nil, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:101:32: warning: This simp argument is unused:
+  List.length_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_nil, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:101:49: warning: This simp argument is unused:
+  List.length_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_cons, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:101:65: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_cons, List.length_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:106:81: warning: This simp argument is unused:
+  idxLeft
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxWrap, idxWrap0, idx, Nat.sub_sub, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:106:106: warning: This simp argument is unused:
+  idx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idxWrap0, Nat.sub_sub, Nat.add_assoc, Nat.reduceAdd,
+    Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:106:110: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idxWrap0, idx, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:106:122: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idxWrap0, idx, Nat.sub_sub, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:106:170: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternaryBoundaryReach.lean:115:21: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, List.length_cons, List.length_nil, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:115:32: warning: This simp argument is unused:
+  List.length_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_nil, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:115:49: warning: This simp argument is unused:
+  List.length_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_cons, Nat.reduceAdd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:115:65: warning: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bSeed, Fin.val_mk, List.length_cons, List.length_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:120:81: warning: This simp argument is unused:
+  idxLeft
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxWrap, idxWrap0, idx, Nat.sub_sub, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:120:106: warning: This simp argument is unused:
+  idx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idxWrap0, Nat.sub_sub, Nat.add_assoc, Nat.reduceAdd,
+    Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:120:110: warning: This simp argument is unused:
+  Nat.sub_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idxWrap0, idx, Nat.add_assoc, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:120:122: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) only [idxLeft, idxWrap, idxWrap0, idx, Nat.sub_sub, Nat.reduceAdd, Nat.reduceSub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryBoundaryReach.lean:120:170: warning: Unused tactic linter: `(try omega)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'QuaternaryBoundaryReach.all_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
