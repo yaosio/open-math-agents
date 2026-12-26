@@ -1,0 +1,310 @@
+TernaryCoreValid.lean:29:31: warning: This simp argument is unused:
+  tri0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tri1, tri2, tri3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:29:36: warning: This simp argument is unused:
+  tri1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tri0, tri2, tri3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:29:41: warning: This simp argument is unused:
+  tri2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tri0, tri1, tri3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:29:46: warning: This simp argument is unused:
+  tri3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tri0, tri1, tri2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:32:28: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, r2, rLast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:32:31: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, r2, r1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:38:27: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, r1, rLast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:44:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, r1, rLast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:32:78: warning: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryCoreValid.lean:32:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryCoreValid.lean:38:80: warning: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryCoreValid.lean:38:86: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryCoreValid.lean:44:82: warning: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryCoreValid.lean:44:88: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryCoreValid.lean:32:78: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryCoreValid.lean:32:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryCoreValid.lean:38:80: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryCoreValid.lean:38:86: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryCoreValid.lean:44:82: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryCoreValid.lean:44:88: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryCoreValid.lean:32:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TernaryCoreValid.lean:38:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TernaryCoreValid.lean:44:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TernaryCoreValid.lean:72:17: warning: This simp argument is unused:
+  tri0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tri1, tri2, tri3, next_r2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:72:22: warning: This simp argument is unused:
+  tri1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tri0, tri2, tri3, next_r2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:72:27: warning: This simp argument is unused:
+  tri2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tri0, tri1, tri3, next_r2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:72:32: warning: This simp argument is unused:
+  tri3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tri0, tri1, tri2, next_r2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:72:83: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, h2le, h1le, h0le, h00, h20, h21', h10']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:72:89: warning: This simp argument is unused:
+  h2le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h1le, h0le, h00, h20, h21', h10']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:72:99: warning: This simp argument is unused:
+  h0le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h1le, h00, h20, h21', h10']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:72:104: warning: This simp argument is unused:
+  h00
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h1le, h0le, h20, h21', h10']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:72:117: warning: This simp argument is unused:
+  h10'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h1le, h0le, h00, h20, h21']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:78:83: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r1, rLast, h2le, h1le, h0le, h00, h20, h21', h10', show n - 1 ≠ n - 2 by omega,
+    show 0 ≠ n by omega, show 0 ≠ n - 1 by omega, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:78:95: warning: This simp argument is unused:
+  h2le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h1le, h0le, h00, h20, h21', h10', show n - 1 ≠ n - 2 by omega,
+    show 0 ≠ n by omega, show 0 ≠ n - 1 by omega, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:78:114: warning: This simp argument is unused:
+  h20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h1le, h0le, h00, h21', h10', show n - 1 ≠ n - 2 by omega,
+    show 0 ≠ n by omega, show 0 ≠ n - 1 by omega, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:78:118: warning: This simp argument is unused:
+  h21'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h1le, h0le, h00, h20, h10', show n - 1 ≠ n - 2 by omega,
+    show 0 ≠ n by omega, show 0 ≠ n - 1 by omega, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:78:150: warning: This simp argument is unused:
+  show 0 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h1le, h0le, h00, h20, h21', h10',
+    show n - 1 ≠ n - 2 by omega, show 0 ≠ n - 1 by omega, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:78:168: warning: This simp argument is unused:
+  show 0 ≠ n - 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h1le, h0le, h00, h20, h21', h10',
+    show n - 1 ≠ n - 2 by omega, show 0 ≠ n by omega, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:78:188: warning: This simp argument is unused:
+  show 0 ≠ n - 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h1le, h0le, h00, h20, h21', h10',
+    show n - 1 ≠ n - 2 by omega, show 0 ≠ n by omega, show 0 ≠ n - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:84:81: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r1, rLast, h2le, h1le, h0le, h00, h20, h21', h10', show n - 1 ≠ n - 2 by omega,
+    show 0 ≠ n by omega, show 0 ≠ n - 1 by omega, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:84:93: warning: This simp argument is unused:
+  h2le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h1le, h0le, h00, h20, h21', h10', show n - 1 ≠ n - 2 by omega,
+    show 0 ≠ n by omega, show 0 ≠ n - 1 by omega, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:84:98: warning: This simp argument is unused:
+  h1le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h0le, h00, h20, h21', h10', show n - 1 ≠ n - 2 by omega,
+    show 0 ≠ n by omega, show 0 ≠ n - 1 by omega, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:84:112: warning: This simp argument is unused:
+  h20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h1le, h0le, h00, h21', h10', show n - 1 ≠ n - 2 by omega,
+    show 0 ≠ n by omega, show 0 ≠ n - 1 by omega, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:84:116: warning: This simp argument is unused:
+  h21'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h1le, h0le, h00, h20, h10', show n - 1 ≠ n - 2 by omega,
+    show 0 ≠ n by omega, show 0 ≠ n - 1 by omega, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:84:148: warning: This simp argument is unused:
+  show 0 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h1le, h0le, h00, h20, h21', h10',
+    show n - 1 ≠ n - 2 by omega, show 0 ≠ n - 1 by omega, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:84:166: warning: This simp argument is unused:
+  show 0 ≠ n - 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h1le, h0le, h00, h20, h21', h10',
+    show n - 1 ≠ n - 2 by omega, show 0 ≠ n by omega, show 0 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:84:186: warning: This simp argument is unused:
+  show 0 ≠ n - 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, word_head, seed, r2, r1, rLast, h2le, h1le, h0le, h00, h20, h21', h10',
+    show n - 1 ≠ n - 2 by omega, show 0 ≠ n by omega, show 0 ≠ n - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryCoreValid.lean:73:6: warning: Unused tactic linter: `first
+| omega
+| decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryCoreValid.lean:79:8: warning: Unused tactic linter: `first
+| omega
+| decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryCoreValid.lean:85:10: warning: Unused tactic linter: `first
+| omega
+| decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryCoreValid.lean:73:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryCoreValid.lean:79:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryCoreValid.lean:85:10: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'TernaryCoreValid.sigma_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernaryCoreValid.depth_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
