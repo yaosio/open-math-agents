@@ -223,3 +223,29 @@ The candidate generator with Booth linear-time necklace canonicalization
 rotation routine. N50 gives 55,619 shared helpers and 111,238 source keys
 in 35.3 seconds, without enumerating any of the 3^50 ternary strings.
 The isolated candidate stage is not the full de Bruijn verification.
+
+### Ordinary proof that the observed no-free-neighbor core is unavoidable
+
+The pure orbit (delta skeleton 4) has no one-edit free neighbor: in its
+constant representative a single edit yields at most two symbols, hence
+the alphabet of size five has an adjacent missing pair. For skeleton
+2,2 the existing Lean theorem ForcedFiveNeighbors.edited_blocks applies:
+a suitable representative is a two-block word 0^u 3^v and every
+one-coordinate modification is forced in either that phase or its
+block-shift phase. For the specific necklace 0^(N-3)414 (N>=3), rotate
+the differences to 4,1,4,0,...,0; its representative is
+(0,4,0,...,0). Any one-edit neighbor orbit can be represented by editing
+one coordinate of this representative, because moving the edit
+backwards through the register merely rotates the coordinate and
+possibly subtracts its increment. If the unique 4 is edited, the
+new word has at most two letters. Otherwise its support is contained in
+{0,4,c}. If c is anything but 2, a consecutive missing pair remains
+(or at most two symbols are present). For c=2, freeness requires the
+missing-letter witnesses 0 before 2 (for missing 1) and 2 before 4
+(for missing 3). But the unique 4 is at position 1, so the only possible
+2 preceding it is at position 0, which has no preceding 0. Hence this
+orbit too has no free one-edit neighbor in any phase. Thus these
+floor(N/2)+2 specific necklace classes really must be handled via a
+non-leaf core or multi-step forced paths; this is not merely an observed
+matching failure. It is still unproved that no other no-neighbor
+families exist at higher orders.
