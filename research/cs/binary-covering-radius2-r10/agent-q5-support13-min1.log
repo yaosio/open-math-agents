@@ -1,0 +1,14 @@
+normalized 468110
+rep 1 orbit 11100 support 0,1,2,3,4,5,6,8,10,12,14,16,17, remaining 457010 secs 0.100826
+rep 2 orbit 11310 support 0,1,2,3,4,7,8,9,10,12,14,16,17, remaining 445700 secs 0.219022
+rep 3 orbit 3000 support 0,1,2,3,4,5,8,9,12,13,16,17,18, remaining 442700 secs 0.255212
+rep 4 orbit 37620 support 0,1,2,3,4,6,8,9,12,13,16,17,18, remaining 405080 secs 0.438425
+rep 5 orbit 18450 support 0,1,2,4,5,6,8,9,12,13,16,17,18, remaining 386630 secs 0.563046
+rep 6 orbit 38700 support 0,1,2,4,6,7,8,9,12,13,16,17,18, remaining 347930 secs 0.741429
+rep 7 orbit 154440 support 0,1,2,4,5,6,8,10,12,13,16,17,18, remaining 193490 secs 1.18532
+rep 8 orbit 12810 support 0,1,2,3,4,7,8,10,12,13,16,17,18, remaining 180680 secs 1.33308
+rep 9 orbit 19980 support 0,1,2,4,6,8,9,12,13,16,17,18,19, remaining 160700 secs 1.48336
+rep 10 orbit 13620 support 0,1,2,4,7,8,10,12,13,16,17,18,19, remaining 147080 secs 1.79613
+rep 11 orbit 560 support 0,1,2,4,7,8,11,12,15,16,17,18,19, remaining 146520 secs 1.82162
+rep 12 orbit 105840 support 0,1,2,4,6,8,9,11,12,16,17,18,20, remaining 40680 secs 2.16053
+rep 13 orbit 40680 support 0,1,2,4,7,8,10,11,12,16,17,19,20, remaining 0 secs 2.248

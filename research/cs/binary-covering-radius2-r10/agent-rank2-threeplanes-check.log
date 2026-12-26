@@ -1,0 +1,9 @@
+651 12 [0]
+(17, 34, 51) (20, 40, 60)
+count 1
+Counter({(1, 0): 36, (3, 0): 12, (0, 1): 9, (0, 0): 6, (0, 3): 1})
+affine span P 64 [1, 2, 3, 4, 8, 12, 17, 20, 34, 40, 51, 60]
+affine dim 5 max spectral intersection 16
+affine dim 4 max spectral intersection 10
+rank4 population 6 min distinct differences 12
+rank4 population 7 min distinct differences 13

@@ -1,0 +1,5 @@
+rep 6 stabilizer 16 profiles 4 classes 1
+rep 9 stabilizer 32 profiles 48 classes 2
+rep 10 stabilizer 48 profiles 1022 classes 33
+rep 11 stabilizer 1152 profiles 1248 classes 5
+rep 13 stabilizer 16 profiles 104 classes 9
