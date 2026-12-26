@@ -1,0 +1,380 @@
+QuaternarySpineEdges.lean:21:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuaternarySpineEdges.lean:45:44: warning: Variable name `hwn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hwn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternarySpineEdges.lean:55:46: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, zero_add, I, J, baseD, spineD]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:56:32: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySpineEdges.lean:56:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySpineEdges.lean:66:32: warning: This simp argument is unused:
+  show (0 : Fin 3) = 0 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', spineD, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:67:32: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySpineEdges.lean:67:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySpineEdges.lean:69:33: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternarySpineEdges.lean:101:40: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, zero_add, I, J, spineD, baseD, val1 hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:105:12: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H0, show w + 1 ≠ 0 by omega, show (0 : Nat) ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:105:17: warning: This simp argument is unused:
+  show w + 1 ≠ 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, H0, show (0 : Nat) ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:117:74: warning: This simp argument is unused:
+  show (1 : Fin 3) = 1 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', baseD, spineD, show (1 : Fin 3) ≠ 0 by decide, if_false, if_true,
+    show (1 : Fin 3) ≠ 2 by decide, and_false, show (2 : Fin 3) ≠ 0 by decide, show (2 : Fin 3) = 2 from rfl,
+    show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:117:145: warning: This simp argument is unused:
+  show (2 : Fin 3) ≠ 0 by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', baseD, spineD, show (1 : Fin 3) ≠ 0 by decide, if_false,
+    show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide, and_false, show (2 : Fin 3) = 2 from rfl,
+    show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:117:172: warning: This simp argument is unused:
+  show (2 : Fin 3) = 2 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', baseD, spineD, show (1 : Fin 3) ≠ 0 by decide, if_false,
+    show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide, and_false, show (2 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:117:198: warning: This simp argument is unused:
+  show (2 : Fin 3) ≠ 1 by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', baseD, spineD, show (1 : Fin 3) ≠ 0 by decide, if_false,
+    show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide, and_false, show (2 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) = 2 from rfl, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:117:225: warning: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', baseD, spineD, show (1 : Fin 3) ≠ 0 by decide, if_false,
+    show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide, and_false, show (2 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) = 2 from rfl, show (2 : Fin 3) ≠ 1 by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:118:32: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySpineEdges.lean:118:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySpineEdges.lean:153:58: warning: This simp argument is unused:
+  show (1 : Fin 3) ≠ 0 by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, zero_add, I, J, spineD, val1 hn, show (2 : Fin 3) ≠ 0 by decide, if_false,
+    show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide, and_false, show (2 : Fin 3) = 2 from rfl,
+    show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:153:85: warning: This simp argument is unused:
+  show (2 : Fin 3) ≠ 0 by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, zero_add, I, J, spineD, val1 hn, show (1 : Fin 3) ≠ 0 by decide, if_false,
+    show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide, and_false, show (2 : Fin 3) = 2 from rfl,
+    show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:153:112: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, zero_add, I, J, spineD, val1 hn, show (1 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) ≠ 0 by decide, show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide, and_false,
+    show (2 : Fin 3) = 2 from rfl, show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:153:121: warning: This simp argument is unused:
+  show (1 : Fin 3) = 1 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, zero_add, I, J, spineD, val1 hn, show (1 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) ≠ 0 by decide, if_false, if_true, show (1 : Fin 3) ≠ 2 by decide, and_false,
+    show (2 : Fin 3) = 2 from rfl, show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:153:147: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, zero_add, I, J, spineD, val1 hn, show (1 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) ≠ 0 by decide, if_false, show (1 : Fin 3) = 1 from rfl, show (1 : Fin 3) ≠ 2 by decide, and_false,
+    show (2 : Fin 3) = 2 from rfl, show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:153:155: warning: This simp argument is unused:
+  show (1 : Fin 3) ≠ 2 by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, zero_add, I, J, spineD, val1 hn, show (1 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) ≠ 0 by decide, if_false, show (1 : Fin 3) = 1 from rfl, if_true, and_false,
+    show (2 : Fin 3) = 2 from rfl, show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:153:182: warning: This simp argument is unused:
+  and_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, zero_add, I, J, spineD, val1 hn, show (1 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) ≠ 0 by decide, if_false, show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide,
+    show (2 : Fin 3) = 2 from rfl, show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:153:192: warning: This simp argument is unused:
+  show (2 : Fin 3) = 2 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, zero_add, I, J, spineD, val1 hn, show (1 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) ≠ 0 by decide, if_false, show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide,
+    and_false, show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:153:218: warning: This simp argument is unused:
+  show (2 : Fin 3) ≠ 1 by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, zero_add, I, J, spineD, val1 hn, show (1 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) ≠ 0 by decide, if_false, show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide,
+    and_false, show (2 : Fin 3) = 2 from rfl, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:153:245: warning: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, zero_add, I, J, spineD, val1 hn, show (1 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) ≠ 0 by decide, if_false, show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide,
+    and_false, show (2 : Fin 3) = 2 from rfl, show (2 : Fin 3) ≠ 1 by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:157:23: warning: This simp argument is unused:
+  hg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, H0, show (0 : Nat) ≠ n by omega, show v - 1 ≠ 0 by omega, show v - 1 + 1 ≠ 0 by omega,
+    show v - 1 + 2 ≠ 0 by omega, show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show 1 ≠ v + 2 by omega,
+    show i.val + 1 ≠ 0 by omega, show i.val + 1 = v ↔ i.val = v - 1 by omega,
+    show i.val + 1 = v + 1 ↔ i.val = v - 1 + 1 by omega, show i.val + 1 = v + 2 ↔ i.val = v - 1 + 2 by omega,
+    show v - 1 + 1 = v by omega, show v - 1 + 2 = v + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:157:50: warning: This simp argument is unused:
+  show v - 1 ≠ 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, H0, hg, show (0 : Nat) ≠ n by omega, show v - 1 + 1 ≠ 0 by omega, show v - 1 + 2 ≠ 0 by omega,
+    show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show 1 ≠ v + 2 by omega, show i.val + 1 ≠ 0 by omega,
+    show i.val + 1 = v ↔ i.val = v - 1 by omega, show i.val + 1 = v + 1 ↔ i.val = v - 1 + 1 by omega,
+    show i.val + 1 = v + 2 ↔ i.val = v - 1 + 2 by omega, show v - 1 + 1 = v by omega, show v - 1 + 2 = v + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:157:70: warning: This simp argument is unused:
+  show v - 1 + 1 ≠ 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, H0, hg, show (0 : Nat) ≠ n by omega, show v - 1 ≠ 0 by omega, show v - 1 + 2 ≠ 0 by omega,
+    show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show 1 ≠ v + 2 by omega, show i.val + 1 ≠ 0 by omega,
+    show i.val + 1 = v ↔ i.val = v - 1 by omega, show i.val + 1 = v + 1 ↔ i.val = v - 1 + 1 by omega,
+    show i.val + 1 = v + 2 ↔ i.val = v - 1 + 2 by omega, show v - 1 + 1 = v by omega, show v - 1 + 2 = v + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:157:92: warning: This simp argument is unused:
+  show v - 1 + 2 ≠ 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, H0, hg, show (0 : Nat) ≠ n by omega, show v - 1 ≠ 0 by omega, show v - 1 + 1 ≠ 0 by omega,
+    show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show 1 ≠ v + 2 by omega, show i.val + 1 ≠ 0 by omega,
+    show i.val + 1 = v ↔ i.val = v - 1 by omega, show i.val + 1 = v + 1 ↔ i.val = v - 1 + 1 by omega,
+    show i.val + 1 = v + 2 ↔ i.val = v - 1 + 2 by omega, show v - 1 + 1 = v by omega, show v - 1 + 2 = v + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:157:132: warning: This simp argument is unused:
+  show 1 ≠ v + 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, H0, hg, show (0 : Nat) ≠ n by omega, show v - 1 ≠ 0 by omega, show v - 1 + 1 ≠ 0 by omega,
+    show v - 1 + 2 ≠ 0 by omega, show 1 ≠ v by omega, show 1 ≠ v + 2 by omega, show i.val + 1 ≠ 0 by omega,
+    show i.val + 1 = v ↔ i.val = v - 1 by omega, show i.val + 1 = v + 1 ↔ i.val = v - 1 + 1 by omega,
+    show i.val + 1 = v + 2 ↔ i.val = v - 1 + 2 by omega, show v - 1 + 1 = v by omega, show v - 1 + 2 = v + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:157:152: warning: This simp argument is unused:
+  show 1 ≠ v + 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, H0, hg, show (0 : Nat) ≠ n by omega, show v - 1 ≠ 0 by omega, show v - 1 + 1 ≠ 0 by omega,
+    show v - 1 + 2 ≠ 0 by omega, show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show i.val + 1 ≠ 0 by omega,
+    show i.val + 1 = v ↔ i.val = v - 1 by omega, show i.val + 1 = v + 1 ↔ i.val = v - 1 + 1 by omega,
+    show i.val + 1 = v + 2 ↔ i.val = v - 1 + 2 by omega, show v - 1 + 1 = v by omega, show v - 1 + 2 = v + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:157:172: warning: This simp argument is unused:
+  show i.val + 1 ≠ 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, H0, hg, show (0 : Nat) ≠ n by omega, show v - 1 ≠ 0 by omega, show v - 1 + 1 ≠ 0 by omega,
+    show v - 1 + 2 ≠ 0 by omega, show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show 1 ≠ v + 2 by omega,
+    show i.val + 1 = v ↔ i.val = v - 1 by omega, show i.val + 1 = v + 1 ↔ i.val = v - 1 + 1 by omega,
+    show i.val + 1 = v + 2 ↔ i.val = v - 1 + 2 by omega, show v - 1 + 1 = v by omega, show v - 1 + 2 = v + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:157:230: warning: This simp argument is unused:
+  show i.val + 1 = v + 1 ↔ i.val = v - 1 + 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, H0, hg, show (0 : Nat) ≠ n by omega, show v - 1 ≠ 0 by omega, show v - 1 + 1 ≠ 0 by omega,
+    show v - 1 + 2 ≠ 0 by omega, show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show 1 ≠ v + 2 by omega,
+    show i.val + 1 ≠ 0 by omega, show i.val + 1 = v ↔ i.val = v - 1 by omega,
+    show i.val + 1 = v + 2 ↔ i.val = v - 1 + 2 by omega, show v - 1 + 1 = v by omega, show v - 1 + 2 = v + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:157:268: warning: This simp argument is unused:
+  show i.val + 1 = v + 2 ↔ i.val = v - 1 + 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, H0, hg, show (0 : Nat) ≠ n by omega, show v - 1 ≠ 0 by omega, show v - 1 + 1 ≠ 0 by omega,
+    show v - 1 + 2 ≠ 0 by omega, show 1 ≠ v by omega, show 1 ≠ v + 1 by omega, show 1 ≠ v + 2 by omega,
+    show i.val + 1 ≠ 0 by omega, show i.val + 1 = v ↔ i.val = v - 1 by omega,
+    show i.val + 1 = v + 1 ↔ i.val = v - 1 + 1 by omega, show v - 1 + 1 = v by omega, show v - 1 + 2 = v + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:169:95: warning: This simp argument is unused:
+  show (1 : Fin 3) = 1 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', spineD, show (1 : Fin 3) ≠ 0 by decide, show (2 : Fin 3) ≠ 0 by decide, if_false,
+    if_true, show (1 : Fin 3) ≠ 2 by decide, and_false, show (2 : Fin 3) = 2 from rfl, show (2 : Fin 3) ≠ 1 by decide,
+    and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:169:166: warning: This simp argument is unused:
+  show (2 : Fin 3) = 2 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', spineD, show (1 : Fin 3) ≠ 0 by decide, show (2 : Fin 3) ≠ 0 by decide, if_false,
+    show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide, and_false, show (2 : Fin 3) ≠ 1 by decide,
+    and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:170:32: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySpineEdges.lean:170:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySpineEdges.lean:180:38: warning: This simp argument is unused:
+  show (1 : Fin 3) ≠ 0 by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', baseD, spineD, if_false, show (1 : Fin 3) = 1 from rfl, if_true,
+    show (1 : Fin 3) ≠ 2 by decide, and_false, show (2 : Fin 3) ≠ 0 by decide, show (2 : Fin 3) = 2 from rfl,
+    show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:180:74: warning: This simp argument is unused:
+  show (1 : Fin 3) = 1 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', baseD, spineD, show (1 : Fin 3) ≠ 0 by decide, if_false, if_true,
+    show (1 : Fin 3) ≠ 2 by decide, and_false, show (2 : Fin 3) ≠ 0 by decide, show (2 : Fin 3) = 2 from rfl,
+    show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:180:100: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', baseD, spineD, show (1 : Fin 3) ≠ 0 by decide, if_false,
+    show (1 : Fin 3) = 1 from rfl, show (1 : Fin 3) ≠ 2 by decide, and_false, show (2 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) = 2 from rfl, show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:180:108: warning: This simp argument is unused:
+  show (1 : Fin 3) ≠ 2 by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', baseD, spineD, show (1 : Fin 3) ≠ 0 by decide, if_false,
+    show (1 : Fin 3) = 1 from rfl, if_true, and_false, show (2 : Fin 3) ≠ 0 by decide, show (2 : Fin 3) = 2 from rfl,
+    show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:180:135: warning: This simp argument is unused:
+  and_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', baseD, spineD, show (1 : Fin 3) ≠ 0 by decide, if_false,
+    show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide, show (2 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) = 2 from rfl, show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:180:172: warning: This simp argument is unused:
+  show (2 : Fin 3) = 2 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [editAt, E, E', baseD, spineD, show (1 : Fin 3) ≠ 0 by decide, if_false,
+    show (1 : Fin 3) = 1 from rfl, if_true, show (1 : Fin 3) ≠ 2 by decide, and_false, show (2 : Fin 3) ≠ 0 by decide,
+    show (2 : Fin 3) ≠ 1 by decide, and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySpineEdges.lean:181:32: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySpineEdges.lean:181:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'QuaternarySpineEdges.startA' depends on axioms: [propext, Quot.sound]
+'QuaternarySpineEdges.endC' depends on axioms: [propext, Classical.choice, Quot.sound]
