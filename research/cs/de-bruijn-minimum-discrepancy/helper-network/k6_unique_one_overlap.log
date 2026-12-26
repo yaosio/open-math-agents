@@ -1,0 +1,4 @@
+All-length NFA overlap checks 1694 bad 0 []
+Residual direct-star cross checks 2268 bad 7 [('W10', 'D3a(1, 0, 0)', 0, False), ('W10', 'D3a(1, 1, 0)', 0, False), ('W10', 'D3a(1, 1, 1)', 0, False), ('W10', 'D3a(1, 2, 0)', 0, False), ('W10', 'D3a(1, 2, 1)', 0, False), ('W10', 'D3a(1, 2, 2)', 0, False), ('V1', 'D3b1', 3, True)]
+internal 760 bad 0 []
+others 3732 bad 4 [('pair5', 'O3', 0, True), ('pair5', 'Y', 0, True), ('pair1', 'O2', 5, True), ('H', 'U', 3, True)]

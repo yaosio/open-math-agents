@@ -1,0 +1,4 @@
+8 30 tails 22248 states all successor/buffer/cycle checks PASS
+9 30 tails 27459 states all successor/buffer/cycle checks PASS
+11 30 tails 39501 states all successor/buffer/cycle checks PASS
+15 30 tails 70065 states all successor/buffer/cycle checks PASS

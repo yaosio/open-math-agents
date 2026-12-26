@@ -1,0 +1,3 @@
+All-length NFA overlap checks 1694 bad 0 []
+Residual direct-star cross checks 2268 bad 7 [('W10', 'D3a(1, 0, 0)', 0, False), ('W10', 'D3a(1, 1, 0)', 0, False), ('W10', 'D3a(1, 1, 1)', 0, False), ('W10', 'D3a(1, 2, 0)', 0, False), ('W10', 'D3a(1, 2, 1)', 0, False), ('W10', 'D3a(1, 2, 2)', 0, False), ('V1', 'D3b1', 3, True)]
+2cube policy-stage overlap 2436 bad 0 []
