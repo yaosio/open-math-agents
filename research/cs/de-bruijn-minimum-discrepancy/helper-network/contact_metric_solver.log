@@ -1,0 +1,7 @@
+case 0 {'status': 2, 'contacts': 468, 'elapsed': 0.032659295000485145}
+case 1 {'status': 2, 'contacts': 480, 'elapsed': 4.91285032399901}
+case 2 {'status': 2, 'contacts': 474, 'elapsed': 0.020746744001371553}
+case 3 {'status': 0, 'contacts': 462, 'elapsed': 0.02977593700052239}
+case 4 {'status': 0, 'contacts': 414, 'elapsed': 0.055488740999862785}
+case 5 {'status': 0, 'contacts': 438, 'elapsed': 0.031731945997307776}
+case 6 {'status': 2, 'contacts': 480, 'elapsed': 0.29789213399999426}

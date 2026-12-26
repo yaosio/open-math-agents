@@ -180,3 +180,101 @@ Small bounded pilots on other alphabets, with fixed (cyclic where possible)
 These are **not** negative results for the general conjecture, or even for
 every metric in the lift construction. They motivate stronger structural
 balance conditions before any larger search.
+
+## 6. Necessary cyclic-average presolver
+
+If W admits an integer common metric d for *all* translates, averaging d
+under all simultaneous cyclic label shifts gives a cyclic rational metric
+d̄ with denominator dividing k. All common-box inequalities are linear
+and invariant under this permutation (since every translate was required),
+so d̄ is also feasible. This is a necessary test, not a sufficient substitute
+for the original integer metric and height-compatible contacts.
+
+Write v[r] = k*d̄_(0,r). The finite possibilities satisfy v[0]=0,
+v[r]+v[k−r]=nk, and cyclic triangle inequalities
+v[(a+b) mod k]≤v[a]+v[b]. For even k, the antipode has distance n/2,
+possibly fractional. The base-prefix integer height constraints reduce to
+
+    ceil((v[b]−v[a]−v[(b−a) mod k])/k) ≤ c_a−c_b
+        ≤ floor((nk+v[b]−v[a]−v[(b−a) mod k])/k).
+
+Enumerate the height states reachable from zero, using a representative
+with c_0=0. The pure-0 start forces every other coordinate into [-n,0],
+so there are at most (n+1)^(k−1). Retain only those also able to return
+to zero. Every balanced W is a closed walk in this SCC. For n=3, inspect
+every three-step emission path, including paths through the zero height.
+Each required difference pair must occur in at least one such triple.
+Additionally it must be possible to assign each difference pair to an
+allowed first emitted letter, with capacity k for each letter (the same
+argument applies independently to the second and third letters). This
+is a capacitated Hall matching condition with elementary exact augmenting
+path verification.
+
+The exact presolver `agent_difference_presolve.py` checked all 45 distinct
+rounded cyclic-average boxes for k=6; four fail Hall matching, 41 survive,
+about 0.19 seconds. All 25 boxes for k=5 survive. Simple cyclic k7 and
+antipodal-average k8 boxes pass, with 211 and 204 reachable/co-reachable
+height states respectively. Thus missing triples and Hall pruning do not
+in themselves close larger cases.
+
+For a tighter necessary model, form vertices (height, next two letters).
+A triple (a,b,c) at height H is an arc from (H,a,b) to (H+e_a,b,c),
+with the height updates taken in the count quotient. Retain exactly one
+edge with each **difference pair** label ((b−a),(c−b)) and balance every
+vertex. Connected selected support yields a balanced W in the relaxed
+common box by Euler traversal. The actual integer metric and colored
+contacts remain necessary checks. The k6 antipodal-average graph has just
+58 height states, 390 augmented vertices and 1,062 arcs, with 36 required
+labels; simple k7 has 211/2,394/8,442, k8 average 204/2,210/7,245.
+The bounded discovery model is in `agent_difference_circulation.py`.
+
+## 7. Prior literature and novelty scope
+
+The underlying cyclic difference homomorphism and lifting/cross-joining
+construction are **not new**. See Alhakim and Nouiehed,
+[Stretching de Bruijn sequences (2017)](https://scholarworks.aub.edu.lb/items/c4bea9e0-88a5-4b50-acd4-20986cd86213),
+which extends Lempel's graph homomorphism and joins inverse cycles;
+and Nellore and Ward,
+[Arbitrary-Length Analogs to de Bruijn Sequences (CPM 2022)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol223-cpm2022/LIPIcs.CPM.2022.9/LIPIcs.CPM.2022.9.pdf).
+The candidate contribution here is specializing that established lift to
+minimum discrepancy: balanced integration, pure-run-forced common-box
+offsets, exact count-height contacts, cyclic metric averaging, and the
+finite SCC/Hall and difference-label circulation presolvers. Novelty of
+these discrepancy-specific refinements has not been established by a
+comprehensive literature review.
+
+## 8. Exact LP cuts and bounded integer pilot for k=6
+
+The balance-and-label circulation relaxation has equations A x=b, x≥0.
+A dual vector Y with integer coefficients satisfying
+
+    Y_s − Y_t + Y_label ≥ 0   for every allowed arc (s,t,label),
+    Σ_label Y_label < 0
+
+is an exact infeasibility witness by summing the inequalities. The floating
+LP solver only discovers approximate witnesses; multiply/round the dual
+and raise all label coefficients by the maximum exact negative slack,
+then require the label sum to remain strictly negative. The verifier uses
+only integer arithmetic and regenerates every arc and every rounded metric.
+
+The full k6 sweep certified 22 of 45 rounded averaged boxes infeasible.
+Requiring the unique all-zero difference pair to occur exactly at the
+anchored pure-0 triple (height zero, upcoming pair 00) certifies 24 of 45.
+Both sweeps took about three seconds each. Exact replay:
+
+    python agent_difference_lp_audit.py replay agent-difference-lp-audit-6.json
+    python agent_difference_lp_audit.py replay agent-difference-lp-audit-6-anchor.json
+
+The remaining 21 averaged boxes reduce to 11 representatives under
+alphabet inversion a↦−a: W, difference labels and metrics invert together.
+A small integer-flow pilot with two seconds per representative (including
+conditional subtour cuts if required) reported infeasible for two boxes
+and timed out for nine, finding no selected circulation. The two floating
+solver negatives do not have machine-checkable proof logs and must not be
+counted as rigorous exclusions. No candidate reached the connectivity
+stage. Files `agent_difference_integer_pilot.py` and
+`agent-difference-integer-pilot-6.json` preserve the exact scope and outcomes.
+
+The remaining approach is mathematically plausible but not yet established
+for k≥6. It is not a full obstruction to optimal discrepancy, even if all
+45 boxes of this particular balanced difference-lift class are excluded.
