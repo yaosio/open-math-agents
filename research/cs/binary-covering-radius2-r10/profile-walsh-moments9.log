@@ -1,0 +1,25 @@
+9-0.txt.profiles 0 feasible 1737
+9-0.txt.profiles 1 feasible 716
+9-0.txt.profiles 2 feasible 177
+9-0.txt.profiles 3 feasible 120
+9-1.txt.profiles 0 EXCLUDED [8, 8, 8, 1, 7, 1, 7, 2, 8] dual [0, -1920, 0, -7680, 0, 456, 0, -5056, 33459, 0, 0, 0, 0, 0, 212, 0, 0, 0, 384, 0, 0, 0, 133836, 0] check -1752576
+9-1.txt.profiles 1 EXCLUDED [8, 8, 8, 1, 7, 1, 8, 1, 8] dual [0, 0, 0, 0, 0, 0, 0, 64, 0, 4, 0, 0, 0, 0, 0, 0, 4, 0, 1, 0, 0, 0, 0, 0] check -5376
+9-1.txt.profiles 2 EXCLUDED [8, 8, 8, 2, 6, 2, 6, 3, 7] dual [0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] check -448
+9-1.txt.profiles 3 feasible 71
+9-1.txt.profiles 4 feasible 35
+9-1.txt.profiles 5 feasible 89
+9-1.txt.profiles 6 feasible 134
+9-1.txt.profiles 7 feasible 92
+9-1.txt.profiles 8 feasible 38
+9-1.txt.profiles 9 feasible 597
+9-1.txt.profiles 10 feasible 559
+9-1.txt.profiles 11 feasible 441
+9-1.txt.profiles 12 feasible 237
+9-1.txt.profiles 13 feasible 327
+9-1.txt.profiles 14 feasible 218
+9-1.txt.profiles 15 feasible 23
+9-1.txt.profiles 16 feasible 377
+9-1.txt.profiles 17 feasible 243
+9-1.txt.profiles 18 feasible 105
+9-1.txt.profiles 19 EXCLUDED [10, 8, 8, 3, 5, 3, 5, 3, 5] dual [-18, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0] check -5504
+9-1.txt.profiles 20 feasible 1008

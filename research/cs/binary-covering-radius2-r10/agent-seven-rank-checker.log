@@ -1,0 +1,7 @@
+rank 4 nonlinear complements Counter({13: 416, 22: 288}) nodes 57859
+rank4 low1 edges 96 triangles 0
+rank4 low2 edges 13920 triangles 85248 additional companions hist Counter({0: 85248})
+rank 5 nonlinear complements Counter({13: 36, 22: 12}) nodes 5197
+rank5 edges 228 triangles 0 max mutual sum 52
+rank 6 nonlinear complements Counter() nodes 589
+PASS secs 19.866190195083618

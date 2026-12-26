@@ -1,0 +1,24 @@
+case 64 0 0 DONE best 0 nodes 0
+case 64 0 1 DONE best 0 nodes 0
+case 64 1 0 DONE best 0 nodes 0
+case 64 1 1 DONE best 0 nodes 0
+best 110 / 147 ids 10 84 1 17 29 93 94 
+best 115 / 147 ids 10 84 1 17 29 93 95 
+best 117 / 147 ids 10 84 1 17 29 93 96 
+best 120 / 147 ids 10 84 1 17 29 93 107 
+best 121 / 147 ids 10 84 1 17 29 93 129 
+best 122 / 147 ids 10 84 1 19 30 112 115 
+best 123 / 147 ids 10 84 1 19 61 137 141 
+best 124 / 147 ids 10 84 1 19 71 95 101 
+best 125 / 147 ids 10 84 1 19 107 113 120 
+best 126 / 147 ids 10 84 1 21 97 109 119 
+case 65 0 0 DONE best 126 nodes 9317
+case 65 0 1 DONE best 126 nodes 37158
+best 127 / 147 ids 10 84 17 26 36 123 128 
+best 129 / 147 ids 10 84 17 26 72 97 123 
+case 65 1 0 DONE best 129 nodes 113313
+case 65 1 1 DONE best 129 nodes 213454
+case 1 0 0 DONE best 129 nodes 213454
+case 1 0 1 DONE best 129 nodes 213454
+case 1 1 0 DONE best 129 nodes 213454
+case 1 1 1 DONE best 129 nodes 213454

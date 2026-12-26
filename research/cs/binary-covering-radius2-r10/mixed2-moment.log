@@ -1,0 +1,38 @@
+(1, 4, 5, 6) 32 NO ([-3, 3, 1, 3, 0, -3, -1, -1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0], -8, 0)
+(1, 5, 4, 6) 42 not excluded None
+(1, 5, 5, 5) 72 not excluded None
+(1, 6, 4, 5) 29 not excluded None
+(2, 3, 4, 7) 35 not excluded None
+(2, 3, 5, 6) 49 not excluded None
+(2, 4, 3, 7) 32 not excluded None
+(2, 4, 4, 6) 76 not excluded None
+(2, 4, 5, 5) 97 not excluded None
+(2, 5, 3, 6) 36 not excluded None
+(2, 5, 4, 5) 92 not excluded None
+(2, 6, 3, 5) 35 not excluded None
+(2, 6, 4, 4) 81 not excluded None
+(2, 7, 3, 4) 30 not excluded None
+(2, 8, 3, 3) 10 NO ([-1, 0, 0, 1, 1, -1, -1, 1, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0], -54, 0)
+(3, 3, 3, 7) 74 not excluded None
+(3, 3, 4, 6) 109 not excluded None
+(3, 3, 5, 5) 90 not excluded None
+(3, 4, 2, 7) 9 NO ([-1, 1, -1, -1, 1, -1, -1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0], -72, 0)
+(3, 4, 3, 6) 87 not excluded None
+(3, 4, 4, 5) 94 not excluded None
+(3, 5, 2, 6) 46 not excluded None
+(3, 5, 3, 5) 90 not excluded None
+(3, 5, 4, 4) 104 not excluded None
+(3, 6, 2, 5) 24 not excluded None
+(3, 6, 3, 4) 93 not excluded None
+(3, 7, 3, 3) 70 not excluded None
+(4, 4, 2, 6) 75 not excluded None
+(4, 4, 3, 5) 100 not excluded None
+(4, 5, 1, 6) 28 not excluded None
+(4, 5, 2, 5) 87 not excluded None
+(4, 5, 3, 4) 98 not excluded None
+(4, 6, 2, 4) 52 not excluded None
+(4, 6, 3, 3) 73 not excluded None
+(5, 5, 0, 6) 25 not excluded None
+(5, 5, 1, 5) 59 not excluded None
+(5, 5, 2, 4) 88 not excluded None
+(5, 5, 3, 3) 69 not excluded None

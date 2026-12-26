@@ -12,3 +12,12 @@ Current substantial independent mathematical reductions:
 
 Further work: constructive approaches that leave old geometric patterns; no enormous brute force. Archive exact scripts, hypotheses and caps. Public claim only after an independently verified valid code, do not confuse 7-hole seed with answer.
 - Quotient9 profile (eight size-four fibers over H=F₂³ and one exterior size18) is **fully excluded**, even nonlinear four-sets, through independent Fourier flat-spectrum and affine-direction-span arguments. This is one of 25 capacity-feasible size9 profiles, not all of size9. See collision-tail report when archived.
+
+## 18:35 UTC progress
+- Support 6, 7, and 8 **all excluded**, so every 6-dimensional subspace has at least 9 occupied quotient cosets. See agent-eight-support-obstruction.md (exact K2,2 replay), agent-seven-support-obstruction.md. Cubic APN graph intersection at most29, by a direct matching argument.
+- Independent profile enumeration audit passed 2,286 rows, 226 residual exact comparisons; canonical support10=317 occupancy profiles, support11=1940.
+- Four of the 21 profiles of 9-1 excluded by signed Fourier vector enumeration and exact Parseval Farkas dual certificates. Other profile9-0 (4^8,18) excluded by separate theorem.
+- Scalar order3 F4 five-dimensional architecture fully excluded based on hyperplane i8 replay and complete cap lower bound; mixed regular order3 further exact moment certificates.
+- Universal improvement: 45 columns impossible by hyperplane crossing-capacity and parity double count; hence at least46 columns. Current literature appears to quote45, not a novelty guarantee. This is not the requested positive target.
+
+- Walsh-moment filter: 4/25 canonical support9 and 52/317 canonical support10 numeric profiles rigorously excluded by exact integer dual certificates. Enumeration 0.075s and 4.5s respectively, LP and exact dual checks ~4s combined. See quotient-walsh-method.md.

@@ -1,0 +1,13 @@
+10-0.txt stabilizer 384 profiles 218 exact independent residual controls 19
+10-1.txt stabilizer 48 profiles 43 exact independent residual controls 25
+10-2.txt stabilizer 720 profiles 56 exact independent residual controls 32
+11-0.txt stabilizer 192 profiles 1245 exact independent residual controls 32
+11-1.txt stabilizer 120 profiles 695 exact independent residual controls 32
+7-0.txt impossible missing difference
+7-1.txt stabilizer 72 profiles 2 exact independent residual controls 12
+8-0.txt impossible missing difference
+8-1.txt impossible missing difference
+8-2.txt stabilizer 32 profiles 2 exact independent residual controls 14
+9-0.txt stabilizer 1344 profiles 4 exact independent residual controls 16
+9-1.txt stabilizer 48 profiles 21 exact independent residual controls 32
+9-2.txt stabilizer 72 profiles 0 exact independent residual controls 12

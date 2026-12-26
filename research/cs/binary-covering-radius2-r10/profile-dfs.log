@@ -1,0 +1,11 @@
+radius2/profilecases/7-0.txt impossible no difference
+radius2/profilecases/7-1.txt uniqueEdges 9 nodes 21 canonicalProfiles 2 capped 0 sec 8.1403e-05
+radius2/profilecases/8-0.txt impossible no difference
+radius2/profilecases/8-1.txt impossible no difference
+radius2/profilecases/8-2.txt uniqueEdges 4 nodes 36 canonicalProfiles 2 capped 0 sec 0.000127502
+radius2/profilecases/9-0.txt uniqueEdges 8 nodes 63 canonicalProfiles 4 capped 0 sec 0.00171255
+radius2/profilecases/9-1.txt uniqueEdges 2 nodes 6816 canonicalProfiles 21 capped 0 sec 0.0152956
+radius2/profilecases/9-2.txt uniqueEdges 0 nodes 5869 canonicalProfiles 0 capped 0 sec 0.00817716
+radius2/profilecases/10-0.txt uniqueEdges 0 nodes 57117 canonicalProfiles 218 capped 0 sec 0.731641
+radius2/profilecases/10-1.txt uniqueEdges 0 nodes 58305 canonicalProfiles 43 capped 0 sec 0.190105
+radius2/profilecases/10-2.txt uniqueEdges 0 nodes 33386 canonicalProfiles 56 capped 0 sec 0.575926

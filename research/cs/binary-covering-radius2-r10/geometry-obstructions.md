@@ -205,3 +205,39 @@ additional points. Every placement of the two extra points
 and every graph function, including nonlinear ones, is excluded.
 The odd scalar lemma is exact, not a computational observation.
 This does not exclude other architectures or unrestricted 49-column codes.
+
+## 3. Strengthen cubic APN proximity to at most 29
+
+Suppose a 50-point difference basis contains exactly 30 graph
+points, with 20 extras E. Pick an omitted graph point g. In the
+preceding hole accounting, let h count extras e such that e+g is
+a hole, and p count pairs of distinct extras whose sum is in
+D=(G+G)\{0}. The actual basis loses those h cross representations
+and wastes those p pair representations (the latter do not touch
+holes). Hence
+
+    h+p ≤ 20·17+C(20,2)−527 = 3.
+
+Each of the other 20−h extras determines a unique unordered
+pair {u,v} of distinct graph points with u+v=e+g.
+Uniqueness holds by the APN derivative calculation. Neither endpoint
+equals g, since that would imply e∈G. These pairs are distinct
+edges on the 31 vertices of G\{g}, because distinct extras have
+distinct e+g. Two edges sharing a vertex imply the corresponding
+extras sum to a graph pair, i.e. an element of D. Therefore the
+number of unordered intersecting edge pairs is at most p.
+
+For vertex degrees d_v, that number equals Σ_v C(d_v,2),
+and C(d_v,2)≥d_v−1 for each d_v>0. Thus
+
+    p ≥ 2(20−h)−31 = 9−2h.
+
+Combining gives 9≤2h+p≤2(h+p)≤6, contradiction.
+A difference basis containing ≥31 graph vertices was excluded in
+Section 1, so the intersection is at most29. The same assertion
+holds for any affine image of G, since affine maps preserve the
+difference-basis property (apply their inverses to translate the
+graph and basis simultaneously).
+
+Limit: at 29 graph points, 21 extras allow 40 wasted
+representations, so the same degree estimate no longer closes.

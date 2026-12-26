@@ -3,8 +3,8 @@ Layer inventory F2^2, projective directions PG(3,4). All fixed syndromes free.
 Layer0 is union of same-layer secant hulls; other layers mixed secants plus all selected dirs.
 Canonical first rank4 layer with basis; prune four quotient-layer monotonic excess budgets.
 """
-from pg4_i8 import PTS,IDX,NORM,LINE,I2P,ALL,BASIS,cover,add,monomial_maps,bits
-from itertools import combinations
+from pg4_i8 import PTS,IDX,NORM,SCL,LINE,I2P,ALL,BASIS,cover,add,monomial_maps,bits
+from itertools import combinations, permutations, product
 from collections import Counter
 import numpy as np,time,argparse,pathlib,json,math
 
@@ -15,6 +15,20 @@ def cross(P,Q):
         for q in Q:
             C|=I2P[p] if p==q else LINE[p][q]^(I2P[p]|I2P[q])
     return C
+
+def full_stabilizer(S):
+    target=set(S);maps=[]
+    def apply(x,cols):
+        z=0
+        for i,c in enumerate(cols):z^=SCL[(x>>(2*i))&3][c]
+        return IDX[NORM[z]] if z else -1
+    for q in permutations(S,4):
+        raw=[PTS[i]for i in q]
+        for ss0 in product((1,2,3),repeat=3):
+            ss=(1,)+ss0;cols=[SCL[s][x]for s,x in zip(ss,raw)]
+            if {apply(PTS[p],cols)for p in S}!=target:continue
+            maps.append([apply(p,cols)for p in PTS])
+    return np.array(maps,dtype=np.uint8)
 
 def verify(layers):
     from pg4_i8 import SCL
@@ -65,7 +79,7 @@ class Search:
             if self.nodes%1000==0 and self.stop():return False
             if not self.check_partial(Ls+[S]):return True
             if len(S)==self.n[j]:
-                H=PG[np.all(np.sort(PG[:,S],axis=1)==np.array(sorted(S)),axis=1)]if S else PG
+                H=full_stabilizer(S) if j==0 else PG[np.all(np.sort(PG[:,S],axis=1)==np.array(sorted(S)),axis=1)]if S else PG
                 return layer(Ls+[S],H)
             for p in range(last+1,85):
                 if p in S or G[:,p].min()!=p:continue
