@@ -1,0 +1,47 @@
+locked 9 of 42 embeddings 13 vars 3488 edges 3673
+8 6 CAP [9, 0, 8, 1, 0, 120000] sec 5.276
+locked 9 of 42 embeddings 13 vars 3120 edges 3322
+8 5 CAP [9, 0, 8, 1, 0, 120000] sec 10.342
+locked 9 of 42 embeddings 12 vars 3120 edges 3322
+8 10 CAP [9, 0, 8, 1, 0, 120000] sec 14.13
+locked 19 of 42 embeddings 32 vars 3630 edges 3840
+8 21 CAP [19, 0, 17, 2, 0, 120000] sec 20.357
+locked 19 of 42 embeddings 37 vars 4290 edges 4472
+8 22 CAP [19, 0, 17, 2, 0, 120000] sec 27.89
+locked 19 of 42 embeddings 40 vars 4290 edges 4472
+8 26 CAP [19, 0, 17, 2, 0, 120000] sec 39.515
+locked 1 of 42 embeddings 1 vars 2172 edges 2412
+8 1 UNSAT [1, 0, 1, 0, 27, 991] sec 40.001
+locked 1 of 42 embeddings 1 vars 2172 edges 2412
+8 2 UNSAT [1, 0, 1, 0, 29, 1296] sec 40.652
+8 0 missing-label [] sec 40.706
+locked 1 of 42 embeddings 1 vars 2172 edges 2412
+8 levels111112 UNSAT [1, 0, 1, 0, 14, 665] sec 41.317
+locked 1 of 42 embeddings 1 vars 2172 edges 2412
+8 levels111121 UNSAT [1, 0, 1, 0, 12, 628] sec 41.966
+locked 1 of 42 embeddings 1 vars 2172 edges 2412
+8 levels111211 UNSAT [1, 0, 1, 0, 30, 387] sec 42.276
+locked 21 of 42 embeddings 29 vars 4212 edges 4402
+8 levels11122 CAP [21, 0, 19, 2, 0, 120000] sec 53.004
+locked 1 of 42 embeddings 1 vars 2172 edges 2412
+8 levels112111 UNSAT [1, 0, 1, 0, 24, 848] sec 53.442
+locked 19 of 42 embeddings 27 vars 4165 edges 4309
+8 levels11212 CAP [19, 0, 17, 2, 0, 120000] sec 60.489
+locked 21 of 42 embeddings 29 vars 4212 edges 4402
+8 levels11221 CAP [21, 0, 19, 2, 0, 120000] sec 67.888
+locked 38 of 42 embeddings 139 vars 8985 edges 9035
+8 levels1123 CAP [38, 0, 33, 5, 0, 120000] sec 105.752
+locked 39 of 42 embeddings 136 vars 8985 edges 9035
+8 levels1132 CAP [39, 0, 33, 6, 0, 120000] sec 155.254
+locked 1 of 42 embeddings 1 vars 2172 edges 2412
+8 levels121111 UNSAT [1, 0, 1, 0, 25, 491] sec 155.679
+locked 18 of 42 embeddings 34 vars 4170 edges 4332
+8 levels12112 CAP [18, 0, 18, 0, 0, 120000] sec 159.75
+locked 19 of 42 embeddings 27 vars 4165 edges 4309
+8 levels12121 CAP [19, 0, 17, 2, 0, 120000] sec 167.87
+locked 38 of 42 embeddings 145 vars 8919 edges 8962
+8 levels1213 CAP [38, 0, 29, 9, 0, 120000] sec 217.663
+locked 21 of 42 embeddings 29 vars 4212 edges 4402
+8 levels12211 CAP [21, 0, 20, 1, 0, 120000] sec 222.941
+locked 38 of 42 embeddings 95 vars 6744 edges 6820
+8 levels1222 CAP [38, 0, 33, 5, 0, 120000] sec 244.507

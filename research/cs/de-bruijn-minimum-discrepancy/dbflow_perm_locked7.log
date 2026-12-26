@@ -1,0 +1,11 @@
+0 84 missing-label [] seconds 0.026
+locked 6 of 30 embeddings 25 vars 1559 edges 1707
+1 104 UNSAT [6, 0, 6, 0, 15, 1271] seconds 0.43
+locked 18 of 30 embeddings 52 vars 2168 edges 2290
+5 116 CAP [18, 0, 18, 0, 0, 80000] seconds 2.092
+locked 18 of 30 embeddings 53 vars 2168 edges 2290
+10 116 CAP [18, 0, 18, 0, 0, 80000] seconds 3.876
+locked 25 of 30 embeddings 88 vars 2403 edges 2522
+21 120 CAP [25, 0, 24, 1, 0, 80000] seconds 6.875
+locked 18 of 30 embeddings 60 vars 2472 edges 2580
+6 122 SAT [18, 0, 18, 0, 0, 9647] seconds 8.82

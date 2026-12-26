@@ -1,0 +1,5 @@
+'FiniteDB3x5.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m26.511s
+user	0m33.133s
+sys	0m4.866s
