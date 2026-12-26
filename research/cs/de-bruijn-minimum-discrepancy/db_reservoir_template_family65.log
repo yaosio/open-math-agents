@@ -1,0 +1,236 @@
+lift option domains [[0], [2, 14], [4, 20, 24], [12, 60, 72], [14, 74], [15, 75, 79], [20, 25, 118], [22, 100, 112, 120], [24, 80, 118], [62, 199, 264, 276], [82, 177, 284, 314]]
+union size 28
+try 0 (0, 2, 4, 12, 14, 15, 20, 22, 24, 25, 60, 62, 72, 74, 75, 79, 80, 82, 100, 112, 118, 120, 177, 199, 264, 276, 284, 314)
+reservoir core 6 5 5 [0, 2] bad 1 core 28 of 527 states 825
+buffer placements 63990 -> 29820 reduction 2.146 pure 1
+component cover 1 components 1 reachable touch
+cnf 78841 154945 nondefault 955
+result None conflicts 20000 sec 11.987110989997745
+finished best 0 of 527
+try 1 (0, 2, 4, 12, 14, 15, 20, 22, 24, 25, 60, 62, 74, 79, 80, 82, 100, 177, 199)
+reservoir core 6 5 5 [0, 2] bad 1 core 19 of 527 states 555
+buffer placements 39590 -> 18115 reduction 2.185 pure 1
+component cover 1 components 1 reachable touch
+cnf 47081 89604 nondefault 495
+result None conflicts 20000 sec 5.999089197997819
+finished best 0 of 527
+try 2 (0, 2, 4, 12, 14, 15, 22, 24, 25, 62, 74, 80, 82, 118, 120, 177, 276)
+reservoir core 6 5 5 [0, 2] bad 1 core 17 of 527 states 495
+buffer placements 35155 -> 15755 reduction 2.231 pure 1
+component cover 1 components 1 reachable touch
+cnf 40326 77306 nondefault 425
+model 3 cycles 10 conflicts 17219
+model 5 cycles 9 conflicts 17317
+model 6 cycles 9 conflicts 17376
+model 7 cycles 8 conflicts 17376
+model 8 cycles 9 conflicts 17377
+model 9 cycles 9 conflicts 17380
+model 10 cycles 8 conflicts 17381
+model 11 cycles 9 conflicts 17382
+model 12 cycles 8 conflicts 17383
+model 13 cycles 9 conflicts 17385
+model 14 cycles 8 conflicts 17386
+model 15 cycles 8 conflicts 17396
+model 17 cycles 9 conflicts 17397
+model 19 cycles 10 conflicts 17398
+model 20 cycles 9 conflicts 17399
+model 22 cycles 9 conflicts 17559
+model 23 cycles 8 conflicts 17560
+model 25 cycles 9 conflicts 17561
+model 26 cycles 9 conflicts 17562
+model 27 cycles 9 conflicts 17570
+model 29 cycles 9 conflicts 17652
+model 30 cycles 8 conflicts 17653
+model 31 cycles 9 conflicts 17654
+model 33 cycles 10 conflicts 17655
+model 34 cycles 9 conflicts 17656
+model 35 cycles 8 conflicts 17657
+model 36 cycles 9 conflicts 17658
+model 37 cycles 10 conflicts 17659
+model 38 cycles 10 conflicts 17662
+model 39 cycles 9 conflicts 17663
+model 40 cycles 8 conflicts 17664
+model 41 cycles 9 conflicts 17665
+model 43 cycles 10 conflicts 17666
+model 44 cycles 11 conflicts 17667
+model 45 cycles 10 conflicts 17668
+model 46 cycles 9 conflicts 17669
+model 47 cycles 8 conflicts 17672
+model 48 cycles 9 conflicts 17673
+model 49 cycles 10 conflicts 17674
+model 50 cycles 9 conflicts 17675
+model 51 cycles 10 conflicts 17676
+model 52 cycles 9 conflicts 17677
+model 53 cycles 8 conflicts 17678
+model 54 cycles 9 conflicts 17679
+model 55 cycles 8 conflicts 17680
+model 56 cycles 9 conflicts 17681
+model 57 cycles 8 conflicts 17682
+model 58 cycles 9 conflicts 17683
+model 59 cycles 8 conflicts 17684
+model 60 cycles 9 conflicts 17685
+model 61 cycles 8 conflicts 17686
+model 62 cycles 9 conflicts 17687
+model 66 cycles 9 conflicts 17752
+model 67 cycles 9 conflicts 17754
+model 68 cycles 10 conflicts 17755
+model 69 cycles 10 conflicts 17761
+model 70 cycles 10 conflicts 17762
+model 72 cycles 10 conflicts 17783
+model 74 cycles 9 conflicts 17793
+model 75 cycles 9 conflicts 17848
+model 76 cycles 10 conflicts 17858
+model 78 cycles 10 conflicts 17871
+model 79 cycles 9 conflicts 17873
+model 80 cycles 10 conflicts 17874
+model 81 cycles 9 conflicts 17883
+model 82 cycles 10 conflicts 17884
+model 83 cycles 9 conflicts 17885
+model 85 cycles 10 conflicts 17886
+model 86 cycles 9 conflicts 17887
+model 87 cycles 8 conflicts 17888
+model 88 cycles 9 conflicts 17889
+model 89 cycles 8 conflicts 17890
+model 91 cycles 8 conflicts 17896
+model 92 cycles 9 conflicts 17897
+model 93 cycles 10 conflicts 17898
+model 94 cycles 9 conflicts 17899
+model 95 cycles 8 conflicts 17900
+model 96 cycles 9 conflicts 17901
+model 97 cycles 10 conflicts 17902
+model 98 cycles 9 conflicts 17903
+finished best 0 of 527
+try 3 (0, 2, 4, 12, 14, 15, 20, 22, 25, 60, 62, 74, 80, 82, 112, 177, 264)
+reservoir core 6 5 5 [0, 2] bad 1 core 17 of 527 states 495
+buffer placements 35920 -> 15970 reduction 2.249 pure 1
+component cover 1 components 1 reachable touch
+cnf 41476 78936 nondefault 425
+result None conflicts 20002 sec 6.545665129000554
+finished best 0 of 527
+try 4 (0, 2, 4, 12, 14, 15, 20, 22, 24, 25, 62, 72, 74, 80, 82, 112, 177, 199)
+reservoir core 6 5 5 [0, 2] bad 1 core 18 of 527 states 525
+buffer placements 38310 -> 16905 reduction 2.266 pure 1
+component cover 1 components 1 reachable touch
+cnf 43856 83895 nondefault 475
+result None conflicts 20000 sec 7.022372725987225
+finished best 0 of 527
+try 5 (0, 2, 4, 12, 14, 15, 20, 22, 25, 62, 72, 74, 79, 80, 82, 100, 177, 264)
+reservoir core 6 5 5 [0, 2] bad 1 core 18 of 527 states 525
+buffer placements 38730 -> 17690 reduction 2.189 pure 1
+component cover 1 components 1 reachable touch
+cnf 46121 87095 nondefault 425
+result None conflicts 20000 sec 6.866530227009207
+finished best 0 of 527
+try 6 (0, 2, 4, 12, 14, 15, 20, 22, 25, 62, 74, 75, 80, 82, 112, 118, 276, 314)
+reservoir core 6 5 5 [0, 2] bad 1 core 18 of 527 states 525
+buffer placements 39115 -> 16910 reduction 2.313 pure 1
+component cover 1 components 1 reachable touch
+cnf 43646 84735 nondefault 495
+result None conflicts 20001 sec 5.942439374004607
+finished best 0 of 527
+try 7 (0, 2, 4, 12, 14, 15, 22, 24, 25, 62, 74, 80, 82, 112, 118, 177, 199)
+reservoir core 6 5 5 [0, 2] bad 1 core 17 of 527 states 495
+buffer placements 35750 -> 15825 reduction 2.259 pure 1
+component cover 1 components 1 reachable touch
+cnf 40661 77686 nondefault 415
+model 2 cycles 9 conflicts 12164
+model 3 cycles 8 conflicts 12225
+result False conflicts 12227 sec 4.0608811150013935
+finished best 0 of 527
+try 8 (0, 2, 4, 12, 14, 15, 22, 24, 25, 62, 74, 75, 80, 82, 100, 177, 276)
+reservoir core 6 5 5 [0, 2] bad 1 core 17 of 527 states 495
+buffer placements 36445 -> 16050 reduction 2.271 pure 1
+component cover 1 components 1 reachable touch
+cnf 41406 78636 nondefault 405
+model 3 cycles 9 conflicts 18901
+model 5 cycles 10 conflicts 19036
+model 6 cycles 11 conflicts 19037
+model 8 cycles 10 conflicts 19304
+model 10 cycles 9 conflicts 19691
+model 11 cycles 10 conflicts 19692
+model 12 cycles 11 conflicts 19698
+model 13 cycles 10 conflicts 19699
+model 15 cycles 10 conflicts 19848
+model 17 cycles 9 conflicts 19851
+model 19 cycles 10 conflicts 19852
+model 20 cycles 9 conflicts 19853
+model 21 cycles 10 conflicts 19854
+model 22 cycles 9 conflicts 19855
+model 23 cycles 10 conflicts 19856
+model 24 cycles 9 conflicts 19857
+model 25 cycles 10 conflicts 19858
+result None conflicts 20000 sec 7.3170105120079825
+finished best 0 of 527
+try 9 (0, 2, 4, 12, 14, 15, 20, 22, 24, 25, 62, 74, 75, 80, 82, 199, 284)
+reservoir core 6 5 5 [0, 2] bad 1 core 17 of 527 states 495
+buffer placements 35220 -> 15190 reduction 2.319 pure 1
+component cover 1 components 1 reachable touch
+cnf 39236 75231 nondefault 455
+result None conflicts 20000 sec 5.078709755995078
+finished best 0 of 527
+try 10 (0, 2, 4, 12, 14, 20, 74, 79, 80, 82, 112, 118, 276)
+reservoir core 6 5 5 [0, 2] bad 1 core 13 of 527 states 375
+buffer placements 26390 -> 11340 reduction 2.327 pure 1
+component cover 1 components 1 reachable touch
+cnf 28471 53490 nondefault 245
+result False conflicts 537 sec 0.07644859900756273
+finished best 0 of 527
+try 11 (0, 2, 4, 14, 15, 25, 72, 74, 80, 120, 177, 264)
+reservoir core 6 5 5 [0, 2] bad 1 core 12 of 527 states 345
+buffer placements 24865 -> 10850 reduction 2.292 pure 1
+component cover 1 components 1 reachable touch
+cnf 27791 50431 nondefault 155
+result False conflicts 128 sec 0.055929425012436695
+finished best 0 of 527
+try 12 (0, 2, 4, 14, 20, 22, 24, 62, 72, 74, 75, 82)
+reservoir core 6 5 5 [0, 2] bad 1 core 12 of 527 states 345
+buffer placements 24790 -> 10200 reduction 2.43 pure 1
+component cover 1 components 1 reachable touch
+cnf 25836 49666 nondefault 275
+result False conflicts 1297 sec 0.147843375991215
+finished best 0 of 527
+try 13 (0, 2, 4, 14, 20, 24, 25, 72, 74, 79, 120, 199, 314)
+reservoir core 6 5 5 [0, 2] bad 1 core 13 of 527 states 375
+buffer placements 26855 -> 11700 reduction 2.295 pure 1
+component cover 1 components 1 reachable touch
+cnf 29736 55370 nondefault 235
+result False conflicts 152 sec 0.043358860988519154
+finished best 0 of 527
+try 14 (0, 2, 4, 12, 14, 15, 20, 74, 112, 118, 199, 284)
+reservoir core 6 5 5 [0, 2] bad 1 core 12 of 527 states 345
+buffer placements 24755 -> 10280 reduction 2.408 pure 1
+component cover 1 components 1 reachable touch
+cnf 26156 48861 nondefault 225
+result False conflicts 253 sec 0.04724121499748435
+finished best 0 of 527
+try 15 (0, 2, 4, 14, 24, 25, 72, 74, 79, 100, 199, 314)
+reservoir core 6 5 5 [0, 2] bad 1 core 12 of 527 states 345
+buffer placements 25480 -> 10895 reduction 2.339 pure 1
+component cover 1 components 1 reachable touch
+cnf 27726 51666 nondefault 205
+result False conflicts 1154 sec 0.12412993800535332
+finished best 0 of 527
+try 16 (0, 2, 4, 14, 20, 62, 72, 74, 79, 80, 82, 100, 118)
+reservoir core 6 5 5 [0, 2] bad 1 core 13 of 527 states 375
+buffer placements 26410 -> 11500 reduction 2.297 pure 1
+component cover 1 components 1 reachable touch
+cnf 28866 54095 nondefault 235
+result False conflicts 766 sec 0.0825738419953268
+finished best 0 of 527
+try 17 (0, 2, 4, 14, 20, 24, 72, 74, 75, 82, 112, 118, 276)
+reservoir core 6 5 5 [0, 2] bad 1 core 13 of 527 states 375
+buffer placements 27395 -> 11320 reduction 2.42 pure 1
+component cover 1 components 1 reachable touch
+cnf 28431 53845 nondefault 265
+result False conflicts 224 sec 0.054203627005335875
+finished best 0 of 527
+try 18 (0, 2, 4, 12, 14, 15, 24, 25, 74, 80, 82, 112, 264)
+reservoir core 6 5 5 [0, 2] bad 1 core 13 of 527 states 375
+buffer placements 26040 -> 10845 reduction 2.401 pure 1
+component cover 1 components 1 reachable touch
+cnf 27561 51465 nondefault 255
+result False conflicts 1124 sec 0.1523166319966549
+finished best 0 of 527
+try 19 (0, 2, 4, 14, 25, 72, 74, 75, 112, 118, 199, 314)
+reservoir core 6 5 5 [0, 2] bad 1 core 12 of 527 states 345
+buffer placements 26620 -> 10980 reduction 2.424 pure 1
