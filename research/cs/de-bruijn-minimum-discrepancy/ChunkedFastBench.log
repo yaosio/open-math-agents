@@ -1,0 +1,5 @@
+'fastbench' depends on axioms: [propext]
+
+real	1m58.712s
+user	1m39.368s
+sys	0m9.854s
