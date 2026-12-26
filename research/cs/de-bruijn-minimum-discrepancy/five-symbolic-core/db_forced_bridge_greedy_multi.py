@@ -1,0 +1,34 @@
+"""Test whether a rooted spanning selection of forced-to-forced marker
+detours can use consistent star colors on every intermediate orbit.
+This is not yet a full core connection or all-order proof."""
+import json,sys,collections,time,random
+def go(n):
+ st=time.perf_counter();m=5**(n-1);F=lambda s:s%m*5+(s//m+1)%5
+ D=json.load(open(f'dbterminal-sparse-{n}-5.json'));B=json.load(open(f'dbforced-bridge-multi-{n}.json'))
+ oid={int(s):-1 for s in D['core']['next']}
+ for o,(s,z) in enumerate(D['ordinary']):
+  a=s
+  while a not in oid:oid[a]=o;a=F(a)
+  assert a==s
+ nodes=set(map(int,B['reps']));adj=collections.defaultdict(list)
+ for x,y,s,r,u,t,p,q in B['edges']:
+  a,b=oid[r],oid[u];assert a not in nodes and b not in nodes
+  adj[x].append((y,a,p,b,q));adj[y].append((x,a,p,b,q))
+ best=0
+ for trial in range(10):
+  rng=random.Random(trial);root=min(nodes)if not trial else rng.choice(sorted(nodes))
+  assigned={};grown={root};order=[root];path=[];bad=0
+  for x in order:
+   cand=adj[x][:];rng.shuffle(cand)
+   for y,a,p,b,q in cand:
+    if y in grown:continue
+    if (a in assigned and assigned[a]!=p) or (b in assigned and assigned[b]!=q):bad+=1;continue
+    assigned[a]=p;assigned[b]=q;grown.add(y);order.append(y);path.append((x,y,a,p,b,q))
+  if len(grown)>best:
+   best=len(grown)
+   print(n,'trial',trial,'root',root,'reached',best,'of',len(nodes),'free connectors',len(assigned),'rejected overlaps',bad,'sec',round(time.perf_counter()-st,3),flush=True)
+   if best==len(nodes):
+    json.dump({'root':root,'bridge_tree':path,'colors':assigned},open(f'dbforced-bridge-greedy-multi-{n}.json','w'))
+    break
+if __name__=='__main__':
+ for n in map(int,sys.argv[1:]):go(n)

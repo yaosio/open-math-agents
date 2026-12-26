@@ -1,1 +1,2 @@
 'FiveWeights.weights_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveWeights.full_period' depends on axioms: [propext, Classical.choice, Quot.sound]
