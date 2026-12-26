@@ -1,0 +1,12 @@
+k 4 n3 vertices 51 arcs 138 sec 0.001
+k 5 n3 vertices 143 arcs 444 sec 0.002
+k 6 n3 vertices 383 arcs 1336 sec 0.003
+k 7 n3 vertices 991 arcs 3844 sec 0.005
+k 8 n3 vertices 2495 arcs 10688 sec 0.011
+k 9 n3 vertices 6143 arcs 28892 sec 0.015
+k 10 n3 vertices 14847 arcs 76248 sec 0.027
+k 4 n4 vertices 316 arcs 951 sec 0.008
+k 5 n4 vertices 1184 arcs 4211 sec 0.015
+k 6 n4 vertices 4028 arcs 16271 sec 0.054
+k 7 n4 vertices 12820 arcs 57515 sec 0.135
+k 8 n4 vertices 38820 arcs 190851 sec 0.229

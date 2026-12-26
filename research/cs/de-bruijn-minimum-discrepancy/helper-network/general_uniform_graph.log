@@ -1,0 +1,8 @@
+graph 5 3 1 80 143 444 0.005
+graph 6 3 1 192 383 1336 0.012
+graph 6 4 1 432 4028 16271 0.117
+graph 7 4 1 1120 12820 57515 0.649
+graph 6 4 2 665 7742 32986 0.238
+LP 6 4 1 432 4028 16271 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+LP 7 4 1 1120 12820 57515 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+LP 6 4 2 665 7742 32986 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)

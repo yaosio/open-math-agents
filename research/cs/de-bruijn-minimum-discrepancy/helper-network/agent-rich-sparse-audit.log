@@ -1,0 +1,8 @@
+chart random extremal count controls 6 12
+chart random extremal count controls 7 12
+chart random extremal count controls 8 12
+chart random extremal count controls 9 12
+chart random extremal count controls 10 12
+canonical sparse local families 6 10 Counter({'source': 510, 'uniform w has a free neighbor': 509, 'w isolated from free': 1}) isolated examples [(1, 0, 1, 1, 1, 1, 1, 1, 1, 1)]
+canonical sparse local families 7 7 Counter({'source': 540, 'uniform w has a free neighbor': 509, 'w isolated from free': 31}) isolated examples [(2, 0, 1, 1, 1, 1, 2), (2, 0, 1, 1, 1, 2, 1), (2, 0, 1, 1, 1, 2, 2), (2, 0, 1, 1, 2, 1, 1)]
+canonical sparse local families 8 6 Counter({'source': 240, 'uniform w has a free neighbor': 194, 'w isolated from free': 46}) isolated examples [(3, 0, 1, 1, 2, 3), (3, 0, 1, 1, 3, 2), (3, 0, 1, 2, 1, 3), (3, 0, 1, 2, 2, 3)]
