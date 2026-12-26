@@ -1,0 +1,98 @@
+QuaternarySevenIndex.lean:41:92: warning: This simp argument is unused:
+  add_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [append, translateQ, head, add_assoc, add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenIndex.lean:51:27: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternarySevenIndex.lean:72:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuaternarySevenIndex.lean:76:27: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternarySevenIndex.lean:91:40: warning: This simp argument is unused:
+  add_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [translateQ, add_assoc, add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenIndex.lean:134:66: warning: This simp argument is unused:
+  Fin.val_last
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.ext_iff, Fin.val_zero] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenIndex.lean:134:5: warning: Unused tactic linter: `(try split_ifs)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenIndex.lean:141:12: warning: This simp argument is unused:
+  start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, show j.val ≠ 0 from fun h => hj (Fin.ext h)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenIndex.lean:144:89: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenIndex.lean:144:89: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySevenIndex.lean:156:16: warning: This simp argument is unused:
+  show n ≠ 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, show 1 % (n + 1) = 1 by exact Nat.mod_eq_of_lt (by omega), show 1 ≠ n - 2 by omega,
+    show 1 ≠ n - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenIndex.lean:171:85: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, h2, r1, r2, rLast, show n - 1 ≠ 0 by omega, show n - 1 ≠ n by omega, show n - 2 ≠ 0 by omega,
+    show n - 2 ≠ n - 1 by omega, show n - 2 ≠ n by omega, show n ≠ 0 by omega, show n ≠ n - 1 by omega,
+    show 1 ≠ n - 1 by omega, show 1 ≠ n by omega, show 1 % (n + 1) = 1 by exact Nat.mod_eq_of_lt (by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenIndex.lean:172:24: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, h1, h2, r1, r2, rLast, show n - 1 ≠ 0 by omega, show n - 2 ≠ 0 by omega, show n - 2 ≠ n - 1 by omega,
+    show n - 2 ≠ n by omega, show n ≠ 0 by omega, show n ≠ n - 1 by omega, show 1 ≠ n - 1 by omega, show 1 ≠ n by omega,
+    show 1 % (n + 1) = 1 by exact Nat.mod_eq_of_lt (by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenIndex.lean:172:64: warning: This simp argument is unused:
+  show n - 2 ≠ n - 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, h1, h2, r1, r2, rLast, show n - 1 ≠ 0 by omega, show n - 1 ≠ n by omega, show n - 2 ≠ 0 by omega,
+    show n - 2 ≠ n by omega, show n ≠ 0 by omega, show n ≠ n - 1 by omega, show 1 ≠ n - 1 by omega, show 1 ≠ n by omega,
+    show 1 % (n + 1) = 1 by exact Nat.mod_eq_of_lt (by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenIndex.lean:173:4: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, h1, h2, r1, r2, rLast, show n - 1 ≠ 0 by omega, show n - 1 ≠ n by omega, show n - 2 ≠ 0 by omega,
+    show n - 2 ≠ n - 1 by omega, show n ≠ 0 by omega, show n ≠ n - 1 by omega, show 1 ≠ n - 1 by omega,
+    show 1 ≠ n by omega, show 1 % (n + 1) = 1 by exact Nat.mod_eq_of_lt (by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'QuaternarySevenIndex.words_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternarySevenIndex.marker_D' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,75 @@
+QuaternarySevenRank.lean:47:29: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternarySevenRank.lean:53:13: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst, H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenRank.lean:53:22: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd, H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenRank.lean:58:13: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst, H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenRank.lean:58:22: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd, H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenRank.lean:63:13: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst, H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenRank.lean:63:22: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd, H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenRank.lean:64:27: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternarySevenRank.lean:66:28: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternarySevenRank.lean:90:32: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenRank.lean:112:78: warning: This simp argument is unused:
+  rank_last hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sig_zero, EC, EF, EJ, next_zero hn, next_last, rank_zero hn, rank_one hn, offsets]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'QuaternarySevenRank.G_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]

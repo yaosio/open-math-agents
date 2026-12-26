@@ -1,0 +1,12 @@
+5 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+5 good 7 bad 1 examples [(0, 1, 0, 0)] path lengths Counter({2: 7}) intermediate 13
+6 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+6 good 22 bad 1 examples [(0, 1, 0, 0, 0)] path lengths Counter({2: 20, 3: 2}) intermediate 42
+7 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+7 good 53 bad 1 examples [(0, 1, 0, 0, 0, 0)] path lengths Counter({2: 48, 3: 5}) intermediate 103
+8 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+8 good 115 bad 2 examples [(0, 1, 0, 0, 0, 0, 0), (0, 0, 0, 0, 1, 0, 0)] path lengths Counter({2: 106, 3: 9}) intermediate 223
+9 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+9 good 242 bad 2 examples [(0, 1, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 1, 0, 0, 0)] path lengths Counter({2: 228, 3: 14}) intermediate 466
+10 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+10 good 496 bad 3 examples [(0, 1, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 1, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 1, 0, 0)] path lengths Counter({2: 476, 3: 20}) intermediate 948

@@ -1,0 +1,2 @@
+'QuaternaryGreedy.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryGreedy.final_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
