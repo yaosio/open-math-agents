@@ -1,0 +1,21 @@
+ChunkedDB5.lean:12:53: warning: exponent 370 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:13:55: warning: exponent 580 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:15:57: warning: exponent 470 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:16:57: warning: exponent 490 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:19:57: warning: exponent 310 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:20:57: warning: exponent 510 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:22:57: warning: exponent 290 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:23:57: warning: exponent 520 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:27:57: warning: exponent 530 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:28:57: warning: exponent 460 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:30:57: warning: exponent 500 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:31:57: warning: exponent 440 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:34:57: warning: exponent 320 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:35:57: warning: exponent 400 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:37:57: warning: exponent 540 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ChunkedDB5.lean:38:57: warning: exponent 620 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'ChunkedDB5.certified' depends on axioms: [propext, Quot.sound]
+
+real	0m29.216s
+user	1m3.788s
+sys	0m3.902s

@@ -1,0 +1,6 @@
+ChunkedDB3.lean:12:53: warning: exponent 318 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'ChunkedDB3.certified' depends on axioms: [propext, Quot.sound]
+
+real	0m4.233s
+user	0m3.708s
+sys	0m0.756s
