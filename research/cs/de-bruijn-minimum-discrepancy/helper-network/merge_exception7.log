@@ -1,0 +1,10 @@
+7 pigeonhole-nohead-attached-7.json 21 Counter({'verified': 21, 'ambiguous edges': 0}) total seconds 4.98
+7 pigeonhole-nohead-attached-5.json 20 Counter({'identical': 19, 'source already covered': 1}) total seconds 4.982
+7 ambiguous-halo-attached-7.json 153 Counter({'verified': 110, 'source already covered': 43, 'ambiguous edges': 11}) total seconds 6.261
+7 nohead-refine-attached-7.json 86 Counter({'verified': 86, 'ambiguous edges': 0}) total seconds 8.377
+7 nohead-refine-attached-5.json 42 Counter({'identical': 42}) total seconds 8.384
+7 pigeonhole-collision-attached-7.json 334 Counter({'verified': 334, 'ambiguous edges': 48}) total seconds 11.121
+7 pigeonhole-collision-attached-5.json 13 Counter({'identical': 13}) total seconds 11.122
+7 nohead BROAD COVERAGE Counter({'cone covered': 21, 'cone unresolved': 18, 'core': 14, 'source covered': 13, 'source unresolved': 12}) sec 11.263
+7 collision-source BROAD COVERAGE Counter({'source covered': 638, 'cone unresolved': 605, 'cone covered': 334, 'source unresolved': 330, 'direct': 311, 'core': 8}) sec 12.65
+7 MERGED PALETTE Counter({'verified': 551, 'identical': 74, 'ambiguous edges': 59, 'source already covered': 44}) sec 12.667

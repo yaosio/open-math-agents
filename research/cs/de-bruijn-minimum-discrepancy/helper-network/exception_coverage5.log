@@ -1,0 +1,11 @@
+index Counter({'direct old': 8773, 'nohead old': 2202, 'private old': 1309, 'new verified': 272}) sec 7.793
+5 nohead 0 Counter({'source covered': 1}) sec 7.794
+5 nohead COVERAGE Counter({'cone known': 20, 'whole known': 14, 'source covered': 13, 'source unresolved': 12}) unresolved distinct 19 sec 8.301
+5 collision-source 100 Counter({'source covered': 61, 'cone known': 36, 'whole known': 20, 'source unresolved': 20}) sec 8.742
+5 collision-source 500 Counter({'whole known': 195, 'source unresolved': 163, 'source covered': 143, 'cone known': 71}) sec 12.62
+5 collision-source 600 Counter({'whole known': 227, 'source unresolved': 192, 'source covered': 182, 'cone known': 90}) sec 13.617
+5 collision-source 900 Counter({'whole known': 385, 'source covered': 261, 'source unresolved': 255, 'cone known': 99}) sec 15.133
+5 collision-source 1000 Counter({'whole known': 405, 'source covered': 319, 'source unresolved': 277, 'cone known': 101}) sec 15.589
+5 collision-source 1100 Counter({'whole known': 405, 'source unresolved': 375, 'source covered': 321, 'cone known': 103}) sec 15.812
+5 collision-source 1200 Counter({'source unresolved': 474, 'whole known': 405, 'source covered': 322, 'cone known': 104}) sec 17.416
+5 collision-source COVERAGE Counter({'source unresolved': 557, 'whole known': 405, 'source covered': 325, 'cone known': 107}) unresolved distinct 832 sec 23.703
