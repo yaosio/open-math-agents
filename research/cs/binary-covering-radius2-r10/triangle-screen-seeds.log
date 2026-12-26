@@ -1,0 +1,11 @@
+1.txt holes 9 triangle spans 7416 eligible 120 Counter({'bit0 capacity fail': 1924656, 'bit1 contradiction': 408, 'bit1 free 2': 32, 'bit1 free 3': 24}) sec 1.4058668613433838
+10.txt holes 9 triangle spans 7416 eligible 120 Counter({'bit0 capacity fail': 1924656, 'bit1 contradiction': 408, 'bit1 free 2': 32, 'bit1 free 3': 24}) sec 2.547581911087036
+11.txt holes 14 triangle spans 7873 eligible 0 Counter() sec 2.5763940811157227
+2.txt holes 7 triangle spans 8260 eligible 51 Counter({'bit0 capacity fail': 102912}) sec 2.744851589202881
+3.txt holes 7 triangle spans 8260 eligible 51 Counter({'bit0 capacity fail': 102912}) sec 2.944520950317383
+4.txt holes 9 triangle spans 7416 eligible 120 Counter({'bit0 capacity fail': 1924656, 'bit1 contradiction': 408, 'bit1 free 2': 32, 'bit1 free 3': 24}) sec 4.34684419631958
+5.txt holes 7 triangle spans 8260 eligible 51 Counter({'bit0 capacity fail': 102912}) sec 4.53397274017334
+6.txt holes 9 triangle spans 7416 eligible 120 Counter({'bit0 capacity fail': 1924656, 'bit1 contradiction': 408, 'bit1 free 2': 32, 'bit1 free 3': 24}) sec 5.832670450210571
+7.txt holes 9 triangle spans 7416 eligible 120 Counter({'bit0 capacity fail': 1924656, 'bit1 contradiction': 408, 'bit1 free 2': 32, 'bit1 free 3': 24}) sec 7.10034966468811
+8.txt holes 7 triangle spans 8260 eligible 51 Counter({'bit0 capacity fail': 102912}) sec 7.33431339263916
+9.txt holes 14 triangle spans 7436 eligible 11 Counter({'bit0 capacity fail': 540664, 'bit1 contradiction': 8}) sec 7.714454174041748
