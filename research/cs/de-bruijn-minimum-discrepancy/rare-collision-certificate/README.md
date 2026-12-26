@@ -121,3 +121,61 @@ quotienting by rotations and sum/validity checks. This is polynomial
 rather than exponential in N. It does not give a practical small bound
 for moderate N, nor yet solve the sparse family or the distinct-label
 global connectivity requirements of the original de Bruijn construction.
+
+## Stronger result: cubic rather than degree ten
+
+The 1312 possible collision run patterns can be enumerated with exact
+rational row reduction (rare_collision_parametric.py). For each pattern
+the lengths of bounded-type runs have a fixed total bound, <=16; fixing
+these requires a constant number of choices independent of N. The other
+run lengths satisfy three linear equations: sum of lengths = N-2 and the
+two means. If there are m unbounded run lengths and the corresponding
+three-row coefficient matrix has rank r, at most m-r lengths are free
+variables, each in [1,N]. The finite pattern audit establishes m-r <=3
+for every case (1002 patterns dimension zero, 256 dimension one, 48
+dimension two, 6 dimension three). Therefore there are only O(N^3)
+collision pairs, not merely O(N^10) sparse necklaces. The rank computation
+uses exact fractions, not floating-point linear algebra.
+
+The resulting generator (generate_rare_collisions.py) solves those three
+equations over the integers for each pattern, pivoting on unbounded
+columns first. It independently checks both means, free/nonfree status,
+and common helper orbit, and deduplicates by actual twisted necklaces.
+It returns exactly the same collision counts as direct ternary
+enumeration for orders 7-12. It generates all collision candidates at
+order 30 in 6.3 seconds: 11159 distinct helper keys, 22318 source keys.
+Direct ternary enumeration would have required 3^30 =
+205891132094649 words before orbit quotienting. The finite pattern
+audit and generator use only exact arithmetic. Runtime includes generation
+and deduplication, not an estimate of the original conjecture's full
+solution time.
+
+The no-head exceptional family also admits a sharper O(N^2)
+enumeration. By the previously Lean-checked four/five-run theorem the
+tail either has <=3 runs or uses a pair of adjacent letters. With at
+most three runs, two equations (tail length and tail sum) determine
+two distinct-letter runs, so at most one length is free. With an
+adjacent pair including mean one, at most two positions differ from
+one, so choose their locations; if the pair excludes one then
+the tail has length <=2. generate_nohead.py implements this split,
+tests all actual head edits, and checks the normalized order. It
+generates the exact direct-census no-head counts for orders 6-12;
+order 100 has 5294 candidate keys in 0.97 seconds.
+
+Combining them, for five symbols the **entire exceptional matching
+family can be generated from a fixed catalogue with O(N^3) candidates**,
+whereas before even identifying those exceptions required traversing
+O(3^N) forced types. Dense forced sources possess private free helpers.
+The generator may conservatively include sources having an alternative
+repair. This statement concerns the matching stage only; proving all
+exceptional and dense attachments admit safe buffer labels and form
+one connected terminal cycle remains a separate problem.
+
+Reproduce:
+  python3 rare_collision_parametric.py
+  python3 generate_rare_collisions.py 7 8 9 10 11 12 20 30
+  python3 generate_nohead.py 6 7 8 9 10 11 12 20 30 50 100
+The parametric script emits the pattern JSON, so no large input files
+are needed. The O(N^3) count refers to candidate run-length assignments;
+the implementation's time additionally includes word construction and
+canonical necklace computations.
