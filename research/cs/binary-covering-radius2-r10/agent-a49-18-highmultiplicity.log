@@ -1,0 +1,6 @@
+2 6 Counter({26: 6})
+3 6 Counter({26: 6})
+4 0 Counter()
+5 0 Counter()
+6 30 Counter({29: 30})
+occupancies [(7, 8, 8, 8), (7, 8, 9, 7)]

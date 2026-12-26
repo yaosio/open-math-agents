@@ -1,0 +1,10 @@
+PASS quotient-norm-filters.py
+PASS agent_max_walsh_rank.py
+PASS agent_weight2_walsh_bound.py
+PASS agent_rank3_maximal_walsh.py
+PASS agent_rank2_threeplanes_check.py
+PASS verify_18_30_partitions.py
+PASS verify_18_30_projected_even.py
+PASS verify_split19_qrank_cert.py
+PASS audit_split19_exact.py
+All listed exact finite checks passed in 2.936 seconds.

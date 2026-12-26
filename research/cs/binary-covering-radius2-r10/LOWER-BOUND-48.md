@@ -36,3 +36,5 @@ The even affine evaluation subcode has length48, dimension10, distance at least2
 ## Reproduction and scope
 
 Use Python 3 standard library for the final certificate checks. Some upstream exact geometry enumerations use Python/C++ and the separately archived rank-dependent scripts; follow their accompanying proof files. Independent audits confirmed key exact replays, arithmetic and assumptions. Published distance and tiling results are credited, not re-proved from scratch. The next open possibilities are 48,49 or50 columns: no claim is made about whether a 49-column construction exists.
+
+A convenience runner, python replay_lower_bound_48.py, runs nine of the exact finite arithmetic checks in the direct 19/29 proof path, including independent final certificates. It passed all nine in 2.936 s on the research machine. This is a replay of the finite checked obligations, not a replacement for the documented mathematical reductions or cited theorems.
