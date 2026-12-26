@@ -1,0 +1,20 @@
+closure 0 unsat
+parity 0 case 0 of 64 checks 2 bad 0 sec 0.11978698000166332
+parity 0 case 10 of 64 checks 22 bad 0 sec 6.724336840001342
+parity 0 case 20 of 64 checks 42 bad 0 sec 46.54757321600118
+parity 0 case 30 of 64 checks 62 bad 0 sec 90.0250572790028
+parity 0 case 40 of 64 checks 82 bad 0 sec 136.29458404000252
+parity 0 case 50 of 64 checks 102 bad 0 sec 148.97132654500092
+parity 0 case 60 of 64 checks 122 bad 0 sec 151.24173010000231
+FINAL 0 checks 128 bad [] sec 151.44053099400116
+closure 1 unsat
+parity 1 case 0 of 80 checks 2 bad 0 sec 0.17184233800071524
+parity 1 case 10 of 80 checks 22 bad 0 sec 6.237285096998676
+parity 1 case 20 of 80 checks 42 bad 0 sec 31.27743512899906
+parity 1 case 30 of 80 checks 62 bad 0 sec 91.97760828399987
+BAD (34, 'interval', 1, 5, 1, 1, 0, 'unknown')
+parity 1 case 40 of 80 checks 82 bad 1 sec 145.498890578001
+parity 1 case 50 of 80 checks 102 bad 1 sec 190.94717215399942
+parity 1 case 60 of 80 checks 122 bad 1 sec 204.68005963199903
+parity 1 case 70 of 80 checks 142 bad 1 sec 207.61030027499874
+FINAL 1 checks 160 bad [(34, 'interval', 1, 5, 1, 1, 0, 'unknown')] sec 208.33519340899875

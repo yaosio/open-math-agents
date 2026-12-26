@@ -1,0 +1,4 @@
+parity 0 exit all m UNSAT negation [(3, 0)]
+parity 0 uniform odd all m UNSAT negation [(2, 1)]
+parity 1 exit all m UNSAT negation [(3, 0)]
+parity 1 uniform odd all m UNSAT negation [(3, 5)]

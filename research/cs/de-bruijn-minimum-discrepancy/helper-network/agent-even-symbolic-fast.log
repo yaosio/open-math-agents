@@ -1,0 +1,6 @@
+closure 1 unsat
+fast parity 1 case 40 of 80 checks 2 bad 0 sec 2.639908666998963
+fast parity 1 case 50 of 80 checks 22 bad 0 sec 26.641936945998168
+fast parity 1 case 60 of 80 checks 42 bad 0 sec 33.68555796099827
+fast parity 1 case 70 of 80 checks 62 bad 0 sec 35.693487115997414
+FAST FINAL 1 checks 80 bad [] sec 36.54137584899945
