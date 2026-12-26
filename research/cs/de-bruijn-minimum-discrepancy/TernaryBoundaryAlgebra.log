@@ -1,0 +1,939 @@
+TernaryBoundaryAlgebra.lean:33:32: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:33:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:38:32: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:38:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:44:32: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:44:32: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:54:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:54:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:54:32: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:54:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:55:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:55:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:55:44: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:56:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:56:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:62:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:62:32: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:62:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:63:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:63:44: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:64:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:64:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:70:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:70:32: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:70:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:71:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:71:44: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:72:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:72:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:78:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:78:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:78:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:79:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:79:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:80:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:80:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:86:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:86:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:86:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:87:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:87:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:88:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:88:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:94:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:94:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:94:32: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:95:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:95:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:95:44: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:96:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:96:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:102:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:102:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:102:32: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:103:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:103:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:103:44: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:104:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:104:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:110:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:110:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:110:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:111:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:111:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:112:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:112:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:118:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:118:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:118:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:119:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:119:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:120:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:120:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:126:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:126:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:126:32: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:127:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:127:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:127:44: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:128:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:128:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:134:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:134:32: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:134:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:135:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:135:44: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:136:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:136:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:142:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:142:32: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:142:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:143:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:143:44: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:144:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:144:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:150:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:150:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:150:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:151:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:151:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:152:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:152:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:158:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:158:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:159:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:160:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:160:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:166:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:166:32: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:167:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:167:44: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:168:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:168:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:174:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:174:32: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:175:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:175:44: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:176:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:176:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:182:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:182:32: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:182:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:183:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:183:44: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:184:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:184:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:190:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:190:32: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:190:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:191:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:191:44: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:192:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:192:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:198:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:198:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:198:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:199:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:199:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:200:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:200:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:206:26: warning: This simp argument is unused:
+  r3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:206:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:206:35: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:207:4: warning: This simp argument is unused:
+  show n - 3 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 2 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:207:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:208:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:208:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryAlgebra.lean:214:29: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:214:32: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega,
+    show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:215:24: warning: This simp argument is unused:
+  show n - 2 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 1 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:215:44: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r3, r2, r1, rLast, show n - 3 ≠ n by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryAlgebra.lean:216:84: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryAlgebra.lean:216:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
