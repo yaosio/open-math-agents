@@ -1,0 +1,68 @@
+13 core orbits 15 states 975 cycles 7 pieces [('base', 5, 11), ('pair', 3, 2), ('pair', 5, 2)] sec 0.0231
+=== roots_components.py N=13
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+13 inconsistent orientations 979 orbit keys 490 source keys 979 sec 0.612
+13 sorted roots 3198 oriented 3223 sec 0.709
+13 near roots 8872 combined 11734 exceptions 1096 sec 1.11
+13 saved root cache 727467 bytes
+path validation 13 Counter({'sorted': 97, 'preinconsistent': 3}) steps 3756 sec 0.069
+root graph 13 oriented 11759 orbits 11734 edges 25168 components 517 largest 11175 sizes common [(1, 486), (2, 23), (3, 5), (6, 2), (11175, 1)] sec 0.273
+representative supports Counter({8: 116, 7: 109, 9: 93, 6: 90, 10: 57, 11: 24, 5: 23, 12: 3, 3: 1, 4: 1})
+=== connect_root_components.py N=13
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+13 loaded exact local root cache [490, 11734, 1096, 11759] sec 0.027
+initial components 517 largest 11175
+refined components 337 largest 11398 success Counter({'neighbor sort': 101, 'sort alone': 78, 'direct': 1}) trials 101 sec 0.447
+sizes [(1, 336), (11398, 1)]
+=== halo_connect.py N=13
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+13 loaded exact local root cache [490, 11734, 1096, 11759] sec 0.03
+initial roots 11734 components 337 largest 11398
+round 0 components 1 largest 11734 bridges 336 oracle tests 461 sec 0.289
+round 1 components 1 largest 11734 bridges 336 oracle tests 461 sec 0.293
+=== connect_core_forced.py N=13
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+13 loaded exact local root cache [490, 11734, 1096, 11759] sec 0.011
+13 core cycle 0 safe options 50 connected True nonstar len 1 star path len 3 sec 0.152
+13 core cycle 1 safe options 145 connected True nonstar len 1 star path len 3 sec 0.221
+13 core cycle 2 safe options 17 connected True nonstar len 0 star path len 0 sec 0.252
+13 core cycle 3 safe options 55 connected True nonstar len 1 star path len 3 sec 0.286
+13 core cycle 4 safe options 13 connected True nonstar len 0 star path len 0 sec 0.3
+13 core cycle 5 safe options 1 connected True nonstar len 1 star path len 3 sec 0.337
+13 core cycle 6 safe options 1 connected True nonstar len 1 star path len 3 sec 0.369
+13 connected cycles 7 of 7 opts [50, 145, 17, 55, 13, 1, 1] network 13670 nonstar orbits 5
+=== attach_exceptions.py N=13
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+13 loaded exact local root cache [490, 11734, 1096, 11759] sec 0.011
+progress 500 Counter({'one edit': 388, 'two edits': 85, 'alternate phase': 13, 'direct': 12, 'sorting': 2}) sec 1.463
+progress 1000 Counter({'one edit': 825, 'two edits': 146, 'direct': 14, 'alternate phase': 13, 'sorting': 2}) sec 2.406
+13 exception sources 1096 already covered 11 new 1085 unattached 0 counts Counter({'one edit': 910, 'two edits': 146, 'direct': 14, 'alternate phase': 13, 'sorting': 2}) network 14940 sec 2.728
+miss supports Counter()
+exception residual 0
+=== cover_boundary.py N=13
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+13 loaded exact local root cache [490, 11734, 1096, 11759] sec 0.011
+13 nonflexible free orbits 2 free-neighbor targets 83 not yet covered 73 exception forced misses 0
+13 boundary paths Counter({'one edit': 73}) remaining 0 network 15013 sec 0.077
+=== build_terminal.py N=13
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+13 loaded exact local root cache [490, 11734, 1096, 11759] sec 0.024
+direct core links 1
+13 free graph 15013 links 28993 nonstar/forced core bridges 5 anchor req 6 build sec 0.716
+tree trial 0 allowed root anchors 4
+ordinary whole orbits 16103 core cycles 7 swap witnesses 16109 required roots+exceptions incl core 12830 total 1.106
+terminal-seed-13.json.gz
+core 7 cycles 15 default orbits ordinary 16103 independent safety passed 0.532
+all 16109 actual same-tail links checked; whole parts connected 0.876
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+13 loaded exact local root cache [490, 11734, 1096, 11759] sec 0.011
+root obligations 11734 exceptional forced 1096 reserved colors consistent 13366 nonflex free 2 boundary complete 83 sec 2.041
+VERIFIED TERMINAL SEED 13 ordinary orbits 16103 core orbits 15 seconds 2.041
