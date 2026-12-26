@@ -1,0 +1,7 @@
+witness {'k': 6, 'b': 2, 'target': (29, 2, 0), 'phase': 1, 'prefix_length': 28, 'suffix_len': 8, 'verified_euler_length': 216, 'discrepancy': 3}
+witness {'k': 7, 'b': 2, 'target': (61, 2, 0), 'phase': 1, 'prefix_length': 40, 'suffix_len': 9, 'verified_euler_length': 343, 'discrepancy': 3}
+witness {'k': 8, 'b': 2, 'target': (125, 2, 0), 'phase': 1, 'prefix_length': 54, 'suffix_len': 10, 'verified_euler_length': 512, 'discrepancy': 3}
+witness {'k': 9, 'b': 2, 'target': (253, 2, 0), 'phase': 1, 'prefix_length': 70, 'suffix_len': 11, 'verified_euler_length': 729, 'discrepancy': 3}
+witness {'k': 10, 'b': 2, 'target': (509, 2, 0), 'phase': 1, 'prefix_length': 88, 'suffix_len': 12, 'verified_euler_length': 1000, 'discrepancy': 3}
+witness {'k': 11, 'b': 3, 'target': (1019, 3, 0), 'phase': 1, 'prefix_length': 108, 'suffix_len': 13, 'verified_euler_length': 1331, 'discrepancy': 3}
+synthetic reference comparisons {(2, True): 10, (2, False): 26, (3, False): 22, (3, True): 14, (4, True): 25, (4, False): 11} 131-candidate cross-word success and 130-candidate negative passed

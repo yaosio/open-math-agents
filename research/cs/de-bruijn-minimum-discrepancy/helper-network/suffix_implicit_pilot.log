@@ -1,0 +1,13 @@
+build suffixes only 6 2 2 0.0
+6 2 FOUND 10452 0.00151179 1
+independently exact 6 216
+build suffixes only 9 2 61 0.0007
+9 2 FOUND 650995 0.177934 28
+independently exact 9 729
+build suffixes only 10 2 387 0.0029
+10 2 FOUND 390733 0.109383 361
+independently exact 10 1000
+build suffixes only 11 3 2990 0.023
+11 3 CAPPED 2000001 0.623577 -1
+build suffixes only 12 3 23722 0.2259
+12 3 CAPPED 1000001 0.336872 -1
