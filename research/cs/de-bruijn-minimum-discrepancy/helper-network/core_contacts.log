@@ -1,0 +1,22 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+12 inconsistent orientations 746 orbit keys 373 source keys 746 sec 0.323
+12 sorted roots 2389 oriented 2413 sec 0.394
+12 near roots 6043 combined 8142 exceptions 848 sec 0.565
+12 network total 9100 core orbits 16 overlap 0 varying overlap 0
+anchor 0 incompatible overlaps 0 contacts by core cycle [0, 0, 1, 0, 0, 0, 0] boundary free orbits 109 missing from network 62
+anchor 1 incompatible overlaps 0 contacts by core cycle [0, 0, 1, 0, 1, 0, 0] boundary free orbits 109 missing from network 62
+anchor 2 incompatible overlaps 0 contacts by core cycle [0, 0, 1, 0, 0, 0, 1] boundary free orbits 109 missing from network 62
+anchor 3 incompatible overlaps 0 contacts by core cycle [0, 0, 1, 0, 0, 0, 0] boundary free orbits 109 missing from network 62
+anchor 4 incompatible overlaps 0 contacts by core cycle [0, 0, 2, 0, 0, 0, 0] boundary free orbits 109 missing from network 62
+overlap keys []
+20 inconsistent orientations 4048 orbit keys 2024 source keys 4048 sec 1.543
+20 sorted roots 13539 oriented 13570 sec 2.072
+20 near roots 64319 combined 77412 exceptions 4302 sec 4.529
+20 network total 96935 core orbits 20 overlap 0 varying overlap 0
+anchor 0 incompatible overlaps 0 contacts by core cycle [0, 0, 1, 0, 0, 0, 0, 0, 0] boundary free orbits 205 missing from network 130
+anchor 1 incompatible overlaps 0 contacts by core cycle [0, 0, 1, 0, 1, 0, 0, 0, 0] boundary free orbits 205 missing from network 130
+anchor 2 incompatible overlaps 0 contacts by core cycle [0, 0, 1, 0, 0, 0, 0, 0, 1] boundary free orbits 205 missing from network 130
+anchor 3 incompatible overlaps 0 contacts by core cycle [0, 0, 1, 0, 0, 0, 0, 0, 0] boundary free orbits 205 missing from network 130
+anchor 4 incompatible overlaps 0 contacts by core cycle [0, 0, 2, 0, 0, 0, 0, 0, 0] boundary free orbits 205 missing from network 130
+overlap keys []

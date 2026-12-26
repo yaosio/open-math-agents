@@ -275,3 +275,134 @@ generate its pattern JSON. Then run:
   python3 verify_quartic_paths.py 12 20 30
 The scripts expect the sibling rare-collision-certificate directory
 (collision-work is accepted for the local development layout).
+
+## Further refinement: global sorting, cubic sorted endpoints,
+## and compatible-voltage collision handling
+
+Splitting at the extreme cut is not necessary. For an adjacent
+numeric inversion x>y, the pair cannot be (high,low) because the
+original normalized source has all lows before highs. In a local
+swap allow all interior symbols except marker b, and permit
+an extreme only if it belongs to the pair x,y. If x is high,
+there is no low after the pair; if y is low, no high before it.
+Throughout the local swap the other extreme cannot be introduced.
+Thus every intermediate respects extreme order. The hidden head
+domain J is unchanged. The finite audit global_sorted_patterns.py
+checks all 82 relevant inversion cases among the 32 valid support
+cases; all succeed, max three one-coordinate edits. This makes
+global ascending sorting between marks valid without a cut
+separator.
+
+To count sorted endpoints, mark unique tail letters and first/last
+witness positions as before. Each unmarked block is sorted.
+For extreme order, at most one block may straddle the cut; it is
+allowed both extremes, while earlier blocks exclude high and
+later blocks exclude low. If the cut is at a marked position no
+block needs both. The finite catalogue has 896 maximal-domain
+patterns. When all run symbols' deviations from mean one have
+the same sign, total count of nonzero deviations is bounded by
+the constant head/mark contribution; only value-one slots can
+grow. Otherwise the two exact length/mean equations remove
+two free variables. The audit gives at most **THREE unbounded free
+dimensions** (max six run slots). Hence fully sorted roots form
+a cubic candidate family. Ambiguity-predecessor family is still
+quartic; together global root choices remain O(N^4).
+
+Shared helper orientations only conflict if their required depth
+gap is DIFFERENT. A helper with unanimous gap across orientations
+can join multiple uniformly buffered forced sources. The cubic
+collision catalogue computes this exactly, so now stop before
+a genuinely inconsistent-gap helper only. The same-gap cases
+remain valid even when orientations differ: an actual one-edit
+connection changes gap by the nonzero edit increment, and the
+common color is well-defined at either orientation. At N12 there
+are 373 inconsistent helper keys vs 560 total collisions.
+
+The improved roots_global.py generator finds (N20) 77,412 private
+or color-compatible root keys and 4,302 exceptional sources;
+N30 430,356 roots and 15,422 exceptional sources. Actual sampled
+global sorting paths validated independently against these
+catalogues at N12,20,30. A graph on root helper orientations, with
+edges for one edit and equal-orbit identification, has 3,994
+components at N20, only one large component of 73,104 roots.
+Local sorting/neighbor-then-sorting joins reduce the count to
+3,067 with 74,346 in the largest. Subsequently allowing a single
+arbitrarily colored FREE halo vertex between two root vertices
+joins every other component: 3,066 two-edge bridges. They are
+validated with the inverse rare-repair oracle for the halo orbit
+(all phases/translations; if reserved, the required gap must
+agree; inconsistent or conflicting labels rejected).
+**The entire quartic N20 root network is connected** at a
+consistent gap; N12 also all 8,142 roots connected.
+N20 overall connected free network includes 96,935 distinct
+orbits (roots, sorting paths and halo nodes), enormously fewer
+than the exponential orbit universe. This is a finite exact
+constructive graph result, not a universal connectivity proof
+for every root catalogue.
+
+## Absolute anchor flexibility and actual symbolic core contacts
+
+Gap = depth - anchor modulo five. For an oriented edit of
+increment delta from u to v, the target gap must be g+delta.
+There are two valid ways to transfer one buffer token:
+  * keep anchor A, change depth D to D+delta;
+  * keep depth D, change anchor A to A-delta.
+They are realized by translating the equal-tail contact to align
+either the removed unit with the old depth, or the added unit
+with the old anchor (direct star-token algebra). Consequently
+each such graph edge permits the next anchor to be either A
+or A-delta. Along any path of FOUR nonzero increments modulo
+five, those independent shift choices reach every absolute anchor:
+a proper nonempty subset of Z/5 cannot be invariant under
+translation by a nonzero element, so adding {0,-delta} increases
+its size until it is all five. This elementary lemma generalizes
+to prime q with q-1 nonzero increments. It concerns ABSOLUTE
+anchor, not the gap, which is already determined by the edit.
+
+Existing symbolic core generator builds 16 whole register orbits,
+7 successor cycles for N12; 20 orbits, 9 cycles for N20. No
+overlap with the root/halo network in either case. Direct
+star-only contacts reach only a few core cycles. Testing
+constant safe nonstar buffer moves toward uniform reaches six
+of nine N20 cycles; remaining three have a uniform-buffer
+forced neighbor. Including those first steps followed by a
+free edit gives explicit short contacts from ALL nine N20
+core cycles (and all seven N12 cycles) into the connected
+root network. Buffer safety is exactly tested using global
+singleton maximum and adjacent-pair min/max over all orbit
+phases/translations; transfer vectors are checked at each step.
+The absolute anchor conditions for these short contacts are a
+separate requirement; two core cycles 2 and 4 demand different
+anchors at their shared direct contact, but they have a separate
+compatible direct core-core swap, so only one of those contacts
+is needed. This is being tested by exact five-state spanning-tree
+dynamic programming in anchor_tree.py. The entire terminal
+subsystem is NOT yet established: remaining exceptional source
+attachments and all free neighbors of the non-star core/bridges
+still need to be dealt with, with jointly compatible colors.
+This is meaningful progress on the actual core connectivity
+obstruction rather than the previous matching-only relaxation.
+
+Core generator/dependencies already archived in sibling
+five-symbolic-core. Copy db_symbolic_five_core.py, db_A_pair_gadget.py
+and its three original source JSONs to helper-network/core before
+running python db_symbolic_five_core.py 12 20 there.
+Run roots_components.py 12 20, connect_root_components.py 12 20,
+halo_connect.py 12 20, connect_core_forced.py 12 20, anchor_tree.py.
+Generated graphs and witnesses are reproducible; large intermediate
+arrays are not needed as input. See all logs for exact scope.
+
+The exact anchor alignment test succeeded on the FIRST BFS tree in
+both orders: N12 all 7 core-cycle attachments with 9,107
+network orbits, N20 all 9 with 96,946 network orbits. For N20
+there are 198,481 edges in the connected free network and 8
+distinct fixed-anchor terminals after using the direct core-core
+swap 2--4. Bottom-up DP computes the allowed anchor mask for
+each tree node by projecting each child's allowed mask under
+{a,a-delta}; a top-down selection supplies and checks each
+actual edge relation and every terminal. N20 construction and
+assignment took 8.258 seconds after the root generation.
+This closes the absolute anchor compatibility of those chosen
+core paths. It does NOT settle the remaining exceptional forced
+orbits or boundary closure, and no full N20 witness or Lean
+proof is claimed.

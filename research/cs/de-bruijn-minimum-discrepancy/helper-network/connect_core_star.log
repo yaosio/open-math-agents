@@ -1,0 +1,26 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+12 inconsistent orientations 746 orbit keys 373 source keys 746 sec 0.335
+12 sorted roots 2389 oriented 2413 sec 0.416
+12 near roots 6043 combined 8142 exceptions 848 sec 0.588
+12 core cycle 0 options 0 connected False path len None sec 0.07
+12 core cycle 1 options 0 connected False path len None sec 0.074
+12 core cycle 2 options 1 connected True path len 0 sec 0.076
+12 core cycle 3 options 0 connected False path len None sec 0.078
+12 core cycle 4 options 1 connected True path len 0 sec 0.079
+12 core cycle 5 options 0 connected False path len None sec 0.081
+12 core cycle 6 options 0 connected False path len None sec 0.084
+12 connected cycles 2 of 7 opts [0, 0, 1, 0, 1, 0, 0] network 9100
+20 inconsistent orientations 4048 orbit keys 2024 source keys 4048 sec 1.514
+20 sorted roots 13539 oriented 13570 sec 1.971
+20 near roots 64319 combined 77412 exceptions 4302 sec 4.321
+20 core cycle 0 options 0 connected False path len None sec 1.152
+20 core cycle 1 options 0 connected False path len None sec 1.162
+20 core cycle 2 options 1 connected True path len 0 sec 1.166
+20 core cycle 3 options 0 connected False path len None sec 1.172
+20 core cycle 4 options 1 connected True path len 0 sec 1.174
+20 core cycle 5 options 0 connected False path len None sec 1.179
+20 core cycle 6 options 0 connected False path len None sec 1.184
+20 core cycle 7 options 0 connected False path len None sec 1.189
+20 core cycle 8 options 0 connected False path len None sec 1.195
+20 connected cycles 2 of 9 opts [0, 0, 1, 0, 1, 0, 0, 0, 0] network 96935

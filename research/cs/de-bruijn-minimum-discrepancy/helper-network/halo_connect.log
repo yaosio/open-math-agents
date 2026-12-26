@@ -1,0 +1,14 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+12 inconsistent orientations 746 orbit keys 373 source keys 746 sec 0.337
+12 sorted roots 2389 oriented 2413 sec 0.416
+12 near roots 6043 combined 8142 exceptions 848 sec 0.599
+initial roots 8142 components 217 largest 7926
+round 0 components 1 largest 8142 bridges 216 oracle tests 290 sec 0.155
+round 1 components 1 largest 8142 bridges 216 oracle tests 290 sec 0.157
+20 inconsistent orientations 4048 orbit keys 2024 source keys 4048 sec 1.707
+20 sorted roots 13539 oriented 13570 sec 2.224
+20 near roots 64319 combined 77412 exceptions 4302 sec 4.692
+initial roots 77412 components 3067 largest 74346
+round 0 components 1 largest 77412 bridges 3066 oracle tests 3751 sec 2.881
+round 1 components 1 largest 77412 bridges 3066 oracle tests 3751 sec 2.896

@@ -1,0 +1,26 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+12 inconsistent orientations 746 orbit keys 373 source keys 746 sec 0.38
+12 sorted roots 2389 oriented 2413 sec 0.464
+12 near roots 6043 combined 8142 exceptions 848 sec 0.668
+12 core cycle 0 safe options 45 connected True nonstar len 1 star path len 3 sec 0.092
+12 core cycle 1 safe options 120 connected True nonstar len 1 star path len 3 sec 0.109
+12 core cycle 2 safe options 6 connected True nonstar len 0 star path len 0 sec 0.112
+12 core cycle 3 safe options 50 connected True nonstar len 1 star path len 3 sec 0.119
+12 core cycle 4 safe options 2 connected True nonstar len 0 star path len 0 sec 0.121
+12 core cycle 5 safe options 0 connected False nonstar len None star path len None sec 0.123
+12 core cycle 6 safe options 63 connected True nonstar len 0 star path len 0 sec 0.13
+12 connected cycles 6 of 7 opts [45, 120, 6, 50, 2, 0, 63] network 9106 nonstar orbits 3
+20 inconsistent orientations 4048 orbit keys 2024 source keys 4048 sec 1.704
+20 sorted roots 13539 oriented 13570 sec 2.179
+20 near roots 64319 combined 77412 exceptions 4302 sec 4.76
+20 core cycle 0 safe options 85 connected True nonstar len 1 star path len 3 sec 1.43
+20 core cycle 1 safe options 216 connected True nonstar len 1 star path len 3 sec 1.502
+20 core cycle 2 safe options 6 connected True nonstar len 0 star path len 0 sec 1.511
+20 core cycle 3 safe options 90 connected True nonstar len 1 star path len 3 sec 1.536
+20 core cycle 4 safe options 2 connected True nonstar len 0 star path len 0 sec 1.541
+20 core cycle 5 safe options 0 connected False nonstar len None star path len None sec 1.546
+20 core cycle 6 safe options 0 connected False nonstar len None star path len None sec 1.553
+20 core cycle 7 safe options 0 connected False nonstar len None star path len None sec 1.558
+20 core cycle 8 safe options 119 connected True nonstar len 0 star path len 0 sec 1.581
+20 connected cycles 6 of 9 opts [85, 216, 6, 90, 2, 0, 0, 0, 119] network 96941 nonstar orbits 3
