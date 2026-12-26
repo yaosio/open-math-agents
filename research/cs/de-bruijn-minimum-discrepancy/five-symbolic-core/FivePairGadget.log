@@ -1,0 +1,19 @@
+FivePairGadget.lean:37:32: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FivePairGadget.lean:38:5: warning: Variable name `hwn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hwn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'FivePairGadget.low_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairGadget.low_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairGadget.high_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairGadget.high_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairGadget.pair_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FivePairGadget.pair_block_unique' depends on axioms: [propext, Quot.sound]
+'FivePairGadget.pair_block_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+12 core orbits 16 states 930 cycles 7 pieces [('base', 5, 11), ('pair', 3, 2), ('half triple', 6, 3)] sec 0.0436
+13 core orbits 15 states 975 cycles 7 pieces [('base', 5, 11), ('pair', 3, 2), ('pair', 5, 2)] sec 0.0523
+14 core orbits 17 states 1155 cycles 8 pieces [('base', 7, 12), ('pair', 4, 2), ('half triple', 7, 3)] sec 0.0711
+15 core orbits 16 states 1200 cycles 8 pieces [('base', 7, 12), ('pair', 4, 2), ('pair', 6, 2)] sec 0.096
+16 core orbits 18 states 1400 cycles 8 pieces [('base', 5, 11), ('pair', 3, 2), ('pair', 5, 2), ('half triple', 8, 3)] sec 0.1073
+17 core orbits 17 states 1445 cycles 8 pieces [('base', 5, 11), ('pair', 3, 2), ('pair', 5, 2), ('pair', 7, 2)] sec 0.0996
+18 core orbits 19 states 1665 cycles 9 pieces [('base', 7, 12), ('pair', 4, 2), ('pair', 6, 2), ('half triple', 9, 3)] sec 0.1591
+19 core orbits 18 states 1710 cycles 9 pieces [('base', 7, 12), ('pair', 4, 2), ('pair', 6, 2), ('pair', 8, 2)] sec 0.3679
+20 core orbits 20 states 1950 cycles 9 pieces [('base', 5, 11), ('pair', 3, 2), ('pair', 5, 2), ('pair', 7, 2), ('half triple', 10, 3)] sec 0.1361
+30 core orbits 25 states 3675 cycles 12 pieces [('base', 7, 12), ('pair', 4, 2), ('pair', 6, 2), ('pair', 8, 2), ('pair', 10, 2), ('pair', 12, 2), ('half triple', 15, 3)] sec 0.5272
+31 core orbits 24 states 3720 cycles 12 pieces [('base', 7, 12), ('pair', 4, 2), ('pair', 6, 2), ('pair', 8, 2), ('pair', 10, 2), ('pair', 12, 2), ('pair', 14, 2)] sec 0.4419
+50 core orbits 35 states 8625 cycles 17 pieces [('base', 7, 12), ('pair', 4, 2), ('pair', 6, 2), ('pair', 8, 2), ('pair', 10, 2), ('pair', 12, 2), ('pair', 14, 2), ('pair', 16, 2), ('pair', 18, 2), ('pair', 20, 2), ('pair', 22, 2), ('half triple', 25, 3)] sec 1.3163
+51 core orbits 34 states 8670 cycles 17 pieces [('base', 7, 12), ('pair', 4, 2), ('pair', 6, 2), ('pair', 8, 2), ('pair', 10, 2), ('pair', 12, 2), ('pair', 14, 2), ('pair', 16, 2), ('pair', 18, 2), ('pair', 20, 2), ('pair', 22, 2), ('pair', 24, 2)] sec 0.9061
+100 core orbits 60 states 29750 cycles 29 pieces [('base', 5, 11), ('pair', 3, 2), ('pair', 5, 2), ('pair', 7, 2), ('pair', 9, 2), ('pair', 11, 2), ('pair', 13, 2), ('pair', 15, 2), ('pair', 17, 2), ('pair', 19, 2), ('pair', 21, 2), ('pair', 23, 2), ('pair', 25, 2), ('pair', 27, 2), ('pair', 29, 2), ('pair', 31, 2), ('pair', 33, 2), ('pair', 35, 2), ('pair', 37, 2), ('pair', 39, 2), ('pair', 41, 2), ('pair', 43, 2), ('pair', 45, 2), ('pair', 47, 2), ('half triple', 50, 3)] sec 6.1915
+101 core orbits 59 states 29795 cycles 29 pieces [('base', 5, 11), ('pair', 3, 2), ('pair', 5, 2), ('pair', 7, 2), ('pair', 9, 2), ('pair', 11, 2), ('pair', 13, 2), ('pair', 15, 2), ('pair', 17, 2), ('pair', 19, 2), ('pair', 21, 2), ('pair', 23, 2), ('pair', 25, 2), ('pair', 27, 2), ('pair', 29, 2), ('pair', 31, 2), ('pair', 33, 2), ('pair', 35, 2), ('pair', 37, 2), ('pair', 39, 2), ('pair', 41, 2), ('pair', 43, 2), ('pair', 45, 2), ('pair', 47, 2), ('pair', 49, 2)] sec 7.0689

@@ -1,0 +1,4 @@
+8 core orbits 14 states 540 cycles 6 pieces [('base', 5, 11), ('half triple', 4, 3)] sec 0.0074
+9 core orbits 13 states 585 cycles 6 pieces [('base', 5, 11), ('pair', 3, 2)] sec 0.0061
+10 core orbits 15 states 725 cycles 7 pieces [('base', 7, 12), ('half triple', 5, 3)] sec 0.0172
+11 core orbits 14 states 770 cycles 7 pieces [('base', 7, 12), ('pair', 4, 2)] sec 0.0132

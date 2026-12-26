@@ -1,0 +1,18 @@
+FiveDelta.lean:121:40: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_zero, dif_pos rfl, change_index]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiveDelta.lean:139:41: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show 1 < n + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FiveDelta.rotate_edit_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveDelta.edit_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveDelta.delta_change' depends on axioms: [propext, Quot.sound]
+'FiveDelta.same_of_delta' depends on axioms: [propext, Classical.choice, Quot.sound]

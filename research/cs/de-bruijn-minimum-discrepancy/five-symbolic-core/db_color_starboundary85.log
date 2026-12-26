@@ -1,0 +1,9 @@
+dbsymbolic-core-8-5.json
+restored core boundary 270
+star colors 530057 -> 42613
+raw 590324 unique 590112 colors 42606 bytes 9441792
+packed contact build 590112 edges 3.004 sec
+reachable 42591 of 42606 missing 0 [] sec 3.568
+SAT setup sec 4.214
+FOUND compact color attachment 8 5 cuts 7 conflicts 399 sec 6.856
+SAT [7, 399] total sec 7.02
