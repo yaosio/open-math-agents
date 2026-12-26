@@ -1,0 +1,14 @@
+6 25 gadget seeds 32 states 52950 contacts 374 actual merges 352 one safe cycle
+branch 0 route 1 PASS
+branch 0 route 2 PASS
+branch 0 route 3 PASS
+branch 1 route 4 PASS
+branch 1 route 5 PASS
+branch 1 route 6 PASS
+branch 2 route 7 PASS
+branch 2 route 8 PASS
+branch 2 route 9 PASS
+branch 3 route 10 PASS
+branch 3 route 11 PASS
+branch 3 route 12 PASS
+routes 12 edges 843 unique orbit palettes 855 verified
