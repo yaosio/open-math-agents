@@ -1,0 +1,3 @@
+REPRESENTATIVE CHECK PASS 8 nodes 5015 ordinary {'uniform': 2925, 'star': 2048, 'explicit': 36} core states 540 ternary reps 6561 swaps 5014 sec 0.336
+REPRESENTATIVE CHECK PASS 9 nodes 15044 ordinary {'uniform': 8520, 'star': 6480, 'explicit': 38} core states 585 ternary reps 19683 swaps 15043 sec 1.389
+REPRESENTATIVE CHECK PASS 10 nodes 45389 ordinary {'uniform': 24970, 'star': 20360, 'explicit': 52} core states 725 ternary reps 59049 swaps 45388 sec 4.713
