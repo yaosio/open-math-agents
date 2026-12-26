@@ -1,0 +1,15 @@
+BinaryJoin.lean:10:0: warning: automatically included section variable(s) unused in theorem `BinaryJoin.cycle_reach`:
+  [Fintype A]
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+BinaryJoin.lean:28:0: warning: automatically included section variable(s) unused in theorem `BinaryJoin.reach_cycle`:
+  [Fintype A]
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'BinaryJoin.join' depends on axioms: [propext, Classical.choice, Quot.sound]
