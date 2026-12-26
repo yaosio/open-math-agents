@@ -1,0 +1,14 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+12 inconsistent orientations 746 orbit keys 373 source keys 746 sec 0.398
+12 sorted roots 2389 oriented 2413 sec 0.49
+12 near roots 6043 combined 8142 exceptions 848 sec 0.685
+12 graph nodes 9107 edges 18633 anchor terminals 6 build 0.52
+tree trial 0 allowed root anchors 4 sec 0.566
+ALL anchor terminals aligned 7 assignment nodes 9107 sec 0.59
+20 inconsistent orientations 4048 orbit keys 2024 source keys 4048 sec 1.948
+20 sorted roots 13539 oriented 13570 sec 2.639
+20 near roots 64319 combined 77412 exceptions 4302 sec 5.946
+20 graph nodes 96946 edges 198481 anchor terminals 8 build 7.77
+tree trial 0 allowed root anchors 4 sec 8.9
+ALL anchor terminals aligned 9 assignment nodes 96946 sec 9.483

@@ -406,3 +406,110 @@ This closes the absolute anchor compatibility of those chosen
 core paths. It does NOT settle the remaining exceptional forced
 orbits or boundary closure, and no full N20 witness or Lean
 proof is claimed.
+
+## Verified complete order-12 seed (ordinary proof of existence)
+
+The prior tentative core connection had a subtle flaw: at N12 one
+nonstar bridge orbit was subsequently reused by a star halo route.
+The new connect_core_forced.py reserves every nonstar/forced bridge
+as the core grows and excludes it from all later star paths, including
+candidate nonstar chain vertices during route search. Both N12 and N20
+still connect every core cycle with the corrected algorithm; the old
+script is kept as diagnostic only.
+
+For the exceptional source family, attach_exceptions.py obtains every
+normalized mean-one representative of each source (without enumerating
+ternary words), tries every one-coordinate free edit, and assigns the
+required gap from its edit increment. It protects existing and reserved
+canonical helper colors, and tries direct contacts, canonical sorting
+routes, one-/two-edit free halo bridges and alternate orientations
+with correct sum. N12 initially had one real blocked source with
+twisted suffix 41004, whose two possible free helpers demanded gap 3
+but were privately assigned gaps 1 and 2. Promote exactly one of
+these sparse helpers (zero-padded suffix 43304) as a special block
+with selected gap 3; its canonical owner (suffix 44204) becomes an
+extra exceptional forced source. The root catalogue now includes
+all private predecessors of that promoted repair, so paths never
+require its old private gap. This is the same sparse-blocked-root
+argument as for inconsistent collision orbits, not a silent recolor.
+Regenerate the network under DB_EXTRA_BLOCK_SUFFIX=43304:3.
+The promoted owner has other free neighbors. **N12 now attaches all
+849 exceptional sources** (11 already in core/forced bridges, 838
+new) without a single residual source. N20 after the same promotion
+has one residual source, not zero.
+
+Nonflexible boundary closure is exact: only FREE nonflexible orbit
+neighbors matter in GenericAssembly.Inv.boundary. The N12 symbolic
+core and nonstar bridges have two such free orbits, with 75 distinct
+free-neighbor orbit keys. 62 were not yet included; all 62 attached
+via one-edit halo links. New halo vertices carry star buffers, so
+do not increase the nonflexible boundary. All old core cycles,
+exceptional sources, prescribed root helpers and nonflexible free
+boundary now form one compatible connected terminal subsystem.
+
+build_terminal.py creates an actual compact certificate: the complete
+symbolic core permutation and state buffers, one representative and
+constant buffer for each ordinary whole register orbit, and integer
+pairs of actual equal-tail swap endpoints. It rebuilds the free graph
+including the new exception/boundary paths; the exact anchor-mask
+tree DP supplies actual colors, and translating each one-coordinate
+edit gives actual equal-tail witnesses with the prescribed buffer
+transfer. Uses direct compatible core-core swap between cycles 2 and
+4 rather than conflicting anchors on their shared network target.
+
+verify_terminal.py is an independent representative-level checker:
+* checks all core cycles, F-stability, transition recurrence and safe
+  histograms; checks constant buffer safety of every ordinary orbit
+  over all phases and translations using exact histogram extrema;
+* freshly derives canonical twisted-necklace identities, verifies
+  every actual same-tail witness and buffer transfer, and union-find
+  connectivity of all core-cycle and whole-orbit parts;
+* regenerates the entire quartic root catalogue and exceptional
+  forced set; checks all required orbits present;
+* independent inverse private-colour oracle, using unique-head
+  phase histograms and integer lift/mean/extreme order, checks that
+  no included free orbit conflicts with any compatible normalized
+  repair (8912 reservations verified);
+* independently enumerates every free one-edit neighbor of all
+  nonflexible free orbits; all 75 are present;
+* independent direct ternary representative census at N12 (531441
+  ternary words): 177142 forced orbits, EVERY one either already
+  in the seed or has a compatible rare helper; 176286 of the latter.
+The direct census is a cross-check in addition to the all-order
+quartic root proof; it does not enumerate 5^12 words.
+
+**VERIFIED TERMINAL SEED 12**, 10,975 ordinary whole orbits,
+16 core whole orbits / 7 core successor cycles, 10,981 actual
+compatible swap witnesses, exact independent verification in
+6.791 seconds, 140 KiB compressed certificate. Together with
+the ordinary all-order private-helper sorting reduction and
+the previously established cycle-joining / generic terminal
+completion theorem, this establishes existence at order N=12,
+five letters, discrepancy exactly 12 (pure run gives lower bound).
+It does NOT require constructing the 5^12=244,140,625-letter word.
+This is an ordinary constructive/exact proof with a compact
+verifiable certificate; it has not been packaged into Lean,
+and H4 for arbitrary order and alphabet is still open.
+
+Regenerate from scratch (promotion is essential):
+  export DB_EXTRA_BLOCK_SUFFIX=43304:3
+  python3 roots_components.py 12
+  python3 connect_root_components.py 12
+  python3 halo_connect.py 12
+  python3 connect_core_forced.py 12
+  python3 attach_exceptions.py 12
+  python3 cover_boundary.py 12
+  python3 build_terminal.py 12
+  python3 verify_terminal.py terminal-seed-12.json.gz
+The symbolic core JSON must already have been generated from its
+three small source files as explained above. The certificate's
+promotion scope is embedded and imposed by the independent checker.
+
+The compressed order-12 seed is stored as three raw binary Git blobs
+with suffix .part00 through .part02. To replay the archive, concatenate:
+  cat terminal-seed-12.json.gz.part* > terminal-seed-12.json.gz
+  python3 verify_terminal.py terminal-seed-12.json.gz
+The checker requires only the previous rare-collision pattern generator
+and its generated JSON; it does not need the large intermediate root
+network or symbolic core inputs to reconstruct the submitted seed.
+The original compressed SHA-256 is in terminal-seed-12.sha256.

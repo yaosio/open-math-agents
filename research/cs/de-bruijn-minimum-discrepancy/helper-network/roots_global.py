@@ -1,10 +1,20 @@
 """Cubic sorted endpoints and quartic compatible-colour predecessor
 catalogue. Same-voltage helper collisions need not be excluded."""
-import time,itertools,sys,json
+import time,itertools,sys,json,os
 from collections import Counter,defaultdict
 from quartic_roots import prev,make,key,free,word_source,normalized_nohead
 from global_sorted_patterns import patterns
 from quartic_roots import sorted_candidates as both_signs
+def extra_color(N):
+ # A deliberately promoted conflict helper. Treat its canonical
+ # owner as exceptional and give this orbit a selected new gap.
+ raw=os.environ.get('DB_EXTRA_BLOCK_SUFFIX','')
+ out={}
+ for term in raw.split(','):
+  if not term:continue
+  suf,g=term.split(':');assert len(suf)<=N
+  out[tuple(map(int,'0'*(N-len(suf))+suf))]=int(g)%5
+ return out
 def amb_by_color(N,pats):
  # All oriented collisions. Shared orbit with unanimous gap is safe.
  by=defaultdict(set);src=defaultdict(set)
@@ -13,6 +23,17 @@ def amb_by_color(N,pats):
    k=key(h);by[k].update((h,g));src[k].update((key(f),key(v)))
  bad={k for k,H in by.items()if len({(sum(h)-N)%5 for h in H})>1}
  H={h for k in bad for h in by[k]};E={s for k in bad for s in src[k]}
+ for d,g in extra_color(N).items():
+  w=[0]
+  for a in d[1:]:w.append((w[-1]-a)%5)
+  w=tuple(w)
+  for r in range(N):
+   v=w[r:]+tuple((a+1)%5 for a in w[:r])
+   if v[0]in v[1:]:continue
+   for q in range(5):
+    u=tuple((a+q)%5 for a in v);W=word_source(u)
+    if W is not None:H.add(u);E.add(key(tuple(x%5 for x in W)))
+  bad.add(d)
  return H,E,bad
 def global_candidates(pat,N):
  I,A,b,S,U,tok,domains,dim=pat
