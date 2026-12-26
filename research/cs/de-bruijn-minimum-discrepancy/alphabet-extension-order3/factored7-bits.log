@@ -1,0 +1,4 @@
+breaks in old edge order 0 pair constraints all cuts None
+factored label constraints 113 pure cuts 6056
+old7.json limit 4 pure symbol -1 vars 276002 clauses 1155796 build 0.524
+result -1 total 18.987

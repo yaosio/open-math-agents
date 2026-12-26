@@ -1,0 +1,8 @@
+factored label constraints 113 pure cuts 6056
+Verification of -1586 1737 failed
+ASSERTION VIOLATION
+File: ./src/sat/sat_drat.cpp
+Line: 421
+UNEXPECTED CODE WAS REACHED.
+4.13.3.0
+Please file an issue with this message and more detail about how you encountered it at https://github.com/Z3Prover/z3/issues/new

@@ -1,0 +1,5 @@
+pure-run gap constraints 5332
+global excursion types 9765 placements 68355 profiles 60025
+old7b.json max inner gap symbols 2 puresym -1 variables 309434 clauses 1063064 build sec 2.847
+reason b'timeout'
+result 0 total sec 190.265

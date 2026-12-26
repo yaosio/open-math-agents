@@ -1,0 +1,5 @@
+independent old-box-preserving swaps [(13, 16, 19), (34, 37, 40), (43, 46, 49), (69, 72, 75), (101, 104, 107), (109, 112, 115), (129, 132, 135), (157, 160, 163), (185, 188, 191), (202, 205, 208), (216, 219, 222), (244, 247, 250), (258, 261, 264), (283, 286, 289), (311, 314, 317), (325, 328, 331)] orders 65536
+factored label constraints 113 pure cuts 4604
+old7b.json limit 4 pair constraints all vars 285330 clauses 1193816 build 1.118
+reason b'timeout'
+result 0 total 188.749

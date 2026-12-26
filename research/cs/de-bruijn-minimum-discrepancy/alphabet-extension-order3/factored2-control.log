@@ -1,0 +1,4 @@
+factored label constraints 13 pure cuts 4
+old2.json limit 4 pure symbol -1 vars 1435 clauses 4749 build 0.006
+result 1 total 0.131
+verified 27 3 factored-lift-2-to-3-gap4-pure-1.json

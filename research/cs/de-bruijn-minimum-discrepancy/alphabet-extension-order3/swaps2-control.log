@@ -1,0 +1,5 @@
+independent old-box-preserving swaps [] orders 1
+factored label constraints 13 pure cuts 4
+old2.json limit 4 pair constraints all vars 1003 clauses 3685 build 0.005
+result 1 total 0.133
+verified 27 3 factored-swaps-2-to-3-all.json

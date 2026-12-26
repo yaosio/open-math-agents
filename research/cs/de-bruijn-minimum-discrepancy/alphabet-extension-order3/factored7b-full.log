@@ -1,0 +1,4 @@
+factored label constraints 113 pure cuts 5332
+old7b.json limit 4 pure symbol -1 vars 400854 clauses 1428786 build 1.027
+reason b'timeout'
+result 0 total 191.434
