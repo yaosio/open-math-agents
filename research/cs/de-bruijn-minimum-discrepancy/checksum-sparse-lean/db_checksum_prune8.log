@@ -1,0 +1,2 @@
+8 orbits 7136 -> 4893 states 285560 -> 195940 sec 0.227
+REPRESENTATIVE CHECK PASS 8 nodes 4893 ordinary {'uniform': 2808, 'star': 2043, 'explicit': 36} core states 540 ternary reps 6561 swaps 4892 sec 0.486

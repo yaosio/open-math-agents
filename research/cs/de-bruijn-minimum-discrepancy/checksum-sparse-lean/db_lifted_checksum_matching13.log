@@ -1,0 +1,1 @@
+13 total 531435 helpers 790357 matched 531288 miss 147 zero Counter({-1: 80, 4: 37}) miss by sum Counter({-1: 93, 4: 54}) lifts Counter({1: 531429, 2: 6}) helper degree Counter({1: 789213, 2: 1135, 3: 9}) nz miss Counter({6: 47, 4: 43, 5: 27, 3: 18, 2: 7, 7: 4, 1: 1}) sec 46.58
