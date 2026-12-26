@@ -1,0 +1,1 @@
+BASE5 NOHEAD REPLAY Counter({'covered': 360, ('final', 'verified'): 11, 'tail split covered': 4, ('tail-pair', 'already covered'): 3, ('other', 'verified'): 3, ('explicit', 'already covered'): 2, ('tail-pair', 'verified'): 1, ('tail-pair-retry', 'verified'): 1, ('tail-pair-retry', 'already covered'): 1}) remaining distinct 0 sec 3.49
