@@ -1,0 +1,7 @@
+exact graph and transitions {'k': 3, 'raw_heights': 12, 'quotient_heights': 4, 'quotient_vertices': 17, 'quotient_arcs': 38, 'raw_emissions_checked': 36}
+exact graph and transitions {'k': 4, 'raw_heights': 32, 'quotient_heights': 8, 'quotient_vertices': 51, 'quotient_arcs': 138, 'raw_emissions_checked': 128}
+exact graph and transitions {'k': 5, 'raw_heights': 80, 'quotient_heights': 16, 'quotient_vertices': 143, 'quotient_arcs': 444, 'raw_emissions_checked': 400}
+exact graph and transitions {'k': 6, 'raw_heights': 192, 'quotient_heights': 32, 'quotient_vertices': 383, 'quotient_arcs': 1336, 'raw_emissions_checked': 1152}
+exact graph and transitions {'k': 7, 'raw_heights': 448, 'quotient_heights': 64, 'quotient_vertices': 991, 'quotient_arcs': 3844, 'raw_emissions_checked': 3136}
+witness {'k': 9, 'witness_steps': 81, 'verified_full_length': 729, 'exact_discrepancy': 3}
+witness {'k': 10, 'witness_steps': 100, 'verified_full_length': 1000, 'exact_discrepancy': 3}

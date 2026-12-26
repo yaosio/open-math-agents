@@ -1,0 +1,20 @@
+# Short register periods: alternative pair equations and conditional safety reduction
+
+Ordinary partial research. It does not prove coverage of every short orbit. Let x be B-supported as in the preceding notes, with primitive twisted-difference period p and length N=rp, r>1. Then F^p(x)=translate_c(x) with r c=1 mod K. Every coordinate of the first length-p block appears in successive blocks translated by c; the r translates are distinct. Hence r≤|B|=K−4. For K=6,7,8 the arithmetic progression of r symbols cannot lie in a cyclic interval of size K−4: K6 has no r≤2 coprime to K; K7 r=2 and3 have progression minimum cyclic spans 4 and5 symbols respectively, larger than3; K8 r=3 has span6, larger than4. But K9,r=2,c=5 is possible (e.g. progression starting a=4 gives 4,0) and short periods cannot be ignored generally.
+
+Let y replace head a of x by b outside B. Assume y full period KN and disjoint from x. Mark x_q=F^(qN)(x)=translate_q(x) and y_q likewise, and swap the outgoing successors at every marked pair. The ordinary segments in x have length p and advance translation by c; those in y have length N and advance translation by 1. Give the phase-zero outgoing x segment constant reservoir Zx, and the outgoing y segment Zy, translating both by q on their q-segments. With R the alphabet-translation operator on vectors and d=e_(a+1)−e_(b+1), the two crossed transfer equations are
+
+    Zy=R^(−c)Zx+d,
+    Zx=R⁻¹Zy−d.
+
+Eliminating Zy gives
+
+    (1−R^(−(c+1)))Zx=(R⁻¹−1)d.
+
+This is an exact K-dimensional linear system. In particular with b=a+2, the right side has the pattern +1,−1,−1,+1 on four consecutive indices, so consistency across the cycles of R^(c+1) requires gcd(K,c+1)≤2. For K9,r2,c5 the gcd is3 and this simplest marker is impossible. Other markers with b−a divisible by the gcd may restore consistency.
+
+**Prototype sufficiency.** For a given K,r,c,b choose any nonnegative solution Zx,Zy of total mass K. Define the length-r prototype X=(a,a+c,...,a+(r−1)c), and Y replace its first letter by b. If Zx is safe at F(X) and Zy safe at each F^t(Y), 1≤t≤r, then these same segment reservoirs are safe on the x,y gadgets for **arbitrary p**, not just p=1. Indeed, in every x segment after its first step and before or at its p-th step, the first column (positions across the r repeated blocks) has exactly the same multiset as F(X): the first a shifted to a+1, all other copies unshifted. In the y segment of length N, that column shifts at the successive first-coordinate positions of each block, so its multiset is that of one F^t(Y). All additional columns add nonnegative counts. The interval lower bounds therefore persist. Singleton upper bounds via the complementary K−1 actual counts, and cyclic interval upper bounds via complementary lower bounds, also persist with the enlarged total length. This proves safety without enumerating N. Prototype failure does not imply infeasibility for larger p, since other columns may supply the missing slack.
+
+The next-cycle structure is determined by marked segment blocks: two successive tag changes advance q by c+1, so there are gcd(K,c+1) cycles on the paired x/y system. External contacts are still needed for every cycle; disjointness and full periods of all chosen y markers must also be proved before combining such gadgets.
+
+**Tiny exploratory exact arithmetic.** For K=6,...,24, enumerated r≤K−4 coprime to K such that the first-column progression starting a=K−5 lies in B; tested all four missing marker choices b∈{a+1,...,a+4}. Solved the recurrence coordinatewise over cycles of shift c+1, enumerated the nonnegative integer cycle offsets with total K, checked Zy nonnegative and all singleton/cyclic interval inequalities on the prototype phases. Successful triples (K,r,b) were (9,2,7), (11,2,10), (13,3,11), (16,3,15), (17,4,15), (21,4,20), (21,5,19). Other tested cases had no prototype-safe solution, including K13/r2, K14/r3, K15/r2, K17/r2 or3 and K19/r2,3,4. These are exploratory finite arithmetic results, not a proof of general failure or an exhaustive all-order obstruction. A different multi-orbit gadget or extra-column safety may cover more cases.

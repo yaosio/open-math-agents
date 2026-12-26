@@ -345,3 +345,185 @@ For the successful k8 candidate only 80 variables remained.
 Saved exact witness files `agent-difference-reach-7-witness.json` and
 `agent-difference-reach-8-witness.json`. The positive results cover order
 three for these alphabet sizes only, not infinite orders or arbitrary k.
+
+## 10. Uniform-contact metric reconstruction and free quotient symmetry
+
+All the successful W5..8 witnesses above exhibit the same striking structure:
+their entire height-compatible contact graph is one Cayley cycle. A
+single pair of base positions t,u gives a valid translated contact between
+cycle j at t and cycle j+r at u for **every** j, with gcd(r,k)=1.
+The base position witnesses (r,t,u) for the saved constructions are
+(1,14,9), (1,17,8), (1,0,17), (3,19,34), respectively.
+
+This gives a stronger sufficient form requiring no MILP at all.
+Permute the alphabet multiplicatively by the inverse of r to assume r=1.
+Write P_t for the vector of prefix counts, and let σ shift its coordinates
+cyclically. Define v=P_t−σ P_u (mod a common constant). The height offsets
+must satisfy
+
+    h^(j+1) = h^j + σ^j v     modulo the all-ones vector.
+
+Choose h^0=0 by translating the common global height origin. Iterating fixes
+every row; after k iterations the sum over all shifted v is uniform, so
+there is no consistency issue. Set d_ab=h^a_b−h^a_a. The common-box
+constraints and complementary distances can now be checked directly, with
+the uniform contact guaranteed to connect all k cycles. Script
+`agent_uniform_contact.py` recovers exact witnesses for k5..8 in
+0.005–0.017 seconds each, including independent Euler-splice/window checks.
+
+More significantly, normalize v_1=0. Then d_1b=v_b, so every coordinate
+of v is an integer between 0 and n. For r=1,
+
+    d_j0 = Σ_{l=0}^{j−1}(v_{−l}−v_{j−l}).
+
+Complementarity at pure-0 anchor is d_j0=n for j≠0. The j=1 equation gives
+v_0=n, and consecutive differences give v_(−j)=v_(j+1) for j=1..k−2.
+Conversely for i<j, direct cancellation of the initial sums gives
+d_ij+d_ji=d_(j−i,0)=n. Thus the reflection identity is exactly equivalent
+to complementarity. The normalized vectors found above are
+
+    k5 [3,0,2,3,2]
+    k6 [3,0,1,2,2,1]
+    k7 [3,0,2,1,2,1,2]
+    k8 [3,0,1,1,1,1,1,1].
+
+There are at most (n+1)^floor((k−1)/2) symmetric vectors in this
+uniform-contact class, compared to arbitrary metric enumeration over
+k(k−1)/2 distances. Range and triangle checks leave 80/256 at k9 and 56/256
+at k10. Constant interior v=1 is particularly useful: a cyclic interval
+of length j has j−1, j, j+1, or j+2 sum depending on whether it contains
+positions 1 and 0; the designated interval from 1 to j achieves the
+minimum, hence all d_ab∈[0,3]. Explicit triangle checks pass for this
+family (a general triangle proof remains desirable).
+
+The partner map is not merely a test for isolated pairs. On base prefix
+quotient height H with coordinate H_0=0 it has the exact formula
+
+    T(H,a,b) =
+      ((H[x+1]−H[1]−v[x+1])_x, a−1, b−1).
+
+For the row recurrence above, G_j(H)=G_(j+1)(T(H)) in the count quotient
+for all j. Thus T preserves the set of common-box-safe heights and
+commutes with an emission a becoming an emission a−1. Since Σ σ^j v is
+uniform, T^k=id; phase shifts of symbols show T acts freely on augmented
+vertices. It is an order-k automorphism of the full augmented graph.
+The sole pure0 anchor arc can be removed from all other phases; every
+nonzero-label arc retains its full orbit.
+
+Quotient by T reduces vertex and arc storage by a factor k. Each quotient
+arc is labeled by a difference pair and a phase voltage (target phase minus
+source phase modulo k). A rooted label-unique closed quotient walk with
+net voltage zero lifts to a balanced W. Uniform contact is equivalent to
+visiting the same quotient vertex in two adjacent phases. Search from both
+ends, tracking phase at each endpoint and phase visit counts at each
+quotient vertex. The final endpoints must agree in both vertex and phase.
+This is implemented in `agent_uniform_quotient.cpp`/ `.py` using
+128-bit label masks.
+
+For k9, n3, the dense constant vector v=[3,0,1,1,1,1,1,1,1] yields
+2,304 height states, 55,287 augmented vertices and 260,020 anchored
+arcs, reduced to **6,143 quotient vertices and 28,892 arcs**.
+Seed0 found an 81-letter balanced W in **953,061 nodes / 0.130645
+seconds**. Direct uniform reconstruction found [r,t,u]=[8,70,80].
+The exact saved witness `agent-difference-reach-9-uniform-witness.json`
+has all 729 triples, discrepancy three. No averaged box search found
+this witness within the preceding bounded trials.
+
+The finite catalogue graphs for k9 and k10 all contain every difference
+pair and exactly one partner per augmented vertex, so that elementary
+existence presolver does not exclude any of the valid uniform metrics.
+Their structural quotient, rather than larger raw search, is the useful
+gain here.
+
+## 11. Binary quotient automaton (all-alphabet structural reduction)
+
+For any k and n, the constant-interior generator vector
+v=[n,0,c,...,c] with 0≤c≤n gives a valid normalized directed metric:
+
+    d_0b=0, d_b0=n, d_ab=c for 0<a<b, d_ba=n−c.
+
+Indeed h^j_a = j c + (n−c)·1_{0≤a<j} − c·1_{1≤a≤j}. Every
+triangle between nonzero labels follows because a path from smaller to
+larger includes an ascending edge, and a path from larger to smaller
+includes a descending edge; passing through label0 costs at least n.
+Triangles involving 0 likewise hold. This proves a general metric
+family rather than checking finite examples.
+
+Introduce token coordinates z_i = H_i−H_(i+1)+v_(i+1), cyclic indices.
+The partner map T rotates z; emitting a moves one token from z_(a−1)
+to z_a. The exact common-box constraints for constant interior metric
+simplify to
+
+    (ℓ−1)c ≤ sum z over any proper cyclic interval of length ℓ ≤ (ℓ−1)c+n.
+
+For a pair a,b, the interval baseline Σv_(i+1) minus d_ab is
+(ℓ−1)c, which proves this equivalence. With y_i=z_i−c we have
+sum y=n−2c and every proper cyclic interval sum is in [−c,n−c].
+
+Specialize n=3,c=1. Then sum y=1, and interval sums are [-1,2].
+For any cyclic integer y of total1, rotate at the **first occurrence
+of the maximum** among prefix sums p_0=0,p_1,...,p_(k−1). Every proper
+prefix after this rotation is ≤0: nonwrapping differences subtract
+the maximum, and earlier wrapped prefix values are at most maximum−1,
+while a wrap adds exactly1. Conversely this property singles out that
+first maximum. The lower interval bound then says all proper prefix
+heights are exactly in {-1,0}. Any binary string of k−1 such heights,
+with p_0=0,p_k=1, gives safe y by successive differences: forward
+differences are in [-1,1] and complementary wrap differences in [0,2].
+The rotation acts freely since a properly repeating integer y could
+not have sum1. Therefore the safe height quotient has **exactly
+2^(k−1) states**, explicitly encoded by k−1 bits, and the full safe
+height space has k·2^(k−1) states.
+
+Let bit i−1 indicate p_i=−1 for 1≤i≤k−1.
+
+- Emit a≠0: only p_a decreases by1. Allowed iff bit a−1 is unset;
+  set that bit. Phase voltage zero.
+- Emit 0: all proper p_i increase by1, always safe. The first maximum
+  occurs at the first unset index s in 1..k−1, or at 0 if all bits
+  are set (take s=k equivalently). Recanonicalize by T^s; new mask
+  is old mask shifted right by s, and upcoming alphabet symbols shift
+  by −s. Phase voltage −s modulo k.
+
+An augmented quotient state consists of the mask and upcoming pair (a,b).
+For a third letter c such that all three successive emissions are allowed,
+create an arc labeled ((b−a),(c−b)) modulo k. Its target is the bit-updated
+mask with the shifted pair (b−s,c−s), and its voltage is the phase update
+for the first emission. Anchor the unique zero-pair arc at all-set mask
+with upcoming pair 00. A label-unique closed walk of voltage zero, having
+a state visited in two adjacent phases, gives the exact uniform contact
+sufficient construction previously proved.
+
+The quotient vertex count is elementary. Let K=k−1, u the number of
+unset bits, s the first unset index or k. There are u² valid ordered
+two-emission paths beginning with a nonzero letter (u choices, then u
+choices after setting a bit), and u+s beginning with zero. Sum over
+all masks: Σu²=K(K+1)2^(K−2), Σu=K2^(K−1), and
+Σs=2^(K+1)−1. Thus the quotient context graph has
+
+    (k²+k+6)·2^(k−3)−1 vertices,
+
+with at most k outgoing arcs per vertex. This is an explicit
+O(k³ 2^k) graph, independent of the original k^3 output word and
+generated without solving or enumerating arbitrary metrics. (It is
+still exponential in k; path existence for every k is open.)
+The finite graph size bound is not a bound on connected-walk search.
+
+`agent_binary_quotient.py` generates the graph directly by bit
+operations. Independent comparison against the full affine-height
+graph quotient established **exact equality of arc sets and voltages**
+at k5,6,7,8,9. The direct builder gives 14,847 vertices/76,248 arcs
+at k10 in about 0.394 seconds and 35,327/197,076 at k11 in about 1.396
+seconds, with no costly enumeration of the full height graph.
+
+The constant metric also produced a k10,n3 exact witness via the
+phase-aware bidirectional quotient walk: 100-letter W, seed0,
+13,473,170 nodes in 3.12766 seconds, with uniform contact [9,88,99]
+and all 1,000 triples of discrepancy exactly 3 independently checked.
+See `agent-difference-reach-10-uniform-witness.json`.
+
+No all-k path existence proof is claimed. The all-k contribution is the
+explicit normalized metric family, free rotation quotient, exact
+binary automaton and size formula, plus the sufficient uniform-contact
+splicing theorem. The examples k5..10 are independently checkable
+positive finite instances.
