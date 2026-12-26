@@ -1,0 +1,454 @@
+QuaternarySevenValid.lean:26:32: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:35:53: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternarySevenValid.lean:35:69: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+QuaternarySevenValid.lean:54:25: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, r2, rLast, show n ≠ 0 by omega, show n ≠ n - 1 by omega, show n ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:54:28: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, r1, rLast, show n ≠ 0 by omega, show n ≠ n - 1 by omega, show n ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:54:37: warning: This simp argument is unused:
+  show n ≠ 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, r1, r2, rLast, show n ≠ n - 1 by omega, show n ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:54:55: warning: This simp argument is unused:
+  show n ≠ n - 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, r1, r2, rLast, show n ≠ 0 by omega, show n ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:54:75: warning: This simp argument is unused:
+  show n ≠ n - 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, r1, r2, rLast, show n ≠ 0 by omega, show n ≠ n - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:60:30: warning: This simp argument is unused:
+  show i.val + 1 + (n - 1) ≠ n - 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, r1, show i.val + 1 + (n - 1) - (n + 1) ≠ n - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:68:32: warning: This simp argument is unused:
+  show i.val + 1 + (n - 2) ≠ n - 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, r2, show i.val + 1 + (n - 2) - (n + 1) ≠ n - 2 by omega,
+    show i.val + 1 + (n - 2) - (n + 1) ≠ n - 1 by omega, show i.val + 1 + (n - 2) - (n + 1) ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:72:58: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [show (i.val + 1 + (n - 2) = n - 1) ↔ i.val = 0 by omega,
+    show (i.val + 1 + (n - 2) = n) ↔ i.val = 1 by omega, h0, h1, if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:80:37: warning: This simp argument is unused:
+  show n ≠ n - 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, rLast, show n ≠ n - 1 by omega, show i.val + 1 + n - (n + 1) ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:80:57: warning: This simp argument is unused:
+  show n ≠ n - 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seed, rLast, show n ≠ n - 2 by omega, show i.val + 1 + n - (n + 1) ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:81:149: warning: This simp argument is unused:
+  ite_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show i.val + 1 + n - (n + 1) ≠ n - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:54:135: warning: Unused tactic linter: `(try split_ifs)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:54:171: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:60:105: warning: Unused tactic linter: `(try split_ifs)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:60:125: warning: Unused tactic linter: `(try simp)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:60:140: warning: Unused tactic linter: `(try split_ifs)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:60:160: warning: Unused tactic linter: `first
+| omega
+| decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:74:26: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:81:84: warning: Unused tactic linter: `(try split_ifs)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:81:181: warning: Unused tactic linter: `split` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:81:191: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:81:202: warning: Unused tactic linter: `simp [dite_eq_ite]` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:81:225: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:81:385: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:54:171: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySevenValid.lean:60:105: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySevenValid.lean:60:125: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySevenValid.lean:60:140: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySevenValid.lean:60:160: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySevenValid.lean:74:26: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySevenValid.lean:81:191: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySevenValid.lean:81:225: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySevenValid.lean:81:385: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySevenValid.lean:54:96: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuaternarySevenValid.lean:69:85: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuaternarySevenValid.lean:81:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuaternarySevenValid.lean:104:38: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r2, rLast, A, B, C, D, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:104:41: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, rLast, A, B, C, D, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:104:52: warning: This simp argument is unused:
+  B
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, C, D, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:104:54: warning: This simp argument is unused:
+  C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, D, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:104:66: warning: This simp argument is unused:
+  M
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, H, J, K, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:104:68: warning: This simp argument is unused:
+  Q
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, H, J, K, M,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:109:43: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, rLast, A, B, C, D, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:109:52: warning: This simp argument is unused:
+  A
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, B, C, D, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:109:56: warning: This simp argument is unused:
+  C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, D, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:109:58: warning: This simp argument is unused:
+  D
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:109:60: warning: This simp argument is unused:
+  E
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:109:62: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:109:64: warning: This simp argument is unused:
+  J
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, H, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:109:66: warning: This simp argument is unused:
+  K
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, H, J, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:109:70: warning: This simp argument is unused:
+  Q
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, H, J, K, M,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:109:72: warning: This simp argument is unused:
+  Nat.mod_eq_of_lt (show 1 < n + 1 by omega)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, H, J, K, M, Q]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:114:48: warning: This simp argument is unused:
+  rLast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, A, B, C, D, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:114:54: warning: This simp argument is unused:
+  A
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, B, C, D, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:114:60: warning: This simp argument is unused:
+  D
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:114:62: warning: This simp argument is unused:
+  E
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:114:64: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:114:66: warning: This simp argument is unused:
+  J
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, H, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:114:68: warning: This simp argument is unused:
+  K
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, H, J, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:114:70: warning: This simp argument is unused:
+  M
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, H, J, K, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:114:74: warning: This simp argument is unused:
+  Nat.mod_eq_of_lt (show 1 < n + 1 by omega)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, H, J, K, M, Q]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:119:44: warning: This simp argument is unused:
+  r1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r2, rLast, A, B, C, D, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:119:47: warning: This simp argument is unused:
+  r2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, rLast, A, B, C, D, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:119:58: warning: This simp argument is unused:
+  B
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, C, D, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:119:60: warning: This simp argument is unused:
+  C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, D, E, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:119:64: warning: This simp argument is unused:
+  E
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, H, J, K, M, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:119:72: warning: This simp argument is unused:
+  M
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, H, J, K, Q,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:119:74: warning: This simp argument is unused:
+  Q
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [depth, base, word_head, seed, r1, r2, rLast, A, B, C, D, E, H, J, K, M,
+    Nat.mod_eq_of_lt (show 1 < n + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternarySevenValid.lean:104:114: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:109:116: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:114:118: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:119:120: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+QuaternarySevenValid.lean:104:114: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySevenValid.lean:109:116: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySevenValid.lean:114:118: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+QuaternarySevenValid.lean:119:120: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'QuaternarySevenValid.depth_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
