@@ -1,0 +1,84 @@
+TernaryBoundaryDirect.lean:36:36: warning: This simp argument is unused:
+  val_next (by omega : 0 < n)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, rLast, show n ≠ 0 by omega, show 0 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryDirect.lean:36:60: warning: This simp argument is unused:
+  show n ≠ 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, rLast, val_next (by omega : 0 < n), show 0 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryDirect.lean:36:97: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TernaryBoundaryDirect.lean:50:78: warning: This simp argument is unused:
+  show n - 2 + 1 ≠ n - 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, val_next (by omega : 0 < n), h, show n - 2 ≠ n by omega,
+    show n - 2 + 1 = n - 1 by omega, show n - 1 ≠ n - 2 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryDirect.lean:53:151: warning: This simp argument is unused:
+  show n - 1 ≠ n - 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [marker, B, edit_index hn, D, rLast, val_prev (by omega : 0 < n), h, show n ≠ 0 by omega,
+    show n ≠ n - 2 by omega, show n - 2 ≠ n by omega, show n ≠ n - 2 + 1 by omega, show n - 1 = n - 2 + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryDirect.lean:58:137: warning: This simp argument is unused:
+  show r.val + 1 ≠ r.val by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [B, edit_index hn, D, r1, rLast, val_next (by omega : 0 < n), show r.val ≠ n by omega,
+    show r.val ≠ n - 1 by omega, show r.val + 1 ≠ n - 1 by omega, show r.val + 1 ≠ n by omega,
+    show n - 1 ≠ r.val by omega, show n - 1 ≠ r.val + 1 by omega, show n ≠ r.val by omega, show n ≠ r.val + 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryDirect.lean:49:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TernaryBoundaryDirect.lean:59:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TernaryBoundaryDirect.lean:63:76: warning: This simp argument is unused:
+  show n ≠ 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [marker, B, edit_index hn, D, r1, rLast, val_prev (by omega : 0 < n), show n - 1 ≠ 0 by omega,
+    show n - 1 ≠ n by omega, show n - 1 - 1 ≠ n by omega, show n - 1 - 1 ≠ n - 1 by omega, show n - 1 - 1 ≠ 0 by omega,
+    show 0 ≠ n by omega, show 0 ≠ n - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryDirect.lean:64:2: warning: Unused tactic linter: `all_goals (try intro H) <;> (try omega) <;> (try decide)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryDirect.lean:64:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryDirect.lean:73:24: warning: This simp argument is unused:
+  show n - 1 ≠ n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, edit_index hn, D, r2, r1, rLast, show r.val ≠ n by omega, show r.val ≠ n - 1 by omega,
+    show r.val ≠ n - 2 by omega, show n - 2 ≠ r.val by omega, show n - 1 ≠ r.val by omega, show n ≠ r.val by omega,
+    show n - 1 ≠ r.val + 1 by omega, show n ≠ r.val + 1 by omega, show n - 2 ≠ n - 1 by omega, show n - 2 ≠ n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TernaryBoundaryDirect.lean:74:48: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryDirect.lean:74:48: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TernaryBoundaryDirect.lean:82:4: warning: Unused tactic linter: `all_goals (try simp only [Fin.ext_iff, Fin.val_zero]) <;> omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TernaryBoundaryDirect.lean:82:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
