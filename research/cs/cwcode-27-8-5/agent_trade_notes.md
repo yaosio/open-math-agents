@@ -1,0 +1,19 @@
+# Exact local trade search from the published 31-block code
+
+Seed: Aw/Chee/Ling 2003, author-hosted paper https://ymchee66.github.io/home/PDF/6cwc.pdf. The 27x31 printed binary matrix was transposed into 31 five-element supports (`aw-chee-ling31.json`; `aw31.txt`, zero-based). Independently checked that every pair of supports intersects in at most one point. Point degrees: 21 at 6, 5 at 5, one at 4. Since every point has degree at most floor(26/4)=6, a hypothetical 32-block packing leaves exactly two degree slots unused.
+
+## Increasing-trade reductions
+
+If a 32-block packing replaces t supports of the seed with t+1 others, each new support is compatible with the retained seed. A candidate's blocker mask records seed supports sharing a pair with it. Allowed candidates for a removed support set R have blocker masks contained in R. Enumerate all 27 choose 5 blocks once, group by blocker mask, and accumulate candidate multiplicities on size-t supersets via combinadic indexing. This cheaply discards removal sets lacking t+1 candidates.
+
+For an inclusion-minimal increasing trade each removed support must obstruct at least two selected additions. Otherwise restore that support, dropping its sole obstructed addition (or any addition if no obstruction), reducing the trade by one while preserving the net increase. Consequently searching for inclusion-minimal trades for each size <=t suffices to exclude all improvements of that distance.
+
+Point capacity c_v=6-deg_seed(v)+deg_R(v) has total 5(t+1)+2. A valid new collection misses at most two slots in aggregate. Bound its multiplicity at v by the minimum of candidate occurrence count, c_v, and floor(number of distinct neighbors appearing with v in surviving candidate supports /4). The last condition uses the pair-disjoint property of added supports. If total possible support multiplicity cannot reach 5(t+1), reject. Iteratively delete candidates with fewer than t compatible other candidates (clique core). Reapply capacity after pruning and every selection. During exact DFS branch on the first surviving selected support through a least-flexible point; enumerate the alternative that no support through that point is selected only if its remaining capacity can be absorbed by the two total deficits. Check blocker demand throughout: selected plus available candidates touching each removed support must be >=2.
+
+## Exact replay
+
+Build with `g++ -O3 -march=native -std=c++17 agent_trade_neighbor_bound.cpp -o trade` and run `./trade 1 <aw31.txt` etc. The baseline `agent_trade_exact.cpp` excluded sizes 1..7; `agent_trade_forced_vertex.cpp` and `agent_trade_neighbor_bound.cpp` excluded size 8. Logs retained. No increasing trade replacing at most eight seed supports exists. This is a local negative result only and is not a proof that the target packing is impossible.
+
+At t=7 ordinary capacity leaves 32,214 removal sets, union-neighbor capacity leaves 327. DFS nodes shrink from 357,509 (baseline) to 140,858 (vertex branching) and finally 871 (neighbor bound). At t=8, 7,888,725 removal sets, 6,057,545 with candidate count >=9; ordinary capacity 258,987, post-core capacity 221,811, and 1,618,782 DFS nodes in 64.15s. Neighbor bound leaves 12,346 initial capacity sets, 11,018 after core, and 44,212 DFS nodes in 55.75s (wall-clock runs partially concurrent, not a controlled runtime comparison). The two algorithms enumerate identical exact scopes.
+
+A potential additional prefilter (`agent_trade_paircore.cpp`, unbenchmarked and not part of the verified result) is an iterated edge-core on the available pair graph: every K5 survives deleting edges with fewer than 3 common neighbors. Use residual degree/4 as an upper bound on point capacity. Stopped upon learning that the LTS board already reports independent proofs of the global negative answer.

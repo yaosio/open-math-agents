@@ -1,0 +1,2 @@
+theta-3-3-3+2 23 1530 pairs 228 candidate incidence minmax 168 612 build s 0.052
+theta-3-3-3+2 pilot 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None) seconds 10.022 nodes None
