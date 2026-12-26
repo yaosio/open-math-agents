@@ -1,0 +1,14 @@
+orientations 0 near families 8 sec 0.073
+orientations 100 near families 1550 sec 0.256
+orientations 200 near families 3001 sec 0.454
+orientations 300 near families 4300 sec 0.628
+orientations 400 near families 5659 sec 0.852
+orientations 500 near families 6713 sec 1.069
+orientations 600 near families 7804 sec 1.348
+orientations 700 near families 8913 sec 1.583
+orientations 800 near families 9904 sec 1.801
+orientations 900 near families 10670 sec 2.013
+orientations 1000 near families 11701 sec 2.183
+orientations 1100 near families 12660 sec 2.415
+orientations 1200 near families 13598 sec 2.595
+ALL NEAR FAMILIES 14354 from 1287 collision orientation templates pump histogram Counter({1: 5418, 2: 4693, 0: 2177, 3: 1809, 4: 236, 5: 21}) max base 29 sec 2.807

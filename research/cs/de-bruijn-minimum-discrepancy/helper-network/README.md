@@ -622,3 +622,16 @@ marker-3 helpers, including tails with -1, by a deterministic
 path of <=2N edits. A coherent enlarged hub with a 0-before-1,
 1-before-2, 2-before-3 witness also handles some marker-4
 helpers. These are research reductions, not the full H4 theorem.
+
+## Symbolic all-order root catalogue and structural hub
+
+See [symbolic_root_reduction.md](symbolic_root_reduction.md) for
+the finite semilinear reduction: 2,442 sorted + 14,354 near-collision
+root families, independent of order N. The near family is a sound
+overapproximation, not restricted to inconsistent collisions.
+The original root census at N30 has 430,422 orientations.
+The [marker hub theorem](marker_hub_theorem.md) and latest weak
+region handle 429,898 of those within two normalized edits of
+a general structural region. The parameterized proof checker
+then discharges whole infinite families at once. Full H4,
+exception family assembly and anchor synchronization remain open.

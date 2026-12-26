@@ -1,0 +1,8 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+12 loaded exact local root cache [374, 8149, 849, 8173] sec 0.025
+12 one-extra-marker normalized bridges 1095 new compared to direct hub 311 seconds 0.085
+20 loaded exact local root cache [2025, 77427, 4303, 77458] sec 0.257
+20 one-extra-marker normalized bridges 11905 new compared to direct hub 5914 seconds 1.431
+30 loaded exact local root cache [7445, 430381, 15423, 430422] sec 1.979
+30 one-extra-marker normalized bridges 64415 new compared to direct hub 40754 seconds 12.837

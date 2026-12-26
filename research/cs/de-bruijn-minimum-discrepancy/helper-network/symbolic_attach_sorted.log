@@ -1,0 +1,26 @@
+progress 0 Counter({'small': 1}) sec 0.0
+progress 100 Counter({'small': 72, 'proved': 29}) sec 0.102
+progress 200 Counter({'small': 108, 'proved': 93}) sec 0.238
+progress 300 Counter({'proved': 160, 'small': 140, 'no short path': 1}) sec 0.515
+progress 400 Counter({'proved': 221, 'small': 177, 'no short path': 3}) sec 0.673
+progress 500 Counter({'proved': 304, 'small': 185, 'no short path': 12}) sec 1.489
+progress 600 Counter({'proved': 379, 'small': 207, 'no short path': 15}) sec 1.894
+progress 700 Counter({'proved': 458, 'small': 225, 'no short path': 18}) sec 2.226
+progress 800 Counter({'proved': 534, 'small': 225, 'no short path': 42}) sec 3.361
+progress 900 Counter({'proved': 623, 'small': 225, 'no short path': 53}) sec 4.489
+progress 1000 Counter({'proved': 717, 'small': 227, 'no short path': 57}) sec 5.431
+progress 1100 Counter({'proved': 795, 'small': 227, 'no short path': 79}) sec 7.636
+progress 1200 Counter({'proved': 890, 'small': 232, 'no short path': 79}) sec 9.057
+progress 1300 Counter({'proved': 956, 'small': 233, 'no short path': 112}) sec 23.273
+progress 1400 Counter({'proved': 1056, 'small': 233, 'no short path': 112}) sec 38.031
+progress 1500 Counter({'proved': 1070, 'small': 287, 'no short path': 144}) sec 66.457
+progress 1600 Counter({'proved': 1093, 'small': 331, 'no short path': 177}) sec 66.905
+progress 1700 Counter({'proved': 1154, 'small': 348, 'no short path': 199}) sec 67.549
+progress 1800 Counter({'proved': 1216, 'small': 360, 'no short path': 225}) sec 68.444
+progress 1900 Counter({'proved': 1291, 'small': 360, 'no short path': 250}) sec 69.265
+progress 2000 Counter({'proved': 1357, 'small': 366, 'no short path': 278}) sec 70.864
+progress 2100 Counter({'proved': 1435, 'small': 368, 'no short path': 298}) sec 72.357
+progress 2200 Counter({'proved': 1517, 'small': 368, 'no short path': 316}) sec 74.188
+progress 2300 Counter({'proved': 1589, 'small': 369, 'no short path': 343}) sec 78.841
+progress 2400 Counter({'proved': 1667, 'small': 369, 'no short path': 365}) sec 89.158
+ALL BASE FAMILIES 2442 Counter({'proved': 1706, 'small': 369, 'no short path': 367}) secs 119.783

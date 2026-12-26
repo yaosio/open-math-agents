@@ -1,0 +1,73 @@
+progress near 0 fully covered 0 Counter({'finite small': 1}) seconds 0.0
+progress near 200 fully covered 128 Counter({'proved': 128, 'finite small': 73}) seconds 0.034
+progress near 400 fully covered 249 Counter({'proved': 249, 'finite small': 152}) seconds 0.052
+progress near 600 fully covered 364 Counter({'proved': 364, 'finite small': 237}) seconds 0.128
+progress near 800 fully covered 511 Counter({'proved': 511, 'finite small': 290}) seconds 0.178
+progress near 1000 fully covered 624 Counter({'proved': 624, 'finite small': 377}) seconds 0.2
+progress near 1200 fully covered 779 Counter({'proved': 779, 'finite small': 422}) seconds 0.247
+progress near 1400 fully covered 941 Counter({'proved': 946, 'finite small': 462}) seconds 0.375
+progress near 1600 fully covered 1137 Counter({'proved': 1153, 'finite small': 466}) seconds 0.509
+progress near 1800 fully covered 1329 Counter({'proved': 1369, 'finite small': 475}) seconds 0.838
+progress near 2000 fully covered 1507 Counter({'proved': 1595, 'finite small': 502}) seconds 1.196
+progress near 2200 fully covered 1682 Counter({'proved': 1795, 'finite small': 535}) seconds 1.266
+progress near 2400 fully covered 1855 Counter({'proved': 1995, 'finite small': 573}) seconds 1.307
+progress near 2600 fully covered 2039 Counter({'proved': 2195, 'finite small': 592}) seconds 1.345
+progress near 2800 fully covered 2237 Counter({'proved': 2395, 'finite small': 594}) seconds 1.397
+progress near 3000 fully covered 2420 Counter({'proved': 2607, 'finite small': 614, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 2.043
+progress near 3200 fully covered 2619 Counter({'proved': 2835, 'finite small': 615, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 2.787
+progress near 3400 fully covered 2807 Counter({'proved': 3035, 'finite small': 629, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 2.991
+progress near 3600 fully covered 2994 Counter({'proved': 3235, 'finite small': 644, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 3.034
+progress near 3800 fully covered 3186 Counter({'proved': 3435, 'finite small': 654, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 3.121
+progress near 4000 fully covered 3371 Counter({'proved': 3635, 'finite small': 669, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 3.219
+progress near 4200 fully covered 3571 Counter({'proved': 3838, 'finite small': 669, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 3.444
+progress near 4400 fully covered 3745 Counter({'proved': 4097, 'finite small': 695, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 4.583
+progress near 4600 fully covered 3945 Counter({'proved': 4308, 'finite small': 695, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 5.036
+progress near 4800 fully covered 4143 Counter({'proved': 4516, 'finite small': 697, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 5.573
+progress near 5000 fully covered 4343 Counter({'proved': 4719, 'finite small': 697, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 5.78
+progress near 5200 fully covered 4543 Counter({'proved': 4919, 'finite small': 697, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 5.799
+progress near 5400 fully covered 4740 Counter({'proved': 5122, 'finite small': 700, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 5.906
+progress near 5600 fully covered 4939 Counter({'proved': 5323, 'finite small': 701, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 5.96
+progress near 5800 fully covered 5139 Counter({'proved': 5523, 'finite small': 701, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 6.146
+progress near 6000 fully covered 5336 Counter({'proved': 5750, 'finite small': 704, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 6.824
+progress near 6200 fully covered 5535 Counter({'proved': 5991, 'finite small': 705, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 8.344
+progress near 6400 fully covered 5735 Counter({'proved': 6191, 'finite small': 705, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 9.543
+progress near 6600 fully covered 5935 Counter({'proved': 6391, 'finite small': 705, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 9.586
+progress near 6800 fully covered 6135 Counter({'proved': 6595, 'finite small': 705, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 9.996
+progress near 7000 fully covered 6335 Counter({'proved': 6822, 'finite small': 705, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 11.324
+progress near 7200 fully covered 6535 Counter({'proved': 7026, 'finite small': 705, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 12.493
+progress near 7400 fully covered 6735 Counter({'proved': 7226, 'finite small': 705, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 12.609
+progress near 7600 fully covered 6935 Counter({'proved': 7426, 'finite small': 705, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 12.682
+progress near 7800 fully covered 7135 Counter({'proved': 7626, 'finite small': 705, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 13.03
+progress near 8000 fully covered 7335 Counter({'proved': 7826, 'finite small': 705, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 16.5
+progress near 8200 fully covered 7535 Counter({'proved': 8026, 'finite small': 705, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 17.932
+progress near 8400 fully covered 7735 Counter({'proved': 8226, 'finite small': 705, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 19.335
+progress near 8600 fully covered 7841 Counter({'proved': 8332, 'finite small': 743, 'finite no short path': 62, 'symbolic no short path': 3}) seconds 20.283
+progress near 8800 fully covered 7947 Counter({'proved': 8438, 'finite small': 783, 'finite no short path': 116, 'symbolic no short path': 3}) seconds 20.666
+progress near 9000 fully covered 8065 Counter({'proved': 8556, 'finite small': 815, 'finite no short path': 166, 'symbolic no short path': 3}) seconds 21.121
+progress near 9200 fully covered 8155 Counter({'proved': 8646, 'finite small': 855, 'finite no short path': 236, 'symbolic no short path': 3}) seconds 21.619
+progress near 9400 fully covered 8309 Counter({'proved': 8820, 'finite small': 872, 'finite no short path': 289, 'symbolic no short path': 10}) seconds 22.368
+progress near 9600 fully covered 8477 Counter({'proved': 9013, 'finite small': 883, 'finite no short path': 337, 'symbolic no short path': 18}) seconds 23.049
+progress near 9800 fully covered 8648 Counter({'proved': 9213, 'finite small': 892, 'finite no short path': 360, 'symbolic no short path': 18}) seconds 23.65
+progress near 10000 fully covered 8803 Counter({'proved': 9407, 'finite small': 915, 'finite no short path': 411, 'symbolic no short path': 26}) seconds 24.416
+progress near 10200 fully covered 8971 Counter({'proved': 9606, 'finite small': 924, 'finite no short path': 454, 'symbolic no short path': 29}) seconds 25.059
+progress near 10400 fully covered 9158 Counter({'proved': 9807, 'finite small': 925, 'finite no short path': 466, 'symbolic no short path': 29}) seconds 25.457
+progress near 10600 fully covered 9353 Counter({'proved': 10011, 'finite small': 925, 'finite no short path': 471, 'symbolic no short path': 29}) seconds 26.087
+progress near 10800 fully covered 9507 Counter({'proved': 10197, 'finite small': 943, 'finite no short path': 545, 'symbolic no short path': 43}) seconds 26.961
+progress near 11000 fully covered 9680 Counter({'proved': 10398, 'finite small': 949, 'finite no short path': 568, 'symbolic no short path': 43}) seconds 27.571
+progress near 11200 fully covered 9843 Counter({'proved': 10585, 'finite small': 960, 'finite no short path': 636, 'symbolic no short path': 56}) seconds 28.435
+progress near 11400 fully covered 10027 Counter({'proved': 10785, 'finite small': 963, 'finite no short path': 651, 'symbolic no short path': 56}) seconds 28.858
+progress near 11600 fully covered 10217 Counter({'proved': 10984, 'finite small': 966, 'finite no short path': 663, 'symbolic no short path': 61}) seconds 29.56
+progress near 11800 fully covered 10412 Counter({'proved': 11183, 'finite small': 966, 'finite no short path': 683, 'symbolic no short path': 76}) seconds 29.905
+progress near 12000 fully covered 10599 Counter({'proved': 11398, 'finite small': 970, 'finite no short path': 697, 'symbolic no short path': 81}) seconds 30.664
+progress near 12200 fully covered 10793 Counter({'proved': 11606, 'finite small': 971, 'finite no short path': 707, 'symbolic no short path': 86}) seconds 31.174
+progress near 12400 fully covered 10985 Counter({'proved': 11823, 'finite small': 971, 'finite no short path': 726, 'symbolic no short path': 110}) seconds 31.758
+progress near 12600 fully covered 11185 Counter({'proved': 12023, 'finite small': 971, 'finite no short path': 726, 'symbolic no short path': 110}) seconds 31.923
+progress near 12800 fully covered 11385 Counter({'proved': 12225, 'finite small': 971, 'finite no short path': 726, 'symbolic no short path': 110}) seconds 33.157
+progress near 13000 fully covered 11577 Counter({'proved': 12425, 'finite small': 972, 'finite no short path': 753, 'symbolic no short path': 130}) seconds 33.77
+progress near 13200 fully covered 11772 Counter({'proved': 12624, 'finite small': 972, 'finite no short path': 773, 'symbolic no short path': 145}) seconds 34.165
+progress near 13400 fully covered 11971 Counter({'proved': 12832, 'finite small': 972, 'finite no short path': 774, 'symbolic no short path': 145}) seconds 35.249
+progress near 13600 fully covered 12171 Counter({'proved': 13032, 'finite small': 972, 'finite no short path': 774, 'symbolic no short path': 145}) seconds 36.514
+progress near 13800 fully covered 12371 Counter({'proved': 13232, 'finite small': 972, 'finite no short path': 774, 'symbolic no short path': 145}) seconds 36.799
+progress near 14000 fully covered 12571 Counter({'proved': 13432, 'finite small': 972, 'finite no short path': 774, 'symbolic no short path': 145}) seconds 37.313
+progress near 14200 fully covered 12771 Counter({'proved': 13632, 'finite small': 972, 'finite no short path': 774, 'symbolic no short path': 145}) seconds 39.163
+ALL near 14354 fully covered 12924 Counter({'proved': 13785, 'finite small': 972, 'finite no short path': 774, 'symbolic no short path': 145}) seconds 40.727

@@ -1,0 +1,58 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+20 loaded exact local root cache [2025, 77427, 4303, 77458] sec 0.299
+progress 20 0 Counter({1: 1}) secs 0.0
+progress 20 10000 Counter({0: 6293, 1: 2848, 2: 804, None: 56}) secs 0.47
+progress 20 20000 Counter({0: 12527, 1: 5833, 2: 1530, None: 111}) secs 0.96
+progress 20 30000 Counter({0: 18799, 1: 8742, 2: 2303, None: 157}) secs 1.39
+progress 20 40000 Counter({0: 25166, 1: 11574, 2: 3041, None: 220}) secs 1.81
+progress 20 50000 Counter({0: 31449, 1: 14462, 2: 3813, None: 277}) secs 2.3
+progress 20 60000 Counter({0: 37693, 1: 17420, 2: 4551, None: 337}) secs 2.73
+progress 20 70000 Counter({0: 44000, 1: 20348, 2: 5268, None: 385}) secs 3.06
+20 two-step census Counter({0: 48670, 1: 22538, 2: 5817, None: 433}) Counter({(3, 0): 31550, (4, 0): 17120, (3, 1): 12319, (4, 1): 10219, (4, 2): 3222, (3, 2): 2595, (4, None): 386, (3, None): 47}) sec 3.375
+30 loaded exact local root cache [7445, 430381, 15423, 430422] sec 1.513
+progress 30 0 Counter({0: 1}) secs 0.0
+progress 30 10000 Counter({0: 7108, 1: 2465, 2: 415, None: 13}) secs 0.48
+progress 30 20000 Counter({0: 14164, 1: 4938, 2: 870, None: 29}) secs 0.94
+progress 30 30000 Counter({0: 21272, 1: 7365, 2: 1310, None: 54}) secs 1.4
+progress 30 40000 Counter({0: 28245, 1: 9960, 2: 1719, None: 77}) secs 1.86
+progress 30 50000 Counter({0: 35302, 1: 12479, 2: 2111, None: 109}) secs 2.33
+progress 30 60000 Counter({0: 42464, 1: 14887, 2: 2526, None: 124}) secs 2.78
+progress 30 70000 Counter({0: 49473, 1: 17431, 2: 2956, None: 141}) secs 3.34
+progress 30 80000 Counter({0: 56573, 1: 19909, 2: 3352, None: 167}) secs 3.91
+progress 30 90000 Counter({0: 63659, 1: 22378, 2: 3780, None: 184}) secs 4.41
+progress 30 100000 Counter({0: 70783, 1: 24813, 2: 4204, None: 201}) secs 4.93
+progress 30 110000 Counter({0: 77930, 1: 27245, 2: 4609, None: 217}) secs 5.4
+progress 30 120000 Counter({0: 84991, 1: 29727, 2: 5046, None: 237}) secs 5.85
+progress 30 130000 Counter({0: 92014, 1: 32270, 2: 5455, None: 262}) secs 6.35
+progress 30 140000 Counter({0: 99071, 1: 34804, 2: 5838, None: 288}) secs 6.88
+progress 30 150000 Counter({0: 106157, 1: 37300, 2: 6240, None: 304}) secs 7.4
+progress 30 160000 Counter({0: 113305, 1: 39733, 2: 6641, None: 322}) secs 7.95
+progress 30 170000 Counter({0: 120348, 1: 42244, 2: 7066, None: 343}) secs 8.43
+progress 30 180000 Counter({0: 127408, 1: 44756, 2: 7476, None: 361}) secs 8.85
+progress 30 190000 Counter({0: 134481, 1: 47242, 2: 7897, None: 381}) secs 9.31
+progress 30 200000 Counter({0: 141579, 1: 49725, 2: 8306, None: 391}) secs 9.89
+progress 30 210000 Counter({0: 148693, 1: 52206, 2: 8697, None: 405}) secs 10.43
+progress 30 220000 Counter({0: 155737, 1: 54702, 2: 9131, None: 431}) secs 10.96
+progress 30 230000 Counter({0: 162907, 1: 57142, 2: 9503, None: 449}) secs 11.4
+progress 30 240000 Counter({0: 169901, 1: 59717, 2: 9925, None: 458}) secs 11.84
+progress 30 250000 Counter({0: 176977, 1: 62218, 2: 10323, None: 483}) secs 12.27
+progress 30 260000 Counter({0: 184047, 1: 64674, 2: 10773, None: 507}) secs 12.78
+progress 30 270000 Counter({0: 191062, 1: 67207, 2: 11202, None: 530}) secs 13.25
+progress 30 280000 Counter({0: 198125, 1: 69703, 2: 11621, None: 552}) secs 13.71
+progress 30 290000 Counter({0: 205209, 1: 72201, 2: 12019, None: 572}) secs 14.16
+progress 30 300000 Counter({0: 212267, 1: 74700, 2: 12439, None: 595}) secs 14.57
+progress 30 310000 Counter({0: 219332, 1: 77191, 2: 12866, None: 612}) secs 15.12
+progress 30 320000 Counter({0: 226416, 1: 79663, 2: 13289, None: 633}) secs 15.68
+progress 30 330000 Counter({0: 233506, 1: 82146, 2: 13696, None: 653}) secs 16.26
+progress 30 340000 Counter({0: 240565, 1: 84604, 2: 14160, None: 672}) secs 16.77
+progress 30 350000 Counter({0: 247658, 1: 87096, 2: 14560, None: 687}) secs 17.3
+progress 30 360000 Counter({0: 254646, 1: 89664, 2: 14981, None: 710}) secs 17.79
+progress 30 370000 Counter({0: 261673, 1: 92204, 2: 15400, None: 724}) secs 18.28
+progress 30 380000 Counter({0: 268741, 1: 94703, 2: 15817, None: 740}) secs 18.76
+progress 30 390000 Counter({0: 275786, 1: 97191, 2: 16268, None: 756}) secs 19.24
+progress 30 400000 Counter({0: 282760, 1: 99779, 2: 16683, None: 779}) secs 19.74
+progress 30 410000 Counter({0: 289775, 1: 102335, 2: 17090, None: 801}) secs 20.23
+progress 30 420000 Counter({0: 296853, 1: 104797, 2: 17535, None: 816}) secs 20.77
+progress 30 430000 Counter({0: 303931, 1: 107277, 2: 17955, None: 838}) secs 21.36
+30 two-step census Counter({0: 304217, 1: 107387, 2: 17980, None: 838}) Counter({(3, 0): 192484, (4, 0): 111733, (3, 1): 61015, (4, 1): 46372, (4, 2): 9637, (3, 2): 8343, (4, None): 771, (3, None): 67}) sec 21.395

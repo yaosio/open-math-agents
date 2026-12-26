@@ -1,0 +1,14 @@
+progress sorted 0 fully covered 0 Counter({'finite small': 1}) seconds 0.0
+progress sorted 200 fully covered 93 Counter({'finite small': 108, 'proved': 93}) seconds 0.237
+progress sorted 400 fully covered 224 Counter({'proved': 292, 'finite small': 211, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 0.798
+progress sorted 600 fully covered 394 Counter({'proved': 550, 'finite small': 278, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 2.166
+progress sorted 800 fully covered 576 Counter({'proved': 799, 'finite small': 301, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 4.237
+progress sorted 1000 fully covered 774 Counter({'proved': 1035, 'finite small': 309, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 6.98
+progress sorted 1200 fully covered 969 Counter({'proved': 1277, 'finite small': 314, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 11.724
+progress sorted 1400 fully covered 1168 Counter({'proved': 1573, 'finite small': 315, 'finite no short path': 6, 'symbolic no short path': 3}) seconds 50.304
+progress sorted 1600 fully covered 1205 Counter({'proved': 1656, 'finite small': 421, 'finite no short path': 111, 'symbolic no short path': 11}) seconds 78.864
+progress sorted 1800 fully covered 1337 Counter({'proved': 1903, 'finite small': 460, 'finite no short path': 201, 'symbolic no short path': 35}) seconds 81.453
+progress sorted 2000 fully covered 1511 Counter({'proved': 2170, 'finite small': 472, 'finite no short path': 239, 'symbolic no short path': 43}) seconds 84.091
+progress sorted 2200 fully covered 1697 Counter({'proved': 2420, 'finite small': 474, 'finite no short path': 255, 'symbolic no short path': 54}) seconds 87.613
+progress sorted 2400 fully covered 1889 Counter({'proved': 2739, 'finite small': 475, 'finite no short path': 265, 'symbolic no short path': 60}) seconds 102.262
+ALL sorted 2442 fully covered 1930 Counter({'proved': 2788, 'finite small': 475, 'finite no short path': 265, 'symbolic no short path': 60}) seconds 135.327

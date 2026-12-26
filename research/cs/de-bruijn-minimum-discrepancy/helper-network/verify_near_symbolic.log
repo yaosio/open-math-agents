@@ -1,0 +1,4 @@
+8 old all-collision neighbors 1150 symbolic expansion 1158 misses 0 overapprox 8 sec 0.367
+12 old all-collision neighbors 8314 symbolic expansion 8328 misses 0 overapprox 14 sec 0.88
+20 old all-collision neighbors 85670 symbolic expansion 85696 misses 0 overapprox 26 sec 7.845
+30 old all-collision neighbors 508293 symbolic expansion 508334 misses 0 overapprox 41 sec 52.357

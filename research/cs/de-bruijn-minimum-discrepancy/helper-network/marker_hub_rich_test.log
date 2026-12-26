@@ -1,0 +1,4 @@
+20 Counter({'marker3': 12, 'marker3 edits': 12}) sec 0.137
+30 Counter({'marker3': 1, 'marker3 edits': 0}) sec 0.206
+50 Counter() sec 0.305
+100 Counter() sec 0.612

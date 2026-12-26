@@ -1,0 +1,15 @@
+patterns 0 families 1 seconds 0.007
+patterns 100 families 38 seconds 0.012
+patterns 200 families 176 seconds 0.091
+patterns 300 families 388 seconds 0.396
+patterns 400 families 511 seconds 0.42
+patterns 500 families 556 seconds 0.428
+patterns 600 families 586 seconds 0.439
+patterns 700 families 668 seconds 0.451
+patterns 800 families 715 seconds 0.459
+patterns 900 families 843 seconds 0.482
+patterns 1000 families 986 seconds 0.571
+patterns 1100 families 1145 seconds 0.629
+patterns 1200 families 1301 seconds 0.822
+patterns 1300 families 1301 seconds 0.835
+ALL COLLISION FAMILIES 1301 pump histogram Counter({1: 557, 0: 350, 2: 328, 3: 60, 4: 6}) max base N 16 sec 0.839

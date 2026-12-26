@@ -1,0 +1,6 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+20 loaded exact local root cache [2025, 77427, 4303, 77458] sec 0.16
+20 symbolic neutral-pump families Counter({'certified': 485, 'd=2': 226, 'd=1': 180, 'd=3': 91, 'unsafe family': 15, 'd=4': 3}) unique certificates 472 seconds 1.758
+30 loaded exact local root cache [7445, 430381, 15423, 430422] sec 1.128
+30 symbolic neutral-pump families Counter({'certified': 486, 'd=3': 196, 'd=2': 154, 'd=4': 89, 'd=1': 40, 'd=5': 21, 'unsafe family': 14}) unique certificates 438 seconds 6.793
