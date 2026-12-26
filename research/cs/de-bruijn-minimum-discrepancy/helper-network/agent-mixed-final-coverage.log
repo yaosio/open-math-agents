@@ -1,0 +1,5 @@
+regenerated collision source catalogue 1287 helper families => 1287 forced source families
+7 collision-source 1287 Counter({'residue': 3313, 'cone': 836, 'covered partition': 763, 'whole': 524, 'short': 451, 'low': 43, 'subcone': 9}) unresolved 0 sec 29.683507251000265
+7 nohead 39 Counter({'residue': 1031, 'short': 30, 'covered partition': 25, 'cone': 21, 'whole': 14, 'low': 8, 'subcone': 7}) unresolved 0 sec 35.505207834999965
+5 collision-source 1287 Counter({'residue': 3257, 'cone': 838, 'covered partition': 783, 'whole': 504, 'short': 451, 'low': 44, 'subcone': 9}) unresolved 0 sec 31.576358741998774
+5 nohead 39 Counter({'residue': 1031, 'short': 30, 'covered partition': 24, 'cone': 21, 'whole': 15, 'low': 8, 'subcone': 7}) unresolved 0 sec 38.465081565998844

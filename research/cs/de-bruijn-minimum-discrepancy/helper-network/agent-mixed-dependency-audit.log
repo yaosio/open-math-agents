@@ -1,0 +1,2 @@
+7 Counter({'merged': 1231, 'global-collision': 816, 'final route': 35, 'final phase': 16, 'nohead-final': 11, 'nohead-other': 3}) errors 0
+5 Counter({'merged': 1228, 'global-collision': 809, 'final route': 35, 'donor regular': 14, 'final phase': 13, 'broad-conflict': 5}) errors 0

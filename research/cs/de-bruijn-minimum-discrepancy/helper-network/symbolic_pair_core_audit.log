@@ -1,0 +1,7 @@
+A uniform affine histogram safety
+B uniform affine histogram safety
+both pair buffer recurrence identities pass
+base 5 isolated weights [1, 2]
+base 5 special markers and non-A half-helper separation verified
+base 7 isolated weights [1, 2, 3]
+base 7 special markers and non-A half-helper separation verified

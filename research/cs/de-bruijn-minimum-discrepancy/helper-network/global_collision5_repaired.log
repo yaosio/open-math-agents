@@ -1,0 +1,9 @@
+5 collision-residue 220 Counter({'verified': 216, 'already covered': 3, 'conflict': 1}) sec 9.652
+5 collision-shard0 178 Counter({'verified': 176, 'already covered': 2}) sec 14.446
+5 collision-shard1 169 Counter({'verified': 154, 'already covered': 11, 'conflict': 4, 'lost endpoint': 1}) sec 19.097
+5 collision-shard2 162 Counter({'verified': 139, 'already covered': 17, 'conflict': 6, 'lost endpoint': 1}) sec 23.257
+5 collision-shard3 160 Counter({'verified': 124, 'already covered': 30, 'conflict': 6, 'lost endpoint': 1}) sec 27.244
+5 cover 600 Counter({'residue known': 2367, 'short split known': 357, 'source covered': 318, 'cone known': 303, 'whole known': 270, 'source unresolved': 13, 'subcone known': 7}) sec 39.891
+5 cover 1000 Counter({'residue known': 3005, 'whole known': 504, 'source covered': 483, 'short split known': 412, 'cone known': 387, 'source unresolved': 14, 'subcone known': 8}) sec 43.909
+5 cover 1200 Counter({'residue known': 3079, 'source covered': 683, 'cone known': 648, 'whole known': 504, 'short split known': 414, 'source unresolved': 14, 'subcone known': 8}) sec 44.945
+5 GLOBAL COLLISION Counter({'verified': 809, 'already covered': 63, 'conflict': 17, 'lost endpoint': 3}) Counter({'residue known': 3198, 'cone known': 838, 'source covered': 767, 'whole known': 504, 'short split known': 443, 'source unresolved': 16, 'subcone known': 9}) remaining distinct 50 sec 47.581

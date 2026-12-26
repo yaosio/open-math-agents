@@ -18,7 +18,7 @@ def source_forall(w,P):
  # Base then affine normalization. Every pumped position must
  # remain as a tail letter with the same integer lift.
  b=w[0];n=len(w);d=len(P[0])
- if b in w[1:]or not free(w):return False
+ if any(P[0])or b in w[1:]or not free(w):return False
  for I in (-1,0):
   L={a%5:a for a in range(I,I+4)}
   if any(a not in L for a in w[1:]):continue
