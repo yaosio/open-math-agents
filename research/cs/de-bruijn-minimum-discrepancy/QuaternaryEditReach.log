@@ -1,0 +1,2 @@
+'QuaternaryEditReach.reach_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryEditReach.close_change' depends on axioms: [propext, Classical.choice, Quot.sound]

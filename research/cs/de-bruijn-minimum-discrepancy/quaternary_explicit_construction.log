@@ -1,0 +1,4 @@
+9 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+9 orbits 7286 forced 251 fixed reached 1166 fixed joins 1159 all joins 7279 windows 262144 time 1.866
+10 forced 12 orbits 4 cycles [(0, {0, 2, 3}), (4, {0, 2, 3}), (8, {0, 2, 3}), (12, {0, 2, 3})]
+10 orbits 26216 forced 507 fixed reached 2577 fixed joins 2570 all joins 26209 windows 1048576 time 7.441
