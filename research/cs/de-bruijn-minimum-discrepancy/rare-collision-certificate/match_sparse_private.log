@@ -1,0 +1,19 @@
+private sources 251 positive-degree without private 71 min positive private 1 max helper degree 7
+private peel 322 remaining 0
+8 exception candidates 328 helper count 2251 matched 322 no helper 6 unmatched 6 max nonzeros unmatched 3 sec 0.196 reservation tests CacheInfo(hits=1381, misses=2251, maxsize=None, currsize=2251)
+unmatched nonzero skeleton histogram Counter({(2, 2): 4, (4,): 1, (4, 1, 4): 1})
+unmatched actual necklaces ['00000004', '00000022', '00000202', '00000414', '00002002', '00020002']
+private sources 1085 positive-degree without private 129 min positive private 1 max helper degree 8
+private peel 1214 remaining 0
+12 exception candidates 1222 helper count 19238 matched 1214 no helper 8 unmatched 8 max nonzeros unmatched 3 sec 0.973 reservation tests CacheInfo(hits=4326, misses=19296, maxsize=None, currsize=19296)
+unmatched nonzero skeleton histogram Counter({(2, 2): 6, (4,): 1, (4, 1, 4): 1})
+unmatched actual necklaces ['000000000004', '000000000022', '000000000202', '000000000414', '000000002002', '000000020002', '000000200002', '000002000002']
+private sources 2298 positive-degree without private 200 min positive private 1 max helper degree 7
+private peel 2498 remaining 0
+15 exception candidates 2507 helper count 54110 matched 2498 no helper 9 unmatched 9 max nonzeros unmatched 3 sec 2.777 reservation tests CacheInfo(hits=8670, misses=54623, maxsize=None, currsize=54623)
+unmatched nonzero skeleton histogram Counter({(2, 2): 7, (4,): 1, (4, 1, 4): 1})
+unmatched actual necklaces ['000000000000004', '000000000000022', '000000000000202', '000000000000414', '000000000002002', '000000000020002', '000000000200002', '000000002000002', '000000020000002']
+private sources 5940 positive-degree without private 360 min positive private 1 max helper degree 7
+private peel 6300 remaining 0
+20 exception candidates 6312 helper count 195186 matched 6300 no helper 12 unmatched 12 max nonzeros unmatched 3 sec 12.449 reservation tests CacheInfo(hits=21554, misses=198634, maxsize=None, currsize=198634)
+unmatched nonzero skeleton histogram Counter({(2, 2): 10, (4,): 1, (4, 1, 4): 1})

@@ -1,0 +1,22 @@
+expansion round 0 sources 1222 new 2
+expansion round 1 sources 1224 new 0
+private sources 1065 positive-degree without private 151 min positive private 1 max helper degree 8
+private peel 1212 remaining 4
+Hall source 000000004014 helpers ['000000004334']
+Hall source 000000004104 helpers ['000000004334']
+Hall source 000000041004 helpers ['000000041234']
+Hall source 000000041414 helpers ['000000041234']
+12 exception candidates 1224 helper count 14499 matched 1214 no helper 8 unmatched 10 max nonzeros unmatched 5 sec 1.335 reservation tests CacheInfo(hits=27956, misses=19296, maxsize=None, currsize=19296)
+unmatched nonzero skeleton histogram Counter({(2, 2): 6, (4, 1, 4): 2, (4,): 1, (4, 1, 4, 1, 4): 1})
+unmatched actual necklaces ['000000000004', '000000000022', '000000000202', '000000000414', '000000002002', '000000004104', '000000020002', '000000041414', '000000200002', '000002000002']
+expansion round 0 sources 2507 new 2
+expansion round 1 sources 2509 new 0
+private sources 2279 positive-degree without private 221 min positive private 1 max helper degree 7
+private peel 2496 remaining 4
+Hall source 000000000004014 helpers ['000000000004334']
+Hall source 000000000004104 helpers ['000000000004334']
+Hall source 000000000041004 helpers ['000000000041234']
+Hall source 000000000041414 helpers ['000000000041234']
+15 exception candidates 2509 helper count 42401 matched 2498 no helper 9 unmatched 11 max nonzeros unmatched 5 sec 4.108 reservation tests CacheInfo(hits=71967, misses=54623, maxsize=None, currsize=54623)
+unmatched nonzero skeleton histogram Counter({(2, 2): 7, (4, 1, 4): 2, (4,): 1, (4, 1, 4, 1, 4): 1})
+unmatched actual necklaces ['000000000000004', '000000000000022', '000000000000202', '000000000000414', '000000000002002', '000000000004104', '000000000020002', '000000000041414', '000000000200002', '000000002000002', '000000020000002']

@@ -179,3 +179,47 @@ The parametric script emits the pattern JSON, so no large input files
 are needed. The O(N^3) count refers to candidate run-length assignments;
 the implementation's time additionally includes word construction and
 canonical necklace computations.
+
+## Exact sparse matching experiment, with complete reservation protection
+
+The first sparse matching experiment reserved only potential rare helpers of
+sources with >10 nonzero entries. This is insufficient to protect private
+helpers of nonexceptional sources with smaller support; it is retained as
+an intermediate experiment, not a global matching result. The repaired
+matching test match_sparse_all_private.py reserves a potential helper if
+*any* normalized source outside the cubic exception set can obtain it
+as a rare-head repair. To test reservation, rotate and translate the
+candidate helper, require its head absent from its tail, lift the tail
+to either integer interval, solve uniquely for the original head by the
+mean equation, and require the actual nonfree/extreme-order conditions.
+The inverse test agrees exactly with forward direct enumeration on
+all candidates at N=8,10,12 (verify_private_reservations.py).
+
+All remaining exception sources may use any free one-head edit at any
+phase; greedily consume private helpers, then perform exact maximum
+matching. For N=20 (3^20=3,486,784,401 ternary representatives before
+quotienting), just 6312 exceptional candidates are generated. Of these
+6298 have an unreserved free neighbor and *every one* is matched by
+private-helper peeling alone. 14 remain, all with <=3 nonzero differences.
+Observed unmatched count is floor(N/2)+4 at N=8,12,15,20: two-block
+(2,2) necklaces, pure (4), and three fixed near-pure (4,1,4) patterns.
+The cubic generator plus complete reservation matcher took 16.45s at
+N20. This is finite exact evidence, not a proof of that linear residual
+classification for all N.
+
+Expanding only around sources whose free helpers are all reserved releases
+exactly two additional sources at N8,12,15, no further expansions.
+This does not eliminate the two deficiencies: it isolates two disjoint
+two-source/one-helper Hall components. At N12:
+  000000004014 / 000000004104 -> 000000004334
+  000000041004 / 000000041414 -> 000000041234
+The same suffixes appear at N15. Such configurations suggest including
+a small non-star core or routing those two pairs through forced
+neighbors, rather than repeatedly reassigning the same helpers.
+Remaining global connectivity and buffer labels are unresolved.
+
+The candidate generator with Booth linear-time necklace canonicalization
+(generate_rare_collisions_linear.py) agrees with the original direct
+rotation routine. N50 gives 55,619 shared helpers and 111,238 source keys
+in 35.3 seconds, without enumerating any of the 3^50 ternary strings.
+The isolated candidate stage is not the full de Bruijn verification.
