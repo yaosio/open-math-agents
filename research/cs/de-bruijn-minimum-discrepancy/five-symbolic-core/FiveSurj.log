@@ -1,0 +1,30 @@
+FiveSurj.lean:78:28: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [v, u]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiveSurj.lean:97:26: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [v, u]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiveSurj.lean:125:22: warning: This simp argument is unused:
+  B
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [v, u, A, C, Equiv.swap_apply_of_ne_of_ne B C]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FiveSurj.lean:125:24: warning: This simp argument is unused:
+  C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [v, u, A, B, Equiv.swap_apply_of_ne_of_ne B C]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FiveSurj.swap_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSurj.free_connected' depends on axioms: [propext, Classical.choice, Quot.sound]

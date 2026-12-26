@@ -1,0 +1,18 @@
+FiveFree.lean:40:76: warning: Try `simp at E` instead of `simpa using E`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+FiveFree.lean:43:22: warning: Unused tactic linter: `(exfalso; apply H; solve_by_elim)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FiveFree.lean:43:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+FiveFree.lean:53:19: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'FiveFree.star_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveFree.fill_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveFree.free_to_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]

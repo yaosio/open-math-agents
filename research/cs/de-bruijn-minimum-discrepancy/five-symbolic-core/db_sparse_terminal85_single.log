@@ -1,0 +1,4 @@
+forced 2170 core cycles 6 sec 0.054
+terminal orbit nodes 7747 sparse states 309980 colors 30991 of 390625 sec 0.593
+raw 336048 unique 335949 colors 30991 sparse states 309980
+reachable colors 1 of 30991 missing 7746 sec 0.802

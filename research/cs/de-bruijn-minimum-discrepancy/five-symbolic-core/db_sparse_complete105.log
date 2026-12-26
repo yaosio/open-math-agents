@@ -1,0 +1,7 @@
+verified 59049 ternary representatives, terminal states 4883625
+greedy added 4882000 states; covered 9765625 of 9765625
+independent replay 9765625 distinct windows, exact max discrepancy 10
+
+real	0m16.068s
+user	0m7.590s
+sys	0m0.533s

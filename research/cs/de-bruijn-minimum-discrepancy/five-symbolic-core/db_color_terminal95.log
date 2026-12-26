@@ -1,0 +1,11 @@
+dbsymbolic-core-9-5.json
+terminal neighborhood 27956 of 43409 forced 6544
+restored core boundary 315
+star colors 3011618 -> 193293
+raw 1331794 unique 1331735 colors 116057 bytes 21307760
+packed contact build 1331735 edges 5.343 sec
+reachable 116042 of 116057 missing 0 [] sec 6.224
+SAT setup sec 8.364
+greedy extension 15446 reached 43409 of 43409
+FOUND compact color attachment 9 5 cuts 113 conflicts 493 sec 26.064
+SAT [113, 493] total sec 28.543
