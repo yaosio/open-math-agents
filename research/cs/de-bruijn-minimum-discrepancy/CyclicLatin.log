@@ -1,0 +1,5 @@
+'CyclicLatin.latin_add_row' depends on axioms: [propext, Quot.sound]
+'CyclicLatin.double_inj' depends on axioms: [propext, Quot.sound]
+'CyclicLatin.double_surj' depends on axioms: [propext, Quot.sound]
+'CyclicLatin.idempotent_col' depends on axioms: [propext, Quot.sound]
+'CyclicLatin.shifted_transversal_values' depends on axioms: [propext, Quot.sound]
