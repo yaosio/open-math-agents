@@ -1,0 +1,5 @@
+'bench' depends on axioms: [propext]
+
+real	0m10.849s
+user	0m9.989s
+sys	0m1.111s

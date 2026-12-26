@@ -1,0 +1,8 @@
+FastWindow.lean:36:8: warning: This simp argument is unused:
+  Nat.div_eq_of_lt (Nat.mod_lt x (by decide : 0 < 4 ^ 64))
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FastWindow.window_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
