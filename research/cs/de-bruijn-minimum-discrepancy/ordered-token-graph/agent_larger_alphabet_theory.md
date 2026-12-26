@@ -150,3 +150,97 @@ Finally if z is in S and outside {a,b,a+1,b+1}, the vertex [a,b,z] cannot have a
 In particular the main earlier uncertainty is resolved for this precisely stated single-core metric class. Other near-ordered metrics (several special blocks, or nonzero cross-block distances) are not asserted to satisfy these safe-frontier hypotheses.
 
 The safe sets can be sharpened directly in the proof: for the context use F={all positions} minus {h-1,h,h+1}; for the generic residual coordinate use Z={all positions} minus {h,h+1,h+2}. The demand vertices have support avoiding h,h+1 automatically for a,b in F. The generic predecessor's support avoids h,h+1 automatically for z in Z. None of the other arguments used the larger exclusions. Thus the contractor holds when a,b in F, z in Z with the same nonadjacency/outside-four conditions. The stronger local fixing additionally requires a+1 in F. This may improve practical coverage at smaller m.
+
+## 7. Every fixed single-core metric eventually fails (proved)
+
+This is an asymptotic obstruction, not a negative result for a specific small k. Assume the single-core ordered-block hypothesis from Section 6, with r physical core letters, k total physical letters, and reference 0 singleton. Then a discrepancy-3 order-three de Bruijn word is impossible whenever
+
+    k > 6 r^2 + 36 r + 75.
+
+The constants are loose; the important conclusion is that a fixed-size core cannot solve arbitrary alphabet sizes. Indeed a successful metric in this class needs r=Omega(sqrt(k)).
+
+### Virtual ordered cycle on all k slots
+
+At each prefix, sort the counts of the r core letters in nonincreasing order, placing them in r consecutive virtual slots. The rest of the ordered singleton slots are unchanged. The resulting virtual count vector is nonincreasing in the full block order, and its largest and smallest entries differ by at most 3. This is because cross-block distances are 0 in the ordered direction and every physical count difference has absolute value <=3. Hence the sorted virtual vector lies in a fully ordered three-token box on k slots.
+
+A physical action on an external letter increments its corresponding virtual coordinate. A core action increases an integer count v to v+1; after re-sorting, exactly the first slot formerly equal to v increases by one, with all other sorted coordinates unchanged. Thus each physical action emits one virtual letter, moving one virtual token one step around the virtual k-cycle. No particular fixed correspondence between core letters and virtual slots is needed. When a full physical cyclic de Bruijn word is completed, every physical count increased by k^2, so the virtual sequence also repeats cyclically.
+
+### Many generic virtual register orbits must be visited
+
+Let D=r+4. Use cyclic distance dist_k between virtual positions (the smaller of the two residues around the cycle). Call a register orbit generic if every triple in the orbit has pairwise cyclic distances at least D. Every triple with all three pairwise distances at least D+1 belongs to a generic orbit: f and f^2 change relative positions by at most one, while f^3 adds one to every position. For each pair of positions in a triple, at most k^2(2D+1) triples have distance <=D, by choosing one position, then a nearby position, then the third. Therefore at least
+
+    k^3 - 3(2D+1) k^2
+
+triples qualify. Each register orbit has length at most 3k since f^(3k) is identity, so the number of distinct generic orbits is at least
+
+    k^2/3 - (2D+1) k.
+
+Assume k>3r. In every generic orbit one can choose a global shift f^(3j) for which all three labels are external: each coordinate excludes only r shifts, so at most 3r shifts are forbidden. The corresponding physical all-external triple must occur in any de Bruijn word. At that occurrence the virtual triple is identical, since sorting changes only core letters. Thus every generic orbit is visited by the virtual sequence.
+
+### Each generic orbit requires a rare departure label
+
+Take a consecutive occurrence of a virtual triple (a,b,c) in a generic orbit, followed by virtual letter d. Because all its pairwise distances are >=D, this triple has no chronological successor pair; its inventory is exactly {a,b,c} and each of its three moves uses a different token. Consequently d lies in {a+1,b+1,c+1}. The first possibility is the canonical successor f(a,b,c). To leave the orbit, the next triple (b,c,d) must have d=b+1 or d=c+1.
+
+We show that its corresponding physical label is rare. First suppose b,c,d are virtual external positions and thus identical to physical external labels. Their cyclic successor pair (b,d) or (c,d) is also a successor pair in the macro cycle after collapsing the r core slots to one representative. Let h denote that representative's macro position. If b and c are both in macro F=all positions minus {h-1,h,h+1}, they are nonadjacent and distinct (collapsing r-1 slots decreases cyclic distance by at most r-1). At the vertex before b the virtual token inventory is {a+1,b,c}. The projected macro inventory is {z,b,c}, with z outside {b,c,b+1,c+1}: if the residual a+1 is external in the macro projection, its distance to b,c was at least D-1=r+3 and remains at least four after collapse. If the residual is in the virtual core gap interval (core slots plus the next external slot), its macro projection is one token at h or h+1; these are outside the four positions because b,c are in F. The projection assertion follows simply by summing the virtual core gaps from the preceding external to the following external; the actual representative splits that sum across macro gaps h,h+1. This holds also for a last-block core using c_0-3 as the following cyclic count.
+
+The physical label (b,c,d) is then one of the two ordinary exceptional outgoing labels at context (b,c). Section 6's demand-vertex lemma forces both of these labels to be used only at residual positions b+1,c+1, exhausting both labels globally at that context, even when other core-state variants exist. The current residual z is neither. This is impossible. Thus an all-external departure label must have b or c among the two external macro neighbors of the core, positions h-1,h+1. There are at most 4k choices of the ordered pair b,c of that type and at most two choices for d, so at most 8k such physical labels.
+
+Now suppose the departure label contains a core symbol. The virtual successor pair is either (b,d) or (c,d). If both coordinates in that successor pair are external, they form one of at most k prescribed ordered external successor pairs, and the remaining symbol must be one of r core letters. This gives at most 2rk labels. Otherwise at least one of the pair lies in the core; both virtual positions then belong to the core and its two neighboring external positions. The corresponding physical ordered pair has at most (r+2)^2 possibilities (irrespective of dynamic sorting); the remaining physical letter has at most k possibilities. This gives at most 2(r+2)^2 k further labels.
+
+Thus every departure from a generic register orbit uses a physical label in a set of size at most
+
+    C_r k,  C_r = 8 + 2r + 2(r+2)^2.
+
+Every visited generic orbit must have a departure in the cyclic virtual sequence, since a physical pure triple on an external symbol maps to an identical virtual pure triple, not in a generic orbit. Distinct orbits have distinct departure occurrences (each previous virtual triple belongs to only one orbit), and the subsequent physical triple labels of all such occurrences are distinct by the de Bruijn property. Therefore the number of generic orbits cannot exceed C_r k.
+
+Combining the lower and upper estimates,
+
+    k^2/3 - (2D+1)k <= C_r k,
+    k <= 3(C_r+2D+1) = 6r^2+36r+75.
+
+This proves the claimed obstruction; if k exceeds that bound it also exceeds 3r as assumed.
+
+### Implication for the construction search
+
+The single-core contraction remains useful for fixed k, but simply inserting more and more isolated ordered letters while retaining a bounded flexible core is not a viable proof of H4 for arbitrary k. A construction must let the flexible core grow, use increasingly many separated exceptional blocks, or use a directed metric not of the ordered-block form. This obstruction uses only exact token counting and label uniqueness, not solver infeasibility.
+
+### Several flexible blocks (same argument)
+
+The proof extends to an ordered-block metric with reference 0 singleton and q non-singleton flexible blocks of sizes r_1,...,r_q, total R=sum r_i. Every pair of letters in different blocks has the corresponding ordered distance 0/3. Directly adjacent flexible blocks may be merged into one larger block (the hypotheses still hold), so assume each flexible block has a neighboring external singleton on either side in the macro cycle. Sort counts independently within each block.
+
+Apply the demand-vertex lemma at external contexts that avoid every block representative and its two macro neighbors. All four demand vertices have zero macro gaps at every flexible block and its following singleton, so the equality lemma applies simultaneously, and no core action can touch them. Consequently the same exceptional-label exhaustion holds. A generic virtual orbit with distances >=D=R+4 has distinct external realizations after some global shift if k>3R. Collapsing all blocks removes at most R slots, still keeping generic positions nonadjacent. Any residual token in one block's virtual gap interval projects to that block's representative or following singleton; neither lies in the four demand positions for safe contexts.
+
+The rare-label counts become:
+* all-external departure with unsafe context: <=8qk;
+* external successor pair and one flexible-block letter: <=2Rk;
+* successor pair touching a flexible block: <=2k sum_i (r_i+2)^2 (for each relevant block, its virtual slots and adjacent external positions bound the physical ordered-pair choices).
+
+The last bound uses that the blocks are separated by at least one external singleton; any successor pair touching a block is contained in that block plus its two neighbors, even if a neighboring external is shared by two blocks. Overcounting does no harm.
+
+Thus the necessary inequality is
+
+    k <= 3(8q + 4R + 9 + 2 sum_i (r_i+2)^2).
+
+This is also automatic if k<=3R, so there is no additional size assumption in the displayed necessary inequality. If all flexible block sizes are bounded by a constant r_max, the right-hand side is O(R+1), since q<=R/2 and sum_i(r_i+2)^2=O(r_max R). Hence a successful metric in this ordered-block class with bounded block sizes requires a linear number of letters in flexible blocks as k grows. Sparse bounded local irregularities cannot suffice.
+
+### General directed metrics: the block hypothesis is automatic
+
+For any complementary directed metric in the discrepancy-3 problem, define the strict relation a<b iff a!=b and d_ab=0. Complementarity gives asymmetry and the triangle inequality gives transitivity (the nonnegative d_ac must be zero if d_ab=d_bc=0). Thus this is a strict partial order. Incomparability consists exactly of the pairs with distances 1/2.
+
+Take connected components of the undirected incomparability graph. Two different components are comparable pairwise. A vertex outside a component must lie on the same side of both endpoints of each incomparability edge inside it: opposite sides would imply their comparability by transitivity. By connectedness it lies on the same side of every vertex of the component. Applying this from either component shows uniform orientation of every cross-component pair. Thus the components themselves are linearly ordered, and every directed metric has the ordered-block form. Reference 0 is a singleton because d_0a=0 for every a!=0.
+
+Adjacent flexible components need not be merged in the preceding proof. If macro gaps y_h=y_(h+1)=0, a flexible block is sandwiched between its neighboring representatives regardless of whether those neighboring blocks are flexible; both neighboring representatives' counts equal its own. Thus all its physical counts equal the representative. At a safe external context avoiding every flexible representative and both its neighbors, the four demand vertices have zero gaps for every flexible block and satisfy this simultaneous equality. The impossibility of incident core labels follows by the same preceding/following representative inequalities. In a generic projection, a residual virtual token in the gap interval spanning any flexible block projects to its representative or following macro position; if two intervals touch at a boundary this assertion remains true for either block. Both positions are excluded from the four demand slots for safe contexts.
+
+Moreover D can be chosen to be the constant 3, without depending on R. A generic orbit then has pair distances >=3, and after moving a first token the residual a+1 differs from both b,c and both of their immediate virtual successors. If b,c are safe external positions, their macro successors are exactly their physical external successors (neither b nor c precedes a flexible block). Two distinct nonadjacent external positions cannot become adjacent on the macro cycle: if a flexible block lies between them its representative remains between them. If the residual projects from an external gap unaffected by any flexible block, its macro slot is that same external symbol. Otherwise it lies in an interval spanning a flexible block and projects to its representative or following macro position, outside all four demand positions. The rest of the departure argument is unchanged. The generic-orbit lower bound now uses D=3 and is k^2/3-7k.
+
+To count successor pairs touching flexible blocks, the number of possible ordered physical pairs is at most sum_i r_i^2 for successor slots inside a block, plus sum of products of the sizes of consecutive *distinct* blocks whenever at least one is flexible. A flexible-singleton boundary contributes r_i; each flexible block has at most two such boundaries, giving at most 2R. For flexible-flexible boundaries, summing r_i r_j <= (r_i^2+r_j^2)/2 over boundaries gives at most sum_i r_i^2 (each block has degree at most two on the cycle). Total physical pairs <=2 sum_i r_i^2+2R. The earlier other departure counts (8qk and 2Rk) remain valid. Therefore, for ANY complementary directed metric of an optimal order-three cyclic de Bruijn word, a necessary condition on its incomparability components is
+
+    k <= 3(8q + 6R + 4 sum_i r_i^2 + 7),
+
+where q is the number of non-singleton incomparability components, r_i their sizes, and R=sum_i r_i. (If k<=3R, the same inequality is automatic; otherwise all generic orbits have an external global shift as before.) Constants are not optimized.
+
+A simple consequence in terms of the number s of intermediate-distance unordered pairs (d_ab,d_ba)=(1,2) or (2,1): each nontrivial component of r_i vertices has at least r_i-1 incomparability edges. Thus q<=s, R<=2s, and sum_i r_i^2 <=(s+1)^2. For the last inequality, put s_i>=1 equal to the number of edges in component i and use r_i<=s_i+1; repeatedly merging positive s_i,s_j increases (s_i+1)^2+(s_j+1)^2 to (s_i+s_j+1)^2. Substitution gives
+
+    k <= 12s^2 + 84s + 33.
+
+(In the case s=0 the bound is immediate from the displayed general inequality.) Thus every such metric must have at least Omega(sqrt(k)) intermediate-distance pairs. This is a universal obstruction to sparse perturbations of the totally ordered metric, not a claim that optimal words fail to exist.

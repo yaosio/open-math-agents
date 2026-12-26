@@ -1,0 +1,8 @@
+reverse False False component discrepancy 3 3 product 8
+reverse False True component discrepancy 3 3 product 8
+reverse True False component discrepancy 3 3 product 8
+reverse True True component discrepancy 3 3 product 8
+2 3 Counter({'visited': 16, 'discrepancy_pruned': 1})
+3 3 Counter({'visited': 85489, 'discrepancy_pruned': 25694})
+optimal cyclic counts 2 300
+order3 product discrepancy histogram {7: 24, 8: 288, 9: 264, 10: 24}

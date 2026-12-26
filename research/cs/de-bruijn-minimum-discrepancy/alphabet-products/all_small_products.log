@@ -1,0 +1,6 @@
+reverse False False component discrepancy 3 3 product 8
+reverse False True component discrepancy 3 3 product 8
+reverse True False component discrepancy 3 3 product 8
+reverse True True component discrepancy 3 3 product 8
+order2 cyclic counts 1 24
+order2 product discrepancy histogram {4: 12, 6: 12}

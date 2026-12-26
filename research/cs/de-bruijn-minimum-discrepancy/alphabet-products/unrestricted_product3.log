@@ -1,0 +1,6 @@
+reverse False False component discrepancy 3 3 product 8
+reverse False True component discrepancy 3 3 product 8
+reverse True False component discrepancy 3 3 product 8
+reverse True True component discrepancy 3 3 product 8
+[0, 0, 0, 1, 0, 1, 1, 1] Counter({'pruned': 650, 'nodes': 496})
+[0, 0, 0, 1, 1, 1, 0, 1] Counter({'pruned': 650, 'nodes': 496})
