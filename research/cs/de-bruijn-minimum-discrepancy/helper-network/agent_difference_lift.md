@@ -278,3 +278,70 @@ stage. Files `agent_difference_integer_pilot.py` and
 The remaining approach is mathematically plausible but not yet established
 for k≥6. It is not a full obstruction to optimal discrepancy, even if all
 45 boxes of this particular balanced difference-lift class are excluded.
+
+## 9. Successful connected-walk construction for k=6,7,8
+
+The parent independently replaced disconnected circulation search with
+a direct label-unique connected walk in the augmented height graph.
+A forward/backward reachability corridor removes all edges carrying
+consumed labels and checks that every unused label remains available
+on a path to the anchored final vertex.
+
+The initial k6 breakthrough (`difference-reach-6-witness.json`) was
+independently replayed: 36-letter W, integer common metric, connected
+splice, all 216 triples and discrepancy exactly three.
+
+For k7 and k8, `agent_difference_reach8.cpp` uses exact pair keys
+(64-bit mask, full vertex ID); at k8 the complete label mask is all
+64 bits, not an overflowing shift. Fixed seed random branch ordering
+and local lookahead reject a step if its target has no unused outgoing
+label (unless finished).
+
+- k7: rounded cyclic-average vector [0,9,8,10,11,13,12], 144 height
+  states, 4,379 arcs. Direct walk search seed97 found W after 2,440,912
+  nodes in 0.10958 seconds; independently checked integer metric and
+  connected splice yield all 343 triples, discrepancy three.
+- k8: rounded vector [0,10,12,10,12,14,12,14], 512 height states,
+  31,603 arcs. A one-sided candidate found after 2.865M nodes had no
+  contact-compatible integer metric in the later solver pilot; this
+  failure is not an exact negative. A bidirectional walk search with
+  seed11 found a different W after **565,146 nodes in 0.0462 seconds**.
+  Its joint metric/contact solve succeeded in 0.0412 seconds, followed
+  by exact verification of all 512 triples and discrepancy three.
+
+Bidirectional search starts with the forced pure-0 label and an empty
+suffix at the root. It extends whichever endpoint has fewer available
+unused-label arcs (ties forward). Any completion can be decomposed at
+its chosen next endpoint; therefore this change of branch order is sound.
+The prefix and reversed suffix concatenate only when all labels are used
+and their endpoints coincide. A branch with no continuation at either end
+is impossible, as long as unused labels remain. This eliminates the cost
+of deferring all final-closure constraints until the end.
+
+### Contact metric presolver
+
+For potentially contacting translate i at base position t and j at u,
+equal upcoming length-(n−1) context is necessary. Equality of quotient
+heights at coordinates i,j, together with complementary distances,
+forces the *metric-independent* condition
+
+    P_t[0]−P_t[j−i]−P_u[i−j]+P_u[0] = n.
+
+This alone also yields a necessary gcd test for the set of available
+translation shifts in a candidate W. More strongly, for any third label a,
+equal heights fix the triangle slack
+
+    T = d_ia−d_ja+d_ji
+      = P_u[a−j]−P_u[i−j]−P_t[a−i]+P_t[0].
+
+The six permutations of (i,j,a) give either T or n−T, each already
+bounded by the common-box inequalities from prefix extrema. Reject
+a candidate contact if any of these six interval constraints fails.
+This is an exact presolver implemented in `agent_contact_metric_fast.py`.
+For the first k8 candidate it shrank 1,576 loose possible contact variables
+to 32, allowing a much faster (uncertified) integer infeasibility report.
+For the successful k8 candidate only 80 variables remained.
+
+Saved exact witness files `agent-difference-reach-7-witness.json` and
+`agent-difference-reach-8-witness.json`. The positive results cover order
+three for these alphabet sizes only, not infinite orders or arbitrary k.

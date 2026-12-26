@@ -74,3 +74,44 @@ For an arbitrary k>=3, choose a prime p with k-1<=p<2(k-1) (Bertrand's theorem),
 For each circular permutation choose a linear rotation P and emit PP from central deficit state, ensuring its wraparound triples occur. Follow by the common P0 context reset. Together with the repeated-triple excursions and pure excursions this uses O(k^2) closed walks of length O(k), hence at most O(k^3) lifted arcs/vertices in their union.
 
 **Conclusion:** every dense 1/2 metric has an explicitly constructible, strongly connected polynomial-size lifted subgraph containing at least one arc of every triple label. It can be generated without enumerating exponentially many deficit states. Selecting exactly one arc per label, with balanced degree and connected selected support, is still the substantive problem: the theorem gives a guaranteed label-complete sufficient search subgraph, not an equivalent restriction and not a de Bruijn construction by itself. At K=p+1 the circular permutation decomposition of distinct triples is exact; that decomposition may also serve a future construction which handles repeated labels separately without duplicating the other windows.
+
+## 6. A repeated-only backbone is impossible for dense metrics at k>=17
+
+Section 5 gives an exact decomposition of all distinct triples into balanced circular permutation cycles when k=p+1. It is tempting to solve the repeated triples as a separate Eulerian backbone and insert those balanced cycles at compatible states. The following obstruction shows that this cannot work for large k in a 1/2 tournament metric.
+
+Consider a hypothetical cyclic word containing every triple with a repeated symbol exactly once and no all-distinct triples. Its ordinary repeated-triple graph has diagonal vertices aa, and for each unordered pair {a,b}, offdiagonal vertices ab,ba with exactly the six incident mixed labels
+
+    aab, aba, abb, bba, bab, baa.
+
+There is also the pure loop aaa at each diagonal aa. At each offdiagonal vertex there are two incoming and two outgoing edges, so an Euler tour induces one of two bijections between them. For the pair {a,b}, the two local bijections combine in four ways:
+
+* If both choose direct-through transitions, there are two short diagonal paths aa->bb (emit bb) and bb->aa (emit aa), and an isolated directed 2-cycle of labels aba,bab. This cannot occur in one Euler tour because the induced edge-successor permutation would have a separate component.
+* If exactly one is switched, one directed diagonal transition is short (emits the destination twice), and the other is long, e.g. aa->bb emits b a b b. Together they cover the six labels.
+* If both are switched, there are two diagonal self loops: aa->aa emits b a a, and bb->bb emits a b b.
+
+Let T be the number of unordered pairs of the long+short type. These contribute 2T diagonal-to-different-diagonal transitions and T long transitions. The remaining pairs contribute 2(binomial(k,2)-T) diagonal self loops, not counting the pure loops.
+
+For k>=4, any visit to diagonal aa between different-diagonal transitions can contain at most one of the mixed self loops: two different such loops emit a at least four times while at least one symbol outside {a,b,c} is absent, violating discrepancy 3. Insertion of the pure loop aaa within the same visit does not change this impossibility. There are 2T visits in the cyclic tour, so
+
+    2(binomial(k,2)-T) <= 2T,
+    T >= k(k-1)/4.
+
+In particular at least k(k-1)/4 long transitions are required.
+
+Assume a normalized 1/2 metric on nonzero symbols. Consider a long path aa->bb with both endpoints nonzero, emitting b a b b. It emits b three times and no 0, hence begins with x_b=3 and ends with x_b=0. Every other nonzero letter c outside {a,b} is absent on the path, so the count difference b-c rises by exactly three and must start at the bottom of its allowed interval. Thus x_c=3-d_bc is either 1 or 2, unchanged during the path. Letter a emits once, so its final deficit is at most 2 as well. All nonzero deficits are therefore <=2 after this path. Before another nonzero-endpoint long path can begin some deficit must return to 3; the only action increasing deficits is emitting 0. Consequently these paths must be separated by at least one zero in the cyclic word, in disjoint intervening intervals.
+
+The number of nonzero-endpoint long paths is at least T-(k-1), since only k-1 unordered pairs involve 0. The repeated-triple word has exactly 3k-2 zeros (one for every repeated triple ending in 0, or k^2-(k-1)(k-2)). Hence
+
+    T-(k-1) <= 3k-2.
+
+Combined with T>=k(k-1)/4 this yields k^2-17k+12<=0, so k<=16 for integer k. This proves that a repeated-only backbone with discrepancy 3 cannot exist in any 1/2 tournament metric once k>=17, independently of which tournament is chosen.
+
+Finally, inserting balanced circular permutation cycles into a repeated-only backbone cannot repair this obstruction: each inserted cycle returns to the same full deficit state and context, so deleting all those closed cycles from a purported legal final Euler tour would recover a legal repeated-only backbone. The distinct and repeated parts therefore need to be genuinely interleaved (with unbalanced pieces or other constructions), not merely joined as two separately balanced families. This does not rule out dense metrics themselves.
+
+### General metric variant: long ordered chains are necessary
+
+Let h be the height of the strict poset d_ab=0 restricted to nonzero letters, without assuming all other distances are 1/2. The same long-path calculation yields, after a nonzero-endpoint long transition a->b, x_b=0, x_a<=2, and x_c=3-d_bc for every other nonzero c. For any later nonzero-endpoint long path before another zero, its target d must start at x_d=3. Since no nonzero emission can increase any deficit, this requires d outside {a,b} and d_bd=0. Thus successive nonzero long targets in each interval between zeros form a strict increasing poset chain and there can be at most h of them. The counting argument now gives
+
+    k(k-1)/4 - (k-1) <= h(3k-2).
+
+So every discrepancy-three repeated-only backbone needs h=Omega(k) in its normalized metric. The dense tournament case has h=1. This generalizes the obstruction for the separable backbone strategy; it does not constrain full words whose repeated and distinct triples are interleaved.
