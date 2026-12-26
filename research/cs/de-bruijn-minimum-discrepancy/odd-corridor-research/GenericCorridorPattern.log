@@ -1,0 +1,15 @@
+GenericCorridorPattern.lean:72:51: warning: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericCorridorPattern.lean:115:54: warning: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [C_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GenericCorridorPattern.all_edges' depends on axioms: [propext, Classical.choice, Quot.sound]

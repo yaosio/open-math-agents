@@ -1,0 +1,8 @@
+GenericCorridorFree.lean:15:22: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fromList, show p.length - 1 + 1 = p.length by omega, List.take_left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GenericCorridorFree.pat_free' depends on axioms: [propext, Classical.choice, Quot.sound]

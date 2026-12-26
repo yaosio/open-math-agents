@@ -1,0 +1,44 @@
+GenericCorridorBridge.lean:21:39: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fromList, Fin.val_last, Nat.zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericCorridorBridge.lean:21:50: warning: This simp argument is unused:
+  Nat.zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fromList, Fin.val_last, Fin.val_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericCorridorBridge.lean:27:26: warning: This simp argument is unused:
+  Fin.val_last
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fromList, Fin.val_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericCorridorBridge.lean:27:39: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fromList, Fin.val_last]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericCorridorBridge.lean:99:16: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mod_eq_of_lt (by omega : 1 < n + 1)] at V
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericCorridorBridge.lean:143:66: warning: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GenericCorridorBridge.delta_from' depends on axioms: [propext, Quot.sound]
+'GenericCorridorBridge.same_cycle_lists' depends on axioms: [propext, Classical.choice, Quot.sound]

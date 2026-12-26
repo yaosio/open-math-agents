@@ -1,0 +1,29 @@
+GenericCorridorShape.lean:16:27: warning: This simp argument is unused:
+  List.flatten_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blocks, pat, H, rep]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericCorridorShape.lean:37:62: warning: Unused tactic linter: `abel` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GenericCorridorShape.lean:37:62: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+GenericCorridorShape.lean:94:33: warning: This simp argument is unused:
+  A0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all only [nz_app, nz_rep, B0, Nat.mul_one, Nat.mul_zero, Nat.add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GenericCorridorShape.lean:94:36: warning: This simp argument is unused:
+  B0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all only [nz_app, nz_rep, A0, Nat.mul_one, Nat.mul_zero, Nat.add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GenericCorridorShape.pat_len' depends on axioms: [propext, Quot.sound]
+'GenericCorridorShape.pat_nz' depends on axioms: [propext, Classical.choice, Quot.sound]

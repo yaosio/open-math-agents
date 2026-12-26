@@ -1,0 +1,1 @@
+'GenericCorridorArithmetic.negative_multiple' depends on axioms: [propext, Quot.sound]
