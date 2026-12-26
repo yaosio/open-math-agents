@@ -1,0 +1,1171 @@
+rep 1 leaves 0 pass 0
+rep 2 leaves 0 pass 0
+rep 3 leaves 85 pass 0
+rep 4 leaves 0 pass 0
+rep 5 leaves 253 pass 0
+rep 6 leaves 16 pass 4
+rep 7 leaves 0 pass 0
+rep 8 leaves 0 pass 0
+rep 9 leaves 4026 pass 48
+rep 10 leaves 50388 pass 1022
+rep 11 leaves 50388 pass 1248
+rep 12 leaves 8 pass 0
+rep 13 leaves 820 pass 104
+rep 6 stabilizer 16 profiles 4 classes 1
+rep 9 stabilizer 32 profiles 48 classes 2
+rep 10 stabilizer 48 profiles 1022 classes 33
+rep 11 stabilizer 1152 profiles 1248 classes 5
+rep 13 stabilizer 16 profiles 104 classes 9
+patterns 218348 localpass 8688 globalpass 10 signtests 23214926 sec 0.631982
+2,5: 10
+patterns 262103 localpass 11421 globalpass 223 signtests 25750477 sec 0.437993
+0,3: 15
+0,4: 11
+0,5: 4
+0,6: 4
+1,1: 25
+1,2: 13
+1,3: 30
+1,4: 6
+1,5: 8
+2,0: 3
+2,1: 20
+2,2: 18
+2,3: 13
+2,4: 12
+2,5: 10
+3,1: 16
+3,2: 8
+4,0: 2
+4,1: 4
+4,2: 1
+patterns 218348 localpass 10792 globalpass 1 signtests 52556769 sec 0.697978
+2,7: 1
+patterns 262103 localpass 12413 globalpass 51 signtests 57495350 sec 0.819881
+0,3: 2
+0,4: 2
+0,5: 1
+1,1: 12
+1,2: 14
+1,3: 8
+2,0: 3
+2,3: 6
+2,7: 1
+3,0: 2
+patterns 218348 localpass 6146 globalpass 0 signtests 24806912 sec 0.501131
+patterns 218348 localpass 13779 globalpass 0 signtests 48484352 sec 0.934537
+patterns 218348 localpass 9193 globalpass 0 signtests 35082752 sec 0.644266
+patterns 218348 localpass 7450 globalpass 1 signtests 29572577 sec 0.602017
+2,6: 1
+patterns 262103 localpass 8464 globalpass 97 signtests 31051705 sec 0.606396
+0,3: 5
+0,4: 1
+1,1: 10
+1,2: 16
+1,3: 11
+1,4: 4
+2,0: 2
+2,1: 11
+2,2: 12
+2,3: 5
+2,4: 3
+2,6: 1
+3,0: 1
+3,1: 8
+3,2: 4
+3,3: 3
+patterns 218348 localpass 17804 globalpass 6 signtests 58796610 sec 1.09923
+1,6: 4
+4,3: 1
+5,3: 1
+patterns 262103 localpass 20900 globalpass 293 signtests 62576178 sec 0.939156
+0,3: 7
+0,4: 5
+1,1: 28
+1,2: 30
+1,3: 20
+1,4: 9
+1,5: 17
+1,6: 4
+2,0: 16
+2,1: 36
+2,2: 27
+2,3: 25
+2,4: 4
+3,0: 8
+3,1: 20
+3,2: 14
+3,3: 6
+4,0: 4
+4,1: 7
+4,2: 4
+4,3: 1
+5,3: 1
+patterns 218348 localpass 18578 globalpass 2 signtests 61488884 sec 1.03324
+4,3: 1
+5,3: 1
+patterns 262103 localpass 21619 globalpass 242 signtests 65371683 sec 1.13237
+0,3: 7
+0,4: 1
+0,5: 2
+1,1: 31
+1,2: 20
+1,3: 24
+1,4: 1
+1,5: 4
+2,0: 14
+2,1: 62
+2,3: 15
+3,0: 5
+3,1: 46
+3,3: 8
+4,3: 1
+5,3: 1
+patterns 218348 localpass 10622 globalpass 38 signtests 32441356 sec 0.5986
+2,5: 14
+2,6: 2
+3,5: 8
+4,3: 8
+4,4: 1
+4,6: 1
+5,3: 4
+patterns 262103 localpass 12398 globalpass 292 signtests 33976717 sec 0.71881
+0,3: 13
+0,4: 3
+1,1: 20
+1,2: 24
+1,3: 52
+1,4: 4
+1,5: 8
+2,0: 4
+2,1: 16
+2,2: 24
+2,3: 44
+2,4: 8
+2,5: 14
+2,6: 2
+3,0: 4
+3,1: 8
+3,2: 8
+3,3: 8
+3,5: 8
+4,0: 1
+4,1: 2
+4,2: 3
+4,3: 8
+4,4: 1
+4,6: 1
+5,3: 4
+patterns 218348 localpass 11847 globalpass 4 signtests 34901456 sec 0.610513
+2,5: 1
+2,6: 1
+3,5: 2
+patterns 262103 localpass 13658 globalpass 157 signtests 36600962 sec 0.561819
+0,3: 18
+0,4: 9
+0,5: 2
+1,1: 18
+1,2: 39
+1,3: 25
+1,4: 3
+1,5: 1
+2,0: 2
+2,1: 8
+2,2: 17
+2,3: 9
+2,4: 1
+2,5: 1
+2,6: 1
+3,5: 2
+4,2: 1
+patterns 218348 localpass 9767 globalpass 3 signtests 36833445 sec 0.602385
+3,4: 1
+6,2: 2
+patterns 262103 localpass 11161 globalpass 79 signtests 38861587 sec 0.555815
+0,3: 6
+0,4: 2
+1,1: 9
+1,2: 10
+1,3: 8
+2,0: 3
+2,1: 4
+2,2: 11
+2,3: 2
+3,0: 1
+3,1: 6
+3,2: 7
+3,3: 2
+3,4: 1
+4,1: 3
+4,2: 1
+5,1: 1
+6,2: 2
+patterns 218348 localpass 11497 globalpass 5 signtests 33785635 sec 0.541952
+1,6: 2
+2,5: 1
+3,4: 1
+5,3: 1
+patterns 262103 localpass 13235 globalpass 117 signtests 35405768 sec 0.614224
+0,3: 12
+0,4: 9
+0,5: 1
+1,1: 14
+1,2: 20
+1,3: 15
+1,4: 4
+1,5: 1
+1,6: 2
+2,0: 3
+2,1: 11
+2,2: 8
+2,3: 6
+2,4: 2
+2,5: 1
+3,1: 1
+3,2: 2
+3,3: 3
+3,4: 1
+5,3: 1
+patterns 218348 localpass 8207 globalpass 12 signtests 34609566 sec 0.883828
+2,5: 2
+3,4: 2
+4,3: 8
+patterns 262103 localpass 9406 globalpass 114 signtests 36706323 sec 0.686473
+0,3: 5
+0,4: 1
+1,1: 14
+1,2: 20
+1,3: 24
+1,4: 6
+2,0: 1
+2,1: 8
+2,2: 6
+2,3: 12
+2,4: 1
+2,5: 2
+3,1: 2
+3,3: 2
+3,4: 2
+4,3: 8
+patterns 218348 localpass 9762 globalpass 25 signtests 32773054 sec 0.645219
+2,6: 3
+3,4: 4
+4,4: 10
+5,2: 4
+6,2: 4
+patterns 262103 localpass 11199 globalpass 262 signtests 34320964 sec 0.713545
+0,3: 9
+0,4: 7
+0,6: 3
+1,1: 14
+1,2: 20
+1,3: 32
+1,4: 22
+1,5: 10
+2,0: 4
+2,1: 14
+2,2: 27
+2,3: 25
+2,4: 2
+2,6: 3
+3,1: 12
+3,2: 10
+3,3: 14
+3,4: 4
+4,2: 8
+4,4: 10
+5,1: 4
+5,2: 4
+6,2: 4
+patterns 218348 localpass 21414 globalpass 4 signtests 71983049 sec 1.40569
+1,6: 1
+2,5: 2
+3,4: 1
+patterns 262103 localpass 24649 globalpass 184 signtests 76642110 sec 2.09741
+0,3: 19
+0,4: 11
+0,5: 5
+0,6: 2
+1,1: 27
+1,2: 37
+1,3: 16
+1,4: 3
+1,5: 1
+1,6: 1
+2,0: 3
+2,1: 18
+2,2: 19
+2,3: 10
+2,4: 3
+2,5: 2
+3,1: 1
+3,2: 4
+3,3: 1
+3,4: 1
+patterns 218348 localpass 15586 globalpass 2 signtests 55754287 sec 1.47523
+2,6: 2
+patterns 262103 localpass 17946 globalpass 143 signtests 59345090 sec 1.16318
+0,3: 15
+0,4: 7
+0,5: 1
+0,6: 2
+1,1: 24
+1,2: 21
+1,3: 18
+1,4: 7
+1,5: 2
+2,0: 1
+2,1: 12
+2,2: 10
+2,3: 9
+2,4: 2
+2,6: 2
+3,1: 3
+3,2: 3
+3,3: 4
+patterns 218348 localpass 11313 globalpass 0 signtests 46244352 sec 0.786719
+patterns 218348 localpass 15598 globalpass 3 signtests 55802917 sec 1.09389
+1,6: 1
+2,5: 2
+patterns 262103 localpass 18143 globalpass 194 signtests 59541335 sec 1.05101
+0,3: 19
+0,4: 9
+0,5: 2
+0,6: 1
+1,1: 15
+1,2: 30
+1,3: 39
+1,4: 21
+1,5: 3
+1,6: 1
+2,0: 4
+2,1: 15
+2,2: 9
+2,3: 13
+2,4: 6
+2,5: 2
+3,1: 1
+3,2: 1
+3,3: 3
+patterns 218348 localpass 23608 globalpass 0 signtests 76538112 sec 1.6416
+patterns 218348 localpass 10604 globalpass 0 signtests 41786112 sec 0.941926
+patterns 218348 localpass 13332 globalpass 0 signtests 49991168 sec 1.29931
+patterns 218348 localpass 8246 globalpass 5 signtests 35141094 sec 0.53176
+2,5: 3
+3,5: 2
+patterns 262103 localpass 9497 globalpass 93 signtests 37264978 sec 0.726753
+0,3: 7
+0,4: 1
+0,5: 2
+1,1: 4
+1,2: 14
+1,3: 16
+1,4: 9
+2,0: 4
+2,1: 12
+2,2: 6
+2,3: 2
+2,4: 6
+2,5: 3
+3,1: 1
+3,2: 4
+3,5: 2
+patterns 218348 localpass 11555 globalpass 3 signtests 51241672 sec 0.724275
+2,5: 2
+5,3: 1
+patterns 262103 localpass 13159 globalpass 100 signtests 54783663 sec 0.783987
+0,3: 8
+0,4: 5
+0,5: 4
+0,6: 2
+1,1: 11
+1,2: 19
+1,3: 8
+1,4: 6
+1,5: 2
+2,0: 2
+2,1: 2
+2,2: 13
+2,3: 6
+2,4: 1
+2,5: 2
+3,0: 1
+3,1: 1
+3,2: 3
+3,3: 3
+5,3: 1
+patterns 218348 localpass 10404 globalpass 2 signtests 32731281 sec 0.466784
+1,6: 1
+2,5: 1
+patterns 262103 localpass 11936 globalpass 116 signtests 34297300 sec 0.4278
+0,3: 7
+0,4: 3
+0,5: 2
+1,1: 16
+1,2: 18
+1,3: 23
+1,4: 9
+1,5: 2
+1,6: 1
+2,0: 1
+2,1: 10
+2,2: 8
+2,3: 9
+2,4: 4
+2,5: 1
+3,2: 1
+3,3: 1
+patterns 218348 localpass 13825 globalpass 1 signtests 40125559 sec 0.520462
+3,4: 1
+patterns 262103 localpass 15833 globalpass 128 signtests 42103905 sec 0.62384
+0,3: 13
+0,4: 7
+0,5: 1
+1,1: 16
+1,2: 24
+1,3: 25
+1,4: 5
+1,5: 4
+2,0: 1
+2,1: 7
+2,2: 15
+2,3: 4
+2,4: 2
+3,1: 1
+3,2: 2
+3,4: 1
+patterns 218348 localpass 13352 globalpass 1 signtests 34883405 sec 0.592233
+2,7: 1
+patterns 262103 localpass 15218 globalpass 139 signtests 36306388 sec 0.544814
+0,3: 17
+0,4: 6
+0,5: 3
+0,6: 2
+1,1: 17
+1,2: 30
+1,3: 25
+1,5: 4
+2,1: 5
+2,2: 14
+2,3: 14
+2,7: 1
+3,1: 1
+patterns 218348 localpass 13037 globalpass 2 signtests 41030644 sec 0.632217
+6,2: 2
+patterns 262103 localpass 14910 globalpass 121 signtests 43084103 sec 0.645062
+0,3: 7
+0,4: 3
+1,1: 16
+1,2: 16
+1,3: 6
+1,4: 5
+2,0: 3
+2,1: 15
+2,2: 11
+2,3: 10
+2,4: 3
+3,0: 1
+3,1: 10
+3,2: 4
+3,3: 2
+4,1: 4
+4,2: 1
+5,1: 2
+6,2: 2
+patterns 218348 localpass 17386 globalpass 18 signtests 49112909 sec 0.880924
+0,7: 1
+2,5: 2
+2,6: 1
+3,4: 3
+3,5: 1
+4,3: 2
+5,2: 4
+5,4: 2
+6,2: 2
+patterns 262103 localpass 20324 globalpass 311 signtests 51882095 sec 0.802865
+0,3: 18
+0,4: 10
+0,5: 1
+0,6: 3
+0,7: 1
+1,1: 24
+1,2: 50
+1,3: 34
+1,4: 21
+1,5: 2
+2,0: 4
+2,1: 29
+2,2: 35
+2,3: 11
+2,4: 8
+2,5: 2
+2,6: 1
+3,0: 5
+3,1: 13
+3,2: 21
+3,3: 4
+3,4: 3
+3,5: 1
+4,3: 2
+5,2: 4
+5,4: 2
+6,2: 2
+patterns 218348 localpass 13239 globalpass 3 signtests 40583021 sec 0.691677
+4,3: 1
+4,4: 1
+5,3: 1
+patterns 262103 localpass 15183 globalpass 152 signtests 42713728 sec 0.692774
+0,3: 11
+0,4: 6
+1,1: 19
+1,2: 35
+1,3: 20
+1,4: 9
+1,5: 1
+2,0: 1
+2,1: 8
+2,2: 20
+2,3: 6
+2,4: 2
+3,1: 1
+3,2: 6
+3,3: 3
+4,2: 1
+4,3: 1
+4,4: 1
+5,3: 1
+patterns 218348 localpass 15413 globalpass 1 signtests 43438383 sec 0.720744
+1,6: 1
+patterns 262103 localpass 17638 globalpass 128 signtests 45638242 sec 0.812774
+0,3: 9
+0,4: 10
+0,5: 5
+1,1: 15
+1,2: 34
+1,3: 23
+1,4: 5
+1,5: 2
+1,6: 1
+2,0: 1
+2,1: 7
+2,2: 6
+2,3: 4
+2,4: 1
+3,1: 1
+3,2: 2
+3,3: 2
+patterns 218348 localpass 28380 globalpass 12 signtests 57105792 sec 1.31786
+2,5: 2
+2,6: 2
+3,4: 2
+3,5: 2
+5,3: 4
+patterns 262103 localpass 33700 globalpass 406 signtests 59995017 sec 1.53941
+0,3: 29
+0,4: 19
+0,5: 1
+0,6: 2
+1,1: 30
+1,2: 56
+1,3: 82
+1,4: 28
+1,5: 10
+2,0: 17
+2,1: 31
+2,2: 22
+2,3: 23
+2,4: 28
+2,5: 2
+2,6: 2
+3,0: 2
+3,1: 4
+3,3: 4
+3,4: 2
+3,5: 2
+4,2: 6
+5,3: 4
+patterns 218348 localpass 21780 globalpass 24 signtests 59637374 sec 1.49776
+2,5: 6
+3,5: 4
+3,6: 2
+4,3: 8
+5,2: 4
+patterns 262103 localpass 25182 globalpass 452 signtests 62891371 sec 1.43326
+0,3: 18
+0,4: 26
+0,5: 6
+1,1: 40
+1,2: 70
+1,3: 66
+1,4: 22
+1,5: 8
+2,0: 4
+2,1: 34
+2,2: 46
+2,3: 31
+2,4: 6
+2,5: 6
+3,1: 8
+3,2: 18
+3,3: 16
+3,5: 4
+3,6: 2
+4,1: 4
+4,2: 5
+4,3: 8
+5,2: 4
+patterns 218348 localpass 13269 globalpass 2 signtests 37851274 sec 0.696168
+2,5: 2
+patterns 262103 localpass 15203 globalpass 136 signtests 39696079 sec 0.61276
+0,3: 14
+1,1: 21
+1,2: 34
+1,3: 30
+1,4: 9
+1,5: 3
+2,1: 14
+2,2: 4
+2,3: 1
+2,4: 2
+2,5: 2
+3,2: 2
+patterns 218348 localpass 35494 globalpass 115 signtests 84061975 sec 1.69779
+0,7: 1
+1,6: 6
+2,5: 18
+2,6: 6
+3,4: 30
+4,4: 12
+4,6: 3
+4,7: 3
+5,2: 12
+5,4: 12
+6,2: 12
+patterns 262103 localpass 42105 globalpass 1309 signtests 88974183 sec 1.77623
+0,3: 29
+0,4: 17
+0,5: 9
+0,6: 7
+0,7: 1
+1,1: 54
+1,2: 114
+1,3: 144
+1,4: 60
+1,5: 24
+1,6: 6
+2,0: 30
+2,1: 108
+2,2: 156
+2,3: 153
+2,4: 36
+2,5: 18
+2,6: 6
+3,0: 14
+3,1: 74
+3,2: 96
+3,3: 24
+3,4: 30
+4,0: 12
+4,1: 6
+4,2: 27
+4,4: 12
+4,6: 3
+4,7: 3
+5,2: 12
+5,4: 12
+6,2: 12
+patterns 218348 localpass 38412 globalpass 160 signtests 111524937 sec 2.34707
+0,7: 1
+1,6: 12
+2,5: 36
+2,6: 6
+3,4: 72
+4,4: 27
+4,6: 3
+4,7: 3
+patterns 262103 localpass 46505 globalpass 1711 signtests 119993531 sec 2.27155
+0,3: 35
+0,4: 11
+0,5: 15
+0,6: 1
+0,7: 1
+1,1: 60
+1,2: 120
+1,3: 168
+1,4: 54
+1,5: 30
+1,6: 12
+2,0: 18
+2,1: 174
+2,2: 222
+2,3: 207
+2,4: 66
+2,5: 36
+2,6: 6
+3,1: 118
+3,2: 132
+3,3: 84
+3,4: 72
+4,1: 9
+4,2: 27
+4,4: 27
+4,6: 3
+4,7: 3
+patterns 218348 localpass 9921 globalpass 3 signtests 28450663 sec 0.373446
+0,7: 1
+2,5: 1
+4,7: 1
+patterns 262103 localpass 11374 globalpass 101 signtests 29564902 sec 0.35288
+0,3: 7
+0,4: 11
+0,7: 1
+1,2: 6
+1,3: 14
+1,4: 6
+1,5: 4
+2,0: 4
+2,1: 12
+2,2: 5
+2,3: 15
+2,4: 2
+2,5: 1
+3,2: 2
+4,0: 2
+4,1: 6
+4,2: 2
+4,7: 1
+patterns 218348 localpass 10973 globalpass 1 signtests 58709985 sec 0.630884
+2,7: 1
+patterns 262103 localpass 12395 globalpass 66 signtests 63081523 sec 0.721155
+0,3: 5
+1,1: 16
+1,2: 16
+1,3: 10
+2,0: 2
+2,1: 6
+2,2: 5
+2,3: 4
+2,7: 1
+4,0: 1
+patterns 218348 localpass 21967 globalpass 0 signtests 91000832 sec 1.14642
+patterns 218348 localpass 25923 globalpass 0 signtests 105762304 sec 1.31518
+patterns 218348 localpass 3395 globalpass 0 signtests 16547328 sec 0.399355
+patterns 218348 localpass 17865 globalpass 4 signtests 61372593 sec 0.916445
+2,5: 4
+patterns 262103 localpass 20976 globalpass 280 signtests 65702556 sec 0.996412
+0,3: 9
+0,4: 12
+0,5: 8
+0,6: 2
+1,1: 23
+1,2: 32
+1,3: 35
+1,4: 13
+1,5: 11
+2,0: 4
+2,1: 28
+2,2: 31
+2,3: 30
+2,5: 4
+3,0: 4
+3,1: 22
+3,2: 8
+3,3: 4
+patterns 218348 localpass 14571 globalpass 7 signtests 40783000 sec 0.572258
+2,5: 1
+3,4: 2
+3,5: 1
+4,3: 3
+patterns 262103 localpass 17153 globalpass 235 signtests 43254478 sec 0.560747
+0,3: 19
+0,4: 16
+1,1: 25
+1,2: 40
+1,3: 40
+1,4: 12
+1,5: 4
+2,0: 2
+2,1: 17
+2,2: 19
+2,3: 15
+2,4: 3
+2,5: 1
+3,0: 2
+3,1: 3
+3,2: 5
+3,3: 4
+3,4: 2
+3,5: 1
+4,2: 2
+4,3: 3
+patterns 218348 localpass 16269 globalpass 3 signtests 42212516 sec 0.764334
+2,5: 1
+3,4: 2
+patterns 262103 localpass 19873 globalpass 323 signtests 45463511 sec 0.660617
+0,3: 27
+0,4: 20
+0,5: 8
+0,6: 1
+1,1: 29
+1,2: 67
+1,3: 62
+1,4: 27
+1,5: 9
+2,0: 3
+2,1: 15
+2,2: 22
+2,3: 13
+2,4: 5
+2,5: 1
+3,1: 2
+3,2: 4
+3,3: 3
+3,4: 2
+4,0: 3
+patterns 218348 localpass 22644 globalpass 15 signtests 43863936 sec 0.953962
+1,6: 3
+2,5: 6
+3,4: 3
+4,3: 2
+4,5: 1
+patterns 262103 localpass 28174 globalpass 653 signtests 47004453 sec 0.847705
+0,3: 34
+0,4: 31
+0,5: 15
+0,6: 2
+1,1: 44
+1,2: 86
+1,3: 103
+1,4: 71
+1,5: 26
+1,6: 3
+2,0: 12
+2,1: 43
+2,2: 60
+2,3: 54
+2,4: 22
+2,5: 6
+3,0: 2
+3,1: 10
+3,2: 17
+3,3: 6
+3,4: 3
+4,3: 2
+4,5: 1
+patterns 218348 localpass 18497 globalpass 11 signtests 47678733 sec 0.796677
+2,5: 2
+2,6: 2
+3,5: 2
+4,3: 4
+5,4: 1
+patterns 262103 localpass 21837 globalpass 378 signtests 50804490 sec 0.834355
+0,3: 27
+0,4: 25
+0,5: 12
+1,1: 24
+1,2: 51
+1,3: 34
+1,4: 26
+1,5: 7
+2,0: 13
+2,1: 23
+2,2: 39
+2,3: 21
+2,4: 11
+2,5: 2
+2,6: 2
+3,0: 9
+3,1: 8
+3,2: 18
+3,3: 7
+3,5: 2
+4,0: 2
+4,2: 10
+4,3: 4
+5,4: 1
+patterns 218348 localpass 14063 globalpass 6 signtests 31987812 sec 0.511564
+2,5: 4
+3,4: 2
+patterns 262103 localpass 16462 globalpass 237 signtests 33620378 sec 0.722214
+0,3: 23
+0,4: 12
+0,5: 4
+1,1: 24
+1,2: 36
+1,3: 43
+1,4: 20
+1,5: 1
+2,0: 1
+2,1: 21
+2,2: 11
+2,3: 21
+2,4: 4
+2,5: 4
+3,1: 6
+3,2: 4
+3,4: 2
+patterns 218348 localpass 28310 globalpass 36 signtests 63489715 sec 1.03402
+2,5: 16
+2,6: 3
+3,4: 12
+4,3: 4
+5,5: 1
+patterns 262103 localpass 34699 globalpass 962 signtests 68541799 sec 1.1223
+0,3: 35
+0,4: 35
+0,5: 20
+0,6: 6
+1,1: 50
+1,2: 108
+1,3: 134
+1,4: 117
+1,5: 34
+2,0: 9
+2,1: 54
+2,2: 95
+2,3: 80
+2,4: 46
+2,5: 16
+2,6: 3
+3,0: 4
+3,1: 41
+3,2: 28
+3,3: 19
+3,4: 12
+4,0: 1
+4,1: 7
+4,2: 2
+4,3: 4
+5,1: 1
+5,5: 1
+patterns 218348 localpass 20586 globalpass 13 signtests 49521505 sec 0.758193
+1,6: 2
+2,5: 7
+2,6: 1
+3,4: 1
+3,5: 1
+4,4: 1
+patterns 262103 localpass 25164 globalpass 560 signtests 53479163 sec 0.866984
+0,3: 27
+0,4: 24
+0,5: 14
+0,6: 3
+1,1: 32
+1,2: 87
+1,3: 88
+1,4: 49
+1,5: 19
+1,6: 2
+2,0: 3
+2,1: 31
+2,2: 59
+2,3: 36
+2,4: 22
+2,5: 7
+2,6: 1
+3,0: 2
+3,1: 15
+3,2: 16
+3,3: 11
+3,4: 1
+3,5: 1
+4,0: 2
+4,1: 5
+4,2: 2
+4,4: 1
+patterns 218348 localpass 23492 globalpass 25 signtests 54605858 sec 0.931219
+1,6: 4
+2,5: 13
+3,4: 3
+3,5: 1
+4,3: 3
+4,4: 1
+patterns 262103 localpass 28448 globalpass 725 signtests 58778129 sec 1.02824
+0,3: 34
+0,4: 33
+0,5: 19
+0,6: 4
+1,1: 41
+1,2: 80
+1,3: 92
+1,4: 73
+1,5: 28
+1,6: 4
+2,0: 12
+2,1: 43
+2,2: 78
+2,3: 59
+2,4: 27
+2,5: 13
+3,0: 8
+3,1: 19
+3,2: 28
+3,3: 16
+3,4: 3
+3,5: 1
+4,0: 3
+4,1: 1
+4,2: 2
+4,3: 3
+4,4: 1
+patterns 218348 localpass 34508 globalpass 54 signtests 58048258 sec 1.04479
+1,6: 4
+2,5: 25
+2,6: 5
+2,7: 1
+3,4: 10
+3,5: 2
+4,3: 7
+patterns 262103 localpass 42539 globalpass 1440 signtests 62099301 sec 1.1667
+0,3: 35
+0,4: 35
+0,5: 21
+0,6: 7
+1,1: 67
+1,2: 145
+1,3: 179
+1,4: 167
+1,5: 69
+1,6: 4
+2,0: 15
+2,1: 89
+2,2: 182
+2,3: 160
+2,4: 76
+2,5: 25
+2,6: 5
+2,7: 1
+3,0: 4
+3,1: 30
+3,2: 53
+3,3: 39
+3,4: 10
+3,5: 2
+4,0: 3
+4,1: 4
+4,2: 4
+4,3: 7
+5,1: 2
+27 11 10 [33, 34]
+independent exact certificates OK
+patterns 262103 localpass 42105 globalpass 1309 signtests 88974183 sec 2.06336
+0,3: 29
+0,4: 17
+0,5: 9
+0,6: 7
+0,7: 1
+1,1: 54
+1,2: 114
+1,3: 144
+1,4: 60
+1,5: 24
+1,6: 6
+2,0: 30
+2,1: 108
+2,2: 156
+2,3: 153
+2,4: 36
+2,5: 18
+2,6: 6
+3,0: 14
+3,1: 74
+3,2: 96
+3,3: 24
+3,4: 30
+4,0: 12
+4,1: 6
+4,2: 27
+4,4: 12
+4,6: 3
+4,7: 3
+5,2: 12
+5,4: 12
+6,2: 12
+patterns 262103 localpass 46505 globalpass 1711 signtests 119993531 sec 2.80767
+0,3: 35
+0,4: 11
+0,5: 15
+0,6: 1
+0,7: 1
+1,1: 60
+1,2: 120
+1,3: 168
+1,4: 54
+1,5: 30
+1,6: 12
+2,0: 18
+2,1: 174
+2,2: 222
+2,3: 207
+2,4: 66
+2,5: 36
+2,6: 6
+3,1: 118
+3,2: 132
+3,3: 84
+3,4: 72
+4,1: 9
+4,2: 27
+4,4: 27
+4,6: 3
+4,7: 3
+27 11 10 [33, 34]
+independent exact certificates OK
+33 rank 1 subspaces 103 full support 1 loss ok 1
+33 rank 2 subspaces 1419 full support 280 loss ok 280
+33 rank 3 subspaces 2683 full support 1503 loss ok 1503
+33 rank 4 subspaces 511 full support 436 loss ok 436
+33 rank 5 subspaces 9 full support 9 loss ok 9
+34 rank 1 subspaces 103 full support 1 loss ok 1
+34 rank 2 subspaces 1431 full support 286 loss ok 286
+34 rank 3 subspaces 3085 full support 1580 loss ok 1580
+34 rank 4 subspaces 1287 full support 926 loss ok 926
+34 rank 5 subspaces 125 full support 112 loss ok 112
+33 Counter({(3, 'start'): 1503, (3, 'pass'): 1500, (4, 'start'): 436, (4, 'pass'): 391, (2, 'start'): 280, (2, 'pass'): 280, (5, 'start'): 9, (5, 'pass'): 6, (1, 'start'): 1, (1, 'pass'): 1})
+34 Counter({(3, 'start'): 1580, (3, 'pass'): 1580, (4, 'start'): 926, (4, 'pass'): 790, (2, 'start'): 286, (2, 'pass'): 286, (5, 'start'): 112, (5, 'pass'): 62, (1, 'start'): 1, (1, 'pass'): 1})
+33 rank5 max total high incidence 79 required84 counts [((1, 'pass'), 1), ((1, 'start'), 1), ((2, 'pass'), 256), ((2, 'start'), 280), ((3, 'pass'), 802), ((3, 'start'), 1500), ((4, 'pass'), 92), ((4, 'start'), 391), ((5, 'start'), 6)]
+34 rank5 max total high incidence 83 required84 counts [((1, 'pass'), 1), ((1, 'start'), 1), ((2, 'pass'), 208), ((2, 'start'), 286), ((3, 'pass'), 437), ((3, 'start'), 1580), ((4, 'pass'), 66), ((4, 'start'), 790), ((5, 'start'), 62)]
+progress 33 Counter({(2, 'UNSAT'): 49, (1, 'UNSAT'): 1}) nodes Counter({1: 2381, 2: 829}) sec 0.41364169120788574
+progress 33 Counter({(2, 'UNSAT'): 99, (1, 'UNSAT'): 1}) nodes Counter({2: 3399, 1: 2381}) sec 0.6160252094268799
+progress 33 Counter({(2, 'UNSAT'): 149, (1, 'UNSAT'): 1}) nodes Counter({2: 4355, 1: 2381}) sec 0.8505229949951172
+progress 33 Counter({(2, 'UNSAT'): 199, (1, 'UNSAT'): 1}) nodes Counter({2: 8141, 1: 2381}) sec 1.0967915058135986
+progress 33 Counter({(2, 'UNSAT'): 249, (1, 'UNSAT'): 1}) nodes Counter({2: 10007, 1: 2381}) sec 1.2695045471191406
+progress 33 Counter({(2, 'UNSAT'): 256, (3, 'UNSAT'): 43, (1, 'UNSAT'): 1}) nodes Counter({2: 10128, 1: 2381, 3: 611}) sec 1.4673683643341064
+progress 33 Counter({(2, 'UNSAT'): 256, (3, 'UNSAT'): 93, (1, 'UNSAT'): 1}) nodes Counter({2: 10128, 1: 2381, 3: 1655}) sec 1.6974201202392578
+progress 33 Counter({(2, 'UNSAT'): 256, (3, 'UNSAT'): 143, (1, 'UNSAT'): 1}) nodes Counter({2: 10128, 1: 2381, 3: 2296}) sec 2.0950658321380615
+progress 33 Counter({(2, 'UNSAT'): 256, (3, 'UNSAT'): 193, (1, 'UNSAT'): 1}) nodes Counter({2: 10128, 3: 2745, 1: 2381}) sec 2.315078020095825
+progress 33 Counter({(2, 'UNSAT'): 256, (3, 'UNSAT'): 243, (1, 'UNSAT'): 1}) nodes Counter({2: 10128, 3: 3375, 1: 2381}) sec 2.5104124546051025
+progress 33 Counter({(3, 'UNSAT'): 293, (2, 'UNSAT'): 256, (1, 'UNSAT'): 1}) nodes Counter({2: 10128, 3: 3925, 1: 2381}) sec 2.853761911392212
+progress 33 Counter({(3, 'UNSAT'): 343, (2, 'UNSAT'): 256, (1, 'UNSAT'): 1}) nodes Counter({2: 10128, 3: 4422, 1: 2381}) sec 3.026679277420044
+progress 33 Counter({(3, 'UNSAT'): 393, (2, 'UNSAT'): 256, (1, 'UNSAT'): 1}) nodes Counter({2: 10128, 3: 5147, 1: 2381}) sec 3.2151691913604736
+progress 33 Counter({(3, 'UNSAT'): 443, (2, 'UNSAT'): 256, (1, 'UNSAT'): 1}) nodes Counter({2: 10128, 3: 5901, 1: 2381}) sec 3.3880558013916016
+progress 33 Counter({(3, 'UNSAT'): 493, (2, 'UNSAT'): 256, (1, 'UNSAT'): 1}) nodes Counter({2: 10128, 3: 6834, 1: 2381}) sec 3.578795909881592
+progress 33 Counter({(3, 'UNSAT'): 543, (2, 'UNSAT'): 256, (1, 'UNSAT'): 1}) nodes Counter({2: 10128, 3: 8952, 1: 2381}) sec 3.835491895675659
+progress 33 Counter({(3, 'UNSAT'): 593, (2, 'UNSAT'): 256, (1, 'UNSAT'): 1}) nodes Counter({2: 10128, 3: 9451, 1: 2381}) sec 4.298813104629517
+progress 33 Counter({(3, 'UNSAT'): 643, (2, 'UNSAT'): 256, (1, 'UNSAT'): 1}) nodes Counter({3: 10385, 2: 10128, 1: 2381}) sec 4.630357980728149
+progress 33 Counter({(3, 'UNSAT'): 693, (2, 'UNSAT'): 256, (1, 'UNSAT'): 1}) nodes Counter({3: 10860, 2: 10128, 1: 2381}) sec 4.867037057876587
+progress 33 Counter({(3, 'UNSAT'): 743, (2, 'UNSAT'): 256, (1, 'UNSAT'): 1}) nodes Counter({3: 11387, 2: 10128, 1: 2381}) sec 5.023317813873291
+progress 33 Counter({(3, 'UNSAT'): 793, (2, 'UNSAT'): 256, (1, 'UNSAT'): 1}) nodes Counter({3: 11785, 2: 10128, 1: 2381}) sec 5.18461537361145
+progress 33 Counter({(3, 'UNSAT'): 802, (2, 'UNSAT'): 256, (4, 'UNSAT'): 41, (1, 'UNSAT'): 1}) nodes Counter({3: 11871, 2: 10128, 1: 2381, 4: 118}) sec 5.4284586906433105
+progress 33 Counter({(3, 'UNSAT'): 802, (2, 'UNSAT'): 256, (4, 'UNSAT'): 91, (1, 'UNSAT'): 1}) nodes Counter({3: 11871, 2: 10128, 1: 2381, 4: 270}) sec 5.658645868301392
+FINAL 33 Counter({(3, 'UNSAT'): 802, (2, 'UNSAT'): 256, (4, 'UNSAT'): 92, (1, 'UNSAT'): 1}) nodes Counter({3: 11871, 2: 10128, 1: 2381, 4: 271}) seconds 5.698509216308594
+progress 34 Counter({(2, 'UNSAT'): 49, (1, 'UNSAT'): 1}) nodes Counter({2: 8738, 1: 141}) sec 0.7072207927703857
+progress 34 Counter({(2, 'UNSAT'): 99, (1, 'UNSAT'): 1}) nodes Counter({2: 15897, 1: 141}) sec 1.123291015625
+progress 34 Counter({(2, 'UNSAT'): 149, (1, 'UNSAT'): 1}) nodes Counter({2: 29144, 1: 141}) sec 1.5237841606140137
+progress 34 Counter({(2, 'UNSAT'): 199, (1, 'UNSAT'): 1}) nodes Counter({2: 38429, 1: 141}) sec 1.8624272346496582
+progress 34 Counter({(2, 'UNSAT'): 208, (3, 'UNSAT'): 41, (1, 'UNSAT'): 1}) nodes Counter({2: 39797, 3: 2210, 1: 141}) sec 2.128173351287842
+progress 34 Counter({(2, 'UNSAT'): 208, (3, 'UNSAT'): 91, (1, 'UNSAT'): 1}) nodes Counter({2: 39797, 3: 3506, 1: 141}) sec 2.3342504501342773
+progress 34 Counter({(2, 'UNSAT'): 208, (3, 'UNSAT'): 141, (1, 'UNSAT'): 1}) nodes Counter({2: 39797, 3: 17020, 1: 141}) sec 2.620025634765625
+progress 34 Counter({(2, 'UNSAT'): 208, (3, 'UNSAT'): 191, (1, 'UNSAT'): 1}) nodes Counter({2: 39797, 3: 18871, 1: 141}) sec 2.778771162033081
+progress 34 Counter({(3, 'UNSAT'): 241, (2, 'UNSAT'): 208, (1, 'UNSAT'): 1}) nodes Counter({2: 39797, 3: 21225, 1: 141}) sec 2.9579575061798096
+progress 34 Counter({(3, 'UNSAT'): 291, (2, 'UNSAT'): 208, (1, 'UNSAT'): 1}) nodes Counter({2: 39797, 3: 26382, 1: 141}) sec 3.1482386589050293
+progress 34 Counter({(3, 'UNSAT'): 341, (2, 'UNSAT'): 208, (1, 'UNSAT'): 1}) nodes Counter({2: 39797, 3: 27981, 1: 141}) sec 3.300570011138916
+progress 34 Counter({(3, 'UNSAT'): 391, (2, 'UNSAT'): 208, (1, 'UNSAT'): 1}) nodes Counter({2: 39797, 3: 29384, 1: 141}) sec 3.53096342086792
+progress 34 Counter({(3, 'UNSAT'): 437, (2, 'UNSAT'): 208, (4, 'UNSAT'): 4, (1, 'UNSAT'): 1}) nodes Counter({2: 39797, 3: 37238, 1: 141, 4: 36}) sec 3.7701542377471924
+progress 34 Counter({(3, 'UNSAT'): 437, (2, 'UNSAT'): 208, (4, 'UNSAT'): 54, (1, 'UNSAT'): 1}) nodes Counter({2: 39797, 3: 37238, 4: 799, 1: 141}) sec 3.9649031162261963
+FINAL 34 Counter({(3, 'UNSAT'): 437, (2, 'UNSAT'): 208, (4, 'UNSAT'): 66, (1, 'UNSAT'): 1}) nodes Counter({2: 39797, 3: 37238, 4: 4065, 1: 141}) seconds 4.052240610122681
+Both final q19 profiles excluded by complete exact direction CSP.
+
+real	2m13.655s
+user	2m4.437s
+sys	0m8.877s
