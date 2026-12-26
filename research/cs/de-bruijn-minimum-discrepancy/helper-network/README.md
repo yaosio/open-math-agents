@@ -1,0 +1,277 @@
+# All-order connectivity reduction for five-letter dense forced orbits
+
+**New ordinary exact all-order reduction, not yet Lean.** The previous
+kernel-checked theorem establishes a rare-head free helper for each
+five-letter forced orbit with >6 nonzero twisted differences. The
+previous independently checkable finite-pattern audit establishes
+that a shared rare helper with two distinct normalized source phases
+has source support <=10. See ../rare-collision-certificate.
+
+The new theorem removes the *global connection problem for every
+forced orbit whose support exceeds fourteen*. Such an orbit attaches
+through a path of uniquely oriented, consistently star-colored free
+helpers to a polynomial family of prescribed root helpers. The
+paths are obtained by elementary sorting; no exhaustive search in
+the order N. This does not solve the smaller exceptional subsystem.
+
+## 1. The correct color of a canonical helper
+
+Let a normalized integer source be W=(A,T), mean one, with entries
+in I=[-1,2] or [0,3] and all low extremes before all high extremes.
+It represents an actual forced register orbit (undo the rotation
+at the cut between low/high, subtract one from the wrapped suffix,
+and globally translate; the result uses 0,1,2). Conversely a
+normalized phase from the preceding construction obeys these
+conditions. A cyclic five-letter word H=(b,T mod 5) is a rare
+helper when it is free and its first symbol b is absent from its
+tail. As in the earlier rare-head result, a repairable tail has
+exactly one rare repairing letter.
+
+Assign a fixed common star anchor alpha, and depth
+  depth(H) = alpha + (sum(H)-N) mod 5.
+The source is uniformly colored, depth alpha, and the head edit
+A->b adds b-A = sum(H)-N modulo five. Thus this is exactly the
+depth needed to join the source to H. Every oriented one-coordinate
+edit connecting two such helpers is color compatible: the depth
+difference is the edit increment. The actual equal-tail contact
+with these star buffers follows from the already Lean-verified
+GenericTerminal.star_contact, by rotation and translation. These
+colors are constant on each orbit once its oriented helper has
+been chosen.
+
+Crucially, the earlier rare-collision audit establishes more than
+just different-source matching: its distinct-cut argument did not
+depend on whether the source necklaces differ, so two different
+normalized repair orientations sharing one helper orbit can occur
+only when both sources have <=10 nonzero twisted differences.
+Same-cut different translations were excluded by the separate
+audit; with identical cut/translation, the tail and mean determine
+the original head uniquely (integer residues have unique lifts in
+[-1,3]). Hence every >10-support repair helper orbit has a UNIQUE
+such oriented normalized repair. The depth definition above is
+well-defined on this class; even if multiple sorting paths encounter
+the same orbit, their colors agree. An edit that changes an oriented
+helper above this threshold cannot give the very same orbit.
+
+## 2. Local swaps with a hidden mean-restoring head
+
+Fix a normalized source W=(A,T) and its rare helper b. Let S be the
+set of tail integer letters, and keep b absent from the tail.
+Mark each unique-occurrence tail symbol (r marks). Additionally,
+for each missing helper symbol c, if its predecessor c-1 is b
+then its witness remains automatically valid (the head is before
+every tail letter and the successor is present). Otherwise choose
+one witness consisting of two tail positions and mark them.
+The marked positions never change. For |S|=4 there are no missing
+symbols. For |S|=3 there is at most one tail-only witness. For |S|=2
+there is also at most one tail-only witness, because one ordered
+pair of two distinct symbols can witness only one missing residue,
+and its reverse is not difference two modulo five. |S|<=1 is
+impossible for a free helper (two present symbols leave adjacent
+missing symbols). Thus at most r+2 marks for S size 2 or 3, and r
+for S size 4.
+
+Between adjacent marked positions we sort the tail with adjacent
+transpositions; additionally split at a cut between low/high
+extremes if both occur. During a swap of two unmarked original
+tail symbols x,y, every original tail letter still occurs: unique
+letters are marked, and at most one occurrence of each of the two
+original symbols is temporarily removed. Witnesses remain unchanged
+or automatic. Introduced tail symbols cannot invalidate any old
+missing-letter witness. Hence all intermediate helper words are
+free, provided b is never introduced.
+
+To keep the source mean one, compensate every single change of
+one of the two tail coordinates by changing its HIDDEN original
+head A (not the helper b). The local move state is a pair (x',y')
+with head A'=A+x+y-x'-y'. Head values must lie in J=I minus b
+(if inside I), additionally excluding high when a low extreme
+occurs in the tail. Tail coordinate values lie in K=I minus b,
+excluding initially absent extremes, and excluding high on the
+left of the low/high cut or low on the right. Thus every intermediate
+source is normalized, including correct extreme order. Its mean
+is exactly one. The helper edit changes exactly one actual tail
+coordinate, since the head b never changes.
+
+The finite integer audit swap_audit.py checks all support cases
+(at most four possible tail letters, 5 marker choices, two
+intervals, four head choices). Necessary mean feasibility is a
+one-dimensional cone/gcd condition. Actual distinct-letter order
+possibilities are summarized by the first/last precedence DAG,
+as in the previous collision proof; source nonfreeness, helper
+freeness and extreme order are checked from these summaries. For
+each surviving case and each pair of distinct actual tail symbols
+in either allowed region, BFS in the finite set of pairs with
+A' in J finds a legal path (x,y)->(y,x). **All 32 cases pass,
+maximum THREE single-coordinate edits per swap.** This is a
+fixed finite proof of the local rule, independent of N.
+The audit allows interior temporary letters not in S. Sorting
+restores A and the tail multiset after each completed transposition.
+The marked witnesses and initially present extrema are preserved
+throughout, so the same rules continue to apply.
+
+## 3. The sorted endpoint has bounded support
+
+There are m<=r+2 marks for |S|=2,3; m=r for |S|=4.
+Each unmarked sorted block contains only nonunique original
+letters, so at most |S|-r distinct runs. If both extremes occur,
+each side additionally excludes one extreme. If |S|=4 that
+limits each block to <=min(3,4-r) runs; if |S|=3 and split, to
+<=min(2,3-r) (a two-element region can contain at most two
+of the original S). If |S|=2 with both extremes, each region has
+at most one original symbol. There are at most m+1 unmarked blocks
+without the extreme cut, m+2 with it. Summing marks and block
+runs gives these upper bounds, checking integer r from zero up
+to |S| (when all letters unique, there are no unmarked blocks):
+  |S|=2 : at most 8 tail runs
+  |S|=3 : at most 11 without split, 13 with split
+  |S|=4 : at most 10 with split (both extremes necessarily present).
+In particular the tail has at most 13 runs at the conclusion.
+There are at most 12 changes inside it, one head-tail edge and
+one twisted wrap edge. Therefore the final source has **<=14
+nonzero twisted differences**.
+
+Each intermediate single-coordinate helper edit changes the
+normalized source in at most two coordinates (head and tail).
+Each coordinate affects at most two incident differences, so
+the support changes by at most four. For an initial >14 support
+source, stop at the FIRST source reaching <=14. Its support must
+be 11..14. All sources on this path, including the endpoint,
+therefore have >10 support. Every helper orbit on the path
+has its unique canonical depth, even if different paths intersect.
+The sorting needs at most N(N-1)/2 elementary transpositions
+and at most three helper edits per transposition.
+
+## 4. Consequence for the original global assembly
+
+Let prescribed root helpers be *all* rare-head helpers of normalized
+forced sources with 11..14 nonzero twisted differences. The number
+of such source difference necklaces is at most
+sum(j=11..14) binomial(N,j) 4^j, even ignoring rotation and sum
+conditions; each orbit has at most 5N orientations, so this is
+a polynomial root family. Their star depths are uniquely determined.
+Every forced source above support14 admits a path of free helpers
+to one of these roots (first join the uniform forced source to its
+own helper). The union of all these compatible paths is a graph
+with every component meeting the prescribed root set. It admits
+a spanning forest rooted at those roots, and arbitrary cycle-swap
+attachment is sound by GenericReservoirJoin/ReservoirTransfer.
+
+Thus it is SUFFICIENT to construct a connected valid initial
+subsystem covering:
+* all forced orbits with support <=14, including pure/core cases;
+* all prescribed root helpers, with the canonical colors;
+* the free neighbors of any covered nonflexible core orbit;
+* any further dense rare helpers already used in the subsystem
+  must have their canonical color, to avoid a conflict when
+  attaching their forest components.
+Then all remaining exponentially many dense forced sources can
+be joined using the paths above, with no further global color
+choices. Afterward the previously kernel-checked
+GenericAssembly.finish finishes the free remainder. It is
+important that constructing the initial subsystem is still open;
+we have NOT proved every root can be connected using only sparse
+states, or that a compatible small seed exists automatically.
+The theorem is a polynomial FAMILY OF SPECIFIC REQUIRED ORBITS
+and endpoint conditions; not yet a polynomial-time decision
+algorithm for the original infinite family.
+
+## Validation
+
+mean_helper_graph.py is an independent direct small-order census:
+form all private oriented rare helpers, connect them when they
+differ in exactly one coordinate. At N11 there are 1024 >10
+support sources, all reach <=10 with nonincreasing support.
+At N12 all 13,312 dense sources do (13,307 have an immediate
+strict decrease); only two dense-containing components, both
+meet sparse helpers. These exact counts are finite evidence for
+a sharper bound, not required for the sorting proof.
+
+sort_to_root.py implements the constructive algorithm and verifies
+actual intermediate source mean/range/extreme order, nonfreeness,
+helper freeness, marker absence, and single-coordinate edits
+on deterministic sampled ternary words. It checks first-crossing
+root support 11..14. No random test is used as justification for
+the finite local audit. See scripts and logs.
+
+The all-order connectivity reduction is ordinary exact
+mathematics plus a tiny independently executable finite audit;
+not yet a checked Lean theorem. No full H4 solution claimed.
+
+## Stronger reduction: quartic explicit root catalogue (supersedes degree 14)
+
+We need not stop at support 14 if the helper's color remains unique.
+Continue sorting through ALL private helpers (including support<=10).
+Stop immediately BEFORE the first ambiguous helper; otherwise stop
+at the fully sorted endpoint. All private helper colors remain
+consistent, independently of support. Ambiguous helper orientations
+themselves are generated by the earlier fixed cubic run-pattern
+audit. The generator in oriented_collision.py deliberately retains
+distinct orientations even if they came from the same source
+necklace. Thus every possible preambiguity stopping root is a
+one-tail-edit predecessor of one of O(N^3) oriented collisions.
+There are at most 4N candidate edits; solve the original hidden
+head uniquely from the tail mean, validate interval, extreme
+order, free/nonfree conditions and rarity, then exclude ambiguous
+keys. This creates at most O(N^4) private roots. There is no need
+to enumerate arbitrary support-14 necklaces.
+
+For the fully sorted endpoints, the finite run catalogue in
+sorted_root_patterns.py improves the degree bound much further.
+Mark unique letters; choose the FIRST occurrence of the witness
+predecessor and the LAST occurrence of its successor. Before
+the first mark that predecessor cannot occur; after the last
+mark that successor cannot occur. If both extremes occur, align
+the cut immediately after the marked last low or before the
+marked first high, whenever possible; then the gap between
+the cut and that mark is necessarily empty. Otherwise choose
+the cut as before. The sorting algorithm is updated accordingly.
+
+The catalogue enumerates the 32 valid support cases, every
+subset of unique letters, every possible order of the at most
+four distinct marked letters (witness marks coincide with
+unique marks if needed), and positions of the extreme cut.
+For each gap its permitted letter set determines a sorted
+block with nonnegative lengths for each allowed letter. All
+actual sorted endpoints are represented by that finite catalogue.
+After fixing marks, the variable run lengths obey the two
+equations for total length and total mean. The rank of the two
+rows (one, letter value) is exact, and allowing every possible
+run slot only increases kernel dimension. The catalogue has
+620 maximal-domain patterns, at most six variable run slots,
+and **maximum FOUR free length dimensions**. Thus fully sorted
+roots are O(N^4) also.
+
+Together all private normalized helpers connect to roots in a
+quartic explicit catalogue, and exceptional forced sources
+are only the no-head or ambiguous sources from the earlier
+quadratic/cubic catalogues. The resulting sufficient initial
+terminal subsystem therefore has O(N^4) prescribed root helper
+orbits (unique known colors), O(N^3) prescribed exceptional
+forced orbits, and the necessary nonflexible core/boundary
+conditions. As before we must still find a compatible connected
+initial subsystem; its other allowed free vertices have not
+yet been bounded in number. No claim of a solved conjecture.
+
+Exact concrete generation, with no enumeration of ternary
+representatives:
+* N12: 1,220-ish exceptional forced (exact 1,222), 9,482 private roots.
+* N20: 6,312 exceptional forced, 94,891 private roots in 6.1--8.8s,
+  while 3^20=3,486,784,401 ternary words precede quotienting.
+* N30: 22,852 exceptional forced, 544,650 private roots in 49.2s,
+  versus 3^30=205,891,132,094,649 ternary words.
+Generated 300 deterministic random forced representatives each
+at N12,20,30 and independently checked their entire actual sorted
+paths; every nonexception source reached a member of the computed
+private root catalogue (either sorted or preambiguity). See
+verify_quartic_paths.log. These finite tests corroborate the
+all-order combinatorial proof; they are not its justification.
+
+Reproduce the preceding rare_collision_parametric.py first to
+generate its pattern JSON. Then run:
+  python3 swap_audit.py
+  python3 sorted_root_patterns.py
+  python3 quartic_roots.py 12 15 20
+  python3 verify_quartic_paths.py 12 20 30
+The scripts expect the sibling rare-collision-certificate directory
+(collision-work is accepted for the local development layout).

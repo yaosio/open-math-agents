@@ -1,0 +1,11 @@
+maximal-domain patterns 620 nullity histogram [(0, 181), (1, 105), (2, 202), (3, 84), (4, 48)] max run slots 6 max free dimension 4
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (), ('|',), ((-1, 0, 1), (0, 1, 2)), 4)
+12 amb orientations 1120 amb helper orbits 560 amb sources 1120 sec 0.367
+12 sorted orientations 2550 sorted helper orbits 2480 private sorted roots 2349 sec 0.476
+12 near orientations 7518 private near roots 7518 combined private roots 9482 exception forced sources 1222 sec 0.824
+15 amb orientations 2356 amb helper orbits 1178 amb sources 2356 sec 0.652
+15 sorted orientations 5544 sorted helper orbits 5463 private sorted roots 5296 sec 1.0
+15 near orientations 21651 private near roots 21651 combined private roots 26484 exception forced sources 2507 sec 2.613
+20 amb orientations 6058 amb helper orbits 3029 amb sources 6058 sec 2.11
+20 sorted orientations 14392 sorted helper orbits 14298 private sorted roots 14065 sec 3.269
+20 near orientations 81410 private near roots 81410 combined private roots 94891 exception forced sources 6312 sec 8.816

@@ -1,0 +1,14 @@
+maximal-domain patterns 620 nullity histogram [(0, 181), (1, 105), (2, 202), (3, 84), (4, 48)] max run slots 6 max free dimension 4
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (), ('|',), ((-1, 0, 1), (0, 1, 2)), 4)
+12 amb orientations 1120 amb helper orbits 560 amb sources 1120 sec 0.3
+12 sorted orientations 2550 sorted helper orbits 2480 private sorted roots 2349 sec 0.394
+12 near orientations 7518 private near roots 7518 combined private roots 9482 exception forced sources 1222 sec 0.726
+12 Counter({'sorted root': 297, 'preambiguity': 2, 'exception source': 1}) all rooted 300 steps 8608 max 73 sec 0.119
+20 amb orientations 6058 amb helper orbits 3029 amb sources 6058 sec 1.569
+20 sorted orientations 14392 sorted helper orbits 14298 private sorted roots 14065 sec 2.293
+20 near orientations 81410 private near roots 81410 combined private roots 94891 exception forced sources 6312 sec 6.129
+20 Counter({'sorted root': 300}) all rooted 300 steps 31508 max 213 sec 0.631
+30 amb orientations 22318 amb helper orbits 11159 amb sources 22318 sec 6.354
+30 sorted orientations 53247 sorted helper orbits 53123 private sorted roots 52755 sec 11.146
+30 near orientations 492803 private near roots 492803 combined private roots 544650 exception forced sources 22852 sec 49.169
+30 Counter({'sorted root': 300}) all rooted 300 steps 71847 max 440 sec 2.055

@@ -1,0 +1,9 @@
+order 10 private oriented repairs 19007 ambiguous phases 598 dense 0 no-head candidates 74 gen sec 0.521
+monotone reach 0 immediate decrease 0 unreached 0 secs 0.657
+components 88 hist Counter({(False, True): 88}) maxcomp 13949 rootless dense 0 rootless vertices 0 sec 0.833
+order 11 private oriented repairs 58119 ambiguous phases 838 dense 1024 no-head candidates 87 gen sec 1.638
+monotone reach 1024 immediate decrease 1024 unreached 0 secs 2.302
+components 138 hist Counter({(False, True): 136, (True, True): 2}) maxcomp 41848 rootless dense 0 rootless vertices 0 sec 2.992
+order 12 private oriented repairs 175920 ambiguous phases 1120 dense 13312 no-head candidates 102 gen sec 5.445
+monotone reach 13312 immediate decrease 13307 unreached 0 secs 8.665
+components 222 hist Counter({(False, True): 220, (True, True): 2}) maxcomp 124812 rootless dense 0 rootless vertices 0 sec 12.309

@@ -1,0 +1,6 @@
+15 samples 300 dense 1 all reach root 1 root supports {12: 1} markers {3: 1} total edits 1 max edits 1 sec 0.004
+20 samples 300 dense 96 all reach root 96 root supports {14: 60, 13: 31, 12: 5} markers {3: 63, 4: 33} total edits 412 max edits 29 sec 0.015
+30 samples 300 dense 295 all reach root 295 root supports {13: 66, 14: 226, 12: 2, 11: 1} markers {4: 87, 3: 208} total edits 13309 max edits 132 sec 0.257
+50 samples 300 dense 300 all reach root 300 root supports {14: 238, 13: 55, 12: 6, 11: 1} markers {3: 199, 4: 101} total edits 99287 max edits 627 sec 3.11
+100 samples 300 dense 300 all reach root 300 root supports {13: 63, 14: 234, 12: 2, 11: 1} markers {3: 183, 4: 117} total edits 681573 max edits 3243 sec 42.461
+200 samples 30 dense 30 all reach root 30 root supports {13: 9, 14: 20, 11: 1} markers {4: 14, 3: 16} total edits 342451 max edits 15289 sec 41.14
