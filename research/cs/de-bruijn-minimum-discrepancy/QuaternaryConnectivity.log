@@ -1,0 +1,16 @@
+QuaternaryConnectivity.lean:23:92: warning: This simp argument is unused:
+  succ_ne hn i
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mem_supp, h0, h1, (succ_ne hn i).symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryConnectivity.lean:38:20: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.val_add, Nat.mod_eq_of_lt (show 1 < n + 1 by omega),
+    Nat.mod_eq_of_lt (show 1 + 1 < n + 1 by omega)] at V
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'QuaternaryConnectivity.regular_connected' depends on axioms: [propext, Classical.choice, Quot.sound]

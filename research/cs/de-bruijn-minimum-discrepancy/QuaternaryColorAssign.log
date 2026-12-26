@@ -1,0 +1,2 @@
+'QuaternaryColorAssign.color_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryColorAssign.consistency' depends on axioms: [propext, Classical.choice, Quot.sound]

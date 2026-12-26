@@ -1,0 +1,45 @@
+QuaternaryMarkerUnique.lean:102:19: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_neg (show i.val + r ≠ 1 by omega), hq, if_neg (show i.val ≠ n by omega),
+    if_neg (show i.val ≠ n - 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryMarkerUnique.lean:109:21: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_pos (show i.val + r - (n + 1) = 1 by omega), hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryMarkerUnique.lean:113:21: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_neg (show i.val + r - (n + 1) ≠ 1 by omega), hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryMarkerUnique.lean:170:21: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_neg (show i.val + r ≠ n by omega), if_pos (show i.val + r = n - 1 by omega), hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryMarkerUnique.lean:174:21: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_pos (show i.val + r = n by omega), hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QuaternaryMarkerUnique.lean:178:19: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_neg (show i.val + r - (n + 1) ≠ n by omega), if_neg (show i.val + r - (n + 1) ≠ n - 1 by omega),
+    hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'QuaternaryMarkerUnique.marker_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
