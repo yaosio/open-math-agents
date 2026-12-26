@@ -27,11 +27,11 @@ void dfs(int k,int ss,bool first){
  }
 }
 int main(int argc,char**argv){
- if(argc!=2)return 1;
+ if(argc<2)return 1;int maxprofiles=argc>2?atoi(argv[2]):INT_MAX;
  ifstream file(argv[1]);int t;file>>n>>t;for(int i=0;i<n;i++)file>>s[i];
  for(int i=0;i<n;i++)for(int j=i+1;j<n;j++)edges[s[i]^s[j]].push_back({i,j});
  ifstream p(string(argv[1])+".profiles");int idx=0;
- while(p>>a[0]){
+ while(idx<maxprofiles && p>>a[0]){
   for(int i=1;i<n;i++)p>>a[i];nodes=0;squares.clear();
   sl[0]=-63;for(int i=0;i<n;i++)sl[0]+=a[i]*(a[i]-1)/2;
   lo=max(0,48-2*sl[0]);hi=48+2*sl[0];

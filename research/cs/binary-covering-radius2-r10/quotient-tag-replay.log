@@ -1,0 +1,4 @@
+proj-758-neighbors.txt Counter() seconds 0.0006198883056640625
+proj-758-neighbors3.txt Counter({'parity contradiction': 25, 'free 4': 4}) seconds 0.02069568634033203
+proj-995-neighbors.txt Counter({'parity contradiction': 3}) seconds 0.023153305053710938
+proj-995-neighbors3.txt Counter({'parity contradiction': 18, 'free 6': 3}) seconds 0.040422916412353516
