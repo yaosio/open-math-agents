@@ -1,0 +1,12 @@
+nohead 0 Counter({'unresolved': 1}) sec 0.0
+nohead RESIDUE Counter({'unresolved': 643}) secs 0.171
+collision-source 0 Counter({'unresolved': 1}) sec 0.0
+collision-source 100 Counter({'unresolved': 254, 'coherent rotated': 40, 'coherent hub': 30, 'unsplit coherent hub': 3, 'unsplit coherent rotated': 2}) sec 0.038
+collision-source 200 Counter({'unresolved': 1015, 'coherent rotated': 468, 'coherent hub': 54, 'unsplit coherent rotated': 14, 'unsplit coherent hub': 10}) sec 0.381
+collision-source 500 Counter({'unresolved': 1731, 'coherent rotated': 934, 'coherent hub': 174, 'unsplit coherent hub': 128, 'unsplit coherent rotated': 14}) sec 0.746
+collision-source 600 Counter({'unresolved': 2212, 'coherent rotated': 952, 'coherent hub': 182, 'unsplit coherent hub': 153, 'unsplit coherent rotated': 14}) sec 0.869
+collision-source 900 Counter({'unresolved': 2759, 'coherent rotated': 1192, 'unsplit coherent hub': 292, 'coherent hub': 182, 'unsplit coherent rotated': 16}) sec 1.158
+collision-source 1000 Counter({'unresolved': 2931, 'coherent rotated': 1213, 'unsplit coherent hub': 292, 'coherent hub': 182, 'unsplit coherent rotated': 19}) sec 1.205
+collision-source 1100 Counter({'unresolved': 3216, 'coherent rotated': 1428, 'unsplit coherent hub': 292, 'coherent hub': 182, 'unsplit coherent rotated': 19}) sec 1.346
+collision-source 1200 Counter({'unresolved': 3688, 'coherent rotated': 2716, 'unsplit coherent hub': 292, 'coherent hub': 182, 'unsplit coherent rotated': 19}) sec 1.672
+collision-source RESIDUE Counter({'coherent rotated': 8280, 'unresolved': 4594, 'unsplit coherent hub': 292, 'coherent hub': 182, 'unsplit coherent rotated': 19}) secs 2.602

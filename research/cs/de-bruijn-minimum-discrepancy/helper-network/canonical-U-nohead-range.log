@@ -1,0 +1,10 @@
+20 Counter({'attached': 237, 'unresolved': 17}) sec 3.042
+21 Counter({'attached': 143, 'unresolved': 134}) sec 2.462
+22 Counter({'attached': 162, 'unresolved': 140}) sec 3.442
+23 Counter({'attached': 186, 'unresolved': 141}) sec 3.968
+24 Counter({'attached': 207, 'unresolved': 147}) sec 5.245
+25 Counter({'attached': 362, 'unresolved': 19}) sec 6.646
+26 Counter({'attached': 216, 'unresolved': 194}) sec 5.763
+27 Counter({'attached': 237, 'unresolved': 202}) sec 6.622
+28 Counter({'attached': 268, 'unresolved': 202}) sec 7.68
+29 Counter({'attached': 289, 'unresolved': 212}) sec 10.316

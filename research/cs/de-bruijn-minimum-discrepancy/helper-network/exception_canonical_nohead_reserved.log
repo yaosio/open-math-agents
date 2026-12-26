@@ -1,0 +1,9 @@
+nohead 0 Counter({'small': 1}) sec 0.0
+nohead 5 Counter({'proved': 185, 'no entry': 81, 'small': 33}) sec 1.603
+nohead 10 Counter({'proved': 344, 'no entry': 235, 'small': 49}) sec 6.936
+nohead 15 Counter({'proved': 495, 'no entry': 263, 'small': 63}) sec 9.971
+nohead 20 Counter({'proved': 568, 'no entry': 372, 'small': 84}) sec 13.554
+nohead 25 Counter({'proved': 846, 'no entry': 478, 'small': 111}) sec 18.936
+nohead 30 Counter({'proved': 859, 'no entry': 523, 'small': 130}) sec 19.279
+nohead 35 Counter({'proved': 1225, 'no entry': 846, 'small': 164}) sec 26.664
+nohead complete Counter({'proved': 1968, 'no entry': 1487, 'small': 176}) sec 42.691

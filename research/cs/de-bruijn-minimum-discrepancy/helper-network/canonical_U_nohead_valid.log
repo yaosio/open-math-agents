@@ -1,0 +1,11 @@
+12 100 Counter({'unresolved': 47, 'canonical U': 45, 'core/bridge': 9}) sec 0.481
+12 NOHEAD canonical U Counter({'unresolved': 48, 'canonical U': 45, 'core/bridge': 9}) sec 0.484
+20 100 Counter({'canonical U': 86, 'core/bridge': 11, 'unresolved': 4}) sec 1.314
+20 200 Counter({'canonical U': 184, 'core/bridge': 13, 'unresolved': 4}) sec 2.498
+20 NOHEAD canonical U Counter({'canonical U': 237, 'core/bridge': 13, 'unresolved': 4}) sec 3.071
+30 100 Counter({'canonical U': 86, 'core/bridge': 11, 'unresolved': 4}) sec 2.349
+30 200 Counter({'canonical U': 183, 'core/bridge': 14, 'unresolved': 4}) sec 5.1
+30 300 Counter({'canonical U': 281, 'core/bridge': 16, 'unresolved': 4}) sec 7.407
+30 400 Counter({'canonical U': 379, 'core/bridge': 18, 'unresolved': 4}) sec 9.845
+30 500 Counter({'canonical U': 479, 'core/bridge': 18, 'unresolved': 4}) sec 12.712
+30 NOHEAD canonical U Counter({'canonical U': 512, 'core/bridge': 18, 'unresolved': 4}) sec 13.453

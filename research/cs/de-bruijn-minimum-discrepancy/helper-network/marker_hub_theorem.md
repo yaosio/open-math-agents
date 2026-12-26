@@ -168,8 +168,12 @@ general exceptional treatment and anchor synchronization remain open.
 ## A one-edit family that removes the largest residual marker-3 class
 
 In a normalized marker-3 repair, suppose c0=1, c1>=3, c2>=2.
-If A<=1, edit any 1→0. The hidden head increases by 1,
-remaining in [-1,2]; the new tail has 0,1,2 each twice.
+If A<=0, edit any 1→0. The hidden head increases by 1,
+remaining in [-1,1]; the new tail has 0,1,2 each twice.
+If A=1 and a -1 occurs in the tail, instead edit -1→0,
+which lowers the head to 0 without introducing an extreme
+inversion. If A=1 and no -1 occurs, the mean identity would
+give c2=1, contrary to c2>=2.
 If A=2, the normalized extreme-order condition prohibits a
 -1 later in T, and the mean identity c2=2*c(-1)+c0+1-A
 then gives c2=0, contradiction. Thus A=2 never occurs in this

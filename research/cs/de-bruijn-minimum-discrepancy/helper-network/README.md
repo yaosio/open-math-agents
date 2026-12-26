@@ -635,3 +635,31 @@ region handle 429,898 of those within two normalized edits of
 a general structural region. The parameterized proof checker
 then discharges whole infinite families at once. Full H4,
 exception family assembly and anchor synchronization remain open.
+
+## Core-contact and sparse-halo progress
+
+[Uniform portal and core contact theorem](hub_anchor_theorem.md):
+all recurring pair gadgets, half triple, and fixed base cycles now
+have explicit symbolic contacts to a uniform forced orbit for N>=17,
+including two short nonstar bridge chains established by exact
+affine safety/private-absence audits. This removes the absolute
+anchor DP for the core, conditional on global forced connectivity.
+Only a small number of nonflexible free bridge boundary templates
+remain, plus the unresolved forced attachments.
+
+[Canonical sparse-U prototype](canonical_U.py) defines globally
+coherent colors by private reservations first, then structural
+score and minimum gap. The rare-cut and U-cut tests reduce all
+phases to last/first occurrence of each letter, respectively.
+The corrected finite free-only census attaches 512 of 534 nohead
+sources at N30, 18 via existing core/nonstar orbits and 4 unresolved.
+For N nonzero mod5 the canonical policy alone leaves many failures.
+canonical_U_symbolic.py and exception_canonical_symbolic.py prove
+1,968 residue/size-partitioned nohead path leaves (not all families).
+affine_orbit_conflict.py conservatively checks cross-template color
+collisions using fixed nonzero-difference signatures, exact row
+congruences and rational cone feasibility. The arbitrary halo
+palette then proved 234 additional symbolic nohead leaves, with
+all previous selected colors retained. The explicit core bridges
+are symbolically disjoint from these chosen paths. The solver
+still has unresolved leaves and must not be treated as a full proof.
