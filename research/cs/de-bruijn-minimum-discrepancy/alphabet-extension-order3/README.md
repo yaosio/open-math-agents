@@ -186,3 +186,52 @@ checker output are preserved so the negative result can later be
 replayed with a different exact SAT solver. The original DIMACS and
 DRAT files are deterministically generated; the bulky failed proof
 logs are not treated as accepted certificates.
+
+## Independent UNSAT replay now succeeds (supersedes earlier DRAT failure)
+
+Disabling Z3 SAT variable elimination, blocked-clause elimination,
+SCC, probing, subsumption, asymmetric branching, and covered-clause
+elimination fixed the problematic DRAT logging. The exact same
+276,002-variable, 1,155,796-clause original instance was solved UNSAT
+in 23.308 seconds, with a 41,308,688-byte proof log. Conversion to
+standard DRAT and replay against the remapped ORIGINAL CNF using
+independent drat-trim returned **s VERIFIED** in 5.925 seconds.
+The checker reports 29,182 input clauses in the core, 20,062 core
+lemmas, 1,136,792 resolution steps, zero RAT lemmas. This is now an
+independently checkable exact proof that the specific known old7
+balanced sequence cannot be enlarged to an eight-letter discrepancy-3
+sequence while preserving the old cyclic triple-edge order. This
+restricted negative conclusion is not a refutation of H4 or of
+ordinary subsequence extension.
+
+Regenerate with:
+  python3 log_unsat_no_preprocess.py old7.json old7-nopre
+  python3 replay_z3_drat.py old7-nopre
+  drat-trim old7-nopre.mapped.cnf old7-nopre.standard.drat -t 90
+The checker is the public drat-trim.c from
+https://github.com/marijnheule/drat-trim, compiled with gcc -O2.
+The mapped CNF is a bijective relabeling of the original generated CNF,
+not an unverified replacement. Earlier failed proof logs were retained
+only as diagnostic records; the new replay is the verified result.
+
+### Compact, independently replayable certificate
+
+drat-trim extracted an original-clause core of 29,182 clauses
+(2.52% of the original 1,155,796). We verified every core clause
+is in the original remapped CNF with exact multiplicities, then
+independently checked the compact core and extracted proof:
+**s VERIFIED** in **0.525 seconds**. The compact compressed artifacts
+are 156,669 bytes (core CNF) and 635,272 bytes (core proof).
+They are archived as concatenable binary parts. Reproduce:
+  cat old7-core.cnf.gz.part* > old7-core.cnf.gz
+  cat old7-core.drat.gz.part* > old7-core.drat.gz
+  python3 replay_core.py
+  gzip -dc old7-core.cnf.gz > old7-core.cnf
+  gzip -dc old7-core.drat.gz > old7-core.drat
+  drat-trim old7-core.cnf old7-core.drat
+The subset check regenerates the full symbolic constraints rather than
+trusting a supplied file or variable mapping. This is a genuinely
+independent, compact certificate of the SPECIFIC fixed-old-order
+nonextension, not the original conjecture. Note the half-second timing
+is checker-only for the compressed proof after regeneration, not the
+initial solving time.
