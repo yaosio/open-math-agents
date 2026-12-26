@@ -567,3 +567,58 @@ SHA-256 recorded in terminal-seed-20.sha256. Reconstruct from
 scratch by the same order-12 commands with N=20, inserting
   python3 resolve_residual.py 20
 after attach_exceptions.py and before boundary coverage.
+
+## Universal marker-hub lemma (new direct connectivity approach)
+
+See [marker_hub_theorem.md](marker_hub_theorem.md). One connected star-colored region is provably safe at every N>=8 without enumeration of its exponential size; it takes only O(N) edits to join its words. Coverage of all remaining families and core avoidance still require proof.
+
+## Complete independent order-30 terminal replay
+
+On Dec 26, the same all-order root/terminal reduction gave a
+complete exact ordinary certificate at N=30, without enumerating
+5^30=931322574615478515625 words or 3^30=205891132094649 ternary
+representatives.
+
+- 430381 root obligations, 15423 exceptional forced sources;
+  all four remaining exceptions joined by three-vertex paths.
+- 592146 free-network vertices, 1209679 verified candidate contacts.
+- 12 core cycles, 25 default core orbits, 8 nonstar bridges.
+  The direct compatible core link is 2--5 instead of 2--4,
+  exposing a hardcoded assumption in the former builder. The
+  revised builder discovers compatible core edges and takes a
+  spanning forest before imposing absolute anchor requirements.
+- 607557 ordinary whole orbits, 607568 actual same-tail swap
+  witnesses, 553106 consistent private reservations, complete
+  108-target nonflexible boundary.
+- Independent verifier: **132.98 seconds**, no cached root catalogue.
+  Construction: several minutes. Not yet a Lean checking file.
+
+The complete seed can be regenerated from the archived sources;
+the gzip was 12388347 bytes (SHA-256
+0750df60b2003b4ed06c5db57d1637a7829c290921b660eaf1a0881e4d18eed0
+for the original gzip; timestamps and set iteration ordering can
+change the byte digest without changing the verified mathematics).
+To reproduce, copy core sources as described above, set
+DB_EXTRA_BLOCK_SUFFIX=43304:3 and optionally DB_CACHE_ROOTS=1
+for the *constructor only*, run:
+```sh
+(cd core && python db_symbolic_five_core.py 30)
+python roots_components.py 30
+python connect_root_components.py 30
+python halo_connect.py 30
+python connect_core_forced.py 30
+python attach_exceptions.py 30
+python resolve_residual.py 30
+python cover_boundary.py 30
+python build_terminal.py 30
+env -u DB_CACHE_ROOTS python verify_terminal.py terminal-seed-30.json.gz
+```
+The core generator must save the N30 JSON (increase its old
+N<=20 output condition; the updated source is also archived).
+See the corresponding logs for the original run.
+
+The all-order marker-hub lemma above now handles all rich normalized
+marker-3 helpers, including tails with -1, by a deterministic
+path of <=2N edits. A coherent enlarged hub with a 0-before-1,
+1-before-2, 2-before-3 witness also handles some marker-4
+helpers. These are research reductions, not the full H4 theorem.

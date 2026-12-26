@@ -57,10 +57,38 @@ def solve(N,pa,pb):
  req=defaultdict(lambda:31);Zcore={int(s):tuple(z)for s,z in core['buffers'].items()}
  ck={key(tuple(decode(s,N)))for s in Zcore}
  ordinary={};links=[];actual_contacts=[]
+ # Connect compatible core cycles directly before assigning star-contact
+ # requirements. The pair indices change with N.
+ groups={int(s):i for i,C in enumerate(core['cycles'])for s in C}
+ parent=list(range(len(core['cycles'])))
+ def croot(i):
+  while parent[i]!=i:i=parent[i]
+  return i
+ for s,z in Zcore.items():
+  w=decode(s,N)
+  for a in range(5):
+   if a==w[0]:continue
+   t=encode([a]+w[1:])
+   if t not in groups:continue
+   j,k=croot(groups[s]),croot(groups[t])
+   if j==k:continue
+   zz=list(z);zz[(w[0]+1)%5]+=1;zz[(a+1)%5]-=1
+   if tuple(zz)!=Zcore[t]:continue
+   parent[max(j,k)]=min(j,k);links.append((s,t))
+ print('direct core links',len(links),flush=True)
+ # All paths are part of the colored graph, but each connected group
+ # needs only one actual core-to-star contact.
+ joined=set()
  for C in Cfix:
-  if C['cycle']==4:continue # explicit direct core-core swap joins 2/4
+  group=croot(C['cycle'])
   H=C['path']
   for h,v in zip(H,H[1:]):edge(h,v)
+  if group in joined:
+   # Skipping additional contacts is safe when no auxiliary nonstar
+   # orbit was introduced by that contact.
+   assert not C['nonstar chain']
+   continue
+  joined.add(group)
   if H:k=vertex(H[0])
   elif C['nonstar chain']:k=key(tuple(C['nonstar chain'][-1][2]))
   else:k=key(tuple(decode(C['t'],N)))
@@ -75,19 +103,7 @@ def solve(N,pa,pb):
    links.append(contact(W,V,z,Z))
   actual_contacts.append(C)
  assert all(req.values())
- # Explicit compatible direct core-core contact, no assumptions.
- c2=set(core['cycles'][2]);c4=set(core['cycles'][4]);found=False
- for s in c2:
-  w=decode(s,N);z=Zcore[s]
-  for a in range(5):
-   if a==w[0]:continue
-   t=encode([a]+w[1:])
-   if t not in c4:continue
-   z1=list(z);z1[(w[0]+1)%5]+=1;z1[(a+1)%5]-=1
-   if tuple(z1)==Zcore[t]:
-    links.append((s,t));found=True;break
-  if found:break
- assert found
+ assert len(joined)==len({croot(i)for i in range(len(parent))})
  assert not set(gap)&(set(ordinary)|ck)
  print(N,'free graph',len(adj),'links',sum(map(len,adj.values()))//2,'nonstar/forced core bridges',len(ordinary),'anchor req',len(req),'build sec',round(time.monotonic()-st,3),flush=True)
  # Exact tree DP on graph, with fixed anchors from actual core contacts.

@@ -1,0 +1,6 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+30 loaded exact local root cache [7445, 430381, 15423, 430422] sec 0.773
+initial components 23616 largest 405857
+refined components 20482 largest 409900 success Counter({'neighbor sort': 2026, 'sort alone': 1103, 'direct': 5}) trials 2043 sec 59.694
+sizes [(1, 20481), (409900, 1)]

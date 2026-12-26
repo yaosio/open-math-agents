@@ -1,0 +1,4 @@
+12 Counter({'compatible': 4799, 'unreserved': 2938}) sec 0.704 examples []
+20 Counter({'unreserved': 5804, 'compatible': 4073}) sec 1.351 examples []
+30 Counter({'unreserved': 6551, 'compatible': 3448}) sec 2.073 examples []
+50 Counter({'unreserved': 7207, 'compatible': 2793}) sec 3.639 examples []

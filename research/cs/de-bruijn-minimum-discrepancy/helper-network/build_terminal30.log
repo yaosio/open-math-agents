@@ -1,0 +1,8 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+30 loaded exact local root cache [7445, 430381, 15423, 430422] sec 1.977
+direct core links 1
+30 free graph 592146 links 1209679 nonstar/forced core bridges 8 anchor req 11 build sec 71.923
+tree trial 0 allowed root anchors 4
+ordinary whole orbits 607557 core cycles 12 swap witnesses 607568 required roots+exceptions incl core 445804 total 97.965
+terminal-seed-30.json.gz

@@ -1,0 +1,5 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+30 loaded exact local root cache [7445, 430381, 15423, 430422] sec 0.683
+30 nonflexible free orbits 1 free-neighbor targets 108 not yet covered 103 exception forced misses 0
+30 boundary paths Counter({'one edit': 103}) remaining 0 network 592146 sec 1.329

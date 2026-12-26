@@ -2,6 +2,7 @@
 catalogue. Same-voltage helper collisions need not be excluded."""
 import time,itertools,sys,json,os
 from collections import Counter,defaultdict
+from pathlib import Path
 from quartic_roots import prev,make,key,free,word_source,normalized_nohead
 from global_sorted_patterns import patterns
 from quartic_roots import sorted_candidates as both_signs
@@ -78,7 +79,7 @@ def global_candidates(pat,N):
   if set(T)!=set(S)or {a for a,c in Counter(T).items()if c==1}!=set(U):continue
   H=(b,)+tuple(a%5 for a in T)
   if word_source(H)is not None:yield H
-def go(N,pa,pb):
+def go_uncached(N,pa,pb):
  st=time.monotonic()
  amb,sources,ambkeys=amb_by_color(N,pa)
  print(N,'inconsistent orientations',len(amb),'orbit keys',len(ambkeys),'source keys',len(sources),'sec',round(time.monotonic()-st,3),flush=True)
@@ -98,6 +99,20 @@ def go(N,pa,pb):
  exc=normalized_nohead(N)|sources
  print(N,'near roots',len(nearK),'combined',len(sortedK|nearK),'exceptions',len(exc),'sec',round(time.monotonic()-st,3),flush=True)
  return ambkeys,sortedK|nearK,exc,priv|near
+def go(N,pa,pb):
+ # Optional local cache across repeated exact construction stages.
+ # Standalone certificate verifier leaves it off and regenerates.
+ if os.environ.get('DB_CACHE_ROOTS')!='1':return go_uncached(N,pa,pb)
+ import pickle,hashlib
+ tag=hashlib.sha256((str(N)+repr(extra_color(N))+repr(pa)+repr(pb)+Path(__file__).read_text()).encode()).hexdigest()[:16]
+ f=Path(f'local-root-cache-{N}-{tag}.pkl')
+ t=time.monotonic()
+ if f.exists():
+  out=pickle.load(open(f,'rb'));print(N,'loaded exact local root cache',list(map(len,out)),'sec',round(time.monotonic()-t,3),flush=True);return out
+ out=go_uncached(N,pa,pb)
+ with open(f,'wb')as g:pickle.dump(out,g,protocol=5)
+ print(N,'saved root cache',f.stat().st_size,'bytes',flush=True)
+ return out
 if __name__=='__main__':
  pa=json.load(open(prev/'rare_collision_patterns.json'));pb=patterns()
  for n in map(int,sys.argv[1:]):go(n,pa,pb)

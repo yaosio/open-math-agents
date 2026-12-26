@@ -1,0 +1,16 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+30 loaded exact local root cache [7445, 430381, 15423, 430422] sec 0.775
+30 core cycle 0 safe options 135 connected True nonstar len 1 star path len 3 sec 12.236
+30 core cycle 1 safe options 366 connected True nonstar len 1 star path len 3 sec 12.729
+30 core cycle 2 safe options 34 connected True nonstar len 0 star path len 0 sec 13.043
+30 core cycle 3 safe options 1 connected True nonstar len 1 star path len 3 sec 13.366
+30 core cycle 4 safe options 280 connected True nonstar len 0 star path len 0 sec 13.595
+30 core cycle 5 safe options 30 connected True nonstar len 0 star path len 0 sec 13.803
+30 core cycle 6 safe options 1 connected True nonstar len 1 star path len 3 sec 14.135
+30 core cycle 7 safe options 1 connected True nonstar len 1 star path len 0 sec 15.514
+30 core cycle 8 safe options 1 connected True nonstar len 1 star path len 3 sec 15.897
+30 core cycle 9 safe options 1 connected True nonstar len 1 star path len 3 sec 16.204
+30 core cycle 10 safe options 1 connected True nonstar len 1 star path len 3 sec 16.672
+30 core cycle 11 safe options 192 connected True nonstar len 0 star path len 0 sec 17.038
+30 connected cycles 12 of 12 opts [135, 366, 34, 1, 280, 30, 1, 1, 1, 1, 1, 192] network 573530 nonstar orbits 8

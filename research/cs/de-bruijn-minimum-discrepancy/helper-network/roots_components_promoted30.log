@@ -1,0 +1,9 @@
+global sorted patterns 896 dimension histogram [(0, 1147), (1, 183), (2, 268), (3, 138)] max slots 6 max free dim 3
+maximal example (-1, -1, 3, (-1, 0, 1, 2), (-1, 0, 2), (-1, 0, 2), ((1,), (1,), (1,), (1,)), 3)
+30 inconsistent orientations 14889 orbit keys 7445 source keys 14889 sec 7.437
+30 sorted roots 46623 oriented 46664 sec 9.708
+30 near roots 384412 combined 430381 exceptions 15423 sec 30.055
+30 saved root cache 55680709 bytes
+path validation 30 Counter({'sorted': 100}) steps 24449 sec 0.779
+root graph 30 oriented 430422 orbits 430381 edges 1021248 components 23616 largest 405857 sizes common [(1, 23006), (2, 505), (5, 83), (3, 11), (6, 10), (405857, 1)] sec 25.776
+representative supports Counter({12: 6157, 11: 5396, 10: 5140, 9: 2541, 8: 1808, 6: 1656, 7: 849, 5: 67, 3: 1, 4: 1})
