@@ -1,0 +1,2 @@
+FiniteBalance.lean:22:15: warning: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+'FiniteBalance.bound_of_finite' depends on axioms: [propext, Quot.sound]

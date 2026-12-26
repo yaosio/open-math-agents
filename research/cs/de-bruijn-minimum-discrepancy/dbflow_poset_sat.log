@@ -1,0 +1,2 @@
+dbflow-3-6-levels012341.in UNSAT [306, 756, 1, 2] sec 0.058
+dbflow-3-6-levels012231.in SAT [459, 1244, 4, 2106] sec 0.308
