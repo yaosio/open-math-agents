@@ -1,0 +1,15 @@
+reservoir core 5 5 5 [0, 2] bad 1 core 1 of 125 states 25
+buffer placements 870 -> 245 reduction 3.551 pure 1
+cnf 495 945 nondefault 5
+result False conflicts 0 sec 0.0016832779947435483
+finished best 0 of 125
+reservoir core 5 5 5 [0, 2] bad 1 core 15 of 125 states 375
+buffer placements 20610 -> 9385 reduction 2.196 pure 1
+cnf 20105 45070 nondefault 545
+result None conflicts 60001 sec 7.874869420003961
+finished best 0 of 125
+reservoir core 5 5 5 [0, 2] bad 1 core 80 of 125 states 2000
+buffer placements 148305 -> 83460 reduction 1.777 pure 1
+cnf 183335 489660 nondefault 5765
+result None conflicts 60000 sec 30.973519760998897
+finished best 0 of 125

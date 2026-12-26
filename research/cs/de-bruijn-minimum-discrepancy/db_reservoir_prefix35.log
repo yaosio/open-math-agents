@@ -1,0 +1,10 @@
+reservoir core 3 5 5 [0, 2] bad 1 core 1 of 9 states 15
+buffer placements 400 -> 85 reduction 4.706 pure 1
+cnf 175 315 nondefault 5
+result False conflicts 0 sec 0.0015732439933344722
+finished best 0 of 9
+reservoir core 3 5 5 [0, 2] bad 1 core 7 of 9 states 105
+buffer placements 4050 -> 1545 reduction 2.621 pure 1
+cnf 4125 10530 nondefault 345
+attach 0 0 best 9 of 9
+FOUND 3 5 time 3.963938852000865 conflicts 47415

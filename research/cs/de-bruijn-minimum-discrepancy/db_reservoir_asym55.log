@@ -1,0 +1,27 @@
+orbit reach 5 5 [0, 0, 0, 0, 0, 1, 1, 1, 1, 1] buffer states 1999 components 1 largest 109 of 125 bad 16
+greedy 0 95 of 125 sec 0.005
+greedy 9 96 of 125 sec 0.041
+greedy 22 98 of 125 sec 0.098
+orbit reach 5 5 [0, 0, 0, 0, 0, 1, 1, 1, 1, 2] buffer states 2230 components 1 largest 109 of 125 bad 16
+greedy 0 105 of 125 sec 0.007
+greedy 1 107 of 125 sec 0.013
+greedy 3 108 of 125 sec 0.029
+greedy 5 109 of 125 sec 0.041
+orbit reach 5 5 [0, 0, 0, 0, 0, 1, 1, 1, 2, 2] buffer states 2578 components 1 largest 109 of 125 bad 16
+greedy 0 109 of 125 sec 0.01
+orbit reach 5 5 [0, 0, 0, 0, 0, 1, 1, 2, 1, 2] buffer states 2223 components 1 largest 109 of 125 bad 16
+greedy 0 108 of 125 sec 0.005
+greedy 1 109 of 125 sec 0.01
+orbit reach 5 5 [0, 0, 0, 0, 0, 1, 1, 2, 2, 2] buffer states 2588 components 1 largest 109 of 125 bad 16
+greedy 0 109 of 125 sec 0.006
+orbit reach 5 5 [0, 0, 0, 0, 0, 1, 2, 1, 2, 2] buffer states 2250 components 1 largest 109 of 125 bad 16
+greedy 0 106 of 125 sec 0.005
+greedy 2 108 of 125 sec 0.019
+orbit reach 5 5 [0, 0, 0, 0, 0, 1, 2, 2, 2, 2] buffer states 2273 components 1 largest 109 of 125 bad 16
+greedy 0 107 of 125 sec 0.005
+greedy 19 108 of 125 sec 0.1
+greedy 21 109 of 125 sec 0.109
+orbit reach 5 5 [0, 0, 0, 0, 0, 2, 2, 2, 2, 2] buffer states 2044 components 4 largest 121 of 125 bad 1
+greedy 0 88 of 125 sec 0.004
+greedy 1 93 of 125 sec 0.008
+greedy 17 98 of 125 sec 0.068

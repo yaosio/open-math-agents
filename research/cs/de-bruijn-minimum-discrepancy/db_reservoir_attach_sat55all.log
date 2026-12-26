@@ -1,0 +1,174 @@
+dbvoltage-reservoir-core-5-5-6-0.json
+exact attach core 6 paired states 2038 edges 52580 unreachable 2 elapsed 0.182
+UNREACHABLE [4, 14] total sec 0.205
+dbvoltage-reservoir-core-5-5-6-1.json
+exact attach core 5 paired states 1968 edges 48815 unreachable 3 elapsed 0.15
+UNREACHABLE [2, 4, 14] total sec 0.374
+dbvoltage-reservoir-core-5-5-6-102.json
+exact attach core 6 paired states 1972 edges 49010 unreachable 3 elapsed 0.179
+UNREACHABLE [2, 4, 14] total sec 0.605
+dbvoltage-reservoir-core-5-5-6-104.json
+exact attach core 5 paired states 2003 edges 50470 unreachable 3 elapsed 0.152
+UNREACHABLE [2, 4, 14] total sec 0.774
+dbvoltage-reservoir-core-5-5-6-105.json
+exact attach core 6 paired states 2007 edges 50500 unreachable 3 elapsed 0.246
+UNREACHABLE [2, 4, 14] total sec 1.043
+dbvoltage-reservoir-core-5-5-6-117.json
+exact attach core 6 paired states 2007 edges 50770 unreachable 3 elapsed 0.111
+UNREACHABLE [2, 4, 14] total sec 1.168
+dbvoltage-reservoir-core-5-5-6-118.json
+exact attach core 5 paired states 2003 edges 50840 unreachable 3 elapsed 0.121
+UNREACHABLE [2, 4, 14] total sec 1.373
+dbvoltage-reservoir-core-5-5-6-123.json
+exact attach core 6 paired states 1967 edges 48685 unreachable 3 elapsed 0.109
+UNREACHABLE [2, 4, 14] total sec 1.496
+dbvoltage-reservoir-core-5-5-6-125.json
+exact attach core 4 paired states 2009 edges 51050 unreachable 3 elapsed 0.124
+UNREACHABLE [2, 4, 14] total sec 1.636
+dbvoltage-reservoir-core-5-5-6-126.json
+exact attach core 6 paired states 1972 edges 48765 unreachable 3 elapsed 0.157
+UNREACHABLE [2, 4, 14] total sec 1.837
+dbvoltage-reservoir-core-5-5-6-128.json
+exact attach core 6 paired states 1972 edges 49240 unreachable 3 elapsed 0.15
+UNREACHABLE [2, 4, 14] total sec 2.006
+dbvoltage-reservoir-core-5-5-6-13.json
+exact attach core 6 paired states 2008 edges 50785 unreachable 2 elapsed 0.351
+UNREACHABLE [2, 14] total sec 2.378
+dbvoltage-reservoir-core-5-5-6-134.json
+exact attach core 6 paired states 2037 edges 52560 unreachable 3 elapsed 0.165
+UNREACHABLE [2, 4, 14] total sec 2.563
+dbvoltage-reservoir-core-5-5-6-135.json
+exact attach core 6 paired states 2006 edges 50925 unreachable 4 elapsed 0.13
+UNREACHABLE [2, 4, 14, 20] total sec 2.709
+dbvoltage-reservoir-core-5-5-6-14.json
+exact attach core 6 paired states 2008 edges 50805 unreachable 2 elapsed 0.14
+UNREACHABLE [2, 14] total sec 2.886
+dbvoltage-reservoir-core-5-5-6-144.json
+exact attach core 6 paired states 2003 edges 50810 unreachable 2 elapsed 0.233
+UNREACHABLE [4, 14] total sec 3.169
+dbvoltage-reservoir-core-5-5-6-146.json
+exact attach core 4 paired states 2039 edges 52600 unreachable 3 elapsed 0.123
+UNREACHABLE [2, 4, 14] total sec 3.307
+dbvoltage-reservoir-core-5-5-6-147.json
+exact attach core 6 paired states 2002 edges 50810 unreachable 3 elapsed 0.112
+UNREACHABLE [2, 4, 14] total sec 3.435
+dbvoltage-reservoir-core-5-5-6-148.json
+exact attach core 6 paired states 1971 edges 49160 unreachable 4 elapsed 0.123
+UNREACHABLE [2, 4, 14, 24] total sec 3.573
+dbvoltage-reservoir-core-5-5-6-152.json
+exact attach core 6 paired states 2038 edges 52580 unreachable 2 elapsed 0.154
+UNREACHABLE [4, 14] total sec 3.742
+dbvoltage-reservoir-core-5-5-6-153.json
+exact attach core 6 paired states 2038 edges 52580 unreachable 2 elapsed 0.122
+UNREACHABLE [4, 14] total sec 3.877
+dbvoltage-reservoir-core-5-5-6-154.json
+exact attach core 6 paired states 2003 edges 51045 unreachable 2 elapsed 0.111
+UNREACHABLE [4, 14] total sec 4.01
+dbvoltage-reservoir-core-5-5-6-155.json
+exact attach core 6 paired states 2003 edges 50560 unreachable 2 elapsed 0.113
+UNREACHABLE [4, 14] total sec 4.139
+dbvoltage-reservoir-core-5-5-6-159.json
+exact attach core 5 paired states 2003 edges 50470 unreachable 3 elapsed 0.122
+UNREACHABLE [2, 4, 14] total sec 4.276
+dbvoltage-reservoir-core-5-5-6-17.json
+exact attach core 5 paired states 2008 edges 50805 unreachable 3 elapsed 0.154
+UNREACHABLE [2, 4, 14] total sec 4.466
+dbvoltage-reservoir-core-5-5-6-170.json
+exact attach core 4 paired states 2004 edges 50830 unreachable 3 elapsed 0.155
+UNREACHABLE [2, 4, 14] total sec 4.687
+dbvoltage-reservoir-core-5-5-6-171.json
+exact attach core 4 paired states 2009 edges 51050 unreachable 3 elapsed 0.134
+UNREACHABLE [2, 4, 14] total sec 4.84
+dbvoltage-reservoir-core-5-5-6-172.json
+exact attach core 4 paired states 2004 edges 50860 unreachable 3 elapsed 0.13
+UNREACHABLE [2, 4, 14] total sec 4.994
+dbvoltage-reservoir-core-5-5-6-182.json
+exact attach core 6 paired states 2003 edges 50825 unreachable 2 elapsed 0.182
+UNREACHABLE [2, 14] total sec 5.205
+dbvoltage-reservoir-core-5-5-6-183.json
+exact attach core 6 paired states 2003 edges 50435 unreachable 2 elapsed 0.154
+UNREACHABLE [2, 14] total sec 5.389
+dbvoltage-reservoir-core-5-5-6-187.json
+exact attach core 6 paired states 2007 edges 51000 unreachable 3 elapsed 0.136
+UNREACHABLE [2, 4, 14] total sec 5.541
+dbvoltage-reservoir-core-5-5-6-188.json
+exact attach core 6 paired states 1972 edges 48995 unreachable 3 elapsed 0.128
+UNREACHABLE [2, 4, 14] total sec 5.688
+dbvoltage-reservoir-core-5-5-6-189.json
+exact attach core 6 paired states 2002 edges 50785 unreachable 3 elapsed 0.126
+UNREACHABLE [2, 4, 14] total sec 5.833
+dbvoltage-reservoir-core-5-5-6-19.json
+exact attach core 6 paired states 2038 edges 52630 unreachable 2 elapsed 0.127
+UNREACHABLE [2, 14] total sec 5.986
+dbvoltage-reservoir-core-5-5-6-195.json
+exact attach core 6 paired states 2002 edges 50750 unreachable 3 elapsed 0.122
+UNREACHABLE [2, 4, 14] total sec 6.124
+dbvoltage-reservoir-core-5-5-6-29.json
+exact attach core 5 paired states 2039 edges 52620 unreachable 2 elapsed 0.138
+UNREACHABLE [4, 14] total sec 6.277
+dbvoltage-reservoir-core-5-5-6-36.json
+exact attach core 4 paired states 2009 edges 50815 unreachable 3 elapsed 0.12
+UNREACHABLE [2, 4, 14] total sec 6.419
+dbvoltage-reservoir-core-5-5-6-37.json
+exact attach core 6 paired states 1976 edges 49360 unreachable 4 elapsed 0.125
+UNREACHABLE [2, 4, 14, 20] total sec 6.563
+dbvoltage-reservoir-core-5-5-6-40.json
+exact attach core 5 paired states 2008 edges 51065 unreachable 3 elapsed 0.175
+UNREACHABLE [2, 4, 14] total sec 6.756
+dbvoltage-reservoir-core-5-5-6-43.json
+exact attach core 6 paired states 2008 edges 51015 unreachable 2 elapsed 0.125
+UNREACHABLE [4, 14] total sec 6.896
+dbvoltage-reservoir-core-5-5-6-44.json
+exact attach core 6 paired states 2003 edges 50795 unreachable 2 elapsed 0.124
+UNREACHABLE [4, 14] total sec 7.035
+dbvoltage-reservoir-core-5-5-6-46.json
+exact attach core 6 paired states 2007 edges 50530 unreachable 3 elapsed 0.114
+UNREACHABLE [2, 4, 14] total sec 7.164
+dbvoltage-reservoir-core-5-5-6-47.json
+exact attach core 6 paired states 2038 edges 52545 unreachable 2 elapsed 0.114
+UNREACHABLE [4, 14] total sec 7.294
+dbvoltage-reservoir-core-5-5-6-5.json
+exact attach core 6 paired states 2007 edges 51050 unreachable 3 elapsed 0.131
+UNREACHABLE [2, 4, 14] total sec 7.44
+dbvoltage-reservoir-core-5-5-6-51.json
+exact attach core 6 paired states 1932 edges 47100 unreachable 3 elapsed 0.104
+UNREACHABLE [2, 4, 14] total sec 7.558
+dbvoltage-reservoir-core-5-5-6-54.json
+exact attach core 6 paired states 2002 edges 50790 unreachable 3 elapsed 0.127
+UNREACHABLE [2, 4, 14] total sec 7.7
+dbvoltage-reservoir-core-5-5-6-56.json
+exact attach core 6 paired states 2002 edges 50805 unreachable 3 elapsed 0.119
+UNREACHABLE [2, 4, 14] total sec 7.834
+dbvoltage-reservoir-core-5-5-6-65.json
+exact attach core 6 paired states 1972 edges 49245 unreachable 3 elapsed 0.111
+UNREACHABLE [2, 4, 14] total sec 7.959
+dbvoltage-reservoir-core-5-5-6-66.json
+exact attach core 6 paired states 2002 edges 50790 unreachable 3 elapsed 0.124
+UNREACHABLE [2, 4, 14] total sec 8.098
+dbvoltage-reservoir-core-5-5-6-67.json
+exact attach core 6 paired states 1967 edges 48785 unreachable 3 elapsed 0.114
+UNREACHABLE [2, 4, 14] total sec 8.234
+dbvoltage-reservoir-core-5-5-6-73.json
+exact attach core 6 paired states 2002 edges 50765 unreachable 3 elapsed 0.148
+UNREACHABLE [2, 4, 14] total sec 8.408
+dbvoltage-reservoir-core-5-5-6-74.json
+exact attach core 6 paired states 2037 edges 52505 unreachable 3 elapsed 0.114
+UNREACHABLE [2, 4, 14] total sec 8.538
+dbvoltage-reservoir-core-5-5-6-75.json
+exact attach core 6 paired states 2037 edges 52505 unreachable 3 elapsed 0.12
+UNREACHABLE [2, 4, 14] total sec 8.675
+dbvoltage-reservoir-core-5-5-6-80.json
+exact attach core 6 paired states 1977 edges 49185 unreachable 3 elapsed 0.196
+UNREACHABLE [2, 4, 14] total sec 8.894
+dbvoltage-reservoir-core-5-5-6-91.json
+exact attach core 6 paired states 1967 edges 48760 unreachable 3 elapsed 0.103
+UNREACHABLE [2, 4, 14] total sec 9.011
+dbvoltage-reservoir-core-5-5-6-92.json
+exact attach core 6 paired states 2002 edges 50765 unreachable 3 elapsed 0.125
+UNREACHABLE [2, 4, 14] total sec 9.151
+dbvoltage-reservoir-core-5-5-6-93.json
+exact attach core 6 paired states 2003 edges 50790 unreachable 2 elapsed 0.114
+UNREACHABLE [4, 14] total sec 9.279
+dbvoltage-reservoir-core-5-5-6-99.json
+exact attach core 6 paired states 2002 edges 50775 unreachable 3 elapsed 0.132
+UNREACHABLE [2, 4, 14] total sec 9.428

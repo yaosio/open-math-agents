@@ -1,0 +1,3 @@
+'PrefixRange.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixRange.saturated' depends on axioms: [propext, Quot.sound]
+'PrefixRange.phase_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
