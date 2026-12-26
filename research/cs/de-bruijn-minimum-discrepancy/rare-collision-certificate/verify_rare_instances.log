@@ -1,0 +1,7 @@
+6 241 46 Counter({2: 44, 3: 2}) missing 30 max source nonzero 6 seconds 0.009
+7 726 90 Counter({2: 90}) missing 39 max source nonzero 7 seconds 0.014
+8 2184 139 Counter({2: 139}) missing 50 max source nonzero 8 seconds 0.041
+9 6557 212 Counter({2: 212}) missing 61 max source nonzero 9 seconds 0.199
+10 19679 299 Counter({2: 299}) missing 74 max source nonzero 10 seconds 0.49
+11 59044 419 Counter({2: 419}) missing 87 max source nonzero 10 seconds 1.519
+12 177142 560 Counter({2: 560}) missing 102 max source nonzero 10 seconds 4.566
