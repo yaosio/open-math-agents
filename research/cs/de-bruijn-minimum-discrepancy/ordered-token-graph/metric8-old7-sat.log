@@ -1,0 +1,5 @@
+metric extension 0 states 172 a (0, 0, 0, 0, 0, 0, 0)
+box states 172 of 16384 graph build 0.037
+SAT arcs 4017 vertices 1364 variables 24472 clauses 70995 build 0.097
+reason b'timeout'
+iter 0 result 0 seconds 30.436 total 30.534 clauses 70995

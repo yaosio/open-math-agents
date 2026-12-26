@@ -1,0 +1,3 @@
+k 3 n 3 token states 10 vertices 36 arcs 72 labels 27 singleton 9 build 0.0
+MILP variables 144 rows 171 nonzeros 576
+status 2 The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None) wall 0.013

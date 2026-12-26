@@ -1,0 +1,5 @@
+k 2 n 3 token states 4 vertices 10 arcs 16 labels 8 singleton 2 build 0.0
+MILP variables 32 rows 44 nonzeros 128
+status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) wall 0.004
+root Euler component 8 of 8
+independent word discrepancy 3

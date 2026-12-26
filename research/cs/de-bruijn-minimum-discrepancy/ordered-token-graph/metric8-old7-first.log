@@ -1,0 +1,6 @@
+valid directed-metric extensions 122 states distribution Counter({211: 8, 238: 8, 239: 6, 256: 6, 172: 5, 262: 5, 187: 4, 209: 4, 230: 4, 247: 4, 273: 4, 274: 4, 286: 4, 248: 3, 194: 2, 202: 2, 212: 2, 215: 2, 217: 2, 220: 2, 223: 2, 224: 2, 226: 2, 227: 2, 229: 2, 233: 2, 234: 2, 240: 2, 241: 2, 244: 2, 246: 2, 250: 2, 254: 2, 255: 2, 257: 2, 261: 2, 268: 2, 271: 2, 280: 2, 284: 2, 294: 1})
+extension 0 (0, 0, 0, 0, 0, 0, 0) states 172 matrix [[0, 0, 0, 0, 0, 0, 0, 0], [3, 0, 1, 2, 3, 3, 3, 0], [3, 2, 0, 3, 3, 3, 3, 0], [3, 1, 0, 0, 3, 3, 3, 0], [3, 0, 0, 0, 0, 3, 3, 0], [3, 0, 0, 0, 0, 0, 3, 0], [3, 0, 0, 0, 0, 0, 0, 0], [3, 3, 3, 3, 3, 3, 3, 0]]
+box states 172 of 16384 graph build 0.048
+k 8 n 3 token states 120 vertices 1364 arcs 4017 labels 512 singleton 79 build 0.048
+MILP variables 8034 rows 7257 nonzeros 32136
+status 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None) wall 60.156

@@ -1,0 +1,7 @@
+metric transitive 0 [[0, 0, 0], [3, 0, 1], [3, 2, 0]]
+box states 12 of 16 graph build 0.0
+k 3 n 3 token states 10 vertices 51 arcs 114 labels 27 singleton 3 build 0.0
+MILP variables 228 rows 243 nonzeros 912
+status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) wall 0.038
+root Euler component 27 of 27
+independent word discrepancy 3

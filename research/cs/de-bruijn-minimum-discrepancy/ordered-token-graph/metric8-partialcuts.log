@@ -1,0 +1,3 @@
+box states 550 of 16384 graph build 0.119
+grouped variables 17269 actual arcs 34609 base rows 8886 partial True
+iter 0 status 1 seconds 30.059 total 30.552 rows 8886

@@ -1,0 +1,4 @@
+box states 550 of 16384 graph build 0.121
+symmetry quotient vertices 1240 arc orbits 4945 word orbits 74 vs 8668 34609 512 sec 0.533
+MILP variables 9890 rows 7499 nonzeros 39560
+status 2 The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None) wall 0.676

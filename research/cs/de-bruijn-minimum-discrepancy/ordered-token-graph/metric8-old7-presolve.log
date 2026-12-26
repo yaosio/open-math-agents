@@ -1,0 +1,9 @@
+extension 0 states 172 a (0, 0, 0, 0, 0, 0, 0)
+box states 172 of 16384 graph build 0.04
+presolve round 1 active 4007 forced 87 seconds 0.014
+presolve round 2 active 3929 forced 87 seconds 0.028
+presolve round 3 active 3929 forced 87 seconds 0.041
+presolved 4017 -> 3929 arcs 1364 -> 1364 vertices
+k 8 n 3 token states 120 vertices 1364 arcs 3929 labels 512 singleton 87 build 0.089
+MILP variables 7858 rows 7169 nonzeros 31432
+status 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None) wall 45.251
