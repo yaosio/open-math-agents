@@ -1,0 +1,49 @@
+SegmentProfile.lean:49:62: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SegmentProfile.lean:49:62: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+SegmentProfile.lean:89:47: warning: This simp argument is unused:
+  min_eq_left H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [profile, join, one, min_eq_left X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SegmentProfile.lean:91:61: warning: This simp argument is unused:
+  min_eq_left H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [profile, join, one, min_eq_right (by omega : x ≤ 0)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SegmentProfile.lean:98:48: warning: This simp argument is unused:
+  max_eq_left H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [profile, join, one, max_eq_right X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SegmentProfile.lean:100:60: warning: This simp argument is unused:
+  max_eq_left H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [profile, join, one, max_eq_left (by omega : x ≤ 0)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SegmentProfile.lean:89:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SegmentProfile.lean:91:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SegmentProfile.lean:98:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SegmentProfile.lean:100:75: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SegmentProfile.permutation_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SegmentProfile.dominates_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SegmentProfile.extrema_attained' depends on axioms: [propext, Classical.choice, Quot.sound]

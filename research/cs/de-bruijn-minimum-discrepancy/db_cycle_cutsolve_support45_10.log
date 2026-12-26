@@ -1,0 +1,7 @@
+start 4 15
+progress 1000/5000 nodes 7149 capped 0 seconds 0.0734504
+progress 2000/5000 nodes 11576 capped 0 seconds 0.150802
+progress 3000/5000 nodes 15332 capped 0 seconds 0.249062
+progress 4000/5000 nodes 18959 capped 0 seconds 0.389854
+progress 5000/5000 nodes 23176 capped 0 seconds 0.505366
+target cases 5000/5000 imp 0 nodes 23176 rangePrune 14489 disconnected 0 equal 0 dominance 1 HallCuts 4921 supportedRemoved 3670 forcedCycles 3 degCuts 343 leaves 0 capped 0 final 4 15 time 0.505385

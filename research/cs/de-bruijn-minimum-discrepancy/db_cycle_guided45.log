@@ -1,0 +1,8 @@
+start excess 6 pressure 17 max 5
+best 5 pressure 20 max 5 trials 18592 valid 14084 seconds 0.212081
+best 5 pressure 19 max 5 trials 19109 valid 14484 seconds 0.217139
+best 4 pressure 18 max 5 trials 21225 valid 16112 seconds 0.237657
+best 4 pressure 17 max 5 trials 2520606 valid 1930662 seconds 23.4021
+best 4 pressure 16 max 5 trials 2555669 valid 1957750 seconds 23.744
+best 4 pressure 15 max 5 trials 2675322 valid 2049230 seconds 24.758
+final best 4 press 15 max 5 trials 9890568 valid 7583029 accept 37533 restarts 12 time 90.0003

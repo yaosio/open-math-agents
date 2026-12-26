@@ -1,0 +1,8 @@
+pairs 5 minimal global reqs 12 min mask 10 max 27
+tail classes 33 DP states 1114 seconds 0.1449
+0 full 0 of 1
+1 full 0 of 49
+2 full 6 of 1176
+3 full 766 of 18424
+4 full 29841 of 211876
+5 full 529524 of 1906884

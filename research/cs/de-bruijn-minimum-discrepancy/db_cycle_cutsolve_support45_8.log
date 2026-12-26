@@ -1,0 +1,4 @@
+start 4 15
+progress 1000/2000 nodes 0 capped 0 seconds 0.116335
+progress 2000/2000 nodes 23 capped 0 seconds 0.205954
+target cases 2000/2000 imp 0 nodes 23 rangePrune 12 disconnected 0 equal 0 dominance 0 HallCuts 1999 supportedRemoved 46 forcedCycles 0 degCuts 0 leaves 0 capped 0 final 4 15 time 0.205975

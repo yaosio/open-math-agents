@@ -1,0 +1,21 @@
+start excess 13 pressure 36 max 4
+best 12 pressure 38 max 4 trials 144 valid 112 seconds 0.0019331
+best 11 pressure 36 max 4 trials 490 valid 391 seconds 0.00543108
+best 9 pressure 36 max 4 trials 2036 valid 1562 seconds 0.018
+best 8 pressure 34 max 4 trials 2327 valid 1784 seconds 0.0203992
+best 7 pressure 30 max 4 trials 3497 valid 2692 seconds 0.0309771
+best 7 pressure 29 max 4 trials 4335 valid 3335 seconds 0.0386142
+best 7 pressure 28 max 4 trials 14103 valid 10806 seconds 0.12081
+best 7 pressure 27 max 4 trials 15346 valid 11756 seconds 0.130652
+best 7 pressure 26 max 4 trials 16775 valid 12837 seconds 0.142238
+best 7 pressure 24 max 4 trials 2160120 valid 1655296 seconds 19.9719
+best 6 pressure 25 max 4 trials 4820035 valid 3702495 seconds 40.2488
+best 6 pressure 23 max 4 trials 4820248 valid 3702657 seconds 40.2506
+best 6 pressure 22 max 4 trials 4948883 valid 3801688 seconds 41.2466
+best 6 pressure 21 max 4 trials 4955780 valid 3806943 seconds 41.2989
+best 6 pressure 20 max 4 trials 6682956 valid 5132941 seconds 54.6327
+best 6 pressure 19 max 4 trials 8164896 valid 6273499 seconds 65.2792
+best 6 pressure 17 max 4 trials 8167346 valid 6275390 seconds 65.2918
+best 5 pressure 16 max 4 trials 8265372 valid 6351004 seconds 66.0063
+best 5 pressure 15 max 4 trials 15464875 valid 11879264 seconds 117.704
+final best 5 press 15 max 4 trials 15775129 valid 12116605 accept 17459 restarts 18 time 120
