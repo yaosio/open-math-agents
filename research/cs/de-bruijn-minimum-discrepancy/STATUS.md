@@ -33,3 +33,49 @@ Thus Q uses every nonzero color exactly once, omitting 0. Add x and cut each aug
 ## Wider orders and pruning
 Lifted graph over (relative histogram, last n-1 letters), select one outgoing edge per n-word label and balance incoming/outgoing, enforce connectivity by subtour cuts. MILP and exact SAT implementations. Small constructive controls n=3,k=3,4,5 checked. SAT replaces MILP on n3,k5 order box: previous MILP conflict cap 12 sec, SAT solution 1.905 sec. More generally encode directly one potential vector d_s per n-word and select successor, reducing expanded graph. Unary integer thresholds, exact transition equality, window-derived pair bounds, lazy cycle cuts. Difference-constraint closure (Floyd-Warshall) on word and arc domains, disallow incompatible consecutive arcs, and impose tightened conditional bounds. n3,k5 anchor cyclic: raw solver 49,482 conflicts in 2.876 sec, strengthened 12,838 in .51 sec; checked witnesses. k>=6 and n>=4 pilots capped, not a negative proof. Dynamic tournament box orientation SAT (all 1/2 offsets simultaneously for n3), n3,k5 SAT, k6..8 capped at 250k conflicts. No new confirmed n3,k>=6 witness.
 A separate attempted n3 alphabet lift splicing one-x directed three-cycles at visits of old pair vertices and each two-x cycle plus the xxx loop; exact MILP on preserved base order infeasible for tested 4->5 and three 5->6 witnesses. Scope is fixed base-order splice, no general obstruction.
+
+## Follow-up: rounded-mixture state graphs (2026-12-26 03:28 UTC)
+Using the checked local feasibility lemma, restrict the lifted-state graph to rounded equal-weight averages of n endpoint vectors. For n=3,k=5 the anchor-cyclic example solved in 0.384sec with only 48 relative histograms out of 256 unconstrained possibilities, 309 lifted vertices and 848 edges. Without additional rounding phases, several larger cases missed required labels. Adding all common rounding phases restores every label in tested n3,k6 and n3,k7 cases (111–222 histogram states, 912–2394 lifted vertices), but the 25k-conflict SAT pilots capped without a witness; no impossibility conclusion. Source dbavg_test.py, dbavggraph.py, dbavg_sat.py, dbavg_phase.py. The bound is on this constructive subset, not the entire class of balanced words.
+A bounded enumeration of at most four contiguous ascending/descending runs of the nonzero letters in the cyclic zigzag rainbow-path model found some small cases but failed as a universal fixed-run pattern (e.g. source16,18,20). It is not a negative result about any other path. The unrestricted triangular family remains proven; no additional all-k induction found.
+
+## Complete ordinary proof of n=2, all alphabet sizes (2026-12-26 03:44 UTC)
+**Solved this entire infinite branch, not the remaining higher-order conjecture.**
+See N2-PROOF.md for an elementary proof consisting of path-array doubling,
+rainbow-cut odd extension, explicit mixed-row-parity Latin square, parity
+control via local transitions, and a constructive permutation-cycle
+factorization. The proof only needs cyclic arrays of sizes 6..11 and even
+endpoint arrays of sizes 6,10; all finite premises are independently
+kernel-checked in N2Seeds.lean (standard axioms only, no native_decide),
+including the explicit order-two k5 word. The full infinite argument is
+currently an ordinary mathematical proof, not formally Lean-verified.
+The pure Python implementation db_full_n2.py constructs every remaining
+size by recursion, no search, and independently verifies every size
+5..301 (see db_full_n2.log). For n=2,k=2 use 0011; k3,4 excluded.
+The local sign control and mixed-parity construction remove the previous
+need for any unproved or difficult Latin-square theorem. The original
+triangular result was only a special case.
+
+## Orbit offset obstruction (2026-12-26 03:34 UTC)
+For the incremented-cycle-register (ICR) model in the original paper,
+allow an arbitrary integer histogram correction q(U), sum zero, constant
+on each orbit U. Normalize the pure-word orbit correction to zero.
+Pairwise potential difference along the two adjacent partial-sum coordinates
+is a singleton histogram count (up to a common constant for the wrap
+coordinate). All pure words a^n belong to one ICR orbit. The desired
+width n implies H_i(s)+q_i(U)≥0 for all words and letters by comparison
+with the pure word i^n. Conversely nonnegative corrected histograms summing
+to n imply the potential width bound. If an orbit contains any word omitting
+a symbol, translation symmetry ICR^n rotates every symbol, hence each
+letter is omitted somewhere on that orbit. Therefore q_i(U)≥0 for all i,
+and sum zero implies q(U)=0. Every state in the pure orbit has support on
+at most two consecutive symbols. Each one-step successor has at most
+three distinct symbols, so for k≥4 each neighbor orbit is rigid. A legal
+arc s->t appending c, with first symbol b of s, must satisfy
+q(V)-q(U)=e_(b+1)-e_c, by applying cyclic differentiation to the histogram
+potential equality. If both offsets vanish, c=b+1 and the transition is
+the original ICR edge, unable to leave the pure orbit. For n≥2,k≥4 the
+pure orbit is proper. Hence NO construction which retains an ICR-orbit
+constant correction can solve those parameters at discrepancy n, even
+with arbitrary integer offsets. This is a rigorous *restriction of the
+model*, not a counterexample to the conjecture. Core rigidity and
+no-exit lemmas compile in OrbitOffset.lean with standard axioms only.
