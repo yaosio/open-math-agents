@@ -1,0 +1,1 @@
+PASS 143 certificates {5: 15, 4: 128} coefficient-vector trials (with reuse) 15470928 distinct cache CacheInfo(hits=142, misses=37, maxsize=None, currsize=37)
