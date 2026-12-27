@@ -1,0 +1,15 @@
+# Nonzero XOR low ranks: parity-pair exclusions at high D
+Ordinary exact proof using the earlier EVEN-PAIR-PARITY-CENTROID.md identity. This is independent of the local spectral LPs and applies to the cap-three branch only when using p=202-2D.
+
+Let z=XOR(A)!=0, H=z-perp, P the support of odd excess e_g=m_g-1, and P' its odd projection onto G/<z>. For the projected 50-point multiset, total cardinality even and centroid zero. The unordered pair-parity moment formula: at degree j>=2 the diagonal subtractions cancel (2^(j-1) partitions), and the degree-j moment is the sum of products of the component moments over unordered bipartitions of the j distinct indices. Zeroth/singleton terms vanish in H; degree4 tensor is Gamma2(B) and degrees<=3 vanish. The pair baseline has zero positive-degree moments below the dimension, and the parity offset at zero after projection does not affect positive degrees. P' has even weight. If restricted alternating rank<=2, Gamma2(B)=0 so P' has degree<=4 as a Boolean function on9 variables (moments through4 zero), minimum nonzero weight32. If rank0, also every degree5 moment vanishes, since the only potentially surviving split2+3 uses B=0. Thus P' lies in RM(3,9), with minimum nonzero weight64.
+
+If p is below these respective minima, P'=0. Therefore P is a union of entire z-pairs: choose a transverse hyperplane and write P=(Q,Q), Q a subset of its nine-space not containing0. Its odd pair-parity identity from EVEN-PAIR-PARITY-CENTROID.md says pairparity(Q)=Q, since the even A has nonzero centroid transverse to the hyperplane; alternatively use odd units for A0,A1 and cross parity A0*A1=J+Q. Both A halves odd. P centroid equals z (degree-one pair sum); hence |Q| odd. Since its own pair-parity equals itself, binom(|Q|,2) has odd parity, so |Q|=3 mod4. In particular d=e_z must be even (0 not in P, z not in P).
+
+There is an additional elementary mass obstruction. Put g=Q+delta0, an even indicator with size q+1 (q=|Q|). In the binary group algebra of the nine-space, J is the all-ones indicator. From A0*A1=J+Q and A0 odd (hence self-inverse), 
+ A1=A0*J + A0*(g+delta0)=J+A0*g+A0.
+Thus the support of A0*g is the complement of the symmetric difference A0△A1; it contains at least512-50=462 positions. Interchange halves so |A0|<=25. But XOR convolution support has size at most25*(q+1). Hence q+1>=19. In fact q=3 mod4 means q>=19, so p=2q>=38. This completely excludes the z-pair regime whenever p<38.
+
+Consequences for cap3:
+- Nonzero XOR rank2: if D>=86, p<=30<32, hence z-pair regime, impossible. All six values D86,89,92,95,98,101 fall.
+- Nonzero XOR rank0: when D>=71, p<=60<64, z-pair regime. The q=101-D=3 mod4 condition and mass bound leave only q27 (D74) among the allowed D≡2 mod3. Thus D71,77,80,83,86,89,92,95,98,101 excluded. D74 with d even remains.
+These are exact exclusions for specified ranks and multiplicity cap only. For rank0 D74 remaining g weight28; further structure would be required. The earlier local projected Fourier LPs are exploratory and not necessary for this theorem.

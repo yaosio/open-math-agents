@@ -113,3 +113,4 @@ verify_astra_rank8_D74.py	rank-08/source/verify_astra_rank8_D74.py	100644	47266e
 verify_astra_rank8_matrix.cpp	rank-08/source/verify_astra_rank8_matrix.cpp	100644	ca2f703272cd6a8a51b18efe0344d708dbba51f8	1779
 verify_astra_rank8_nonzero_audit.py	rank-08/source/verify_astra_rank8_nonzero_audit.py	100644	0afbce46b6af78b8c073f3bdb6f49f8df9fd33b6	2628
 verify_astra_rank8_radical.py	rank-08/source/verify_astra_rank8_radical.py	100644	92917a023a4eec2bbb186e702dabe489fcedd571	5375
+ASTRA-NONZERO-LOW-RANK-PARITY-PAIR-BOUND.md	multi-rank/proofs-and-notes/ASTRA-NONZERO-LOW-RANK-PARITY-PAIR-BOUND.md	100644	e9832cc01c3c52d693931e48cbc2e78e2c1dc4c1	3061

@@ -40,3 +40,6 @@ No standalone Markdown proof in this topic; source/data/logs are retained as his
 - [ASTRA-NONZERO-XOR-RANK8-AUDIT.md](rank-08/proofs-and-notes/ASTRA-NONZERO-XOR-RANK8-AUDIT.md)
 
 [File manifest](MANIFEST.tsv) maps original flat-layout paths to the organized paths and records each original Git blob SHA. Do not run old source directly here: some programs use flat relative paths.
+
+## Latest independent parity-pair result
+- [Nonzero-XOR low-rank high-D exclusions](multi-rank/proofs-and-notes/ASTRA-NONZERO-LOW-RANK-PARITY-PAIR-BOUND.md): ten rank-zero counts and six rank-two counts ruled out algebraically.
