@@ -1,0 +1,11 @@
+total 1000 closed 134 60 work 9969682 cap 10 sec 0.852975
+total 2000 closed 255 117 work 17666176 cap 14 sec 1.43835
+total 3000 closed 375 218 work 26365867 cap 16 sec 2.2884
+total 4000 closed 424 316 work 32767719 cap 16 sec 2.82673
+total 5000 closed 464 475 work 42443063 cap 16 sec 3.67544
+total 6000 closed 561 528 work 45726897 cap 16 sec 4.00872
+total 7000 closed 616 583 work 48567977 cap 16 sec 4.41064
+total 8000 closed 629 644 work 50826950 cap 16 sec 4.61843
+total 9000 closed 650 729 work 53224044 cap 16 sec 4.82689
+total 10000 closed 669 824 work 55017737 cap 16 sec 4.97874
+FINAL 10337 closed 672 861 cap 16 work 55682512

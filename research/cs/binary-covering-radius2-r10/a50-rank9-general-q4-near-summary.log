@@ -1,0 +1,14 @@
+total 1000 no 0 tests 7886 nodes 480052 sec 0.590355
+total 2000 no 0 tests 15514 nodes 825097 sec 1.30355
+total 3000 no 0 tests 23162 nodes 1135132 sec 2.15799
+total 4000 no 0 tests 29563 nodes 1334306 sec 2.86414
+total 5000 no 0 tests 34647 nodes 1540256 sec 3.48609
+total 6000 no 0 tests 38193 nodes 1727609 sec 4.03562
+total 7000 no 0 tests 45273 nodes 1912938 sec 4.94195
+total 8000 no 0 tests 50413 nodes 2055963 sec 5.61607
+total 9000 no 0 tests 54339 nodes 2153255 sec 6.05901
+total 10000 no 0 tests 57486 nodes 2250153 sec 6.42848
+total 11000 no 0 tests 60295 nodes 2372677 sec 6.83028
+total 12000 no 0 tests 62043 nodes 2453285 sec 7.23221
+total 13000 no 0 tests 63830 nodes 2562656 sec 7.71255
+FINAL 13921 no 0 tests 64567 nodes 2598877 types 14 sec 8.01456

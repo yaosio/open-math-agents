@@ -1,0 +1,12 @@
+1995 LIVE sets 837 nodes 1571703 leaves 72336 parity 2832 complement 2832 pair 1081 dp 103 profiles 5000001 passprof 0 fullchecks 0 finishcap 1 sec 6.78359
+2025 NO sets 162 nodes 1491225 leaves 56094 parity 1518 complement 750 pair 282 dp 96 profiles 30720 passprof 0 fullchecks 0 finishcap 0 sec 6.86663
+2031 LIVE sets 1380 nodes 1457116 leaves 56094 parity 56094 complement 5862 pair 323896 dp 9980 profiles 5000001 passprof 0 fullchecks 0 finishcap 1 sec 13.6248
+2146 NO sets 121 nodes 1578033 leaves 72336 parity 2312 complement 260 pair 3734 dp 192 profiles 393216 passprof 0 fullchecks 0 finishcap 0 sec 13.9948
+2150 NO sets 388 nodes 1600815 leaves 72336 parity 2312 complement 1108 pair 43924 dp 11136 profiles 602112 passprof 0 fullchecks 0 finishcap 0 sec 14.7336
+2155 LIVE sets 693 nodes 1505598 leaves 72336 parity 32592 complement 2856 pair 11228 dp 5116 profiles 5000001 passprof 0 fullchecks 0 finishcap 1 sec 19.9444
+2335 NO sets 70 nodes 1537278 leaves 56094 parity 3510 complement 106 pair 942 dp 8 profiles 143360 passprof 0 fullchecks 0 finishcap 0 sec 20.0419
+2338 NO sets 156 nodes 1319770 leaves 56094 parity 1398 complement 670 pair 5292 dp 1632 profiles 25088 passprof 0 fullchecks 0 finishcap 0 sec 20.1187
+2350 NO sets 95 nodes 1542998 leaves 56094 parity 710 complement 165 pair 1893 dp 520 profiles 8192 passprof 0 fullchecks 0 finishcap 0 sec 20.1605
+10846 NO sets 60 nodes 381996 leaves 2064 parity 240 complement 96 pair 606 dp 48 profiles 52224 passprof 0 fullchecks 0 finishcap 0 sec 20.2276
+11454 NO sets 60 nodes 378156 leaves 2064 parity 2064 complement 96 pair 606 dp 48 profiles 52224 passprof 0 fullchecks 0 finishcap 0 sec 20.2887
+14023 NO sets 66 nodes 505480 leaves 5424 parity 608 complement 96 pair 818 dp 64 profiles 69632 passprof 0 fullchecks 0 finishcap 0 sec 20.3782
