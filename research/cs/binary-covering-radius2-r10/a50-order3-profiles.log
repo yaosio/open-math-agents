@@ -1,0 +1,6 @@
+case 33 nodes 579794 full 74368 pass 336
+case 32 nodes 3560208 full 555312 pass 24
+case 22 nodes 9629606 full 1597776 pass 240
+counts 0 2 336
+counts 3 1 24
+counts 6 0 240
