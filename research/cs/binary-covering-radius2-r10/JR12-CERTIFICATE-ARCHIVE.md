@@ -1,0 +1,1 @@
+Explicit 27,690 rank-nine v12 partial-state refutations, gzip SHA256 b99c18778f5aea92edcee2a825a6cca61f04052b821addac523424cda15c224c. Reconstruct: `cat JR12-certs-*.base64 | base64 -d | gzip -d > a50-t10-rank9-jointrow-project-certs3.txt`.
