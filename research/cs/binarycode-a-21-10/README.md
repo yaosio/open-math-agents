@@ -51,3 +51,5 @@ All t21 distinct agreement codes now excluded: T19 and T21 resolved by degree2 m
 The O17 repeated-coordinate family is now fully excluded; O19 B=0..3 also eliminated. Remaining t21 cases are O19 B=4..11, plus all counts 0..10. New parity-constrained weighted graph/3x3 Schur solver under way. No global upper bound or positive construction.
 
 O19 budgets 4,5,6 now closed with exact determinant/row and pair checks; only B7..11 remain in t21, and t<=10 unresolved.
+
+All t=21 cases now excluded including arbitrary repeated agreement coordinates, with fixed symmetry replay and independent core benchmark. **Any hypothetical 43-word code has at most10 distance20 pairs.** This does not prove no 43-code. Next t10 universal caps have reduced 508 histogram possibilities to114; see notes/T10-SINGLETON-CAPS.md.
