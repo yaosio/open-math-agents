@@ -1,0 +1,16 @@
+cores 5784 marked matching triples 14691360 hit all C5 597174 viable cores 4963 sec 0.0778083
+5cycles 0 cores 32 triples 81280
+5cycles 1 cores 86 triples 100190
+5cycles 2 cores 377 triples 180844
+5cycles 3 cores 737 triples 128909
+5cycles 4 cores 1293 triples 75323
+5cycles 5 cores 1333 triples 23917
+5cycles 6 cores 1113 triples 5771
+5cycles 7 cores 496 triples 802
+5cycles 8 cores 242 triples 131
+5cycles 9 cores 48 triples 4
+5cycles 10 cores 16 triples 3
+5cycles 11 cores 3 triples 0
+5cycles 12 cores 6 triples 0
+5cycles 16 cores 1 triples 0
+5cycles 24 cores 1 triples 0

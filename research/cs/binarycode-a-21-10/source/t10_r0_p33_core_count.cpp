@@ -1,0 +1,7 @@
+#include<bits/stdc++.h>
+using namespace std;using U=uint32_t;U A[20],edges[30],emask[20];vector<U> cycles;int ei[20][20];
+void cycle(int root,int v,int len,U seen,U mark){if(len==5){if(A[v]>>root&1)cycles.push_back(mark|(1u<<ei[v][root]));return;}for(U b=A[v]&~seen&~((1u<<(root+1))-1);b;b&=b-1){int j=__builtin_ctz(b);cycle(root,j,len+1,seen|(1u<<j),mark|(1u<<ei[v][j]));}}
+int main(int argc,char**argv){ifstream f(argv[1]);string l;long long n=0,match=0,hit=0,can=0;map<int,long long> hist,pass;auto st=chrono::steady_clock::now();while(f>>l){fill(A,A+20,0);int k=0,e=0;for(int j=1;j<20;j++)for(int i=0;i<j;i++,k++)if((l[1+k/6]-63)>>(5-k%6)&1){A[i]|=1u<<j;A[j]|=1u<<i;ei[i][j]=ei[j][i]=e;edges[e++]=(1u<<i)|(1u<<j);}assert(e==30);cycles.clear();for(int i=0;i<20;i++)cycle(i,i,1,1u<<i,0);sort(cycles.begin(),cycles.end());cycles.erase(unique(cycles.begin(),cycles.end()),cycles.end());hist[cycles.size()]++;long long nh=0;
+for(int i=0;i<30;i++)for(int j=i+1;j<30;j++)if(!(edges[i]&edges[j]))for(int k=j+1;k<30;k++)if(!((edges[i]|edges[j])&edges[k])){match++;U M=(1u<<i)|(1u<<j)|(1u<<k);bool yes=true;for(U c:cycles)if(!(c&M)){yes=false;break;}if(yes){hit++;nh++;}}
+if(nh){can++;pass[cycles.size()]+=nh;}n++;}
+cout<<"cores "<<n<<" marked matching triples "<<match<<" hit all C5 "<<hit<<" viable cores "<<can<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-st).count()<<endl;for(auto [c,k]:hist)cout<<"5cycles "<<c<<" cores "<<k<<" triples "<<pass[c]<<"\n";}

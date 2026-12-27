@@ -1,0 +1,9 @@
+column-lp-certs-t10-r1-p29-q15-chunk-0.json verified 1000 cumulative 1000
+column-lp-certs-t10-r1-p29-q15-chunk-1.json verified 1000 cumulative 2000
+column-lp-certs-t10-r1-p29-q15-chunk-2.json verified 1000 cumulative 3000
+column-lp-certs-t10-r1-p29-q15-chunk-3.json verified 1000 cumulative 4000
+column-lp-certs-t10-r1-p29-q15-chunk-4.json verified 1000 cumulative 5000
+column-lp-certs-t10-r1-p29-q15-chunk-5.json verified 1000 cumulative 6000
+column-lp-certs-t10-r1-p29-q15-chunk-6.json verified 739 cumulative 6739
+column-lp-certs-t10-r1-p29-q15-chunk-7.json verified 0 cumulative 6739
+VERIFIED 6739 certificate graphs; OPEN [] not run 0 minMargin 786458
