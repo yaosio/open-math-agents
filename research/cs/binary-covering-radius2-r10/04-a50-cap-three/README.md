@@ -44,3 +44,4 @@ No standalone Markdown proof in this topic; source/data/logs are retained as his
 ## Latest independent parity-pair result
 - [Nonzero-XOR low-rank high-D exclusions](multi-rank/proofs-and-notes/ASTRA-NONZERO-LOW-RANK-PARITY-PAIR-BOUND.md): ten rank-zero counts and six rank-two counts ruled out algebraically.
 - [Rank-zero flat64 exclusions D65 and D68](rank-00/proofs-and-notes/ASTRA-NONZERO-RANK0-FLAT64-EXCLUSIONS.md): exact algebraic proof, no search.
+- [Rank-six D77 partial checkpoint](rank-06/proofs-and-notes/ASTRA-CAP3-RANK6-D77-PARTIAL.md): raw results archived, not independently replayed or a closure.
