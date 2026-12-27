@@ -1,0 +1,4 @@
+O 17 nodes 7149 aggregate 78 cheapfail 0 pass 78 seconds 0.00223694
+O 19 nodes 1593 aggregate 76 cheapfail 0 pass 76 seconds 0.00409985
+O 1 nodes 106654 aggregate 39839 cheapfail 2490 pass 25102 seconds 0.787182
+O 3 nodes 447655 aggregate 22118 cheapfail 1 pass 22007 seconds 0.335609

@@ -1,0 +1,7 @@
+GEN T=19 n=7 exit=0 graphs=1
+DONE T=19 all=1 degreePass=1 modPass=0 sec=3.3751e-05
+GEN T=19 n=8 exit=0 graphs=95
+DONE T=19 all=95 degreePass=95 modPass=0 sec=0.000281402
+GEN T=19 n=9 exit=0 graphs=4817
+MODPASS 19 H?`vVVj
+DONE T=19 all=4817 degreePass=4817 modPass=1 sec=0.00745421

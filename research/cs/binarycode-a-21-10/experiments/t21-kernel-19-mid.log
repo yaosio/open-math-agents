@@ -1,0 +1,96 @@
+GEN T=19 n=17 m=5 exit=0 seconds=0
+KERNEL DONE T=19 n=17 m=5 kernels=161 assignments=21 expanded=38318 modular=0 sec=0.154443
+CHECK exit=0
+GEN T=19 n=17 m=4 exit=0 seconds=0
+KERNEL DONE T=19 n=17 m=4 kernels=72 assignments=30 expanded=35455 modular=0 sec=0.154804
+CHECK exit=0
+GEN T=19 n=17 m=3 exit=0 seconds=0
+KERNEL DONE T=19 n=17 m=3 kernels=16 assignments=18 expanded=12624 modular=0 sec=0.0583541
+CHECK exit=0
+GEN T=19 n=17 m=2 exit=0 seconds=0
+KERNEL DONE T=19 n=17 m=2 kernels=5 assignments=3 expanded=812 modular=0 sec=0.00347276
+CHECK exit=0
+GEN T=19 n=16 m=6 exit=0 seconds=0
+KERNEL DONE T=19 n=16 m=6 kernels=872 assignments=67 expanded=117014 modular=0 sec=0.50551
+CHECK exit=0
+GEN T=19 n=16 m=5 exit=0 seconds=0
+KERNEL DONE T=19 n=16 m=5 kernels=510 assignments=124 expanded=162266 modular=0 sec=0.638186
+CHECK exit=0
+GEN T=19 n=16 m=4 exit=0 seconds=0
+KERNEL DONE T=19 n=16 m=4 kernels=119 assignments=116 expanded=107314 modular=0 sec=0.448624
+CHECK exit=0
+GEN T=19 n=16 m=3 exit=0 seconds=0
+KERNEL DONE T=19 n=16 m=3 kernels=23 assignments=37 expanded=15559 modular=0 sec=0.0691179
+CHECK exit=0
+GEN T=19 n=16 m=2 exit=0 seconds=0
+KERNEL DONE T=19 n=16 m=2 kernels=6 assignments=6 expanded=925 modular=0 sec=0.00470079
+CHECK exit=0
+GEN T=19 n=15 m=7 exit=0 seconds=0
+KERNEL DONE T=19 n=15 m=7 kernels=4949 assignments=189 expanded=249089 modular=0 sec=0.942943
+CHECK exit=0
+GEN T=19 n=15 m=6 exit=0 seconds=0
+KERNEL DONE T=19 n=15 m=6 kernels=4949 assignments=493 expanded=451307 modular=0 sec=1.6215
+CHECK exit=0
+GEN T=19 n=15 m=5 exit=0 seconds=0
+KERNEL DONE T=19 n=15 m=5 kernels=1089 assignments=543 expanded=453536 modular=0 sec=1.72622
+CHECK exit=0
+GEN T=19 n=15 m=4 exit=0 seconds=0
+KERNEL DONE T=19 n=15 m=4 kernels=190 assignments=297 expanded=131919 modular=0 sec=0.581267
+CHECK exit=0
+GEN T=19 n=15 m=3 exit=0 seconds=0
+KERNEL DONE T=19 n=15 m=3 kernels=30 assignments=73 expanded=13162 modular=0 sec=0.0600267
+CHECK exit=0
+GEN T=19 n=15 m=2 exit=0 seconds=0
+KERNEL DONE T=19 n=15 m=2 kernels=7 assignments=6 expanded=305 modular=0 sec=0.00171805
+CHECK exit=0
+GEN T=19 n=14 m=8 exit=0 seconds=0
+MODPASS 19 MCQ@`IO_PGCOC_@O?
+MODPASS 19 MCO`cIO`@CCGC_@O?
+KERNEL DONE T=19 n=14 m=8 kernels=30693 assignments=438 expanded=194568 modular=2 sec=0.621241
+CHECK exit=0
+GEN T=19 n=14 m=7 exit=0 seconds=0
+MODPASS 19 MCauY?@?I?h?C?A?_
+KERNEL DONE T=19 n=14 m=7 kernels=59026 assignments=1474 expanded=640964 modular=1 sec=2.06891
+CHECK exit=0
+GEN T=19 n=14 m=6 exit=0 seconds=0
+MODPASS 19 MAg[cH?OIGA?@@B??
+KERNEL DONE T=19 n=14 m=6 kernels=13530 assignments=2165 expanded=996456 modular=1 sec=3.42275
+CHECK exit=0
+GEN T=19 n=14 m=5 exit=0 seconds=0
+KERNEL DONE T=19 n=14 m=5 kernels=2029 assignments=1491 expanded=472080 modular=0 sec=1.71914
+CHECK exit=0
+GEN T=19 n=14 m=4 exit=0 seconds=0
+KERNEL DONE T=19 n=14 m=4 kernels=295 assignments=586 expanded=95393 modular=0 sec=0.40175
+CHECK exit=0
+GEN T=19 n=14 m=3 exit=0 seconds=1
+KERNEL DONE T=19 n=14 m=3 kernels=37 assignments=95 expanded=5787 modular=0 sec=0.0279306
+CHECK exit=0
+GEN T=19 n=14 m=2 exit=0 seconds=0
+KERNEL DONE T=19 n=14 m=2 kernels=7 assignments=10 expanded=139 modular=0 sec=0.000795855
+CHECK exit=0
+GEN T=19 n=13 m=9 exit=0 seconds=0
+KERNEL DONE T=19 n=13 m=9 kernels=189028 assignments=684 expanded=68764 modular=0 sec=0.462274
+CHECK exit=0
+GEN T=19 n=13 m=8 exit=0 seconds=0
+KERNEL DONE T=19 n=13 m=8 kernels=848674 assignments=3076 expanded=399242 modular=0 sec=2.12858
+CHECK exit=0
+GEN T=19 n=13 m=7 exit=0 seconds=0
+KERNEL DONE T=19 n=13 m=7 kernels=208624 assignments=5770 expanded=1027063 modular=0 sec=3.0543
+CHECK exit=0
+GEN T=19 n=13 m=6 exit=0 seconds=0
+KERNEL DONE T=19 n=13 m=6 kernels=29325 assignments=5320 expanded=831555 modular=0 sec=2.49639
+CHECK exit=0
+GEN T=19 n=13 m=5 exit=0 seconds=0
+MODPASS 19 LCYKSPGQAOH?Q?
+MODPASS 19 LQ}S?CPSA_C?C@
+KERNEL DONE T=19 n=13 m=5 kernels=3644 assignments=2605 expanded=275894 modular=2 sec=0.871431
+CHECK exit=0
+GEN T=19 n=13 m=4 exit=0 seconds=0
+KERNEL DONE T=19 n=13 m=4 kernels=426 assignments=704 expanded=32982 modular=0 sec=0.113458
+CHECK exit=0
+GEN T=19 n=13 m=3 exit=0 seconds=0
+KERNEL DONE T=19 n=13 m=3 kernels=46 assignments=87 expanded=1511 modular=0 sec=0.00556727
+CHECK exit=0
+GEN T=19 n=13 m=2 exit=0 seconds=0
+KERNEL DONE T=19 n=13 m=2 kernels=6 assignments=3 expanded=19 modular=0 sec=0.000156505
+CHECK exit=0

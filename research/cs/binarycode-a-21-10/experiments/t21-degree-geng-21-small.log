@@ -1,0 +1,13 @@
+GEN T=21 n=10 exit=0 graphs=3099 seconds=0
+DONE T=21 all=3099 degreePass=3099 modPass=0 sec=0.00577405
+GEN T=21 n=11 exit=0 graphs=26761 seconds=7
+DONE T=21 all=26761 degreePass=26761 modPass=0 sec=0.0543081
+GEN T=21 n=12 exit=0 graphs=105418 seconds=45
+DONE T=21 all=105418 degreePass=105418 modPass=0 sec=0.24937
+GEN T=21 n=7 exit=0 graphs=1 seconds=0
+MODPASS 21 F~~~w
+DONE T=21 all=1 degreePass=1 modPass=1 sec=4.4046e-05
+GEN T=21 n=8 exit=0 graphs=3 seconds=0
+DONE T=21 all=3 degreePass=3 modPass=0 sec=4.1091e-05
+GEN T=21 n=9 exit=0 graphs=152 seconds=0
+DONE T=21 all=152 degreePass=152 modPass=0 sec=0.000287531

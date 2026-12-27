@@ -1,0 +1,24 @@
+length 3 norm 16 square True
+length 4 norm 17 square False
+length 5 norm 305 square False
+length 6 norm 20 square False
+length 7 norm 5713 square False
+length 8 norm 353 square False
+length 9 norm 6697 square False
+length 10 norm 369 square False
+length 11 norm 2009569 square False
+length 12 norm 388 square False
+length 13 norm 37688353 square False
+length 14 norm 6929 square False
+length 15 norm 144841 square False
+length 16 norm 123713 square False
+length 17 norm 13256092177 square False
+length 18 norm 6497 square False
+length 19 norm 248610630001 square False
+length 20 norm 136481 square False
+length 21 norm 51008161 square False
+surviving partitions [[3, 3, 3, 3, 3, 3, 3], [3, 3, 3, 6, 6], [3, 4, 4, 5, 5], [3, 9, 9]]
+partition [3, 3, 3, 3, 3, 3, 3] row counts [135, 135, 135, 135, 135, 135, 135] nodes 616 solutions 0
+partition [3, 3, 3, 6, 6] row counts [3, 3, 3, 5, 5] nodes 4 solutions 0
+partition [3, 4, 4, 5, 5] row counts [0, 0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 9, 9] row counts [0, 1, 1] nodes 1 solutions 0

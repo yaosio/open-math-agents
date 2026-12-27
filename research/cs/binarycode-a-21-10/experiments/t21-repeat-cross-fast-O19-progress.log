@@ -1,0 +1,4 @@
+PROFILE 1 T 9 W 22 nodes 88 parity 5 mod 0 sec 8.634e-05
+PROFILE 2 T 9 W 22 nodes 554 parity 23 mod 0 sec 0.000164077
+PROFILE 3 T 10 W 24 nodes 645 parity 28 mod 1 sec 0.000195845
+PROFILE 4 T 11 W 26 nodes 727 parity 32 mod 1 sec 0.000241744

@@ -1,0 +1,88 @@
+GEN T=21 n=17 m=4 exit=0 seconds=0
+KERNEL DONE T=21 n=17 m=4 kernels=59 assignments=19 expanded=66024 modular=0 sec=0.350515
+CHECK exit=0
+GEN T=21 n=17 m=3 exit=0 seconds=0
+KERNEL DONE T=21 n=17 m=3 kernels=27 assignments=13 expanded=11839 modular=0 sec=0.0599579
+CHECK exit=0
+GEN T=21 n=17 m=2 exit=0 seconds=0
+KERNEL DONE T=21 n=17 m=2 kernels=7 assignments=7 expanded=1181 modular=0 sec=0.00695801
+CHECK exit=0
+GEN T=21 n=17 m=1 exit=0 seconds=0
+KERNEL DONE T=21 n=17 m=1 kernels=1 assignments=1 expanded=18 modular=0 sec=0.000168103
+CHECK exit=0
+GEN T=21 n=16 m=5 exit=0 seconds=0
+MODPASS 21 OUA@K?@AI?G@Q?K?D??o?
+MODPASS 21 ORA@KaGOA?h?G???`?Go?
+MODPASS 21 OOY@KaGOA?i?G???a?Go?
+MODPASS 21 OOq@K?@CI?G@S?K?D??o?
+KERNEL DONE T=21 n=16 m=5 kernels=214 assignments=47 expanded=349405 modular=4 sec=1.72139
+CHECK exit=0
+GEN T=21 n=16 m=4 exit=0 seconds=0
+KERNEL DONE T=21 n=16 m=4 kernels=195 assignments=57 expanded=75036 modular=0 sec=0.378057
+CHECK exit=0
+GEN T=21 n=16 m=3 exit=0 seconds=0
+KERNEL DONE T=21 n=16 m=3 kernels=39 assignments=29 expanded=9058 modular=0 sec=0.0502288
+CHECK exit=0
+GEN T=21 n=16 m=2 exit=0 seconds=0
+KERNEL DONE T=21 n=16 m=2 kernels=8 assignments=7 expanded=336 modular=0 sec=0.00208959
+CHECK exit=0
+GEN T=21 n=16 m=1 exit=0 seconds=0
+KERNEL DONE T=21 n=16 m=1 kernels=1 assignments=1 expanded=4 modular=0 sec=8.7221e-05
+CHECK exit=0
+GEN T=21 n=15 m=6 exit=0 seconds=0
+KERNEL DONE T=21 n=15 m=6 kernels=880 assignments=119 expanded=468675 modular=0 sec=2.09081
+CHECK exit=0
+GEN T=21 n=15 m=5 exit=0 seconds=0
+KERNEL DONE T=21 n=15 m=5 kernels=1714 assignments=186 expanded=223136 modular=0 sec=0.935354
+CHECK exit=0
+GEN T=21 n=15 m=4 exit=0 seconds=0
+KERNEL DONE T=21 n=15 m=4 kernels=389 assignments=135 expanded=48075 modular=0 sec=0.243021
+CHECK exit=0
+GEN T=21 n=15 m=3 exit=0 seconds=0
+KERNEL DONE T=21 n=15 m=3 kernels=49 assignments=39 expanded=3577 modular=0 sec=0.0224895
+CHECK exit=0
+GEN T=21 n=15 m=2 exit=0 seconds=0
+KERNEL DONE T=21 n=15 m=2 kernels=7 assignments=9 expanded=138 modular=0 sec=0.000832429
+CHECK exit=0
+GEN T=21 n=15 m=1 exit=0 seconds=0
+KERNEL DONE T=21 n=15 m=1 kernels=1 assignments=1 expanded=1 modular=0 sec=7.4933e-05
+CHECK exit=0
+GEN T=21 n=14 m=7 exit=0 seconds=0
+KERNEL DONE T=21 n=14 m=7 kernels=3015 assignments=240 expanded=367079 modular=0 sec=1.32457
+CHECK exit=0
+GEN T=21 n=14 m=6 exit=0 seconds=0
+KERNEL DONE T=21 n=14 m=6 kernels=20840 assignments=508 expanded=317355 modular=0 sec=1.20187
+CHECK exit=0
+GEN T=21 n=14 m=5 exit=0 seconds=0
+KERNEL DONE T=21 n=14 m=5 kernels=4968 assignments=421 expanded=119563 modular=0 sec=0.504519
+CHECK exit=0
+GEN T=21 n=14 m=4 exit=0 seconds=0
+KERNEL DONE T=21 n=14 m=4 kernels=634 assignments=181 expanded=13502 modular=0 sec=0.0713072
+CHECK exit=0
+GEN T=21 n=14 m=3 exit=0 seconds=0
+KERNEL DONE T=21 n=14 m=3 kernels=56 assignments=34 expanded=788 modular=0 sec=0.0042713
+CHECK exit=0
+GEN T=21 n=14 m=2 exit=0 seconds=0
+KERNEL DONE T=21 n=14 m=2 kernels=7 assignments=3 expanded=19 modular=0 sec=0.000190997
+CHECK exit=0
+GEN T=21 n=13 m=8 exit=0 seconds=0
+KERNEL DONE T=21 n=13 m=8 kernels=8069 assignments=416 expanded=169751 modular=0 sec=0.549632
+CHECK exit=0
+GEN T=21 n=13 m=7 exit=0 seconds=0
+KERNEL DONE T=21 n=13 m=7 kernels=311249 assignments=986 expanded=275745 modular=0 sec=1.1682
+CHECK exit=0
+GEN T=21 n=13 m=6 exit=0 seconds=0
+KERNEL DONE T=21 n=13 m=6 kernels=85930 assignments=984 expanded=151260 modular=0 sec=0.57155
+CHECK exit=0
+GEN T=21 n=13 m=5 exit=0 seconds=0
+KERNEL DONE T=21 n=13 m=5 kernels=10098 assignments=480 expanded=28611 modular=0 sec=0.109929
+CHECK exit=0
+GEN T=21 n=13 m=4 exit=0 seconds=0
+KERNEL DONE T=21 n=13 m=4 kernels=883 assignments=133 expanded=2401 modular=0 sec=0.0137094
+CHECK exit=0
+GEN T=21 n=13 m=3 exit=0 seconds=0
+KERNEL DONE T=21 n=13 m=3 kernels=67 assignments=21 expanded=93 modular=0 sec=0.000621493
+CHECK exit=0
+GEN T=21 n=13 m=2 exit=0 seconds=0
+KERNEL DONE T=21 n=13 m=2 kernels=6 assignments=3 expanded=5 modular=0 sec=0.000111047
+CHECK exit=0

@@ -1,0 +1,89 @@
+length 3 norm 16 square True
+length 4 norm 17 square False
+length 5 norm 305 square False
+length 6 norm 20 square False
+length 7 norm 5713 square False
+length 8 norm 353 square False
+length 9 norm 6697 square False
+length 10 norm 369 square False
+length 11 norm 2009569 square False
+length 12 norm 388 square False
+length 13 norm 37688353 square False
+length 14 norm 6929 square False
+length 15 norm 144841 square False
+length 16 norm 123713 square False
+length 17 norm 13256092177 square False
+length 18 norm 6497 square False
+length 19 norm 248610630001 square False
+length 20 norm 136481 square False
+length 21 norm 51008161 square False
+surviving partitions [[3, 3, 3, 3, 3, 3, 3], [3, 3, 3, 6, 6], [3, 4, 4, 5, 5], [3, 9, 9]]
+partition [3, 3, 3, 3, 3, 3, 3] row counts [135, 135, 135, 135, 135, 135, 135] nodes 616 solutions 0
+partition [3, 3, 3, 3, 3, 6] row counts [31, 31, 31, 31, 31, 11] nodes 168 solutions 0
+partition [3, 3, 3, 3, 4, 5] row counts [0, 0, 0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 3, 3, 3, 9] row counts [9, 9, 9, 9, 7] nodes 64 solutions 12
+first {4: (-1, -1, 1, 1, 2), 0: (0, 3, -1, 3, -3), 1: (3, 0, 3, -1, -3), 2: (-1, 3, 0, -3, 3), 3: (3, -1, -3, 0, 3)}
+partition [3, 3, 3, 4, 4, 4] row counts [0, 0, 0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 3, 3, 4, 8] row counts [0, 0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 3, 3, 5, 7] row counts [0, 0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 3, 3, 6, 6] row counts [3, 3, 3, 5, 5] nodes 4 solutions 0
+partition [3, 3, 3, 12] row counts [1, 1, 1, 4] nodes 2 solutions 0
+partition [3, 3, 4, 4, 7] row counts [0, 0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 3, 4, 5, 6] row counts [0, 0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 3, 4, 11] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 3, 5, 5, 5] row counts [0, 0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 3, 5, 10] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 3, 6, 9] row counts [1, 1, 2, 3] nodes 2 solutions 0
+partition [3, 3, 7, 8] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 3, 15] row counts [0, 0, 1] nodes 1 solutions 0
+partition [3, 4, 4, 4, 6] row counts [0, 3, 3, 3, 1] nodes 1 solutions 0
+partition [3, 4, 4, 5, 5] row counts [0, 0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 4, 4, 10] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 4, 5, 9] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 4, 6, 8] row counts [0, 1, 1, 0] nodes 1 solutions 0
+partition [3, 4, 7, 7] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 4, 14] row counts [0, 0, 0] nodes 1 solutions 0
+partition [3, 5, 5, 8] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 5, 6, 7] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [3, 5, 13] row counts [0, 0, 0] nodes 1 solutions 0
+partition [3, 6, 6, 6] row counts [3, 6, 6, 6] nodes 13 solutions 3
+first {0: (0, -2, -2, 6), 1: (-1, -1, 4, 0), 2: (-1, 4, -1, 0), 3: (3, 0, 0, -1)}
+partition [3, 6, 12] row counts [1, 2, 3] nodes 4 solutions 1
+first {0: (0, 6, -4), 1: (3, -1, 0), 2: (-1, 0, 3)}
+partition [3, 7, 11] row counts [0, 0, 0] nodes 1 solutions 0
+partition [3, 8, 10] row counts [0, 0, 0] nodes 1 solutions 0
+partition [3, 9, 9] row counts [0, 1, 1] nodes 1 solutions 0
+partition [3, 18] row counts [0, 1] nodes 1 solutions 0
+partition [4, 4, 4, 4, 5] row counts [0, 0, 0, 0, 0] nodes 1 solutions 0
+partition [4, 4, 4, 9] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [4, 4, 5, 8] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [4, 4, 6, 7] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [4, 4, 13] row counts [0, 0, 0] nodes 1 solutions 0
+partition [4, 5, 5, 7] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [4, 5, 6, 6] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [4, 5, 12] row counts [0, 0, 0] nodes 1 solutions 0
+partition [4, 6, 11] row counts [0, 0, 0] nodes 1 solutions 0
+partition [4, 7, 10] row counts [0, 0, 0] nodes 1 solutions 0
+partition [4, 8, 9] row counts [0, 0, 0] nodes 1 solutions 0
+partition [4, 17] row counts [0, 0] nodes 1 solutions 0
+partition [5, 5, 5, 6] row counts [0, 0, 0, 0] nodes 1 solutions 0
+partition [5, 5, 11] row counts [0, 0, 0] nodes 1 solutions 0
+partition [5, 6, 10] row counts [0, 0, 0] nodes 1 solutions 0
+partition [5, 7, 9] row counts [0, 0, 0] nodes 1 solutions 0
+partition [5, 8, 8] row counts [0, 0, 0] nodes 1 solutions 0
+partition [5, 16] row counts [0, 0] nodes 1 solutions 0
+partition [6, 6, 9] row counts [2, 2, 3] nodes 9 solutions 3
+first {0: (-3, 2, 3), 1: (2, -3, 3), 2: (2, 2, -2)}
+partition [6, 7, 8] row counts [0, 0, 0] nodes 1 solutions 0
+partition [6, 15] row counts [1, 1] nodes 3 solutions 1
+first {0: (-3, 5), 1: (2, 0)}
+partition [7, 7, 7] row counts [1, 1, 1] nodes 4 solutions 1
+first {0: (4, -1, -1), 1: (-1, 4, -1), 2: (-1, -1, 4)}
+partition [7, 14] row counts [1, 1] nodes 3 solutions 1
+first {0: (4, -2), 1: (-1, 3)}
+partition [8, 13] row counts [0, 0] nodes 1 solutions 0
+partition [9, 12] row counts [1, 1] nodes 3 solutions 1
+first {0: (-2, 4), 1: (3, -1)}
+partition [10, 11] row counts [0, 0] nodes 1 solutions 0
+partition [21] row counts [1] nodes 2 solutions 1
+first {0: (2,)}

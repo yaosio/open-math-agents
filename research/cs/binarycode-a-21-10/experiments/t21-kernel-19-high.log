@@ -1,0 +1,6 @@
+KERNEL DONE T=19 n=18 m=2 kernels=4 assignments=3 expanded=1038 modular=0 sec=0.00453916
+KERNEL DONE T=19 n=18 m=3 kernels=11 assignments=6 expanded=3943 modular=0 sec=0.0166827
+KERNEL DONE T=19 n=18 m=4 kernels=35 assignments=7 expanded=7981 modular=0 sec=0.0341955
+KERNEL DONE T=19 n=19 m=2 kernels=3 assignments=1 expanded=311 modular=0 sec=0.00131945
+KERNEL DONE T=19 n=19 m=3 kernels=7 assignments=2 expanded=1153 modular=0 sec=0.00444338
+KERNEL DONE T=19 n=20 m=2 kernels=2 assignments=1 expanded=154 modular=0 sec=0.000771879
