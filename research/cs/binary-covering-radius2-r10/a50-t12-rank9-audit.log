@@ -1,0 +1,11 @@
+checked 50 cache 106 seconds 1.854578421000042
+checked 100 cache 125 seconds 2.1355099549982697
+checked 150 cache 223 seconds 3.371258011989994
+checked 200 cache 273 seconds 3.649935445995652
+checked 250 cache 281 seconds 3.7035184349952033
+checked 300 cache 337 seconds 4.012182791993837
+checked 350 cache 399 seconds 4.2195128519961145
+checked 400 cache 404 seconds 4.2322956129937666
+checked 450 cache 429 seconds 4.269036722995224
+checked 500 cache 433 seconds 4.2805138639960205
+PASS 539 all normalized classes {6: 253, 5: 279, 'parity': 1, 7: 6} seconds 6.4534668769920245

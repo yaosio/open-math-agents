@@ -1,0 +1,4 @@
+PASS 0 0 24 no nonnegative integral histogram
+PASS 0 1 24 no nonnegative integral histogram
+PASS 1 0 24 no nonnegative integral histogram
+PASS 1 1 24 no nonnegative integral histogram

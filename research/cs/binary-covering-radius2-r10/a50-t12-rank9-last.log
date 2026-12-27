@@ -1,0 +1,9 @@
+group types 59 labelled 4425 valid with <=1 coloop 3290
+PARITY {'zero': 0, 'groups': [8, 4], 'gamma': [0, 0, 1]}
+EXCLUDED {'zero': 1, 'groups': [5, 5, 1], 'gamma': [1, 0, 1, 0]} basis (1, 6, 10, 18, 34, 192, 320) d 7 time 1.7768649860081496
+EXCLUDED {'zero': 1, 'groups': [5, 5, 1], 'gamma': [1, 1, 0, 0]} basis (1, 6, 10, 18, 34, 192, 320) d 7 time 0.4791246070089983
+EXCLUDED {'zero': 1, 'groups': [7, 3, 1], 'gamma': [1, 0, 1, 0]} basis (1, 6, 10, 18, 34, 66, 130) d 7 time 0.73696186800953
+EXCLUDED {'zero': 3, 'groups': [5, 3, 1], 'gamma': [3, 0, 1, 0]} basis (1, 2, 4, 24, 40, 72, 136) d 7 time 0.06901805600500666
+EXCLUDED {'zero': 5, 'groups': [3, 3, 1], 'gamma': [5, 0, 1, 0]} basis (1, 2, 4, 8, 16, 96, 160) d 7 time 0.07094282700563781
+positive projection {'zero': 5, 'groups': [3, 3, 1], 'gamma': [5, 1, 0, 0]} dim 7 hist 1
+EXCLUDED {'zero': 5, 'groups': [3, 3, 1], 'gamma': [5, 1, 0, 0]} basis (1, 2, 4, 8, 16, 96, 768) d 7 time 0.2654129529983038

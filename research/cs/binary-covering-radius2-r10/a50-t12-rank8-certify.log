@@ -1,0 +1,2 @@
+group types 59 labelled 4425 valid with <=1 coloop 3290
+PASS 39 Counter({4: 24, 2: 13, 3: 2})

@@ -1,0 +1,40 @@
+PASS (0, (2, 2, 2, 2, 2, 2)) d 4 prefix 2 small lifts 20 large tests 80
+PASS (0, (3, 2, 2, 2, 1, 1, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (3, 3, 2, 2, 1, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (3, 3, 3, 2, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (3, 3, 3, 3)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (4, 2, 2, 1, 1, 1, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (4, 2, 2, 2, 2)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (4, 3, 2, 1, 1, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (4, 3, 3, 1, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (4, 4, 1, 1, 1, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (4, 4, 2, 2)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (4, 4, 4)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (5, 2, 2, 1, 1, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (5, 3, 2, 1, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (5, 3, 3, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (6, 2, 1, 1, 1, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (0, (6, 2, 2, 2)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (1, (2, 2, 2, 2, 1, 1, 1)) d 4 prefix 2 small lifts 20 large tests 80
+PASS (1, (3, 2, 2, 2, 1, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (1, (3, 3, 1, 1, 1, 1, 1)) d 3 prefix 1 small lifts 5 large tests 5
+PASS (1, (3, 3, 2, 2, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (1, (4, 2, 2, 1, 1, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (1, (4, 3, 2, 1, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (1, (4, 3, 3, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (1, (5, 1, 1, 1, 1, 1, 1)) d 3 prefix 1 small lifts 5 large tests 5
+PASS (1, (5, 2, 2, 1, 1)) d 4 prefix 1 small lifts 29 large tests 112
+PASS (2, (2, 2, 2, 1, 1, 1, 1)) d 2 prefix 1 small lifts 0 large tests 0
+PASS (2, (2, 2, 2, 2, 2)) d 2 prefix 1 small lifts 0 large tests 0
+PASS (2, (3, 2, 2, 1, 1, 1)) d 2 prefix 1 small lifts 0 large tests 0
+PASS (2, (3, 3, 2, 1, 1)) d 2 prefix 1 small lifts 0 large tests 0
+PASS (2, (3, 3, 3, 1)) d 2 prefix 1 small lifts 0 large tests 0
+PASS (2, (4, 2, 1, 1, 1, 1)) d 2 prefix 1 small lifts 0 large tests 0
+PASS (2, (4, 2, 2, 2)) d 2 prefix 1 small lifts 0 large tests 0
+PASS (3, (2, 2, 2, 1, 1, 1)) d 2 prefix 1 small lifts 0 large tests 0
+PASS (3, (3, 1, 1, 1, 1, 1, 1)) d 2 prefix 1 small lifts 0 large tests 0
+PASS (3, (3, 2, 2, 1, 1)) d 2 prefix 1 small lifts 0 large tests 0
+PASS (4, (2, 2, 1, 1, 1, 1)) d 2 prefix 1 small lifts 0 large tests 0
+PASS (4, (2, 2, 2, 2)) d 2 prefix 1 small lifts 0 large tests 0
+PASS (5, (1, 1, 1, 1, 1, 1, 1)) d 2 prefix 1 small lifts 0 large tests 0
+PASS 39 complete groups 13 distinct certificates {'prefix': 41, 'extensions': 688, 'tests': 2634}
