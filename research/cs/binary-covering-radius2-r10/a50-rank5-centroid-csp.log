@@ -1,0 +1,8 @@
+profile 0 vars 93 gauge 29 domain sizes [12, 12, 12, 12, 4, 4, 4, 12, 4, 4, 4, 12, 4, 4, 4, 12, 4, 4, 4, 12, 4, 4, 4, 12, 4, 4, 4, 4, 12, 12, 12]
+result 0 nodes 6229 prune 3968 leaves 0 free histogram Counter()
+profile 1 vars 89 gauge 29 domain sizes [12, 4, 16, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 16, 7, 12]
+result 1 nodes 37 prune 28 leaves 0 free histogram Counter()
+profile 2 vars 89 gauge 29 domain sizes [12, 5, 2, 4, 4, 5, 2, 4, 4, 5, 2, 4, 4, 13, 12, 13, 12, 4, 4, 5, 2, 4, 4, 5, 2, 4, 4, 5, 2, 4, 12]
+result 2 nodes 7 prune 4 leaves 0 free histogram Counter()
+profile 3 vars 85 gauge 29 domain sizes [4, 4, 4, 12, 4, 4, 2, 10, 5, 5, 3, 10, 5, 5, 3, 10, 5, 5, 3, 10, 5, 5, 3, 12, 4, 4, 2, 7, 4, 4, 4]
+result 3 nodes 107 prune 44 leaves 0 free histogram Counter()
