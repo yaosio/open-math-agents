@@ -1,0 +1,2 @@
+idx 5000 counts arf:632 clique:968 degree:1 rank_deficient:3399  patterns 103721 nodes 7478 sec 0.380573
+DONE 5000 arf:632 clique:968 degree:1 rank_deficient:3399  ranks 14:7 16:338 18:3054 20:1601  patterns 103721 nodes 7478 sec 0.380679

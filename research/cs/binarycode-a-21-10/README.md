@@ -39,3 +39,5 @@ The whole 20-near-pair family is impossible, including repeated agreement coordi
 
 ## Subsequent singleton graph campaign
 All 12–20 near-complement pair counts have been excluded. With 11 near pairs, six of eight residual (distance-18 count, distance-16 count) cases are now excluded, including all 800 g21e31, 1340 g19e27 and 73 g17e24 graphs. Exact integer certificates and independent replay in `notes/SINGLETON-GRAPH-CERTIFICATES.md`. The two remaining t=11 cases have 30 or 29 distance-16 edges on 21 singleton vertices. A degree-three star forces a not-all-equal constraint on every coordinate; saturated odd cycles force exact balanced coordinate splits. These are universal necessary conditions, not a solution of the entire 43-word question.
+
+The p30 residual graph case is now fully excluded: 32,395 canonical graph types, 5,096,955 allowed coordinate patterns independently enumerated, 32,394 exact LP dual certificates and the last graph excluded by a five-box integer certificate; all replayed. Seven of eight t=11 categories now closed. See notes/SINGLETON-GRAPH-CERTIFICATES.md.
