@@ -1,0 +1,34 @@
+# Exact exclusion of ternary-excess repairs supported in any affine flat of dimension <=5
+
+This is a scoped exclusion about the known seven-hole 50-point seed, not a global nonexistence result.
+
+For any 50-point set A (even if it fails coverage), let r(d)=m_d−1 at d!=0 and r(0)=0. The same F3 group-algebra identity r*r=2r+2J holds, and sum r=202. Its nontrivial Fourier coefficients modulo3 are therefore 0 or2. In fact, 2*rhat(u)=What_A(u)^2 mod3. Fix the known seed and let g(u)=+1 if its Walsh coefficient is divisible by3, and −1 otherwise, changing g(0) to +1 harmlessly. A difference Delta in excess residues of any two size50 sets satisfies Deltahat(0)=0 and Deltahat(u) is either0 or −g(u) mod3 for each nonzero u.
+
+## Same mod3 residue: seven 2D certificates
+The seed's least nonnegative residue E has mass118, so a basis with identical residual residue must have r=E+3K, K>=0 with total28. For any pair a,b of independent characters both orthogonal to the candidate's centroid, if Ehat at a,b,a+b is0 mod3, then cap16 and centroid-zero-on-character force the three Walsh magnitudes to be6. Hence the corresponding true r Fourier coefficients all equal −6. Direct Fourier inversion on the two-dimensional character subspace forces the projected r masses (at labels00,10,01,11) to be (46,52,52,52). If any projected E residue mass exceeds its respective true mass, or has the wrong congruence modulo3, no such candidate exists.
+
+Seven explicit pairs cover all 1024 possible centroids, not just centroid0. Their residual cells include e.g. (28,16,58,16), forcing a negative K cell. The seven are (14,85), (165,372), (171,609), (378,623), (479,708), (14,388), (14,465). Independent direct cell-sum checker verifies every pair and completeness. Thus all possible bases with the same mod3 residual as the seed are ruled out regardless of the actual A.
+
+## Affine support of Delta
+If Delta is supported on a residual affine flat Q=y+H of dimension k, its Fourier transform on each character coset x+H^orth is a constant times the phase (-1)^(u·y). Therefore a nonzero mode is possible only if g on that coset is exactly an affine sign with slope y; the coset containing zero is unusable. In ordinary (integer) Fourier transform of g, write F(v). Then the required restricted magnitude implies sum_{v in Q}|F(v)|>=1024, with an appropriate signed sum equal ±1024. The actual spectrum has eight entries of magnitude154, forty of106, twenty-four of102, and the others ≤26 (640 of2, 280 of22,32 of26). Thus k<=2 is impossible; k=3 requires at least four magnitude154 entries. All 546 eligible 3-flats reduce to one magnitude survivor and no usable modes.
+
+For k=4, at least five high (>26) entries are needed. Enumerating independent four high points and extending by a fifth (or the localized rank3 case where the other layer has only low entries) gives 50,905 magnitude survivors, of which exactly301 flats possess one usable mode each. A distinct independent replay generates all five-element high subsets, then tests actual g restriction directly on every coset: identical 301 flats/modes. Of these, 111 are illegal because Delta(0) is nonzero, and the other190 are all refuted by exact projected residue marginal certs of the kind above. The proofs cover all candidate centroids.
+
+## Structured extension to k=5
+Instead of enumerating all affine 5-flats Q in residual space, enumerate the allowed 5-dimensional affine flats C in the character space (C=x+H^orth). The seed's U=span of high-multiplicity directions has dimension6; use coordinates (y,z) in F2^6×F2^4 for characters, first six coordinates restriction to U. Independently derived g truth table has affine z-fibres for each y!=0, with six possible slopes (0,3,2,5,13,9), counts28 and7 each. Only y=0 has a nonaffine fibre.
+
+Any C projects to an affine p-flat P in F2^6, with kernel K≤F2^4 of dim k0=5−p. Choose a fixed complement of K. Each C is the graph modulo K of an affine map on P to that complement. For y!=0, restrict its known affine z-fibre slope to K; this must be common across P. At y=0, if present, enumerate the nonzero intercept cosets and test consistency with that common slope (exclude zero character). For the remaining affine map coefficients and the required affine output function on P, all constraints are linear over GF2. Gaussian elimination enumerates every permitted map, and its direct affine slope determines the residual support coset Q. Thus an exhaustive list is obtained without scanning billions of flats. On k=4 the same independent structured generator gives the exact 301 modes found by the direct Fourier method.
+
+For k=5 there are 7,026 consistent systems, 79,795 modes in 61,328 distinct support flats. Each contains at most six modes. Enumerate every nonempty subset of their prescribed Fourier changes; for k=5 the inverse mode has entries g(x)*(-1)^(x·q) (32=2 mod3). Exactly 99,400 possibilities, 29,955 illegal at direction0 and all other69,445 refuted by 2D projected-residue certificates covering every possible centroid. 69,444 pass through the previously learned certificate pool, only one needs a new search. Runtime 1.115s for the final exact lift (excluding catalogue generation). Independent checker reconstructs each flat's annihilator, tests every actual sign restriction, independently computes all four projected residue cell sums and verifies every centroid is covered; all 61,328 flats, 79,795 modes, and 99,400 alternatives match. No survivors.
+
+This proves a 50-point basis requires its ternary excess residue change from this seven-hole seed to have affine span at least6. It does not say the *point* changes have that span, and is not a global exclusion. All exact source included; large intermediate catalogues and proof files are reproducible by listed scripts instead of stored. See a50_mod3_seed_structured_flats.py, a50_mod3_seed_structured_modes.py, a50_mod3_seed_structured5_lift.cpp, verify_a50_mod3_seed_structured5.cpp. Ordinary exact math/computation, not Lean.
+
+Reproduce rank5 from this directory:
+  python a50_mod3_seed_structured_modes.py 5
+  python a50_mod3_seed_structured5_input.py > a50-mod3-seed-structured5-lift.in
+  g++ -O3 a50_mod3_seed_structured5_lift.cpp -o /tmp/lift5
+  /tmp/lift5 < a50-mod3-seed-structured5-lift.in > a50-mod3-seed-structured5-lift.out
+  g++ -O3 verify_a50_mod3_seed_structured5.cpp -o /tmp/audit5
+  /tmp/audit5 a50-mod3-seed-structured5-lift.out < a50-mod3-seed-structured5-lift.in
+
+The structured-g JSON is regenerated from the supplied seed by choosing the indicated six high-multiplicity span basis vectors plus four complement vectors and evaluating all 1024 signs. The independent rank4 mode generator output/certs, seed 2D certificates, and sign table are included. User-facing timings are local physical CPU wall time, not an apples-to-apples comparison with published work.

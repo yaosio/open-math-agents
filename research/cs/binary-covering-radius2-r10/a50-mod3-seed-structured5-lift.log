@@ -1,0 +1,8 @@
+initial planes 236
+flats 10000 candidates 19384 ill 19004 mass 0 old 380 fresh 0 live 0 pool 236 tests 24465
+flats 20000 candidates 36286 ill 29955 mass 0 old 6331 fresh 0 live 0 pool 236 tests 228870
+flats 30000 candidates 51914 ill 29955 mass 0 old 21959 fresh 0 live 0 pool 236 tests 864083
+flats 40000 candidates 67172 ill 29955 mass 0 old 37217 fresh 0 live 0 pool 236 tests 1404015
+flats 50000 candidates 81744 ill 29955 mass 0 old 51788 fresh 1 live 0 pool 434 tests 1882355
+flats 60000 candidates 97188 ill 29955 mass 0 old 67232 fresh 1 live 0 pool 434 tests 2399251
+DONE flats 61328 candidates 99400 ill 29955 mass 0 old 69444 fresh 1 live 0 pool 434 tests 2470349
