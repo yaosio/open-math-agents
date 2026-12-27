@@ -1,0 +1,4 @@
+sigma 1 cells 30 nodes 11 colors 0 linear 0
+sigma 2 cells 30 nodes 7 colors 0 linear 0
+sigma 3 cells 30 nodes 6 colors 0 linear 0
+total nodes 24 maxfree 0

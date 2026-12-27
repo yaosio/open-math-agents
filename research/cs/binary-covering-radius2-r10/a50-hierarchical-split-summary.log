@@ -1,0 +1,12 @@
+stage 7 near deficit 6 walsh 0 trial 0
+stage 7 near deficit 5 walsh 0 trial 1
+stage 6 near deficit 1 walsh 0 trial 7
+stage 7 near deficit 4 walsh 0 trial 19
+stage 7 near deficit 3 walsh 0 trial 90
+stage 4 valid 100 best failed 9999
+stage 5 valid 100 best failed 9999
+stage 6 valid 97 best failed 1
+stage 7 valid 0 best failed 3
+stage 8 valid 0 best failed 9999
+stage 9 valid 0 best failed 9999
+stage 10 valid 0 best failed 9999
