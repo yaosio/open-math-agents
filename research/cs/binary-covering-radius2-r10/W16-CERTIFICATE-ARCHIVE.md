@@ -1,0 +1,40 @@
+Exact W16 residual root43/44/49 certificate and orbit tables: 37 files, 1686761 compressed bytes, SHA256 aac201daa03b20581ef980ec2323e840fed50431e39866c885e87e52740be349.
+Reconstruct with `cat W16-cert-part*.base64 | base64 -d > W16-cert.tar.gz`; check hash, then `tar -xzf W16-cert.tar.gz` in research directory.
+Contents:
+- a50-t10-rank8-W16-smallS4-43-10.out
+- a50-t10-rank8-W16-smallS4-43-4.out
+- a50-t10-rank8-W16-smallS4-43-6.out
+- a50-t10-rank8-W16-smallS4-43-8.out
+- a50-t10-rank8-W16-smallS4-44-10.out
+- a50-t10-rank8-W16-smallS4-44-4.out
+- a50-t10-rank8-W16-smallS4-44-6.out
+- a50-t10-rank8-W16-smallS4-44-8.out
+- a50-t10-rank8-W16-smallS4-49-10.out
+- a50-t10-rank8-W16-smallS4-49-4.out
+- a50-t10-rank8-W16-smallS4-49-6.out
+- a50-t10-rank8-W16-smallS4-49-8.out
+- a50-t10-rank8-W16-smallS4-extend.log
+- a50-t10-rank8-W16-smallS4-r43-extend-audit.log
+- a50-t10-rank8-W16-smallS4-r43-screen3-audit.log
+- a50-t10-rank8-W16-smallS4-r43-screen3-full.out
+- a50-t10-rank8-W16-smallS4-r43-screen3-resume.log
+- a50-t10-rank8-W16-smallS4-r43-screen3-resume.out
+- a50-t10-rank8-W16-smallS4-r43-screen3.log
+- a50-t10-rank8-W16-smallS4-r43-screen3.out
+- a50-t10-rank8-W16-smallS4-r43-screen4-audit.log
+- a50-t10-rank8-W16-smallS4-r43-screen4.log
+- a50-t10-rank8-W16-smallS4-r43-screen4.out
+- a50-t10-rank8-W16-smallS4-r43-screen5-audit.log
+- a50-t10-rank8-W16-smallS4-r43-screen5.log
+- a50-t10-rank8-W16-smallS4-r43-screen5.out
+- a50-t10-rank8-W16-smallS4-r44-extend-audit.log
+- a50-t10-rank8-W16-smallS4-r44-screen3-audit.log
+- a50-t10-rank8-W16-smallS4-r44-screen3.log
+- a50-t10-rank8-W16-smallS4-r44-screen3.out
+- a50-t10-rank8-W16-smallS4-r44-screen4-audit.log
+- a50-t10-rank8-W16-smallS4-r44-screen4.log
+- a50-t10-rank8-W16-smallS4-r44-screen4.out
+- a50-t10-rank8-W16-smallS4-r49-extend-audit.log
+- a50-t10-rank8-W16-smallS4-r49-screen3-audit.log
+- a50-t10-rank8-W16-smallS4-r49-screen3.log
+- a50-t10-rank8-W16-smallS4-r49-screen3.out
