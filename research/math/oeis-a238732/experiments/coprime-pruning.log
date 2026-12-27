@@ -1,0 +1,2 @@
+N=1000000 all=2925275 coprime=1872272 non-square-adjacent=1863100 boundary=1834711 checked=1834711 probes=2803970 seconds=0.189157
+N=10000000 all=39554858 coprime=25077756 non-square-adjacent=25035291 boundary=24929757 checked=24929757 probes=40182776 seconds=3.06417

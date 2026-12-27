@@ -1,0 +1,2 @@
+N 1000 all pairs 497503 residual pairs 339 seconds 1.2876503399893409
+N=1000 mode=1 gapmax=20 gaps=47 gap_width_pairs=109 cases=339 checks=160 probes=208 seconds=2.9755e-05

@@ -1,0 +1,3 @@
+N=1000000 jump=0 maxgap=114 widths_covered=2925275 width_checks=2925275 band_probes=4483148 lowest_band_successes=2122026 failures=0 seconds=0.0468752
+N=1000000 jump=1 maxgap=114 widths_covered=2925275 width_checks=2416732 band_probes=8397340 lowest_band_successes=0 failures=0 seconds=0.0432905
+N=10000000 jump=1 maxgap=154 widths_covered=39554858 width_checks=31612318 band_probes=118638391 lowest_band_successes=0 failures=0 seconds=0.639043

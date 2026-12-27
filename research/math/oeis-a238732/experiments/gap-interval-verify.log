@@ -1,0 +1,4 @@
+N=1000000 mode=0 gapmax=114 gaps=48636 gap_width_pairs=288988 cases=2925275 checks=2925275 probes=4483148 seconds=0.0392661
+N=1000000 mode=1 gapmax=114 gaps=48636 gap_width_pairs=288988 cases=2925275 checks=751774 probes=1417047 seconds=0.0221918
+N=1000000 mode=2 gapmax=114 gaps=48636 gap_width_pairs=288988 cases=2925275 checks=771938 probes=2936789 seconds=0.0136251
+N=10000000 mode=1 gapmax=154 gaps=446990 gap_width_pairs=3182845 cases=39554858 checks=9221692 probes=19105316 seconds=0.316351
