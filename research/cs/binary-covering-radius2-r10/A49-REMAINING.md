@@ -64,3 +64,6 @@ All 18/31 cross multiplicities≥7 impossible (a49-18-general-X7-closure.md). Us
 
 ## 03:10 UTC S30 now eight histograms
 Energy102 requires every X6 span excess≤24, via two quotient roots and omitted-vertex refinement (a49-18-X6-L25-E102.md). With E≤110 span excess≤25 general result, the S30 list has eight histograms, exact graph v11.
+
+## 03:14 UTC broad plane-packing reductions
+All r6 affine rank3 ruled out; repeated rectangle edges now disjoint doubled K4s. Generalized theorem and exact type-packed degree checks in rectangle-plane-packing-lemma.md and a49_general_plane_pack_filter.py. Remaining nonzero-centroid support histogram counts S18≤96, S22≤71, S26≤41; S30≤7. These are necessary profiles, not actual feasible bases.
