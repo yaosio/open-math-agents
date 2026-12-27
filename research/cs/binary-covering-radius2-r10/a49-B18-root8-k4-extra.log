@@ -1,0 +1,45 @@
+PROFILE 88 label 0 nodes 902 inverse leaves 8 valid 0 sec 2.8893e-05
+PROFILE 89 label 0 nodes 38915 inverse leaves 488 valid 0 sec 0.00202908
+PROFILE 90 label 0 nodes 319430 inverse leaves 3927 valid 0 sec 0.00352815
+PROFILE 91 label 0 nodes 460843 inverse leaves 5960 valid 0 sec 0.00468627
+PROFILE 92 label 0 nodes 460843 inverse leaves 5960 valid 0 sec 0.00452025
+PROFILE 93 label 0 nodes 1038113 inverse leaves 13496 valid 0 sec 0.00899806
+PROFILE 94 label 0 nodes 2525639 inverse leaves 29443 valid 0 sec 0.0279134
+PROFILE 95 label 0 nodes 2297281 inverse leaves 27917 valid 0 sec 0.0247676
+KEEP 2,1,1,4,2,2,2,1,2,2,2,1,1,3,3,2,
+KEEP 2,1,2,2,1,4,2,1,2,2,1,3,2,1,3,2,
+KEEP 2,1,2,2,2,2,1,3,1,4,2,1,2,1,3,2,
+KEEP 1,3,3,1,3,1,1,2,3,1,1,2,1,2,2,4,
+PROFILE 96 label 0 nodes 2297281 inverse leaves 27932 valid 4 sec 0.0243758
+PROFILE 97 label 0 nodes 3755048 inverse leaves 44952 valid 0 sec 0.0365327
+KEEP 3,1,1,2,1,2,2,3,1,4,2,1,2,1,3,2,
+KEEP 3,1,1,2,1,2,2,3,2,3,2,1,2,1,2,3,
+PROFILE 98 label 0 nodes 4147062 inverse leaves 51017 valid 2 sec 0.0465902
+PROFILE 99 label 0 nodes 6128388 inverse leaves 73548 valid 0 sec 0.0614546
+PROFILE 100 label 0 nodes 7483289 inverse leaves 92972 valid 0 sec 0.0757923
+KEEP 3,1,1,4,1,2,2,1,1,2,2,1,2,3,3,2,
+KEEP 2,2,2,2,2,2,1,2,2,2,1,2,1,2,4,2,
+KEEP 2,3,2,2,1,2,2,1,1,2,2,1,3,1,2,4,
+KEEP 3,2,1,3,1,2,2,1,1,2,2,1,2,2,3,3,
+KEEP 2,2,2,2,2,1,2,2,2,1,2,2,1,4,2,2,
+KEEP 2,2,3,2,1,2,2,1,1,2,2,1,3,2,1,4,
+KEEP 3,1,2,3,1,2,2,1,1,2,2,1,2,3,2,3,
+KEEP 1,3,3,1,3,1,1,2,3,1,1,2,1,2,2,4,
+PROFILE 101 label 0 nodes 7483289 inverse leaves 92972 valid 8 sec 0.0696831
+KEEP 3,1,1,2,1,2,2,3,1,4,2,1,2,1,3,2,
+PROFILE 102 label 0 nodes 13516240 inverse leaves 169052 valid 1 sec 0.143091
+KEEP 2,2,2,1,2,1,1,4,2,2,2,2,2,2,2,2,
+KEEP 3,1,1,2,1,2,2,3,3,1,1,3,1,3,3,1,
+PROFILE 103 label 0 nodes 9105639 inverse leaves 111657 valid 2 sec 0.0831113
+KEEP 3,1,1,2,1,2,2,3,1,4,2,1,2,1,3,2,
+KEEP 3,1,1,2,1,2,2,3,1,3,3,1,2,2,2,2,
+KEEP 3,1,1,2,1,2,2,3,1,2,4,1,2,3,1,2,
+KEEP 3,1,1,2,1,2,2,3,1,3,2,2,3,1,2,2,
+KEEP 3,1,1,2,1,2,2,3,1,2,3,2,3,2,1,2,
+KEEP 2,2,2,1,2,1,1,4,2,2,2,2,2,2,2,2,
+KEEP 3,1,1,2,1,2,2,3,2,3,2,1,2,1,2,3,
+KEEP 3,1,1,2,1,2,2,3,2,2,3,1,2,2,1,3,
+KEEP 3,1,1,2,1,2,2,3,1,2,2,3,4,1,1,2,
+KEEP 3,1,1,2,1,2,2,3,2,2,2,2,3,1,1,3,
+KEEP 3,1,1,2,1,2,2,3,3,2,2,1,2,1,1,4,
+PROFILE 104 label 0 nodes 15327389 inverse leaves 189962 valid 11 sec 0.161814
