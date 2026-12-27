@@ -1,0 +1,27 @@
+m=200 n_candidates=229864
+m=205 n_candidates=229564
+m=210 n_candidates=0
+m=215 n_candidates=0
+m=220 n_candidates=0
+m=225 n_candidates=0
+m=230 n_candidates=0
+m=235 n_candidates=0
+m=240 n_candidates=0
+m=245 n_candidates=0
+m=250 n_candidates=0
+m=255 n_candidates=0
+m=260 n_candidates=0
+m=265 n_candidates=0
+m=270 n_candidates=0
+m=275 n_candidates=0
+m=280 n_candidates=0
+m=281 n_candidates=0
+N=2400000000000 B=51938709 total=1837375 top=1837375 other=0 intervalChecks=573975 topChecks=573975 otherChecks=0 seconds=1.79711
+m=180 n_candidates=475555
+m=185 n_candidates=1094362
+m=190 n_candidates=460560
+m=195 n_candidates=460208
+m=200 n_candidates=229864
+m=205 n_candidates=229564
+m=209 n_candidates=57324
+N=2400000000000 B=44793069 total=16087102 top=16087102 other=0 intervalChecks=1754885 topChecks=1754885 otherChecks=0 seconds=5.70942

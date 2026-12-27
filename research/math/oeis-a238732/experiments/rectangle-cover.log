@@ -1,0 +1,4 @@
+N=1000000 small=0 cases=2925275 checks=751774 probes=1417047 multi=0 widthupdates=751774 sec=0.0269825
+N=1000000 small=3 cases=2925275 checks=654253 probes=1836871 multi=66917 widthupdates=769150 sec=0.0204631
+N=1000000 small=20 cases=2925275 checks=657080 probes=2036999 multi=66912 widthupdates=771960 sec=0.0179636
+N=10000000 small=3 cases=39554858 checks=8046620 probes=24807098 multi=742682 widthupdates=9423282 sec=0.25742

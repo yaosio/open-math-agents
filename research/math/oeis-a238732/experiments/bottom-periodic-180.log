@@ -1,0 +1,8 @@
+m=180 n_candidates=475555
+m=185 n_candidates=1094362
+m=190 n_candidates=460560
+m=195 n_candidates=460208
+m=200 n_candidates=229864
+m=205 n_candidates=229564
+m=209 n_candidates=57324
+N=2400000000000 B=44793069 total=16087102 top=16087102 other=0 intervalChecks=1754885 topChecks=1754885 otherChecks=0 seconds=5.42745
