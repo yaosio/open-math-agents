@@ -1,0 +1,11 @@
+root 23 w 4 a 0 b 2 K 3 total 5152 eligible 5152 bad 5152 caps 4
+root 23 w 4 a 1 b 1 K 3 total 12932 eligible 12932 bad 12932 caps 0
+root 23 w 4 a 2 b 0 K 3 total 10408 eligible 10408 bad 10408 caps 1
+root 23 w 4 a 2 b 2 K 3 total 36825 eligible 36825 bad 36825 caps 3
+root 23 w 4 a 3 b 1 K 3 total 30247 eligible 30247 bad 30247 caps 0
+root 23 w 4 a 4 b 0 K 3 total 10408 eligible 10408 bad 10408 caps 0
+root 23 w 4 a 4 b 2 K 3 total 36825 eligible 36825 bad 36825 caps 1
+root 23 w 4 a 5 b 1 K 3 total 12932 eligible 12932 bad 12932 caps 0
+root 23 w 4 a 6 b 0 K 3 total 1500 eligible 1500 bad 1500 caps 5
+root 23 w 4 a 6 b 2 K 3 total 5152 eligible 5152 bad 5152 caps 0
+root 23 w 6 a 0 b 2 K 3 total 8760 eligible 8760 bad 8760 caps 10

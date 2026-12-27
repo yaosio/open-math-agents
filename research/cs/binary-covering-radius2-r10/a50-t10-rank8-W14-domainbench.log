@@ -1,0 +1,5 @@
+root 23 w 4 a 3 b 1 K 3 total 5001 eligible 5000 bad 5000 caps 0
+/tmp/rW14dbase CPU 3.209206 elapsed 3.2170347870123805 sha e066d7a7562417c18ae0a8a73c4ea931d207293fff8c2c6eddad04dc95c5888a
+root 23 w 4 a 3 b 1 K 3 total 5001 eligible 5000 bad 5000 caps 0
+/tmp/rW14dfast CPU 2.4277929999999994 elapsed 2.4692627909971634 sha e066d7a7562417c18ae0a8a73c4ea931d207293fff8c2c6eddad04dc95c5888a
+identical full output
