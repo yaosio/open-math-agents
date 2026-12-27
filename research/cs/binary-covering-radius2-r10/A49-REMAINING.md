@@ -61,3 +61,6 @@ Tight low-slack X6 quotient/extension theorem and heavy graph degrees exclude r6
 
 ## 03:04 UTC stronger global overlap restriction
 All 18/31 cross multiplicities≥7 impossible (a49-18-general-X7-closure.md). User-targeted nonzero support branches left S18=150, S22=95, S26=52 histogram candidates from cap6; S30 reduced to9 by additional plane/centroid and L≥27 quotient obstructions. Still no stronger whole-problem bound than48–50.
+
+## 03:10 UTC S30 now eight histograms
+Energy102 requires every X6 span excess≤24, via two quotient roots and omitted-vertex refinement (a49-18-X6-L25-E102.md). With E≤110 span excess≤25 general result, the S30 list has eight histograms, exact graph v11.
