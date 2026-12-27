@@ -1,0 +1,40 @@
+# Complete exclusion of zero-centroid 18/31 under established cap13
+
+Ordinary exact proof from the established global cap13 and cap10 pair-multiplicity bounds, earlier necessary Fourier/rectangle inequalities, and exact integer certificates. This completes the B-centroid-zero half of 18/31, not the nonzero-centroid half or the remaining conditional cap11 19/30 split. No new unconditional column lower bound beyond48 yet.
+
+Proof dependency chain:
+- a49-18-rectangle-plane-obstruction.md: exact histogram and affine-plane incidence constraints.
+- a49-18-zero-centroid-final-eleven.md: exact 80+11+11 Farkas certificates and independent verifier, only eleven S18 histograms, T contains normalized0, e(B)=0/2.
+- a49-18-final-C-shapes.md: exact defect upper bounds, local Y exceptional-site geometry, incidence and pair-rectangle budgets; all histograms except hist4 closed, including certified C²≥56 needed for hist6.
+
+The last histogram has e values 1×13, 3×2, 4×3, 5×3. Thus S18 has 13 D=0, two D=1, three D=2 sites. Denote by P the five strictly positive D sites in S. D outside S consists of three sites each D=2 (cross representation multiplicity5). Total T*B rectangle budget is (154+46)/4=50. Let E_D be internal rectangle edges between these three outside-D sites; E_C internal rectangle edges among exterior C sites outside B. Only three cases remain:
+ - e(B)=0, exterior C partition (2,2,2);
+ - e(B)=2, exterior C partition (2,2,2) or (2,2,1,1).
+Since e has no value2, if e(B)=2 then |B∩S|=2, those two sites have e=1, and D(B)=0. Otherwise B is disjoint from all excess. In every case B contains no D-positive sites.
+
+Exact norm lower bounds C²≥64 when e(B)=0 and C²≥62 when e(B)=2 follow from two integer Farkas certificates a49-18-hist4-C2lower-certs.json (reject C²≤62 or≤60; squared mass C even). Defect-wedge equality gives C²=60+E_D−E_C for partition(2,2,2), or 56+E_D−E_C for (2,2,1,1). Each edge between the three outside D sites has capacity2, hence E_D≤6.
+
+## Cases with E_C≤2
+For a C=2 exterior c, Y_c=S∩(T+c) has size5. Bad pairs in Y_c are pairs with difference d such that c+d is another exterior C site; their number is the internal rectangle incident degree. Every y∈Y with at most one incident bad pair has D(y)≥1. Hence if the bad pairs form a matching, Y=P. When there are three C=2 centers and E_C≤2, at least two have this property: E_C0 or1 trivial; two parallel edges form two disjoint pairs at their endpoints, or two distinct edges incident to at most one common center. The (2,2,1,1) partition has E_C=0 by norm lower bound and E_D≤6, so its two C=2 centers both have Y=P.
+
+### Partition (2,2,1,1), E_C=0
+For two such exterior centers c1,c2, T contains P+c1 and P+c2, and B contains D(P)+c1 and D(P)+c2 (nonzero differences D(P)), because no bad pairs. Their difference g is not in D(P), so T copies disjoint. If P affine rank3, its D(P) is the seven nonzero directions of its 3-space, and c1,c2 lie in distinct cosets; B has two seven-point subsets there and T two five-point subsets, giving shared pair product at least 6·2·C(5,2)=120. If P rank4 Sidon, m_{D(P)}(d)=3 for every one of its ten directions (normalize P={0,e1,e2,e3,e4}); T contributes at least2 each from its disjoint P copies, and a single B translate contributes3 each, giving60. Both exceed50.
+
+### Partition (2,2,2), E_C≤2
+For two exterior centers with Y=P, normalize c1=0, c2=g, third center h. Then T contains P∪(P+g), B contains (D(P)−{g,h}) ∪ [g+(D(P)−{g,g+h})]. Also E_C=m_P(g)+m_P(h)+m_P(g+h)≤2, since these are exactly all three internal edge multiplicities. Normalize the two possible affine shapes of P: rank3 {0,1,2,3,4}, rank4 {0,1,2,4,8}. Enumerate g in their span or one new independent direction, then h within the expanded span or one further independent direction. The exact small check a49-18-final-two-Y-check.py computes the lower shared pair rectangle product. Only surviving configurations (budget≤50) are rank3 with g one of the three directions of its plane Q (1,2,3), h outside the 3-space, E_C=2. Thus B contains the six points L3\{0,g} and T contains Q∪{v,v+g}, size6, in the corresponding cosets (relative coordinates). Their cross pair counts at the two positions of L3 missing from T are both6. Those positions do not belong to P. Since B and T have at least this many representations, cross count≥6 there. But a position outside P has r≤5: the only S positive-D positions are exactly P. Contradiction. (If P's affine coset is translated, the argument is identical in relative coordinates.)
+This closes the e(B)=0 case, as E_C≤E_D−4≤2, and also all such e(B)=2 cases.
+
+## E_C≥3 with e(B)=2 and (2,2,2)
+Norm lower bound requires E_D−E_C≥2 even, so E_C≤4. If E_C=3 then E_D=5. Three outer D sites all have r=5 and edge cap2; E_D=5 would mean two doubled edges and one single. A five-point intersection contains at most one affine2plane; two doubled directions at a site must belong to that plane, whose persistence at all four shifted sites makes the third edge doubled too. Contradiction. Likewise E_C=4 cannot be edge pattern(2,2,0). Consequently E_C=4 edge pattern(2,1,1), E_D=6 (all three D edges doubled).
+
+Label C centers c1=0,c2=a,c3=b, with edge12 doubled. Y_1 and Y_2 contain the same physical affine plane Q with direction L size4 (a∈L), since their two bad parallel pairs form and propagate this plane. Each is size5, Y_i=Q∪{v_i}. The other bad direction b at c1 has multiplicity1, so b∉L and bad pair is v1+q1=b for q1∈Q. At c2 similarly v2+q2=a+b, q2∈Q. Therefore:
+ - B contains the two points of L outside {0,a}, from the other plane differences, and all three points of b+L except b, from differences v1+Q other than b. Since 0,a,b are exterior, B within H=span(L,b) (size8) is exactly these five points.
+ - T contains Q (because c1=0), and q1+b and q2+b (translates of v1,v2). S contains Q and b+q1, a+b+q2.
+
+Normalize a=1, second L basis=2, b=4, q1 as origin of Q+H. Put d=q1+q2∈{0,1,2,3}. In relative coordinates B_H={2,3,5,6,7}; T in Q+H contains {0,1,2,3,4,4⊕d}; S there contains {0,1,2,3,4,5⊕d}. This description uses the same physical cross positions relative q1 regardless of whether Q+H equals H.
+
+- If d=2 or3, at least six S positions and six T positions in that 8-coset. Because B_H size5, each of these S positions has ≥3 representations, hence even r≥4, producing six D-positive sites in S. Only five exist. Contradiction.
+- If d=0, T contains {0,1,2,3,4}, S contains {0,1,2,3,4,5}. The local B_H*T counts at positions0..7 are (2,3,3,3,3,3,4,4). Positions1..5 therefore use all five D-positive S sites. Positions6,7 have≥4 representations and cannot belong to S (would need new D-positive sites), so both are exterior D positions with r=5. The third exterior D is outside Q+H. Since E_D=6, the three exterior D positions lie in a common persisted shift plane (each r5 intersection has only one plane). The fourth position is their XOR; it is outside Q+H and has r≥4. It is not another exterior D site, so is D-positive in S, impossible since all five D-positive sites already lie in Q+H.
+- If d=1, T contains {0,1,2,3,4,5}, S contains {0,1,2,3,4}. Each position of Q+H has ≥3 representations, so the five S positions use all five D-positive sites. The three remaining positions5,6,7 cannot be S and consequently are precisely the three D-out sites of multiplicity5. At shifts6 and7, all five B_H points already match T_QH, saturating the exact five representations; therefore X_6=X_7=B_H in relative physical B coordinates. Their unique affine plane is {2,3,6,7}, which must also be contained in X_5 because all three outer D edges are doubled and the shift plane persists. At shift5 this forces the two additional T positions 5⊕2=7 and 5⊕3=6. Hence T contains all eight Q+H points. Now the five B_H points give five representations at every position, forcing even r≥6 at all five S positions, but only three such S positions exist in the e histogram. Contradiction.
+
+All three variants are impossible. This completes the zero-centroid 18/31 proof.
