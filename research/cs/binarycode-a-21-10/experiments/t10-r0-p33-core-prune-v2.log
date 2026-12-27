@@ -1,0 +1,5 @@
+cores 5784 matching 14691360 cycle-hit 597174 induced-match 204718 steiner-pass 204718 rank-pass 19688 relation-pass 19138 sec 0.843969
+rank 16 total 188 retained 188
+rank 18 total 10258 retained 10258
+rank 20 total 123260 retained 8692
+rank 22 total 71012 retained 0
