@@ -1,0 +1,5 @@
+18 Counter({'hist': 1130, 'top reject': 890, 'rem': 240}) max r survivors Counter({7: 98, 6: 84, 8: 58})
+22 Counter({'hist': 497, 'top reject': 416, 'rem': 81}) max r survivors Counter({7: 30, 6: 29, 8: 22})
+26 Counter({'hist': 162, 'top reject': 154, 'rem': 8}) max r survivors Counter({6: 4, 8: 3, 7: 1})
+30 Counter({'hist': 33, 'top reject': 33}) max r survivors Counter()
+34 Counter({'hist': 1, 'top reject': 1}) max r survivors Counter()

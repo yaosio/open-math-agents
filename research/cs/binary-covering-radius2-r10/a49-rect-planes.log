@@ -1,0 +1,9 @@
+hist [21, 1, 1, 0, 4, 0, 0, 0, 0] r [6, 6, 6, 6, 4, 3] affine configurations 6 Counter({'plane nodes': 5, 'shapes': 2, 'capacity reject': 1, 'feasible': 1}) feasible True seconds 0.0001051580038620159
+hist [20, 0, 2, 0, 4, 0, 0, 0, 0] r [6, 6, 6, 6, 4, 4] affine configurations 32 Counter({'plane nodes': 5, 'shapes': 2, 'capacity reject': 1, 'feasible': 1}) feasible True seconds 0.0010834470012923703
+hist [22, 0, 0, 1, 4, 0, 0, 0, 0] r [6, 6, 6, 6, 5] affine configurations 6 Counter({'shapes': 6, 'capacity reject': 6}) feasible False seconds 0.00028533899603644386
+hist [21, 0, 0, 0, 5, 0, 0, 0, 0] r [6, 6, 6, 6, 6] affine configurations 6 Counter({'shapes': 6, 'capacity reject': 6}) feasible False seconds 3.8567995943594724e-05
+hist [21, 0, 3, 0, 2, 1, 0, 0, 0] r [7, 6, 6, 4, 4, 4] affine configurations 32 Counter({'plane nodes': 174, 'shapes': 31, 'capacity reject': 13}) feasible False seconds 0.0006804820004617795
+hist [20, 1, 4, 0, 1, 0, 1, 0, 0] r [8, 6, 4, 4, 4, 4, 3] affine configurations 32 Counter({'plane nodes': 186, 'shapes': 31, 'capacity reject': 1}) feasible False seconds 0.0018515609990572557
+hist [19, 0, 5, 0, 1, 0, 1, 0, 0] r [8, 6, 4, 4, 4, 4, 4] affine configurations 248 Counter({'plane nodes': 2740, 'shapes': 241, 'capacity reject': 1}) feasible False seconds 0.026199865998933092
+hist [21, 0, 3, 1, 1, 0, 1, 0, 0] r [8, 6, 5, 4, 4, 4] affine configurations 32 Counter({'plane nodes': 156, 'shapes': 31, 'capacity reject': 16}) feasible False seconds 0.001292301996727474
+remain 2

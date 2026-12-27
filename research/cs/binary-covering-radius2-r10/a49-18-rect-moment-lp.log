@@ -1,0 +1,2 @@
+18 types 146 Counter({'LP-infeasible': 63, 'feasible': 11, 'square': 6}) seconds 0.5656308019970311
+22 types 190 Counter({'LP-infeasible': 17}) seconds 0.12410236400319263

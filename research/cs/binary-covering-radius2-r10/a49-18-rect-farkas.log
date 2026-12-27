@@ -1,0 +1,2 @@
+18 Counter({'certificate': 63, 'not certified': 11, 'square': 6}) seconds 1.9120451800044975
+22 Counter({'certificate': 17}) seconds 0.5002770979990601

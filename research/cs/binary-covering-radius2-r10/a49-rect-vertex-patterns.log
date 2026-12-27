@@ -1,0 +1,3 @@
+18 Counter({'shape combos': 6132, 'reject': 155, 'remain': 85}) heavy count survivors Counter({8: 23, 9: 17, 7: 15, 10: 12, 11: 7, 12: 4, 6: 4, 13: 1, 5: 1, 4: 1}) sec 0.12046410200127866
+22 Counter({'shape combos': 1464, 'reject': 62, 'remain': 19}) heavy count survivors Counter({8: 9, 7: 6, 9: 3, 10: 1}) sec 0.14998754300177097
+26 Counter({'shape combos': 115, 'reject': 8}) heavy count survivors Counter() sec 0.15254578600433888
