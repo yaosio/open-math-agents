@@ -1,0 +1,9 @@
+d=0 witnessed 20 total=9520 full=35
+d=10 witnessed 766 total=104720 full=146
+d=20 witnessed 22 total=199920 full=335
+d=30 witnessed 1865 total=295120 full=399
+d=40 witnessed 1027 total=390320 full=459
+d=50 witnessed 2778 total=485520 full=534
+d=60 witnessed 393 total=580720 full=610
+d=70 witnessed 424 total=675920 full=675
+PASS 675920 exact deletion/replacement combinations, 3345040 witness replays, 675 full verifications, 4.21866 seconds
