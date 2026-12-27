@@ -20,6 +20,15 @@ vector<U> rad;auto[r,af]=decomp(rad);int s=rad.size(),t=(16-r)/2,qr=0;for(int j=
  unordered_set<U> bad(edge.begin(),edge.end());
  for(int i=0;i<(int)edge.size();i++)for(int j=i+1;j<(int)edge.size();j++)for(int k=j+1;k<(int)edge.size();k++)bad.insert(edge[i]^edge[j]^edge[k]);
  for(int i=0;i<19;i++)if(__builtin_popcount(A[i])==3){U star=A[i]^(1u<<i);for(U e:edge)if(!(e>>i&1))bad.insert(star^e);}
+ // Five edges covered by two vertices: at most two can agree in a column.
+ // If projected boundary is null with d(S)=0, odd total agreements at
+ // every coordinate would mean exactly 21 occurrences, not 25.
+ for(int u=0;u<19;u++)for(int v=u+1;v<19;v++){vector<U> E;for(U e:edge)if(e&((1u<<u)|(1u<<v)))E.push_back(e);if(E.size()<5)continue;U z=0;for(U e:E)z^=e;if(E.size()==5){if(!parity(z&deg))bad.insert(z);}else for(U e:E){U a=z^e;if(!parity(a&deg))bad.insert(a);}}
+ // Three-edge path plus disjoint edge. If d(S)=0, all columns have
+ // even number of agreeing edges; middle edge must agree iff the
+ // fourth does, and first iff third. Equal first/third differences
+ // force closing d16 edge, contradicting girth.
+ for(int b=0;b<19;b++)for(U bb=A[b];bb;bb&=bb-1){int c=__builtin_ctz(bb);if(c<b)continue;for(U aa=A[b]&~(1u<<c);aa;aa&=aa-1){int a=__builtin_ctz(aa);for(U dd=A[c]&~(1u<<b);dd;dd&=dd-1){int d=__builtin_ctz(dd);U mask=(1u<<a)|(1u<<b)|(1u<<c)|(1u<<d);for(U e:edge)if(!(e&mask)){U z=e^(1u<<a)^(1u<<d);if(!parity(z&deg))bad.insert(z);}}}}
  for(int x=1;x<(1<<s);x++){U a=0;for(int i=0;i<s;i++)if(x>>i&1)a^=rad[i];if(parity(a))a^=ALL;if(bad.count(a))forbid.push_back(x);}
  sort(forbid.begin(),forbid.end());forbid.erase(unique(forbid.begin(),forbid.end()),forbid.end());
  long long ok=0;for(int dim=0;dim<=t;dim++){if(dim==t&&af&&!qr)continue;for(auto& H:spaces(s,dim)){if(!inspan(qr,H))continue;bool good=true;for(int x:forbid){bool alive=false;for(int y:H)if(parity(x&y)){alive=true;break;}if(!alive){good=false;break;}}if(good){ok++;}}}

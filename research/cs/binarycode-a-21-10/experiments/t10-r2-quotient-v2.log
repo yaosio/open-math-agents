@@ -1,0 +1,19 @@
+graphs 130891 rank-survive 8594 rank-closed 122297 quotient-survive 6118
+rank 10 arf 1 qrad 1 count 1
+rank 12 arf 0 qrad 1 count 26
+rank 12 arf 1 qrad 1 count 8
+rank 14 arf 0 qrad 0 count 48
+rank 14 arf 0 qrad 1 count 2695
+rank 14 arf 1 qrad 0 count 178
+rank 14 arf 1 qrad 1 count 570
+rank 16 arf 0 qrad 0 count 5068
+rank 16 arf 0 qrad 1 count 33853
+rank 16 arf 1 qrad 0 count 14055
+rank 16 arf 1 qrad 1 count 20969
+rank 18 arf 0 qrad 0 count 19495
+rank 18 arf 1 qrad 0 count 33925
+rank 10 survive 1 newly-closed 0
+rank 12 survive 34 newly-closed 0
+rank 14 survive 1606 newly-closed 1885
+rank 16 survive 3694 newly-closed 1374
+seconds 2.59088

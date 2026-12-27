@@ -61,3 +61,37 @@ rank16 5068->3694; rank14 3491->1606; rank12 34 and rank10 1 unchanged.
 takes 2.12s and does not give extra rejections.
 Replay source t10_r2_quotient.cpp, log t10-r2-quotient-enhanced.log.
 This is a necessary restriction, NOT an exclusion of the entire branch.
+
+## Complete exclusion of this saturated family
+
+After 5,335 graph survivors, enumerate exactly the allowed residual
+coordinate patterns (19 vertices, normalized one distinguished bit zero).
+All full 23-row oriented coordinates have weight12. The four endpoint
+bits contribute 0..4, so residual weight is 8..12 (or its complement),
+equivalently the cut-size deficit from floor(19^2/4)=90 is at most6.
+Apply degree3 NAE and 7-cycle saturation. Total 1,851,454 patterns,
+independently regenerated with a different propagation implementation.
+
+For each graph, the residual distances are 16 for edges, 10 for vertices
+with a common neighbor, and 10 or14 otherwise (no d12 by saturation).
+A nonnegative column multiplicity LP with sum21 and interval constraints
+[10,14] for the last case produces 5,322 exact separating inequalities
+verified independently with integer arithmetic. Only 13 graph indices
+12,47,595,802,1222,1585,2950,2951,4540,4898,5122,5123,5127 remain.
+Using integer variables for column multiplicities and a binary indicator
+for each optional d14 pair, replace each optional distance equation
+with distance = 10+4*indicator. Exact LP-proposed integer box separations
+close all 13 in 45 terminal boxes.
+The independent box verifier checks every separating integer inequality
+and exhaustive box partition. No endpoint distances beyond the rank/
+weight restrictions are needed.
+
+The graph-level prefilter was also independently replayed with the
+even-subset coefficient basis e_i+e_18 (instead of the first18 row
+basis), explicit congruence transformation and direct per-column
+parity cut maxima, retaining ALL rank<=12 graphs without additional
+kernel filtering. Identical 5,335 graph6 entries in 0.262s.
+Thus all 130,891 graph types of this saturated t10 r2 p25 q19 family
+are excluded. Combined with the universal m19 p26 bound, the t10 r=2
+case is gone. This is not a full upper bound for A(21,10):
+t10 r0/r1 and t0..9 remain.
