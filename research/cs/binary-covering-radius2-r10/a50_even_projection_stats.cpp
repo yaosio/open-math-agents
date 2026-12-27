@@ -1,0 +1,4 @@
+#include<bits/stdc++.h>
+using namespace std;int A[50],r[4];int rankv(vector<int>L){int b[10]={},r=0;for(int x:L)while(x){int j=31-__builtin_clz((unsigned)x);if(b[j])x^=b[j];else{b[j]=x;r++;break;}}return r;}int main(){for(int&i:A)cin>>i;ifstream f("a50-even-projections6.txt");map<pair<int,int>,long long>T;long long cases=0,poss=0,rem=0;while(f>>r[0]){for(int j=1;j<4;j++)f>>r[j];vector<int>F[16],D;int mx=0;for(int x:A){int z=0;for(int j=0;j<4;j++)z|=__builtin_parity(x&r[j])<<j;F[z].push_back(x);}for(auto&v:F){mx=max(mx,(int)v.size());if(v.size()==2)D.push_back(v[0]^v[1]);}
+ int k=rankv(D);T[{k,mx}]++;cases++;if(k<=1&&mx>=7){poss++;for(auto&v:F)if(v.size()>=7){long long a=1;for(int j=0;j<7;j++)a=a*(v.size()-j)/(j+1);rem+=a;}}
+ }for(auto [p,c]:T)cout<<p.first<<" "<<p.second<<" "<<c<<endl;cerr<<"total "<<cases<<" rank<=1 max>=7 "<<poss<<" rough removal "<<rem<<endl;}

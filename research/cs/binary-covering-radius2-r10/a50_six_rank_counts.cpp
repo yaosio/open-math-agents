@@ -1,0 +1,2 @@
+#include<bits/stdc++.h>
+using namespace std;int A[50],s[6];long long cnt[7];int main(){for(int&i:A)cin>>i;for(int i=0;i<45;i++)for(int j=i+1;j<46;j++)for(int k=j+1;k<47;k++)for(int l=k+1;l<48;l++)for(int m=l+1;m<49;m++)for(int n=m+1;n<50;n++){int a[]={A[i],A[j],A[k],A[l],A[m],A[n]},b[10]={},r=0;for(int v:a){v^=a[0];while(v){int p=31-__builtin_clz((unsigned)v);if(b[p])v^=b[p];else{b[p]=v;r++;break;}}}cnt[r+1]++;}for(int i=1;i<=6;i++)cout<<i<<" "<<cnt[i]<<"\n";}

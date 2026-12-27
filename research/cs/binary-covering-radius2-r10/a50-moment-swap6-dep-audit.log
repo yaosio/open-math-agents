@@ -1,0 +1,16 @@
+best 100 trials 1
+best 96 trials 5
+best 85 trials 9
+best 76 trials 195
+best 75 trials 221
+best 73 trials 1542
+best 65 trials 1560
+best 57 trials 3052
+best 56 trials 3176
+best 48 trials 29246
+best 47 trials 157272
+best 40 trials 161956
+best 24 trials 1617180
+best 7 trials 3171162
+dep4 270 dep5 153308 flats 18432947 pruned 18431966 trials 8912650 live 10602 best 7 solution 0
+PASS identical output, all candidate Grams checked

@@ -1,0 +1,66 @@
+COMP 4 0 dims 7 7 7 7 count 56
+COMP 4 0 dims 14 14 count 448
+COMP 4 0 dims 15 15 count 28
+COMP 4 0 dims 16 16 count 64
+COMP 4 0 dims 17 17 count 6
+COMP 4 0 dims 28 count 244
+COMP 4 0 dims 29 count 52
+COMP 4 0 dims 32 count 370
+COMP 4 0 dims 33 count 19
+COMP 4 0 dims 34 count 3
+COMP 4 0 dims 36 count 72
+COMP 4 0 dims 37 count 7
+COMP 4 0 dims 38 count 4
+COMP 4 1 dims 28 count 36
+COMP 4 1 dims 29 count 24
+COMP 6 0 dims 16 16 count 64
+COMP 6 0 dims 17 17 count 6
+COMP 6 0 dims 32 count 52
+COMP 6 0 dims 33 count 9
+COMP 6 0 dims 34 count 3
+COMP 6 0 dims 36 count 114
+COMP 6 0 dims 37 count 10
+COMP 6 0 dims 38 count 4
+COMP 8 0 dims 8 8 8 8 count 4
+COMP 8 0 dims 14 14 count 56
+COMP 8 0 dims 15 15 count 14
+COMP 8 0 dims 16 16 count 44
+COMP 8 0 dims 32 count 584
+COMP 8 0 dims 33 count 94
+COMP 8 0 dims 36 count 226
+COMP 8 0 dims 37 count 9
+COMP 8 0 dims 65 count 18
+COMP 8 1 dims 32 count 26
+COMP 8 1 dims 33 count 3
+COMP 8 1 dims 34 count 1
+COMP 10 0 dims 8 8 8 8 count 4
+COMP 10 0 dims 16 16 count 48
+COMP 10 0 dims 32 count 26
+COMP 10 0 dims 36 count 226
+COMP 10 0 dims 37 count 9
+COMP 10 0 dims 79 count 4
+COMP 12 0 dims 16 16 count 12
+COMP 12 0 dims 28 count 38
+COMP 12 0 dims 29 count 26
+COMP 12 0 dims 32 count 230
+COMP 12 0 dims 33 count 10
+COMP 12 0 dims 36 count 114
+COMP 12 0 dims 37 count 6
+COMP 12 0 dims 39 count 30
+COMP 12 1 dims 28 count 18
+COMP 12 1 dims 29 count 12
+COMP 14 0 dims 16 16 count 12
+COMP 14 0 dims 32 count 52
+COMP 14 0 dims 36 count 72
+COMP 14 0 dims 37 count 3
+COMP 14 0 dims 39 count 30
+COMP 16 0 dims 8 8 8 8 count 4
+COMP 16 0 dims 14 14 count 56
+COMP 16 0 dims 15 15 count 14
+COMP 16 0 dims 16 16 count 48
+COMP 16 0 dims 32 count 26
+COMP 16 0 dims 65 count 4
+COMP 18 0 dims 8 8 8 8 count 4
+COMP 18 0 dims 16 16 count 44
+COMP 18 0 dims 79 count 3
+H 22035 active L 22035 skip 0 enumerated 0 balanced 0 parity 0 caps 0 best 1023 solutions 0
