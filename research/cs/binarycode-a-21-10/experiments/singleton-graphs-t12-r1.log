@@ -1,0 +1,3 @@
+expanded valid 25
+canonical 2
+negative eigenvalue histogram (exploratory) Counter({np.int64(4): 1, np.int64(2): 1})

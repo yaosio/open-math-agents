@@ -1,0 +1,44 @@
+index 25 counts {'closed': 14} seconds 0.38
+index 50 counts {'closed': 29} seconds 0.64
+index 100 counts {'closed': 59} seconds 1.61
+index 150 counts {'closed': 91, 'unresolved': 1} seconds 2.45
+index 175 counts {'closed': 109, 'unresolved': 2} seconds 2.92
+index 200 counts {'closed': 123, 'unresolved': 2} seconds 3.24
+index 250 counts {'closed': 140, 'unresolved': 2} seconds 3.48
+index 275 counts {'closed': 156, 'unresolved': 2} seconds 3.65
+index 325 counts {'closed': 178, 'unresolved': 3} seconds 4.32
+index 375 counts {'closed': 200, 'unresolved': 3} seconds 4.93
+index 425 counts {'closed': 234, 'unresolved': 7} seconds 6.75
+index 450 counts {'closed': 259, 'unresolved': 7} seconds 7.79
+index 475 counts {'closed': 278, 'unresolved': 7} seconds 8.24
+index 500 counts {'closed': 300, 'unresolved': 7} seconds 9.3
+index 525 counts {'closed': 319, 'unresolved': 8} seconds 10.44
+index 550 counts {'closed': 338, 'unresolved': 9} seconds 11.48
+index 575 counts {'closed': 361, 'unresolved': 9} seconds 12.15
+index 625 counts {'closed': 395, 'unresolved': 10} seconds 14.01
+index 650 counts {'closed': 415, 'unresolved': 12} seconds 15.54
+index 675 counts {'closed': 436, 'unresolved': 13} seconds 16.84
+index 700 counts {'closed': 459, 'unresolved': 13} seconds 17.29
+index 725 counts {'closed': 472, 'unresolved': 13} seconds 17.44
+index 750 counts {'closed': 492, 'unresolved': 13} seconds 17.86
+index 775 counts {'closed': 511, 'unresolved': 13} seconds 18.18
+index 800 counts {'closed': 534, 'unresolved': 13} seconds 18.78
+index 825 counts {'closed': 550, 'unresolved': 13} seconds 19.14
+index 850 counts {'closed': 566, 'unresolved': 14} seconds 19.93
+index 875 counts {'closed': 585, 'unresolved': 14} seconds 20.29
+index 925 counts {'closed': 620, 'unresolved': 14} seconds 21.02
+index 950 counts {'closed': 637, 'unresolved': 15} seconds 22.24
+index 975 counts {'closed': 659, 'unresolved': 15} seconds 23.24
+index 1000 counts {'closed': 681, 'unresolved': 17} seconds 24.88
+index 1050 counts {'closed': 721, 'unresolved': 22} seconds 28.42
+index 1075 counts {'closed': 743, 'unresolved': 25} seconds 30.6
+index 1100 counts {'closed': 766, 'unresolved': 27} seconds 32.79
+index 1150 counts {'closed': 804, 'unresolved': 33} seconds 36.32
+index 1175 counts {'closed': 825, 'unresolved': 37} seconds 38.83
+index 1200 counts {'closed': 846, 'unresolved': 38} seconds 40.25
+index 1225 counts {'closed': 863, 'unresolved': 39} seconds 40.81
+index 1250 counts {'closed': 884, 'unresolved': 39} seconds 41.62
+index 1275 counts {'closed': 907, 'unresolved': 41} seconds 43.74
+index 1300 counts {'closed': 926, 'unresolved': 42} seconds 44.72
+index 1325 counts {'closed': 949, 'unresolved': 43} seconds 46.03
+DONE {'closed': 964, 'unresolved': 43} skip 333 seconds 46.99

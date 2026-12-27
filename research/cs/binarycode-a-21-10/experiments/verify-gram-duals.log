@@ -1,0 +1,17 @@
+gram-dual-certs-6.json verified 36 minMargin 26739099925494058
+gram-dual-certs-12.json verified 481 minMargin 95499245807684
+gram-adaptive-certs-t11-d16-g21e31-B12.json verified 318 minMargin 52170745658922
+gram-integer-branch-502-B12.json verified all boxes 21 minMargin 451943551438502
+All 800 g21e31 cases verified
+gram-dual-certs-0.json verified 7 minMargin 784610102960000000
+gram-dual-certs-4.json verified 60 minMargin 52020773064216048
+gram-adaptive-certs-t11-d16-g17e24-B4.json verified 9 minMargin 6430264240909134
+gram-integer-branch-34-B4.json verified all boxes 20 minMargin 142357445360914
+gram-integer-branch-48-B4.json verified all boxes 1 minMargin 965172695862318
+gram-integer-branch-70-B4.json verified all boxes 21 minMargin 183298121180482
+gram-parity-branch-49-B4.json verified all boxes 1 minMargin 129031859534823766
+All 73 g17e24 cases verified
+gram-dual-certs-9.json verified 333 minMargin 1083770046130599
+gram-adaptive-parity-certs-t11-d16-g19e27-B9.json verified 964 minMargin 4255336277337
+gram-adaptive-parity-deep-certs-t11-d16-g19e27-B9.json verified 42 minMargin 532131636597627
+All 1340 g19e27 cases verified, final column certificate has 114 patterns and 2 boxes

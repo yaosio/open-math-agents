@@ -1,0 +1,3 @@
+index 1200 counts {'closed': 38} seconds 5.13
+index 1275 counts {'closed': 41} seconds 5.52
+DONE {'closed': 42, 'relaxed PSD': 1} skip 1297 seconds 5.64

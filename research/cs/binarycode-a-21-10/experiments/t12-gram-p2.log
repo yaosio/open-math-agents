@@ -1,0 +1,13 @@
+graphs 3 closed 3 nodes 5824 prunes 5723 seconds 0.3
+graphs 6 closed 6 nodes 11577 prunes 11386 seconds 0.63
+graphs 9 closed 9 nodes 23488 prunes 23113 seconds 1.26
+graphs 12 closed 12 nodes 36699 prunes 36099 seconds 1.93
+graphs 15 closed 15 nodes 37781 prunes 37158 seconds 1.99
+graphs 18 closed 18 nodes 38964 prunes 38324 seconds 2.05
+graphs 21 closed 21 nodes 39685 prunes 39025 seconds 2.09
+graphs 24 closed 24 nodes 49240 prunes 48425 seconds 2.56
+graphs 27 closed 27 nodes 54878 prunes 53952 seconds 2.88
+graphs 30 closed 30 nodes 56697 prunes 55730 seconds 2.99
+graphs 33 closed 33 nodes 71955 prunes 70728 seconds 3.82
+graphs 36 closed 36 nodes 76442 prunes 75119 seconds 4.06
+DONE 36 closed 36 possible 0 nodes 76442 prunes 75119 seconds 4.06

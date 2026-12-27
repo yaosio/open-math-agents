@@ -1,0 +1,7 @@
+(10, 10, 18) covariances 132861 frobPass 260 rigorousSurvivors 6 minCertifiedVariance 377.26898675494726
+(10, 12, 18) covariances 108261 frobPass 138 rigorousSurvivors 10 minCertifiedVariance 370.14528120888605
+(10, 14, 18) covariances 62448 frobPass 4257 rigorousSurvivors 709 minCertifiedVariance 329.37596321105957
+(10, 16, 16) covariances 78246 frobPass 680 rigorousSurvivors 49 minCertifiedVariance 361.07140493392944
+(12, 12, 18) covariances 67650 frobPass 3324 rigorousSurvivors 344 minCertifiedVariance 351.52156829833984
+(12, 14, 16) covariances 96060 frobPass 87 rigorousSurvivors 0 minCertifiedVariance 391.8253919813368
+(14, 14, 14) covariances 108864 frobPass 9 rigorousSurvivors 0 minCertifiedVariance 414.98233556747437

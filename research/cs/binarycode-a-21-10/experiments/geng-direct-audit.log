@@ -1,0 +1,4 @@
+>A toolchain/nauty/nauty2_9_3/geng -tfpd2D3 n=17 e=25
+>Z 2 graphs generated in 0.02 sec
+>A toolchain/nauty/nauty2_9_3/geng -tfpd2D3 n=19 e=28
+>Z 36 graphs generated in 0.13 sec
