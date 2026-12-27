@@ -1,0 +1,40 @@
+fixedThird=1 validSeedOrbits=4 candidates=52000
+ retain=4 subsets=1 maxCandidates=0 nodes=1 seconds=0.00465374
+ retain=3 subsets=4 maxCandidates=33 nodes=64 seconds=0.00481116
+ retain=2 subsets=6 maxCandidates=805 nodes=10744 seconds=0.0110042
+fixedThird=2 validSeedOrbits=4 candidates=52000
+ retain=4 subsets=1 maxCandidates=0 nodes=1 seconds=0.0156749
+ retain=3 subsets=4 maxCandidates=26 nodes=56 seconds=0.0157493
+ retain=2 subsets=6 maxCandidates=976 nodes=11395 seconds=0.0234181
+fixedThird=8 validSeedOrbits=6 candidates=48750
+ retain=6 subsets=1 maxCandidates=0 nodes=1 seconds=0.0278302
+ retain=5 subsets=6 maxCandidates=2 nodes=6 seconds=0.0279733
+ retain=4 subsets=15 maxCandidates=16 nodes=132 seconds=0.028269
+ retain=3 subsets=20 maxCandidates=175 nodes=2962 seconds=0.0297094
+ retain=2 subsets=15 maxCandidates=1848 nodes=223650 seconds=0.126863
+fixedThird=9 validSeedOrbits=6 candidates=44750
+ retain=6 subsets=1 maxCandidates=0 nodes=1 seconds=0.131287
+ retain=5 subsets=6 maxCandidates=1 nodes=6 seconds=0.131411
+ retain=4 subsets=15 maxCandidates=13 nodes=44 seconds=0.131675
+ retain=3 subsets=20 maxCandidates=136 nodes=1349 seconds=0.132416
+ retain=2 subsets=15 maxCandidates=1318 nodes=95406 seconds=0.175856
+fixedThird=10 validSeedOrbits=6 candidates=44750
+ retain=6 subsets=1 maxCandidates=0 nodes=1 seconds=0.180115
+ retain=5 subsets=6 maxCandidates=1 nodes=6 seconds=0.180287
+ retain=4 subsets=15 maxCandidates=13 nodes=44 seconds=0.180549
+ retain=3 subsets=20 maxCandidates=136 nodes=1354 seconds=0.181312
+ retain=2 subsets=15 maxCandidates=1318 nodes=95600 seconds=0.225843
+fixedThird=11 validSeedOrbits=6 candidates=48750
+ retain=6 subsets=1 maxCandidates=0 nodes=1 seconds=0.230661
+ retain=5 subsets=6 maxCandidates=2 nodes=6 seconds=0.230824
+ retain=4 subsets=15 maxCandidates=18 nodes=120 seconds=0.231072
+ retain=3 subsets=20 maxCandidates=157 nodes=2426 seconds=0.231992
+ retain=2 subsets=15 maxCandidates=1456 nodes=180804 seconds=0.305867
+fixedThird=13 validSeedOrbits=4 candidates=52000
+ retain=4 subsets=1 maxCandidates=0 nodes=1 seconds=0.310576
+ retain=3 subsets=4 maxCandidates=26 nodes=56 seconds=0.310698
+ retain=2 subsets=6 maxCandidates=976 nodes=10714 seconds=0.318043
+fixedThird=14 validSeedOrbits=4 candidates=52000
+ retain=4 subsets=1 maxCandidates=0 nodes=1 seconds=0.322502
+ retain=3 subsets=4 maxCandidates=33 nodes=64 seconds=0.322625
+ retain=2 subsets=6 maxCandidates=805 nodes=10584 seconds=0.328967

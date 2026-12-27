@@ -1,0 +1,3 @@
+k=7 contributions=739468 expandedContributions=3697324 distinct=611623 expandedDistinct=3058099 eligible=27 expandedEligible=135 degreePass=27 expandedDegree=135 maxCandidates=9 nodes=58 seconds=0.0566625
+k=8 contributions=7581160 expandedContributions=37905800 distinct=5495750 expandedDistinct=27478750 eligible=1525 expandedEligible=7625 degreePass=1231 expandedDegree=6155 maxCandidates=15 nodes=3471 seconds=0.72687
+k=9 contributions=62542006 expandedContributions=312710030 distinct=36937710 expandedDistinct=184688550 eligible=49604 expandedEligible=248020 degreePass=33108 expandedDegree=165540 maxCandidates=24 nodes=116440 seconds=9.15476

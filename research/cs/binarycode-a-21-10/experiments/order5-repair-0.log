@@ -1,0 +1,17 @@
+type=0 it=0 conflicts=26 rows=0 seconds=2.7522e-05
+type=0 it=1 conflicts=21 rows=7 seconds=0.00302418
+type=0 it=2 conflicts=17 rows=8 seconds=0.00363106
+type=0 it=3 conflicts=14 rows=9 seconds=0.00430712
+type=0 it=5 conflicts=13 rows=11 seconds=0.00537022
+type=0 it=6 conflicts=10 rows=12 seconds=0.0059563
+type=0 it=7 conflicts=8 rows=13 seconds=0.00646745
+type=0 it=9 conflicts=7 rows=15 seconds=0.00756191
+type=0 it=192 conflicts=6 rows=177 seconds=0.0775566
+type=0 it=290 conflicts=5 rows=258 seconds=0.111091
+type=0 it=372 conflicts=4 rows=322 seconds=0.139302
+progress type=0 it=5000 best=4 rows=3747 resets=0 seconds=1.61999
+type=0 it=7895 conflicts=3 rows=5802 seconds=2.58245
+progress type=0 it=10000 best=3 rows=7179 resets=3 seconds=3.21084
+progress type=0 it=15000 best=3 rows=10074 resets=6 seconds=4.53
+progress type=0 it=20000 best=3 rows=12618 resets=11 seconds=5.66829
+DONE type=0 best=3 rows=12618 seconds=5.66833

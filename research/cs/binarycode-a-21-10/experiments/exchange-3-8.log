@@ -1,0 +1,6 @@
+k=3 contributions=10 distinct=10 eligible=0 degreePass=0 maxCandidates=0 nodes=0 seconds=0.000764086
+k=4 contributions=555 distinct=545 eligible=0 degreePass=0 maxCandidates=0 nodes=0 seconds=0.000684786
+k=5 contributions=15390 distinct=14595 eligible=0 degreePass=0 maxCandidates=0 nodes=0 seconds=0.00152481
+k=6 contributions=279292 distinct=251057 eligible=0 degreePass=0 maxCandidates=0 nodes=0 seconds=0.0193141
+k=7 contributions=3697324 distinct=3058099 eligible=135 degreePass=135 maxCandidates=9 nodes=290 seconds=0.342022
+k=8 contributions=37905800 distinct=27478750 eligible=7625 degreePass=6155 maxCandidates=15 nodes=17355 seconds=5.40794
