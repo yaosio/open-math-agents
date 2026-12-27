@@ -1,0 +1,70 @@
+slack 4 L 26 B 490314 Bpass 116094 root 455578 nodes 2058754 product leaves 9268 y 4656 valid 1 capped 0 sec 1.81166
+8 6 26 g 0 : 1
+slack 8 L 26 B 490314 Bpass 116094 root 455578 nodes 2700640 product leaves 31424 y 14457 valid 1 capped 0 sec 2.16631
+8 6 26 g 0 : 1
+slack 12 L 26 B 490314 Bpass 116094 root 455578 nodes 3029010 product leaves 49671 y 17384 valid 1 capped 0 sec 2.13798
+8 6 26 g 0 : 1
+slack 4 L 25 B 490314 Bpass 116094 root 455578 nodes 2670415 product leaves 58936 y 13071 valid 509 capped 0 sec 2.1318
+7 6 25 g 0 : 508
+8 6 26 g 0 : 1
+slack 8 L 25 B 490314 Bpass 116094 root 455578 nodes 3551922 product leaves 132555 y 25763 valid 745 capped 0 sec 2.49438
+6 7 25 g 0 : 236
+7 6 25 g 0 : 508
+8 6 26 g 0 : 1
+slack 12 L 25 B 490314 Bpass 116094 root 455578 nodes 4065564 product leaves 180268 y 31008 valid 837 capped 0 sec 2.68461
+6 7 25 g 0 : 236
+6 7 25 g 3 : 4
+6 7 25 g 4 : 4
+6 7 25 g 5 : 4
+6 7 25 g 6 : 4
+6 7 25 g 7 : 4
+6 7 25 g 8 : 4
+6 7 25 g 12 : 4
+7 6 25 g 0 : 508
+7 6 25 g 3 : 8
+7 6 25 g 5 : 8
+7 6 25 g 6 : 8
+7 6 25 g 8 : 8
+7 6 25 g 9 : 8
+7 6 25 g 10 : 8
+7 6 25 g 12 : 8
+7 6 25 g 15 : 8
+8 6 26 g 0 : 1
+slack 4 L 24 B 490314 Bpass 116094 root 455578 nodes 3650029 product leaves 291082 y 42651 valid 3950 capped 0 sec 2.40435
+6 6 24 g 0 : 280
+6 7 24 g 0 : 3084
+6 8 24 g 0 : 27
+7 6 24 g 0 : 50
+7 6 25 g 0 : 508
+8 6 26 g 0 : 1
+slack 8 L 24 B 490314 Bpass 116094 root 455578 nodes 5025059 product leaves 455480 y 62850 valid 4186 capped 0 sec 2.55977
+6 6 24 g 0 : 280
+6 7 24 g 0 : 3084
+6 7 25 g 0 : 236
+6 8 24 g 0 : 27
+7 6 24 g 0 : 50
+7 6 25 g 0 : 508
+8 6 26 g 0 : 1
+slack 12 L 24 B 490314 Bpass 116094 root 455578 nodes 6012400 product leaves 614750 y 79557 valid 4278 capped 0 sec 3.22348
+6 6 24 g 0 : 280
+6 7 24 g 0 : 3084
+6 7 25 g 0 : 236
+6 7 25 g 3 : 4
+6 7 25 g 4 : 4
+6 7 25 g 5 : 4
+6 7 25 g 6 : 4
+6 7 25 g 7 : 4
+6 7 25 g 8 : 4
+6 7 25 g 12 : 4
+6 8 24 g 0 : 27
+7 6 24 g 0 : 50
+7 6 25 g 0 : 508
+7 6 25 g 3 : 8
+7 6 25 g 5 : 8
+7 6 25 g 6 : 8
+7 6 25 g 8 : 8
+7 6 25 g 9 : 8
+7 6 25 g 10 : 8
+7 6 25 g 12 : 8
+7 6 25 g 15 : 8
+8 6 26 g 0 : 1

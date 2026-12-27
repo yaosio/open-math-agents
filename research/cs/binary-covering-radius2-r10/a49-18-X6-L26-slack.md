@@ -1,0 +1,15 @@
+# X6 span excess≥26 impossible for energy≤110
+For 18/31 cross energy102,106,110 normalized spectral slack≤4,8,12 respectively. Let X6 be an aligned common six element intersection. Any rank5 linear superspace of X direction has B/T origin fibre counts≥6. Product-first exact quotient tests a49_X6_products_slack_thresholds.cpp and lower.cpp show no q16 profile for root excess≥27 under slack≤12. At excess≥26, every slack threshold≤12 leaves exactly ONE normalized labeled profile, B0=8,T0=6,e0=26, aligned T centroid projection0:
+ B=(8,2,2,0,2,0,0,0,2,0,0,0,0,0,0,2)
+ T=(6,1,1,2,1,2,2,2,1,2,2,2,2,2,2,1).
+If direction rank≤4, extend to some rank4 subspace U (containing X), and then each of its 31 rank5 extensions must have exactly8 B points. If B_U=c, total B= c+31*(8−c)=18, impossible for integral c. Thus rank5 simplex, so exactly two extra B points and no extra T points in W. T centroid γ ∈ W.
+
+Refine by each of six omitted-vertex forms to rank4 subspace (quotient q32). T origin child split5/1, B child minority count from1 to3. The root excess≥5+10=15, paired coset≥5, and total parent excess26, so child root e0 between15 and21. For γ in minority half, exact fixed-parent product-first refinement with new shared polynomial slack≤12:
+  a49_X6_L26_refine_gamma.cpp: 729 B splits, 617 centroid-domain roots, 80,581,326 nodes, 13,391,193 product leaves, 292,565 inverse T reconstructions, all16 valid children have minority B extra count2 (and new cost0). Completed, not capped, 7.24s.
+For γ in majority half with new slack≤2:
+  a49_X6_L26_refine_gamma0_cost2.cpp: 729 B splits, 617 centroid-domain roots, 84,561,340 nodes, 14,208,929 product leaves, 399 T inversions, all16 valid children have minority B extra count2 (and cost0), completed7.25s.
+These are necessary for every omitted vertex, not simultaneous sufficient local solutions.
+
+Identify W points with odd subsets of six simplex vertices. Γ=γ's odd subset may have size1,3,5. It cannot have size1 because normalized e(B)≥5+5=10 from all six singleton B points, but max allowed e(B)≤6. If size5, the first child result forces both extra B points to contain all five γ indices. Odd subsets of six of size≥5 containing these five are exactly γ itself; cannot have two distinct. If size3, same result forces both extra B points to contain the three γ indices. Neither can equal γ because that contributes e=5 in addition to the three singleton hits (≥8>6), so both have size5, yielding weight2 difference to γ and at least one aligned excess hit each. Together with the three singleton hits we get e(B)≥5. Hence energy≤110 leaves at most2 units of polynomial slack beyond98+2e(B), and every omitted-vertex form on which γ is in its majority has only the second child result: both extra B points in that minority half too. Both extras would then contain all six vertices, not an odd subset. Contradiction.
+
+Therefore any X6 with span excess≥26 is impossible at E≤110, regardless of support histogram. This prunes S30 graph filter v10; no new whole histogram beyond v9 yet.

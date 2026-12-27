@@ -1,0 +1,4 @@
+18 hist 218 -> 150 r7 68 -> 0 Counter()
+22 hist 136 -> 99 r7 41 -> 4 Counter({118: 2, 122: 2})
+26 hist 77 -> 54 r7 25 -> 2 Counter({118: 2})
+30 hist 27 -> 16 r7 11 -> 0 Counter()

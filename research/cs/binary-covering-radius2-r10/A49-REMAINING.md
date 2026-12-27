@@ -58,3 +58,6 @@ Shared-plane Fourier quotient and refinement eliminate four more complete histog
 
 ## 02:45 UTC S30 now 10 histograms
 Tight low-slack X6 quotient/extension theorem and heavy graph degrees exclude r6,6,5,3,3 and r6,5,5,4,3. See a49-18-S30-X6-low-slack.md.
+
+## 03:04 UTC stronger global overlap restriction
+All 18/31 cross multiplicities≥7 impossible (a49-18-general-X7-closure.md). User-targeted nonzero support branches left S18=150, S22=95, S26=52 histogram candidates from cap6; S30 reduced to9 by additional plane/centroid and L≥27 quotient obstructions. Still no stronger whole-problem bound than48–50.
