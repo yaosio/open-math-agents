@@ -1,0 +1,10 @@
+MODPASS 18 RsaCCA?_C?O?_?_?O?C??_?A??C???
+CORE DONE T=18 m=1 cores=1 expanded=1 modular=1 sec=0.00017301
+CORE DONE T=18 m=2 cores=2 expanded=16 modular=0 sec=0.000298769
+CORE DONE T=18 m=3 cores=4 expanded=217 modular=0 sec=0.00195502
+CORE DONE T=18 m=4 cores=10 expanded=2466 modular=0 sec=0.0210888
+CORE DONE T=18 m=5 cores=32 expanded=15871 modular=0 sec=0.16275
+CORE DONE T=18 m=6 cores=148 expanded=56900 modular=0 sec=0.602165
+CORE DONE T=18 m=7 cores=792 expanded=102659 modular=0 sec=1.00252
+CORE DONE T=18 m=8 cores=4636 expanded=92609 modular=0 sec=0.866546
+CORE DONE T=18 m=9 cores=1125 expanded=30247 modular=0 sec=0.331239

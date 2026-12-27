@@ -43,3 +43,5 @@ All 12–20 near-complement pair counts have been excluded. With 11 near pairs, 
 The p30 residual graph case is now fully excluded: 32,395 canonical graph types, 5,096,955 allowed coordinate patterns independently enumerated, 32,394 exact LP dual certificates and the last graph excluded by a five-box integer certificate; all replayed. Seven of eight t=11 categories now closed. See notes/SINGLETON-GRAPH-CERTIFICATES.md.
 
 The p29 balanced case is now closed too: all 422,683 graphs ruled out by binary quadratic form, Arf invariant and exact lifted-column clique constraints; separate replay passed all graphs. Therefore every hypothetical 43-word code has at most10 distance20 pairs or exactly21. See notes/P29-QUADRATIC-CERTIFICATE.md. The distinct-coordinate t21 case now excludes T<=12 by degree parity/Gram determinant and the star cofactor argument; see notes/T21-EXCESS-GRAPHS.md. No global upper bound.
+
+Distinct-coordinate t21 now excludes T=0..18 and T=20 (T<10 by universal norm/nonsingularity, 10 star cofactor, 11..18 and20 determinant and row norm). Only T19 and T21 remain for this distinct-coordinate family. Repeated agreements still unresolved.

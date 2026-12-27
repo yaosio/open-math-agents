@@ -1,0 +1,7 @@
+10 J???????F~_ ('rowsPossible', {'groups': [10, 1, 10], 'counts': [1, 2, 2]}) seconds 0.017
+13 J????A?{F]_ ('noRow', {'groups': [1, 2, 1, 4, 1, 1, 1, 10], 'failure': 0, 'priorCounts': [0]}) seconds 0.046
+15 I???FBovw ('noRow', {'groups': [2, 1, 1, 3, 1, 1, 1, 11], 'failure': 0, 'priorCounts': [0]}) seconds 0.018
+15 I?AACJF~? ('noRow', {'groups': [2, 1, 3, 1, 1, 1, 1, 11], 'failure': 0, 'priorCounts': [0]}) seconds 0.02
+15 J?BDA_gEFo? ('noRow', {'groups': [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 10], 'failure': 0, 'priorCounts': [0]}) seconds 0.026
+15 K??????{?^@} ('noRow', {'groups': [4, 5, 1, 1, 1, 9], 'failure': 0, 'priorCounts': [0]}) seconds 0.024
+15 H??FfZm ('noRow', {'groups': [3, 1, 2, 1, 1, 1, 12], 'failure': 1, 'priorCounts': [2, 0]}) seconds 0.027

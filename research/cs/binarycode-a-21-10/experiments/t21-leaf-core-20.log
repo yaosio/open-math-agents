@@ -1,0 +1,14 @@
+MODPASS 20 TsaCCA?_C?O?_?_?O?C??_?A??C??C??A???
+CORE DONE T=20 m=1 cores=1 expanded=1 modular=1 sec=0.000150416
+MODPASS 20 TqPAA@?OA?G?O?O?G?A??O?@??A??A??@???
+CORE DONE T=20 m=2 cores=1 expanded=9 modular=1 sec=0.000238078
+CORE DONE T=20 m=3 cores=2 expanded=84 modular=0 sec=0.000936366
+MODPASS 20 TFaCA@?OA?C?G?G?C?@??G??_?@???_??O??
+MODPASS 20 TTaCCA?OA?C?G?G?C?@??C??O??_??_??O??
+CORE DONE T=20 m=4 cores=7 expanded=962 modular=2 sec=0.0127112
+CORE DONE T=20 m=5 cores=26 expanded=6652 modular=0 sec=0.0890237
+CORE DONE T=20 m=6 cores=136 expanded=29110 modular=0 sec=0.407408
+CORE DONE T=20 m=7 cores=858 expanded=69316 modular=0 sec=0.994322
+CORE DONE T=20 m=8 cores=6896 expanded=97328 modular=0 sec=1.30934
+CORE DONE T=20 m=9 cores=30499 expanded=66080 modular=0 sec=0.908455
+CORE DONE T=20 m=10 cores=3143 expanded=17361 modular=0 sec=0.275028

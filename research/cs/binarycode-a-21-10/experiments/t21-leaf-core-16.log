@@ -1,0 +1,10 @@
+MODPASS 16 PsaCCA?_C?O?_?_?O?C??_??
+CORE DONE T=16 m=1 cores=1 expanded=1 modular=1 sec=0.000102765
+CORE DONE T=16 m=2 cores=2 expanded=15 modular=0 sec=0.000109675
+CORE DONE T=16 m=3 cores=4 expanded=162 modular=0 sec=0.00104941
+CORE DONE T=16 m=4 cores=11 expanded=1702 modular=0 sec=0.0101128
+CORE DONE T=16 m=5 cores=34 expanded=9039 modular=0 sec=0.0538673
+MODPASS 16 O?zcA?_C?_A?C?C??_?G?
+CORE DONE T=16 m=6 cores=146 expanded=19246 modular=1 sec=0.119136
+CORE DONE T=16 m=7 cores=618 expanded=8808 modular=0 sec=0.0540012
+CORE DONE T=16 m=8 cores=278 expanded=278 modular=0 sec=0.00148435

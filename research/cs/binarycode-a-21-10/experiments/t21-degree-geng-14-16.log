@@ -1,0 +1,13 @@
+GEN T=14 exit=0 graphs=261 seconds=0
+DONE T=14 all=261 degreePass=261 modPass=0 square=0
+GEN T=15 exit=0 graphs=453460 seconds=3
+MODPASS 15 I???FBovw
+MODPASS 15 I?AACJF~?
+MODPASS 15 J?BDA_gEFo?
+MODPASS 15 K??????{?^@}
+MODPASS 15 H??FfZm
+DONE T=15 all=453460 degreePass=453460 modPass=5 square=0
+GEN T=16 exit=0 graphs=27116 seconds=23
+MODPASS 16 O???????C?G?G?w?BwF@_
+MODPASS 16 P????????????????????~~{
+DONE T=16 all=27116 degreePass=27116 modPass=2 square=0

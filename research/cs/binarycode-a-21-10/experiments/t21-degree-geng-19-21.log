@@ -1,0 +1,4 @@
+GEN T=19 n=10 exit=0 graphs=73051 seconds=1
+DONE T=19 all=73051 degreePass=73051 modPass=0 sec=0.123649
+GEN T=19 n=11 exit=0 graphs=424531 seconds=9
+DONE T=19 all=424531 degreePass=424531 modPass=0 sec=0.768649
