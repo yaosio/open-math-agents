@@ -1,0 +1,19 @@
+labeled 55 canonical 13
+root 8/13 rows 1 eliminated
+root 8/13 rows 0 eliminated
+root 8/14 rows 0 eliminated
+root 9/13 rows 2 eliminated
+root 9/12 rows 1 eliminated
+root 9/12 rows 0 eliminated
+root 9/13 rows 0 eliminated
+root 9/12 rows 0 eliminated
+root 9/13 rows 2 eliminated
+root 10/12 rows 1 eliminated
+root 10/11 rows 2 eliminated
+root 10/12 rows 1 eliminated
+root 11/11 rows 2 eliminated
+PASS
+
+real	0m0.070s
+user	0m0.057s
+sys	0m0.014s

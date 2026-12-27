@@ -40,3 +40,6 @@ All three final variants of its last histogram now contradicted. Full exact depe
 
 ## 02:17 UTC nonzero-centroid18/31 S38 eliminated
 Exact energy98 forces r9 simplex or impossible r10; rank8 simplex forces 12/19 inner fibres with exactly36 inner rectangles. Two remaining simplex extension shapes are excluded by independent tiny clique replay. See a49-18-nonzero-S38.md. Other S18/22/26/30/34 remain.
+
+## 02:24 UTC general 18/31 cross multiplicity cap7
+Every r≥8 ruled out under global Walsh cap13, independent of parity histogram. See a49-18-nonzero-S34-rank.md: X8 ranks5/6 exact quotient obstructions, rank7 simplex 13 root profiles all fail eight omitted-vertex refinements (independent C++ replay 0.070s). X9 entails S38, X10 excess>46. Still need the smaller multiplicities.
