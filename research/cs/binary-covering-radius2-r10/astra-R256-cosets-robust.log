@@ -1,0 +1,19 @@
+77 192 7 -1 14 CERT -148033536
+89 224 7 0 21 open 
+ MILP 0
+89 240 3 1 15 CERT -338688
+95 248 5 1 26 open 
+ MILP 0
+95 264 1 2 14 CERT -7812
+101 224 15 -1 40 open 
+ MILP 0
+101 240 11 0 44 open 
+ MILP 0
+101 256 7 1 38 open 
+ MILP 0
+101 272 3 2 29 open 
+ MILP 0
+0 Counter({'cert': 7}) live []
+1 Counter({'cert': 32}) live []
+2 Counter({'cert': 53}) live []
+3 Counter({'cert': 31}) live []

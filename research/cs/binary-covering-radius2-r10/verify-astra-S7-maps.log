@@ -1,0 +1,5 @@
+independent all labeled 171
+PASS 0 relation orbit 30 maps 7 raw 256
+PASS 1 relation orbit 105 maps 32 raw 1024
+PASS 2 relation orbit 35 maps 53 raw 4096
+PASS 3 relation orbit 1 maps 31 raw 16384
