@@ -1,0 +1,13 @@
+group 0 5 3 3 gamma 0 0 0 0 bad tries 19 caps 0 sec 4.87281
+group 0 5 5 1 gamma 0 0 0 0 bad tries 14 caps 0 sec 3.97828
+group 0 7 3 1 gamma 0 0 0 0 bad tries 13 caps 0 sec 7.32925
+group 1 4 4 2 gamma 0 0 0 0 bad tries 29 caps 0 sec 2.78612
+group 1 6 2 2 gamma 0 0 0 0 bad tries 22 caps 0 sec 2.84792
+group 1 6 4 gamma 0 0 0 bad tries 25 caps 0 sec 2.18291
+group 2 3 3 3 gamma 0 0 0 0 bad tries 30 caps 0 sec 3.51749
+group 2 5 3 1 gamma 0 0 0 0 bad tries 28 caps 0 sec 2.51692
+group 3 4 2 2 gamma 0 0 0 0 bad tries 29 caps 0 sec 5.27446
+group 3 4 4 gamma 0 0 0 bad tries 32 caps 0 sec 3.04209
+group 4 3 3 1 gamma 0 0 0 0 bad tries 25 caps 0 sec 1.29554
+group 5 2 2 2 gamma 0 0 0 0 bad tries 17 caps 0 sec 1.73076
+excluded 12 live 0 caps 0

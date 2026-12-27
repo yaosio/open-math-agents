@@ -1,0 +1,13 @@
+group 0 5 3 3 gamma 0 0 0 0 live tries 18 caps 0 sec 0.896684
+group 0 5 5 1 gamma 0 0 0 0 live tries 13 caps 0 sec 0.322755
+group 0 7 3 1 gamma 0 0 0 0 live tries 11 caps 0 sec 0.12637
+group 1 4 4 2 gamma 0 0 0 0 live tries 28 caps 0 sec 1.19562
+group 1 6 2 2 gamma 0 0 0 0 live tries 20 caps 0 sec 0.540162
+group 1 6 4 gamma 0 0 0 live tries 23 caps 0 sec 0.253293
+group 2 3 3 3 gamma 0 0 0 0 live tries 29 caps 0 sec 1.28816
+group 2 5 3 1 gamma 0 0 0 0 live tries 26 caps 0 sec 0.248914
+group 3 4 2 2 gamma 0 0 0 0 live tries 27 caps 0 sec 0.627733
+group 3 4 4 gamma 0 0 0 live tries 30 caps 0 sec 0.232412
+group 4 3 3 1 gamma 0 0 0 0 live tries 23 caps 0 sec 0.062294
+group 5 2 2 2 gamma 0 0 0 0 live tries 15 caps 0 sec 0.177291
+excluded 0 live 12 caps 0

@@ -1,0 +1,12 @@
+PASS 0 5 3 3 gamma 0 0 0 0 d6 sec 0.940519
+PASS 0 5 5 1 gamma 0 0 0 0 d6 sec 0.819864
+PASS 0 7 3 1 gamma 0 0 0 0 d6 sec 0.380818
+PASS 1 4 4 2 gamma 0 0 0 0 d6 sec 0.176174
+PASS 1 6 2 2 gamma 0 0 0 0 d6 sec 0.0990515
+PASS 1 6 4 gamma 0 0 0 d6 sec 0.107849
+PASS 2 3 3 3 gamma 0 0 0 0 d6 sec 0.117174
+PASS 2 5 3 1 gamma 0 0 0 0 d6 sec 0.0516507
+PASS 3 4 2 2 gamma 0 0 0 0 d6 sec 0.0463783
+PASS 3 4 4 gamma 0 0 0 d6 sec 0.0392659
+PASS 4 3 3 1 gamma 0 0 0 0 d6 sec 0.0233388
+PASS 5 2 2 2 gamma 0 0 0 0 d6 sec 0.0229822

@@ -17,3 +17,5 @@ On identical prior t11 singleton signature benchmarks, all Fourier histograms an
 Wall time on same cloud computer, but improvements combine algorithm and compiled implementation; not an isolated algorithm-only benchmark. All 40 centroid types pass d<=6 with the star-basis selections; d7 excludes36 nonzero types. For zero-centroid w4 a d8 certificate has been found (separate independent replay pending at time of writing); w6,w8,w10 remain open.
 
 Replay a50_t11_rank9_three_screen.cpp with argument7, then verify_a50_t11_rank9_three_screen.cpp from its complete result list. Source and explicit certificates included. Ordinary exact computation, not Lean.
+
+Additional exact root d8 result for zero-centroid relation weight4 has no caps (eight evals 1,2,4,8,16,32,64,384); independent alternative local-histogram replay still underway. The chronological d8 pass on other zero-centroid types was interrupted after the first verified computational result because subsequent cases were expensive; no claims about the other three.

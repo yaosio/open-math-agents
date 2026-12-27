@@ -1,0 +1,316 @@
+group 0 5 3 3 gamma 0 0 0 0 bad tries 20 caps 0 sec 7.48681
+group 0 5 3 3 gamma 0 0 0 1 bad tries 21 caps 0 sec 0.0308476
+group 0 5 3 3 gamma 0 0 1 0 bad tries 23 caps 0 sec 0.0283216
+group 0 5 3 3 gamma 0 0 1 1 bad tries 18 caps 0 sec 0.0247292
+group 0 5 3 3 gamma 0 1 0 0 bad tries 18 caps 0 sec 0.0262967
+group 0 5 3 3 gamma 0 1 0 1 bad tries 23 caps 0 sec 0.0250309
+group 0 5 3 3 gamma 0 1 1 0 bad tries 21 caps 0 sec 0.0261719
+group 0 5 3 3 gamma 0 1 1 1 bad tries 15 caps 0 sec 0.0292373
+group 0 5 3 3 gamma 0 2 0 0 bad tries 27 caps 0 sec 0.0274261
+group 0 5 3 3 gamma 0 2 0 1 bad tries 37 caps 0 sec 0.0330212
+group 0 5 3 3 gamma 0 2 1 0 bad tries 35 caps 0 sec 0.020687
+group 0 5 3 3 gamma 0 2 1 1 bad tries 24 caps 0 sec 0.0181192
+group 0 5 5 1 gamma 0 0 0 0 live tries 16 caps 0 sec 9.46088
+group 0 5 5 1 gamma 0 0 1 0 bad tries 13 caps 0 sec 0.0246572
+group 0 5 5 1 gamma 0 0 2 0 bad tries 22 caps 0 sec 0.0268415
+group 0 5 5 1 gamma 0 1 0 0 bad tries 13 caps 0 sec 0.0263825
+group 0 5 5 1 gamma 0 1 1 0 bad tries 14 caps 0 sec 0.331148
+group 0 5 5 1 gamma 0 1 2 0 bad tries 19 caps 0 sec 0.0339851
+group 0 5 5 1 gamma 0 2 0 0 bad tries 21 caps 0 sec 0.0321459
+group 0 5 5 1 gamma 0 2 1 0 bad tries 19 caps 0 sec 0.0235705
+group 0 5 5 1 gamma 0 2 2 0 bad tries 30 caps 0 sec 0.0321855
+group 0 7 3 1 gamma 0 0 0 0 live tries 14 caps 0 sec 2.10845
+group 0 7 3 1 gamma 0 0 1 0 bad tries 11 caps 0 sec 0.0254067
+group 0 7 3 1 gamma 0 1 0 0 bad tries 11 caps 0 sec 0.0240524
+group 0 7 3 1 gamma 0 1 1 0 bad tries 12 caps 0 sec 0.286625
+group 0 7 3 1 gamma 0 2 0 0 bad tries 20 caps 0 sec 0.0248893
+group 0 7 3 1 gamma 0 2 1 0 bad tries 19 caps 0 sec 0.017336
+group 0 7 3 1 gamma 0 3 0 0 bad tries 25 caps 0 sec 0.0159181
+group 0 7 3 1 gamma 0 3 1 0 bad tries 25 caps 0 sec 0.0158623
+group 1 4 4 2 gamma 0 0 0 0 bad tries 24 caps 0 sec 0.0323981
+group 1 4 4 2 gamma 0 0 0 1 bad tries 31 caps 0 sec 0.0449316
+group 1 4 4 2 gamma 0 0 1 0 bad tries 36 caps 0 sec 0.0982174
+group 1 4 4 2 gamma 0 0 1 1 bad tries 31 caps 0 sec 0.0457571
+group 1 4 4 2 gamma 0 0 2 0 bad tries 48 caps 0 sec 0.0528432
+group 1 4 4 2 gamma 0 0 2 1 bad tries 48 caps 0 sec 0.0577449
+group 1 4 4 2 gamma 0 1 0 0 bad tries 31 caps 0 sec 0.0674035
+group 1 4 4 2 gamma 0 1 0 1 bad tries 36 caps 0 sec 0.0652856
+group 1 4 4 2 gamma 0 1 1 0 bad tries 31 caps 0 sec 0.0823416
+group 1 4 4 2 gamma 0 1 1 1 bad tries 24 caps 0 sec 0.0530084
+group 1 4 4 2 gamma 0 1 2 0 bad tries 48 caps 0 sec 0.155819
+group 1 4 4 2 gamma 0 1 2 1 bad tries 48 caps 0 sec 0.0939768
+group 1 4 4 2 gamma 0 2 0 0 bad tries 47 caps 0 sec 0.110234
+group 1 4 4 2 gamma 0 2 0 1 bad tries 56 caps 0 sec 0.191631
+group 1 4 4 2 gamma 0 2 1 0 bad tries 49 caps 0 sec 0.041535
+group 1 4 4 2 gamma 0 2 1 1 bad tries 40 caps 0 sec 0.0381283
+group 1 4 4 2 gamma 0 2 2 0 bad tries 61 caps 0 sec 0.0800122
+group 1 4 4 2 gamma 0 2 2 1 bad tries 61 caps 0 sec 0.0693498
+group 1 4 4 2 gamma 1 0 0 0 bad tries 24 caps 0 sec 0.0477736
+group 1 4 4 2 gamma 1 0 0 1 bad tries 30 caps 0 sec 0.0362199
+group 1 4 4 2 gamma 1 0 1 0 bad tries 34 caps 0 sec 0.0109267
+group 1 4 4 2 gamma 1 0 1 1 bad tries 29 caps 0 sec 0.00858682
+group 1 4 4 2 gamma 1 0 2 0 bad tries 46 caps 0 sec 0.0167543
+group 1 4 4 2 gamma 1 0 2 1 bad tries 46 caps 0 sec 0.0161881
+group 1 4 4 2 gamma 1 1 0 0 bad tries 29 caps 0 sec 0.00699266
+group 1 4 4 2 gamma 1 1 0 1 bad tries 34 caps 0 sec 0.00669185
+group 1 4 4 2 gamma 1 1 1 0 bad tries 30 caps 0 sec 0.0198039
+group 1 4 4 2 gamma 1 1 1 1 bad tries 24 caps 0 sec 0.0210587
+group 1 4 4 2 gamma 1 1 2 0 bad tries 41 caps 0 sec 0.00864733
+group 1 4 4 2 gamma 1 1 2 1 bad tries 41 caps 0 sec 0.00812358
+group 1 4 4 2 gamma 1 2 0 0 bad tries 46 caps 0 sec 0.0257331
+group 1 4 4 2 gamma 1 2 0 1 bad tries 55 caps 0 sec 0.0273484
+group 1 4 4 2 gamma 1 2 1 0 bad tries 46 caps 0 sec 0.00794196
+group 1 4 4 2 gamma 1 2 1 1 bad tries 37 caps 0 sec 0.0066838
+group 1 4 4 2 gamma 1 2 2 0 bad tries 58 caps 0 sec 0.0119323
+group 1 4 4 2 gamma 1 2 2 1 bad tries 58 caps 0 sec 0.011092
+group 1 6 2 2 gamma 0 0 0 0 bad tries 19 caps 0 sec 0.030819
+group 1 6 2 2 gamma 0 0 0 1 bad tries 26 caps 0 sec 0.0348009
+group 1 6 2 2 gamma 0 0 1 0 bad tries 26 caps 0 sec 0.0307912
+group 1 6 2 2 gamma 0 0 1 1 bad tries 21 caps 0 sec 0.0281659
+group 1 6 2 2 gamma 0 1 0 0 bad tries 21 caps 0 sec 0.0311152
+group 1 6 2 2 gamma 0 1 0 1 bad tries 26 caps 0 sec 0.0288451
+group 1 6 2 2 gamma 0 1 1 0 bad tries 26 caps 0 sec 0.0282936
+group 1 6 2 2 gamma 0 1 1 1 bad tries 19 caps 0 sec 0.0143639
+group 1 6 2 2 gamma 0 2 0 0 bad tries 34 caps 0 sec 0.033271
+group 1 6 2 2 gamma 0 2 0 1 bad tries 44 caps 0 sec 0.0374801
+group 1 6 2 2 gamma 0 2 1 0 bad tries 44 caps 0 sec 0.0265518
+group 1 6 2 2 gamma 0 2 1 1 bad tries 34 caps 0 sec 0.0248747
+group 1 6 2 2 gamma 0 3 0 0 bad tries 42 caps 0 sec 0.0242365
+group 1 6 2 2 gamma 0 3 0 1 bad tries 55 caps 0 sec 0.0277619
+group 1 6 2 2 gamma 0 3 1 0 bad tries 55 caps 0 sec 0.0297364
+group 1 6 2 2 gamma 0 3 1 1 bad tries 42 caps 0 sec 0.0276915
+group 1 6 2 2 gamma 1 0 0 0 bad tries 19 caps 0 sec 0.0235419
+group 1 6 2 2 gamma 1 0 0 1 bad tries 25 caps 0 sec 0.0193935
+group 1 6 2 2 gamma 1 0 1 0 bad tries 25 caps 0 sec 0.012943
+group 1 6 2 2 gamma 1 0 1 1 bad tries 20 caps 0 sec 0.0113451
+group 1 6 2 2 gamma 1 1 0 0 bad tries 20 caps 0 sec 0.00691669
+group 1 6 2 2 gamma 1 1 0 1 bad tries 25 caps 0 sec 0.00585749
+group 1 6 2 2 gamma 1 1 1 0 bad tries 25 caps 0 sec 0.00704499
+group 1 6 2 2 gamma 1 1 1 1 bad tries 19 caps 0 sec 0.0104937
+group 1 6 2 2 gamma 1 2 0 0 bad tries 33 caps 0 sec 0.00930806
+group 1 6 2 2 gamma 1 2 0 1 bad tries 43 caps 0 sec 0.0090564
+group 1 6 2 2 gamma 1 2 1 0 bad tries 42 caps 0 sec 0.00790565
+group 1 6 2 2 gamma 1 2 1 1 bad tries 32 caps 0 sec 0.00687226
+group 1 6 2 2 gamma 1 3 0 0 bad tries 40 caps 0 sec 0.00845667
+group 1 6 2 2 gamma 1 3 0 1 bad tries 53 caps 0 sec 0.0101703
+group 1 6 2 2 gamma 1 3 1 0 bad tries 54 caps 0 sec 0.00985194
+group 1 6 2 2 gamma 1 3 1 1 bad tries 41 caps 0 sec 0.00760736
+group 1 6 4 gamma 0 0 0 bad tries 24 caps 0 sec 0.0911328
+group 1 6 4 gamma 0 0 1 bad tries 24 caps 0 sec 0.0314909
+group 1 6 4 gamma 0 0 2 bad tries 36 caps 0 sec 0.0714142
+group 1 6 4 gamma 0 1 0 bad tries 24 caps 0 sec 0.0273863
+group 1 6 4 gamma 0 1 1 bad tries 25 caps 0 sec 0.0385002
+group 1 6 4 gamma 0 1 2 bad tries 32 caps 0 sec 0.0422659
+group 1 6 4 gamma 0 2 0 bad tries 40 caps 0 sec 0.032302
+group 1 6 4 gamma 0 2 1 bad tries 36 caps 0 sec 0.0247742
+group 1 6 4 gamma 0 2 2 bad tries 52 caps 0 sec 0.034788
+group 1 6 4 gamma 0 3 0 bad tries 46 caps 0 sec 0.0287727
+group 1 6 4 gamma 0 3 1 bad tries 44 caps 0 sec 0.0351868
+group 1 6 4 gamma 0 3 2 bad tries 64 caps 0 sec 0.0293627
+group 1 6 4 gamma 1 0 0 bad tries 25 caps 0 sec 0.0990246
+group 1 6 4 gamma 1 0 1 bad tries 23 caps 0 sec 0.0152129
+group 1 6 4 gamma 1 0 2 bad tries 35 caps 0 sec 0.0252011
+group 1 6 4 gamma 1 1 0 bad tries 23 caps 0 sec 0.00646758
+group 1 6 4 gamma 1 1 1 bad tries 24 caps 0 sec 0.0234181
+group 1 6 4 gamma 1 1 2 bad tries 31 caps 0 sec 0.00839476
+group 1 6 4 gamma 1 2 0 bad tries 39 caps 0 sec 0.010983
+group 1 6 4 gamma 1 2 1 bad tries 34 caps 0 sec 0.0093274
+group 1 6 4 gamma 1 2 2 bad tries 51 caps 0 sec 0.00805881
+group 1 6 4 gamma 1 3 0 bad tries 44 caps 0 sec 0.00946551
+group 1 6 4 gamma 1 3 1 bad tries 43 caps 0 sec 0.00893576
+group 1 6 4 gamma 1 3 2 bad tries 62 caps 0 sec 0.00982037
+group 2 3 3 3 gamma 0 0 0 0 bad tries 24 caps 0 sec 0.0540857
+group 2 3 3 3 gamma 0 0 0 1 bad tries 36 caps 0 sec 0.049221
+group 2 3 3 3 gamma 0 0 1 0 bad tries 41 caps 0 sec 0.0754811
+group 2 3 3 3 gamma 0 0 1 1 bad tries 33 caps 0 sec 0.0319203
+group 2 3 3 3 gamma 0 1 0 0 bad tries 33 caps 0 sec 0.0467226
+group 2 3 3 3 gamma 0 1 0 1 bad tries 41 caps 0 sec 0.020722
+group 2 3 3 3 gamma 0 1 1 0 bad tries 33 caps 0 sec 0.0183495
+group 2 3 3 3 gamma 0 1 1 1 bad tries 20 caps 0 sec 0.018419
+group 2 3 3 3 gamma 1 0 0 0 bad tries 26 caps 0 sec 0.0144507
+group 2 3 3 3 gamma 1 0 0 1 bad tries 44 caps 0 sec 0.0153204
+group 2 3 3 3 gamma 1 0 1 0 bad tries 56 caps 0 sec 0.0323997
+group 2 3 3 3 gamma 1 0 1 1 bad tries 45 caps 0 sec 0.0305178
+group 2 3 3 3 gamma 1 1 0 0 bad tries 44 caps 0 sec 0.0255479
+group 2 3 3 3 gamma 1 1 0 1 bad tries 55 caps 0 sec 0.0250111
+group 2 3 3 3 gamma 1 1 1 0 bad tries 44 caps 0 sec 0.0232611
+group 2 3 3 3 gamma 1 1 1 1 bad tries 26 caps 0 sec 0.0203333
+group 2 3 3 3 gamma 2 0 0 0 bad tries 23 caps 0 sec 0.0706257
+group 2 3 3 3 gamma 2 0 0 1 bad tries 36 caps 0 sec 0.0767836
+group 2 3 3 3 gamma 2 0 1 0 bad tries 41 caps 0 sec 0.0519557
+group 2 3 3 3 gamma 2 0 1 1 bad tries 33 caps 0 sec 0.0308317
+group 2 3 3 3 gamma 2 1 0 0 bad tries 33 caps 0 sec 0.0190052
+group 2 3 3 3 gamma 2 1 0 1 bad tries 41 caps 0 sec 0.0140368
+group 2 3 3 3 gamma 2 1 1 0 bad tries 33 caps 0 sec 0.0152226
+group 2 3 3 3 gamma 2 1 1 1 bad tries 20 caps 0 sec 0.0103377
+group 2 5 3 1 gamma 0 0 0 0 bad tries 27 caps 0 sec 0.616904
+group 2 5 3 1 gamma 0 0 1 0 bad tries 26 caps 0 sec 0.025471
+group 2 5 3 1 gamma 0 1 0 0 bad tries 26 caps 0 sec 0.0188104
+group 2 5 3 1 gamma 0 1 1 0 bad tries 21 caps 0 sec 0.0218616
+group 2 5 3 1 gamma 0 2 0 0 bad tries 41 caps 0 sec 0.0371981
+group 2 5 3 1 gamma 0 2 1 0 bad tries 38 caps 0 sec 0.0335432
+group 2 5 3 1 gamma 1 0 0 0 bad tries 28 caps 0 sec 0.0303372
+group 2 5 3 1 gamma 1 0 1 0 bad tries 36 caps 0 sec 0.0258302
+group 2 5 3 1 gamma 1 1 0 0 bad tries 35 caps 0 sec 0.0238978
+group 2 5 3 1 gamma 1 1 1 0 bad tries 28 caps 0 sec 0.0273139
+group 2 5 3 1 gamma 1 2 0 0 bad tries 55 caps 0 sec 0.0266767
+group 2 5 3 1 gamma 1 2 1 0 bad tries 51 caps 0 sec 0.0240985
+group 2 5 3 1 gamma 2 0 0 0 bad tries 27 caps 0 sec 0.0701152
+group 2 5 3 1 gamma 2 0 1 0 bad tries 26 caps 0 sec 0.0100924
+group 2 5 3 1 gamma 2 1 0 0 bad tries 26 caps 0 sec 0.00501744
+group 2 5 3 1 gamma 2 1 1 0 bad tries 21 caps 0 sec 0.00473927
+group 2 5 3 1 gamma 2 2 0 0 bad tries 41 caps 0 sec 0.0285389
+group 2 5 3 1 gamma 2 2 1 0 bad tries 38 caps 0 sec 0.0378559
+group 3 4 2 2 gamma 0 0 0 0 bad tries 26 caps 0 sec 0.156266
+group 3 4 2 2 gamma 0 0 0 1 bad tries 34 caps 0 sec 0.0588163
+group 3 4 2 2 gamma 0 0 1 0 bad tries 34 caps 0 sec 0.0184633
+group 3 4 2 2 gamma 0 0 1 1 bad tries 28 caps 0 sec 0.0168758
+group 3 4 2 2 gamma 0 1 0 0 bad tries 28 caps 0 sec 0.0152281
+group 3 4 2 2 gamma 0 1 0 1 bad tries 34 caps 0 sec 0.0160862
+group 3 4 2 2 gamma 0 1 1 0 bad tries 32 caps 0 sec 0.0258192
+group 3 4 2 2 gamma 0 1 1 1 bad tries 23 caps 0 sec 0.0203129
+group 3 4 2 2 gamma 0 2 0 0 bad tries 38 caps 0 sec 0.017264
+group 3 4 2 2 gamma 0 2 0 1 bad tries 49 caps 0 sec 0.0117699
+group 3 4 2 2 gamma 0 2 1 0 bad tries 48 caps 0 sec 0.00930489
+group 3 4 2 2 gamma 0 2 1 1 bad tries 37 caps 0 sec 0.00804768
+group 3 4 2 2 gamma 1 0 0 0 bad tries 33 caps 0 sec 0.00738046
+group 3 4 2 2 gamma 1 0 0 1 bad tries 47 caps 0 sec 0.00988888
+group 3 4 2 2 gamma 1 0 1 0 bad tries 52 caps 0 sec 0.0115214
+group 3 4 2 2 gamma 1 0 1 1 bad tries 43 caps 0 sec 0.00747058
+group 3 4 2 2 gamma 1 1 0 0 bad tries 43 caps 0 sec 0.00757347
+group 3 4 2 2 gamma 1 1 0 1 bad tries 52 caps 0 sec 0.00787639
+group 3 4 2 2 gamma 1 1 1 0 bad tries 47 caps 0 sec 0.00691661
+group 3 4 2 2 gamma 1 1 1 1 bad tries 33 caps 0 sec 0.00680089
+group 3 4 2 2 gamma 1 2 0 0 bad tries 56 caps 0 sec 0.00979299
+group 3 4 2 2 gamma 1 2 0 1 bad tries 73 caps 0 sec 0.0108563
+group 3 4 2 2 gamma 1 2 1 0 bad tries 73 caps 0 sec 0.0104798
+group 3 4 2 2 gamma 1 2 1 1 bad tries 56 caps 0 sec 0.00911571
+group 3 4 2 2 gamma 2 0 0 0 bad tries 33 caps 0 sec 0.00827057
+group 3 4 2 2 gamma 2 0 0 1 bad tries 47 caps 0 sec 0.0111226
+group 3 4 2 2 gamma 2 0 1 0 bad tries 52 caps 0 sec 0.0116767
+group 3 4 2 2 gamma 2 0 1 1 bad tries 43 caps 0 sec 0.0183266
+group 3 4 2 2 gamma 2 1 0 0 bad tries 43 caps 0 sec 0.0125998
+group 3 4 2 2 gamma 2 1 0 1 bad tries 52 caps 0 sec 0.0186184
+group 3 4 2 2 gamma 2 1 1 0 bad tries 47 caps 0 sec 0.0199602
+group 3 4 2 2 gamma 2 1 1 1 bad tries 33 caps 0 sec 0.0117521
+group 3 4 2 2 gamma 2 2 0 0 bad tries 56 caps 0 sec 0.0216716
+group 3 4 2 2 gamma 2 2 0 1 bad tries 73 caps 0 sec 0.0190277
+group 3 4 2 2 gamma 2 2 1 0 bad tries 73 caps 0 sec 0.0226362
+group 3 4 2 2 gamma 2 2 1 1 bad tries 56 caps 0 sec 0.0156839
+group 3 4 2 2 gamma 3 0 0 0 bad tries 22 caps 0 sec 0.0172875
+group 3 4 2 2 gamma 3 0 0 1 bad tries 31 caps 0 sec 0.0222171
+group 3 4 2 2 gamma 3 0 1 0 bad tries 34 caps 0 sec 0.0195936
+group 3 4 2 2 gamma 3 0 1 1 bad tries 28 caps 0 sec 0.019768
+group 3 4 2 2 gamma 3 1 0 0 bad tries 28 caps 0 sec 0.0209735
+group 3 4 2 2 gamma 3 1 0 1 bad tries 34 caps 0 sec 0.0144245
+group 3 4 2 2 gamma 3 1 1 0 bad tries 32 caps 0 sec 0.00660489
+group 3 4 2 2 gamma 3 1 1 1 bad tries 23 caps 0 sec 0.00644096
+group 3 4 2 2 gamma 3 2 0 0 bad tries 37 caps 0 sec 0.0108394
+group 3 4 2 2 gamma 3 2 0 1 bad tries 48 caps 0 sec 0.0113979
+group 3 4 2 2 gamma 3 2 1 0 bad tries 48 caps 0 sec 0.0110328
+group 3 4 2 2 gamma 3 2 1 1 bad tries 37 caps 0 sec 0.0105833
+group 3 4 4 gamma 0 0 0 bad tries 31 caps 0 sec 0.184714
+group 3 4 4 gamma 0 0 1 bad tries 31 caps 0 sec 0.00883768
+group 3 4 4 gamma 0 0 2 bad tries 46 caps 0 sec 0.0313103
+group 3 4 4 gamma 0 1 0 bad tries 31 caps 0 sec 0.00894276
+group 3 4 4 gamma 0 1 1 bad tries 24 caps 0 sec 0.011545
+group 3 4 4 gamma 0 1 2 bad tries 40 caps 0 sec 0.00902019
+group 3 4 4 gamma 0 2 0 bad tries 45 caps 0 sec 0.0100915
+group 3 4 4 gamma 0 2 1 bad tries 41 caps 0 sec 0.00895866
+group 3 4 4 gamma 0 2 2 bad tries 57 caps 0 sec 0.0113993
+group 3 4 4 gamma 1 0 0 bad tries 34 caps 0 sec 0.00822569
+group 3 4 4 gamma 1 0 1 bad tries 47 caps 0 sec 0.00956586
+group 3 4 4 gamma 1 0 2 bad tries 65 caps 0 sec 0.0108961
+group 3 4 4 gamma 1 1 0 bad tries 47 caps 0 sec 0.00826687
+group 3 4 4 gamma 1 1 1 bad tries 34 caps 0 sec 0.00692871
+group 3 4 4 gamma 1 1 2 bad tries 60 caps 0 sec 0.00931496
+group 3 4 4 gamma 1 2 0 bad tries 66 caps 0 sec 0.0104696
+group 3 4 4 gamma 1 2 1 bad tries 61 caps 0 sec 0.0100873
+group 3 4 4 gamma 1 2 2 bad tries 83 caps 0 sec 0.0123905
+group 3 4 4 gamma 2 0 0 bad tries 34 caps 0 sec 0.00839991
+group 3 4 4 gamma 2 0 1 bad tries 47 caps 0 sec 0.00785074
+group 3 4 4 gamma 2 0 2 bad tries 65 caps 0 sec 0.0115467
+group 3 4 4 gamma 2 1 0 bad tries 47 caps 0 sec 0.00679837
+group 3 4 4 gamma 2 1 1 bad tries 34 caps 0 sec 0.00641616
+group 3 4 4 gamma 2 1 2 bad tries 60 caps 0 sec 0.00798718
+group 3 4 4 gamma 2 2 0 bad tries 66 caps 0 sec 0.00926138
+group 3 4 4 gamma 2 2 1 bad tries 61 caps 0 sec 0.0081351
+group 3 4 4 gamma 2 2 2 bad tries 83 caps 0 sec 0.0117774
+group 3 4 4 gamma 3 0 0 bad tries 23 caps 0 sec 0.0094289
+group 3 4 4 gamma 3 0 1 bad tries 31 caps 0 sec 0.00931887
+group 3 4 4 gamma 3 0 2 bad tries 43 caps 0 sec 0.0106961
+group 3 4 4 gamma 3 1 0 bad tries 31 caps 0 sec 0.0113418
+group 3 4 4 gamma 3 1 1 bad tries 24 caps 0 sec 0.0067313
+group 3 4 4 gamma 3 1 2 bad tries 40 caps 0 sec 0.0113912
+group 3 4 4 gamma 3 2 0 bad tries 44 caps 0 sec 0.0115387
+group 3 4 4 gamma 3 2 1 bad tries 41 caps 0 sec 0.0108323
+group 3 4 4 gamma 3 2 2 bad tries 56 caps 0 sec 0.0150059
+group 4 3 3 1 gamma 0 0 0 0 bad tries 25 caps 0 sec 0.263663
+group 4 3 3 1 gamma 0 0 1 0 bad tries 27 caps 0 sec 0.0194331
+group 4 3 3 1 gamma 0 1 0 0 bad tries 27 caps 0 sec 0.0134004
+group 4 3 3 1 gamma 0 1 1 0 bad tries 21 caps 0 sec 0.0356282
+group 4 3 3 1 gamma 1 0 0 0 bad tries 32 caps 0 sec 0.0142073
+group 4 3 3 1 gamma 1 0 1 0 bad tries 44 caps 0 sec 0.0208199
+group 4 3 3 1 gamma 1 1 0 0 bad tries 44 caps 0 sec 0.018125
+group 4 3 3 1 gamma 1 1 1 0 bad tries 32 caps 0 sec 0.0239027
+group 4 3 3 1 gamma 2 0 0 0 bad tries 36 caps 0 sec 0.0325256
+group 4 3 3 1 gamma 2 0 1 0 bad tries 50 caps 0 sec 0.0304536
+group 4 3 3 1 gamma 2 1 0 0 bad tries 50 caps 0 sec 0.0207443
+group 4 3 3 1 gamma 2 1 1 0 bad tries 36 caps 0 sec 0.0345592
+group 4 3 3 1 gamma 3 0 0 0 bad tries 32 caps 0 sec 0.0529172
+group 4 3 3 1 gamma 3 0 1 0 bad tries 44 caps 0 sec 0.0490738
+group 4 3 3 1 gamma 3 1 0 0 bad tries 44 caps 0 sec 0.0312801
+group 4 3 3 1 gamma 3 1 1 0 bad tries 33 caps 0 sec 0.0555154
+group 4 3 3 1 gamma 4 0 0 0 bad tries 20 caps 0 sec 0.037512
+group 4 3 3 1 gamma 4 0 1 0 bad tries 27 caps 0 sec 0.0339211
+group 4 3 3 1 gamma 4 1 0 0 bad tries 27 caps 0 sec 0.0366877
+group 4 3 3 1 gamma 4 1 1 0 bad tries 21 caps 0 sec 0.0139323
+group 5 2 2 2 gamma 0 0 0 0 bad tries 16 caps 0 sec 0.129581
+group 5 2 2 2 gamma 0 0 0 1 bad tries 22 caps 0 sec 0.0250335
+group 5 2 2 2 gamma 0 0 1 0 bad tries 24 caps 0 sec 0.0164225
+group 5 2 2 2 gamma 0 0 1 1 bad tries 21 caps 0 sec 0.0165255
+group 5 2 2 2 gamma 0 1 0 0 bad tries 21 caps 0 sec 0.0155401
+group 5 2 2 2 gamma 0 1 0 1 bad tries 24 caps 0 sec 0.0178666
+group 5 2 2 2 gamma 0 1 1 0 bad tries 22 caps 0 sec 0.015252
+group 5 2 2 2 gamma 0 1 1 1 bad tries 15 caps 0 sec 0.0524647
+group 5 2 2 2 gamma 1 0 0 0 bad tries 24 caps 0 sec 0.0295772
+group 5 2 2 2 gamma 1 0 0 1 bad tries 35 caps 0 sec 0.0281425
+group 5 2 2 2 gamma 1 0 1 0 bad tries 42 caps 0 sec 0.0412241
+group 5 2 2 2 gamma 1 0 1 1 bad tries 37 caps 0 sec 0.0260163
+group 5 2 2 2 gamma 1 1 0 0 bad tries 37 caps 0 sec 0.0247676
+group 5 2 2 2 gamma 1 1 0 1 bad tries 42 caps 0 sec 0.0143633
+group 5 2 2 2 gamma 1 1 1 0 bad tries 35 caps 0 sec 0.00892172
+group 5 2 2 2 gamma 1 1 1 1 bad tries 24 caps 0 sec 0.0139878
+group 5 2 2 2 gamma 2 0 0 0 bad tries 29 caps 0 sec 0.0111783
+group 5 2 2 2 gamma 2 0 0 1 bad tries 43 caps 0 sec 0.0154623
+group 5 2 2 2 gamma 2 0 1 0 bad tries 51 caps 0 sec 0.025171
+group 5 2 2 2 gamma 2 0 1 1 bad tries 45 caps 0 sec 0.0107729
+group 5 2 2 2 gamma 2 1 0 0 bad tries 45 caps 0 sec 0.00878892
+group 5 2 2 2 gamma 2 1 0 1 bad tries 51 caps 0 sec 0.0111506
+group 5 2 2 2 gamma 2 1 1 0 bad tries 43 caps 0 sec 0.0110953
+group 5 2 2 2 gamma 2 1 1 1 bad tries 29 caps 0 sec 0.00764548
+group 5 2 2 2 gamma 3 0 0 0 bad tries 29 caps 0 sec 0.0160313
+group 5 2 2 2 gamma 3 0 0 1 bad tries 43 caps 0 sec 0.0169451
+group 5 2 2 2 gamma 3 0 1 0 bad tries 51 caps 0 sec 0.0207608
+group 5 2 2 2 gamma 3 0 1 1 bad tries 45 caps 0 sec 0.0132395
+group 5 2 2 2 gamma 3 1 0 0 bad tries 45 caps 0 sec 0.0179394
+group 5 2 2 2 gamma 3 1 0 1 bad tries 51 caps 0 sec 0.0132299
+group 5 2 2 2 gamma 3 1 1 0 bad tries 44 caps 0 sec 0.00865535
+group 5 2 2 2 gamma 3 1 1 1 bad tries 30 caps 0 sec 0.00730509
+group 5 2 2 2 gamma 4 0 0 0 bad tries 24 caps 0 sec 0.0118337
+group 5 2 2 2 gamma 4 0 0 1 bad tries 35 caps 0 sec 0.0145322
+group 5 2 2 2 gamma 4 0 1 0 bad tries 42 caps 0 sec 0.0141857
+group 5 2 2 2 gamma 4 0 1 1 bad tries 37 caps 0 sec 0.0106376
+group 5 2 2 2 gamma 4 1 0 0 bad tries 37 caps 0 sec 0.0238722
+group 5 2 2 2 gamma 4 1 0 1 bad tries 42 caps 0 sec 0.0155837
+group 5 2 2 2 gamma 4 1 1 0 bad tries 36 caps 0 sec 0.00525239
+group 5 2 2 2 gamma 4 1 1 1 bad tries 25 caps 0 sec 0.00483689
+group 5 2 2 2 gamma 5 0 0 0 bad tries 14 caps 0 sec 0.00669028
+group 5 2 2 2 gamma 5 0 0 1 bad tries 20 caps 0 sec 0.00811764
+group 5 2 2 2 gamma 5 0 1 0 bad tries 24 caps 0 sec 0.00885733
+group 5 2 2 2 gamma 5 0 1 1 bad tries 21 caps 0 sec 0.0102553
+group 5 2 2 2 gamma 5 1 0 0 bad tries 21 caps 0 sec 0.00814112
+group 5 2 2 2 gamma 5 1 0 1 bad tries 24 caps 0 sec 0.00708902
+group 5 2 2 2 gamma 5 1 1 0 bad tries 22 caps 0 sec 0.00928699
+group 5 2 2 2 gamma 5 1 1 1 bad tries 15 caps 0 sec 0.0179257
+excluded 313 live 2 caps 0
