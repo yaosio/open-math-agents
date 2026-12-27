@@ -1,0 +1,14 @@
+k 0 orbits 1 nodes 1 cuts 1 leaves 0 spec 0 full 0 small 0 remain 0 stop 0 sec 0.000551518
+survivor mask=1 d=1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+k 1 orbits 4 nodes 154 cuts 138 leaves 1 spec 1 full 0 small 0 remain 1 stop 0 sec 0.00103306
+k 2 orbits 12 nodes 3026 cuts 2603 leaves 94 spec 94 full 54 small 39 remain 1 stop 0 sec 0.00137469
+k 3 orbits 35 nodes 131717 cuts 110016 leaves 4027 spec 4006 full 2465 small 1540 remain 1 stop 0 sec 0.00924397
+k 4 orbits 90 nodes 880661 cuts 736198 leaves 31417 spec 31173 full 18870 small 12302 remain 1 stop 0 sec 0.04903
+survivor mask=2183 d=2,2,1,2,1,1,1,2,1,1,1,1,1,1,1,
+survivor mask=2187 d=1,1,1,2,2,1,1,2,2,1,1,1,2,1,1,
+survivor mask=2187 d=2,1,1,2,2,1,1,2,2,1,1,1,1,1,1,
+survivor mask=2187 d=2,1,1,2,3,1,1,2,3,1,1,1,1,1,1,
+k 5 orbits 199 nodes 4295896 cuts 3558535 leaves 195285 spec 191367 full 106647 small 84708 remain 12 stop 0 sec 0.278333
+k 6 orbits 379 nodes 16216954 cuts 13082646 leaves 1038087 spec 998220 full 449378 small 548359 remain 483 stop 0 sec 1.63466
+k 7 orbits 622 nodes 16430160 cuts 13260336 leaves 1044095 spec 1004228 full 453740 small 550005 remain 483 stop 0 sec 1.64897
+k 8 orbits 886 nodes 16430424 cuts 13260600 leaves 1044095 spec 1004228 full 453740 small 550005 remain 483 stop 0 sec 1.64948

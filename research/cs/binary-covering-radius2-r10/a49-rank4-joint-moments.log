@@ -1,0 +1,2 @@
+hyperbolic Counter({'nodes': 890, 'profiles': 483, 'remain': 460, 'excluded': 23}) seconds 1.6173380250038463
+elliptic Counter({'nodes': 89, 'profiles': 83, 'remain': 51, 'excluded': 32}) seconds 0.3646006960043451
