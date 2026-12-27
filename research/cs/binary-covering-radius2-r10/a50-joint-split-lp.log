@@ -1,0 +1,8 @@
+RESULT 16 0 exact True errs 0 weights [(2, 555), (6, 5), (10, 463), (14, 0)]
+RESULT 16 1 exact True errs 0 weights [(0, 0), (2, 113), (4, 440), (6, 143), (8, 0), (10, 253), (12, 72), (14, 2), (16, 0)]
+RESULT 14 0 exact True errs 0 weights [(2, 555), (6, 5), (10, 463), (14, 0)]
+RESULT 14 1 exact True errs 0 weights [(0, 512), (2, 268), (4, 0), (6, 0), (8, 0), (10, 0), (12, 0), (14, 243)]
+RESULT 12 0 exact True errs 0 weights [(2, 19), (6, 809), (10, 195)]
+RESULT 12 1 exact True errs 0 weights [(0, 0), (2, 19), (4, 192), (6, 377), (8, 320), (10, 115), (12, 0)]
+RESULT 10 0 exact True errs 0 weights [(2, 19), (6, 809), (10, 195)]
+RESULT 10 1 exact True errs 0 weights [(0, 320), (2, 107), (4, 64), (6, 21), (8, 128), (10, 383)]

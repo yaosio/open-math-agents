@@ -1,0 +1,10 @@
+PASS all odd subsets dimension 1
+PASS all odd subsets dimension 2
+PASS all odd subsets dimension 3
+PASS all odd subsets dimension 4
+PASS 150 random subsets dimension 5
+PASS 150 random subsets dimension 6
+PASS 150 random subsets dimension 7
+PASS 150 random subsets dimension 8
+PASS 150 random subsets dimension 9
+PASS 150 random subsets dimension 10

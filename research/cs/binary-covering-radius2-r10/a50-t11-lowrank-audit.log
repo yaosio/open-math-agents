@@ -1,0 +1,5 @@
+PASS rank7 forbidden eval 1 0 36
+PASS rank7 forbidden eval 1 1 36
+PASS rank7 forbidden eval 3 0 400
+PASS rank7 forbidden eval 3 1 400
+PASS rank8 5/77 spectrum: no coloops, pair triangle impossible (77-3*55<0)
