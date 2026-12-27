@@ -1,0 +1,45 @@
+orbits Counter({3: 26, 1: 7})
+
+real	0m0.147s
+user	0m0.136s
+sys	0m0.009s
+best 0 deficient classes 22 leaf 1
+best 1 deficient classes 12 leaf 4
+best 2 deficient classes 9 leaf 114
+best 2 deficient classes 8 leaf 3695
+best 2 deficient classes 6 leaf 3697
+best 2 deficient classes 5 leaf 3700
+best 3 deficient classes 4 leaf 3816
+best 3 deficient classes 1 leaf 150884
+nodes 1211971 leaves 986310 good 0 sec 0.0672985
+orbits Counter({3: 25, 1: 10})
+best 1 deficient classes 12 leaf 1
+best 2 deficient classes 9 leaf 6
+best 2 deficient classes 8 leaf 23395
+best 3 deficient classes 12 leaf 23411
+best 3 deficient classes 10 leaf 111685
+best 3 deficient classes 9 leaf 356905
+best 3 deficient classes 8 leaf 356980
+best 4 deficient classes 0 leaf 361351
+nodes 4199309 leaves 3464100 good 2700 sec 0.528225
+root classes 6 sizes Counter({3600: 3, 10800: 3}) seconds 1.0270643109979574
+0 orbit size 3600 first-bit assignments 4194304 survivors 72 Counter({'bit1 contradiction': 72})
+1 orbit size 10800 first-bit assignments 4194304 survivors 72 Counter({'bit1 contradiction': 72})
+2 orbit size 3600 first-bit assignments 65536 survivors 0 Counter()
+3 orbit size 3600 first-bit assignments 65536 survivors 0 Counter()
+4 orbit size 10800 first-bit assignments 65536 survivors 0 Counter()
+5 orbit size 10800 first-bit assignments 65536 survivors 0 Counter()
+seconds 2.144128300999
+m 3 shapes [((0, 1, 2), 210), ((0, 1, 5), 1120)]
+m 3 pole 0 T1 (0, 1, 2) k 7 tested 116280 capacity 0
+m 3 pole 0 T1 (0, 1, 5) k 7 tested 116280 capacity 0
+m 3 pole 1 T1 (0, 1, 2) k 6 tested 54264 capacity 0
+m 3 pole 1 T1 (0, 1, 5) k 6 tested 54264 capacity 0
+m 4 shapes [((0, 1, 2, 3), 105), ((0, 1, 2, 5), 3360), ((0, 1, 5, 10), 2520)]
+m 4 pole 0 T1 (0, 1, 2, 3) k 4 tested 5985 capacity 0
+m 4 pole 0 T1 (0, 1, 2, 5) k 4 tested 5985 capacity 0
+m 4 pole 0 T1 (0, 1, 5, 10) k 4 tested 5985 capacity 0
+m 4 pole 1 T1 (0, 1, 2, 3) k 3 tested 1330 capacity 0
+m 4 pole 1 T1 (0, 1, 2, 5) k 3 tested 1330 capacity 0
+m 4 pole 1 T1 (0, 1, 5, 10) k 3 tested 1330 capacity 0
+TOTAL Counter({'tested': 363033, 'cross-pass': 12}) solutions 0 sec 0.9378097970038652

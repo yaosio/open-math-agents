@@ -1,0 +1,6 @@
+0 relaxation feasible 1236 margin 0.0
+1 relaxation feasible 743 margin -2.842170943040401e-14
+21 EXCLUDED 5186210 > 160456 features 405 patterns 378
+615 EXCLUDED -260000 > -930000 features 116 patterns 2622
+654 relaxation feasible 3546 margin 0.0
+655 relaxation feasible 1256 margin 7.105427357601002e-14

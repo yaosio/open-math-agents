@@ -1,0 +1,13 @@
+m 3 shapes [((0, 1, 2), 210), ((0, 1, 5), 1120)]
+m 3 pole 0 T1 (0, 1, 2) k 7 tested 116280 capacity 0
+m 3 pole 0 T1 (0, 1, 5) k 7 tested 116280 capacity 0
+m 3 pole 1 T1 (0, 1, 2) k 6 tested 54264 capacity 0
+m 3 pole 1 T1 (0, 1, 5) k 6 tested 54264 capacity 0
+m 4 shapes [((0, 1, 2, 3), 105), ((0, 1, 2, 5), 3360), ((0, 1, 5, 10), 2520)]
+m 4 pole 0 T1 (0, 1, 2, 3) k 4 tested 5985 capacity 0
+m 4 pole 0 T1 (0, 1, 2, 5) k 4 tested 5985 capacity 0
+m 4 pole 0 T1 (0, 1, 5, 10) k 4 tested 5985 capacity 0
+m 4 pole 1 T1 (0, 1, 2, 3) k 3 tested 1330 capacity 0
+m 4 pole 1 T1 (0, 1, 2, 5) k 3 tested 1330 capacity 0
+m 4 pole 1 T1 (0, 1, 5, 10) k 3 tested 1330 capacity 0
+TOTAL Counter({'tested': 363033, 'cross-pass': 12}) solutions 0 sec 1.2839346900000237

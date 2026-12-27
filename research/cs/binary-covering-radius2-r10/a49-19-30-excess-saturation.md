@@ -1,0 +1,30 @@
+# No saturated S30 cross-excess branch, any centroid (conditional cap11)
+
+Let A49 be a difference basis in F2^10 under Walsh cap11. In a 19/30 hyperplane split write B30 (even) and T19 (odd) in F2^9 after translating T to centroid zero. Global unordered difference multiplicity is at most four. As before T*B=J+e with e≤3, mass58; S is the set where e is odd and D=(e−1_S)/2 is a binary set. Assume |S|=30 so |D|=14. The parity convolution T*S=1_{B^c}+2C holds with integral C≥0, mass44. Put j=|D∩S|. Then
+  Σ_{b∈B} C(b) = 30+j,
+and outside B the C mass is 14−j.
+We prove j≤12 without any assumption on B centroid, B∩S, or whether 0 belongs to T.
+
+Use the bipartite graph on distinct copies of B and S with an edge b↔s labeled t=b+s when t∈T. Each vertex has distinct labels. The S degrees are two (30−j vertices) or four (j vertices), and B degrees are the even numbers 2C(b). The sum of degrees on each side is 60+2j. A wedge of two edges with distinct labels t,u at b leads to opposite b'=b+t+u; if b'∈B, the labeled square closes. Similarly at s (opposite s'=s+t+u). Each closed wedge at one side is paired bijectively with the opposite wedge on that same side, but the two other wedges are on the other side. More precisely each closed square contains exactly two wedges from B and two from S (even when the underlying sets overlap, their copies are distinct). Thus the total counts of nondefective B-wedges and S-wedges agree. A defective wedge accounts for one missing active label across each of its two edges. Along any edge the active label set at one endpoint differs from that at the other only through such defects.
+
+## Exact component lemma
+In a connected component with no defective wedges, every edge propagates the same active label set G, so the component has fixed degree |G|. Starting from b, any sequence of two edges with labels t,u∈G moves within the B copy by t+u. Consequently its B vertices are exactly b+L, where L=span{t+u:t,u∈G}, and S vertices are b+t0+L for any t0∈G. This follows both by closure of every pair move and by writing any even-length path as an even label sum. If |G|=4 then dim L is either2 or3. In the rank3 case the B copy contains an affine 3-flat, giving four distinct unordered B pairs of any nonzero direction in L. But any pair of labels from G⊂T contributes another pair with a nonzero direction in L, violating the global multiplicity cap4. Thus a degree-four component contains four S vertices.
+
+## j=14
+Both convolutions have all repeated positions on their required side, since C is supported on B and D⊂S. All squares close. By the component lemma, the total count14 of degree-four S vertices would be divisible by4. Contradiction.
+
+## j=13
+There is exactly one point d in D outside S (with exactly three B neighbors), and exactly one point c outside B with C(c)=1 (exactly three S neighbors). The only possible defects are those with opposite vertex d or c.
+
+In fact there are exactly three defective wedges on each side. To see this for d, write its three neighbors as b_i=d+t_i with t_i∈T distinct. For each i<k the opposite s_{ik}=d+t_i+t_k receives two distinct representations from T+B. It differs from d and therefore lies in S (all other repeated T+B positions are inside S). These are exactly the three S-side wedges with opposite d. Likewise c creates exactly three B-side wedges. Thus total B- and S-wedge counts coincide.
+Since both degree sums equal86, equality of the binomial wedge counts gives equality of sums of degree squares. Dividing by4, Σ_{b∈B} C(b)^2 =17+4*13=69. Because Σ_B C=43 and |B|=30, Σ_B (C−1)(C−2)=69−129+60=0; each term is nonnegative for a nonnegative integer, so every C(b) is1 or2. All degrees on both sides are two or four.
+
+The S-side defective wedges form a six-edge cycle on B vertices d+t_1,d+t_2,d+t_3 and S vertices d+t_1+t_2,d+t_1+t_3,d+t_2+t_3. Distinctness holds separately in each copy, and every cycle edge carries exactly one S-to-B missing active label. The B-side defective wedges also form a six-edge cycle with exactly one missing label in the other direction. Every degree is even, so any edge in precisely one such cycle would have active set size difference one, impossible. Hence the two cycles coincide. The active label sets along each cycle edge differ by one label in each direction, so the degrees agree all around the cycle. The three labels occurring in the second cycle are the same three t_i, since both cycles have identical edges and labels.
+
+If the cycle has degree two, it is a whole component containing only degree-two vertices. Every other component has no defects. The count13 of degree-four S vertices would again be divisible by4, contradiction.
+
+If the cycle has degree four, each cycle vertex has two cycle labels from {t_1,t_2,t_3}; its missing third label cannot be active, by the defective wedge description. The other two labels p,q outside that triple are common to all the cycle vertices: they transfer unchanged along every cycle edge, whose only label discrepancies come from the triple. Translation by p is an active p-edge swapping the two sides at each cycle vertex. No such edge is defective (its label is not in the triple), so active label sets at its endpoints agree. Translation by p therefore takes the cycle to another cycle of edges whose active label sets differ, necessarily the same unique six defective edges. In particular
+  d+{t_1,t_2,t_3}+p = d+{t_1+t_2,t_1+t_3,t_2+t_3}.
+The right side equals the left triple shifted by t_1+t_2+t_3. An odd set has no nonzero translation period in a binary group. Therefore p=t_1+t_2+t_3. Exactly the same argument gives q=t_1+t_2+t_3, contradicting their distinctness.
+
+This proves j≤12 for S30. Therefore e squared mass =86+4j≤134. If B has zero centroid, earlier exact moment proof requires e²≥138 and hence S30 is impossible; combined with that proof's forced S30, this gives a shorter alternate analytic closure. In the nonzero centroid case j≤12 is additional genuine structural pruning, not a complete 19/30 impossibility. S34 and S38 remain unaffected.

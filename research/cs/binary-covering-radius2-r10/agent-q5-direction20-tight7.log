@@ -1,0 +1,17 @@
+progress 0 Counter({(4, 'UNSAT'): 60, (3, 'UNSAT'): 40}) nodes Counter({3: 302376, 4: 14757}) sec 1.3947436809539795
+FINAL 0 Counter({(4, 'UNSAT'): 126, (3, 'UNSAT'): 40, (5, 'UNSAT'): 10}) nodes Counter({3: 302376, 4: 31358, 5: 691}) seconds 1.7442350387573242
+FINAL 1 Counter({(4, 'UNSAT'): 5, (3, 'UNSAT'): 2, (5, 'UNSAT'): 1}) nodes Counter({3: 102, 4: 53, 5: 1}) seconds 0.03454756736755371
+654 1 2 cap 17.9009
+654 2 2 found 0.011946
+654 3 2 cap 14.7233
+654 53 3 cap 7.72338
+654 58 3 cap 7.79003
+654 82 3 cap 15.0902
+progress 654 Counter({(3, 'UNSAT'): 80, (2, 'UNSAT'): 14, (3, 'cap'): 3, (2, 'cap'): 2, (2, 'found'): 1}) nodes Counter({3: 10564606, 2: 4223697}) sec 85.3990216255188
+654 101 3 cap 7.89527
+654 120 3 cap 8.55767
+654 184 4 cap 15.7196
+progress 654 Counter({(3, 'UNSAT'): 111, (4, 'UNSAT'): 66, (2, 'UNSAT'): 14, (3, 'cap'): 5, (2, 'cap'): 2, (2, 'found'): 1, (4, 'cap'): 1}) nodes Counter({3: 15927461, 2: 4223697, 4: 2018831}) sec 123.96076822280884
+654 268 4 cap 6.62324
+FINAL 654 Counter({(4, 'UNSAT'): 145, (3, 'UNSAT'): 111, (2, 'UNSAT'): 14, (3, 'cap'): 5, (5, 'UNSAT'): 4, (2, 'cap'): 2, (4, 'cap'): 2, (2, 'found'): 1}) nodes Counter({3: 15927461, 2: 4223697, 4: 4047299, 5: 742}) seconds 131.22954511642456
+FINAL 655 Counter({(3, 'UNSAT'): 25, (2, 'UNSAT'): 5, (4, 'UNSAT'): 1}) nodes Counter({2: 230011, 3: 3175, 4: 415}) seconds 0.9294624328613281

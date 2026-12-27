@@ -1,0 +1,11 @@
+rep 4 stabilizer 256 profiles 8 classes 2
+rep 9 stabilizer 96 profiles 192 classes 7
+rep 10 stabilizer 32 profiles 142 classes 20
+rep 14 stabilizer 8 profiles 12 classes 2
+rep 15 stabilizer 8 profiles 260 classes 44
+rep 16 stabilizer 12 profiles 679 classes 71
+rep 17 stabilizer 96 profiles 4102 classes 78
+rep 18 stabilizer 384 profiles 1442 classes 11
+rep 19 stabilizer 120 profiles 10 classes 1
+rep 20 stabilizer 128 profiles 34678 classes 383
+rep 21 stabilizer 23040 profiles 158086 classes 37
