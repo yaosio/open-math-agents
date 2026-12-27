@@ -1,0 +1,2 @@
+N 1000 start 100 block 6 features 165
+nonnegative False The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)

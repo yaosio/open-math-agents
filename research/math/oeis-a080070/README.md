@@ -19,3 +19,5 @@ g++ -O3 -march=native source/pointer_orbit.cpp -o /tmp/tree-orbit
 /tmp/tree-orbit 10000 1
 /tmp/tree-orbit 10000 3
 ```
+
+Extended benchmark (identical 50,000-term cases): direct 12.3401 s, compact 4.28654 s (2.88x); matching 12,527 marks and rolling hash 14944468925188703022. Compact exact run through 100,000 terms in 20.5503 s found 25,014 marks and minimum slack zero, hash 16105844772437533657. This is only a finite check, not an infinite proof.
