@@ -1,0 +1,2 @@
+h 1 result None sec 40.7 stats {'restarts': 4, 'conflicts': 1703637, 'decisions': 3287343, 'propagations': 345043071}
+h 3 result None sec 8.74 stats {'restarts': 5, 'conflicts': 309460, 'decisions': 624665, 'propagations': 64563453}

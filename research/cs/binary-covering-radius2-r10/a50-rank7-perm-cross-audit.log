@@ -1,0 +1,8 @@
+orbit 0 1344
+orbit 1 9408
+orbit 2 18816
+orbit 3 10752
+0 maximum cross sum by rank [64, 48, 48, 48]
+1 maximum cross sum by rank [48, 48, 48, 44]
+2 maximum cross sum by rank [48, 48, 44, 43]
+3 maximum cross sum by rank [48, 44, 43, 43]

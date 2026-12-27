@@ -1,0 +1,2 @@
+generation Counter({1: 1680, 4: 1050, 2: 840, 3: 420}) actual profiles 3990
+hist Counter({0: 3090, 5: 288, 20: 180, 10: 144, 8: 144, 25: 96, 12: 24, 24: 18, 156: 6}) compatible 900 nodes 586996

@@ -1,0 +1,8 @@
+full 4188162 aperiodic 4185012 with>=6 tilers 35280 distinct missing 24600
+tilers 1 count 1098048
+tilers 2 count 605520
+tilers 4 count 207060
+tilers 6 count 3360
+tilers 7 count 11760
+tilers 8 count 20160
+surviving missing 11520 minimum intersections 6
