@@ -1,0 +1,67 @@
+# Grouped three-edge path constraints: reusable exact LP reduction
+
+For binary length21 code with minimum distance10, d16 edges have
+5-coordinate agreement sets. Two incident d16 edges have disjoint
+agreement sets: endpoints differ in at most10 coordinates and
+must differ in at least10, hence equality. Thus in each binary
+column the set of agreeing d16 edges is a matching, equivalently
+every wedge (center+two adjacent neighbors) NAE, INCLUDING
+degree2 centers (earlier generators only used degree>=3).
+The 7-cycle exact balanced cut constraint remains valid.
+
+For a simple three-edge path e-f-g, adjacent agreement sets
+disjoint. Endpoint difference vector is allones XOR the three
+agreement indicators, so distance = 21-15+2*|A_e∩A_g| =
+6+2*|A_e∩A_g|. Minimum10 implies |A_e∩A_g|>=2.
+For each outer edge e, aggregate these inequalities over every
+three-edge path with e as one outer edge:
+sum over the 21 columns of
+  agree_e * sum_{g} H[e,g]*agree_g >= 2*sum_g H[e,g],
+where H counts length-three paths where e,g are outer edges.
+Thus one can replace all O(m²) lower pair distance constraints
+by one per d16 edge, along with the exact count5 agreement
+per d16 edge. All coefficients small integers. This is a
+relaxation of the full column LP and sufficient for exact
+infeasibility when it closes. No claim if it returns feasible.
+
+Benchmarks on identical100 p33 base graphs: complete pair LP
+6.51s, only edge+distance3 lower constraints2.534s, compressed
+outer-edge path aggregate LP0.594s, all100 closed in each.
+1000 further sample all closed 6.155s. Uniform aggregate of
+all path cooccurrences with total agreement count only closed
+39/1000; group-by-edge necessary. Reusing individual duals
+from nearest marked core graph only closed2/1000, not pursued.
+
+Stronger universal angle: for any odd m rows with p d16 edges,
+individual and total column cut deficit <=
+21 floor(m²/4) - 10 C(m,2) - 6p. For m23 p33 this is44;
+m21 p29 is36. In 1000 sample graphs, all-wedge NAE patterns
+with enlarged cap44 or36 identical to the narrow16/12 patterns.
+Grouped path LP cap44 closed all1000 p33 sample; cap36 closed
+999/1000 p29 sample, last full pair LP closed. Most grouped
+certificates have zero multiplier on cut-deficit row, so
+can be independently replayed against expanded universal
+pattern sets. If fully succeeds, yields stronger universal
+m23<=32 and m21<=28, not just t10 cases.
+Ongoing full p33 all 164371 base graph types via 5784 cubic cores
+and 204718 induced matching marks, independently replayed.
+Use p33_path_lp.py / verify_p33_path_lps.py and
+column_patterns_all_wedges.cpp / verify_column_patterns_all_wedges.cpp.
+Certificate weights chosen at the smallest successful scale,
+gcd-normalized; exact integers only. Pending full replay.
+
+## Universal bound caveat and target-specific fallback
+
+One exceptional p33 graph (chunk01 index143) admits an actual
+23-row binary code. A directly constructed integer solution has
+21 distinct columns, histogram d10:198, d12:22, d16:33, no d14,
+all columns balanced. Thus universal m23 cap32 is FALSE
+(and deleting two degree2 vertices gives m21 p29, so universal
+m21 cap28 also cannot hold). This does not belong to t10,
+whose p33 r0 shape needs q>=7 and a+2q<=22.
+Direct integer branch with optional pair indicators y12,z14,s
+binary, y+z+s=1, distance10+2y+4z. Global q>=7 and a+2q<=22
+with integer slacks. Graph143 closed in 19 nodes/10 exact boxes,
+independent box verifier passed. Other grouped LP opens
+get full pair LP and histogram-specific integer fallback.
+Do not claim universal cap improvements from this work.
