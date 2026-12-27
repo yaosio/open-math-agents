@@ -1,0 +1,12 @@
+(6, 4, 4, 4, 4, 4, 3) energy 98 stats Counter({'valid': 6730, ('maxL6', 22): 3385, ('maxL6', 23): 3090, ('maxL6', 20): 130, ('maxL6', 21): 125}) nodes 1461465 patterns 16 time 0.9615006410022033
+(6, 4, 4, 4, 4, 4, 4) energy 102 stats Counter({'valid': 9442, ('maxL6', 24): 8670, ('maxL6', 22): 756, ('maxL6', 20): 16}) nodes 812964 patterns 106 time 1.4937129890022334
+(6, 5, 4, 4, 4, 3) energy 98 stats Counter({'valid': 48, ('maxL6', 23): 24, ('maxL6', 22): 12, ('maxL6', 24): 8, ('maxL6', 21): 2, ('maxL6', 20): 2}) nodes 16964 patterns 6 time 1.5229015959994285
+(6, 5, 4, 4, 4, 4) energy 102 stats Counter({'valid': 32, ('maxL6', 23): 9, ('maxL6', 20): 9, ('maxL6', 22): 8, ('maxL6', 24): 6}) nodes 5274 patterns 16 time 1.5361706890034839
+(6, 5, 5, 4, 3) energy 98 stats Counter() nodes 329 patterns 2 time 1.5378750189993298
+(6, 5, 5, 4, 4) energy 102 stats Counter({'valid': 3, ('maxL6', 23): 2, ('maxL6', 20): 1}) nodes 112 patterns 6 time 1.5390785580020747
+(6, 6, 4, 3, 3, 3) energy 98 stats Counter({'valid': 175, ('maxL6', 24): 162, ('maxL6', 23): 13}) nodes 19148 patterns 1 time 1.5579477130013402
+(6, 6, 4, 4, 3, 3) energy 102 stats Counter() nodes 6640 patterns 2 time 1.5625643079984002
+(6, 6, 4, 4, 4, 3) energy 106 stats Counter() nodes 1464 patterns 6 time 1.563393223004823
+(6, 6, 4, 4, 4, 4) energy 110 stats Counter() nodes 1334 patterns 19 time 1.5659165040051448
+(6, 6, 5, 3, 3) energy 102 stats Counter() nodes 101 patterns 1 time 1.5661516670006677
+(6, 6, 5, 4, 4) energy 110 stats Counter() nodes 91 patterns 6 time 1.5665608120034449

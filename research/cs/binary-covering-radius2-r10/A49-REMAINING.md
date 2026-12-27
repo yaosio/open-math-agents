@@ -67,3 +67,6 @@ Energy102 requires every X6 span excess≤24, via two quotient roots and omitted
 
 ## 03:14 UTC broad plane-packing reductions
 All r6 affine rank3 ruled out; repeated rectangle edges now disjoint doubled K4s. Generalized theorem and exact type-packed degree checks in rectangle-plane-packing-lemma.md and a49_general_plane_pack_filter.py. Remaining nonzero-centroid support histogram counts S18≤96, S22≤71, S26≤41; S30≤7. These are necessary profiles, not actual feasible bases.
+
+## 03:22 UTC S30 six histograms
+All size6 intersections at E≤110 are simplex (rank≤4 contradicted by each rank5 extension having one side exactly6). General plane filter v2, exact graph v12. a49-18-X6-lowrank-extension.md. Global 48–50 unchanged.
