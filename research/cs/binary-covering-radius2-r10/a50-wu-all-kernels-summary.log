@@ -1,0 +1,6 @@
+best 14 kernel 1,2 delete 0
+best 10 kernel 1,2 delete 18
+best 5 kernel 1,2 delete 22
+best 1 kernel 1,8 delete 21
+best 0 kernel 1,40 delete 19
+kernels 174251 profiles 8886801 best 0
