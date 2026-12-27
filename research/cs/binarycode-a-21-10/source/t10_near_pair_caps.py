@@ -11,7 +11,7 @@ for t in [10]:
  raw=0;pass2=0;pass3=0;distset=set();maxR=0
  for r in range(min(s//2,es//4)+1):
   m=s-2*r
-  max3=min((es-4*r)//3,3*m//2,(m*m+20*m-21)//24,{13:16,15:19,17:22,19:26,21:29,23:33}.get(m,1000))
+  max3=min((es-4*r)//3,3*m//2,(m*m+20*m-21)//24,{13:16,15:19,17:22,19:25,21:29,23:33}.get(m,1000))
   for p3 in range(max3+1):
    for p2 in range((es-4*r-3*p3)//2+1):
     R=12*r+6*p3+2*p2;maxR=max(maxR,R)
@@ -32,3 +32,4 @@ for t in [10]:
      pass3+=1;distset.add((p1,p2,p3,r,t))
  print('shapes',sorted(set((r,p3,p2)for p1,p2,p3,r,t in distset)))
  print('t',t,'s',s,'es',es,'Rmax',maxR,'Rneed',need,'raw',raw,'K2parityPass',pass2,'K3Pass',pass3,flush=True)
+
