@@ -1,0 +1,13 @@
+PROFILE 1 T 18 W 2 configs 12 nodes 792626 parity 31570 mod 7 sec 0.0943137
+PROFILE 2 T 18 W 2 configs 57 nodes 33111849 parity 787650 mod 23 sec 3.26255
+PROFILE 3 T 18 W 2 configs 77 nodes 37901282 parity 980908 mod 45 sec 3.92752
+PROFILE 4 T 18 W 2 configs 80 nodes 38050072 parity 986625 mod 69 sec 3.94289
+PROFILE 5 T 18 W 2 configs 83 nodes 39115544 parity 1011985 mod 85 sec 4.02446
+PROFILE 6 T 19 W 4 configs 95 nodes 41112713 parity 1125780 mod 90 sec 4.40289
+PROFILE 7 T 19 W 4 configs 140 nodes 146499045 parity 7555301 mod 146 sec 31.0772
+PROFILE 8 T 19 W 4 configs 160 nodes 191822252 parity 8327111 mod 146 sec 34.3788
+PROFILE 9 T 20 W 6 configs 205 nodes 195612208 parity 8405452 mod 146 sec 34.6857
+PROFILE 10 T 20 W 6 configs 225 nodes 196078514 parity 8408537 mod 151 sec 34.6979
+PROFILE 11 T 20 W 6 configs 228 nodes 196093483 parity 8408702 mod 151 sec 34.6985
+PROFILE 12 T 20 W 6 configs 231 nodes 196194951 parity 8409662 mod 151 sec 34.7015
+PROFILE 13 T 21 W 8 configs 251 nodes 197330826 parity 8466196 mod 151 sec 34.8612

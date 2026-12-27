@@ -1,0 +1,4 @@
+PROFILE T=13 W=14 cores=35 weighted=333 configs=333 nodes=1553998 parity=17305 mod=0 sec=0.0325099
+PROFILE T=13 W=14 cores=70 weighted=666 configs=4207 nodes=16178445 parity=191007 mod=0 sec=0.290416
+PROFILE T=14 W=16 cores=105 weighted=999 configs=4873 nodes=47166707 parity=648526 mod=19 sec=0.826561
+PROFILE T=15 W=18 cores=140 weighted=1332 configs=8747 nodes=47454277 parity=652097 mod=19 sec=0.836556

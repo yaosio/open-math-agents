@@ -1,0 +1,4 @@
+PROFILE 1 T 10 W 20 configs 4 nodes 605 parity 42 mod 0 sec 0.00172633
+PROFILE 2 T 10 W 20 configs 12 nodes 5995 parity 240 mod 0 sec 0.00216416
+PROFILE 3 T 11 W 22 configs 16 nodes 6599 parity 284 mod 1 sec 0.00227716
+PROFILE 4 T 12 W 24 configs 24 nodes 11004 parity 468 mod 1 sec 0.00268128

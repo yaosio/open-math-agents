@@ -1,0 +1,3 @@
+MODPASS O=19 T=11 W=18 G 1:9:-1:0:0 1:2:-1:0:1 1:7:-1:1:0 1:1:-1:0:-1 MI 0 2 SAME
+MODPASS O=19 T=12 W=20 G 1:11:-1:0:0 1:6:-1:1:0 1:1:-1:1:1 1:1:-1:-1:0 MI 0 2 SAME
+DONE B=2 nodes=835510 parity=6028 modular=2 seconds=0.0171668

@@ -1,0 +1,4 @@
+PROFILE T=10 W=20 cores=1 weighted=5 configs=5 nodes=7671 parity=42 mod=0 sec=0.0018116
+PROFILE T=10 W=20 cores=2 weighted=10 configs=23 nodes=40575 parity=240 mod=0 sec=0.00269537
+PROFILE T=11 W=22 cores=3 weighted=15 configs=33 nodes=48192 parity=284 mod=1 sec=0.00304747
+PROFILE T=12 W=24 cores=4 weighted=20 configs=51 nodes=75529 parity=468 mod=1 sec=0.00379344

@@ -47,3 +47,7 @@ The p29 balanced case is now closed too: all 422,683 graphs ruled out by binary 
 Distinct-coordinate t21 now excludes T=0..18 and T=20 (T<10 by universal norm/nonsingularity, 10 star cofactor, 11..18 and20 determinant and row norm). Only T19 and T21 remain for this distinct-coordinate family. Repeated agreements still unresolved.
 
 All t21 distinct agreement codes now excluded: T19 and T21 resolved by degree2 multigraph kernel subdivision and final cyclotomic norm/constant block proof. Repeated-coordinate t21 O1/O3 cases ruled out analytically by empty-column parity. O17/O19 zero-positive-budget cases excluded. Remaining repeated families have positive correction budget; t<=10 still open. See notes/T21-EXCESS-GRAPHS.md and notes/T21-REPEATED-PARITY.md.
+
+The O17 repeated-coordinate family is now fully excluded; O19 B=0..3 also eliminated. Remaining t21 cases are O19 B=4..11, plus all counts 0..10. New parity-constrained weighted graph/3x3 Schur solver under way. No global upper bound or positive construction.
+
+O19 budgets 4,5,6 now closed with exact determinant/row and pair checks; only B7..11 remain in t21, and t<=10 unresolved.
