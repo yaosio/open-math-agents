@@ -1,0 +1,4 @@
+N=1000000 asc=0 gapmax=114 gaps=48636 gap_width_pairs=288988 cases=2925275 checks=751774 probes=1417047 sieve_bytes=62504 setup=0.000919531 scan=0.0283066
+N=10000000 asc=0 gapmax=154 gaps=446990 gap_width_pairs=3182845 cases=39554858 checks=9221692 probes=19105316 sieve_bytes=625008 setup=0.00805458 scan=0.381963
+N=10000000 asc=1 gapmax=154 gaps=446990 gap_width_pairs=3182845 cases=39554858 checks=9468100 probes=39424295 sieve_bytes=625008 setup=0.00867292 scan=0.487581
+N=100000000 asc=0 gapmax=220 gaps=4112133 gap_width_pairs=34036517 cases=499190361 checks=107498826 probes=242525782 sieve_bytes=6250008 setup=0.0913812 scan=4.56865
