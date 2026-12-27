@@ -1,0 +1,21 @@
+k 5 anchor 13 demand 47 nodes 16152 anchorcovers 2538 protectedpasses 0 NO
+k 5 anchor 15 demand 46 nodes 6575 anchorcovers 121 protectedpasses 0 NO
+k 5 anchor 5 demand 46 nodes 6575 anchorcovers 121 protectedpasses 0 NO
+k 5 anchor 14 demand 46 nodes 6572 anchorcovers 115 protectedpasses 0 NO
+k 5 anchor 2 demand 46 nodes 6571 anchorcovers 115 protectedpasses 0 NO
+k 5 anchor 497 demand 43 nodes 28409 anchorcovers 7926 protectedpasses 0 NO
+k 5 anchor 274 demand 46 nodes 6521 anchorcovers 115 protectedpasses 0 NO
+k 5 anchor 470 demand 46 nodes 8418 anchorcovers 214 protectedpasses 0 NO
+k 5 anchor 108 demand 46 nodes 8436 anchorcovers 214 protectedpasses 0 NO
+k 5 anchor 127 demand 46 nodes 6580 anchorcovers 121 protectedpasses 0 NO
+k 5 anchor 426 demand 46 nodes 8412 anchorcovers 214 protectedpasses 0 NO
+k 5 anchor 279 demand 33 nodes 1000001 anchorcovers 848293 protectedpasses 0 CAP
+k 5 anchor 492 demand 46 nodes 8416 anchorcovers 214 protectedpasses 0 NO
+k 5 anchor 442 demand 46 nodes 8438 anchorcovers 214 protectedpasses 0 NO
+k 5 anchor 64 demand 46 nodes 8430 anchorcovers 214 protectedpasses 0 NO
+k 5 anchor 123 demand 33 nodes 1000001 anchorcovers 770030 protectedpasses 0 CAP
+k 5 anchor 294 demand 46 nodes 8443 anchorcovers 214 protectedpasses 0 NO
+k 5 anchor 256 demand 46 nodes 8435 anchorcovers 214 protectedpasses 0 NO
+k 5 anchor 117 demand 46 nodes 6575 anchorcovers 121 protectedpasses 0 NO
+k 5 anchor 286 demand 46 nodes 6522 anchorcovers 115 protectedpasses 0 NO
+SUMMARY 5 closed 18 caps 2

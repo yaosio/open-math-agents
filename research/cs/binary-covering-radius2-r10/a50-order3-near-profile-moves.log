@@ -1,0 +1,15 @@
+radius 1 nodes 1 unique states 1 last tests 576 profiles 0 COMPLETE
+
+real	0m0.006s
+user	0m0.005s
+sys	0m0.001s
+radius 2 nodes 577 unique states 577 last tests 176128 profiles 0 COMPLETE
+
+real	0m0.017s
+user	0m0.016s
+sys	0m0.001s
+radius 3 nodes 315585 unique states 235713 last tests 166462976 profiles 32512 COMPLETE
+
+real	0m3.781s
+user	0m3.652s
+sys	0m0.123s

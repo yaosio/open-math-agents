@@ -1,0 +1,135 @@
+BEST 98 profile 0 run 0 iter 0 points 64 858 294 14 950 239 614 235 874 123 497 5 149 558 512 790 127 546 924 155 730 2 128 929 188 566 286 492 13 830 762 220 279 818 274 229 470 256 551 636 442 192 108 15 426 768 823 365 944 999
+BEST 96 profile 0 run 0 iter 6 points 64 858 294 14 950 239 614 235 874 123 497 5 149 558 512 790 127 546 924 155 730 2 128 929 188 566 286 492 13 830 762 220 279 818 274 229 470 256 551 636 442 192 108 15 426 768 823 365 948 999
+BEST 94 profile 0 run 0 iter 82 points 64 858 294 14 950 239 614 235 874 123 497 5 149 558 512 790 117 546 924 155 730 2 128 929 188 566 286 492 13 830 762 220 279 818 274 229 470 256 551 636 442 192 108 15 426 768 823 365 958 999
+BEST 92 profile 0 run 0 iter 297 points 64 858 294 14 950 239 614 235 874 123 497 5 149 558 512 790 127 546 924 159 730 2 128 929 188 566 286 492 13 830 762 220 279 818 274 229 470 256 551 636 442 192 108 15 426 768 823 354 958 1004
+BEST 81 profile 0 run 0 iter 331 points 64 858 294 14 950 239 614 235 874 123 497 5 149 558 512 790 127 546 924 159 730 2 128 929 188 566 286 492 13 830 762 220 279 818 274 229 470 256 551 636 442 192 108 15 426 768 823 353 946 992
+BEST 78 profile 0 run 0 iter 394 points 64 858 294 14 950 239 614 235 874 123 497 5 149 558 512 790 127 546 924 159 730 2 128 929 188 566 286 492 13 830 762 220 279 818 274 229 470 256 551 636 442 192 108 15 426 768 823 353 946 1003
+BEST 77 profile 0 run 0 iter 400 points 64 858 294 14 950 239 614 235 874 123 497 5 149 558 512 790 127 546 924 159 730 2 128 929 188 566 286 492 13 830 762 220 279 818 274 229 470 256 551 636 442 192 108 15 426 768 823 353 958 1003
+BEST 70 profile 0 run 0 iter 473 points 64 858 294 14 950 239 614 235 874 117 497 5 149 558 512 790 127 546 924 159 730 2 128 929 188 566 286 492 13 830 762 220 279 818 274 229 470 256 551 636 442 192 108 15 426 768 823 353 958 1005
+BEST 69 profile 0 run 0 iter 491 points 64 858 294 14 950 239 614 235 874 117 497 5 149 558 512 790 127 546 924 159 730 2 128 929 188 566 286 492 13 830 762 220 279 818 274 229 470 256 551 636 442 192 108 15 426 768 823 353 958 999
+BEST 67 profile 0 run 0 iter 567 points 64 858 294 14 950 239 614 235 874 117 497 5 149 558 512 790 127 546 924 159 730 2 128 929 188 566 286 492 13 830 762 220 273 818 274 229 470 256 557 636 442 192 108 15 426 768 823 359 955 999
+BEST 65 profile 0 run 0 iter 586 points 64 858 294 14 950 239 614 235 874 117 497 5 149 558 512 790 127 546 924 159 730 2 128 929 188 566 286 492 13 830 762 220 273 818 274 229 470 256 557 636 442 192 108 15 426 768 823 359 955 1000
+BEST 62 profile 0 run 0 iter 589 points 64 858 294 14 950 239 614 235 874 117 497 5 149 558 512 790 127 546 924 159 730 2 128 929 188 566 286 492 13 830 762 220 273 818 274 229 470 256 557 636 442 192 108 15 426 768 823 359 955 998
+BEST 60 profile 0 run 0 iter 3686 points 64 858 294 14 950 239 614 235 874 117 497 5 149 558 512 790 127 546 924 159 730 2 128 929 188 566 286 492 13 830 762 220 273 818 274 229 470 256 557 636 442 192 108 15 426 768 823 359 945 1004
+BEST 57 profile 0 run 1 iter 19326 points 108 220 159 188 149 768 117 286 442 924 546 14 558 7 858 127 294 874 762 2 557 192 279 492 614 470 497 239 5 274 235 636 256 730 790 15 830 426 64 512 229 566 818 128 950 823 929 359 944 1004
+profile 0 local 57 global 57
+profile 1 local 59 global 57
+profile 2 local 69 global 57
+profile 3 local 59 global 57
+profile 4 local 75 global 57
+profile 5 local 60 global 57
+profile 6 local 60 global 57
+profile 7 local 65 global 57
+profile 8 local 60 global 57
+BEST 55 profile 9 run 2 iter 25323 points 10 6 3 2 12 68 97 123 122 139 154 155 178 193 214 227 226 262 286 281 275 290 428 432 479 492 501 522 550 554 556 568 600 623 633 722 765 777 788 825 819 831 863 871 892 923 934 949 965 980
+profile 9 local 55 global 55
+profile 10 local 58 global 55
+profile 11 local 60 global 55
+profile 12 local 60 global 55
+profile 13 local 60 global 55
+profile 14 local 60 global 55
+profile 15 local 76 global 55
+profile 16 local 61 global 55
+profile 17 local 60 global 55
+profile 18 local 76 global 55
+profile 19 local 61 global 55
+profile 20 local 58 global 55
+profile 21 local 77 global 55
+profile 22 local 60 global 55
+profile 23 local 59 global 55
+profile 24 local 76 global 55
+profile 25 local 77 global 55
+profile 26 local 61 global 55
+profile 27 local 60 global 55
+profile 28 local 61 global 55
+profile 29 local 76 global 55
+BEST 53 profile 30 run 2 iter 19819 points 1 6 5 10 12 75 98 116 115 137 150 145 185 197 210 228 227 261 279 286 273 299 428 434 464 494 509 526 555 554 546 567 593 610 626 732 763 770 795 825 816 817 848 857 871 914 923 943 955 989
+BEST 52 profile 30 run 2 iter 20470 points 1 6 5 10 12 75 98 116 115 137 150 145 185 197 210 228 227 261 279 286 273 299 428 434 464 494 509 526 555 554 546 567 593 610 626 732 763 770 795 825 816 817 848 863 871 917 923 943 955 989
+profile 30 local 52 global 52
+profile 31 local 60 global 52
+profile 32 local 59 global 52
+profile 33 local 60 global 52
+profile 34 local 60 global 52
+profile 35 local 76 global 52
+profile 36 local 76 global 52
+profile 37 local 53 global 52
+profile 38 local 70 global 52
+BEST 42 profile 39 run 0 iter 1245 points 64 127 279 426 128 566 239 256 157 858 790 818 558 192 117 512 108 603 730 2 229 830 557 286 13 768 762 636 935 5 294 149 274 15 220 950 159 874 14 442 924 235 188 614 546 492 470 876 977 992
+BEST 41 profile 39 run 0 iter 1436 points 64 127 279 426 128 566 239 256 157 858 790 818 558 192 117 512 108 603 730 2 229 830 557 286 13 768 762 636 935 5 294 149 274 15 220 950 159 874 14 442 924 235 188 614 546 492 470 876 977 1002
+profile 39 local 41 global 41
+profile 40 local 69 global 41
+profile 41 local 68 global 41
+profile 42 local 53 global 41
+profile 43 local 68 global 41
+profile 44 local 54 global 41
+profile 45 local 68 global 41
+profile 46 local 67 global 41
+profile 47 local 42 global 41
+profile 48 local 51 global 41
+profile 49 local 53 global 41
+profile 50 local 68 global 41
+profile 51 local 57 global 41
+profile 52 local 42 global 41
+profile 53 local 53 global 41
+profile 54 local 50 global 41
+profile 55 local 69 global 41
+profile 56 local 50 global 41
+profile 57 local 53 global 41
+profile 58 local 51 global 41
+profile 59 local 67 global 41
+profile 60 local 42 global 41
+profile 61 local 42 global 41
+profile 62 local 51 global 41
+profile 63 local 41 global 41
+profile 64 local 67 global 41
+profile 65 local 68 global 41
+profile 66 local 54 global 41
+profile 67 local 52 global 41
+profile 68 local 52 global 41
+profile 69 local 51 global 41
+profile 70 local 52 global 41
+profile 71 local 49 global 41
+profile 72 local 52 global 41
+profile 73 local 53 global 41
+profile 74 local 49 global 41
+profile 75 local 42 global 41
+profile 76 local 67 global 41
+profile 77 local 52 global 41
+profile 78 local 50 global 41
+profile 79 local 53 global 41
+profile 80 local 51 global 41
+profile 81 local 52 global 41
+profile 82 local 57 global 41
+profile 83 local 53 global 41
+profile 84 local 52 global 41
+profile 85 local 53 global 41
+profile 86 local 54 global 41
+profile 87 local 52 global 41
+profile 88 local 59 global 41
+profile 89 local 67 global 41
+profile 90 local 66 global 41
+profile 91 local 68 global 41
+profile 92 local 42 global 41
+profile 93 local 51 global 41
+profile 94 local 53 global 41
+profile 95 local 52 global 41
+profile 96 local 50 global 41
+profile 97 local 52 global 41
+profile 98 local 55 global 41
+profile 99 local 69 global 41
+profile 100 local 67 global 41
+profile 101 local 50 global 41
+profile 102 local 51 global 41
+profile 103 local 51 global 41
+BEST 40 profile 104 run 0 iter 19483 points 192 614 239 285 636 768 117 874 294 128 558 790 941 286 256 730 551 546 830 492 858 14 15 229 274 159 762 818 2 64 108 566 188 426 442 950 5 470 220 225 512 924 127 593 149 151 13 848 870 987
+profile 104 local 40 global 40
+profile 105 local 52 global 40
+profile 106 local 51 global 40
+profile 107 local 41 global 40
+profile 108 local 40 global 40
+profile 109 local 52 global 40
+profile 110 local 69 global 40
+profile 111 local 67 global 40
+profile 112 local 50 global 40
+profile 113 local 68 global 40
+profile 114 local 67 global 40
