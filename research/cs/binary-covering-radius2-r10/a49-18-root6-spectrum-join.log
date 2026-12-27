@@ -1,0 +1,23 @@
+0 NO nodes 0 valid 0 sec 0.002
+1 NO nodes 0 valid 0 sec 0.001
+2 NO nodes 0 valid 0 sec 0.003
+3 NO nodes 0 valid 0 sec 0.001
+4 NO nodes 0 valid 0 sec 0.001
+5 NO nodes 0 valid 0 sec 0.001
+KEEP [5, 1, 0, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1]
+KEEP [5, 1, 1, 0, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1]
+KEEP [5, 1, 0, 1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1]
+KEEP [5, 1, 1, 0, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1]
+6 OPEN nodes 44 valid 4 sec 0.006
+7 NO nodes 71 valid 0 sec 0.006
+8 NO nodes 0 valid 0 sec 0.0
+9 NO nodes 0 valid 0 sec 0.001
+10 NO nodes 0 valid 0 sec 0.004
+11 NO nodes 0 valid 0 sec 0.001
+12 NO nodes 0 valid 0 sec 0.001
+13 NO nodes 0 valid 0 sec 0.001
+14 NO nodes 0 valid 0 sec 0.001
+15 NO nodes 0 valid 0 sec 0.001
+16 NO nodes 0 valid 0 sec 0.0
+17 NO nodes 0 valid 0 sec 0.001
+18 NO nodes 32017 valid 0 sec 86.452
