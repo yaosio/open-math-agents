@@ -1,0 +1,15 @@
+quotient 1 profile 76 15 rows 16
+quotient 2 profile 78 14 rows 120
+quotient 3 profile 78 14 rows 120
+quotient 4 profile 78 14 rows 120
+quotient 5 profile 78 14 rows 120
+quotient 8 profile 81 9 rows 24
+quotient 10 profile 87 10 rows 16
+quotient 12 profile 87 10 rows 16
+quotient 16 profile 81 9 rows 24
+quotient 19 profile 87 10 rows 16
+quotient 21 profile 87 10 rows 16
+quotient 30 profile 91 3 rows 16
+join 1 partial spectra 16
+join 10 partial spectra 0
+valid 0

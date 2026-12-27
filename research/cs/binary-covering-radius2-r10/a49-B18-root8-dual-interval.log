@@ -1,0 +1,388 @@
+PROFILE 0 cent 0 nodes 17506 inverse leaves 0 valid 0 sec 0.000503396
+PROFILE 1 cent 0 nodes 49814 inverse leaves 0 valid 0 sec 0.0016968
+PROFILE 2 cent 0 nodes 72131 inverse leaves 0 valid 0 sec 0.00649495
+PROFILE 3 cent 0 nodes 73575 inverse leaves 0 valid 0 sec 0.00799308
+PROFILE 4 cent 0 nodes 42497 inverse leaves 0 valid 0 sec 0.00288418
+PROFILE 5 cent 0 nodes 71419 inverse leaves 0 valid 0 sec 0.00550683
+PROFILE 6 cent 0 nodes 75047 inverse leaves 0 valid 0 sec 0.00563578
+PROFILE 7 cent 0 nodes 24893 inverse leaves 0 valid 0 sec 0.000688384
+PROFILE 8 cent 0 nodes 50233 inverse leaves 0 valid 0 sec 0.00155195
+PROFILE 9 cent 0 nodes 17327 inverse leaves 0 valid 0 sec 0.00043941
+PROFILE 10 cent 0 nodes 4135 inverse leaves 0 valid 0 sec 0.000103385
+PROFILE 11 cent 0 nodes 28412 inverse leaves 0 valid 0 sec 0.000764428
+PROFILE 12 cent 0 nodes 87938 inverse leaves 0 valid 0 sec 0.00265481
+PROFILE 13 cent 0 nodes 69633 inverse leaves 0 valid 0 sec 0.00215923
+KEEP 2,2,2,2,2,2,2,1,2,2,2,1,2,1,1,5,
+PROFILE 14 cent 0 nodes 18104 inverse leaves 1 valid 1 sec 0.000997829
+PROFILE 15 cent 0 nodes 146675 inverse leaves 0 valid 0 sec 0.00719411
+PROFILE 16 cent 0 nodes 133380 inverse leaves 0 valid 0 sec 0.0128485
+PROFILE 17 cent 0 nodes 7942 inverse leaves 0 valid 0 sec 0.000221804
+PROFILE 18 cent 0 nodes 217387 inverse leaves 0 valid 0 sec 0.0176326
+PROFILE 19 cent 0 nodes 8801 inverse leaves 0 valid 0 sec 0.00190556
+PROFILE 20 cent 0 nodes 105205 inverse leaves 0 valid 0 sec 0.00903381
+PROFILE 21 cent 0 nodes 47646 inverse leaves 0 valid 0 sec 0.0035032
+PROFILE 22 cent 0 nodes 7883 inverse leaves 0 valid 0 sec 0.00237429
+PROFILE 23 cent 0 nodes 31728 inverse leaves 0 valid 0 sec 0.00356808
+PROFILE 24 cent 0 nodes 35719 inverse leaves 0 valid 0 sec 0.00553008
+PROFILE 25 cent 0 nodes 111515 inverse leaves 0 valid 0 sec 0.00413105
+PROFILE 26 cent 0 nodes 115886 inverse leaves 0 valid 0 sec 0.00791037
+PROFILE 27 cent 0 nodes 17055 inverse leaves 0 valid 0 sec 0.000441604
+PROFILE 28 cent 0 nodes 39370 inverse leaves 0 valid 0 sec 0.00135325
+PROFILE 29 cent 0 nodes 105019 inverse leaves 0 valid 0 sec 0.00375333
+PROFILE 30 cent 0 nodes 26596 inverse leaves 0 valid 0 sec 0.000741514
+KEEP 1,2,3,1,2,3,1,2,3,1,0,4,1,2,4,1,
+KEEP 2,1,2,2,1,4,2,1,2,2,1,3,2,1,3,2,
+KEEP 1,2,3,1,3,1,0,4,2,3,1,2,1,2,4,1,
+KEEP 2,1,2,2,2,2,1,3,1,4,2,1,2,1,3,2,
+KEEP 1,3,3,0,2,1,1,4,2,1,1,4,3,2,2,1,
+KEEP 2,2,2,1,1,2,2,3,1,2,2,3,4,1,1,2,
+KEEP 2,2,1,3,2,1,2,2,2,1,2,2,1,4,3,1,
+KEEP 3,1,0,4,1,2,3,1,1,2,3,1,2,3,2,2,
+KEEP 0,4,3,1,3,1,1,2,3,1,1,2,1,2,3,3,
+KEEP 1,3,2,2,2,2,2,1,2,2,2,1,2,1,2,4,
+KEEP 2,2,1,2,2,1,3,2,2,1,2,3,1,4,2,1,
+KEEP 3,1,0,3,1,2,4,1,1,2,3,2,2,3,1,2,
+KEEP 0,3,3,1,4,1,1,2,3,1,1,3,1,2,2,3,
+KEEP 1,2,2,2,3,2,2,1,2,2,2,2,2,1,1,4,
+KEEP 2,2,1,2,2,1,2,3,2,1,3,2,1,4,2,1,
+KEEP 3,1,0,3,1,2,3,2,1,2,4,1,2,3,1,2,
+KEEP 0,3,3,1,3,1,1,3,4,1,1,2,1,2,2,3,
+KEEP 1,2,2,2,2,2,2,2,3,2,2,1,2,1,1,4,
+KEEP 0,3,4,1,3,1,1,2,3,1,1,2,1,3,2,3,
+KEEP 1,2,3,2,2,2,2,1,2,2,2,1,2,2,1,4,
+KEEP 2,2,2,2,2,1,2,2,2,1,2,2,1,4,2,2,
+KEEP 3,1,1,3,1,2,3,1,1,2,3,1,2,3,1,3,
+PROFILE 31 cent 0 nodes 15146 inverse leaves 22 valid 22 sec 0.000595194
+KEEP 2,2,2,1,2,2,2,2,2,1,1,4,2,2,2,2,
+KEEP 3,1,1,2,1,3,3,1,1,2,2,3,3,1,1,3,
+PROFILE 32 cent 0 nodes 36737 inverse leaves 2 valid 2 sec 0.00115629
+PROFILE 33 cent 0 nodes 100599 inverse leaves 0 valid 0 sec 0.00400217
+PROFILE 34 cent 0 nodes 223123 inverse leaves 0 valid 0 sec 0.00698347
+PROFILE 35 cent 0 nodes 141024 inverse leaves 0 valid 0 sec 0.00407919
+KEEP 2,2,2,2,2,2,4,1,2,1,2,2,2,2,1,2,
+PROFILE 36 cent 0 nodes 154765 inverse leaves 1 valid 1 sec 0.00470005
+PROFILE 37 cent 0 nodes 198291 inverse leaves 0 valid 0 sec 0.00623431
+PROFILE 38 cent 0 nodes 371740 inverse leaves 0 valid 0 sec 0.0197743
+PROFILE 39 cent 0 nodes 838728 inverse leaves 0 valid 0 sec 0.029815
+PROFILE 40 cent 0 nodes 310328 inverse leaves 0 valid 0 sec 0.00995288
+PROFILE 41 cent 0 nodes 477949 inverse leaves 0 valid 0 sec 0.0157507
+PROFILE 42 cent 0 nodes 298909 inverse leaves 0 valid 0 sec 0.0103878
+PROFILE 43 cent 0 nodes 663998 inverse leaves 0 valid 0 sec 0.0180418
+KEEP 2,1,2,1,2,3,2,2,2,2,1,4,2,1,2,2,
+KEEP 2,1,2,1,2,3,2,2,1,4,2,2,2,2,2,1,
+PROFILE 44 cent 0 nodes 281222 inverse leaves 2 valid 2 sec 0.00785104
+KEEP 2,2,2,1,2,2,2,2,2,1,1,4,2,2,2,2,
+PROFILE 45 cent 0 nodes 141933 inverse leaves 1 valid 1 sec 0.00513518
+PROFILE 46 cent 0 nodes 297337 inverse leaves 0 valid 0 sec 0.0126078
+PROFILE 47 cent 0 nodes 292445 inverse leaves 0 valid 0 sec 0.00895974
+KEEP 2,2,2,2,2,2,1,2,2,1,2,2,2,2,4,1,
+KEEP 3,1,1,3,1,3,2,1,1,2,3,1,3,1,3,2,
+PROFILE 48 cent 0 nodes 118491 inverse leaves 2 valid 2 sec 0.00363996
+PROFILE 49 cent 0 nodes 180611 inverse leaves 0 valid 0 sec 0.00515877
+PROFILE 50 cent 0 nodes 191899 inverse leaves 0 valid 0 sec 0.00548615
+PROFILE 51 cent 0 nodes 61579 inverse leaves 0 valid 0 sec 0.00188533
+PROFILE 52 cent 0 nodes 175417 inverse leaves 0 valid 0 sec 0.00536528
+PROFILE 53 cent 0 nodes 69058 inverse leaves 0 valid 0 sec 0.00210057
+KEEP 1,4,2,2,2,1,1,2,2,1,2,1,2,2,3,3,
+KEEP 1,2,2,1,4,1,2,2,2,2,2,3,1,2,1,3,
+KEEP 2,2,3,2,2,1,2,1,1,2,2,1,2,3,1,4,
+KEEP 2,2,4,1,2,1,1,2,1,2,1,2,2,3,2,3,
+KEEP 2,2,3,2,2,1,2,1,2,1,1,2,1,4,2,3,
+KEEP 1,2,2,1,2,2,1,4,2,2,3,2,2,2,2,1,
+KEEP 2,2,2,2,2,1,2,2,2,1,2,2,1,4,2,2,
+KEEP 1,2,2,1,2,2,1,4,3,2,2,2,2,1,2,2,
+KEEP 2,2,2,2,2,1,2,2,2,2,2,1,2,2,1,4,
+KEEP 2,1,1,2,1,4,2,2,2,2,3,2,2,1,2,2,
+KEEP 3,2,2,2,2,1,2,1,1,2,2,1,2,2,1,5,
+KEEP 2,1,2,2,1,4,2,3,2,2,2,2,2,1,2,1,
+KEEP 2,2,2,1,2,2,1,5,2,2,2,2,2,1,2,1,
+KEEP 1,4,2,2,2,1,1,2,2,1,2,1,3,3,2,2,
+KEEP 1,2,2,1,4,1,2,2,2,3,2,2,1,3,1,2,
+KEEP 2,1,1,2,1,4,2,2,3,2,2,2,2,2,2,1,
+KEEP 3,2,2,2,2,1,2,1,2,1,1,2,1,5,2,2,
+KEEP 3,1,1,2,1,5,2,2,2,2,2,2,2,1,2,1,
+PROFILE 54 cent 0 nodes 105671 inverse leaves 18 valid 18 sec 0.00288108
+KEEP 1,2,4,1,3,1,1,2,3,1,1,2,0,4,2,3,
+KEEP 2,1,3,2,2,2,2,1,2,2,2,1,1,3,1,4,
+KEEP 2,2,2,2,2,1,2,2,2,1,2,2,1,4,2,2,
+KEEP 3,1,1,3,1,2,3,1,1,2,3,1,2,3,1,3,
+KEEP 1,2,4,1,2,3,0,4,3,1,1,2,1,2,3,1,
+KEEP 2,1,3,2,1,4,1,3,2,2,2,1,2,1,2,2,
+KEEP 2,2,2,2,2,2,1,4,2,1,2,2,2,2,2,1,
+KEEP 3,1,1,3,1,3,2,3,1,2,3,1,3,1,1,2,
+KEEP 1,2,4,1,3,1,1,2,2,3,0,4,1,2,3,1,
+KEEP 2,1,3,2,2,2,2,1,1,4,1,3,2,1,2,2,
+KEEP 2,2,2,2,2,1,2,2,2,2,1,4,2,2,2,1,
+KEEP 3,1,1,3,1,2,3,1,1,3,2,3,3,1,1,2,
+KEEP 0,4,3,3,3,1,1,2,3,1,1,2,1,2,3,1,
+KEEP 1,3,2,4,2,2,2,1,2,2,2,1,2,1,2,2,
+KEEP 1,4,2,3,2,1,2,2,2,1,2,2,2,2,2,1,
+KEEP 2,3,1,4,1,2,3,1,1,2,3,1,3,1,1,2,
+PROFILE 55 cent 0 nodes 51992 inverse leaves 16 valid 16 sec 0.00153047
+PROFILE 56 cent 0 nodes 293792 inverse leaves 0 valid 0 sec 0.00789345
+PROFILE 57 cent 0 nodes 171511 inverse leaves 0 valid 0 sec 0.00555445
+KEEP 2,1,1,4,2,2,2,1,2,2,2,1,1,3,3,2,
+KEEP 2,2,1,3,2,1,2,2,2,1,2,2,1,4,3,1,
+KEEP 2,1,2,3,2,2,1,2,2,2,1,2,1,3,4,1,
+KEEP 2,1,2,2,1,4,2,1,2,2,1,3,2,1,3,2,
+KEEP 2,2,2,1,1,3,2,2,2,1,1,4,2,2,3,1,
+KEEP 2,1,2,2,2,3,1,2,2,2,1,3,1,2,4,1,
+KEEP 2,2,1,2,1,2,4,1,2,1,2,3,2,3,1,2,
+KEEP 2,2,2,1,1,2,3,2,2,1,1,4,2,3,2,1,
+KEEP 2,2,1,2,2,1,3,2,2,1,2,3,1,4,2,1,
+KEEP 2,2,1,3,1,3,4,1,2,1,2,2,2,2,1,2,
+KEEP 2,1,2,3,1,4,3,1,2,2,1,2,2,1,2,2,
+KEEP 2,1,1,4,2,3,3,1,2,2,2,1,1,2,2,2,
+KEEP 2,1,2,2,2,2,1,3,1,4,2,1,2,1,3,2,
+KEEP 2,2,2,1,2,1,1,4,1,3,2,2,2,2,3,1,
+KEEP 2,1,2,2,2,2,1,3,2,3,1,2,1,2,4,1,
+KEEP 1,3,2,2,2,2,2,1,2,2,2,1,2,1,2,4,
+KEEP 1,4,2,1,2,1,2,2,2,1,2,2,2,2,2,3,
+KEEP 1,3,3,1,2,2,1,2,2,2,1,2,2,1,3,3,
+KEEP 1,3,2,2,3,1,1,2,2,2,2,1,1,2,3,3,
+KEEP 1,3,2,2,2,2,2,1,3,1,1,2,1,2,3,3,
+KEEP 2,2,2,2,2,2,1,2,2,2,1,2,1,2,4,2,
+KEEP 1,2,2,2,2,2,3,1,2,3,2,1,2,1,1,4,
+KEEP 2,1,2,2,2,2,2,2,1,4,2,1,2,1,2,3,
+KEEP 2,2,1,2,1,2,4,1,2,2,2,2,2,2,1,3,
+KEEP 3,1,1,2,1,2,3,2,1,3,2,2,2,2,2,2,
+KEEP 1,4,2,1,2,1,3,3,2,1,2,2,2,2,1,2,
+KEEP 2,3,2,1,2,1,2,4,1,2,2,2,2,2,2,1,
+KEEP 2,3,1,2,1,2,4,2,2,1,2,2,2,2,1,2,
+KEEP 3,2,1,2,1,2,3,3,1,2,2,2,2,2,2,1,
+KEEP 2,2,1,2,2,1,2,3,1,2,4,1,2,3,1,2,
+KEEP 2,2,2,1,2,1,1,4,1,2,3,2,2,3,2,1,
+KEEP 2,2,1,2,2,1,2,3,2,1,3,2,1,4,2,1,
+KEEP 1,2,2,2,2,3,2,1,2,2,3,1,2,1,1,4,
+KEEP 2,2,1,2,2,2,2,2,1,2,4,1,2,2,1,3,
+KEEP 2,1,2,2,1,4,2,1,2,2,2,2,2,1,2,3,
+KEEP 3,1,1,2,1,3,2,2,1,2,3,2,2,2,2,2,
+KEEP 1,2,3,2,2,2,2,1,2,2,2,1,2,2,1,4,
+KEEP 1,3,3,1,2,1,2,2,2,1,2,2,2,3,1,3,
+KEEP 1,2,4,1,2,2,1,2,2,2,1,2,2,2,2,3,
+KEEP 1,2,3,2,3,1,1,2,2,2,2,1,1,3,2,3,
+KEEP 1,2,3,2,2,2,2,1,3,1,1,2,1,3,2,3,
+KEEP 2,2,2,2,2,1,2,2,2,1,2,2,1,4,2,2,
+KEEP 1,2,4,1,2,3,1,3,2,2,1,2,2,1,2,2,
+KEEP 2,2,3,1,2,2,1,4,1,2,2,2,2,2,2,1,
+KEEP 2,1,3,2,1,4,2,2,2,2,1,2,2,1,2,2,
+KEEP 3,1,2,2,1,3,2,3,1,2,2,2,2,2,2,1,
+KEEP 2,2,1,3,2,1,2,2,1,3,4,1,2,2,1,2,
+KEEP 2,1,2,3,2,2,1,2,1,4,3,1,2,1,2,2,
+KEEP 2,1,1,4,2,2,2,1,2,3,3,1,1,2,2,2,
+KEEP 1,4,2,1,2,1,2,2,2,1,3,3,2,2,1,2,
+KEEP 2,3,1,2,2,1,2,2,1,2,4,2,2,2,1,2,
+KEEP 2,3,2,1,1,2,2,2,2,1,2,4,2,2,2,1,
+KEEP 3,2,1,2,1,2,2,2,1,2,3,3,2,2,2,1,
+KEEP 1,2,4,1,2,2,1,2,2,3,1,3,2,1,2,2,
+KEEP 2,1,3,2,2,2,1,2,1,4,2,2,2,1,2,2,
+KEEP 2,2,3,1,1,2,2,2,2,2,1,4,2,2,2,1,
+KEEP 3,1,2,2,1,2,2,2,1,3,2,3,2,2,2,1,
+KEEP 1,3,3,3,2,2,2,1,2,2,2,1,2,1,1,3,
+KEEP 1,4,3,2,2,1,2,2,2,1,2,2,2,2,1,2,
+KEEP 1,3,4,2,2,2,1,2,2,2,1,2,2,1,2,2,
+KEEP 1,3,3,3,3,1,1,2,2,2,2,1,1,2,2,2,
+KEEP 1,3,3,3,2,2,2,1,3,1,1,2,1,2,2,2,
+KEEP 2,2,2,4,2,2,2,1,2,2,2,1,1,2,2,2,
+KEEP 2,2,2,1,1,2,2,3,1,2,2,3,4,1,1,2,
+KEEP 2,2,2,1,2,1,1,4,1,2,2,3,3,2,2,1,
+KEEP 2,2,2,1,1,2,2,3,2,1,1,4,3,2,2,1,
+KEEP 1,2,2,3,2,2,2,1,2,2,2,1,3,1,1,4,
+KEEP 2,2,2,2,1,2,2,2,1,2,2,2,4,1,1,3,
+KEEP 2,1,1,4,2,2,2,1,2,2,2,1,2,2,2,3,
+KEEP 3,1,1,3,1,2,2,2,1,2,2,2,3,2,2,2,
+KEEP 1,2,2,2,3,2,2,1,2,2,2,2,2,1,1,4,
+KEEP 1,3,2,1,3,1,2,2,2,1,2,3,2,2,1,3,
+KEEP 1,2,3,1,3,2,1,2,2,2,1,3,2,1,2,3,
+KEEP 1,2,2,2,4,1,1,2,2,2,2,2,1,2,2,3,
+KEEP 1,2,2,2,3,2,2,1,3,1,1,3,1,2,2,3,
+KEEP 2,2,2,1,2,2,2,2,2,1,1,4,2,2,2,2,
+KEEP 1,2,2,3,4,1,1,3,2,2,2,1,1,2,2,2,
+KEEP 2,2,2,2,3,1,1,4,1,2,2,2,2,2,2,1,
+KEEP 2,1,1,4,3,2,2,2,2,2,2,1,1,2,2,2,
+KEEP 3,1,1,3,2,2,2,3,1,2,2,2,2,2,2,1,
+KEEP 1,2,2,2,2,2,2,2,3,2,2,1,2,1,1,4,
+KEEP 1,3,2,1,2,1,2,3,3,1,2,2,2,2,1,3,
+KEEP 1,2,3,1,2,2,1,3,3,2,1,2,2,1,2,3,
+KEEP 1,2,2,2,3,1,1,3,3,2,2,1,1,2,2,3,
+KEEP 2,2,2,1,2,1,1,4,2,2,2,2,2,2,2,2,
+KEEP 1,2,2,2,2,2,2,2,4,1,1,2,1,2,2,3,
+KEEP 2,2,2,2,2,2,2,1,2,2,2,1,2,1,1,5,
+KEEP 4,1,1,2,1,2,2,2,1,2,2,2,2,2,2,3,
+KEEP 3,2,2,1,2,1,1,5,1,2,2,2,2,2,2,1,
+KEEP 4,1,1,2,1,2,2,4,1,2,2,2,2,2,2,1,
+KEEP 1,2,2,3,2,2,2,1,4,1,1,3,1,2,2,2,
+KEEP 2,2,2,2,1,2,2,2,3,1,1,4,2,2,2,1,
+KEEP 2,1,1,4,2,2,2,1,3,2,2,2,1,2,2,2,
+KEEP 3,1,1,3,1,2,2,2,2,2,2,3,2,2,2,1,
+KEEP 3,2,2,1,1,2,2,2,2,1,1,5,2,2,2,1,
+KEEP 4,1,1,2,1,2,2,2,1,2,2,4,2,2,2,1,
+KEEP 3,1,1,5,2,2,2,1,2,2,2,1,1,2,2,2,
+KEEP 4,1,1,4,1,2,2,2,1,2,2,2,2,2,2,1,
+KEEP 2,2,2,1,1,3,2,2,1,3,2,2,4,1,1,2,
+KEEP 2,1,2,2,2,3,1,2,1,4,2,1,3,1,2,2,
+KEEP 2,1,2,2,1,4,2,1,2,3,1,2,3,1,2,2,
+KEEP 1,4,2,1,2,1,2,2,2,1,2,2,3,3,1,2,
+KEEP 2,3,2,1,1,2,2,2,1,2,2,2,4,2,1,2,
+KEEP 2,3,1,2,2,1,2,2,2,1,2,2,2,4,2,1,
+KEEP 3,2,1,2,1,2,2,2,1,2,2,2,3,3,2,1,
+KEEP 1,2,2,2,4,1,1,2,2,3,2,1,1,3,2,2,
+KEEP 2,1,2,2,3,2,1,2,1,4,2,1,2,2,2,2,
+KEEP 2,2,1,2,3,1,2,2,2,2,2,2,1,4,2,1,
+KEEP 3,1,1,2,2,2,2,2,1,3,2,2,2,3,2,1,
+KEEP 1,3,2,2,3,3,2,1,2,2,2,1,2,1,1,3,
+KEEP 1,4,2,1,3,2,2,2,2,1,2,2,2,2,1,2,
+KEEP 1,3,3,1,3,3,1,2,2,2,1,2,2,1,2,2,
+KEEP 1,3,2,2,4,2,1,2,2,2,2,1,1,2,2,2,
+KEEP 1,3,2,2,3,3,2,1,3,1,1,2,1,2,2,2,
+KEEP 2,2,2,2,2,4,2,1,2,2,1,2,2,1,2,2,
+KEEP 1,2,2,2,2,3,2,1,4,1,1,2,1,3,2,2,
+KEEP 2,1,2,2,1,4,2,1,3,2,1,2,2,2,2,2,
+KEEP 2,2,1,2,2,2,2,2,3,1,2,2,1,4,2,1,
+KEEP 3,1,1,2,1,3,2,2,2,2,2,2,2,3,2,1,
+KEEP 3,2,1,2,2,1,2,2,2,1,2,2,1,5,2,1,
+KEEP 4,1,1,2,1,2,2,2,1,2,2,2,2,4,2,1,
+KEEP 3,1,2,2,1,5,2,1,2,2,1,2,2,1,2,2,
+KEEP 4,1,1,2,1,4,2,2,1,2,2,2,2,2,2,1,
+KEEP 1,3,2,2,2,2,2,1,3,3,2,1,2,1,1,3,
+KEEP 1,4,2,1,2,1,2,2,3,2,2,2,2,2,1,2,
+KEEP 1,3,3,1,2,2,1,2,3,3,1,2,2,1,2,2,
+KEEP 1,3,2,2,3,1,1,2,3,3,2,1,1,2,2,2,
+KEEP 2,2,2,2,2,2,1,2,2,4,2,1,2,1,2,2,
+KEEP 1,3,2,2,2,2,2,1,4,2,1,2,1,2,2,2,
+KEEP 3,1,2,2,2,2,1,2,1,5,2,1,2,1,2,2,
+KEEP 4,1,1,2,1,2,2,2,1,4,2,2,2,2,2,1,
+KEEP 2,5,2,1,2,1,2,2,2,1,2,2,2,2,1,2,
+KEEP 4,3,1,2,1,2,2,2,1,2,2,2,2,2,2,1,
+KEEP 2,2,2,1,1,2,3,2,1,2,3,2,4,1,1,2,
+KEEP 2,2,1,2,2,1,3,2,1,2,4,1,3,2,1,2,
+KEEP 2,2,1,2,1,2,4,1,2,1,3,2,3,2,1,2,
+KEEP 1,2,4,1,2,2,1,2,2,2,1,2,3,1,3,2,
+KEEP 2,2,3,1,1,2,2,2,1,2,2,2,4,1,2,2,
+KEEP 2,1,3,2,2,2,1,2,2,2,1,2,2,2,4,1,
+KEEP 3,1,2,2,1,2,2,2,1,2,2,2,3,2,3,1,
+KEEP 1,2,2,2,4,1,1,2,2,2,3,1,1,2,3,2,
+KEEP 2,2,1,2,3,1,2,2,1,2,4,1,2,2,2,2,
+KEEP 2,1,2,2,3,2,1,2,2,2,2,2,1,2,4,1,
+KEEP 3,1,1,2,2,2,2,2,1,2,3,2,2,2,3,1,
+KEEP 1,2,3,2,3,2,3,1,2,2,2,1,2,1,1,3,
+KEEP 1,3,3,1,3,1,3,2,2,1,2,2,2,2,1,2,
+KEEP 1,2,4,1,3,2,2,2,2,2,1,2,2,1,2,2,
+KEEP 1,2,3,2,4,1,2,2,2,2,2,1,1,2,2,2,
+KEEP 1,2,3,2,3,2,3,1,3,1,1,2,1,2,2,2,
+KEEP 2,2,2,2,2,2,4,1,2,1,2,2,2,2,1,2,
+KEEP 1,2,2,2,2,2,3,1,4,1,1,2,1,2,3,2,
+KEEP 2,2,1,2,1,2,4,1,3,1,2,2,2,2,2,2,
+KEEP 2,1,2,2,2,2,2,2,3,2,1,2,1,2,4,1,
+KEEP 3,1,1,2,1,2,3,2,2,2,2,2,2,2,3,1,
+KEEP 3,1,2,2,2,2,1,2,2,2,1,2,1,2,5,1,
+KEEP 4,1,1,2,1,2,2,2,1,2,2,2,2,2,4,1,
+KEEP 3,2,1,2,1,2,5,1,2,1,2,2,2,2,1,2,
+KEEP 4,1,1,2,1,2,4,2,1,2,2,2,2,2,2,1,
+KEEP 1,2,3,2,2,2,2,1,3,2,3,1,2,1,1,3,
+KEEP 1,3,3,1,2,1,2,2,3,1,3,2,2,2,1,2,
+KEEP 1,2,4,1,2,2,1,2,3,2,2,2,2,1,2,2,
+KEEP 1,2,3,2,3,1,1,2,3,2,3,1,1,2,2,2,
+KEEP 2,2,2,2,2,1,2,2,2,2,4,1,2,2,1,2,
+KEEP 1,2,3,2,2,2,2,1,4,1,2,2,1,2,2,2,
+KEEP 3,2,1,2,2,1,2,2,1,2,5,1,2,2,1,2,
+KEEP 4,1,1,2,1,2,2,2,1,2,4,2,2,2,2,1,
+KEEP 2,2,5,1,2,2,1,2,2,2,1,2,2,1,2,2,
+KEEP 4,1,3,2,1,2,2,2,1,2,2,2,2,2,2,1,
+KEEP 1,2,2,2,3,2,2,1,3,2,2,1,3,1,1,3,
+KEEP 1,3,2,1,3,1,2,2,3,1,2,2,3,2,1,2,
+KEEP 1,2,3,1,3,2,1,2,3,2,1,2,3,1,2,2,
+KEEP 2,2,2,1,2,2,2,2,2,2,2,2,4,1,1,2,
+KEEP 1,2,2,2,4,1,1,2,3,2,2,1,2,2,2,2,
+KEEP 1,2,2,2,3,2,2,1,4,1,1,2,2,2,2,2,
+KEEP 3,2,2,1,1,2,2,2,1,2,2,2,5,1,1,2,
+KEEP 4,1,1,2,1,2,2,2,1,2,2,2,4,2,2,1,
+KEEP 2,2,2,2,5,1,1,2,2,2,2,1,1,2,2,2,
+KEEP 4,1,1,2,3,2,2,2,1,2,2,2,2,2,2,1,
+KEEP 2,2,2,2,2,2,2,1,5,1,1,2,1,2,2,2,
+KEEP 4,1,1,2,1,2,2,2,3,2,2,2,2,2,2,1,
+KEEP 6,1,1,2,1,2,2,2,1,2,2,2,2,2,2,1,
+PROFILE 58 cent 0 nodes 205367 inverse leaves 181 valid 181 sec 0.00573628
+KEEP 2,1,2,2,2,2,1,3,2,1,4,1,1,4,1,2,
+KEEP 3,1,2,1,1,2,1,4,2,2,3,1,1,3,2,2,
+KEEP 2,1,2,2,2,3,1,2,2,1,4,1,1,3,1,3,
+KEEP 3,1,2,1,1,3,1,3,2,2,3,1,1,2,2,3,
+KEEP 3,1,2,2,2,2,1,2,2,1,3,1,1,5,1,2,
+KEEP 4,1,2,1,1,2,1,3,2,2,2,1,1,4,2,2,
+PROFILE 59 cent 0 nodes 300547 inverse leaves 6 valid 6 sec 0.00838297
+PROFILE 60 cent 0 nodes 100911 inverse leaves 0 valid 0 sec 0.0027504
+PROFILE 61 cent 0 nodes 522364 inverse leaves 0 valid 0 sec 0.0156313
+PROFILE 62 cent 0 nodes 506111 inverse leaves 0 valid 0 sec 0.0174477
+PROFILE 63 cent 0 nodes 857147 inverse leaves 0 valid 0 sec 0.0271978
+PROFILE 64 cent 0 nodes 211892 inverse leaves 0 valid 0 sec 0.00671308
+PROFILE 65 cent 0 nodes 383728 inverse leaves 0 valid 0 sec 0.0117576
+KEEP 2,1,2,2,2,1,1,4,2,2,3,1,1,4,2,1,
+KEEP 3,1,2,2,2,1,1,5,2,2,2,1,1,3,2,1,
+PROFILE 66 cent 0 nodes 223966 inverse leaves 2 valid 2 sec 0.00632221
+PROFILE 67 cent 0 nodes 890384 inverse leaves 0 valid 0 sec 0.0262501
+PROFILE 68 cent 0 nodes 1109511 inverse leaves 0 valid 0 sec 0.0376827
+PROFILE 69 cent 0 nodes 804947 inverse leaves 0 valid 0 sec 0.0228254
+PROFILE 70 cent 0 nodes 888132 inverse leaves 0 valid 0 sec 0.0240272
+PROFILE 71 cent 0 nodes 143211 inverse leaves 0 valid 0 sec 0.0038099
+PROFILE 72 cent 0 nodes 533448 inverse leaves 0 valid 0 sec 0.0132821
+PROFILE 73 cent 0 nodes 521168 inverse leaves 0 valid 0 sec 0.0138109
+PROFILE 74 cent 0 nodes 843819 inverse leaves 0 valid 0 sec 0.0261936
+PROFILE 75 cent 0 nodes 281211 inverse leaves 0 valid 0 sec 0.00747545
+PROFILE 76 cent 0 nodes 879921 inverse leaves 0 valid 0 sec 0.0245951
+PROFILE 77 cent 0 nodes 158619 inverse leaves 0 valid 0 sec 0.00453454
+PROFILE 78 cent 0 nodes 148937 inverse leaves 0 valid 0 sec 0.00422405
+PROFILE 79 cent 0 nodes 14968 inverse leaves 0 valid 0 sec 0.000417147
+PROFILE 80 cent 0 nodes 565747 inverse leaves 0 valid 0 sec 0.0163707
+PROFILE 81 cent 0 nodes 447921 inverse leaves 0 valid 0 sec 0.0136055
+PROFILE 82 cent 0 nodes 804171 inverse leaves 0 valid 0 sec 0.0206918
+KEEP 2,2,2,2,2,2,2,1,2,2,2,1,2,1,1,5,
+PROFILE 83 cent 0 nodes 179888 inverse leaves 1 valid 1 sec 0.00449907
+PROFILE 84 cent 0 nodes 1523227 inverse leaves 0 valid 0 sec 0.0432414
+PROFILE 85 cent 0 nodes 1401964 inverse leaves 0 valid 0 sec 0.039535
+PROFILE 86 cent 0 nodes 1040339 inverse leaves 0 valid 0 sec 0.0314662
+PROFILE 87 cent 0 nodes 2666531 inverse leaves 0 valid 0 sec 0.0824098
+PROFILE 88 cent 0 nodes 566 inverse leaves 0 valid 0 sec 1.3941e-05
+PROFILE 89 cent 0 nodes 3002 inverse leaves 0 valid 0 sec 9.269e-05
+PROFILE 90 cent 0 nodes 33073 inverse leaves 0 valid 0 sec 0.000811589
+PROFILE 91 cent 0 nodes 10599 inverse leaves 0 valid 0 sec 0.000274532
+PROFILE 92 cent 0 nodes 10055 inverse leaves 0 valid 0 sec 0.000296776
+PROFILE 93 cent 0 nodes 18914 inverse leaves 0 valid 0 sec 0.000573542
+PROFILE 94 cent 0 nodes 97649 inverse leaves 0 valid 0 sec 0.00220167
+PROFILE 95 cent 0 nodes 102172 inverse leaves 0 valid 0 sec 0.00266466
+KEEP 2,1,1,4,2,2,2,1,2,2,2,1,1,3,3,2,
+KEEP 2,1,2,2,1,4,2,1,2,2,1,3,2,1,3,2,
+KEEP 2,1,2,2,2,2,1,3,1,4,2,1,2,1,3,2,
+KEEP 1,3,3,1,3,1,1,2,3,1,1,2,1,2,2,4,
+PROFILE 96 cent 0 nodes 98346 inverse leaves 4 valid 4 sec 0.00251212
+PROFILE 97 cent 0 nodes 24902 inverse leaves 0 valid 0 sec 0.000671468
+KEEP 3,1,1,2,1,2,2,3,1,4,2,1,2,1,3,2,
+KEEP 3,1,1,2,1,2,2,3,2,3,2,1,2,1,2,3,
+PROFILE 98 cent 0 nodes 122265 inverse leaves 2 valid 2 sec 0.0032058
+PROFILE 99 cent 0 nodes 113228 inverse leaves 0 valid 0 sec 0.00314433
+PROFILE 100 cent 0 nodes 161876 inverse leaves 0 valid 0 sec 0.00442596
+KEEP 3,1,1,4,1,2,2,1,1,2,2,1,2,3,3,2,
+KEEP 2,2,2,2,2,2,1,2,2,2,1,2,1,2,4,2,
+KEEP 2,3,2,2,1,2,2,1,1,2,2,1,3,1,2,4,
+KEEP 3,2,1,3,1,2,2,1,1,2,2,1,2,2,3,3,
+KEEP 2,2,2,2,2,1,2,2,2,1,2,2,1,4,2,2,
+KEEP 2,2,3,2,1,2,2,1,1,2,2,1,3,2,1,4,
+KEEP 3,1,2,3,1,2,2,1,1,2,2,1,2,3,2,3,
+KEEP 1,3,3,1,3,1,1,2,3,1,1,2,1,2,2,4,
+PROFILE 101 cent 0 nodes 161568 inverse leaves 8 valid 8 sec 0.004233
+KEEP 3,1,1,2,1,2,2,3,1,4,2,1,2,1,3,2,
+PROFILE 102 cent 0 nodes 274284 inverse leaves 1 valid 1 sec 0.00755443
+KEEP 2,2,2,1,2,1,1,4,2,2,2,2,2,2,2,2,
+KEEP 3,1,1,2,1,2,2,3,3,1,1,3,1,3,3,1,
+PROFILE 103 cent 0 nodes 100620 inverse leaves 2 valid 2 sec 0.00282139
+KEEP 3,1,1,2,1,2,2,3,1,4,2,1,2,1,3,2,
+KEEP 3,1,1,2,1,2,2,3,1,3,3,1,2,2,2,2,
+KEEP 3,1,1,2,1,2,2,3,1,2,4,1,2,3,1,2,
+KEEP 3,1,1,2,1,2,2,3,1,3,2,2,3,1,2,2,
+KEEP 3,1,1,2,1,2,2,3,1,2,3,2,3,2,1,2,
+KEEP 2,2,2,1,2,1,1,4,2,2,2,2,2,2,2,2,
+KEEP 3,1,1,2,1,2,2,3,2,3,2,1,2,1,2,3,
+KEEP 3,1,1,2,1,2,2,3,2,2,3,1,2,2,1,3,
+KEEP 3,1,1,2,1,2,2,3,1,2,2,3,4,1,1,2,
+KEEP 3,1,1,2,1,2,2,3,2,2,2,2,3,1,1,3,
+KEEP 3,1,1,2,1,2,2,3,3,2,2,1,2,1,1,4,
+PROFILE 104 cent 0 nodes 446247 inverse leaves 11 valid 11 sec 0.0133272
