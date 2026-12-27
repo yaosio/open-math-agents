@@ -1,0 +1,14 @@
+PASS 6 0 0 1332 parents 40 live 10051 extensions 9926 eligible
+PASS 6 0 2 8760 parents 16 live 4043 extensions 4043 eligible
+PASS 6 1 1 12932 parents 7 live 1769 extensions 1769 eligible
+PASS 6 1 3 30247 parents 15 live 3786 extensions 3786 eligible
+PASS 6 4 0 1332 parents 3 live 758 extensions 758 eligible
+PASS 6 4 2 8760 parents 22 live 5538 extensions 5538 eligible
+PASS 8 0 0 497 parents 15 live 3762 extensions 3762 eligible
+PASS 8 0 4 8576 parents 7 live 1765 extensions 1765 eligible
+PASS 8 1 1 3519 parents 2 live 506 extensions 506 eligible
+PASS 8 1 3 12932 parents 6 live 1517 extensions 1517 eligible
+PASS 8 2 2 4756 parents 9 live 2270 extensions 2270 eligible
+PASS 8 2 4 8576 parents 5 live 1264 extensions 1264 eligible
+PASS 10 0 0 47 parents 2 live 505 extensions 505 eligible
+PASS 32 complete cases 356054 parents 149 surviving parent orbits 37409 final cuts
