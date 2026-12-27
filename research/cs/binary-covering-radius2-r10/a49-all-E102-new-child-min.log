@@ -1,0 +1,5 @@
+25 bit 0 row 0,0 cost 5 cap 0 B 729 nodes 902559 inverses 0 sec 0.159517
+25 bit 0 row 0,1 cost 5 cap 0 B 729 nodes 902559 inverses 24 sec 0.228282
+26 bit 0 row 0,0 cost 5 cap 0 B 405 nodes 123118 inverses 5 sec 0.041272
+28 bit 0 row 0,0 cost 2 cap 0 B 648 nodes 22967 inverses 0 sec 0.00801222
+36 bit 0 row 0,0 cost 5 cap 0 B 405 nodes 136520 inverses 0 sec 0.0493066

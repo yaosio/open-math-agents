@@ -15,3 +15,6 @@ Nine roots have any local child:
 - root3: same unique E98 root in a49-18-E98-X6-closure.md, B0=T0=6, γ projection7, eW20. Internal pair capacity is46, and the B fibre at γ contains4 points. Six pairwise differences of that fibre must all be distinct uncovered weight4/6 directions of the simplex. Total pairwise Hamming distance at most24 (per-coordinate maximum4 times six coordinates), so equality forces each coordinate balanced and XOR of all four points zero, hence repeated pair differences. Impossible.
 
 This excludes all three final S30 histograms. Combined with earlier branches, **S30 entirely excluded** for nonzero centroid 18/31 under established global Walsh cap13. Remaining support sizes S18,22,26 only. No unconditional improvement of whole problem bound48–50 yet.
+
+## General E102 six-overlap exclusion (beyond S30)
+Dropping the S30 histogram-specific bin allocation and retaining every q16 root with eW≤23 leaves 9,152 labeled candidates, exactly40 canonical. The 36 previously checked are a subset; the four additional canonical roots (indices25,26,28,36 in a49-all-E102-parent-canonical.json) were refined with the identical child-min solver and no caps. None has any valid child (a49-all-E102-new-child-min.log: margins exhausted cost5,5,2,5 with residual budgets4,4,1,4). Thus E102 cannot contain an X6 in ANY support size, not only S30.
