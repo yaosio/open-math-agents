@@ -1,0 +1,3 @@
+#include<bits/stdc++.h>
+using namespace std;using Q=array<int,16>;
+int main(int argc,char**argv){ifstream f(argv[1]);set<Q>S;Q K;while(f>>K[0]){for(int i=1;i<16;i++)f>>K[i];S.insert(K);}int cnt=0;int n;cin>>n;while(n--){int q[64];for(int&x:q)cin>>x;vector<int>b,H={0};for(int x:q){x^=q[0];if(find(H.begin(),H.end(),x)!=H.end())continue;b.push_back(x);int h=H.size();for(int i=0;i<h;i++)H.push_back(H[i]^x);}assert(H.size()==64);int k=0;for(int u=0;u<1024;u++){bool ok=true;for(int x:b)if(__builtin_parity(u&x)){ok=false;break;}if(ok)K[k++]=u+1024*__builtin_parity(u&q[0]);}assert(k==16);sort(K.begin(),K.end());assert(S.erase(K));cnt++;}assert(S.empty());cout<<"PASS all "<<cnt<<" prior 6-flat reps identical in signed compact coordinates"<<endl;}

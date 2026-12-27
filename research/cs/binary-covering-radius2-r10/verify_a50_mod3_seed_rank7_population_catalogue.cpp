@@ -1,0 +1,4 @@
+#include<bits/stdc++.h>
+using namespace std;int n[8];set<array<int,8>> P[128];long long leaves=0,valid=0,walsh=0;
+void dfs(int i,int left){if(i==7){n[7]=left;leaves++;int W[8];copy(n,n+8,W);for(int k=1;k<8;k*=2)for(int i=0;i<8;i+=2*k)for(int j=i;j<i+k;j++){int a=W[j],b=W[j+k];W[j]=a+b;W[j+k]=a-b;}for(int u=1;u<8;u++)if(abs(W[u])>16)return;walsh++;array<int,8>m={};m[0]=-127;for(int x:n)m[0]+=x*(x-1)/2;if(m[0]<0)return;for(int q=1;q<8;q++){m[q]=-128;for(int x=0;x<8;x++)if(x<(x^q))m[q]+=n[x]*n[x^q];if(m[q]<0)return;}int k=0;for(int j=1;j<8;j++)if(W[j]%3==0)k|=1<<(j-1);P[k].insert(m);valid++;return;}for(int j=0;j<=left;j++){n[i]=j;dfs(i+1,left-j);}}
+int main(){dfs(0,50);long long unique=0;for(int k=0;k<128;k++)for(auto m:P[k]){cout<<k;for(int x:m)cout<<" "<<x;cout<<"\n";unique++;}cerr<<"unpruned populations "<<leaves<<" walsh "<<walsh<<" cover "<<valid<<" unique excess "<<unique<<endl;}
