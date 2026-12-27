@@ -1,0 +1,8 @@
+0 bit 0 row 5,6 cost 17 cap 0 B 1024 nodes 996 inverses 0 sec 0.0118246
+0 bit 0 row 6,6 cost 9 cap 0 B 1024 nodes 819 inverses 1 sec 0.00287502
+0 bit 1 row 5,6 cost 17 cap 0 B 1024 nodes 984 inverses 0 sec 0.00144315
+0 bit 1 row 6,6 cost 9 cap 0 B 1024 nodes 848 inverses 1 sec 0.000857348
+1 bit 0 row 5,6 cost 18 cap 0 B 1728 nodes 1237 inverses 0 sec 0.00121561
+1 bit 0 row 6,6 cost 18 cap 0 B 1728 nodes 538 inverses 0 sec 0.000829336
+1 bit 1 row 5,6 cost 18 cap 0 B 1728 nodes 1235 inverses 0 sec 0.00184272
+1 bit 1 row 6,6 cost 18 cap 0 B 1728 nodes 538 inverses 0 sec 0.000740423

@@ -1,0 +1,14 @@
+ROOT 5 6 25 0
+forced (5, 6, 26, 1)
+forced (6, 7, 25, 1)
+must e>= 26 True
+must e>= 27 True
+must e>= 29 False
+ROOT 6 6 25 0
+forced (6, 7, 25, 1)
+forced (7, 6, 25, 1)
+forced (7, 7, 29, 1)
+forced (8, 6, 26, 0)
+must e>= 26 True
+must e>= 27 True
+must e>= 29 True
