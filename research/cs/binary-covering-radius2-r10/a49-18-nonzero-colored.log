@@ -1,0 +1,6 @@
+38 Counter({'nodes': 5, 'FEASIBLE': 1}) sec 0.5126547620020574
+34 Counter({'nodes': 33, 'FEASIBLE': 5}) sec 0.5356161130039254
+30 Counter({'nodes': 276, 'FEASIBLE': 33, 'UNSAT': 1}) sec 0.5545732240061625
+26 Counter({'nodes': 788, 'FEASIBLE': 86, 'UNSAT': 1}) sec 0.5906756949989358
+22 Counter({'nodes': 39762, 'FEASIBLE': 147, 'UNSAT': 3, 'CAP': 1}) sec 1.8797037770054885
+18 Counter({'nodes': 64964, 'FEASIBLE': 221, 'UNSAT': 5, 'CAP': 1}) sec 4.75762602800387

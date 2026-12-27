@@ -37,3 +37,6 @@ All zero-centroid even-side branches of the conditional cap11 19/30 cut are now 
 
 ## 02:05 UTC complete zero-centroid 18/31 exclusion
 All three final variants of its last histogram now contradicted. Full exact dependency proof a49-18-zero-centroid-final-closure.md, with 2 final integer C² lower-bound certs and exact tiny two-Y geometry checker. Two centers with equal Y=P5 either exceed rectangle budget or force two extra multiplicity≥6 shifts outside P. The last case (three C2 exterior sites with internal edge pattern2,1,1 and three outside-S sites all doubled) forces an eight-point block in T and five B points, demanding five ≥6 cross multiplicities where only three exist. This is a complete zero-centroid half closure under established cap13/cap10, not full 18/31. Nonzero-centroid half remains. Conditional cap11 19/30 still nonzero centroid open.
+
+## 02:17 UTC nonzero-centroid18/31 S38 eliminated
+Exact energy98 forces r9 simplex or impossible r10; rank8 simplex forces 12/19 inner fibres with exactly36 inner rectangles. Two remaining simplex extension shapes are excluded by independent tiny clique replay. See a49-18-nonzero-S38.md. Other S18/22/26/30/34 remain.

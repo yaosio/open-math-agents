@@ -1,0 +1,22 @@
+# Nonzero-centroid 18/31: S38 forces an extreme near-tiling slice
+
+For nonzero B centroid s, normalize T centroid0 and put H0=ann(s) in the dual. Since x≡2 mod4 on H0 and x≡0 on its complement, the polynomial (x²−4·1_H0)(y−3)(y+1)≥0 pointwise (y≡3 mod4). Summing gives
+ Σ e² ≥102+2e(B)+4(m_T(s)−τ)≥98,
+ where τ=1_T(0)+1_T(s). The last inequality uses m_T(s)≥1 when τ=2, and nonnegativity otherwise. More exactly the slack divided by512 counts finitely many extreme spectral types. This improves the crude lower74.
+
+After initial rectangle/histogram, local vertex shape and broad Fourier tests, only one S38 histogram survives this energy bound: e1×38 and e8×1. Thus cross r has one heavy position g with9 representations, 38 sites with2, and all rest1. Total rectangles R=37. Intersection X=B∩(T+g) size9 uses 36 diagonal rectangles. Repeated X pair differences would use two more, impossible, so X Sidon. Translate T by g and both sides as needed so 0∈X and heavy shift is0. The 36 nonzero pair differences D_X are 36 of the 38 light duplicate sites. The last two duplicate sites are one extra rectangle and differ by s (since XOR D_X=0, and XOR S=s). Their direction s therefore has m_B(s)m_T(s)≥1.
+
+Let W=span(X), dim≤8. For every nonzero character λ annihilating W, define b,t as the number of B,T points outside ker λ. Then b≤9,t≤22. Since D_X is in W, every outside direction has r=1 except zero/one/two of the two additional duplicate positions, so
+  18t+31b−2bt ∈{256,257,258}.
+Exact tiny enumeration gives (b,t,outside count)=(2,14,258),(6,12,258),(7,10,257),(8,4,256),(8,5,258).
+The ambient Walsh cap13 imposes |18−2b|+|31−2t|≤13, leaving only (6,12,258). Thus both extra duplicate sites are outside every nontrivial character annihilating W. If dim W≤7, the sum of two such nontrivial characters would annihilate both sites, contradiction. Therefore dim W=8 exactly and X is an affine simplex. Its unique codim1 split inside H has B sides12/6, T sides19/12, with cross outside W equation
+  B12*T12 + B6*T19 = J_W+δ_p+δ_q,
+where p+q=s and s lies in W. In the binary group algebra, its degree-one augmentation term gives XOR B6=s, so XOR B12=0. This reproduces a particularly tight two-excess slice from a different global histogram and provides a targeted route; it does not yet exclude S38.
+
+A useful extension for any heavy cross shift of multiplicity M: the M-choose-2 diagonal rectangles consume that budget. If all remaining collisions are localized in a few sites, every hyperplane containing the affine direction of the intersection has exact outside capacity count near256, often forcing a finite list of splits independently of the original search space.
+
+## Exact closure of S38
+
+The energy bound 98 permits only two mass-46 histograms with 38 odd entries: 37 ones and one nine (energy118), or 38 ones and one eight (energy102). Indeed the surplus eight beyond 38 unit odd entries can be allocated in increments of two, and splitting it into at least two increments at distinct sites gives energy at most 38+48+8=94 (maximal split 6+2 on odd entries). The first histogram is impossible because the shift of multiplicity10 has rectangle degree45 but all other shifts together have degree37. Thus no floating-point LP is required.
+
+For the second histogram, the only excess rectangle not among the 36 diagonal X rectangles has both duplicate sites outside W. Consequently ALL within-W rectangles between the 12-point B and 19-point T fibres are exactly the 36 from X. In particular, their pair-difference multiplicity product must equal36, not37. There are three extra B points with XOR equal to the XOR of the nine-point simplex, namely the all-ones vector. Each of the eight coordinate columns in the three extras has odd parity; the only choices are 001,010,100,111. Permuting the coordinates and the three extras reduces them to four multiplicities a≤b≤c, d, with a+b+c+d=8. Discard repeated extras and simplex points. The sum of B pair multiplicities on the 36 simplex differences must equal36. Exactly two shapes survive, (1,2,2,3) and (2,2,2,2). For either, each of the ten extra T points must avoid all B pair differences with all nine simplex points, giving 82 possible positions. Two additional T points are compatible iff their difference is not a B pair difference. An exact clique search rejects a clique of size10 in both graphs. Independent simple recursive checker a49_S38_zero_budget_replay.py (no coloring bound) reproduces both exclusions and takes <1s. This closes S38 entirely.

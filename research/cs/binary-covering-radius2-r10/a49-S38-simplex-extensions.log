@@ -1,0 +1,11 @@
+shape (0, 1, 3, 4) B extras {240, 241, 254} base 37 budget 0 candidate count 84 costs Counter({0: 84})
+  nodes 17 witness None zero
+shape (1, 1, 2, 4) B extras {241, 242, 252} base 37 budget 0 candidate count 84 costs Counter({0: 84})
+  nodes 17 witness None zero
+shape (1, 1, 3, 3) B extras {225, 226, 252} base 37 budget 0 candidate count 84 costs Counter({0: 84})
+  nodes 13 witness None zero
+shape (1, 2, 2, 3) B extras {248, 225, 230} base 36 budget 1 candidate count 97 costs Counter({0: 82, 1: 15})
+  nodes 1312 witness [63, 255, 213, 202, 156, 147, 143, 91, 86, 77] one edge
+shape (2, 2, 2, 2) B extras {240, 195, 204} base 36 budget 1 candidate count 97 costs Counter({0: 82, 1: 15})
+  nodes 1862 witness [63, 255, 186, 233, 214, 167, 157, 117, 110, 91] one edge
+remaining 2 seconds 0.04866254700027639
