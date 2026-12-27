@@ -1,0 +1,5 @@
+#include<bits/stdc++.h>
+using namespace std;using B=bitset<256>;int main(){int id,n,cv;map<pair<int,int>,int>H;long double trials=0;while(cin>>id>>n>>cv){int K[4];for(int&x:K)cin>>x;vector<int>xs(n);for(int&x:xs)cin>>x;vector<int>S;for(int v=0;v<1024;v++){bool ok=true;for(int u:K)if(__builtin_parity(v&(u&1023))){ok=false;break;}if(ok)S.push_back(v);}assert(S.size()==256);B masks[1024];int ct[1024]={};for(int v:S)for(int i=0;i<n;i++)if(!__builtin_parity(v&xs[i]))masks[v].set(i),ct[v]++;
+ int va=0,vb=0;long double best=1e100L;for(int v:S)if(v)for(int w:S)if(v<w&&w<(v^w)){long double d=ldexpl(1,ct[v])+ldexpl(1,ct[w])+ldexpl(1,ct[v^w]);if(d<best)best=d,va=v,vb=w;}
+ int mx=max({ct[va],ct[vb],ct[va^vb]});H[{n,mx}]++;cout<<id<<" "<<n<<" "<<mx<<" "<<(masks[va]&masks[vb]).count()<<" "<<va<<" "<<vb<<" "<<ct[va]<<" "<<ct[vb]<<" "<<ct[va^vb]<<endl;if(mx<=24)trials+=best;
+ }for(auto[x,c]:H)cerr<<x.first<<" "<<x.second<<" "<<c<<endl;cerr<<"estimated projection trials max<=24 "<<fixed<<trials<<endl;}
