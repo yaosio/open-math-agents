@@ -1,0 +1,12 @@
+4 0 [2, 2, 2] incident lower [0, 0, 0] internal lower 0
+4 2 [2, 2, 2] incident lower [0, 0, 0] internal lower 0
+4 2 [2, 2, 1, 1] incident lower [0, 0, 0, 0] internal lower 0
+6 0 [3, 3, 1, 1, 1] incident lower [12, 12, 0, 0, 0] internal lower 12
+6 0 [3, 2, 2, 1, 1] incident lower [12, 2, 2, 0, 0] internal lower 8
+6 0 [2, 2, 2, 2, 1] incident lower [2, 2, 2, 2, 0] internal lower 4
+6 0 [3, 2, 1, 1, 1, 1] incident lower [10, 2, 0, 0, 0, 0] internal lower 6
+6 0 [2, 2, 2, 1, 1, 1] incident lower [2, 2, 2, 0, 0, 0] internal lower 3
+6 0 [3, 1, 1, 1, 1, 1, 1] incident lower [10, 0, 0, 0, 0, 0, 0] internal lower 5
+9 0 [3, 3, 1, 1, 1] incident lower [12, 12, 0, 0, 0] internal lower 12
+9 0 [3, 2, 2, 1, 1] incident lower [12, 0, 0, 0, 0] internal lower 6
+seconds 7.119539761006308

@@ -1,0 +1,16 @@
+7 1 total 248 feasible D shapes 240 min lower 45 stats 4 remain<=50 30 sec 0.0061807919992133975
+7 2 total 248 feasible D shapes 240 min lower 27 stats 4 remain<=50 30 sec 0.004739330004667863
+7 3 total 248 feasible D shapes 248 min lower 9 stats 6 remain<=50 30 sec 0.005272280999633949
+7 4 total 248 feasible D shapes 248 min lower -9 stats 6 remain<=50 135 sec 0.005980824993457645
+7 5 total 248 feasible D shapes 248 min lower -27 stats 6 remain<=50 240 sec 0.00741528100479627
+7 6 total 248 feasible D shapes 248 min lower -45 stats 6 remain<=50 241 sec 0.006398633006028831
+9 3 total 50864 feasible D shapes 13815 min lower 147 stats 4 remain<=50 0 sec 0.6294332000034046
+9 4 total 50864 feasible D shapes 14895 min lower 112 stats 5 remain<=50 0 sec 0.6081820980034536
+9 5 total 50864 feasible D shapes 26235 min lower 77 stats 6 remain<=50 0 sec 1.2857484980049776
+5 1 total 6 feasible D shapes 6 min lower 21 stats 2 remain<=50 6 sec 9.77059971773997e-05
+5 2 total 6 feasible D shapes 6 min lower 12 stats 2 remain<=50 6 sec 7.238899706862867e-05
+5 3 total 6 feasible D shapes 6 min lower 3 stats 2 remain<=50 6 sec 8.442700345767662e-05
+5 4 total 6 feasible D shapes 6 min lower -6 stats 2 remain<=50 6 sec 6.911299715284258e-05
+5 5 total 6 feasible D shapes 6 min lower -14 stats 2 remain<=50 6 sec 8.714099385542795e-05
+5 6 total 6 feasible D shapes 6 min lower -22 stats 2 remain<=50 6 sec 8.236299618147314e-05
+5 7 total 6 feasible D shapes 6 min lower -30 stats 2 remain<=50 6 sec 8.990499918581918e-05

@@ -1,0 +1,12 @@
+4 0 remain [{'C': [2, 2, 2], 'inc': [0, 0, 0], 'edgeLower': 0}]
+4 2 remain [{'C': [2, 2, 2], 'inc': [0, 0, 0], 'edgeLower': 0}, {'C': [2, 2, 1, 1], 'inc': [0, 0, 0, 0], 'edgeLower': 0}]
+6 0 [3, 3, 1, 1, 1] incident cap excludes
+6 0 [3, 2, 2, 1, 1] incident cap excludes
+6 0 [3, 2, 1, 1, 1, 1] incident cap excludes
+6 0 [2, 2, 2, 1, 1, 1] certificate
+6 0 [3, 1, 1, 1, 1, 1, 1] incident cap excludes
+6 0 remain [{'C': [2, 2, 2, 2, 1], 'inc': [2, 2, 2, 2, 0], 'edgeLower': 4}]
+9 0 [3, 3, 1, 1, 1] incident cap excludes
+9 0 [3, 2, 2, 1, 1] incident cap excludes
+9 0 remain []
+certs 1 variants 3
