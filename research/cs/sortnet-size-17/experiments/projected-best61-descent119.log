@@ -1,0 +1,23 @@
+initial bad=61 gates=70
+exact single move minimum raw=41 options=9450
+BEST 41 it=1 sec=0.0992621
+BEST 37 it=2 sec=0.190402
+it=25 raw=110 best=37 weighted=157 sec=2.05184
+it=50 raw=140 best=37 weighted=236 sec=3.99259
+it=75 raw=127 best=37 weighted=240 sec=6.34135
+it=100 raw=183 best=37 weighted=314 sec=8.55012
+it=125 raw=197 best=37 weighted=350 sec=10.4716
+it=150 raw=126 best=37 weighted=329 sec=12.2958
+it=175 raw=178 best=37 weighted=387 sec=14.094
+it=200 raw=164 best=37 weighted=466 sec=15.9477
+it=225 raw=146 best=37 weighted=529 sec=17.7336
+it=250 raw=145 best=37 weighted=488 sec=19.5939
+it=300 raw=121 best=37 weighted=510 sec=24.1788
+it=325 raw=114 best=37 weighted=612 sec=26.1256
+it=350 raw=209 best=37 weighted=553 sec=28.5219
+it=400 raw=277 best=37 weighted=663 sec=32.8938
+it=425 raw=208 best=37 weighted=544 sec=35.0814
+it=450 raw=200 best=37 weighted=677 sec=37.1509
+it=475 raw=237 best=37 weighted=526 sec=39.1285
+it=500 raw=141 best=37 weighted=584 sec=40.938
+final best=37 sec=40.9381
