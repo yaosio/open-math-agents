@@ -1,0 +1,7 @@
+PASS radical cells 526 excluded 168
+PASS onecoset cells 644 excluded 277
+PASS exterior-algebra kernel and image
+D77 surviving spectral+radical cases 18 spectra 9 occupancy types Counter({(10, 10, 12, 18): 9, (10, 10, 10, 20): 9})
+PASS all D77 final block spectra 18 exact duals; D77 eliminated
+PASS D74 onecoset 42 excluded 29
+PASS all D74 final block spectra 13 exact duals; D74 eliminated
