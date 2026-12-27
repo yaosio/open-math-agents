@@ -1,0 +1,11 @@
+best weight 222 g 0 6 10 122 154 234 4 score 78 leaves 1
+best weight 190 g 0 6 10 278 364 822 3 score 76 leaves 9
+best weight 170 g 0 6 122 278 362 700 39 score 75 leaves 129
+best weight 166 g 0 6 122 278 364 698 33 score 75 leaves 137
+best weight 146 g 0 10 112 122 278 284 4 score 80 leaves 2233
+best weight 138 g 0 10 112 122 278 284 274 score 76 leaves 2241
+best weight 134 g 0 10 112 122 278 284 3 score 76 leaves 2249
+best weight 126 g 0 10 112 122 278 358 5 score 75 leaves 2330
+SHAPE 1 leaves 153096 prunes 5695523 roots 128760 best 126 solutions 0
+SHAPE 2 leaves 8340 prunes 531656 roots 12000 best 126 solutions 0
+exit=0
