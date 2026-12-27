@@ -1,0 +1,9 @@
+# Multiplicity-ten rank-eight partial exclusion
+
+Before the full two-sided system, the joint signed singleton and corrected residual system in the two layers of the one-dimensional annihilator of D was checked. D has a single even relation of weight4,6,8,10. The seven signed constant-on-D Walsh profiles are W=-10,-8,8,10,12,14,16 (root A masses20,21,29,30,31,32,33 respectively). The projected corrected residual masses are (15,88),(6,97),(6,97),(15,88),(26,77),(39,64),(54,49). Four joint histogram coordinates couple the two singleton layer transforms and two residual transforms. Exact generation independently verified all option tables.
+
+At dimension≤3, 70 normalized cases are refuted. Two more refutations at dimension4 and5 close the last W10 cases, so all four smallest signed constant-character profiles are impossible. One additional dimension5 certificate excludes W12 relation-weight4. All 73 exact certificates independently replayed. Higher-dimensional forest screen and joint arc consistency leave the remaining W12/14/16 families open; caps and exploratory LP are not proofs.
+
+The forest-subspace normalization is generally valid: a basis of weight-two evaluation vectors is a forest on its coordinate indices; its span is determined by the vertex components, not the tree edges within each. Up to coordinate permutations preserving centroid colors, the component color-population multiset determines the subspace up to isomorphism. Independent singleton (coloop) coordinates are normalized by their counts. This removes many distinct bases of the same subspace without discarding any subspace of this form. Using a fixed star per component may change solver speed, never feasibility. No unrestricted search completeness is asserted for arbitrary higher-weight bases.
+
+See A50-T10-TWO-SIDED-RESIDUAL.md for the new stronger four/ eight-layer coupling involving both last-bit signs.
