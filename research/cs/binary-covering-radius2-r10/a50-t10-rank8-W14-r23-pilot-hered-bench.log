@@ -1,0 +1,8 @@
+root 23 w 4 a 0 b 0 K 3 total 1500 eligible 75 bad 75 caps 6
+root 23 w 6 a 0 b 0 K 3 total 1332 eligible 200 bad 200 caps 106
+root 23 w 8 a 0 b 0 K 3 total 497 eligible 104 bad 104 caps 157
+/tmp/rW14threepilotlast CPU 63.164884 elapsed 63.420214467012556 sha faff7efaf3074d88f985fe4d267363a6da22bb84180628dde5e0c1cd501866ab
+root 23 w 4 a 0 b 0 K 3 total 1500 eligible 75 bad 75 caps 6
+root 23 w 6 a 0 b 0 K 3 total 1332 eligible 200 bad 200 caps 69
+root 23 w 8 a 0 b 0 K 3 total 497 eligible 104 bad 104 caps 55
+/tmp/rW14hered CPU 29.733313000000006 elapsed 29.819821110999328 sha a4d2ead606c56efd4d86530f58df78140080d303e69c7eaaa0d9c2a13e1255b8

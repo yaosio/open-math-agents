@@ -1,0 +1,16 @@
+root 19 w 4 a 0 b 0 K 2 total 95 eligible 47 bad 47 caps 16
+root 19 w 4 a 0 b 2 K 2 total 241 eligible 111 bad 111 caps 22
+root 19 w 4 a 1 b 1 K 2 total 458 eligible 161 bad 161 caps 7
+root 19 w 4 a 2 b 0 K 2 total 412 eligible 139 bad 139 caps 1
+root 19 w 4 a 2 b 2 K 2 total 1067 eligible 345 bad 345 caps 5
+root 19 w 4 a 3 b 1 K 2 total 856 eligible 262 bad 262 caps 7
+root 19 w 4 a 4 b 0 K 2 total 412 eligible 135 bad 135 caps 16
+root 19 w 4 a 4 b 2 K 2 total 1067 eligible 336 bad 336 caps 16
+root 19 w 4 a 5 b 1 K 2 total 458 eligible 153 bad 153 caps 13
+root 19 w 4 a 6 b 0 K 2 total 95 eligible 36 bad 36 caps 1
+root 19 w 4 a 6 b 2 K 2 total 241 eligible 91 bad 91 caps 7
+root 19 w 6 a 0 b 0 K 2 total 85 eligible 50 bad 50 caps 61
+root 19 w 6 a 0 b 2 K 2 total 342 eligible 191 bad 191 caps 44
+root 19 w 6 a 1 b 1 K 2 total 458 eligible 210 bad 210 caps 69
+root 19 w 6 a 1 b 3 K 2 total 856 eligible 391 bad 390 caps 175
+root 19 w 6 a 2 b 0 K 2 total 245 eligible 118 bad 118 caps 40
