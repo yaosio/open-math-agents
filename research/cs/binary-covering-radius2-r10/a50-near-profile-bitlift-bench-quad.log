@@ -1,0 +1,7 @@
+profile 0 free 16 parity 87 nodes 70 modreject 28 modleaves 74 quads 23 quadprunes 14178 NO
+profile 1 free 20 parity 183 nodes 96 modreject 48 modleaves 119 quads 25 quadprunes 281802 NO
+profile 2 free 15 parity 1 nodes 0 modreject 0 modleaves 1 quads 25 quadprunes 7822 NO
+profile 3 free 17 parity 212 nodes 129 modreject 50 modleaves 152 quads 23 quadprunes 28666 NO
+LIFT 1 0 0 0 1 0 1 -2 1 2 0 1 1 1 -1 0 1 -1 -1 0 0 0 0 0 0 0 1 -1 0 1 1 1 1 0 -1 -1 0 1 1 1 0 0 0 0 0 -1 0 1 -1 1 0 -2 0 -1 2 0 0 -2 1 -1 0 1 0 0
+profile 4 free 18 parity 13 nodes 65 modreject 0 modleaves 52 quads 23 quadprunes 104 YES
+profile 5 free 19 parity 944 nodes 912 modreject 451 modleaves 1001 quads 21 quadprunes 55560 NO

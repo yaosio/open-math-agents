@@ -1,0 +1,7 @@
+profile 0 free 16 parity 65536 nodes 193666 NO
+profile 1 free 20 parity 243895 nodes 1000001 CAP
+profile 2 free 15 parity 32768 nodes 100808 NO
+profile 3 free 17 parity 131072 nodes 339350 NO
+LIFT 1 0 0 0 1 0 1 -2 1 2 0 1 1 1 -1 0 1 -1 -1 0 0 0 0 0 0 0 1 -1 0 1 1 1 1 0 -1 -1 0 1 1 1 0 0 0 0 0 -1 0 1 -1 1 0 -2 0 -1 2 0 0 -2 1 -1 0 1 0 0
+profile 4 free 18 parity 2593 nodes 10603 YES
+profile 5 free 19 parity 413233 nodes 1000001 CAP

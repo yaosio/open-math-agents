@@ -1,0 +1,3 @@
+PASS 115 profiles; identical parity candidate counts and exact signed vectors; all 252 vectors directly verified.
+All feasible parity sets exclude 0 and have <15 members, so no four-dimensional tag lift.
+Max feasible parity vectors 11 nonempty profiles 32

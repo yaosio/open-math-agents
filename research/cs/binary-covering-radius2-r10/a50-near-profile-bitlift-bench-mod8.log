@@ -1,0 +1,7 @@
+profile 0 free 16 parity 65536 nodes 70 modreject 64224 modleaves 74 NO
+profile 1 free 20 parity 1000001 nodes 95 modreject 933040 modleaves 118 CAP
+profile 2 free 15 parity 32768 nodes 0 modreject 32511 modleaves 1 NO
+profile 3 free 17 parity 131072 nodes 129 modreject 121891 modleaves 152 NO
+LIFT 1 0 0 0 1 0 1 -2 1 2 0 1 1 1 -1 0 1 -1 -1 0 0 0 0 0 0 0 1 -1 0 1 1 1 1 0 -1 -1 0 1 1 1 0 0 0 0 0 -1 0 1 -1 1 0 -2 0 -1 2 0 0 -2 1 -1 0 1 0 0
+profile 4 free 18 parity 2593 nodes 65 modreject 2580 modleaves 52 YES
+profile 5 free 19 parity 524288 nodes 912 modreject 523795 modleaves 1001 NO
