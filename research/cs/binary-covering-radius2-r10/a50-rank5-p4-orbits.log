@@ -1,0 +1,5 @@
+k 1 parent 1 tested 4 pass 4
+k 2 parent 4 tested 64 pass 64
+k 3 parent 64 tested 16384 pass 6875
+k 4 parent 6875 tested 450560000 pass 3616852
+total 3616852 classes 427

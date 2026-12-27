@@ -1,0 +1,5 @@
+k 1 parent 1 tested 4 pass 4
+k 2 parent 4 tested 64 pass 64
+k 3 parent 64 tested 16384 pass 6875
+k 4 parent 6875 tested 450560000 pass 3616852
+profiles 415233 marked 537873 fixed hist 6:25200 8:414960 10:96453 12:1260
