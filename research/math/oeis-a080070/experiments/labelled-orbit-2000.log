@@ -1,0 +1,57 @@
+mark 1 birth 1 age 0 roots 1 count 1 slack -2
+mark 2 birth 1 age 1 roots 2 count 2 slack -4
+mark 4 birth 2 age 2 roots 3 count 3 slack -5
+mark 8 birth 1 age 7 roots 3 count 4 slack -4
+mark 10 birth 2 age 8 roots 4 count 5 slack -5
+mark 17 birth 9 age 8 roots 3 count 6 slack -1
+mark 23 birth 15 age 8 roots 3 count 7 slack 2
+mark 25 birth 17 age 8 roots 4 count 8 slack 1
+mark 29 birth 21 age 8 roots 3 count 9 slack 2
+mark 36 birth 4 age 32 roots 3 count 10 slack 6
+mark 40 birth 2 age 38 roots 3 count 11 slack 7
+mark 52 birth 20 age 32 roots 3 count 12 slack 16
+mark 55 birth 5 age 50 roots 3 count 13 slack 16
+mark 59 birth 39 age 20 roots 3 count 14 slack 17
+mark 62 birth 18 age 44 roots 3 count 15 slack 17
+mark 66 birth 40 age 26 roots 4 count 16 slack 18
+mark 69 birth 49 age 20 roots 3 count 17 slack 18
+mark 72 birth 46 age 26 roots 5 count 18 slack 18
+mark 74 birth 48 age 26 roots 4 count 19 slack 17
+mark 81 birth 7 age 74 roots 3 count 20 slack 21
+mark 83 birth 45 age 38 roots 4 count 21 slack 20
+mark 90 birth 76 age 14 roots 3 count 22 slack 24
+mark 92 birth 42 age 50 roots 5 count 23 slack 23
+mark 94 birth 56 age 38 roots 5 count 24 slack 22
+mark 97 birth 17 age 80 roots 4 count 25 slack 22
+CHECKPOINT 100 marks 25 slack 25 worst 0 distinct label count 20 max visits per label 3
+mark 103 birth 71 age 32 roots 3 count 26 slack 25
+mark 108 birth 34 age 74 roots 4 count 27 slack 27
+mark 110 birth 48 age 62 roots 5 count 28 slack 26
+mark 114 birth 28 age 86 roots 4 count 29 slack 27
+mark 119 birth 33 age 86 roots 3 count 30 slack 29
+mark 121 birth 35 age 86 roots 4 count 31 slack 28
+mark 127 birth 53 age 74 roots 4 count 32 slack 31
+mark 135 birth 109 age 26 roots 3 count 33 slack 36
+mark 138 birth 94 age 44 roots 5 count 34 slack 36
+mark 143 birth 33 age 110 roots 3 count 35 slack 38
+mark 148 birth 122 age 26 roots 3 count 36 slack 40
+CHECKPOINT 200 marks 48 slack 56 worst 0 distinct label count 37 max visits per label 3
+CHECKPOINT 300 marks 72 slack 84 worst 0 distinct label count 58 max visits per label 3
+CHECKPOINT 400 marks 99 slack 103 worst 0 distinct label count 76 max visits per label 4
+CHECKPOINT 500 marks 124 slack 128 worst 0 distinct label count 97 max visits per label 4
+CHECKPOINT 600 marks 148 slack 156 worst 0 distinct label count 120 max visits per label 4
+CHECKPOINT 700 marks 175 slack 175 worst 0 distinct label count 142 max visits per label 4
+CHECKPOINT 800 marks 195 slack 215 worst 0 distinct label count 160 max visits per label 4
+CHECKPOINT 900 marks 221 slack 237 worst 0 distinct label count 183 max visits per label 4
+CHECKPOINT 1000 marks 246 slack 262 worst 0 distinct label count 206 max visits per label 4
+CHECKPOINT 1100 marks 275 slack 275 worst 0 distinct label count 228 max visits per label 4
+CHECKPOINT 1200 marks 300 slack 300 worst 0 distinct label count 251 max visits per label 4
+CHECKPOINT 1300 marks 323 slack 331 worst 0 distinct label count 270 max visits per label 4
+CHECKPOINT 1400 marks 347 slack 359 worst 0 distinct label count 288 max visits per label 4
+CHECKPOINT 1500 marks 373 slack 381 worst 0 distinct label count 308 max visits per label 4
+CHECKPOINT 1600 marks 399 slack 403 worst 0 distinct label count 324 max visits per label 4
+CHECKPOINT 1700 marks 422 slack 434 worst 0 distinct label count 342 max visits per label 4
+CHECKPOINT 1800 marks 452 slack 444 worst 0 distinct label count 366 max visits per label 4
+CHECKPOINT 1900 marks 476 slack 472 worst 0 distinct label count 383 max visits per label 4
+CHECKPOINT 2000 marks 503 slack 491 worst 0 distinct label count 404 max visits per label 4
+gaps Counter({2: 143, 3: 119, 4: 83, 5: 57, 6: 41, 7: 26, 8: 12, 10: 7, 9: 6, 1: 2, 13: 2, 14: 2, 11: 2, 12: 1}) repeated labels [(1, 4), (2, 3), (17, 2), (5, 2), (39, 2), (40, 2), (48, 2), (45, 2), (76, 2), (42, 3), (56, 2), (71, 2), (34, 2), (28, 3), (33, 3), (35, 2), (109, 3), (94, 2), (104, 2), (62, 2), (108, 2), (57, 2), (101, 2), (60, 2), (95, 2), (8, 2), (185, 2), (54, 2), (226, 3), (133, 2), (275, 2), (320, 2), (258, 2), (253, 2), (140, 2), (377, 2), (353, 3), (138, 2), (308, 2), (3, 2), (214, 2), (182, 2), (317, 2), (413, 2), (264, 2), (283, 2), (210, 2), (177, 2), (257, 2), (70, 2)]

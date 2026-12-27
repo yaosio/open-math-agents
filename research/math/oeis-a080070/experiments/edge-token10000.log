@@ -1,0 +1,11 @@
+mark 2 root 1 token 2 hit 1 birthAfterMark 1
+mark 4 root 2 token 2 hit 2 birthAfterMark 1
+mark 8 root 1 token 4 hit 1 birthAfterMark 0
+mark 10 root 2 token 6 hit 1 birthAfterMark 0
+mark 17 root 9 token 5 hit 1 birthAfterMark 1
+mark 23 root 15 token 11 hit 1 birthAfterMark 1
+mark 25 root 17 token 9 hit 1 birthAfterMark 1
+mark 29 root 21 token 13 hit 1 birthAfterMark 0
+mark 36 root 4 token 22 hit 1 birthAfterMark 0
+mark 40 root 2 token 24 hit 1 birthAfterMark 1
+total 2512 repeated 497 birthAfterMark 616 distinct 2015 max 6

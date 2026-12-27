@@ -1,0 +1,2 @@
+N 1000 features 239 exact fit False The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+signed potential with finite-sample floor False The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)

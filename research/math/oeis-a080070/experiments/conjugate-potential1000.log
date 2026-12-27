@@ -1,0 +1,2 @@
+N 1000 start 100 slack 25 features 575
+False The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Infeasible)
