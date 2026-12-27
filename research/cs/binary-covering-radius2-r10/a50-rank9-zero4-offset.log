@@ -1,0 +1,15 @@
+id 0 dist 1 result NO nodes 18678 sec 0.0396755
+id 0 dist 2 result NO nodes 13734 sec 0.0265017
+id 0 dist 3 result NO nodes 10566 sec 0.0369296
+id 0 dist 4 result NO nodes 2125398 sec 4.73643
+id 2 dist 1 result NO nodes 1124 sec 0.00478099
+id 2 dist 2 result NO nodes 1124 sec 0.00174251
+id 2 dist 3 result NO nodes 1316 sec 0.00417846
+id 2 dist 4 result NO nodes 102052 sec 0.486579
+id 54 dist 1 result NO nodes 396 sec 0.00106241
+id 54 dist 2 result NO nodes 396 sec 0.000590728
+id 54 dist 3 result NO nodes 492 sec 0.00202419
+id 54 dist 4 result NO nodes 53828 sec 0.104545
+id 84 dist 4 result NO nodes 7850 sec 0.0220155
+id 980 dist 4 result NO nodes 11138 sec 0.0227903
+id 1019 dist 4 result NO nodes 169960 sec 0.346384

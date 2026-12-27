@@ -1,0 +1,11 @@
+rows 10000 pass 2974 classes 527 time 2.14883
+rows 20000 pass 74014 classes 7041 time 10.9709
+rows 30000 pass 178406 classes 12535 time 20.1303
+rows 40000 pass 338406 classes 12535 time 29.7736
+rows 50000 pass 498406 classes 17620 time 39.6728
+rows 60000 pass 673782 classes 19474 time 47.7362
+rows 70000 pass 914902 classes 21660 time 70.63
+rows 80000 pass 1234902 classes 21660 time 85.4416
+rows 90000 pass 1554902 classes 21660 time 99.9317
+rows 100000 pass 1899478 classes 21660 time 118.274
+FINAL 102445 candidates 3423808 pass 1979990 classes 21785 time 128.001
