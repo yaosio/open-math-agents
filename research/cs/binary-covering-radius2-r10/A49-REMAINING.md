@@ -46,3 +46,6 @@ Every r≥8 ruled out under global Walsh cap13, independent of parity histogram.
 
 ## 02:26 UTC S34 narrowed to one histogram
 The r7/6/3 histogram is now excluded by tight-energy quotient constraints and seven-point simplex parity/geometry; a49-18-nonzero-S34-X7.md. Only r6,6,4,4 plus30 r2 remains for S34.
+
+## 02:29 UTC S34 entirely excluded
+See a49-18-nonzero-S34-final.md. Last histogram closes by tight-energy quotient (Sidon) and a short mod8 contradiction (shared plane); independent exact rank5 replay passed. Only S18/22/26/30 nonzero centroid remain.
