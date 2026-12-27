@@ -1,0 +1,48 @@
+plateau 1
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=401 witnesses=650 cached=116863 sec=0.958194
+summary tested=328440 full=401 capped=0
+plateau 2
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=396 witnesses=622 cached=112416 sec=0.962916
+summary tested=328440 full=396 capped=0
+plateau 3
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=360 witnesses=583 cached=98401 sec=0.969569
+summary tested=328440 full=360 capped=0
+plateau 4
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=399 witnesses=647 cached=115572 sec=1.28375
+summary tested=328440 full=399 capped=0
+plateau 5
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=374 witnesses=609 cached=98205 sec=1.14663
+summary tested=328440 full=374 capped=0
+plateau 6
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=401 witnesses=650 cached=116833 sec=1.40086
+summary tested=328440 full=401 capped=0
+plateau 7
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=329 witnesses=514 cached=78839 sec=0.734659
+summary tested=328440 full=329 capped=0
+plateau 8
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=332 witnesses=513 cached=79598 sec=1.18402
+summary tested=328440 full=332 capped=0
+plateau 9
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=396 witnesses=622 cached=112386 sec=1.36765
+summary tested=328440 full=396 capped=0
+plateau 10
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=399 witnesses=628 cached=111394 sec=1.0661
+summary tested=328440 full=399 capped=0
+plateau 11
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=360 witnesses=583 cached=98348 sec=0.960318
+summary tested=328440 full=360 capped=0
+plateau 12
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=399 witnesses=647 cached=115540 sec=0.968631
+summary tested=328440 full=399 capped=0
+plateau 13
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=374 witnesses=609 cached=98152 sec=1.20939
+summary tested=328440 full=374 capped=0
+plateau 14
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=329 witnesses=514 cached=78782 sec=0.690206
+summary tested=328440 full=329 capped=0
+plateau 15
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=332 witnesses=513 cached=79543 sec=0.748404
+summary tested=328440 full=332 capped=0
+plateau 16
+d=-1 bad=2 NO<=1 pairs_first_gate=328440 full=399 witnesses=628 cached=111362 sec=1.15359
+summary tested=328440 full=399 capped=0

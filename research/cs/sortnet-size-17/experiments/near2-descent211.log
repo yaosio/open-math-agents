@@ -1,0 +1,14 @@
+initial bad=2 gates=70
+exact single move minimum raw=2 options=9450
+it=25 raw=5 best=2 weighted=10 sec=1.74007
+it=75 raw=11 best=2 weighted=27 sec=5.56023
+it=100 raw=9 best=2 weighted=9 sec=7.94336
+it=150 raw=15 best=2 weighted=28 sec=11.8178
+it=175 raw=14 best=2 weighted=37 sec=13.6076
+it=200 raw=18 best=2 weighted=54 sec=15.5345
+it=225 raw=21 best=2 weighted=49 sec=17.4647
+it=250 raw=22 best=2 weighted=49 sec=19.5164
+it=350 raw=2 best=2 weighted=19 sec=27.9765
+it=375 raw=2 best=2 weighted=24 sec=29.5845
+it=400 raw=2 best=2 weighted=29 sec=31.3291
+final best=2 sec=31.3292
