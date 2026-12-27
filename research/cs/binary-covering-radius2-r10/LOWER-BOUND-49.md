@@ -9,3 +9,5 @@ A binary radius-two covering code described by r=10 and k columns is equivalent 
 5. Therefore A49 impossible. Known positive 50-column construction remains valid, hence 49<=l₂(10,2)<=50. This does not assert an exact optimum or a valid 49-column construction.
 
 This is an ordinary exact/computational lower bound, not Lean or LTS acceptance. All sources and reproducible algorithms preserved. Actual LTS checker is positive-construction-only and cannot be supplied a false witness. A lower-bound research note may be published through the authorized permitted route with independent audit now confirming the final 108 case accounting.
+
+**Independent catalogue audit:** The 18/31 multiplicity-two step originally relied on a downloaded catalogue that omitted some projective codes. We replaced it with a complete 36,288,252-normalization orbit enumeration (241 classes), exactly matched the 27 previously excluded survivors, and independently excluded the sole extra survivor. See [A49-INDEPENDENT-PROJECTIVE-CLASSIFICATION-REPAIR.md](A49-INDEPENDENT-PROJECTIVE-CLASSIFICATION-REPAIR.md). This removes that external catalogue assumption and preserves the lower bound.

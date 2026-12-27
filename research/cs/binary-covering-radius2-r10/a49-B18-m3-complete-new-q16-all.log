@@ -1,0 +1,78 @@
+KEEP 2,2,2,1,2,1,1,4,2,2,2,2,2,2,2,2,
+PROFILE 0 label 66 nodes 16804673 inverse leaves 205052 valid 1 sec 0.217609
+KEEP 2,2,2,2,2,2,1,4,2,1,2,2,2,2,2,1,
+PROFILE 1 label 68 nodes 16804673 inverse leaves 205052 valid 1 sec 0.24211
+PROFILE 2 label 71 nodes 30546195 inverse leaves 373317 valid 0 sec 0.440509
+PROFILE 3 label 72 nodes 30546195 inverse leaves 373317 valid 0 sec 0.461173
+PROFILE 4 label 75 nodes 30546195 inverse leaves 373317 valid 0 sec 0.460133
+PROFILE 5 label 80 nodes 30546195 inverse leaves 373317 valid 0 sec 0.370284
+PROFILE 6 label 83 nodes 30546195 inverse leaves 373317 valid 0 sec 0.365867
+PROFILE 7 label 96 nodes 30546195 inverse leaves 373317 valid 0 sec 0.373195
+PROFILE 8 label 101 nodes 30546195 inverse leaves 373317 valid 0 sec 0.367742
+PROFILE 9 label 120 nodes 30546195 inverse leaves 373317 valid 0 sec 0.413458
+PROFILE 10 label 125 nodes 30546195 inverse leaves 373317 valid 0 sec 0.347148
+PROFILE 11 label 132 nodes 30546195 inverse leaves 373317 valid 0 sec 0.366752
+KEEP 2,2,2,2,2,2,1,4,2,1,2,2,2,2,2,1,
+PROFILE 12 label 135 nodes 16804673 inverse leaves 205052 valid 1 sec 0.176361
+PROFILE 13 label 136 nodes 30546195 inverse leaves 373317 valid 0 sec 0.353911
+PROFILE 14 label 139 nodes 30546195 inverse leaves 373317 valid 0 sec 0.360789
+PROFILE 15 label 144 nodes 30546195 inverse leaves 373317 valid 0 sec 0.448681
+PROFILE 16 label 147 nodes 30546195 inverse leaves 373317 valid 0 sec 0.452825
+PROFILE 17 label 160 nodes 30546195 inverse leaves 373317 valid 0 sec 0.411939
+PROFILE 18 label 165 nodes 30546195 inverse leaves 373317 valid 0 sec 0.410323
+PROFILE 19 label 184 nodes 30546195 inverse leaves 373317 valid 0 sec 0.41387
+PROFILE 20 label 189 nodes 30546195 inverse leaves 373317 valid 0 sec 0.416086
+KEEP 2,2,2,1,2,1,1,4,2,2,2,2,2,2,2,2,
+PROFILE 21 label 263 nodes 16804673 inverse leaves 205052 valid 1 sec 0.215713
+PROFILE 22 label 264 nodes 30546195 inverse leaves 373317 valid 0 sec 0.414327
+PROFILE 23 label 267 nodes 30546195 inverse leaves 373317 valid 0 sec 0.410977
+PROFILE 24 label 272 nodes 30546195 inverse leaves 373317 valid 0 sec 0.41083
+PROFILE 25 label 275 nodes 30546195 inverse leaves 373317 valid 0 sec 0.4118
+PROFILE 26 label 288 nodes 30546195 inverse leaves 373317 valid 0 sec 0.418244
+PROFILE 27 label 293 nodes 30546195 inverse leaves 373317 valid 0 sec 0.424399
+PROFILE 28 label 312 nodes 30546195 inverse leaves 373317 valid 0 sec 0.42216
+PROFILE 29 label 317 nodes 30546195 inverse leaves 373317 valid 0 sec 0.412817
+PROFILE 30 label 456 nodes 30546195 inverse leaves 373317 valid 0 sec 0.416723
+PROFILE 31 label 459 nodes 30546195 inverse leaves 373317 valid 0 sec 0.411148
+PROFILE 32 label 464 nodes 30546195 inverse leaves 373317 valid 0 sec 0.389365
+PROFILE 33 label 467 nodes 30546195 inverse leaves 373317 valid 0 sec 0.46827
+PROFILE 34 label 480 nodes 30546195 inverse leaves 373317 valid 0 sec 0.413457
+PROFILE 35 label 485 nodes 30546195 inverse leaves 373317 valid 0 sec 0.410293
+PROFILE 36 label 504 nodes 30546195 inverse leaves 373317 valid 0 sec 0.40413
+PROFILE 37 label 509 nodes 30546195 inverse leaves 373317 valid 0 sec 0.407137
+KEEP 2,2,2,1,2,1,1,4,2,2,2,2,2,2,2,2,
+PROFILE 38 label 523 nodes 16804673 inverse leaves 205052 valid 1 sec 0.213115
+KEEP 2,2,2,2,2,1,4,2,2,2,2,1,2,2,1,2,
+PROFILE 39 label 528 nodes 16804673 inverse leaves 205052 valid 1 sec 0.220436
+PROFILE 40 label 531 nodes 30546195 inverse leaves 373317 valid 0 sec 0.410834
+PROFILE 41 label 544 nodes 30546195 inverse leaves 373317 valid 0 sec 0.405425
+PROFILE 42 label 549 nodes 30546195 inverse leaves 373317 valid 0 sec 0.408513
+PROFILE 43 label 568 nodes 30546195 inverse leaves 373317 valid 0 sec 0.410001
+PROFILE 44 label 573 nodes 30546195 inverse leaves 373317 valid 0 sec 0.42242
+PROFILE 45 label 720 nodes 30546195 inverse leaves 373317 valid 0 sec 0.417819
+KEEP 2,2,2,2,2,1,4,2,2,2,2,1,2,2,1,2,
+PROFILE 46 label 723 nodes 16804673 inverse leaves 205052 valid 1 sec 0.213425
+PROFILE 47 label 736 nodes 30546195 inverse leaves 373317 valid 0 sec 0.406205
+PROFILE 48 label 741 nodes 30546195 inverse leaves 373317 valid 0 sec 0.409798
+PROFILE 49 label 760 nodes 30546195 inverse leaves 373317 valid 0 sec 0.419569
+PROFILE 50 label 765 nodes 30546195 inverse leaves 373317 valid 0 sec 0.489587
+KEEP 2,2,2,1,2,1,1,4,2,2,2,2,2,2,2,2,
+PROFILE 51 label 1043 nodes 16804673 inverse leaves 205052 valid 1 sec 0.222641
+PROFILE 52 label 1056 nodes 30546195 inverse leaves 373317 valid 0 sec 0.467573
+PROFILE 53 label 1061 nodes 30546195 inverse leaves 373317 valid 0 sec 0.42032
+PROFILE 54 label 1080 nodes 30546195 inverse leaves 373317 valid 0 sec 0.426314
+PROFILE 55 label 1085 nodes 30546195 inverse leaves 373317 valid 0 sec 0.428841
+PROFILE 56 label 1248 nodes 30546195 inverse leaves 373317 valid 0 sec 0.426595
+PROFILE 57 label 1253 nodes 30546195 inverse leaves 373317 valid 0 sec 0.415397
+PROFILE 58 label 1272 nodes 30546195 inverse leaves 373317 valid 0 sec 0.413881
+PROFILE 59 label 1277 nodes 30546195 inverse leaves 373317 valid 0 sec 0.416534
+KEEP 2,2,2,1,2,2,2,2,2,2,2,2,2,1,1,4,
+PROFILE 60 label 2085 nodes 16804673 inverse leaves 205052 valid 1 sec 0.218483
+KEEP 2,2,2,1,2,2,4,2,2,2,2,2,2,1,1,2,
+PROFILE 61 label 2104 nodes 16804673 inverse leaves 205052 valid 1 sec 0.218885
+PROFILE 62 label 2109 nodes 30546195 inverse leaves 373317 valid 0 sec 0.409766
+PROFILE 63 label 2424 nodes 30546195 inverse leaves 373317 valid 0 sec 0.377939
+KEEP 2,2,2,1,2,2,4,2,2,2,2,2,2,1,1,2,
+PROFILE 64 label 2429 nodes 16804673 inverse leaves 205052 valid 1 sec 0.208173
+KEEP 2,2,2,1,2,2,2,2,2,2,2,2,2,1,1,4,
+PROFILE 65 label 3645 nodes 16804673 inverse leaves 205052 valid 1 sec 0.197234
