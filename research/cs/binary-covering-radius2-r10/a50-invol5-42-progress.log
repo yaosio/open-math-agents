@@ -1,0 +1,33 @@
+a50-invol5-42-0 11
+stage 1 profiles 11 invalid 0 inconsistent 0 cap 0 nodes 1024 valid_lifts 48 sec 0.006
+stage 2 profiles 48 invalid 0 inconsistent 0 cap 0 nodes 98304 valid_lifts 16 sec 0.069
+stage 3 profiles 16 invalid 0 inconsistent 0 cap 0 nodes 1024 valid_lifts 0 sec 0.015
+a50-invol5-42-1 11
+stage 1 profiles 11 invalid 0 inconsistent 0 cap 0 nodes 1024 valid_lifts 12 sec 0.012
+stage 2 profiles 12 invalid 0 inconsistent 0 cap 0 nodes 24576 valid_lifts 0 sec 0.067
+a50-invol5-42-2 66
+stage 1 profiles 66 invalid 0 inconsistent 0 cap 0 nodes 4704 valid_lifts 72 sec 0.013
+stage 2 profiles 72 invalid 0 inconsistent 0 cap 0 nodes 221184 valid_lifts 0 sec 0.111
+a50-invol5-42-3 11
+stage 1 profiles 11 invalid 0 inconsistent 0 cap 0 nodes 1024 valid_lifts 12 sec 0.02
+stage 2 profiles 12 invalid 0 inconsistent 0 cap 0 nodes 24576 valid_lifts 0 sec 0.024
+a50-invol5-42-4 286
+stage 1 profiles 286 invalid 0 inconsistent 0 cap 0 nodes 27744 valid_lifts 1374 sec 0.05
+stage 2 profiles 1374 invalid 0 inconsistent 0 cap 0 nodes 4251648 valid_lifts 960 sec 1.437
+stage 3 profiles 960 invalid 0 inconsistent 704 cap 0 nodes 219136 valid_lifts 32 sec 0.122
+stage 4 profiles 32 invalid 0 inconsistent 32 cap 0 nodes 0 valid_lifts 0 sec 0.003
+a50-invol5-42-5 66
+stage 1 profiles 66 invalid 0 inconsistent 0 cap 0 nodes 4704 valid_lifts 72 sec 0.006
+stage 2 profiles 72 invalid 0 inconsistent 0 cap 0 nodes 221184 valid_lifts 0 sec 0.053
+a50-invol5-42-6 66
+stage 1 profiles 66 invalid 0 inconsistent 0 cap 0 nodes 4704 valid_lifts 72 sec 0.019
+stage 2 profiles 72 invalid 0 inconsistent 0 cap 0 nodes 221184 valid_lifts 0 sec 0.09
+a50-invol5-42-7 66
+stage 1 profiles 66 invalid 0 inconsistent 0 cap 0 nodes 4704 valid_lifts 144 sec 0.01
+stage 2 profiles 144 invalid 0 inconsistent 72 cap 0 nodes 110592 valid_lifts 0 sec 0.073
+a50-invol5-42-8 66
+stage 1 profiles 66 invalid 0 inconsistent 0 cap 0 nodes 4704 valid_lifts 12 sec 0.009
+stage 2 profiles 12 invalid 0 inconsistent 12 cap 0 nodes 0 valid_lifts 0 sec 0.018
+a50-invol5-42-9 286
+stage 1 profiles 286 invalid 0 inconsistent 0 cap 0 nodes 16224 valid_lifts 200 sec 0.043
+stage 2 profiles 200 invalid 0 inconsistent 104 cap 0 nodes 356352 valid_lifts 0 sec 0.127
