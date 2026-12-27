@@ -1,0 +1,4 @@
+18 44 -> 44 Counter({'nodes': 323, 'skip': 43, 'feasible': 1})
+22 29 -> 29 Counter({'nodes': 24644, 'skip': 21, 'cap': 4, 'feasible': 4})
+26 14 -> 14 Counter({'nodes': 97, 'feasible': 10, 'skip': 4})
+30 0 -> 0 Counter()

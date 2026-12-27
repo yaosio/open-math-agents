@@ -1,0 +1,5 @@
+18 44 -> 44 Counter({'nodes': 1380, 'skip': 41, 'feasible': 3})
+EXCLUDE 22 [22, 2, 0, 5] 172 0.006
+22 30 -> 29 Counter({'nodes': 17097, 'skip': 18, 'feasible': 9, 'cap': 2, 'excluded': 1})
+26 14 -> 14 Counter({'nodes': 94, 'feasible': 8, 'skip': 6})
+30 0 -> 0 Counter()
