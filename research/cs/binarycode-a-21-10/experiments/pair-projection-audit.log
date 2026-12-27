@@ -1,0 +1,21 @@
+10,10,10 84160/9200 traceExcluded=1
+10,10,12 87328/9024 traceExcluded=1
+10,10,14 87168/8176 traceExcluded=1
+10,10,16 81696/6656 traceExcluded=1
+10,10,18 70528/4464 traceExcluded=0
+10,12,12 85312/8880 traceExcluded=1
+10,12,14 84256/8064 traceExcluded=1
+10,12,16 79168/6576 traceExcluded=1
+10,12,18 68512/4416 traceExcluded=0
+10,14,14 86080/7280 traceExcluded=1
+10,14,16 82848/5824 traceExcluded=0 grid=789507 max=215072628512/16111962048
+10,14,18 74176/3696 traceExcluded=0
+10,16,16 81600/4400 traceExcluded=0
+12,12,12 89280/8640 traceExcluded=1
+12,12,14 90336/7728 traceExcluded=1
+12,12,16 86336/6144 traceExcluded=0 grid=789507 max=216184879680/16433805312
+12,12,18 76896/3888 traceExcluded=0
+12,14,14 92352/6720 traceExcluded=1
+12,14,16 89440/5040 traceExcluded=0
+14,14,14 94080/5488 traceExcluded=0
+feasible=20 trace=11 grid=2 survivors=7

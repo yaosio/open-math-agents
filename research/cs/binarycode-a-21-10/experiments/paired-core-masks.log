@@ -1,0 +1,22 @@
+0 supports=1 eligible=0 degreePass=0 maxC=2
+1 supports=20 eligible=0 degreePass=0 maxC=4
+2 supports=190 eligible=10 degreePass=10 maxC=7
+3 supports=1140 eligible=260 degreePass=100 maxC=10
+4 supports=4845 eligible=2790 degreePass=1190 maxC=15
+5 supports=15504 eligible=14294 degreePass=9034 maxC=22
+6 supports=38760 eligible=38730 degreePass=36980 maxC=37
+7 supports=77520 eligible=77520 degreePass=77510 maxC=66
+8 supports=125970 eligible=125970 degreePass=125970 maxC=149
+9 supports=167960 eligible=167960 degreePass=167960 maxC=293
+10 supports=184756 eligible=184756 degreePass=184756 maxC=624
+11 supports=167960 eligible=167960 degreePass=167960 maxC=1233
+12 supports=125970 eligible=125970 degreePass=125970 maxC=2705
+13 supports=77520 eligible=77520 degreePass=77520 maxC=5907
+14 supports=38760 eligible=38760 degreePass=38760 maxC=12720
+15 supports=15504 eligible=15504 degreePass=15504 maxC=27628
+16 supports=4845 eligible=4845 degreePass=4845 maxC=58324
+17 supports=1140 eligible=1140 degreePass=1140 maxC=123192
+18 supports=190 eligible=190 degreePass=190 maxC=254016
+19 supports=20 eligible=20 degreePass=20 maxC=520676
+20 supports=1 eligible=1 degreePass=1 maxC=1048576
+seconds=0.1578

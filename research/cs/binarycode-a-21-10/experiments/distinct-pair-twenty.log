@@ -1,0 +1,21 @@
+10 10 10 tests 0 minMargin -
+10 10 12 tests 0 minMargin -
+10 10 14 tests 0 minMargin -
+10 10 16 tests 0 minMargin -
+10 10 18 tests 24 minMargin 96
+10 12 12 tests 0 minMargin -
+10 12 14 tests 0 minMargin -
+10 12 16 tests 0 minMargin -
+10 12 18 tests 24 minMargin 88
+10 14 14 tests 0 minMargin -
+10 14 16 tests 0 minMargin -
+10 14 18 tests 30 minMargin 16
+10 16 16 tests 18 minMargin 80
+12 12 12 tests 0 minMargin -
+12 12 14 tests 0 minMargin -
+12 12 16 tests 0 minMargin -
+12 12 18 tests 18 minMargin 80
+12 14 14 tests 0 minMargin -
+12 14 16 tests 0 minMargin -
+14 14 14 tests 0 minMargin -
+ALL EXCLUDED: profiles 20 integer cases 114 minimum strict margin 16

@@ -1,0 +1,4 @@
+#include <bits/stdc++.h>
+using namespace std;using U=unsigned;U ALL=(1u<<21)-1;bool ok(U w,U f){return __builtin_popcount(w^f)>=10;}
+int main(){for(auto ds:vector<array<int,3>>{{10,10,18},{10,12,18},{10,14,18},{10,16,16},{12,12,18},{12,14,16},{14,14,14}}){auto[a,b,c]=ds;int n11=(a+b-c)/2,n10=a-n11,n01=b-n11,n00=21-n11-n10-n01;U x=0,y=0;int t=0;for(int i=0;i<n00;i++)t++;for(int i=0;i<n10;i++)x|=1u<<t++;for(int i=0;i<n01;i++)y|=1u<<t++;for(int i=0;i<n11;i++){x|=1u<<t;y|=1u<<t;t++;}assert(t==21&&__builtin_popcount(x)==a&&__builtin_popcount(y)==b&&__builtin_popcount(x^y)==c);vector<int>count(21);vector<U>valid;for(U w=0;w<=ALL;w++)if(!__builtin_parity(w)&&ok(w,0)&&ok(w,x)&&ok(w,y))valid.push_back(w);for(auto w:valid)for(int i=0;i<21;i++){U v=w^(ALL^(1u<<i));if(w<v&&ok(v,0)&&ok(v,x)&&ok(v,y))count[i]++;}cout<<a<<","<<b<<","<<c<<" singles mask "<<x<<","<<y<<" valid words="<<valid.size()<<" pair counts by coord ";for(auto q:count)cout<<q<<",";cout<<"\n";}
+}

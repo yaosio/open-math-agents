@@ -1,0 +1,14 @@
+(10, 10, 18) covariances 132861
+frPass 260 interlacePass 6 combinedPass 6 minVariance 377.29679035315314
+(10, 12, 18) covariances 108261
+frPass 138 interlacePass 10 combinedPass 10 minVariance 370.18066858173916
+(10, 14, 18) covariances 62448
+frPass 4257 interlacePass 706 combinedPass 706 minVariance 329.3897332425472
+(10, 16, 16) covariances 78246
+frPass 680 interlacePass 49 combinedPass 49 minVariance 361.10194739568743
+(12, 12, 18) covariances 67650
+frPass 3324 interlacePass 344 combinedPass 344 minVariance 351.5336076817557
+(12, 14, 16) covariances 96060
+frPass 87 interlacePass 0 combinedPass 0 minVariance 391.86197143339757
+(14, 14, 14) covariances 108864
+frPass 9 interlacePass 0 combinedPass 0 minVariance 412.291669730847

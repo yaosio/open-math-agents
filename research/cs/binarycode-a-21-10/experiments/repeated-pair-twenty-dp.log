@@ -1,0 +1,45 @@
+(10, 10, 10) moment excluded
+(10, 10, 12) moment excluded
+(10, 10, 14) moment excluded
+(10, 10, 16) moment excluded
+(10, 10, 18) n [2, 1, 9, 9] groupSizes [254, 60, 1178, 1178]
+ group 0 states 163
+ group 1 states 774
+ group 2 states 10450
+ group 3 states 68635
+ checked 8395 survivors 412 minMargin -80 byOddCoordinates [(8, 28), (10, 244), (12, 140)]
+(10, 12, 12) moment excluded
+(10, 12, 14) moment excluded
+(10, 12, 16) moment excluded
+(10, 12, 18) n [1, 2, 8, 10] groupSizes [77, 170, 1065, 1282]
+ group 0 states 59
+ group 1 states 745
+ group 2 states 8670
+ group 3 states 62438
+ checked 7248 survivors 369 minMargin -80 byOddCoordinates [(8, 59), (10, 162), (12, 131), (14, 17)]
+(10, 14, 14) moment excluded
+(10, 14, 16) moment excluded
+(10, 14, 18) n [0, 3, 7, 11] groupSizes [1, 648, 1896, 2877]
+ group 0 states 1
+ group 1 states 648
+ group 2 states 8385
+ group 3 states 69004
+ checked 8556 survivors 1179 minMargin -144 byOddCoordinates [(4, 55), (6, 128), (8, 229), (10, 227), (12, 224), (14, 188), (16, 86), (18, 42)]
+(10, 16, 16) n [0, 5, 5, 11] groupSizes [1, 660, 660, 1374]
+ group 0 states 1
+ group 1 states 660
+ group 2 states 4621
+ group 3 states 37121
+ checked 4197 survivors 225 minMargin -80 byOddCoordinates [(6, 24), (8, 46), (10, 37), (12, 40), (14, 42), (16, 36)]
+(12, 12, 12) moment excluded
+(12, 12, 14) moment excluded
+(12, 12, 16) moment excluded
+(12, 12, 18) n [0, 3, 9, 9] groupSizes [1, 338, 1178, 1178]
+ group 0 states 1
+ group 1 states 338
+ group 2 states 4833
+ group 3 states 34327
+ checked 3883 survivors 190 minMargin -80 byOddCoordinates [(8, 24), (10, 104), (12, 62)]
+(12, 14, 14) moment excluded
+(12, 14, 16) moment excluded
+(14, 14, 14) moment excluded

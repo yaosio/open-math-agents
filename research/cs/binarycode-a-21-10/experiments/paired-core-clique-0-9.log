@@ -1,0 +1,10 @@
+k=0 supportOrbits=1 expanded=1 eligible=0 degreePass=0 maxCand=0 nodes=0 seconds=0.00139818
+k=1 supportOrbits=4 expanded=20 eligible=0 degreePass=0 maxCand=0 nodes=0 seconds=0.00105135
+k=2 supportOrbits=38 expanded=190 eligible=2 degreePass=2 maxCand=7 nodes=2 seconds=0.00134329
+k=3 supportOrbits=228 expanded=1140 eligible=52 degreePass=20 maxCand=10 nodes=20 seconds=0.00105559
+k=4 supportOrbits=969 expanded=4845 eligible=558 degreePass=238 maxCand=15 nodes=238 seconds=0.00186826
+k=5 supportOrbits=3104 expanded=15504 eligible=2862 degreePass=1810 maxCand=22 nodes=1813 seconds=0.00345964
+k=6 supportOrbits=7752 expanded=38760 eligible=7746 degreePass=7396 maxCand=37 nodes=7711 seconds=0.0178045
+k=7 supportOrbits=15504 expanded=77520 eligible=15504 degreePass=15502 maxCand=66 nodes=24130 seconds=0.0913222
+k=8 supportOrbits=25194 expanded=125970 eligible=25194 degreePass=25194 maxCand=149 nodes=163351 seconds=0.648747
+k=9 supportOrbits=33592 expanded=167960 eligible=33592 degreePass=33592 maxCand=293 nodes=2918026 seconds=8.06652
