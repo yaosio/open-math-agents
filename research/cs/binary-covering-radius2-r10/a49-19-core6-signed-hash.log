@@ -1,0 +1,10 @@
+0 zero 15 half 13824,18432 match 12 nodes 4460544 good 0 sec 0.461194
+1 zero 15 half 10368,13824 match 48 nodes 3345408 good 0 sec 0.307417
+2 zero 14 half 16384,24576 match 14 nodes 5947392 good 0 sec 0.597022
+3 zero 14 half 18432,18432 match 286 nodes 4460544 good 0 sec 0.757059
+4 zero 14 half 13824,18432 match 64 nodes 4460544 good 0 sec 0.461981
+5 zero 14 half 12288,13824 match 34 nodes 3345408 good 0 sec 0.429588
+6 zero 14 half 18432,18432 match 124 nodes 4460544 good 0 sec 1.044
+7 zero 14 half 18432,18432 match 282 nodes 4460544 good 0 sec 0.841464
+8 zero 14 half 16384,18432 match 56 nodes 4460544 good 0 sec 0.918276
+9 zero 14 half 16384,18432 match 70 nodes 4460544 good 0 sec 0.759966

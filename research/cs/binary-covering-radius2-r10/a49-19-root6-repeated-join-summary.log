@@ -1,0 +1,274 @@
+0 kept [] sec 0.04
+1 kept [(27, 'OPEN', 31), (29, 'OPEN', 32)] sec 0.04
+2 kept [] sec 0.06
+3 kept [] sec 0.13
+4 kept [(28, 'OPEN', 13)] sec 0.05
+5 kept [(30, 'OPEN', 11), (31, 'OPEN', 40)] sec 0.05
+6 kept [(29, 'OPEN', 18), (30, 'OPEN', 12)] sec 0.07
+7 kept [(26, 'OPEN', 21), (27, 'OPEN', 26), (30, 'OPEN', 11), (31, 'OPEN', 24)] sec 0.06
+8 kept [(25, 'OPEN', 17), (26, 'OPEN', 17)] sec 0.09
+9 kept [] sec 0.08
+10 kept [(23, 'OPEN', 133), (30, 'OPEN', 57)] sec 0.1
+11 kept [(21, 'OPEN', 12), (23, 'OPEN', 23), (29, 'OPEN', 53), (31, 'OPEN', 13)] sec 0.1
+12 kept [] sec 0.04
+13 kept [(21, 'OPEN', 11), (25, 'OPEN', 11)] sec 0.09
+14 kept [(21, 'OPEN', 11), (23, 'OPEN', 11), (24, 'OPEN', 11), (26, 'OPEN', 25)] sec 0.06
+15 kept [(30, 'OPEN', 27)] sec 0.04
+16 kept [] sec 0.04
+17 kept [] sec 0.05
+18 kept [(26, 'OPEN', 16), (28, 'OPEN', 11)] sec 0.08
+19 kept [(22, 'OPEN', 19), (30, 'OPEN', 17)] sec 0.1
+20 kept [(22, 'OPEN', 14), (23, 'OPEN', 32), (28, 'OPEN', 11), (29, 'OPEN', 22), (30, 'OPEN', 17)] sec 0.12
+21 kept [(22, 'OPEN', 16), (31, 'OPEN', 13)] sec 0.16
+22 kept [(21, 'OPEN', 17), (22, 'OPEN', 21), (28, 'OPEN', 37)] sec 0.07
+23 kept [] sec 0.07
+24 kept [(21, 'OPEN', 14), (22, 'OPEN', 14), (24, 'OPEN', 14), (27, 'OPEN', 17)] sec 0.07
+25 kept [] sec 0.05
+26 kept [(19, 'OPEN', 11), (21, 'OPEN', 17), (26, 'OPEN', 37), (28, 'OPEN', 19)] sec 0.07
+27 kept [(21, 'OPEN', 19)] sec 0.11
+28 kept [] sec 0.03
+29 kept [] sec 0.1
+30 kept [] sec 0.06
+31 kept [] sec 0.08
+32 kept [] sec 0.03
+33 kept [(14, 'OPEN', 14), (15, 'OPEN', 12), (30, 'OPEN', 50)] sec 0.05
+34 kept [] sec 0.03
+35 kept [(28, 'OPEN', 11)] sec 0.08
+36 kept [] sec 0.08
+37 kept [] sec 0.13
+38 kept [(21, 'OPEN', 17)] sec 0.11
+39 kept [(21, 'OPEN', 15), (22, 'OPEN', 13), (28, 'OPEN', 27), (31, 'OPEN', 33)] sec 0.14
+40 kept [(21, 'OPEN', 38), (22, 'OPEN', 39), (25, 'OPEN', 38), (26, 'OPEN', 38)] sec 0.09
+41 kept [] sec 0.06
+42 kept [] sec 0.06
+43 kept [] sec 0.1
+44 kept [] sec 0.31
+45 kept [] sec 0.02
+46 kept [] sec 0.03
+47 kept [(22, 'OPEN', 43), (23, 'OPEN', 30), (26, 'OPEN', 40), (27, 'OPEN', 36)] sec 0.17
+48 kept [] sec 0.06
+49 kept [(30, 'OPEN', 12), (31, 'OPEN', 20)] sec 0.11
+50 kept [(29, 'OPEN', 15), (31, 'OPEN', 13)] sec 0.07
+51 kept [(26, 'OPEN', 20), (30, 'OPEN', 12), (31, 'OPEN', 15)] sec 0.09
+52 kept [(24, 'OPEN', 12), (26, 'OPEN', 58), (27, 'OPEN', 24), (28, 'OPEN', 16), (31, 'OPEN', 41)] sec 0.11
+53 kept [(20, 'OPEN', 15), (21, 'OPEN', 12), (24, 'OPEN', 15), (25, 'OPEN', 12)] sec 0.07
+54 kept [] sec 0.11
+55 kept [] sec 0.03
+56 kept [] sec 0.14
+57 kept [] sec 0.02
+58 kept [(26, 'OPEN', 12)] sec 0.05
+59 kept [] sec 0.03
+60 kept [(24, 'OPEN', 18)] sec 0.02
+61 kept [] sec 0.08
+62 kept [(20, 'OPEN', 15), (21, 'OPEN', 12), (22, 'OPEN', 12), (23, 'OPEN', 15), (24, 'OPEN', 15), (25, 'OPEN', 15), (26, 'OPEN', 39), (27, 'OPEN', 36)] sec 0.22
+63 kept [] sec 0.05
+64 kept [(23, 'OPEN', 21), (26, 'OPEN', 24)] sec 0.07
+65 kept [(18, 'OPEN', 22), (19, 'OPEN', 22), (22, 'OPEN', 33), (23, 'OPEN', 23), (26, 'OPEN', 94), (27, 'OPEN', 21), (30, 'OPEN', 63), (31, 'OPEN', 28)] sec 0.21
+66 kept [(19, 'OPEN', 12), (28, 'OPEN', 20)] sec 0.07
+67 kept [] sec 0.1
+68 kept [] sec 0.07
+69 kept [] sec 0.15
+70 kept [(15, 'OPEN', 21), (31, 'OPEN', 17)] sec 0.08
+71 kept [(15, 'OPEN', 12)] sec 0.12
+72 kept [(15, 'OPEN', 13), (31, 'OPEN', 36)] sec 0.12
+73 kept [(14, 'OPEN', 75), (30, 'OPEN', 21)] sec 0.1
+74 kept [(27, 'OPEN', 136)] sec 1.18
+75 kept [(27, 'OPEN', 41)] sec 0.04
+76 kept [] sec 0.02
+77 kept [] sec 0.01
+78 kept [(14, 'OPEN', 71)] sec 0.02
+79 kept [] sec 0.02
+80 kept [(27, 'OPEN', 31)] sec 0.12
+81 kept [(28, 'OPEN', 12), (29, 'OPEN', 12), (30, 'OPEN', 72), (31, 'OPEN', 12)] sec 0.1
+82 kept [(26, 'OPEN', 18), (30, 'OPEN', 13)] sec 0.09
+83 kept [(24, 'OPEN', 14), (28, 'OPEN', 14)] sec 0.11
+84 kept [(28, 'OPEN', 21), (31, 'OPEN', 18)] sec 0.06
+85 kept [(26, 'OPEN', 13), (27, 'OPEN', 17), (30, 'OPEN', 13), (31, 'OPEN', 25)] sec 0.12
+86 kept [(29, 'OPEN', 13)] sec 0.07
+87 kept [(20, 'OPEN', 24), (23, 'OPEN', 24), (24, 'OPEN', 12), (27, 'OPEN', 30)] sec 0.12
+88 kept [] sec 0.04
+89 kept [(19, 'OPEN', 47), (23, 'OPEN', 13), (27, 'OPEN', 16), (31, 'OPEN', 49)] sec 0.15
+90 kept [] sec 0.08
+91 kept [(18, 'OPEN', 21), (19, 'OPEN', 29), (22, 'OPEN', 32), (23, 'OPEN', 22), (26, 'OPEN', 14), (27, 'OPEN', 15), (30, 'OPEN', 30), (31, 'OPEN', 12)] sec 0.17
+92 kept [(19, 'OPEN', 15), (23, 'OPEN', 13)] sec 0.06
+93 kept [(19, 'OPEN', 18), (23, 'OPEN', 13), (24, 'OPEN', 20), (28, 'OPEN', 13)] sec 0.12
+94 kept [(19, 'OPEN', 29), (26, 'OPEN', 18), (31, 'OPEN', 47)] sec 0.14
+95 kept [(18, 'OPEN', 12), (22, 'OPEN', 47), (26, 'OPEN', 33), (30, 'OPEN', 49)] sec 0.16
+96 kept [] sec 0.1
+97 kept [(19, 'OPEN', 30), (22, 'OPEN', 14), (24, 'OPEN', 26), (29, 'OPEN', 12)] sec 0.09
+98 kept [(19, 'OPEN', 49), (21, 'OPEN', 18), (26, 'OPEN', 41), (28, 'OPEN', 12)] sec 0.28
+99 kept [(16, 'OPEN', 15), (17, 'OPEN', 12), (19, 'OPEN', 15), (21, 'OPEN', 25), (22, 'OPEN', 15), (23, 'OPEN', 12), (24, 'OPEN', 15), (26, 'OPEN', 12), (27, 'OPEN', 12), (28, 'OPEN', 12), (29, 'OPEN', 12), (30, 'OPEN', 15)] sec 0.19
+100 kept [] sec 0.13
+101 kept [(13, 'OPEN', 12), (14, 'OPEN', 12)] sec 0.1
+102 kept [(12, 'OPEN', 23), (13, 'OPEN', 50), (14, 'OPEN', 30), (15, 'OPEN', 45), (28, 'OPEN', 24), (29, 'OPEN', 12), (30, 'OPEN', 31), (31, 'OPEN', 18)] sec 0.14
+103 kept [(13, 'OPEN', 27), (14, 'OPEN', 28), (24, 'OPEN', 12)] sec 0.08
+104 kept [(30, 'OPEN', 12)] sec 0.1
+105 kept [] sec 0.01
+106 kept [] sec 0.02
+107 kept [] sec 0.02
+108 kept [] sec 0.02
+109 kept [] sec 0.08
+110 kept [] sec 0.02
+111 kept [(25, 'OPEN', 14)] sec 0.02
+112 kept [(20, 'OPEN', 30)] sec 0.03
+113 kept [] sec 0.02
+114 kept [(23, 'OPEN', 23)] sec 0.03
+115 kept [(23, 'OPEN', 12)] sec 0.02
+116 kept [] sec 0.06
+117 kept [] sec 0.08
+118 kept [(19, 'OPEN', 35), (22, 'OPEN', 19)] sec 0.07
+119 kept [(26, 'OPEN', 12)] sec 0.05
+120 kept [(19, 'OPEN', 15), (23, 'OPEN', 12), (26, 'OPEN', 14), (30, 'OPEN', 22)] sec 0.2
+121 kept [] sec 0.03
+122 kept [(19, 'OPEN', 142), (23, 'OPEN', 24), (24, 'OPEN', 104), (28, 'OPEN', 24)] sec 0.12
+123 kept [(27, 'OPEN', 18)] sec 0.05
+124 kept [(18, 'OPEN', 12), (19, 'OPEN', 14), (22, 'OPEN', 47), (23, 'OPEN', 18), (27, 'OPEN', 16), (30, 'OPEN', 64), (31, 'OPEN', 15)] sec 0.17
+125 kept [] sec 0.03
+126 kept [(19, 'OPEN', 16), (22, 'OPEN', 39), (25, 'OPEN', 16), (28, 'OPEN', 39)] sec 0.09
+127 kept [(19, 'OPEN', 17), (26, 'OPEN', 16)] sec 0.07
+128 kept [(18, 'OPEN', 18), (19, 'OPEN', 56), (20, 'OPEN', 56), (21, 'OPEN', 23), (26, 'OPEN', 38), (27, 'OPEN', 20), (28, 'OPEN', 22), (29, 'OPEN', 63)] sec 0.23
+129 kept [(19, 'OPEN', 12), (30, 'OPEN', 15)] sec 0.05
+130 kept [(19, 'OPEN', 17), (21, 'OPEN', 12), (24, 'OPEN', 22), (30, 'OPEN', 18)] sec 0.18
+131 kept [(18, 'OPEN', 12), (19, 'OPEN', 27), (20, 'OPEN', 19), (21, 'OPEN', 41), (26, 'OPEN', 12), (27, 'OPEN', 32), (28, 'OPEN', 14), (29, 'OPEN', 12)] sec 0.16
+132 kept [(19, 'OPEN', 12), (20, 'OPEN', 17), (25, 'OPEN', 15), (30, 'OPEN', 15)] sec 0.23
+133 kept [] sec 0.04
+134 kept [] sec 0.01
+135 kept [] sec 0.06
+136 kept [(25, 'OPEN', 14)] sec 0.02
+137 kept [] sec 0.01
+138 kept [] sec 0.63
+139 kept [] sec 0.34
+140 kept [] sec 0.04
+141 kept [] sec 0.09
+142 kept [] sec 0.16
+143 kept [] sec 0.06
+144 kept [(19, 'OPEN', 12), (22, 'OPEN', 13), (25, 'OPEN', 12), (28, 'OPEN', 14)] sec 1.35
+145 kept [] sec 0.02
+146 kept [] sec 0.03
+147 kept [] sec 1.32
+148 kept [] sec 0.15
+149 kept [] sec 0.02
+150 kept [] sec 0.03
+151 kept [(16, 'OPEN', 12), (19, 'OPEN', 24), (20, 'OPEN', 16), (23, 'OPEN', 13), (25, 'OPEN', 20), (26, 'OPEN', 12), (29, 'OPEN', 28), (30, 'OPEN', 24)] sec 0.37
+152 kept [] sec 0.03
+153 kept [] sec 0.06
+154 kept [] sec 0.09
+155 kept [(30, 'OPEN', 19), (31, 'OPEN', 17)] sec 0.18
+156 kept [] sec 0.03
+157 kept [] sec 0.08
+158 kept [] sec 0.06
+159 kept [] sec 0.09
+160 kept [(24, 'OPEN', 15), (26, 'OPEN', 17), (28, 'OPEN', 15)] sec 0.12
+161 kept [(20, 'OPEN', 16), (21, 'OPEN', 17), (22, 'OPEN', 13), (23, 'OPEN', 17), (24, 'OPEN', 15), (25, 'OPEN', 13), (26, 'OPEN', 34), (27, 'OPEN', 38)] sec 0.16
+162 kept [] sec 0.14
+163 kept [] sec 0.07
+164 kept [] sec 0.06
+165 kept [] sec 0.14
+166 kept [] sec 0.05
+167 kept [(14, 'OPEN', 13), (15, 'OPEN', 14), (30, 'OPEN', 15), (31, 'OPEN', 19)] sec 0.23
+168 kept [(14, 'OPEN', 38), (15, 'OPEN', 60), (30, 'OPEN', 23)] sec 0.08
+169 kept [(14, 'OPEN', 137), (15, 'OPEN', 27), (30, 'OPEN', 16), (31, 'OPEN', 15)] sec 0.24
+170 kept [] sec 0.06
+171 kept [] sec 0.05
+172 kept [] sec 0.27
+173 kept [] sec 0.06
+174 kept [(28, 'OPEN', 16), (29, 'OPEN', 15), (30, 'OPEN', 24), (31, 'OPEN', 26)] sec 0.12
+175 kept [] sec 0.07
+176 kept [(26, 'OPEN', 21), (27, 'OPEN', 13), (30, 'OPEN', 18), (31, 'OPEN', 78)] sec 0.3
+177 kept [(25, 'OPEN', 16), (26, 'OPEN', 15), (28, 'OPEN', 13)] sec 0.11
+178 kept [(29, 'OPEN', 13)] sec 0.13
+179 kept [(20, 'OPEN', 18), (29, 'OPEN', 19)] sec 0.11
+180 kept [] sec 0.09
+181 kept [] sec 0.1
+182 kept [] sec 0.05
+183 kept [(20, 'OPEN', 23), (24, 'OPEN', 16)] sec 0.08
+184 kept [] sec 0.04
+185 kept [(31, 'OPEN', 19)] sec 0.09
+186 kept [] sec 0.14
+187 kept [(26, 'OPEN', 13), (27, 'OPEN', 13), (28, 'OPEN', 13), (29, 'OPEN', 13)] sec 0.34
+188 kept [(20, 'OPEN', 16), (28, 'OPEN', 19)] sec 0.11
+189 kept [(20, 'OPEN', 13), (23, 'OPEN', 24), (28, 'OPEN', 21), (29, 'OPEN', 20)] sec 0.22
+190 kept [(20, 'OPEN', 25), (21, 'OPEN', 13), (22, 'OPEN', 13), (23, 'OPEN', 82), (28, 'OPEN', 20), (29, 'OPEN', 13), (30, 'OPEN', 13), (31, 'OPEN', 18)] sec 0.41
+191 kept [(28, 'OPEN', 18), (29, 'OPEN', 19)] sec 0.12
+192 kept [(20, 'OPEN', 23), (23, 'OPEN', 25), (24, 'OPEN', 14), (27, 'OPEN', 30)] sec 0.12
+193 kept [(21, 'OPEN', 26), (22, 'OPEN', 26), (24, 'OPEN', 13), (27, 'OPEN', 26)] sec 0.12
+194 kept [] sec 0.09
+195 kept [(22, 'OPEN', 13), (27, 'OPEN', 14), (29, 'OPEN', 13)] sec 0.22
+196 kept [] sec 0.07
+197 kept [(19, 'OPEN', 16), (21, 'OPEN', 16), (25, 'OPEN', 27), (31, 'OPEN', 17)] sec 0.14
+198 kept [(20, 'OPEN', 16), (21, 'OPEN', 15)] sec 0.2
+199 kept [] sec 0.05
+200 kept [(17, 'OPEN', 30), (18, 'OPEN', 22), (19, 'OPEN', 33), (20, 'OPEN', 13), (21, 'OPEN', 13), (22, 'OPEN', 13), (25, 'OPEN', 14), (26, 'OPEN', 22), (27, 'OPEN', 33), (28, 'OPEN', 13), (29, 'OPEN', 13), (30, 'OPEN', 16)] sec 0.24
+201 kept [(16, 'OPEN', 82), (17, 'OPEN', 37), (18, 'OPEN', 18), (19, 'OPEN', 16), (20, 'OPEN', 13), (21, 'OPEN', 13), (22, 'OPEN', 23), (23, 'OPEN', 16), (24, 'OPEN', 13), (25, 'OPEN', 30), (26, 'OPEN', 22), (27, 'OPEN', 14), (28, 'OPEN', 19), (29, 'OPEN', 13), (30, 'OPEN', 48), (31, 'OPEN', 80)] sec 0.78
+202 kept [(17, 'OPEN', 13), (18, 'OPEN', 13), (21, 'OPEN', 15), (22, 'OPEN', 15), (24, 'OPEN', 13), (27, 'OPEN', 13), (28, 'OPEN', 18), (31, 'OPEN', 15)] sec 0.24
+203 kept [] sec 0.03
+204 kept [] sec 0.04
+205 kept [] sec 0.14
+206 kept [] sec 0.02
+207 kept [(25, 'OPEN', 22)] sec 0.05
+208 kept [] sec 0.1
+209 kept [] sec 0.11
+210 kept [] sec 0.04
+211 kept [(28, 'OPEN', 21), (31, 'OPEN', 17)] sec 0.16
+212 kept [] sec 0.11
+213 kept [(25, 'OPEN', 34)] sec 0.04
+214 kept [] sec 0.05
+215 kept [] sec 0.03
+216 kept [] sec 0.7
+217 kept [(20, 'OPEN', 13), (21, 'OPEN', 66), (22, 'OPEN', 13), (23, 'OPEN', 50), (24, 'OPEN', 15), (25, 'OPEN', 22), (26, 'OPEN', 13), (27, 'OPEN', 83)] sec 0.12
+218 kept [] sec 0.05
+219 kept [] sec 0.06
+220 kept [(18, 'OPEN', 40), (21, 'OPEN', 20), (24, 'OPEN', 17), (29, 'OPEN', 37)] sec 0.18
+221 kept [(17, 'OPEN', 16), (19, 'OPEN', 36), (21, 'OPEN', 31), (23, 'OPEN', 16), (25, 'OPEN', 13), (27, 'OPEN', 13), (29, 'OPEN', 18), (31, 'OPEN', 29)] sec 0.39
+222 kept [(16, 'OPEN', 32), (17, 'OPEN', 23), (18, 'OPEN', 20), (20, 'OPEN', 16), (21, 'OPEN', 17), (22, 'OPEN', 16), (25, 'OPEN', 24), (26, 'OPEN', 27), (27, 'OPEN', 14), (29, 'OPEN', 17), (30, 'OPEN', 15), (31, 'OPEN', 33)] sec 0.32
+223 kept [] sec 0.05
+224 kept [] sec 0.04
+225 kept [] sec 0.02
+226 kept [] sec 0.02
+227 kept [(24, 'OPEN', 27)] sec 0.03
+228 kept [] sec 0.02
+229 kept [(21, 'OPEN', 18), (23, 'OPEN', 26), (25, 'OPEN', 28), (27, 'OPEN', 39)] sec 0.18
+230 kept [] sec 0.12
+231 kept [] sec 0.05
+232 kept [] sec 0.03
+233 kept [] sec 0.07
+234 kept [(24, 'OPEN', 55)] sec 0.03
+235 kept [] sec 0.03
+236 kept [(20, 'OPEN', 16), (21, 'OPEN', 13), (22, 'OPEN', 111), (23, 'OPEN', 99), (24, 'OPEN', 69), (25, 'OPEN', 28), (26, 'OPEN', 48), (27, 'OPEN', 32)] sec 0.3
+237 kept [] sec 0.06
+238 kept [] sec 0.07
+239 kept [(18, 'OPEN', 40), (28, 'OPEN', 13)] sec 0.09
+240 kept [] sec 0.14
+241 kept [] sec 0.11
+242 kept [] sec 0.21
+243 kept [(16, 'OPEN', 21), (17, 'OPEN', 47), (18, 'OPEN', 33), (19, 'OPEN', 26), (20, 'OPEN', 20), (21, 'OPEN', 16), (22, 'OPEN', 36), (23, 'OPEN', 16), (24, 'OPEN', 13), (25, 'OPEN', 44), (26, 'OPEN', 42), (27, 'OPEN', 20), (28, 'OPEN', 15), (29, 'OPEN', 13), (30, 'OPEN', 62), (31, 'OPEN', 13)] sec 0.72
+244 kept [] sec 0.05
+245 kept [] sec 0.11
+246 kept [(13, 'OPEN', 13)] sec 0.02
+247 kept [(12, 'OPEN', 23)] sec 0.04
+248 kept [] sec 0.03
+249 kept [] sec 0.02
+250 kept [(12, 'OPEN', 23)] sec 0.08
+251 kept [(13, 'OPEN', 92)] sec 0.03
+252 kept [(12, 'OPEN', 13), (13, 'OPEN', 16), (26, 'OPEN', 195), (27, 'OPEN', 119)] sec 0.19
+253 kept [(19, 'OPEN', 29)] sec 0.07
+254 kept [] sec 0.09
+255 kept [(18, 'OPEN', 35), (24, 'OPEN', 34), (29, 'OPEN', 37)] sec 0.15
+256 kept [] sec 0.08
+257 kept [(18, 'OPEN', 13), (26, 'OPEN', 21), (29, 'OPEN', 20)] sec 0.16
+258 kept [(18, 'OPEN', 14), (22, 'OPEN', 15), (25, 'OPEN', 16), (29, 'OPEN', 21)] sec 0.18
+259 kept [(19, 'OPEN', 15), (20, 'OPEN', 19), (24, 'OPEN', 17), (29, 'OPEN', 13)] sec 0.17
+260 kept [(16, 'OPEN', 20), (17, 'OPEN', 19), (18, 'OPEN', 17), (19, 'OPEN', 15), (20, 'OPEN', 98), (21, 'OPEN', 14), (22, 'OPEN', 15), (23, 'OPEN', 24), (24, 'OPEN', 17), (25, 'OPEN', 15), (26, 'OPEN', 17), (27, 'OPEN', 15), (28, 'OPEN', 13), (29, 'OPEN', 24), (30, 'OPEN', 98), (31, 'OPEN', 14)] sec 0.89
+261 kept [(17, 'OPEN', 15), (18, 'OPEN', 27), (19, 'OPEN', 25), (20, 'OPEN', 13), (22, 'OPEN', 20), (23, 'OPEN', 15), (24, 'OPEN', 16), (25, 'OPEN', 18), (26, 'OPEN', 22), (28, 'OPEN', 20), (29, 'OPEN', 19), (31, 'OPEN', 33)] sec 0.69
+262 kept [] sec 0.32
+263 kept [(15, 'OPEN', 13), (23, 'OPEN', 41), (25, 'OPEN', 20)] sec 0.16
+264 kept [] sec 0.17
+265 kept [] sec 0.26
+266 kept [(31, 'OPEN', 29)] sec 0.25
+267 kept [] sec 0.52
+268 kept [] sec 0.14
+269 kept [] sec 0.2
+270 kept [] sec 0.19
+271 kept [(14, 'OPEN', 145), (15, 'OPEN', 18), (22, 'OPEN', 139), (23, 'OPEN', 74)] sec 0.47
+272 kept [] sec 0.05
+Counter({'NO': 1210, 'OPEN': 502}) unmarked 138
