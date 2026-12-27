@@ -1,0 +1,22 @@
+initial planes 289
+flats 100 candidates 84590 ill 56451 mass 0 old 28136 fresh 0 live 0 pool 289 robust 3 tests 313619
+flats 200 candidates 170676 ill 113891 mass 0 old 56782 fresh 0 live 0 pool 289 robust 3 tests 624786
+flats 300 candidates 363570 ill 242554 mass 0 old 121013 fresh 0 live 0 pool 289 robust 3 tests 1261977
+flats 400 candidates 423940 ill 282854 mass 0 old 141080 fresh 0 live 0 pool 289 robust 6 tests 1469341
+flats 500 candidates 429006 ill 282911 mass 0 old 146056 fresh 0 live 0 pool 289 robust 39 tests 1519897
+flats 600 candidates 434668 ill 282911 mass 0 old 151718 fresh 0 live 0 pool 289 robust 39 tests 1577674
+flats 700 candidates 441064 ill 282911 mass 0 old 158114 fresh 0 live 0 pool 289 robust 39 tests 1644591
+flats 800 candidates 469442 ill 282911 mass 0 old 186492 fresh 0 live 0 pool 289 robust 39 tests 1949969
+flats 900 candidates 470636 ill 282911 mass 0 old 187686 fresh 0 live 0 pool 289 robust 39 tests 1962427
+flats 1000 candidates 505060 ill 282911 mass 0 old 222110 fresh 0 live 0 pool 289 robust 39 tests 2329332
+flats 1100 candidates 506246 ill 282911 mass 0 old 223296 fresh 0 live 0 pool 289 robust 39 tests 2341585
+flats 1200 candidates 532134 ill 282911 mass 0 old 249184 fresh 0 live 0 pool 289 robust 39 tests 2598615
+flats 1300 candidates 652286 ill 282911 mass 0 old 369306 fresh 0 live 0 pool 289 robust 69 tests 3802879
+flats 1400 candidates 656192 ill 282911 mass 0 old 373212 fresh 0 live 0 pool 289 robust 69 tests 3842799
+flats 1500 candidates 672724 ill 282911 mass 0 old 389735 fresh 0 live 0 pool 289 robust 78 tests 4005752
+flats 1600 candidates 673578 ill 282911 mass 0 old 390589 fresh 0 live 0 pool 289 robust 78 tests 4014361
+flats 1700 candidates 674362 ill 282911 mass 0 old 391330 fresh 1 live 0 pool 1060 robust 120 tests 4022520
+flats 1800 candidates 675126 ill 282911 mass 0 old 392082 fresh 1 live 0 pool 1060 robust 132 tests 4030311
+flats 1900 candidates 683128 ill 282911 mass 0 old 400084 fresh 1 live 0 pool 1060 robust 132 tests 4113964
+flats 2000 candidates 684144 ill 282911 mass 0 old 401100 fresh 1 live 0 pool 1060 robust 132 tests 4126296
+DONE flats 2067 candidates 698237 ill 282911 mass 0 old 415193 fresh 1 live 0 pool 1060 robust 132 tests 4277456
