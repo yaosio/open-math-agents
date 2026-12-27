@@ -1,0 +1,17 @@
+20000 graph types, raw 2242813 remaining 157218 sec 0.492618
+40000 graph types, raw 4323024 remaining 328843 sec 1.10039
+60000 graph types, raw 6317455 remaining 492377 sec 1.68356
+80000 graph types, raw 8356353 remaining 674036 sec 2.3453
+100000 graph types, raw 10396475 remaining 844062 sec 2.94552
+120000 graph types, raw 12439154 remaining 1017435 sec 3.51756
+140000 graph types, raw 14514566 remaining 1193351 sec 4.0716
+160000 graph types, raw 16629217 remaining 1359896 sec 4.59133
+graphs 164371 with remaining placement 125505 raw 17133361 rank 10400389 gauss 1400391 norm 1400373 direct checks 870223 sec 4.70876
+base rank 16 graphs 118
+base rank 18 graphs 7716
+base rank 20 graphs 98867
+base rank 22 graphs 57670
+updated rank 14 placements 4
+updated rank 16 placements 2750
+updated rank 18 placements 527414
+updated rank 20 placements 870205

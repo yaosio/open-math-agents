@@ -1,0 +1,1 @@
+Reassemble `cat t10-r1-p29-unbal-certs.tar.xz.part* > t10-r1-p29-unbal-certs.tar.xz`. SHA256 d7a9177d01fc953b06730f2b0abf684b84b116fc976340758a2507b09d24c565. Contains 6739 exact LP separators on expanded cap12 residual patterns and independent logs; base graph coverage in t10-r1-p29-q15-certs archive. See notes/T10-R1-P29-Q15.md. All q13..15 no-d12 shapes excluded; not global.
