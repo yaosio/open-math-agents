@@ -49,3 +49,6 @@ The r7/6/3 histogram is now excluded by tight-energy quotient constraints and se
 
 ## 02:29 UTC S34 entirely excluded
 See a49-18-nonzero-S34-final.md. Last histogram closes by tight-energy quotient (Sidon) and a short mod8 contradiction (shared plane); independent exact rank5 replay passed. Only S18/22/26/30 nonzero centroid remain.
+
+## 02:36 UTC S30 all r7 cases excluded
+S30 27→16 remaining histograms by slack-budget Fourier and simplex refinement; exact independent quotient replays and final small 322-placement check. See a49-18-nonzero-S30-X7.md. General E98 large-intersection lemma also removes r7 in other support sizes.

@@ -1,0 +1,9 @@
+8 9 [(1, 1), (1, 2)] e0 28 placements 210 min e 33 valid 0
+8 8 [(0, 1), (1, 1)] e0 28 placements 56 min e 30 valid 0
+8 8 [(1, 0), (1, 1)] e0 28 placements 56 min e 30 valid 0
+8 8 [(1, 1)] e0 29 placements 0 min e 1000 valid 0
+8 8 [(1, 1)] e0 29 placements 0 min e 1000 valid 0
+9 7 [(2, 0)] e0 28 placements 0 min e 1000 valid 0
+10 7 [(3, 0)] e0 30 placements 0 min e 1000 valid 0
+8 8 [(1, 1)] e0 29 placements 0 min e 1000 valid 0
+PASS
