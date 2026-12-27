@@ -1,0 +1,25 @@
+# In the 18/31 split, B18 has no affine plane: it is Sidon
+
+Prerequisites: global Walsh cap13, 18/31 cut, a49-18-universal-four-flat6.md (every affine4-flat contains <=6 B; every internal direction multiplicity <=2), and the 105 exact 16-cell quotient profiles. This is a structural theorem for this split, not global resolution.
+
+Assume B contains affine plane P; translate it to linear 2-space L. No other L-fibre can contain 2 B points (for each nonzero direction in L, the two pairs within P saturate the multiplicity cap). Thus B projects modulo L to weight4 at zero and 14 distinct nonzero labels S in F2^7. S is sum-free: three distinct S with x+y+z=0 would give seven B in the 4-flat above their 2-space.
+
+S contains an affine plane Q: the maximum Sidon set size in F2^7 is 12, by Czerwinski and Pott (2024), Table 2, https://doi.org/10.3934/amc.2023054 (primary paper). Indeed S has 14 points. Its affine plane spans a 3-space because S is sum-free and excludes 0; it contains exactly four S points since a sum-free subset of F2^3 has size at most4 (translate by any member to get disjoint equal-sized sets). Quotienting by this 3-space in F2^7 gives a 16-cell B-profile of root mass8 (4+4) and ten other columns. It must be one of the 18 actual-root8 allowed orbits of the earlier 105-orbit catalogue (the 19th allowed orbit has root9 and is not applicable).
+
+## Complete restricted S enumeration
+
+Normalize Q={4,5,6,7} in the root 3-space W. Each exterior fibre at a given 4D quotient label is a subset of one of the two cosets of H={0,1,2,3} in W: two points in different H-cosets would have difference in Q, violating sum-freeness. Normalize each of the four independent external label fibres to contain the lift with W-coordinate0; a shear of the form (w,v)->(w+f(v),v), fixing W pointwise, realizes this simultaneously. Every one of the 18 allowed root8 representatives contains labels 1,2,4,8. For a fibre of mass m, there are 2*C(4,m) choices, or C(3,m-1) for a normalized basis fibre. Exact total 131,484 normalized assignments.
+
+For each, test sum-free property; find every plane of S and check that the 16-cell quotient B-profile lies in the allowed GL4 orbit set. a49_B18_plane_S.cpp independently replayed by a49_B18_plane_S_independent.cpp using Gaussian elimination and pair-sum collision planes instead of independent-basis quotient and triple enumeration. Both produce identical survivor list of 249 normalized configurations.
+
+For each of these, use the complete table of feasible T populations for every plane quotient of S. Normalize odd T's centroid to zero once, independently of B. A GL4 map transports each table to the actual quotient coordinates; its Walsh coefficients constrain the common T spectrum in F2^7 on the annihilator of the plane's span. Exact join (arc consistency then MRV) leaves 93 configurations. Independent join without arc consistency and with reverse MRV tie order produces precisely the same 93. These are only compatible projected spectra; no full cover is claimed.
+
+## Final contradiction, analytic
+
+Among the 93 surviving S: 90 have unordered pair-direction histogram {1:46,2:20,5:1}; 3 have {2:42,7:1}. In particular each S has exactly one direction of multiplicity greater than two, and its multiplicity is 5 or 7. This universal necessary property applies to the projection around **any** physical B plane.
+
+Take the high direction d in S. Each of its t>=5 pairs in S lifts to a pair in B, with actual difference one of the four lifts of d modulo L. By pigeonhole, two pairs share a direction g; multiplicity<=2 says exactly two. Their four endpoints form a second plane P' in B, disjoint from P. Its 2-space L' has trivial intersection with L, because its image modulo L is the 2-space of the S plane formed by the two d-pairs (d and the difference of their starting points are independent in F2^7).
+
+Now project B modulo L', centered at P'. The first plane P projects injectively to a plane in the new singleton set S', thus every nonzero direction in the injective image of L has at least two S'-pairs. The remaining t-2>=3 d-pairs of S lift to B pairs outside P' (the d-pairs form a matching) and their projected differences in S' lie in the image of L, since g lies in L' and all their actual differences differ from g by an L-element. They are nonzero because g already has two pairs; no one of these directions can receive more than two additional pairs, because the map from the other three lifts of d to the three nonzero images of L is injective and every B difference multiplicity<=2. Thus at least TWO directions in S' now have pair multiplicity >=3. Contradiction to universal one-high-direction property. Hence B cannot contain a plane, i.e. it is a Sidon set.
+
+A separate direct lift enumeration corroborates the analytic finish (93*4^7=1,523,712 normalized B lifts, 871,560 pass pair-multiplicity and disjoint-plane tests, zero pass required pair profile for all B plane quotients). This exhaustive lift is not needed for the proof. Scripts and exact outputs archived. Global l2(10,2) remains 48–50. 
