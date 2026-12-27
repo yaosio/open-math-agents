@@ -1,0 +1,8 @@
+m=4 bottom=233776 secondBad=130744 furtherLowSolved=124501 top=2338 other=3905
+m=5 bottom=314185 secondBad=136143 furtherLowSolved=134306 top=927 other=910
+m=10 bottom=59169 secondBad=13856 furtherLowSolved=13853 top=1 other=2
+m=15 bottom=31455 secondBad=2803 furtherLowSolved=2803 top=0 other=0
+m=20 bottom=10063 secondBad=546 furtherLowSolved=546 top=0 other=0
+m=25 bottom=6501 secondBad=114 furtherLowSolved=114 top=0 other=0
+m=30 bottom=350 secondBad=2 furtherLowSolved=2 top=0 other=0
+N=1000000 B=98866 bottom=1626517 secondBad=515360 secondSolved=1111157 furtherLowSolved=506778 top=3543 other=5039 checks=59985 sieveSeconds=0.000471037 scanSeconds=0.0128435

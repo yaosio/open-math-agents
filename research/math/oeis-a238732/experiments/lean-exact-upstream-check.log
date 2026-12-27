@@ -1,0 +1,6 @@
+/workspace/scratch/dafcb3ee3e4b/prime-square-bands/official-lean/OMAStatements/S_oeis_a238732.lean:24:8: warning: declaration uses `sorry`
+'OMA.R_oeis_a238732_R1_H2_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.882s
+user	0m4.245s
+sys	0m1.488s

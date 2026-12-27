@@ -1,0 +1,6 @@
+m=60 bottom=5336800689 secondBad=72036555 furtherLowSolved=72036555 top=0 other=0
+m=65 bottom=10015448983 secondBad=91469085 furtherLowSolved=91469085 top=0 other=0
+m=70 bottom=3112715062 secondBad=20572407 furtherLowSolved=20572407 top=0 other=0
+m=75 bottom=3305272321 secondBad=14818070 furtherLowSolved=14818070 top=0 other=0
+m=79 bottom=4425774789 secondBad=15286565 furtherLowSolved=15286565 top=0 other=0
+N=2400000000000 B=247852279 bottom=125375003463 secondBad=1069593901 secondSolved=124305409562 furtherLowSolved=1069593901 top=0 other=0 checks=1069593901 sieveSeconds=2.2922 scanSeconds=47.3989

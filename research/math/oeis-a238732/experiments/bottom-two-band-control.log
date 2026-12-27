@@ -1,0 +1,12 @@
+m=50 bottom=1337559 secondBad=10078 thirdSolved=4125 top=5920 other=33
+m=55 bottom=1345489 secondBad=6227 thirdSolved=2343 top=3881 other=3
+m=60 bottom=249877 secondBad=695 thirdSolved=201 top=493 other=1
+m=65 bottom=417374 secondBad=788 thirdSolved=283 top=505 other=0
+m=70 bottom=111837 secondBad=114 thirdSolved=38 top=76 other=0
+m=75 bottom=114702 secondBad=81 thirdSolved=23 top=58 other=0
+m=80 bottom=53865 secondBad=16 thirdSolved=0 top=16 other=0
+m=85 bottom=70044 secondBad=6 thirdSolved=0 top=6 other=0
+m=90 bottom=15955 secondBad=4 thirdSolved=0 top=4 other=0
+m=95 bottom=32070 secondBad=0 thirdSolved=0 top=0 other=0
+m=99 bottom=17859 secondBad=0 thirdSolved=0 top=0 other=0
+N=1000000000 B=1258776 bottom=17984063 secondBad=74351 secondSolved=17909712 thirdSolved=28478 top=45777 other=96 checks=74351 sieveSeconds=0.00847773 scanSeconds=0.0880843

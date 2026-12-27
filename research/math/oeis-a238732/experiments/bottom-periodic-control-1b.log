@@ -1,0 +1,12 @@
+m=50 n_candidates=1337559
+m=55 n_candidates=1345489
+m=60 n_candidates=249877
+m=65 n_candidates=417374
+m=70 n_candidates=111837
+m=75 n_candidates=114702
+m=80 n_candidates=53865
+m=85 n_candidates=70044
+m=90 n_candidates=15955
+m=95 n_candidates=32070
+m=99 n_candidates=17859
+N=1000000000 B=629387 total=17984063 top=17947104 other=36959 intervalChecks=3559490 topChecks=3551873 otherChecks=7617 seconds=6.20266
