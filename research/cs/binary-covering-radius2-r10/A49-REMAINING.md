@@ -52,3 +52,9 @@ See a49-18-nonzero-S34-final.md. Last histogram closes by tight-energy quotient 
 
 ## 02:36 UTC S30 all r7 cases excluded
 S30 27→16 remaining histograms by slack-budget Fourier and simplex refinement; exact independent quotient replays and final small 322-placement check. See a49-18-nonzero-S30-X7.md. General E98 large-intersection lemma also removes r7 in other support sizes.
+
+## 02:40 UTC S30 now 12 histograms
+Shared-plane Fourier quotient and refinement eliminate four more complete histograms and two partial cases. a49-18-nonzero-S30-four-heavy.md and a49-18-nonzero-S30-shared-plane-extensions.md.
+
+## 02:45 UTC S30 now 10 histograms
+Tight low-slack X6 quotient/extension theorem and heavy graph degrees exclude r6,6,5,3,3 and r6,5,5,4,3. See a49-18-S30-X6-low-slack.md.
