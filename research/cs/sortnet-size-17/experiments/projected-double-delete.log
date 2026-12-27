@@ -1,0 +1,17 @@
+BEST 1020 seed=data/projected/projected-72-000.txt deletions=0,1 sec=0.0559497
+BEST 354 seed=data/projected/projected-72-000.txt deletions=0,2 sec=0.0782147
+BEST 326 seed=data/projected/projected-72-000.txt deletions=0,6 sec=0.118934
+BEST 225 seed=data/projected/projected-72-000.txt deletions=0,11 sec=0.144303
+BEST 207 seed=data/projected/projected-72-000.txt deletions=0,19 sec=0.170056
+BEST 119 seed=data/projected/projected-72-000.txt deletions=0,69 sec=0.193917
+BEST 88 seed=data/projected/projected-72-000.txt deletions=19,69 sec=0.786002
+BEST 61 seed=data/projected/projected-72-000.txt deletions=69,70 sec=2.32884
+file=data/projected/projected-72-000.txt best=61 cumulative_trials=2556 sec=2.35653
+file=data/projected/projected-72-001.txt best=98 cumulative_trials=5112 sec=4.55729
+file=data/projected/projected-72-002.txt best=61 cumulative_trials=7668 sec=6.49715
+file=data/projected/projected-72-003.txt best=98 cumulative_trials=10224 sec=8.48832
+file=data/projected/projected-72-004.txt best=61 cumulative_trials=12780 sec=10.4557
+file=data/projected/projected-72-005.txt best=98 cumulative_trials=15336 sec=12.8158
+file=data/projected/projected-72-006.txt best=61 cumulative_trials=17892 sec=15.1821
+file=data/projected/projected-72-007.txt best=98 cumulative_trials=20448 sec=17.3294
+DONE trials=20448 best=61
