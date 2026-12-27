@@ -1,0 +1,14 @@
+PASS radical cells 526 excluded 168
+PASS onecoset cells 644 excluded 277
+PASS exterior-algebra kernel and image
+D77 surviving spectral+radical cases 18 spectra 9 occupancy types Counter({(10, 10, 12, 18): 9, (10, 10, 10, 20): 9})
+PASS all D77 final block spectra 18 exact duals; D77 eliminated
+PASS D71 initial 215 excluded 130
+PASS trivial D71 4
+PASS dimension and block tests 3932 excluded 3865
+PASS P0 Fourier 67 structural 26 dual 20
+PASS small rank-two cells
+PASS phase profiles 5712 excluded 5710
+PASS final phase [71, 188, -6, 4, [1, 5, 5]] 133 missing required groups [2, 13, 15]
+PASS final phase [71, 192, -4, 3, [1, 5, 5]] 133 missing required groups [2, 13, 15]
+D71 eliminated
