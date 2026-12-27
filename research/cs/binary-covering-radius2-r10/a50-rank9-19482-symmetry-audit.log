@@ -1,0 +1,4 @@
+T0 [0, 1, 4, 8, 15, 16, 17, 56, 63] outside [None, 0, 2, 32, 0, 34, 0, 4] affine automorphisms 1152 extensions 768
+orbits [(0,), (1, 6, 7), (2, 3, 4, 5)]
+sep 6 ->1 basis images [17, 4, 8, 63, 1, 15] a 0 M [0, 7, 2, 5, 3, 4, 1, 6] S [4, 32, 32]
+sep 7 ->1 basis images [1, 4, 8, 15, 17, 63] a 0 M [0, 7, 2, 5, 4, 3, 6, 1] S [4, 0, 0]

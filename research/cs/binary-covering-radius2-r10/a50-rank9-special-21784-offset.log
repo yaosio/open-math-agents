@@ -1,0 +1,20 @@
+HIST 3 4 5 4 7 4 3 4 
+FOURIERNO
+HIST 3 4 6 4 6 4 3 4 
+FOURIERNO
+HIST 4 4 4 4 4 4 4 6 
+result NO dom 84 nodes 481 leaves 0 extra 0 sec 0.0757092
+HIST 4 4 4 4 4 4 5 5 
+result NO dom 76 nodes 487 leaves 0 extra 0 sec 0.0281024
+HIST 4 4 4 4 4 5 4 5 
+result NO dom 201 nodes 487 leaves 0 extra 0 sec 0.194501
+HIST 4 4 4 4 4 5 5 4 
+result NO dom 76 nodes 483 leaves 0 extra 0 sec 0.0354291
+HIST 4 4 4 5 4 4 4 5 
+result NO dom 201 nodes 549 leaves 0 extra 0 sec 0.0840938
+HIST 4 4 4 5 4 4 5 4 
+result NO dom 76 nodes 489 leaves 0 extra 0 sec 0.0336466
+HIST 4 4 4 5 4 5 4 4 
+result NO dom 201 nodes 609 leaves 0 extra 0 sec 0.0945093
+HIST 4 4 4 5 5 4 4 4 
+result NO dom 76 nodes 489 leaves 0 extra 0 sec 0.0290062
