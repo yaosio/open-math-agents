@@ -1,0 +1,2 @@
+profiles after histogram matching 9012
+canonical 36 types Counter({(6, 7, 22, 0, False): 9, (6, 7, 23, 2, False): 5, (7, 6, 20, 4, True): 3, (6, 6, 22, 0, False): 3, (6, 6, 20, 2, True): 2, (6, 6, 22, 2, False): 2, (6, 6, 20, 0, True): 1, (6, 6, 23, 2, False): 1, (7, 6, 21, 4, True): 1, (6, 7, 22, 1, False): 1, (6, 7, 22, 0, True): 1, (6, 6, 20, 0, False): 1, (6, 6, 22, 1, False): 1, (6, 7, 20, 0, True): 1, (6, 7, 22, 2, False): 1, (6, 7, 21, 4, True): 1, (7, 6, 23, 0, False): 1, (6, 6, 22, 0, True): 1})

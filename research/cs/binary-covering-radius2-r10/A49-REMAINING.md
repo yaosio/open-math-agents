@@ -73,3 +73,6 @@ All size6 intersections at E≤110 are simplex (rank≤4 contradicted by each ra
 
 ## 03:32 UTC S30 five histograms
 At energy≤110 any X6 span excess≤23. At energy98 span mass23 forces a three-r3 triangle; two such r6 centers would coincide. Thus [6,6,4,3,3,3] removed; E98 S30 with≤1 r3 cap22. a49-18-X6-L24-slack.md.
+
+## 03:37 UTC S30 fully excluded
+The final three E102 histograms collapse to 36 quotient classes and all fail exact child refinement/Plotkin geometry. See a49-18-nonzero-S30-final.md. Only S18/S22/S26 remain in nonzero-centroid 18/31.
