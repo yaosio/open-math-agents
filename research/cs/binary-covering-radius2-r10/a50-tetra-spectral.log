@@ -1,0 +1,22 @@
+11 0 types 63 integer True nonzero 26
+11 1 types 129 MILP 1
+10 0 types 69 MILP 1
+10 1 types 145 MILP 1
+9 0 types 73 MILP 1
+9 1 types 153 MILP 1
+8 0 types 68 MILP 1
+8 1 types 143 MILP 1
+7 0 types 62 integer True nonzero 20
+7 1 types 131 MILP 1
+6 0 types 56 MILP 1
+6 1 types 118 integer True nonzero 32
+5 0 types 48 integer True nonzero 11
+5 1 types 102 MILP 1
+4 0 types 40 integer True nonzero 16
+4 1 types 85 MILP 1
+3 0 types 32 integer True nonzero 11
+3 1 types 68 MILP 1
+2 0 types 24 integer True nonzero 17
+2 1 types 51 MILP 1
+1 0 types 16 integer True nonzero 7
+1 1 types 34 integer True nonzero 15

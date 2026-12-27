@@ -1,0 +1,17 @@
+# Tetrahedral quotient: exact binary-tag lift and pilot searches
+
+This follows the universal unique tetrahedron theorem. It is a necessary-condition search, not an unrestricted exclusion.
+
+Normalize the root tetrahedron in H=F2^3, and let h be its missing direction. Each occupied nonroot fibre has a tag in K=H/<h>=F2^2; double fibres have the same tag for both points. For a quotient direction q among singleton labels, its root pairs occupy one point per K-tag, so the remaining fibre pairs must supply all four K-tags (each pair supplies at most one missing point). For an unoccupied q, a singleton-singleton pair contributes one point at its XOR tag, while a pair involving a double contributes up to two; each K-tag must receive weighted count >=2. Double-fibre q is already covered by root pairs.
+
+Consequently a single bit of the tag must split each singleton q's nonroot pairs into two groups of size >=2, and each empty q's weighted pairs into two groups of weight >=4. If the singleton q has exactly four nonroot pairs, their tag XOR is zero. For an empty q of total weight eight, the singleton-pair tag XOR is zero (the double-involving pairs contribute even weight); if all four pairs involve doubles their XOR is zero instead. These impose homogeneous linear equations on each tag bit. The quotient-affine shear gauge fixes seven independent label tags without changing the root or any coverage condition. Enumerate the remaining GF(2) nullspace, reject unbalanced assignments, and require both bit assignments and their XOR to be valid before checking each of four tags.
+
+For a fixed first bit, a tighter affine linear system for a second bit follows separately for each half of the tag. In a singleton direction, exactly two pairs in a half must have opposite second bits. In an empty direction, two double-involving pairs with at most one ordinary pair must have opposite second bits; one double-involving pair and two ordinary pairs must have opposite second bits on both ordinary pairs; four ordinary pairs require XOR zero. Gaussian elimination can give a direct 0=1 contradiction. After this, enumerate remaining free bits and check coverage of all four tags. This ignores the last physical h-bit, so passing is only necessary.
+
+## Pilot
+
+For the verified seven-hole near basis, 35,792 tetrahedral direction spaces were checked. Exactly 192 capacity-compatible profiles (one affine orbit, t=1) survived. Its representative admits four first-bit assignments modulo shear; no pair forms a legal two-bit tag assignment. It also violates the universal Walsh cap (three coefficients equal18). Exact direct occupancy transfers up to radius2 and radius3 produced no profile with both quotient capacity and cap16; radius3 checked 1,887,520 leaves with bound, closest deficit2. The transfer search permits t=0 as a safe relaxation (not a valid candidate). These are scoped searches around the representative, not all quotient configurations.
+
+A separate annealing pilot found 97 capacity/Walsh-compatible profiles, all first-bit infeasible (including 45 t=0 relaxations). This demonstrates the tag constraints are substantial, not that all profiles fail. A direct one-bit annealing pilot did not improve the exact seed's composite deficit3. Avoid long unstructured searches unless a new structural cut makes them productive.
+
+Reproduce with a50_tetra_near_capacity.cpp, a50_tetra_profile_repair_pruned.cpp, a50_tetra_tags.py, a50_tetra_secondbit.py, and the supplied profile tables and logs.
