@@ -1,0 +1,10 @@
+2 max square -1 witness None feasible count patterns 0
+3 max square 404 witness (0, 101, [0, 101]) feasible count patterns 34
+4 max square 506 witness (0, 50, [0, 50, 34]) feasible count patterns 1012
+5 max square 794 witness (48, 2, [0, 2, 2, 48]) feasible count patterns 1012
+6 max square 962 witness (12, 38, [12, 0, 0, 0, 38]) feasible count patterns 1012
+7 max square 962 witness (12, 38, [12, 0, 0, 0, 38, 0]) feasible count patterns 1012
+8 max square 1256 witness (48, 2, [23, 2, 0, 0, 0, 0, 25]) feasible count patterns 1012
+9 max square 1382 witness (30, 23, [30, 2, 0, 0, 0, 0, 0, 21]) feasible count patterns 1012
+10 max square 1418 witness (45, 5, [45, 0, 0, 0, 0, 0, 0, 5, 13]) feasible count patterns 1012
+11 max square 1700 witness (48, 2, [32, 1, 0, 0, 0, 0, 0, 1, 0, 16]) feasible count patterns 1012
