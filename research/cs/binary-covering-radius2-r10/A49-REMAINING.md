@@ -43,3 +43,6 @@ Exact energy98 forces r9 simplex or impossible r10; rank8 simplex forces 12/19 i
 
 ## 02:24 UTC general 18/31 cross multiplicity cap7
 Every r≥8 ruled out under global Walsh cap13, independent of parity histogram. See a49-18-nonzero-S34-rank.md: X8 ranks5/6 exact quotient obstructions, rank7 simplex 13 root profiles all fail eight omitted-vertex refinements (independent C++ replay 0.070s). X9 entails S38, X10 excess>46. Still need the smaller multiplicities.
+
+## 02:26 UTC S34 narrowed to one histogram
+The r7/6/3 histogram is now excluded by tight-energy quotient constraints and seven-point simplex parity/geometry; a49-18-nonzero-S34-X7.md. Only r6,6,4,4 plus30 r2 remains for S34.
