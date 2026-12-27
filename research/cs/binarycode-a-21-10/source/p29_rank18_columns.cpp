@@ -1,0 +1,48 @@
+// p29 with exactly nine d14 edges: all singleton columns have weight10
+// after complementing. For full mod2 Gram rank, each column dual is q-isotropic
+// and pairs of distinct coordinate duals have symplectic pairing 1.
+#include <bits/stdc++.h>
+using namespace std; using U=uint32_t;using LL=uint64_t;
+int n=21;U full=(1u<<21)-1,mask20=(1u<<20)-1;vector<U> adj,K,invK,cycles,W,basis,rad,COLS;U qm;long long nodes;int cap;vector<vector<int>> compat;
+int parity(U v){return __builtin_parity(v);}
+int bil(U x,U y){int r=0;for(U t=x;t;t&=t-1)r^=parity(K[__builtin_ctz(t)]&y);return r;}
+int quad(U x){int r=parity(x&qm);for(U t=x;t;t&=t-1){int j=__builtin_ctz(t);r^=parity(K[j]&t&~(1u<<j));}return r;}
+pair<int,int> arf(){basis.clear();rad.clear();vector<U> b;for(int i=0;i<20;i++)b.push_back(1u<<i);int r=0,a=0;while(!b.empty()){int i=-1,j=-1;for(int x=0;x<(int)b.size()&&i<0;x++)for(int y=x+1;y<(int)b.size();y++)if(bil(b[x],b[y])){i=x;j=y;break;}if(i<0){rad=b;break;}U u=b[i],v=b[j];basis.push_back(u);basis.push_back(v);a^=quad(u)&quad(v);vector<U> next;for(int x=0;x<(int)b.size();x++)if(x!=i&&x!=j){U z=b[x];if(bil(z,v))z^=u;if(bil(z,u))z^=v;next.push_back(z);}b=move(next);r+=2;}return {r,a};}
+void invert(){vector<LL>M;for(int i=0;i<20;i++)M.push_back(K[i]|(1ull<<(20+i)));for(int i=0;i<20;i++){int j=i;while(j<20&&!(M[j]>>i&1))j++;assert(j<20);swap(M[i],M[j]);for(j=0;j<20;j++)if(j!=i&&(M[j]>>i&1))M[j]^=M[i];}invK.clear();for(int i=0;i<20;i++){assert((M[i]&mask20)==(1u<<i));invK.push_back(M[i]>>20);}}
+U solve(U c){U v=0;for(int i=0;i<20;i++)if(parity(invK[i]&c))v|=1u<<i;return v;}
+bool put(U &yes,U &no,U a,U b){if((a&no)||(b&yes)||(a&b))return false;yes|=a;no|=b;return true;}
+bool prop(U&yes,U&no){for(;;){U old=yes|no;for(int j=0;j<n;j++)if(__builtin_popcount(adj[j])>=3){U bit=1u<<j,ne=adj[j];int y=__builtin_popcount(ne&yes),z=__builtin_popcount(ne&no);if(y>=2&&!put(yes,no,0,bit))return false;if(z>=2&&!put(yes,no,bit,0))return false;if((bit&yes)&&y>=1&&!put(yes,no,0,ne&~(yes|no)))return false;if((bit&no)&&z>=1&&!put(yes,no,ne&~(yes|no),0))return false;}for(U c:cycles){int y=__builtin_popcount(c&yes),z=__builtin_popcount(c&no);if(y>4||z>4)return false;U rest=c&~(yes|no);if(y==4)no|=rest;if(z==4)yes|=rest;}if((yes|no)==old)return true;}}
+void patterns(U yes,U no){if(!prop(yes,no))return;int y=__builtin_popcount(yes),z=__builtin_popcount(no);if(y>11||z>11)return;if((yes|no)==full){U c=y==10?yes:full^yes;assert(__builtin_popcount(c)==10);COLS.push_back(c&mask20);return;}int score=-1,best=-1;for(U w=full&~(yes|no);w;w&=w-1){int j=__builtin_ctz(w);int s=__builtin_popcount(adj[j]&(yes|no))*10+__builtin_popcount(adj[j]);if(s>score)score=s,best=j;}U b=1u<<best;patterns(yes|b,no);patterns(yes,no|b);}
+void path(int r,int v,int len,U s){if(len==7){if(adj[v]>>r&1)cycles.push_back(s);return;}for(U t=adj[v]&~s;t;t&=t-1){int j=__builtin_ctz(t);if(j>r)path(r,j,len+1,s|(1u<<j));}}
+// Exact clique decision with greedy coloring upper bound.
+bool clique(vector<int> P,int need){nodes++;if((int)P.size()<need)return false;if(need<=1)return !P.empty();vector<int>order,bound;int col=0;while(!P.empty()){col++;vector<int>ind,rest;for(int v:P){bool yes=true;for(int u:ind)if(compat[v][u]){yes=false;break;}if(yes){ind.push_back(v);order.push_back(v);bound.push_back(col);}else rest.push_back(v);}P.swap(rest);}for(int i=order.size()-1;i>=0;i--){if(bound[i]<need)return false;int v=order[i];vector<int>next;for(int j=0;j<i;j++)if(compat[v][order[j]])next.push_back(order[j]);if(clique(next,need-1))return true;}return false;}
+
+U sw(U v){return ((v&0x55555u)<<1)|((v&0xAAAAAu)>>1);}
+int qs(U v,U q){return parity(v&q)^parity((v&(v>>1))&0x55555u);}
+bool lift_test(U q,vector<U>&V){
+ sort(V.begin(),V.end());V.erase(unique(V.begin(),V.end()),V.end());int m=V.size();compat.assign(m,vector<int>(m));vector<int>P;
+ for(int i=0;i<m;i++){U c=sw(V[i]);for(int j=i+1;j<m;j++)compat[i][j]=compat[j][i]=parity(c&V[j]);P.push_back(i);}
+ bool change=true;while(change){change=false;vector<int>keep;for(int i:P){int d=0;for(int j:P)d+=compat[i][j];if(d>=20)keep.push_back(i);else change=true;}P.swap(keep);}if(P.size()<21)return false;
+ return clique(P,21);
+}
+bool test18(int a,long long&sumPat,long long&tests){
+ assert(rad.size()==2&&basis.size()==18);U q=0;for(int i=0;i<18;i++)if(quad(basis[i]))q|=1u<<i;
+ vector<pair<U,U>> base;for(U c:COLS){U z=0;for(int j=0;j<18;j++)if(parity(c&basis[j]))z|=1u<<(j^1);base.push_back({c,z});}
+ int diff=1^a;
+ // Image dimension 18: entire radical is kernel, both q=0.
+ if(!quad(rad[0])&&!quad(rad[1])){U Q=q|(diff?3u<<18:0);vector<U>V;
+  for(auto [c,z]:base)if(!parity(c&rad[0])&&!parity(c&rad[1]))for(U w=0;w<4;w++){U v=z|(w<<18);if(!qs(v,Q))V.push_back(v);}
+  tests++;sumPat+=V.size();if(lift_test(Q,V))return true;
+ }
+ // Image dimension19: kernel any one-dimensional q-zero subspace of radical.
+ for(int k=1;k<=3;k++){U N=(k&1?rad[0]:0)^(k&2?rad[1]:0);if(quad(N))continue;U A=(k==1?rad[1]:rad[0]);int qa=quad(A);if(!qa&&diff)continue;int qb=qa?diff:0;U Q=q|(qa<<18)|(qb<<19);vector<U>V;
+  for(auto [c,z]:base)if(!parity(c&N)){U t=z|(parity(c&A)<<19);for(U j=0;j<2;j++){U v=t|(j<<18);if(!qs(v,Q))V.push_back(v);}}
+  tests++;sumPat+=V.size();if(lift_test(Q,V))return true;
+ }
+ return false;
+}
+int main(int argc,char**argv){ifstream f(argv[1]);ofstream out(argv[2]);string l;int idx=0,lim=argc>3?atoi(argv[3]):INT_MAX;map<string,long long> count;map<int,long long> ranks;long long sumPat=0,sumNodes=0,tests=0;auto start=chrono::steady_clock::now();while(idx<lim&&f>>l){n=l[0]-63;assert(n==21);adj.assign(n,0);int k=0;for(int j=1;j<n;j++)for(int i=0;i<j;i++,k++)if((l[1+k/6]-63)>>(5-k%6)&1){adj[i]|=1u<<j;adj[j]|=1u<<i;}U deg=0;for(int i=0;i<n;i++)if(parity(adj[i]))deg|=1u<<i;K.assign(20,0);qm=(~deg)&mask20;for(int i=0;i<20;i++)for(int j=0;j<20;j++)if(i!=j&&(1^((deg>>i)&1)^((deg>>j)&1)^((adj[i]>>j)&1)))K[i]|=1u<<j;
+ auto [r,a]=arf();ranks[r]++;if(r!=18){count["skip"]++;}else{cycles.clear();for(int i=0;i<n;i++)path(i,i,1,1u<<i);sort(cycles.begin(),cycles.end());cycles.erase(unique(cycles.begin(),cycles.end()),cycles.end());COLS.clear();patterns(0,1);nodes=0;if(test18(a,sumPat,tests)){count["open18"]++;out<<idx<<"\n";}else count["closed18"]++;sumNodes+=nodes;}
+ idx++;if(idx%5000==0){cout<<"idx "<<idx<<" counts ";for(auto [s,c]:count)cout<<s<<":"<<c<<" ";cout<<" lifts "<<sumPat<<" tests "<<tests<<" nodes "<<sumNodes<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;}}
+ cout<<"DONE "<<idx<<" ";for(auto [s,c]:count)cout<<s<<":"<<c<<" ";cout<<" ranks ";for(auto [r,c]:ranks)cout<<r<<":"<<c<<" ";cout<<" lifts "<<sumPat<<" tests "<<tests<<" nodes "<<sumNodes<<" sec "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
+}

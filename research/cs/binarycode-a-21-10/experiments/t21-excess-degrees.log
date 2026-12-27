@@ -1,0 +1,12 @@
+10 1 active 11 11 max degree 10 10
+11 1 active 12 12 max degree 10 10
+12 6 active 12 14 max degree 9 12
+13 45 active 8 13 max degree 5 11
+14 39 active 14 17 max degree 6 14
+15 325 active 6 15 max degree 4 12
+16 152 active 16 21 max degree 3 16
+17 554 active 7 18 max degree 3 12
+18 222 active 18 21 max degree 3 18
+19 503 active 7 20 max degree 2 13
+20 133 active 20 21 max degree 3 20
+21 118 active 7 21 max degree 2 14

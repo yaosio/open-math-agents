@@ -1,0 +1,2 @@
+idx 5000 counts closed14:7 closed16:338 skip:4655  lifts 580526 tests 5359 nodes 75156 sec 0.447693
+DONE 5000 closed14:7 closed16:338 skip:4655  ranks 14:7 16:338 18:3054 20:1601  lifts 580526 tests 5359 nodes 75156 sec 0.44777
