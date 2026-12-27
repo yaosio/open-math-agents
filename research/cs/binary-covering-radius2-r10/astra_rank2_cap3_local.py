@@ -1,0 +1,36 @@
+"""Rank-two zero-XOR cap-three local inversion using L=2 A*b_q.
+Exact integer Farkas certificate if LP infeasible (floats only propose certificate).
+"""
+from astra_rank_bounds_cap16_rmweights import odd,rmweight
+from astra_rank0_cap3_cert import certificate
+import numpy as np,json
+from scipy.optimize import linprog,milp,Bounds,LinearConstraint
+for D in range(2,102,3):
+ for R,m,n1,n3,n5,n7,O2 in odd(-1,2,D,True):
+  # L Fourier =4Y, Y=t*(-1)^q; values t_abs=1,3,5,7 => Y=1,-3,5,-7.
+  ty=[(1,n1),(-3,n3),(5,n5),(-7,n7)]
+  elnum=202*100+sum(4*t*(2*t*t-24)*n for t,n in ty)
+  if elnum%1024:
+   print('integrality',D,R,n7,m,elnum);continue
+  EL=elnum//1024
+  types=[]
+  for j in range(n7+1):
+   V=n7-2*j
+   for L in range(-1,4):
+    for e in (0,1,2):
+     h=32*L+4*(1+V)-32*e
+     if abs(h)>R or (R+h)%2 or not rmweight((R+h)//2,9,3) or not rmweight((R-h)//2,9,3):continue
+     types.append((L,e,V,h))
+  cols=[]
+  for L,e,V,h in types:
+   cols.append([1,L,L*L,int(e==0),int(e==1),int(e==2),V,V*V,L*V,e*V,h,h*h,e*L,int(L==2)+6*int(L==3)])
+  b=[1023,100-m,200-m*m,821+D,202-2*D,D,-n7,1024*n7-n7*n7,-28*n7-m*n7,74*n7,1024-R,1024*R-R*R,EL,18-int(m==2)-6*int(m==3)]
+  # inequality: coset pair budget. Add nonnegative slack to equality.
+  cols.append([0]*(len(b)-1)+[1])
+  E=np.array(cols,dtype=np.int64).T
+  cert=certificate(E,b)
+  print(D,R,n7,m,len(types),'CERT' if cert else 'open',cert[1] if cert else '',flush=True)
+  if cert:json.dump({'D':D,'R':R,'n7':n7,'m':m,'types':types,'y':cert[0],'rhs':cert[1],'b':b,'columns':cols},open(f'astra-rank2-cert-D{D}-R{R}.json','w'))
+  else:
+   sc=np.maximum(1,np.max(abs(E),axis=1));q=milp(np.zeros(len(cols)),integrality=np.ones(len(cols)),bounds=Bounds(0,1023),constraints=[LinearConstraint(E/sc[:,None],b/sc,b/sc)],options={'time_limit':5})
+   print(' MILP',q.status,flush=True)
