@@ -1,0 +1,26 @@
+cases=10 closed=10 capped=0 nodes=11 seconds=0.00366487
+cases=20 closed=20 capped=0 nodes=21 seconds=0.00728138
+cases=30 closed=30 capped=0 nodes=33 seconds=0.0119476
+cases=40 closed=40 capped=0 nodes=44 seconds=0.0167335
+cases=50 closed=50 capped=0 nodes=55 seconds=0.0204308
+cases=60 closed=60 capped=0 nodes=66 seconds=0.0244674
+cases=70 closed=70 capped=0 nodes=77 seconds=0.0277955
+cases=80 closed=80 capped=0 nodes=89 seconds=0.0312164
+cases=90 closed=90 capped=0 nodes=100 seconds=0.0349711
+cases=100 closed=100 capped=0 nodes=111 seconds=0.0386046
+cases=110 closed=110 capped=0 nodes=124 seconds=0.042349
+cases=120 closed=120 capped=0 nodes=137 seconds=0.0463123
+cases=130 closed=130 capped=0 nodes=148 seconds=0.0505772
+cases=140 closed=140 capped=0 nodes=166 seconds=0.0541729
+cases=150 closed=150 capped=0 nodes=185 seconds=0.0591944
+cases=160 closed=160 capped=0 nodes=196 seconds=0.0644045
+cases=170 closed=170 capped=0 nodes=206 seconds=0.0696203
+cases=180 closed=180 capped=0 nodes=217 seconds=0.0749364
+cases=190 closed=190 capped=0 nodes=229 seconds=0.0802647
+cases=200 closed=200 capped=0 nodes=240 seconds=0.0855692
+cases=210 closed=210 capped=0 nodes=251 seconds=0.0897919
+cases=220 closed=220 capped=0 nodes=262 seconds=0.0935225
+cases=230 closed=230 capped=0 nodes=274 seconds=0.0969867
+cases=240 closed=240 capped=0 nodes=287 seconds=0.100845
+cases=250 closed=250 capped=0 nodes=301 seconds=0.104242
+DONE deleted cols 1,2,5 cases=253 closed=253 capped=0 nodes=304 seconds=0.105375

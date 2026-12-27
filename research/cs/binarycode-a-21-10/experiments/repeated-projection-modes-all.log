@@ -1,0 +1,3 @@
+(10, 14, 18) states 457 pass 0 summary {'delta': 1783071}
+(10, 16, 16) states 89 pass 0 summary {'delta': 36080}
+(12, 12, 18) states 60 pass 0 summary {'delta': 33644}
