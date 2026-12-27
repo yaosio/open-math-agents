@@ -1,0 +1,4 @@
+original_path	archive_path	mode	git_blob_sha	bytes
+agent-A49-near-tiling.md	proofs-and-notes/agent-A49-near-tiling.md	100644	d4c041f8e59483b0190d6ef62a2e230a5b0c8469	12420
+agent-a49-17-quadratic-small.log	logs/agent-a49-17-quadratic-small.log	100644	be1548f0e1096ea108f57d10a050ebb0eda0724b	293
+agent-a49-17-quadratic-small.py	source/agent-a49-17-quadratic-small.py	100644	faa6e45a71bc250a4eb28465493ac7324d5e2f1f	1093

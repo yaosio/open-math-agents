@@ -1,0 +1,5 @@
+original_path	archive_path	mode	git_blob_sha	bytes
+lts-cap3-rank8-note.txt	published-notes/data-and-certificates/lts-cap3-rank8-note.txt	100644	1062b0f51bed5260af920e689c073d9ca1b6f15e	1558
+lts-lower-bound-note.txt	published-notes/data-and-certificates/lts-lower-bound-note.txt	100644	d68fdb86d2ccbcfc36f082393c46e56e95bb5126	2301
+lts-lower49-note.txt	published-notes/data-and-certificates/lts-lower49-note.txt	100644	41603bf54697eeb5c0763bcccddff0965c6c7455	2245
+lts-signed-walsh-note.txt	published-notes/data-and-certificates/lts-signed-walsh-note.txt	100644	d496937bbd5fdf344c7c70bd5cbbce8459283e1c	2013

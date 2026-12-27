@@ -1,0 +1,6 @@
+original_path	archive_path	mode	git_blob_sha	bytes
+A50-GLOBAL-MULTIPLICITY10.md	proofs-and-notes/A50-GLOBAL-MULTIPLICITY10.md	100644	4b0121d477fa00321f8df7873ddd76cebeea7ae9	1217
+a50-residual-mod3-exact.log	logs/a50-residual-mod3-exact.log	100644	3418bec086d33c0c1f8919678e6bcca36859e805	350
+a50-residual-mod3.log	logs/a50-residual-mod3.log	100644	b6eceda2669e8aff412336c813759759e0362a18	818
+a50_residual_mod3.py	source/a50_residual_mod3.py	100644	ef49dbf7a128e5ff650a612bf6e7427ded1ad5cd	1183
+verify_a50_residual_mod3.py	source/verify_a50_residual_mod3.py	100644	dbe0b8029bb1b7d160d0835d1904e3a48f5a49f3	1652

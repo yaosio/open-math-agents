@@ -1,0 +1,6 @@
+original_path	archive_path	mode	git_blob_sha	bytes
+A50-T10-TWO-SIDED-RESIDUAL.md	proofs-and-notes/A50-T10-TWO-SIDED-RESIDUAL.md	100644	4ceef15d0087471b2d6cba206052b93bcd9ce410	24827
+SIGNED-WALSH-SIX-BOUND.md	proofs-and-notes/SIGNED-WALSH-SIX-BOUND.md	100644	af8d589f43cf9f08dc7a9ab750855ee72ae67470	2562
+a50-t10-twosided-options-audit.log	logs/a50-t10-twosided-options-audit.log	100644	acd44b55582a227d52e485807d4a79e9be77553c	565
+a50_t10_twosided_moment_lp.py	source/a50_t10_twosided_moment_lp.py	100644	6cd3fec8534cba005218c3658bfe61b359933eae	2825
+verify_a50_t10_twosided_options.py	source/verify_a50_t10_twosided_options.py	100644	33bd0358cf5beeac6cb9460be2b4688553432f42	1529
