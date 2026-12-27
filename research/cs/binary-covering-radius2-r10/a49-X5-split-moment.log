@@ -1,0 +1,4 @@
+18 Counter({'feasible': 47}) 47 -> 47 seconds 38.25
+22 Counter({'feasible': 32}) 32 -> 32 seconds 19.25
+26 Counter({'feasible': 16}) 16 -> 16 seconds 5.39
+30 Counter() 0 -> 0 seconds 0.0

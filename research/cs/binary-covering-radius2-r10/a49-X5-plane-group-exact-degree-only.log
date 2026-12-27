@@ -1,0 +1,13 @@
+case 18 [16, 2, 2, 5] planes [] result True nodes 413
+TOTAL 18 [16, 2, 2, 5] True nodes 413 seconds 0.058
+case 18 [14, 0, 4, 5] planes [] result True nodes 632
+TOTAL 18 [14, 0, 4, 5] True nodes 632 seconds 0.075
+case 18 [16, 0, 2, 6] planes [] result False nodes 1
+case 18 [16, 0, 2, 6] planes [(0, 4)] result True nodes 285
+TOTAL 18 [16, 0, 2, 6] True nodes 286 seconds 0.017
+case 22 [21, 1, 1, 5] planes [] result False nodes 44
+case 22 [21, 1, 1, 5] planes [(0, 4)] result False nodes 209
+case 22 [21, 1, 1, 5] planes [(1, 3)] result False nodes 86
+TOTAL 22 [21, 1, 1, 5] False nodes 339 seconds 0.019
+case 22 [20, 0, 2, 5] planes [] result True nodes 8
+TOTAL 22 [20, 0, 2, 5] True nodes 8 seconds 0.001

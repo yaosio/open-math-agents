@@ -1,0 +1,10 @@
+SCREEN 18 [16, 2, 2, 5, 0, 0, 0, 0, 0] Counter({'mip_unsat': 2})
+SCREEN 18 [14, 0, 4, 5, 0, 0, 0, 0, 0] Counter({'mip_unsat': 2})
+SCREEN 18 [16, 0, 2, 6, 0, 0, 0, 0, 0] Counter({'mip_unsat': 1})
+18 47 -> 44 packing tests 245 secs 3.8515 excluded r6 0
+SCREEN 22 [21, 1, 1, 5, 0, 0, 0, 0, 0] Counter({'mip_unsat': 2})
+SCREEN 22 [20, 0, 2, 5, 0, 0, 0, 0, 0] Counter({'mip_unsat': 1})
+22 32 -> 30 packing tests 137 secs 1.834 excluded r6 0
+26 16 -> 16 packing tests 58 secs 0.5027 excluded r6 0
+30 0 -> 0 packing tests 0 secs 0.0 excluded r6 0
+exact dual certificates 5
