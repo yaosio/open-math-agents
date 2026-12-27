@@ -1,0 +1,153 @@
+MARK 41 17 NO tested 40 lin 0 signed reject 40 nodes 7195
+MARK 41 19 NO tested 40 lin 0 signed reject 40 nodes 7131
+MARK 41 20 NO tested 40 lin 0 signed reject 40 nodes 7221
+MARK 41 21 NO tested 43 lin 0 signed reject 43 nodes 9417
+MARK 41 22 NO tested 40 lin 0 signed reject 40 nodes 7290
+MARK 41 23 NO tested 43 lin 0 signed reject 43 nodes 9455
+MARK 41 24 NO tested 43 lin 0 signed reject 43 nodes 9417
+MARK 41 25 NO tested 40 lin 0 signed reject 40 nodes 7221
+MARK 41 26 NO tested 43 lin 0 signed reject 43 nodes 9455
+MARK 41 27 NO tested 40 lin 0 signed reject 40 nodes 7290
+MARK 41 28 NO tested 40 lin 0 signed reject 40 nodes 7195
+MARK 41 30 NO tested 40 lin 0 signed reject 40 nodes 7131
+41 kept [] sec 80.43
+MARK 54 11 NO tested 2 lin 0 signed reject 2 nodes 252
+MARK 54 13 NO tested 2 lin 0 signed reject 2 nodes 263
+54 kept [] sec 0.7
+MARK 57 10 NO tested 1 lin 0 signed reject 1 nodes 68
+57 kept [] sec 0.27
+MARK 1005 31 NO tested 6 lin 0 signed reject 6 nodes 779
+1005 kept [] sec 0.5
+MARK 1007 27 NO tested 5 lin 0 signed reject 5 nodes 749
+1007 kept [] sec 0.37
+MARK 1008 25 NO tested 1 lin 0 signed reject 1 nodes 96
+MARK 1008 26 NO tested 1 lin 0 signed reject 1 nodes 96
+1008 kept [] sec 0.21
+MARK 1014 21 NO tested 1 lin 0 signed reject 1 nodes 71
+MARK 1014 23 NO tested 1 lin 0 signed reject 1 nodes 71
+MARK 1014 24 NO tested 1 lin 0 signed reject 1 nodes 71
+MARK 1014 26 NO tested 1 lin 0 signed reject 1 nodes 71
+1014 kept [] sec 1.58
+MARK 1018 26 NO tested 8 lin 0 signed reject 8 nodes 823
+MARK 1018 28 NO tested 8 lin 0 signed reject 8 nodes 825
+1018 kept [] sec 6.04
+MARK 1022 22 NO tested 2 lin 0 signed reject 2 nodes 282
+1022 kept [] sec 0.16
+MARK 1024 21 NO tested 1 lin 0 signed reject 1 nodes 68
+MARK 1024 22 NO tested 1 lin 0 signed reject 1 nodes 68
+MARK 1024 24 NO tested 1 lin 0 signed reject 1 nodes 68
+MARK 1024 27 NO tested 1 lin 0 signed reject 1 nodes 68
+1024 kept [] sec 1.78
+MARK 1035 28 NO tested 1 lin 0 signed reject 1 nodes 68
+1035 kept [] sec 0.32
+MARK 1051 31 NO tested 3 lin 0 signed reject 3 nodes 472
+1051 kept [] sec 0.32
+MARK 1052 28 NO tested 5 lin 0 signed reject 5 nodes 709
+1052 kept [] sec 0.48
+MARK 1053 20 NO tested 1 lin 0 signed reject 1 nodes 71
+MARK 1053 21 NO tested 1 lin 0 signed reject 1 nodes 68
+MARK 1053 24 NO tested 1 lin 0 signed reject 1 nodes 71
+MARK 1053 25 NO tested 1 lin 0 signed reject 1 nodes 72
+1053 kept [] sec 1.85
+MARK 1064 23 NO tested 2 lin 0 signed reject 2 nodes 250
+MARK 1064 26 NO tested 2 lin 0 signed reject 2 nodes 250
+1064 kept [] sec 0.45
+MARK 1065 23 NO tested 14 lin 0 signed reject 14 nodes 1934
+MARK 1065 26 NO tested 14 lin 0 signed reject 14 nodes 1904
+1065 kept [] sec 7.36
+MARK 1070 31 NO tested 12 lin 0 signed reject 12 nodes 2912
+1070 kept [] sec 1.09
+MARK 1072 15 NO tested 11 lin 0 signed reject 11 nodes 2144
+1072 kept [] sec 4.95
+MARK 1075 27 NO tested 1 lin 0 signed reject 1 nodes 71
+1075 kept [] sec 0.42
+MARK 1081 28 NO tested 12 lin 0 signed reject 12 nodes 2021
+MARK 1081 29 NO tested 18 lin 0 signed reject 18 nodes 3220
+MARK 1081 31 NO tested 12 lin 0 signed reject 12 nodes 2006
+1081 kept [] sec 17.06
+MARK 1082 26 NO tested 4 lin 0 signed reject 4 nodes 761
+1082 kept [] sec 1.33
+MARK 1083 28 NO tested 1 lin 0 signed reject 1 nodes 70
+1083 kept [] sec 0.34
+MARK 1087 20 NO tested 1 lin 0 signed reject 1 nodes 71
+MARK 1087 23 NO tested 1 lin 0 signed reject 1 nodes 71
+MARK 1087 24 NO tested 1 lin 0 signed reject 1 nodes 71
+MARK 1087 27 NO tested 1 lin 0 signed reject 1 nodes 71
+1087 kept [] sec 1.25
+MARK 1089 23 NO tested 7 lin 0 signed reject 7 nodes 930
+MARK 1089 27 NO tested 7 lin 0 signed reject 7 nodes 916
+1089 kept [] sec 2.75
+MARK 1091 19 NO tested 6 lin 0 signed reject 6 nodes 742
+MARK 1091 26 NO tested 4 lin 0 signed reject 4 nodes 700
+1091 kept [] sec 1.41
+MARK 1093 19 NO tested 1 lin 0 signed reject 1 nodes 103
+MARK 1093 23 NO tested 1 lin 0 signed reject 1 nodes 103
+MARK 1093 24 NO tested 1 lin 0 signed reject 1 nodes 103
+MARK 1093 28 NO tested 1 lin 0 signed reject 1 nodes 103
+1093 kept [] sec 0.42
+MARK 1094 26 NO tested 1 lin 0 signed reject 1 nodes 71
+1094 kept [] sec 0.21
+MARK 1099 19 NO tested 1 lin 0 signed reject 1 nodes 235
+MARK 1099 21 NO tested 1 lin 0 signed reject 1 nodes 235
+MARK 1099 24 NO tested 1 lin 0 signed reject 1 nodes 235
+MARK 1099 30 NO tested 1 lin 0 signed reject 1 nodes 235
+1099 kept [] sec 0.66
+MARK 1102 13 NO tested 3 lin 0 signed reject 3 nodes 519
+MARK 1102 28 NO tested 3 lin 0 signed reject 3 nodes 397
+1102 kept [] sec 1.09
+MARK 1103 24 NO tested 1 lin 0 signed reject 1 nodes 71
+1103 kept [] sec 0.44
+MARK 1120 19 NO tested 8 lin 0 signed reject 8 nodes 1070
+1120 kept [] sec 1.29
+MARK 1123 27 NO tested 1 lin 0 signed reject 1 nodes 70
+1123 kept [] sec 0.42
+MARK 1129 30 NO tested 1 lin 0 signed reject 1 nodes 71
+1129 kept [] sec 0.32
+MARK 1177 26 NO tested 1 lin 0 signed reject 1 nodes 70
+1177 kept [] sec 0.45
+MARK 1188 28 NO tested 1 lin 0 signed reject 1 nodes 74
+1188 kept [] sec 0.22
+MARK 1190 21 NO tested 12 lin 0 signed reject 12 nodes 1787
+MARK 1190 23 NO tested 11 lin 0 signed reject 11 nodes 2082
+MARK 1190 29 NO tested 14 lin 0 signed reject 14 nodes 2036
+MARK 1190 30 NO tested 11 lin 0 signed reject 11 nodes 1685
+MARK 1190 31 NO tested 10 lin 0 signed reject 10 nodes 2231
+1190 kept [] sec 7.89
+MARK 1191 28 NO tested 1 lin 0 signed reject 1 nodes 70
+1191 kept [] sec 0.29
+MARK 1202 18 NO tested 2 lin 0 signed reject 2 nodes 225
+MARK 1202 21 NO tested 2 lin 0 signed reject 2 nodes 225
+MARK 1202 24 NO tested 2 lin 0 signed reject 2 nodes 225
+MARK 1202 31 NO tested 2 lin 0 signed reject 2 nodes 225
+1202 kept [] sec 1.48
+MARK 1221 21 NO tested 12 lin 0 signed reject 12 nodes 2309
+MARK 1221 27 NO tested 12 lin 0 signed reject 12 nodes 2336
+1221 kept [] sec 1.53
+MARK 1243 17 NO tested 8 lin 0 signed reject 8 nodes 1224
+MARK 1243 18 NO tested 19 lin 0 signed reject 19 nodes 3267
+MARK 1243 19 NO tested 11 lin 0 signed reject 11 nodes 1737
+MARK 1243 21 NO tested 8 lin 0 signed reject 8 nodes 1224
+MARK 1243 22 NO tested 19 lin 0 signed reject 19 nodes 3267
+MARK 1243 23 NO tested 11 lin 0 signed reject 11 nodes 1737
+MARK 1243 24 NO tested 11 lin 0 signed reject 11 nodes 1737
+MARK 1243 25 NO tested 19 lin 0 signed reject 19 nodes 3206
+MARK 1243 26 NO tested 8 lin 0 signed reject 8 nodes 1227
+MARK 1243 28 NO tested 11 lin 0 signed reject 11 nodes 1737
+MARK 1243 29 NO tested 19 lin 0 signed reject 19 nodes 3193
+MARK 1243 30 NO tested 8 lin 0 signed reject 8 nodes 1227
+1243 kept [] sec 11.85
+MARK 1255 18 NO tested 1 lin 0 signed reject 1 nodes 71
+1255 kept [] sec 0.48
+MARK 1258 18 NO tested 2 lin 0 signed reject 2 nodes 275
+MARK 1258 22 NO tested 2 lin 0 signed reject 2 nodes 275
+MARK 1258 25 NO tested 2 lin 0 signed reject 2 nodes 275
+MARK 1258 29 NO tested 2 lin 0 signed reject 2 nodes 275
+1258 kept [] sec 0.47
+MARK 1259 29 NO tested 1 lin 0 signed reject 1 nodes 66
+1259 kept [] sec 0.28
+MARK 1260 18 NO tested 12 lin 0 signed reject 12 nodes 1802
+MARK 1260 23 NO tested 12 lin 0 signed reject 12 nodes 1802
+MARK 1260 24 NO tested 12 lin 0 signed reject 12 nodes 1802
+MARK 1260 29 NO tested 12 lin 0 signed reject 12 nodes 1802
+1260 kept [] sec 5.9
+Counter({'NO': 108}) unmarked 0
