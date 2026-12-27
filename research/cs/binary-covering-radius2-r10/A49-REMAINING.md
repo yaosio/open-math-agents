@@ -70,3 +70,6 @@ All r6 affine rank3 ruled out; repeated rectangle edges now disjoint doubled K4s
 
 ## 03:22 UTC S30 six histograms
 All size6 intersections at E≤110 are simplex (rank≤4 contradicted by each rank5 extension having one side exactly6). General plane filter v2, exact graph v12. a49-18-X6-lowrank-extension.md. Global 48–50 unchanged.
+
+## 03:32 UTC S30 five histograms
+At energy≤110 any X6 span excess≤23. At energy98 span mass23 forces a three-r3 triangle; two such r6 centers would coincide. Thus [6,6,4,3,3,3] removed; E98 S30 with≤1 r3 cap22. a49-18-X6-L24-slack.md.
