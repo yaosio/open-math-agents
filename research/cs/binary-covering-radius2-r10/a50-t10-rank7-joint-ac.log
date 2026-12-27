@@ -1,0 +1,6 @@
+group 0 pass 1 domains 19609 tests 1983564012 live
+group 0 pass 2 domains 19509 tests 3222841529 live
+group 0 pass 3 domains 19509 tests 4463129174 live
+group 1 pass 1 domains 11439 tests 1066126994 live
+group 1 pass 2 domains 10625 tests 1425501305 live
+group 1 pass 3 domains 10625 tests 1757148190 live
