@@ -1,0 +1,5 @@
+d=11 bad=8 CAP setup=0.0597415 sec=6.32662 nodes=3000001 witnesses=362 full=358 masks=97982 queries=64238023 prune=63128 dup=52341
+d=8 bad=13 CAP setup=0.0891667 sec=7.35853 nodes=3000001 witnesses=403 full=400 masks=107617 queries=70812974 prune=62650 dup=53445
+d=0 bad=20 CAP setup=0.0513461 sec=3.65531 nodes=3000001 witnesses=251 full=247 masks=77485 queries=32672980 prune=62162 dup=56719
+d=20 bad=22 CAP setup=0.0708999 sec=2.90458 nodes=3000001 witnesses=206 full=202 masks=35607 queries=25155166 prune=61709 dup=57045
+d=4 bad=36 CAP setup=0.078319 sec=4.05144 nodes=3000001 witnesses=208 full=202 masks=66996 queries=39448125 prune=62509 dup=55845

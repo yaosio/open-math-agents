@@ -31,3 +31,6 @@ g++ -O3 -std=c++17 source/deletion_two_repair.cpp -o /tmp/sort-del2
 /tmp/sort-del2 data/baselines/seed17-71-12.txt 71 90
 ```
 The search algorithms save a potential success in certificates/ only after exact verification. No valid improvement is claimed yet.
+
+## Two-failure candidate (not a solution)
+The exact weighted single-neighborhood descent (seed 17, deletion index 11 of the published 71-gate control) found a 70-comparator candidate with exactly two failing inputs at iteration 12 after 1.28 seconds. Independent scalar replay confirmed 131,070/131,072 inputs sorted: candidate and replay in `experiments/near-best-2-seed17*`. Exact two-replacement search from this candidate rules out all 44,667,840 distinct-position two-gate combinations (including original gates), in 0.347 seconds; allowing one failed input also found no candidate after 0.977 seconds. All 666,400 single deletion/reinsertion combinations were scored in 5.85 seconds; none improves two errors. These are scoped exclusions, not global impossibility.

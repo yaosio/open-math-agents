@@ -1,0 +1,2 @@
+d=11 bad=8 CAP setup=0.0744058 sec=38.2141 nodes=3000001 witnesses=622 full=618 masks=268186 queries=1902106640 prune=643 dup=2416237
+d=8 bad=13 CAP setup=0.0969511 sec=38.4286 nodes=3000001 witnesses=557 full=554 masks=272869 queries=1865266465 prune=663 dup=2516919
