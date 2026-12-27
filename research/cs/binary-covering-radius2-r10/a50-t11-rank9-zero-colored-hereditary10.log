@@ -1,0 +1,18 @@
+m 2 generated 4 PSD 4 candidate graphs 4
+m 2 exact refuted 0 caps 0 remaining 4 sec 0.000137968
+m 3 generated 20 PSD 20 candidate graphs 6
+m 3 exact refuted 0 caps 0 remaining 6 sec 7.1388e-05
+m 4 generated 68 PSD 59 candidate graphs 18
+m 4 exact refuted 0 caps 0 remaining 18 sec 0.000541203
+m 5 generated 340 PSD 266 candidate graphs 45
+m 5 exact refuted 9 caps 0 remaining 36 sec 0.00565545
+m 6 generated 1228 PSD 894 candidate graphs 116
+m 6 exact refuted 55 caps 0 remaining 61 sec 0.0531227
+m 7 generated 3384 PSD 2116 candidate graphs 42
+m 7 exact refuted 26 caps 0 remaining 16 sec 0.304876
+m 8 generated 1828 PSD 1376 candidate graphs 17
+m 8 exact refuted 0 caps 0 remaining 17 sec 0.0419129
+m 9 generated 3832 PSD 2722 candidate graphs 16
+m 9 exact refuted 0 caps 0 remaining 16 sec 0.111345
+m 10 generated 7180 PSD 2755 candidate graphs 19
+m 10 exact refuted 0 caps 0 remaining 19 sec 0.146952

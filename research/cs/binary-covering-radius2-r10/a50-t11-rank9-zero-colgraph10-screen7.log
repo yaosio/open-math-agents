@@ -1,0 +1,21 @@
+profile 0 graph 0 live tries 3 caps 0 sec 0.104333
+profile 0 graph 1 bad tries 11 caps 0 sec 0.51967
+profile 0 graph 2 bad tries 14 caps 0 sec 0.00997615
+profile 0 graph 3 bad tries 29 caps 0 sec 0.123382
+profile 0 graph 4 bad tries 13 caps 0 sec 0.058405
+profile 0 graph 5 bad tries 11 caps 0 sec 0.541343
+profile 0 graph 6 bad tries 22 caps 0 sec 0.38015
+profile 0 graph 7 bad tries 12 caps 0 sec 0.0892135
+profile 0 graph 8 bad tries 10 caps 0 sec 0.572212
+profile 0 graph 9 bad tries 19 caps 0 sec 0.423565
+profile 0 graph 10 bad tries 10 caps 0 sec 0.0753415
+profile 0 graph 11 bad tries 8 caps 0 sec 0.607886
+profile 0 graph 12 bad tries 13 caps 0 sec 0.12538
+profile 0 graph 13 bad tries 10 caps 0 sec 0.0873421
+profile 0 graph 14 bad tries 8 caps 0 sec 0.558913
+profile 0 graph 15 bad tries 6 caps 0 sec 0.525174
+profile 0 graph 16 bad tries 6 caps 0 sec 0.16619
+profile 0 graph 17 bad tries 10 caps 0 sec 0.621358
+profile 0 graph 18 bad tries 11 caps 0 sec 0.131888
+profile 1 graph 0 bad tries 3 caps 0 sec 0.00351253
+total 20 acbad 0 bad 19 live 1
