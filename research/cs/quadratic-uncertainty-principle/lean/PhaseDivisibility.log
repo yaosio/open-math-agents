@@ -1,0 +1,7 @@
+'PhaseDivisibility.bounded_integer_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseDivisibility.phase_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseDivisibility.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m2.807s
+user	0m2.135s
+sys	0m0.671s
