@@ -1,0 +1,10 @@
+Independent unit-map checks 408
+cycles 10000 k 85859 min even bits 6 seconds 0.445
+cycles 20000 k 172304 min even bits 6 seconds 1.666
+cycles 30000 k 257784 min even bits 6 seconds 3.675
+cycles 40000 k 344424 min even bits 6 seconds 6.838
+cycles 50000 k 432274 min even bits 6 seconds 10.665
+cycles 60000 k 516699 min even bits 6 seconds 15.326
+cycles 70000 k 601619 min even bits 6 seconds 21.056
+cycles 80000 k 687274 min even bits 6 seconds 27.584
+end 89698 k 770798 n parity 2 min even bits 6 patterns [((0,), 43113), ((2,), 14873), ((1, 0), 9915), ((1, 1, 0), 3426), ((3, 0), 2689), ((4,), 2350), ((1, 2), 1769), ((6,), 868), ((5, 0), 729), ((1, 4), 654)] elapsed 35.00103704400681

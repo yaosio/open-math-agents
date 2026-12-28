@@ -1,0 +1,6 @@
+20000 right bit length 172304 max e 212 largest observed mixed-marker insertion gap 27 seconds 3.32
+40000 right bit length 344424 max e 212 largest observed mixed-marker insertion gap 27 seconds 12.388
+60000 right bit length 516699 max e 232 largest observed mixed-marker insertion gap 28 seconds 27.443
+80000 right bit length 687274 max e 232 largest observed mixed-marker insertion gap 28 seconds 49.344
+100000 right bit length 860094 max e 232 largest observed mixed-marker insertion gap 57 seconds 78.261
+100000 exact independent formula matches; no theorem beyond checked domain

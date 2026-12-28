@@ -1,0 +1,22 @@
+Exact shortcut and exact time verified for 1471 random aligned suffixes
+macro events 10000 counter jumps 57 exact step bitlen 271 digits 82 tape bits 1867 D0 visits 3 seconds 0.253
+macro events 20000 counter jumps 81 exact step bitlen 373 digits 112 tape bits 2581 D0 visits 3 seconds 0.771
+macro events 30000 counter jumps 100 exact step bitlen 444 digits 134 tape bits 3078 D0 visits 3 seconds 1.448
+macro events 40000 counter jumps 117 exact step bitlen 521 digits 157 tape bits 3617 D0 visits 3 seconds 2.276
+macro events 50000 counter jumps 129 exact step bitlen 573 digits 173 tape bits 3981 D0 visits 3 seconds 3.207
+macro events 60000 counter jumps 144 exact step bitlen 652 digits 196 tape bits 4534 D0 visits 3 seconds 4.274
+macro events 70000 counter jumps 153 exact step bitlen 683 digits 206 tape bits 4751 D0 visits 3 seconds 5.495
+macro events 80000 counter jumps 162 exact step bitlen 714 digits 215 tape bits 4968 D0 visits 3 seconds 6.799
+macro events 90000 counter jumps 175 exact step bitlen 790 digits 238 tape bits 5500 D0 visits 3 seconds 8.129
+macro events 100000 counter jumps 187 exact step bitlen 848 digits 255 tape bits 5906 D0 visits 3 seconds 9.697
+macro events 110000 counter jumps 197 exact step bitlen 913 digits 275 tape bits 6361 D0 visits 3 seconds 11.359
+macro events 120000 counter jumps 206 exact step bitlen 948 digits 286 tape bits 6606 D0 visits 3 seconds 13.247
+macro events 130000 counter jumps 219 exact step bitlen 1033 digits 311 tape bits 7201 D0 visits 3 seconds 15.193
+macro events 140000 counter jumps 227 exact step bitlen 1063 digits 320 tape bits 7411 D0 visits 3 seconds 17.344
+macro events 150000 counter jumps 233 exact step bitlen 1090 digits 328 tape bits 7600 D0 visits 3 seconds 19.532
+macro events 160000 counter jumps 240 exact step bitlen 1115 digits 336 tape bits 7775 D0 visits 3 seconds 21.739
+macro events 170000 counter jumps 250 exact step bitlen 1157 digits 348 tape bits 8069 D0 visits 3 seconds 23.99
+macro events 180000 counter jumps 256 exact step bitlen 1184 digits 357 tape bits 8258 D0 visits 3 seconds 26.63
+macro events 190000 counter jumps 266 exact step bitlen 1236 digits 372 tape bits 8622 D0 visits 3 seconds 29.111
+macro events 200000 counter jumps 272 exact step bitlen 1273 digits 383 tape bits 8881 D0 visits 3 seconds 31.699
+final 200000 steps bits 1273 time 31.699543230002746

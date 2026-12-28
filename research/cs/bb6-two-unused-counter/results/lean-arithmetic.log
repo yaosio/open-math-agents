@@ -1,0 +1,3 @@
+'BB6Counter.gap_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB6Counter.shifted_gap_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB6Counter.width_reset' depends on axioms: [propext, Quot.sound]

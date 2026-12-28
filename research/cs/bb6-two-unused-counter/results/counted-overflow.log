@@ -1,0 +1,13 @@
+exact configuration AND step count tests 432
+blank to seed 268311340 29 10733464939 macro calls 285
+10000 cycles, right counter bits 85859 step count bitlength 85864 seconds 0.673
+20000 cycles, right counter bits 172304 step count bitlength 172309 seconds 2.59
+30000 cycles, right counter bits 257784 step count bitlength 257789 seconds 5.696
+40000 cycles, right counter bits 344424 step count bitlength 344429 seconds 10.213
+50000 cycles, right counter bits 432274 step count bitlength 432279 seconds 15.984
+60000 cycles, right counter bits 516699 step count bitlength 516704 seconds 23.752
+70000 cycles, right counter bits 601619 step count bitlength 601624 seconds 32.898
+80000 cycles, right counter bits 687274 step count bitlength 687279 seconds 42.6
+90000 cycles, right counter bits 773234 step count bitlength 773239 seconds 54.926
+100000 cycles, right counter bits 860094 step count bitlength 860099 seconds 69.506
+final 100000 k 860094 step count bitlength 860099 decimal digit lower bound 258916 sha256 hex step count 61ddf2ec45128994e5e94847f89383407633da8432f138382169561559e84d05 time 69.50674055400304
