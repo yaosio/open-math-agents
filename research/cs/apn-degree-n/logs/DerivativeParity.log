@@ -1,0 +1,15 @@
+DerivativeParity.lean:166:13: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [V, ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'APNDegreeParity.sum_image_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APNDegreeParity.card_image_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APNDegreeParity.periodic_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APNDegreeParity.apn_periodic_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.678s
+user	0m2.952s
+sys	0m1.479s

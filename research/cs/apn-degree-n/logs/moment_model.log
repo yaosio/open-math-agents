@@ -1,0 +1,12 @@
+n 4 T 10 L 120 all moments pass
+checked degrees through 16 invalid []
+n 6 T 294 L 504 all moments pass
+checked degrees through 64 invalid []
+n 8 T 5270 L 2040 all moments pass
+checked degrees through 256 invalid []
+n 10 T 86614 L 8184 all moments pass
+checked degrees through 1024 invalid []
+n 12 T 1395030 L 32760 all moments pass
+checked degrees through 50 invalid []
+n 14 T 22357334 L 131064 all moments pass
+checked degrees through 50 invalid []

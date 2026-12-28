@@ -1,0 +1,22 @@
+RobustProjection.lean:51:32: warning: Variable name `hQ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hQ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RobustProjection.lean:95:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RobustProjection.lean:98:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RobustProjection.lean:114:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'APNRobustProjection.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APNRobustProjection.signed_row_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APNRobustProjection.row_fourth_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m7.752s
+user	0m6.032s
+sys	0m1.597s

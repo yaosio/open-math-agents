@@ -1,0 +1,19 @@
+3 8 2 The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+4 16 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+[(0, 2.0), (4, 20.0), (5, 96.0), (6, 144.0), (7, 160.0), (8, 90.0)]
+5 32 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+[(0, 2.0), (11, 232.0), (12, 320.0), (13, 200.0), (14, 640.0), (15, 592.0), (16, 62.0)]
+6 64 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+[(0, 2.0), (21, 4.2667), (25, 1269.3333), (28, 3968.0), (31, 2822.4), (32, 126.0)]
+7 128 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+[(0, 2.0), (51, 540.16), (56, 8064.0), (57, 7260.16), (61, 8583.68), (64, 8318.0)]
+8 256 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+[(0, 2.0), (107, 1497.6871), (113, 2249.697), (116, 24384.0), (121, 61788.616), (124, 40640.0), (128, 510.0)]
+9 512 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+[(0, 2.0), (239, 93584.9312), (240, 130560.0), (245, 52831.8984), (255, 115727.1704), (256, 131582.0)]
+10 1024 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+[(0, 2.0), (485, 272543.9561), (490, 513920.0), (491, 19145.3235), (503, 756886.7204), (506, 532608.0), (512, 2046.0)]
+11 2048 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+[(0, 2.0), (984, 1340866.56), (1001, 4059260.1212), (1023, 135043.8788), (1024, 2853435.44)]
+12 4096 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+[(0, 2.0), (1974, 1086511.2958), (1992, 854928.6728), (2005, 6291456.0), (2024, 14827584.0313), (2025, 10485760.0), (2048, 8190.0)]

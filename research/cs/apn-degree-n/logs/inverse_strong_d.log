@@ -1,0 +1,15 @@
+3 0 union colors 1 of 7 fixed-direction colors histogram {1: 3}
+3 1 union colors 1 of 7 fixed-direction colors histogram {1: 3}
+4 0 union colors 7 of 15 fixed-direction colors histogram {3: 3, 6: 4}
+4 1 union colors 14 of 15 fixed-direction colors histogram {6: 7}
+5 0 union colors 31 of 31 fixed-direction colors histogram {20: 5, 22: 5, 25: 5}
+5 1 union colors 31 of 31 fixed-direction colors histogram {20: 5, 22: 5, 25: 5}
+6 0 union colors 63 of 63 fixed-direction colors histogram {51: 3, 56: 12, 59: 9, 60: 7}
+6 1 union colors 63 of 63 fixed-direction colors histogram {57: 1, 59: 15, 60: 12, 61: 3}
+7 0 union colors 127 of 127 fixed-direction colors histogram {126: 14, 127: 49}
+7 1 union colors 127 of 127 fixed-direction colors histogram {126: 14, 127: 49}
+8 0 union colors 255 of 255 fixed-direction colors histogram {255: 127}
+8 1 union colors 255 of 255 fixed-direction colors histogram {255: 127}
+9 0 union colors 511 of 511 fixed-direction colors histogram {511: 255}
+9 1 union colors 511 of 511 fixed-direction colors histogram {511: 255}
+elapsed 0.5203443060017889
