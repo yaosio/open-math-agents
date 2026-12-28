@@ -14,3 +14,11 @@ GF4 exclusion 14 admissible orbit-weight pairs 70 mandatory 73728
 GF4 exclusion 18 admissible orbit-weight pairs 87 mandatory 61440
 GF4 exclusion 22 admissible orbit-weight pairs 63 mandatory 73728
 GF4 linear impossible: moment residual 41472 not divisible by 640
+even mod4 count upper bound 1008 coeffs [33280, 8192, 512, 0, 512, 0, 512, 8192]
+weight-24 invariant direction excluded
+odd even-kernel mod4 count upper bound 496 coeffs [61440, 33280, 20480, 8192, 4096, 512, 0, 0, 0, 512, 0, 0, 0, 512, 4096, 8192]
+disjoint direction 10 contradiction
+disjoint direction 12 q-support at most 784
+disjoint direction 24 q-support at most 784
+even cubic wt512 excluded; affine linear factor with wt>=896 excluded in either orientation; wt768 only if support lies in linear kernel
+odd kernel: factors with q0>=448 excluded; q0=384 only positive support in affine nonzero half; q0=0 parity syndrome has no weight<=2 representative

@@ -147,3 +147,95 @@ for s,coeff,fixed in [
     print('GF4 exclusion',s,'admissible orbit-weight pairs',count,'mandatory',fixed)
 assert 41472%640!=0
 print('GF4 linear impossible: moment residual 41472 not divisible by 640')
+# Low-weight Boolean cubic restriction in even additive S.
+# 512*qbound(w) = 386+37*K1+15*K2+3*K3+K4.
+# For positive even weights >=10, qbound >= 1_{w=2 mod4}.
+QB=lambda w:386+37*K(1,w)+15*K(2,w)+3*K(3,w)+K(4,w)
+assert all(QB(w)>=512*(w%4==2) for w in range(10,25,2))
+assert (4096*386-QB(0))==1008*512
+print('even mod4 count upper bound',1008,'coeffs',[QB(w) for w in range(10,25,2)])
+# Translation-invariant direction of weight 24 is impossible: require
+# s-a-2b divisible4, since q(x+g)=q(x). Other positive weights >=10 even.
+s=24;cert=[6,0,0,0,0,4,0,0,0,6,0,0,4,0,1,0,0,0,0,0,0,0]
+def invP(a,b,w):
+    p=support_s(a,b,s)
+    return sum(m*(p.get((u,z),0)*K(j,w,24-s)-4096*((u,z,j)==(a,b,w))) for m,(u,z,j) in zip(cert,u_z_j))
+for a in range(0,s+1,2):
+    for b in range((s-a)//2+1):
+        b2=s-a-b;w=0
+        if (s-a-2*b)%4 or (a+b)%2 or (0<a+b<10) or (0<a+b2<10):continue
+        Q=invP(a,b,w)+(invP(a,b2,w) if b2!=b else 0)
+        assert Q>=0
+        if (a,b)==(0,0):assert Q==16384
+print('weight-24 invariant direction excluded')
+# Odd-containing S: on its even kernel (size2048), the same cubic is low-weight
+# in RM(3,11). This certificate uses the shadow inequalities T1,T2.
+QO=lambda w:386+41*K(1,w)+19*K(2,w)+3*K(3,w)+K(4,w)-128*(w%2)-4*(-1)**w*(K(1,w)+K(2,w))
+assert all(QO(w)>=512*(w%4==2) for w in range(9,25))
+assert 4096*386-128*2048-QO(0)==496*512
+print('odd even-kernel mod4 count upper bound',496,'coeffs',[QO(w) for w in range(9,25)])
+# Even S, q=wt/2 mod2. A translating direction v with disjoint q-positive
+# support from its translate has no pair both weights 2 mod4.
+# The exact split certificates below forbid weight10 and, when wt(q)>784,
+# weights12 and24 for such a direction.
+disjoint_certs=[
+(10,[838,163,89,21,7,75,81,13,7,97,5,7,-3,7,7,-15,-3,-1,13,-1,-1,15],0,212992),
+(12,[130,21,11,3,1,10,10,2,1,11,1,1,0,1,1,-2,0,0,1,0,0,1],128,100352),
+(24,[130,0,0,0,0,10,0,0,0,-1,0,0,0,0,1,10,0,0,1,0,0,1],128,100352)]
+for s,coeff,den,expected in disjoint_certs:
+    def P(a,b,w):
+        p=support_s(a,b,s)
+        return sum(m*(p.get((u,z),0)*K(j,w,24-s)-4096*((u,z,j)==(a,b,w))) for (u,z,j),m in zip(u_z_j,coeff))
+    for a in range(0,s+1,2):
+        for b in range((s-a)//2+1):
+            b2=s-a-b
+            for w in range(25-s):
+                ws=[a+c+w for c in set([b,b2])]
+                if any(t%2 or 0<t<10 for t in ws) or all(t%4==2 for t in ws):continue
+                Q=sum(P(a,c,w) for c in set([b,b2]))
+                C=sum(t%4==2 for t in ws)
+                if (a,b,w)==(0,0,0):
+                    assert Q==expected if den==0 else -Q+den*C==expected
+                else:assert Q>=den*C,(s,a,b,w,Q,den*C)
+    print('disjoint direction',s,'contradiction' if den==0 else f'q-support at most {expected//den}')
+# Second moment polynomial on a coset of S with nonzero binary functional l.
+# Its Fourier coefficient is 512*(#weight1 or weight2 errors of syndrome l),
+# which is 0 or 512 by pure distance5. Hence on l=1 sum is 1024 or768.
+assert all(8*(w-16)*(w-20)==4+K(1,w)+K(2,w) for w in range(25))
+assert 4096*4//8==2048
+# In even S weight distribution satisfies A18+45*A10+10*(A12+A24)=648.
+assert (140032-98560)//64==648
+# A disjoint factor support on l=1 has A10=0; H=l=0 has all weights multiple4.
+# H's R sum=1024+256e, and its contribution from zero is320.
+# t=A12(H)+A24(H)=22+8e. Let b=A12(l=1)+A24(l=1).
+# 32*b+12*q-16*A18=1024-256e, so 12*q+192*b=7872-1536e.
+# Hence q<=656, excluding q=768,896,960,992 under this factor orientation.
+for e in (0,1):
+    t=(1024+256*e-320)//32
+    assert t==22+8*e
+    assert 1024-256*e+16*648-160*t==7872-1536*e
+    b=(7872-1536*e-12*512)//192
+    assert b in (1,9) and t+b==31
+# q=512 is the indicator of an affine codim3 subspace avoiding zero.
+# Three nonzero linear forms vanish on this subspace. Their three l=1
+# cosets have q=0 and thus each has at least24 words of weights12 or24.
+# Each vector not in the shared kernel is counted twice among these forms.
+# This forces >=36 such words, contradicting total31.
+assert 3*24//2>31
+print('even cubic wt512 excluded; affine linear factor with wt>=896 excluded in either orientation; wt768 only if support lies in linear kernel')
+# Odd case: QO slack pays 16 per weight12/24 word, 64 per weight10 word,
+# and 32 per weight-one/two representative of the parity syndrome p.
+assert all(QO(w)-512*(w%4==2)>=512*(16*(w in (12,24))+64*(w==10)) for w in range(9,25))
+# Thus T=A12+A24 <= floor((496-q0)/16). A half of the even kernel H
+# on which all weights are multiples4 contributes R sum at most 320+32*T
+# if linear, and at most 32*T if affine not containing zero.
+# Fourier formula: for each nonzero u mod p, the linear half has R >=512,
+# the affine half has R >=256 (at most 1 low error per syndrome).
+for q in (448,480,496):
+    T=(496-q)//16
+    assert 320+32*T<512 and 32*T<256
+assert 32*((496-384)//16)<256
+# If q0=0, R sum on H=1024+256e_p=320+32*T.
+# e_p=1 would force T=30, violating 16*T+32e_p<=496.
+assert 16*30+32>496
+print('odd kernel: factors with q0>=448 excluded; q0=384 only positive support in affine nonzero half; q0=0 parity syndrome has no weight<=2 representative')
