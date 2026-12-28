@@ -1,0 +1,12 @@
+'OMA.R_Mathoverflow75792_complexity_two_pow_R2_H1_R1_H2_R1_H2_R1_H2_R1.main' depends on axioms: [propext, Quot.sound]
+'OMA.R_Mathoverflow75792_complexity_two_pow_R2_H1_R1_H2_R1_H2_R1_H2_R1_H2_R1.main' depends on axioms: [propext]
+intcomplexity/lean/LocalReductionMod243ChunksDraftFixed.lean:626:2: warning: Unused tactic linter: `change m ≤ U k (m % 243)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.R_Mathoverflow75792_complexity_two_pow_R2_H1_R1_H2_R1_H2_R1_H2_R1_H2_R1_H1_R1.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+real	1m28.162s
+user	1m25.676s
+sys	0m2.839s
