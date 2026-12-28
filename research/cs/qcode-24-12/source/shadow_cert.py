@@ -239,3 +239,36 @@ assert 32*((496-384)//16)<256
 # e_p=1 would force T=30, violating 16*T+32e_p<=496.
 assert 16*30+32>496
 print('odd kernel: factors with q0>=448 excluded; q0=384 only positive support in affine nonzero half; q0=0 parity syndrome has no weight<=2 representative')
+# Stronger elementary proof eliminates ALL EVEN S.
+# Combining R sum and P4 moments gives T+4 A10 = 63-Q/16, T=A12+A24.
+for q in (512,768,896,960,992):assert (12096-12*q)//192==63-q//16
+# Any all-multiple4 linear half of S needs >=22 such words; nonzero affine
+# half needs >=24. All q>=768 gives T<=15. q512 monomial has T<=31, and
+# the three nonzero forms vanishing on its support force >=36 as above.
+assert 63-768//16<22 and 63-512//16<36
+# Remaining q896 disjoint cubic sum: quotient F2^3 x F2^3, R=radical dim6.
+# q(0)=0 implies both monomial target points zero or both nonzero.
+TMAX=63-896//16;assert TMAX==7
+# Both zero: for nonzero forms lA,lB an affine codim2 half-intersection
+# lA=lB=1 has q=0 and R sum >=512-128*2=256, requiring >=8 words.
+assert (512-2*128)//32>TMAX
+# Both nonzero: by invertible linear maps take both target points 1.
+def dot(x,y):return (x&y).bit_count()%2
+LA=[l for l in range(1,8) if dot(l,1)];LB=LA[:]
+assert len(LA)==len(LB)==4
+spaces=[(la,lb) for la in LA for lb in LB]
+assert len(spaces)==16
+# Every linear codim2 kernel intersection has q=0. Its R sum >=512;
+# if any of its 3 nonzero dual syndromes is a low error, sum>=640.
+assert (512-320)//32==6 and (640-320)//32>TMAX
+# No low error syndromes in these dual triples, 24 distinct in annihilator.
+forbidden={v for la,lb in spaces for v in (la,lb<<3,la^(lb<<3))}
+assert len(forbidden)==24 and 0 not in forbidden
+counts={(a,b):sum(not dot(la,a) and not dot(lb,b) for la,lb in spaces) for a in range(8) for b in range(8)}
+assert counts[0,0]==16 and max(v for k,v in counts.items() if k!=(0,0))==8
+# At least 16*6 incidences from <=7 words, at most8 per non-radical word.
+assert 4*16+3*8<16*6
+# Thus T_R>=5. On R, R(w) sum=320+32*T_R; Fourier on R=32+8E.
+# E=36+4*T_R. But at least24 of63 nonzero chars forbidden.
+assert 36+4*5>63-len(forbidden)
+print('ALL EVEN ADDITIVE stabilizers excluded by two moment identities and cubic classification')

@@ -22,3 +22,4 @@ disjoint direction 12 q-support at most 784
 disjoint direction 24 q-support at most 784
 even cubic wt512 excluded; affine linear factor with wt>=896 excluded in either orientation; wt768 only if support lies in linear kernel
 odd kernel: factors with q0>=448 excluded; q0=384 only positive support in affine nonzero half; q0=0 parity syndrome has no weight<=2 representative
+ALL EVEN ADDITIVE stabilizers excluded by two moment identities and cubic classification

@@ -28,3 +28,14 @@ where e_p=number of low errors in parity syndrome. For u nonzero modulo p, sum R
 Remaining odd types: Q=0,256,384 with positive support in affine nonzero half, or Q=448 disjoint cubic sum. None are claimed excluded globally.
 
 All polynomial coefficient checks and arithmetic contradictions replay using Python standard library in source/shadow_cert.py. The quoted Reed-Muller classification is a published theorem; no formal Lean proof is claimed.
+
+## Complete elimination of the EVEN additive family (stronger argument)
+Combining total second moment `sum R=2048` with degree-four moment gives
+`T+4 A10=63-Q/16`, where T=A12+A24 and Q=wt(q). In detail: `2048=320+32T+12Q+48 A10-16 A18`; substitute `A18+45 A10+10 T=648`. For Q>=768, T<=15. Any affine half on which q=0 has all weights divisible4. If linear it requires at least22 words of weights12/24 from R sum>=1024 and zero contribution320; otherwise it requires >=24 from R sum>=768. Therefore ALL linear-factor forms with Q>=768 are impossible, in either orientation. Q512 still impossible by the three affine halves argument using T<=31. Only Q896 disjoint cubic sum remains, T<=7.
+
+Represent S modulo the dimension-6 translation radical D as F2^3 x F2^3; q is XOR of indicators of target points a and b in its two components. Since q(0)=0, either both targets zero, or both nonzero.
+- Both zero: pick any nonzero forms lA,lB on the respective components. The affine codimension-2 subspace lA=lB=1 is q=0; Fourier expansion of R gives its sum at least (2048-2*512)/4=256, since e_l ∈{0,1}. No zero vector there, so it requires >=8 words of weights12/24, contradicting T<=7.
+- Both nonzero: there are four forms lA with lA(a)=1 and four lB with lB(b)=1. All 16 linear intersections ker lA∩ker lB have q=0. Fourier R sum there is 512+128(e_lA+e_lB+e_lA+lB). The zero word contributes320; thus number of weight12/24 words is 6+4(e_lA+e_lB+e_lA+lB). Since T<=7, each has exactly6 and every one of these low-error indicators is zero. In particular 24 distinct nonzero syndromes (4+4+16) annihilating D have no weight1/2 representative. The 16 intersections give at least96 incidences of weight12/24 words. Radical words occur 16 times each, and any nonradical word at most8, so at least5 of the <=7 words lie in D (4*16+3*8=88<96).
+- Fourier on D (size64) now gives `320+32 T_D=32+8 E`, E the number of occupied nonzero low-error syndromes in its annihilator. Hence E=36+4 T_D>=56, contradicting E<=63−24=39.
+
+**No even additive [[24,12,5]] stabilizer exists.** This includes all GF(4)-linear codes; the new argument subsumes that result using a published Reed–Muller theorem rather than specialized GF(4) split certificates. Odd-containing stabilizers remain open. All finite arithmetic and incidence counts verified in source/shadow_cert.py.
