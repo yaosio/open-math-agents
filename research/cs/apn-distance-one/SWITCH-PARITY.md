@@ -1,0 +1,28 @@
+# A general parity-preserving switching theorem for APN maps
+
+This is an ordinary proof of a new restricted-family result related to the APN distance-one conjecture, not a proof of the unrestricted conjecture. The argument uses the odd exclude multiplicity theorem of Mihaila–Thornburgh, [On lower bounds for the distances between APN functions](https://doi.org/10.1007/s12095-026-00908-9), Proposition 4.24 (quadratic case). The more general parity invariance itself does not require initial oddness.
+
+Let F:X→Y, X=Y=F₂^n, n≥3, be APN. For an affine 2-plane P in X write s_F(P)=Σ_{x∈P} F(x), which is always nonzero. For d≠0 and any binary function h, define the switch F'=F+d h. Then F' is APN iff Σ_P h=0 on every plane with s_F(P)=d: only those nonzero plane sums can change to zero.
+
+For base a and nonzero c, let P_c denote the mod-2 incidence sum of all affine 2-planes through a with F-sum c. The number of those planes is precisely the exclude multiplicity of (a,F(a)+c). For c not 0 or d, the parity difference between the two multiplicities for F and F' at offsets c equals h·(P_c+P_{c+d}), since exactly the planes in those two families switch between the values when their h sums are odd. The offset d itself has exactly unchanged multiplicity (all d-plane sums stay d and no zero planes exist). Consequently parity invariance under *all* admissible d-switches is equivalent to the condition P_c+P_{c+d} lies in the binary linear span of the incidence vectors of the d-planes, for every a,c outside {0,d}.
+
+## Directional derivative hypothesis
+
+Assume for each x≠0 the derivative image A_x={F(t+x)+F(t): t∈X} is either invariant under translation by d or disjoint from its translate by d. Since |A_x|=q/2, disjoint means the translate is exactly the complement. This is weaker than requiring every derivative image to be an affine hyperplane.
+
+For x≠0 and t=a+x, an affine plane through a,t of sum c exists (uniquely) iff F(a)+F(t)+c∈A_x, by APN and c≠0. Thus the t-coordinate of P_c is exactly that indicator. If A_x is invariant under d, indicators for c and c+d agree, and the d-indicator is one. If disjoint, the indicators are complementary, and the d-indicator is zero. Hence in both cases (P_c+P_{c+d})_t=(J+P_d)_t, J being the all-ones vector. This equality also holds at a: both sides have even coordinate sum (each plane has four points and q is even), and they agree everywhere else. So
+    P_c+P_{c+d}=J+P_d.
+
+At least one derivative image is invariant. Otherwise, the quotient H=F mod <d> has all derivatives two-to-one onto Y/<d>, making each nonzero binary component bent: its nonzero-shift autocorrelations vanish, hence its Walsh coefficients have magnitude sqrt(q). If n is odd that is not an integer; if n is even n≥4, the sum of zero-frequency Walsh coefficients across the 2^(n−1) quotient characters is q + sqrt(q) times an odd integer, yet must be divisible by 2^(n−1) (it counts 2^(n−1) times the zero-fibre size). This is impossible because n/2<n−1.
+
+Choose an invariant derivative image A_x. Pair its values b and b+d. APN means each b has a unique unordered x-pair {t,t+x}; the two x-pairs associated to b,b+d comprise one affine 2-plane of F-sum d. These planes partition X. In particular J lies in the d-plane span, as does P_d. Thus P_c+P_{c+d} lies in that span, proving invariance of all exclude multiplicity parities for all valid d-switches.
+
+## Corollary for all quadratic APN maps
+
+Every derivative image of a quadratic APN map is an affine hyperplane, so the hypothesis holds for every d. Quadratic APN maps have odd exclude multiplicity everywhere off their graph (the cited Proposition 4.24). Thus every valid single-output-direction switch of any quadratic APN map, in any dimension n≥3, still has odd exclude multiplicity everywhere off its own graph; in particular all those switched functions have inclusion-maximal Sidon graphs. The switched maps need not be quadratic or plateaued. The same proof applies to maps having affine-hyperplane derivative images and initially odd exclude multiplicities. It does not establish that arbitrary sequences of switches preserve the directional hypothesis or that all APN maps arise this way.
+
+## Exact nonplateaued example
+
+The script source/edel_switch_span.py independently checks the nonquadratic GF(64) table derived from Edel–Pott, [A new almost perfect nonlinear function which is not quadratic](https://eprint.iacr.org/2008/313.pdf), Theorem 11 Remark 3, with modulus 0x5b. It verifies APN, two distinct nonzero Walsh magnitudes 8 and 16 in one component (not plateaued), and all 4,032 nonzero-offset exclude multiplicities odd. It then verifies P_c+P_{c+d} belongs to the d-plane span over every direction d and every base a and unordered pair {c,c+d} disjoint from zero. This proves parity invariance simultaneously for all one-direction switches of that particular map, without enumerating switched functions. The ranks are 52 except d=18 (48) and d=36 (51), so some switching spaces have genuinely nontrivial extra dimensions. This is a separate exact finite diagnostic, not a universal proof.
+
+If universal switch parity invariance could be shown without the directional hypothesis, the distance-one conjecture would follow: for a hypothetical valid h=indicator_0 switch, every d-plane avoids 0. For any a≠0, the q/2−1 planes through line {0,a} have distinct F-sums (APN), none zero or d. Since their number is odd, for some pair {c,c+d} exactly one of the two values occurs. Then the zero-coordinate of P_c+P_{c+d} at base a is 1, impossible for any vector in the d-plane span. This is the remaining general obstruction.
