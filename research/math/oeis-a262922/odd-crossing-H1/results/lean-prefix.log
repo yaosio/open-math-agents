@@ -1,0 +1,5 @@
+'GcdLoop.witness_add' depends on axioms: [propext]
+'GcdLoop.witness_div' depends on axioms: [propext]
+'GcdLoop.witness_mono' does not depend on any axioms
+'GcdLoop.compose_assoc' depends on axioms: [propext]
+'GcdLoop.compose_transport' depends on axioms: [propext]

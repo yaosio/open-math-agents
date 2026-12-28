@@ -1,0 +1,22 @@
+symbolic-q1.log TOTAL 1 nodes 450974 maxlen 110 unresolved R 0 seconds 1.589152747001208
+symbolic-q10.log TOTAL 10 nodes 5183107 maxlen 9 unresolved R 0 seconds 20.73709289600083
+symbolic-q2.log TOTAL 2 nodes 278306 maxlen 7 unresolved R 0 seconds 0.68774239999766
+symbolic-q3.log TOTAL 3 nodes 2169718 maxlen 25 unresolved R 0 seconds 8.035972153003968
+symbolic-q4.log TOTAL 4 nodes 1129271 maxlen 8 unresolved R 0 seconds 3.334176167001715
+symbolic-q5.log TOTAL 5 nodes 9330859 maxlen 35 unresolved R 0 seconds 38.29812961699645
+symbolic-q6.log TOTAL 6 nodes 1392697 maxlen 7 unresolved R 0 seconds 5.031797045005078
+symbolic-q7.log TOTAL 7 nodes 20658145 maxlen 39 unresolved R 0 seconds 95.32343842899718
+symbolic-q8.log TOTAL 8 nodes 4627123 maxlen 9 unresolved R 0 seconds 16.873884284002997
+symbolic-q9.log TOTAL 9 nodes 21942509 maxlen 35 unresolved R 0 seconds 100.47588575999544
+reused-q11.log TOTAL 11 nodes 19943270 maxlen 91 unresolved R 0 seconds 84.23994732200663
+reused-q12.log TOTAL 12 nodes 4732500 maxlen 11 unresolved R 0 seconds 21.047024339997733
+reused-q13.log TOTAL 13 nodes 28478334 maxlen 83 unresolved R 0 seconds 142.69052114700025
+reused-q5.log TOTAL 5 nodes 3442566 maxlen 56 unresolved R 0 seconds 14.207009324003593
+tight-q12.log TOTAL 12 nodes 2010845 maxlen 9 unresolved R 0 seconds 8.937313096001162
+tight-q14.log TOTAL 14 nodes 3833650 maxlen 13 unresolved R 0 seconds 17.270051594998222
+tight-q16.log TOTAL 16 nodes 5952672 maxlen 15 unresolved R 0 seconds 25.152127531997394
+tight-q5.log TOTAL 5 nodes 1362204 maxlen 52 unresolved R 0 seconds 5.581400297000073
+small-shadow-q1.log TOTAL Q 1 states 2152080 cycles 24 surviving 0 maxBound 21672 maxR 123 seconds 0.105467
+small-shadow-q2.log TOTAL Q 2 states 492057720 cycles 0 surviving 0 maxBound 19 maxR 4 seconds 20.2715
+tree-q2.log TOTAL TREE 2 nodes 278306 maxlen 7 unresolved R 0 seconds 1.2733958610042464
+Random CRT domains independently agree 18332

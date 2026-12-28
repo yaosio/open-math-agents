@@ -1,0 +1,8 @@
+covered 100 failed 0 max prefix 10287 time 1.337
+covered 200 failed 0 max prefix 10287 time 2.718
+covered 300 failed 0 max prefix 10443 time 4.041
+covered 400 failed 0 max prefix 10443 time 5.365
+covered 500 failed 0 max prefix 10443 time 6.755
+covered 600 failed 0 max prefix 10443 time 8.052
+covered 700 failed 0 max prefix 10443 time 9.435
+FINISHED 4096 covered 745 failed 0 max prefix 10443 max calls 1 seconds 10.053862022999965 bytes 841269

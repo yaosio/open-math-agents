@@ -1,0 +1,8 @@
+'GcdLoop.no_four_adds' depends on axioms: [propext, Quot.sound]
+'GcdLoop.denominator_dvd_of_division' depends on axioms: [propext, Quot.sound]
+'GcdLoop.shadow_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GcdLoop.shadow_div' depends on axioms: [propext, Quot.sound]
+'GcdLoop.denominator_grows' depends on axioms: [propext, Quot.sound]
+'GcdLoop.coord_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GcdLoop.coord_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GcdLoop.offset_dvd' depends on axioms: [propext, Quot.sound]
