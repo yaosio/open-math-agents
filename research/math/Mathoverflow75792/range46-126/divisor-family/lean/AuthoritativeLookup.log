@@ -1,0 +1,5 @@
+'AuthoritativeLookup.lookupBound_sound' depends on axioms: [propext, Quot.sound]
+
+real	0m3.428s
+user	0m0.969s
+sys	0m0.887s
