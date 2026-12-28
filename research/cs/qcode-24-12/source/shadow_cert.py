@@ -333,3 +333,39 @@ for T in range(12,16):
         if tt+ww<=cub:results.append((T,parts,TD))
 assert results==[(14,(4,4,4),2),(15,(4,4,4),3)]
 print('odd Q256 rare weights reduced to T=14 or15, category sizes4,4,4 and radical2 or3')
+# Q256 exact forbidden-subspace certificates. Bits index T_D (2/3),
+# then three rare categories of four. Labels in H/D: 0 for T_D; (2j,2j+1)
+# for category j=1,2,3. Target W is coset1. Counts of latter lift k_j.
+witnesses={
+(14,0,0,0):[1,24,40],(14,0,0,2):[1,2,12288],(14,0,0,4):[1,24,40],
+(14,0,2,0):[1,2,768],(14,0,2,2):[1,768,12288],(14,0,2,4):[1,2,16128],
+(14,2,0,0):[1,2,48],(14,2,0,2):[1,48,12288],(14,2,0,4):[1,2,15408],
+(14,2,2,0):[1,48,768],(14,2,2,2):[3,25,41],(14,2,2,4):[1,48,16128],
+(15,1,1,1):[3,5,48,81],(15,1,1,3):[1,48,3088,29760]}
+from itertools import product
+assert set(witnesses)=={(14,a,b,c) for a,b,c in product((0,2),(0,2),(0,2,4))}|{(15,1,1,c) for c in (1,3)}
+# For any nonzero h on D, each quotient extension l has low occupancy
+# 16*n_l=20+2*sum_T signs + (-1)^(l dot 1)*C_hat(h).
+# Require all eight n in {0,1,2}, test possible integer C_hat directly.
+for (T,ka,kb,kc),B in witnesses.items():
+    td=T-12;labels=[0]*td+sum(([2*j]*(4-k)+[2*j+1]*k for j,k in zip((1,2,3),(ka,kb,kc))),[])
+    masks=[sum(1<<i for i,q in enumerate(labels) if dot(l,q)) for l in range(8)]
+    def allowed(u):
+        ps=None
+        for l in range(8):
+            S=T-2*(u^masks[l]).bit_count()
+            zz={(16*n-20-2*S)*(-1 if l&1 else 1) for n in (0,1,2)}
+            ps=zz if ps is None else ps&zz
+        return bool(ps)
+    # T projection pattern lies in linear ambient of dimension T-4:
+    # one offset in A,B normalized to zero, XOR group sums equal.
+    def ambient(u):
+        return not (u>>td&1) and not (u>>(td+4)&1) and len({((u>>(td+4*i))&15).bit_count()%2 for i in range(3)})==1
+    span=[0]
+    for b in B:span += [x^b for x in span]
+    assert len(set(span))==1<<len(B) and len(B)==T-11
+    assert all(ambient(u) and not allowed(u) for u in span)
+    # 0 forbidden for any h!=0 gives injective evaluation of 8D D*.
+    # Its image dimension8 in T-4 must meet forbidden subspace dim T-11:
+    assert 8+(T-11)>T-4
+print('odd Q256 excluded: 14 forbidden-subspace certificates, all exact')

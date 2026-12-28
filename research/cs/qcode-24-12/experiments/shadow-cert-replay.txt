@@ -27,3 +27,4 @@ all odd types have parity syndrome minimum Pauli weight >=3
 odd Q448 origin-in-both-supports orientation excluded
 odd Q=0 excluded via impossible doubly-even self-dual length22 code
 odd Q256 rare weights reduced to T=14 or15, category sizes4,4,4 and radical2 or3
+odd Q256 excluded: 14 forbidden-subspace certificates, all exact
