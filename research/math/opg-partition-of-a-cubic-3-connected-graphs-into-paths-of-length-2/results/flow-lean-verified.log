@@ -1,0 +1,10 @@
+p3/formal/Flow.lean:45:14: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, total]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PoleFlow.solve_of_routes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoleFlow.zero_port_completion' depends on axioms: [propext, Quot.sound]
+'PoleFlow.complementary' depends on axioms: [propext, Quot.sound]

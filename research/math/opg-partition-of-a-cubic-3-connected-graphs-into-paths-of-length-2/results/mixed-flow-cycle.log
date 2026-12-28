@@ -1,0 +1,5 @@
+frame 10 weak 5 vertices 66 triples 22 flow seconds 0.000146 total 0.000412
+frame 40 weak 20 vertices 282 triples 94 flow seconds 0.000613 total 0.001462
+frame 200 weak 100 vertices 1422 triples 474 flow seconds 0.001971 total 0.00649
+frame 2000 weak 1000 vertices 13914 triples 4638 flow seconds 0.019605 total 0.076475
+frame 10000 weak 5000 vertices 69960 triples 23320 flow seconds 0.131161 total 0.486466
