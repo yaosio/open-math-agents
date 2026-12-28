@@ -65,3 +65,26 @@ with integer slacks. Graph143 closed in 19 nodes/10 exact boxes,
 independent box verifier passed. Other grouped LP opens
 get full pair LP and histogram-specific integer fallback.
 Do not claim universal cap improvements from this work.
+
+## Complete t10 r0 p33 exclusion
+
+All 164371 canonical marked-core graph types are now closed:
+164357 grouped-path sparse LP certs, 13 exact full pair LP
+fallback certs, one histogram-specific integer certificate
+(10 boxes) for chunk01 index143. Independently replayed all
+34003921 coordinate patterns with the enlarged cap44, and all
+exact integer LP margins; all grouped certs have zero multiplier
+on cut budget or pass the looser exact replay. Every graph is
+accounted for once, no unresolved. Universal cap32 is false,
+but all p33 shapes of t10 r0 (q7..11, a+2q<=22) excluded.
+Canonical all-graph file SHA256:
+9df20ea01d2319e0f4ab1eff8534b7b3628253ab5204fb086e371b9688ec28e5
+Marked list SHA256:
+646f92c789dc6044afb11463f3d18f23c476a3610adaa51f6c43cdb3b143eae6
+Core list SHA256:
+042512ea60798831a04a2b549a7dc6e9544336c6699eb404d1cc761f5e0afe8d
+The independent core verifier compares all 204718 marked entries
+with a different vertex-subset cycle enumeration, and labelg/
+sort-unique matches shortg. Graph chunks are consecutive groups
+of 5000 lines (00..32, last4371). This is a complete p33 family
+exclusion, not the entire t10 or global A(21,10) problem.
