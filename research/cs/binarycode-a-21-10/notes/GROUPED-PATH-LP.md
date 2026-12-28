@@ -88,3 +88,27 @@ with a different vertex-subset cycle enumeration, and labelg/
 sort-unique matches shortg. Graph chunks are consecutive groups
 of 5000 lines (00..32, last4371). This is a complete p33 family
 exclusion, not the entire t10 or global A(21,10) problem.
+
+## Complete t10 r1 p29 exclusion
+
+For any t10 r1 p29 q13..15, singleton unused budget D=30−2q<=4,
+where a=#d12 pairs and full cut deficit <=2(D−a)<=8.
+Removing d18 endpoints, residual minority k=10−e yields minimum
+full deficit e(e+1) if endpoints differ, e(e−1) if they agree.
+Exactly3 agreement columns, so e<=3, residual cut deficit<=12.
+For each v=0..3, sum(e(e+1)−2max(e−v,0))<=8+6v.
+Use these four inequalities as last rows of grouped-path LP,
+valid regardless of d12 placement (not requiring a=0).
+All 423989 base graph types covered by 230898 exact smaller
+deletion witnesses (already independently archived), 193091
+remain. Chunk into consecutive 5000 graph lines (00..38).
+All-wedge and C7 pattern generation cap12: 40657946 patterns
+independently replayed. Grouped LP 192923 independently
+checked duals, full pair LP fallback 167 duals. Last type
+chunk22 idx3957: lift to 23-row columns including endpoint
+bits, require full even weight and per-column cut deficit<=8.
+1140 candidate columns, q>=13 and a+2q<=30 with exact optional
+distance10/12/14 indicator variables; d18 pair exactly18.
+Exact branch closes in 19 nodes/10 boxes, independent
+joint pattern and box verifier passed. Thus every t10 r1 p29
+shape including d12 is excluded. Only r1 p28 q16 remains.
