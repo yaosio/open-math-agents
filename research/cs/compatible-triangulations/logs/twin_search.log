@@ -1,0 +1,3 @@
+n 12 fan 36 SAT tests 0 compatible 0 unknown 0 max solver time 0 elapsed 0.031333497987361625
+n 15 fan 19 SAT tests 17 compatible 15 unknown 2 max solver time 2.1449370100017404 elapsed 10.826825322001241
+n 18 fan 3 SAT tests 33 compatible 2 unknown 31 max solver time 3.6071448379952926 elapsed 110.26371086899599

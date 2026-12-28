@@ -1,0 +1,8 @@
+h,k 4 8 profiles 27 maxsum 12
+top 20 full SAT checked 20 elapsed 0.5629888300027233 max degree requirement 16
+h,k 5 10 profiles 59 maxsum 14
+top 20 full SAT checked 20 elapsed 2.0135834730026545 max degree requirement 20
+h,k 6 12 profiles 112 maxsum 18
+top 20 full SAT checked 20 elapsed 5.090889450992108 max degree requirement 26
+h,k 8 12 profiles 325 maxsum 20
+top 20 full SAT checked 20 elapsed 11.531570505991112 max degree requirement 29

@@ -49,7 +49,7 @@ def independent_check(P,Q,h,ep,eq,phi):
   assert gp(X) and all(not cross(X,e,f) for e,f in itertools.combinations(F,2))
  assert {tuple(sorted(phi[i] for i in t)) for t in faces(P,ep)}==faces(Q,eq)
  return True
-def sat_compat(P,Q,budget=200000,forced_only=False,sym=True,solver=Cadical195):
+def sat_compat(P,Q,budget=200000,forced_only=False,sym=True,solver=Cadical195,forbid_fan=False,forbid_root=False,local_faces=False,fixed=None):
  P,h,E,K,F=geom(P);Q,h2,E2,L,G=geom(Q);n=len(P)
  assert len(Q)==n and h==h2 and n>=3
  I=IDPool();S=solver()
@@ -59,6 +59,9 @@ def sat_compat(P,Q,budget=200000,forced_only=False,sym=True,solver=Cadical195):
  M=[[I.id(('M',i,j)) if (i<h)==(j<h) else 0 for j in range(n)] for i in range(n)]
  for i in range(n):
   one([j for j in M[i] if j]);one([M[j][i] for j in range(n) if M[j][i]])
+ if fixed:
+  for i,j in fixed.items():
+   assert M[i][j];S.add_clause([M[i][j]])
  if sym:
   R=[I.id(('rotation',k,s)) for k in range(h) for s in (-1,1)]
   one(R)
@@ -73,6 +76,35 @@ def sat_compat(P,Q,budget=200000,forced_only=False,sym=True,solver=Cadical195):
   if not forced_only:
    C=CardEnc.equals(lits=W,bound=3*n-h-3,vpool=I,encoding=EncType.seqcounter)
    S.append_formula(C.clauses)
+ if local_faces and not forced_only:
+  # Local certificates replacing global cardinality-only propagation.
+  # Every selected non-hull edge borders exactly one empty face on each side;
+  # a hull edge borders one on its inward side. Face iff its three edges exist.
+  EI={e:i for i,e in enumerate(E)}
+  for X,W in [(P,U),(Q,V)]:
+   sides=[[[],[]] for _ in E]
+   for a,b,c in itertools.combinations(range(n),3):
+    if not empty_triangle(X,a,b,c):continue
+    f=I.id(('face',W[0],a,b,c))
+    es0=[W[EI[e]] for e in ((a,b),(a,c),(b,c))]
+    for e in es0:S.add_clause([-f,e])
+    S.add_clause([f]+[-e for e in es0])
+    for u,v,w in [(a,b,c),(a,c,b),(b,c,a)]:
+     sides[EI[(u,v)]][int(orient(X[u],X[v],X[w])>0)].append(f)
+   for i,(u,v) in enumerate(E):
+    bd=u<h and v<h and ((v-u)%h in (1,h-1))
+    for L in sides[i]:
+     if bd and not L:continue
+     S.add_clause([-W[i]]+L)
+     for f,g in itertools.combinations(L,2):S.add_clause([-f,-g])
+ if forbid_fan:
+  assert h==3
+  for W in [U,V]:
+   for a in range(h):S.add_clause([-W[i] for i,e in enumerate(E) if a in e])
+ if forbid_root:
+  assert h==3
+  for W in [U,V]:
+   for a in range(h,n):S.add_clause([-W[E.index((i,a))] for i in range(h)])
  # Linking constraints for every possible assignment of both endpoints.
  for p,(i,j) in enumerate(E):
   for q,(x,y) in enumerate(E):

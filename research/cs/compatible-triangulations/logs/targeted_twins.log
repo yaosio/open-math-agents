@@ -1,0 +1,11 @@
+base 0 55198 incompatible marked interior pairs 12 of36
+target 15 fan 7 tests 5 compatible 5 unknown 0 elapsed 0.8055850090022432
+target 21 fan 0 tests 12 compatible 12 unknown 0 elapsed 9.640532385994447
+multicluster 24 (True, 0.3717704309965484, {'restarts': 53, 'conflicts': 1132, 'decisions': 3453, 'propagations': 1203611})
+base 997 52275 incompatible marked interior pairs 0 of36
+target 15 fan 0 tests 0 compatible 0 unknown 0 elapsed 10.66011278500082
+target 21 fan 0 tests 0 compatible 0 unknown 0 elapsed 10.660122008994222
+base 31938 55198 incompatible marked interior pairs 12 of36
+target 15 fan 0 tests 12 compatible 12 unknown 0 elapsed 11.90935806100606
+target 21 fan 0 tests 12 compatible 12 unknown 0 elapsed 18.97473889500543
+multicluster 24 (True, 0.0980856880050851, {'restarts': 4, 'conflicts': 173, 'decisions': 462, 'propagations': 338452})
