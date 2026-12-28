@@ -1,0 +1,113 @@
+intcomplexity/lean/UnifiedBenchMatch.lean:893:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'FamilyWord.convertWord_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FamilyWord.wordCheck_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+intcomplexity/lean/UnifiedBenchMatch.lean:1033:4: warning: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+intcomplexity/lean/UnifiedBenchMatch.lean:1033:6: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+intcomplexity/lean/UnifiedBenchMatch.lean:1089:50: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [Inside, mask, rank]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+intcomplexity/lean/UnifiedBenchMatch.lean:1119:45: warning: This simp argument is unused:
+  comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [Inside, rank, alphaRank]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+intcomplexity/lean/UnifiedBenchMatch.lean:1179:50: warning: This simp argument is unused:
+  comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [box, Inside, value, alpha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+intcomplexity/lean/UnifiedBenchMatch.lean:1179:55: warning: This simp argument is unused:
+  alpha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [box, Inside, value, comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+intcomplexity/lean/UnifiedBenchMatch.lean:1193:51: warning: This simp argument is unused:
+  comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [box, Inside, weight, alpha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+intcomplexity/lean/UnifiedBenchMatch.lean:1193:56: warning: This simp argument is unused:
+  alpha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [box, Inside, weight, comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FamilyFactor.proper_factor_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FamilyFactor.weight_comp' depends on axioms: [propext]
+'FamilyFactor.decode_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FamilyWeighted.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FamilyCompact.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FamilyShape.atIndex_factor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuthoritativeLookup.lookupBound_sound' depends on axioms: [propext, Quot.sound]
+'GlobalCertificate.all_of_local' depends on axioms: [propext, Quot.sound]
+'GlobalCertificate.use_bound' depends on axioms: [propext, Quot.sound]
+'GlobalCertificate.local_of_splits' depends on axioms: [propext, Quot.sound]
+'UnifiedCertificate.family_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedCertificate.lookup_below' depends on axioms: [propext, Quot.sound]
+'UnifiedRows.row_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedRows.all_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+type checking took 21.9s
+UnifiedConcrete.sparseSample0 : checkSparseBlock 0 = true
+type checking took 24.5s
+UnifiedConcrete.sparseSample8 : checkSparseBlock 8 = true
+type checking took 35s
+UnifiedConcrete.sparseSample16 : checkSparseBlock 16 = true
+type checking took 41.7s
+UnifiedConcrete.sparseSample24 : checkSparseBlock 24 = true
+type checking took 64.1s
+UnifiedConcrete.sparseSample80 : checkSparseBlock 80 = true
+type checking took 66.4s
+UnifiedConcrete.sparseSample140 : checkSparseBlock 140 = true
+type checking took 67.3s
+UnifiedConcrete.familySample0 : checkFamilyBlock 0 = true
+type checking took 71.2s
+UnifiedConcrete.familySample32 : checkFamilyBlock 32 = true
+type checking took 73.3s
+UnifiedConcrete.familySample100 : checkFamilyBlock 100 = true
+type checking took 75.7s
+UnifiedConcrete.familySample200 : checkFamilyBlock 200 = true
+cumulative profiling times:
+	attribute application 0.118ms
+	elaboration 20.1ms
+	fix level params 0.0705ms
+	instantiate metavars 0.1ms
+	interpretation 0.36ms
+	let-to-have transformation 0.169ms
+	linting 244ms
+	overlappingInstancesLinter 11ms
+	parsing 2.07ms
+	process pre-definitions 5.71ms
+	share common exprs 0.194ms
+	tactic execution 24.9ms
+	tacticAnalysis 54.7ms
+	type checking 541s
+	typeclass inference 3.59ms
+
+real	2m51.071s
+user	2m25.865s
+sys	0m13.389s

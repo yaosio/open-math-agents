@@ -1,0 +1,1106 @@
+import Mathlib.Tactic
+namespace PackedBounds
+
+/-- One guard bit per fixed-width natural digit. -/
+def pack (w : ℕ) : List ℕ → ℕ
+  | [] => 0
+  | x :: xs => 2^(w+1) * pack w xs + x
+
+def guards (w n : ℕ) : ℕ := pack w (List.replicate n (2^w))
+
+def checkLe (w : ℕ) (xs ys : List ℕ) : Bool :=
+  let g := guards w xs.length
+  ((g + pack w ys - pack w xs) &&& g) == g
+
+lemma guards_succ (w n : ℕ) : guards w (n+1) = 2^(w+1)*guards w n + 2^w := by
+  simp [guards, List.replicate_succ, pack]
+
+lemma pack_le_guards (w : ℕ) (xs : List ℕ) (h : ∀ x ∈ xs, x < 2^w) : pack w xs ≤ guards w xs.length := by
+  induction xs with
+  | nil => simp [pack,guards]
+  | cons x xs ih =>
+    have hx := h x (by simp)
+    have ht := ih (fun y hy => h y (by simp [hy]))
+    rw [List.length_cons, guards_succ]
+    exact Nat.add_le_add (Nat.mul_le_mul_left _ ht) (Nat.le_of_lt hx)
+
+/-- AND separates cleanly at a power-of-two digit boundary. -/
+lemma and_concat {i a b x y : ℕ} (ha : a < 2^i) (hb : b < 2^i) :
+    (2^i*x+a) &&& (2^i*y+b) = 2^i*(x &&& y)+(a &&& b) := by
+  apply Nat.eq_of_testBit_eq
+  intro j
+  rw [Nat.testBit_and, Nat.testBit_two_pow_mul_add _ ha,
+    Nat.testBit_two_pow_mul_add _ hb,
+    Nat.testBit_two_pow_mul_add _ (lt_of_le_of_lt Nat.and_le_left ha)]
+  by_cases h : j < i <;> simp [h, Nat.testBit_and]
+
+/-- A single bitwise natural-number test certifies every component inequality. -/
+theorem checkLe_sound (w : ℕ) (xs ys : List ℕ) (hlen : xs.length=ys.length)
+    (hx : ∀ x ∈ xs, x < 2^w) (hy : ∀ y ∈ ys, y < 2^w)
+    (hc : checkLe w xs ys = true) : List.Forall₂ (· ≤ ·) xs ys := by
+  induction xs generalizing ys with
+  | nil =>
+    cases ys with
+    | nil => exact List.Forall₂.nil
+    | cons y ys => simp at hlen
+  | cons x xs ih =>
+    cases ys with
+    | nil => simp at hlen
+    | cons y ys =>
+      have hlen' : xs.length=ys.length := by simpa using hlen
+      have xlt := hx x (by simp)
+      have ylt := hy y (by simp)
+      have xt : ∀ z ∈ xs, z < 2^w := fun z hz => hx z (by simp [hz])
+      have yt : ∀ z ∈ ys, z < 2^w := fun z hz => hy z (by simp [hz])
+      let B := 2^w
+      let C := 2^(w+1)
+      let G := guards w xs.length
+      let X := pack w xs
+      let Y := pack w ys
+      have hB : 0 < B := by dsimp [B]; positivity
+      have hC : C = 2*B := by dsimp [B,C]; rw [pow_succ]; ring
+      have hX : X ≤ G := pack_le_guards w xs xt
+      have hxle : x ≤ B+y := by dsimp [B]; omega
+      have htail : X ≤ G+Y := by omega
+      have h₁ := Nat.sub_add_cancel hxle
+      have h₂ := Nat.sub_add_cancel htail
+      have h₃ := congrArg (fun z => C*z) h₂
+      simp only [Nat.mul_add] at h₃
+      have hZ : guards w (x::xs).length + pack w (y::ys) - pack w (x::xs) =
+          C*(G+Y-X)+(B+y-x) := by
+        apply Nat.sub_eq_of_eq_add
+        rw [List.length_cons, guards_succ, pack, pack]
+        change C*G+B + (C*Y+y) = C*(G+Y-X)+(B+y-x)+(C*X+x)
+        have h₄ : C*(G+Y) = C*G+C*Y := Nat.mul_add _ _ _
+        omega
+      have hD : B+y-x < C := by change y < B at ylt; omega
+      have hBC : B<C := by omega
+      have h' : (C*(G+Y-X)+(B+y-x)) &&& (C*G+B) = C*G+B := by
+        unfold checkLe at hc
+        simp only [beq_iff_eq] at hc
+        rw [hZ, List.length_cons, guards_succ] at hc
+        exact hc
+      have hstep := and_concat (i:=w+1) (x:=G+Y-X) (y:=G) hD hBC
+      change (C*(G+Y-X)+(B+y-x)) &&& (C*G+B) = C*((G+Y-X)&&&G)+((B+y-x)&&&B) at hstep
+      rw [hstep] at h'
+      have hlow : (B+y-x)&&&B = B := by
+        have hmod := congrArg (fun z => z%C) h'
+        simp only [Nat.mul_add_mod_self_left] at hmod
+        rwa [Nat.mod_eq_of_lt (lt_of_le_of_lt Nat.and_le_left hD),Nat.mod_eq_of_lt hBC] at hmod
+      have htest := congrArg (fun z => z.testBit w) hlow
+      have hbit : B.testBit w = true := Nat.testBit_of_two_pow_le_and_two_pow_add_one_gt (by rfl) hBC
+      rw [Nat.testBit_and,hbit,Bool.and_true] at htest
+      have hdge : B ≤ B+y-x := Nat.ge_two_pow_of_testBit htest
+      have hxy : x ≤ y := by omega
+      have hhigh : (G+Y-X)&&&G = G := by
+        rw [hlow] at h'
+        have hm : C*((G+Y-X)&&&G) = C*G := Nat.add_right_cancel h'
+        exact Nat.eq_of_mul_eq_mul_left (by omega : 0<C) hm
+      have htailCheck : checkLe w xs ys = true := by
+        unfold checkLe
+        simp only [beq_iff_eq]
+        exact hhigh
+      exact List.Forall₂.cons hxy (ih ys hlen' xt yt htailCheck)
+
+lemma pack_mul (w a : ℕ) (xs : List ℕ) : pack w (xs.map (fun x => a*x)) = a*pack w xs := by
+  induction xs with
+  | nil => simp [pack]
+  | cons x xs ih => simp [pack,ih]; ring
+
+lemma pack_add_const (w a : ℕ) (xs : List ℕ) :
+    pack w (xs.map (fun x => x+a)) = pack w xs + a*pack w (List.replicate xs.length 1) := by
+  induction xs with
+  | nil => simp [pack]
+  | cons x xs ih => simp [pack,ih,List.replicate_succ]; ring
+
+lemma pack_append (w : ℕ) (xs ys : List ℕ) :
+    pack w (xs++ys) = 2^((w+1)*xs.length)*pack w ys + pack w xs := by
+  induction xs with
+  | nil => simp [pack]
+  | cons x xs ih =>
+    rw [List.cons_append,pack,ih,List.length_cons,Nat.mul_succ,pow_add,pack]
+    ring
+
+lemma pack_lt (w : ℕ) (xs : List ℕ) (h : ∀ x ∈ xs, x < 2^(w+1)) :
+    pack w xs < 2^((w+1)*xs.length) := by
+  induction xs with
+  | nil => simp [pack]
+  | cons x xs ih =>
+    have hx := h x (by simp)
+    have ht := ih (fun y hy => h y (by simp [hy]))
+    rw [pack,List.length_cons]
+    calc
+      2^(w+1)*pack w xs+x < 2^(w+1)*(pack w xs+1) := by rw [Nat.mul_add,Nat.mul_one]; omega
+      _ ≤ 2^(w+1)*2^((w+1)*xs.length) := Nat.mul_le_mul_left _ (by omega)
+      _ = _ := by rw [Nat.mul_succ,pow_add _ ((w+1)*xs.length) (w+1)]; ring
+
+/-- Rotate the packed representation by a whole number of digits, without unpacking it. -/
+theorem pack_rotate (w : ℕ) (xs : List ℕ) (r : ℕ) (hr : r ≤ xs.length)
+    (h : ∀ x ∈ xs, x < 2^(w+1)) :
+    pack w (xs.drop r ++ xs.take r) = pack w xs / 2^((w+1)*r) +
+      (pack w xs % 2^((w+1)*r)) * 2^((w+1)*(xs.length-r)) := by
+  have ht : (xs.take r).length = r := by simp [List.length_take, min_eq_left hr]
+  have hp := pack_append w (xs.take r) (xs.drop r)
+  rw [List.take_append_drop,ht] at hp
+  have hlo : pack w (xs.take r) < 2^((w+1)*r) := by
+    have H := pack_lt w (xs.take r) (fun x hx => h x (List.mem_of_mem_take hx))
+    simpa only [ht] using H
+  rw [hp, Nat.mul_add_div (by positivity), Nat.div_eq_of_lt hlo,add_zero,
+    Nat.mul_add_mod,Nat.mod_eq_of_lt hlo,pack_append,List.length_drop]
+  ring
+
+def addPos (a x : ℕ) : ℕ := if x=0 then 0 else x+a
+def mask (x : ℕ) : ℕ := if x=0 then 0 else 1
+lemma pack_add_pos (w a : ℕ) (xs : List ℕ) :
+    pack w (xs.map (addPos a)) = pack w xs + a*pack w (xs.map mask) := by
+  induction xs with
+  | nil => simp [pack]
+  | cons x xs ih =>
+    by_cases h : x=0 <;> simp [pack,ih,addPos,mask,h] <;> ring
+
+lemma forall₂_get {α β : Type} {R : α → β → Prop} {xs : List α} {ys : List β}
+    (h : List.Forall₂ R xs ys) (i : ℕ) (hx : i<xs.length) (hy : i<ys.length) : R xs[i] ys[i] := by
+  induction h generalizing i with
+  | nil => simp at hx
+  | @cons x y xs ys hxy hrest ih =>
+    cases i with
+    | zero => simpa using hxy
+    | succ i => exact ih i (by simpa using hx) (by simpa using hy)
+
+lemma rotated_get (xs : List ℕ) (r s : ℕ) (hr : r<xs.length) (hs : s<xs.length) :
+    (xs.drop r ++ xs.take r)[s]'(by simp [List.length_drop,List.length_take,min_eq_left (Nat.le_of_lt hr)]; omega)
+    = xs[(r+s)%xs.length]'(Nat.mod_lt _ (by omega)) := by
+  by_cases h : r+s < xs.length
+  · rw [List.getElem_append_left (by simp [List.length_drop]; omega),List.getElem_drop]
+    congr 1
+    exact (Nat.mod_eq_of_lt h).symm
+  · rw [List.getElem_append_right (by simp [List.length_drop]; omega),List.getElem_take]
+    congr 1
+    rw [List.length_drop,Nat.mod_eq_sub_mod (by omega : xs.length ≤ r+s),Nat.mod_eq_of_lt (by omega : r+s-xs.length < xs.length)]
+    omega
+
+def rotPacked (w n p r : ℕ) : ℕ :=
+  let q := 2^((w+1)*r)
+  p/q + (p%q)*2^((w+1)*(n-r))
+
+def rowMax (xs : List ℕ) := xs.max?.getD 0
+def rowMin (xs : List ℕ) := xs.min?.getD 0
+
+lemma le_rowMax {xs : List ℕ} {x : ℕ} (hx : x∈xs) : x ≤ rowMax xs :=
+  List.le_max?_getD_of_mem hx
+lemma rowMin_le {xs : List ℕ} {x : ℕ} (hx : x∈xs) : rowMin xs ≤ x :=
+  List.min?_getD_le_of_mem hx
+
+/-- Check one whole row of cyclic product inequalities by one packed comparison. -/
+def mulOne (w a r : ℕ) (xs ys : List ℕ) : Bool :=
+  if a*rowMax xs ≤ rowMin ys then true else
+    let g := guards w xs.length
+    ((g + rotPacked w ys.length (pack w ys) r - a*pack w xs) &&& g) == g
+
+theorem mulOne_sound {w a r : ℕ} {xs ys : List ℕ} (hlen : xs.length=ys.length)
+    (hr : r<ys.length) (hx : a*rowMax xs < 2^w) (hy : rowMax ys < 2^w)
+    (hc : mulOne w a r xs ys = true) {s : ℕ} (hs : s<xs.length) :
+    a*xs[s] ≤ ys[(r+s)%ys.length]'(Nat.mod_lt _ (by omega)) := by
+  unfold mulOne at hc
+  split at hc
+  · rename_i h
+    exact (Nat.mul_le_mul_left _ (le_rowMax (List.getElem_mem hs))).trans
+      (h.trans (rowMin_le (List.getElem_mem (Nat.mod_lt _ (by omega)))))
+  · have hx' : ∀ z ∈ xs.map (fun x => a*x), z < 2^w := by
+      intro z hz
+      obtain ⟨x,hm,rfl⟩ := List.mem_map.mp hz
+      exact (Nat.mul_le_mul_left _ (le_rowMax hm)).trans_lt hx
+    have hy' : ∀ z ∈ ys.drop r ++ ys.take r, z < 2^w := by
+      intro z hz
+      rcases List.mem_append.mp hz with h|h
+      · exact (le_rowMax (List.mem_of_mem_drop h)).trans_lt hy
+      · exact (le_rowMax (List.mem_of_mem_take h)).trans_lt hy
+    have hp := pack_rotate w ys r (Nat.le_of_lt hr) (fun z hz =>
+      (le_rowMax hz).trans_lt (hy.trans (Nat.pow_lt_pow_right (by decide : 1 < (2:ℕ)) (by omega : w < w+1))))
+    have ch : checkLe w (xs.map (fun x => a*x)) (ys.drop r ++ ys.take r) = true := by
+      unfold checkLe
+      rw [List.length_map,pack_mul,hp]
+      exact hc
+    have hl : (xs.map (fun x => a*x)).length = (ys.drop r ++ ys.take r).length := by
+      simp [List.length_drop,List.length_take,min_eq_left (Nat.le_of_lt hr)]; omega
+    have h := forall₂_get (checkLe_sound w _ _ hl hx' hy' ch) s (by simpa using hs) (by rw [←hl]; simpa using hs)
+    rw [List.getElem_map,rotated_get ys r s hr (by omega)] at h
+    exact h
+
+/-- Like mulOne, skipping zero entries that represent unreachable residues. -/
+def addOne (w a r : ℕ) (xs ys : List ℕ) : Bool :=
+  if a+rowMax xs ≤ rowMin ys then true else
+    let g := guards w xs.length
+    ((g + rotPacked w ys.length (pack w ys) r - (pack w xs+a*pack w (xs.map mask))) &&& g) == g
+
+theorem addOne_sound {w a r : ℕ} {xs ys : List ℕ} (hlen : xs.length=ys.length)
+    (hr : r<ys.length) (hx : a+rowMax xs < 2^w) (hy : rowMax ys < 2^w)
+    (hc : addOne w a r xs ys = true) {s : ℕ} (hs : s<xs.length) (hpos : 0<xs[s]) :
+    a+xs[s] ≤ ys[(r+s)%ys.length]'(Nat.mod_lt _ (by omega)) := by
+  unfold addOne at hc
+  split at hc
+  · rename_i h
+    exact (Nat.add_le_add_left (le_rowMax (List.getElem_mem hs)) _).trans
+      (h.trans (rowMin_le (List.getElem_mem (Nat.mod_lt _ (by omega)))))
+  · have hx' : ∀ z ∈ xs.map (addPos a), z < 2^w := by
+      intro z hz
+      obtain ⟨x,hm,rfl⟩ := List.mem_map.mp hz
+      unfold addPos
+      split
+      · positivity
+      · have h := Nat.add_le_add_left (le_rowMax hm) a
+        omega
+    have hy' : ∀ z ∈ ys.drop r ++ ys.take r, z < 2^w := by
+      intro z hz
+      rcases List.mem_append.mp hz with h|h
+      · exact (le_rowMax (List.mem_of_mem_drop h)).trans_lt hy
+      · exact (le_rowMax (List.mem_of_mem_take h)).trans_lt hy
+    have hp := pack_rotate w ys r (Nat.le_of_lt hr) (fun z hz =>
+      (le_rowMax hz).trans_lt (hy.trans (Nat.pow_lt_pow_right (by decide : 1 < (2:ℕ)) (by omega : w < w+1))))
+    have ch : checkLe w (xs.map (addPos a)) (ys.drop r ++ ys.take r) = true := by
+      unfold checkLe
+      rw [List.length_map,pack_add_pos,hp]
+      exact hc
+    have hl : (xs.map (addPos a)).length = (ys.drop r ++ ys.take r).length := by
+      simp [List.length_drop,List.length_take,min_eq_left (Nat.le_of_lt hr)]; omega
+    have h := forall₂_get (checkLe_sound w _ _ hl hx' hy' ch) s (by simpa using hs) (by rw [←hl]; simpa using hs)
+    rw [List.getElem_map,rotated_get ys r s hr (by omega)] at h
+    simp only [addPos,if_neg (by omega : ¬ xs[s]=0)] at h
+    omega
+
+def mulCheck (w : ℕ) (A B C : List ℕ) : Bool :=
+  decide (A.length=C.length) && decide (B.length=C.length) &&
+  decide (rowMax A*rowMax B<2^w) && decide (rowMax C<2^w) &&
+  (if rowMax A*rowMax B≤rowMin C then true else
+    (List.range C.length).all fun r => mulOne w (A[r]?.getD 0) r B C)
+
+theorem mulCheck_sound {w : ℕ} {A B C : List ℕ} (hc : mulCheck w A B C = true)
+    {r s : ℕ} (hr : r<A.length) (hs : s<B.length) (hC : 0<C.length) :
+    A[r]*B[s]≤C[(r+s)%C.length]'(Nat.mod_lt _ hC) := by
+  simp only [mulCheck,Bool.and_eq_true,decide_eq_true_eq] at hc
+  obtain ⟨⟨⟨⟨ha,hb⟩,hp⟩,hy⟩,h⟩ := hc
+  split at h
+  · rename_i hmax
+    exact (Nat.mul_le_mul (le_rowMax (List.getElem_mem hr)) (le_rowMax (List.getElem_mem hs))).trans
+      (hmax.trans (rowMin_le (List.getElem_mem (Nat.mod_lt _ hC))))
+  · have hrow := List.all_eq_true.mp h r (List.mem_range.mpr (by omega))
+    rw [List.getElem?_eq_getElem hr] at hrow
+    simp only [Option.getD_some] at hrow
+    exact mulOne_sound hb (by omega) ((Nat.mul_le_mul_right _ (le_rowMax (List.getElem_mem hr))).trans_lt hp) hy hrow hs
+
+def addCheck (w : ℕ) (A B C : List ℕ) : Bool :=
+  decide (A.length=C.length) && decide (B.length=C.length) &&
+  decide (rowMax A+rowMax B<2^w) && decide (rowMax C<2^w) &&
+  (if rowMax A+rowMax B≤rowMin C then true else
+    (List.range C.length).all fun r =>
+      let a:=A[r]?.getD 0
+      if a=0 then true else addOne w a r B C)
+
+theorem addCheck_sound {w : ℕ} {A B C : List ℕ} (hc : addCheck w A B C = true)
+    {r s : ℕ} (hr : r<A.length) (hs : s<B.length) (hC : 0<C.length)
+    (hrp : 0<A[r]) (hsp : 0<B[s]) : A[r]+B[s]≤C[(r+s)%C.length]'(Nat.mod_lt _ hC) := by
+  simp only [addCheck,Bool.and_eq_true,decide_eq_true_eq] at hc
+  obtain ⟨⟨⟨⟨ha,hb⟩,hp⟩,hy⟩,h⟩ := hc
+  split at h
+  · rename_i hmax
+    exact (Nat.add_le_add (le_rowMax (List.getElem_mem hr)) (le_rowMax (List.getElem_mem hs))).trans
+      (hmax.trans (rowMin_le (List.getElem_mem (Nat.mod_lt _ hC))))
+  · have hrow := List.all_eq_true.mp h r (List.mem_range.mpr (by omega))
+    rw [List.getElem?_eq_getElem hr] at hrow
+    simp only [Option.getD_some,if_neg (by omega : ¬ A[r]=0)] at hrow
+    exact addOne_sound hb (by omega) ((Nat.add_le_add_right (le_rowMax (List.getElem_mem hr)) _).trans_lt hp) hy hrow hs hsp
+
+end PackedBounds
+namespace PackedVec
+open PackedBounds
+
+lemma pack_get (w : ℕ) (xs : List ℕ) (h : ∀ x∈xs, x < 2^(w+1)) (i : ℕ) (hi : i<xs.length) :
+    (pack w xs / 2^((w+1)*i))%2^(w+1)=xs[i] := by
+  induction xs generalizing i with
+  | nil => simp at hi
+  | cons x xs ih =>
+    have hx := h x (by simp)
+    have ht : ∀ y∈xs, y < 2^(w+1) := fun y hy => h y (by simp [hy])
+    cases i with
+    | zero => simp [pack,Nat.mod_eq_of_lt hx]
+    | succ i =>
+      rw [Nat.mul_succ,pow_add,Nat.mul_comm (2^((w+1)*i)),←Nat.div_div_eq_div_mul,pack,Nat.mul_add_div (by positivity),Nat.div_eq_of_lt hx,add_zero]
+      exact ih ht i (by simpa using hi)
+
+structure Vec (w : ℕ) where
+  vals : List ℕ
+  p : ℕ
+  maskP : ℕ
+  mx : ℕ
+  mn : ℕ
+  len : ℕ
+  hp : p=pack w vals
+  hm : maskP=pack w (vals.map mask)
+  hx : mx=rowMax vals
+  hn : mn=rowMin vals
+  hl : len=vals.length
+
+def make (w : ℕ) (xs : List ℕ) : Vec w := ⟨xs,pack w xs,pack w (xs.map mask),rowMax xs,rowMin xs,xs.length,rfl,rfl,rfl,rfl,rfl⟩
+
+def digit {w : ℕ} (v : Vec w) (i : ℕ) : ℕ := (v.p >>> ((w+1)*i))%2^(w+1)
+
+lemma digit_eq {w : ℕ} (v : Vec w) (h : v.mx<2^w) (i : ℕ) (hi : i<v.len) :
+    digit v i=v.vals[i]'(by rw [←v.hl]; exact hi) := by
+  unfold digit
+  rw [v.hp,Nat.shiftRight_eq_div_pow]
+  exact pack_get w v.vals (fun x hx => (le_rowMax hx).trans_lt ((v.hx ▸ h).trans (Nat.pow_lt_pow_right (by decide : 1<(2:ℕ)) (by omega : w<w+1)))) i (by rw [←v.hl]; exact hi)
+
+def mulOne {w : ℕ} (a r : ℕ) (B C : Vec w) : Bool :=
+  if a*B.mx≤C.mn then true else
+    let g:=guards w B.len
+    ((g+rotPacked w C.len C.p r-a*B.p)&&&g)==g
+
+def addOne {w : ℕ} (a r : ℕ) (B C : Vec w) : Bool :=
+  if a+B.mx≤C.mn then true else
+    let g:=guards w B.len
+    ((g+rotPacked w C.len C.p r-(B.p+a*B.maskP))&&&g)==g
+
+lemma mulOne_eq {w : ℕ} (a r : ℕ) (B C : Vec w) : mulOne a r B C=PackedBounds.mulOne w a r B.vals C.vals := by
+  unfold mulOne PackedBounds.mulOne
+  rw [B.hx,C.hn,B.hl,C.hl,C.hp,B.hp]
+lemma addOne_eq {w : ℕ} (a r : ℕ) (B C : Vec w) : addOne a r B C=PackedBounds.addOne w a r B.vals C.vals := by
+  unfold addOne PackedBounds.addOne
+  rw [B.hx,C.hn,B.hl,C.hl,C.hp,B.hp,B.hm]
+
+def mulCheck {w : ℕ} (A B C : Vec w) : Bool :=
+  decide (A.len=C.len) && decide (B.len=C.len) &&
+  decide (A.mx<2^w) && decide (A.mx*B.mx<2^w) && decide (C.mx<2^w) &&
+  (if A.mx*B.mx≤C.mn then true else (List.range C.len).all fun r => mulOne (digit A r) r B C)
+
+def addCheck {w : ℕ} (A B C : Vec w) : Bool :=
+  decide (A.len=C.len) && decide (B.len=C.len) &&
+  decide (A.mx<2^w) && decide (A.mx+B.mx<2^w) && decide (C.mx<2^w) &&
+  (if A.mx+B.mx≤C.mn then true else (List.range C.len).all fun r => let a:=digit A r; if a=0 then true else addOne a r B C)
+
+/-- Same verified check, with no list indexing or reconstruction in the packed comparison loop. -/
+theorem mulCheck_implies {w : ℕ} (A B C : Vec w) (hc : mulCheck A B C = true) :
+    PackedBounds.mulCheck w A.vals B.vals C.vals = true := by
+  simp only [mulCheck,Bool.and_eq_true,decide_eq_true_eq] at hc
+  obtain ⟨⟨⟨⟨⟨ha,hb⟩,hA⟩,hab⟩,hC⟩,h⟩ := hc
+  simp only [PackedBounds.mulCheck,Bool.and_eq_true,decide_eq_true_eq]
+  refine ⟨⟨⟨⟨by rw [←A.hl,←C.hl]; exact ha,by rw [←B.hl,←C.hl]; exact hb⟩,
+    by rw [←A.hx,←B.hx]; exact hab⟩,by rw [←C.hx]; exact hC⟩,?_⟩
+  rw [←A.hx,←B.hx,←C.hn,←C.hl]
+  split at h
+  · rename_i hmax
+    rw [if_pos hmax]
+  · split
+    · rfl
+    · apply List.all_eq_true.mpr
+      intro r hr
+      have hrow := List.all_eq_true.mp h r hr
+      have hri : r<A.len := by rw [ha]; exact List.mem_range.mp hr
+      rw [digit_eq A hA r hri,mulOne_eq] at hrow
+      rw [List.getElem?_eq_getElem (by rw [←A.hl]; exact hri),Option.getD_some]
+      exact hrow
+
+theorem addCheck_implies {w : ℕ} (A B C : Vec w) (hc : addCheck A B C = true) :
+    PackedBounds.addCheck w A.vals B.vals C.vals = true := by
+  simp only [addCheck,Bool.and_eq_true,decide_eq_true_eq] at hc
+  obtain ⟨⟨⟨⟨⟨ha,hb⟩,hA⟩,hab⟩,hC⟩,h⟩ := hc
+  simp only [PackedBounds.addCheck,Bool.and_eq_true,decide_eq_true_eq]
+  refine ⟨⟨⟨⟨by rw [←A.hl,←C.hl]; exact ha,by rw [←B.hl,←C.hl]; exact hb⟩,
+    by rw [←A.hx,←B.hx]; exact hab⟩,by rw [←C.hx]; exact hC⟩,?_⟩
+  rw [←A.hx,←B.hx,←C.hn,←C.hl]
+  split at h
+  · rename_i hmax
+    rw [if_pos hmax]
+  · split
+    · rfl
+    · apply List.all_eq_true.mpr
+      intro r hr
+      have hrow := List.all_eq_true.mp h r hr
+      have hri : r<A.len := by rw [ha]; exact List.mem_range.mp hr
+      rw [List.getElem?_eq_getElem (by rw [←A.hl]; exact hri),Option.getD_some]
+      rw [digit_eq A hA r hri] at hrow
+      by_cases hz : A.vals[r]'(by rw [←A.hl]; exact hri)=0
+      · simp [hz]
+      · simp only [if_neg hz,addOne_eq] at hrow ⊢
+        exact hrow
+
+end PackedVec
+namespace FamilyGuard
+open PackedBounds PackedVec
+
+lemma pack_zero (w n : ℕ) : pack w (List.replicate n 0)=0 := by
+ induction n with
+ | zero => rfl
+ | succ n ih => simp [List.replicate_succ,pack,ih]
+
+lemma pack_zipAdd (w : ℕ) (xs ys : List ℕ) (h : xs.length=ys.length) :
+    pack w (List.zipWith (·+·) xs ys)=pack w xs+pack w ys := by
+ induction xs generalizing ys with
+ | nil => cases ys <;> simp_all [pack]
+ | cons x xs ih =>
+   cases ys with
+   | nil => simp at h
+   | cons y ys => simp [pack,ih ys (by simpa using h)]; ring
+
+def aligned (xs : List ℕ) (t : ℕ) : List ℕ :=
+  xs.reverse.drop (xs.length-1-t) ++ List.replicate (xs.length-1-t) 0
+
+lemma aligned_len (xs : List ℕ) (t : ℕ) : (aligned xs t).length=xs.length := by
+  simp only [aligned,List.length_append,List.length_drop,List.length_reverse,List.length_replicate]
+  omega
+
+lemma aligned_get (xs : List ℕ) (t i : ℕ) (ht : t<xs.length) (hi : i≤t) :
+   (aligned xs t)[i]'(by rw [aligned_len]; omega) = xs[t-i]'(by omega) := by
+  unfold aligned
+  rw [List.getElem_append_left (by simp only [List.length_drop,List.length_reverse]; omega),List.getElem_drop,List.getElem_reverse]
+  congr 1
+  try simp only [List.length_reverse]
+  omega
+
+lemma pack_aligned (w : ℕ) (xs : List ℕ) (t : ℕ) (ht : t<xs.length)
+    (h : ∀ x∈xs,x<2^(w+1)) : pack w (aligned xs t) = pack w xs.reverse / 2^((w+1)*(xs.length-1-t)) := by
+  let sh := xs.length-1-t
+  have hsh : (xs.reverse.take sh).length=sh := by simp only [List.length_take,List.length_reverse]; exact min_eq_left (by omega)
+  have hp := pack_append w (xs.reverse.take sh) (xs.reverse.drop sh)
+  rw [List.take_append_drop,hsh] at hp
+  have hlo : pack w (xs.reverse.take sh) < 2^((w+1)*sh) := by
+    have HH := pack_lt w (xs.reverse.take sh) (fun x hx => h x (List.mem_reverse.mp (List.mem_of_mem_take hx)))
+    simpa only [hsh] using HH
+  unfold aligned
+  change pack w (xs.reverse.drop sh ++ List.replicate sh 0) = _
+  rw [pack_append,pack_zero,Nat.mul_zero,zero_add,hp,Nat.mul_add_div (by positivity),Nat.div_eq_of_lt hlo,add_zero]
+
+def packedCheck (w : ℕ) (xs : List ℕ) (t k mask : ℕ) : Bool :=
+  let z := (2^w-k)*pack w (List.replicate xs.length 1)+pack w xs+
+    pack w xs.reverse/2^((w+1)*(xs.length-1-t))
+  (((z &&& mask) ||| (2^w ||| 2^((w+1)*t+w))) == mask)
+
+/-- A selected guard bit certifies the corresponding complement-pair sum. The endpoint bits may be ignored. -/
+theorem packedCheck_sound {w : ℕ} {xs : List ℕ} {t k mask i : ℕ}
+    (ht : t<xs.length) (hi : 0 < i ∧ i < t) (hk : k≤2^w)
+    (hB : ∀ x∈xs,2*x<2^w) (hmask : mask.testBit ((w+1)*i+w)=true)
+    (hc : packedCheck w xs t k mask=true) : k≤xs[i]'(by omega)+xs[t-i]'(by omega) := by
+  let al:=aligned xs t
+  let ys:=List.zipWith (·+·) xs al
+  let Zs:=ys.map (fun x=>x+(2^w-k))
+  let Z:=(2^w-k)*pack w (List.replicate xs.length 1)+pack w xs+
+    pack w xs.reverse/2^((w+1)*(xs.length-1-t))
+  have hlen : al.length=xs.length := aligned_len _ _
+  have hylen : ys.length=xs.length := by simp [ys,List.length_zipWith,hlen]
+  have hZlen : Zs.length=xs.length := by simp [Zs,hylen]
+  have hp : Z=pack w Zs := by
+    dsimp [Z,Zs]
+    rw [←pack_aligned w xs t ht (fun x hx => (show x<2^w from by have hh:=hB x hx; omega).trans (Nat.pow_lt_pow_right (by decide) (by omega))),pack_add_const,hylen,pack_zipAdd _ _ _ hlen.symm]
+    ring
+  have hAl : ∀ x∈al,2*x<2^w := by
+    intro x hx
+    unfold al aligned at hx
+    rcases List.mem_append.mp hx with h|h
+    · exact hB x (List.mem_reverse.mp (List.mem_of_mem_drop h))
+    · have he : x=0 := (List.mem_replicate.mp h).2
+      subst x
+      positivity
+  have hd : ∀ x∈Zs, x<2^(w+1) := by
+    intro x hx
+    obtain ⟨j,hj,rfl⟩ := List.getElem_of_mem hx
+    dsimp [Zs,ys]
+    have hxj : j<xs.length := by omega
+    have haj : j<al.length := by omega
+    have hx₀ := hB xs[j] (List.getElem_mem hxj)
+    have hx₁ := hAl al[j] (List.getElem_mem haj)
+    rw [List.getElem_map,List.getElem_zipWith,pow_succ]
+    rw [Nat.mul_comm, two_mul]
+    omega
+  have hb := congrArg (fun z => z.testBit ((w+1)*i+w)) (beq_iff_eq.mp hc)
+  rw [hmask] at hb
+  change (((Z &&& mask) ||| (2^w ||| 2^((w+1)*t+w)))).testBit ((w+1)*i+w)=true at hb
+  rw [Nat.testBit_or,Nat.testBit_and,hmask,Bool.and_true,Nat.testBit_or,Nat.testBit_two_pow,Nat.testBit_two_pow] at hb
+  have hne₁ : w≠(w+1)*i+w := by
+    have hpos : 0<(w+1)*i := Nat.mul_pos (by omega) hi.1
+    omega
+  have hne₂ : (w+1)*t+w≠(w+1)*i+w := by
+    have hlt := Nat.mul_lt_mul_of_pos_left hi.2 (by omega : 0<w+1)
+    omega
+  simp only [hne₁,hne₂,decide_false,Bool.or_false] at hb
+  have hdiv : (Z/2^((w+1)*i)).testBit w=true := by rw [Nat.testBit_div_two_pow,Nat.add_comm]; exact hb
+  have hmod : ((Z/2^((w+1)*i))%2^(w+1)).testBit w=true := by
+    simp [Nat.testBit_mod_two_pow, show w < w+1 by omega,hdiv]
+  rw [hp,pack_get w Zs hd i (by omega)] at hmod
+  have hge := Nat.ge_two_pow_of_testBit hmod
+  change 2^w≤Zs[i]'(by omega) at hge
+  dsimp [Zs,ys] at hge
+  rw [List.getElem_map,List.getElem_zipWith,aligned_get xs t i ht (by omega)] at hge
+  omega
+
+end FamilyGuard
+namespace FamilyWord
+open PackedBounds FamilyGuard
+
+def unpack (w : ℕ) : ℕ → ℕ → List ℕ
+  | 0, _ => []
+  | n+1, x => x%2^(w+1) :: unpack w n (x/2^(w+1))
+
+lemma unpack_length (w n x : ℕ) : (unpack w n x).length=n := by
+  induction n generalizing x with
+  | zero => rfl
+  | succ n ih => simp [unpack,ih]
+
+lemma unpack_bounded (w n x : ℕ) : ∀ a∈unpack w n x, a<2^(w+1) := by
+  induction n generalizing x with
+  | zero => simp [unpack]
+  | succ n ih =>
+    intro a ha
+    rcases List.mem_cons.mp ha with h|h
+    · subst a; exact Nat.mod_lt _ (by positivity)
+    · exact ih _ _ h
+
+lemma pack_unpack (w n x : ℕ) (hx : x < 2^((w+1)*n)) : pack w (unpack w n x)=x := by
+  induction n generalizing x with
+  | zero => simp [unpack,pack] at *; omega
+  | succ n ih =>
+    have hy : x/2^(w+1)<2^((w+1)*n) := by
+      apply (Nat.div_lt_iff_lt_mul (by positivity)).2
+      rwa [Nat.mul_succ,pow_add] at hx
+    rw [unpack,pack,ih _ hy]
+    exact (Nat.add_comm _ _).trans (Nat.mod_add_div _ _)
+
+lemma unpack_pack (w : ℕ) (xs : List ℕ) (h : ∀ x∈xs,x<2^(w+1)) : unpack w xs.length (pack w xs)=xs := by
+  induction xs with
+  | nil => rfl
+  | cons x xs ih =>
+    have hx := h x (by simp)
+    have ht : ∀ y∈xs,y<2^(w+1) := fun y hy => h y (by simp [hy])
+    rw [List.length_cons,unpack,pack,Nat.mul_add_mod,Nat.mod_eq_of_lt hx,Nat.mul_add_div (by positivity),Nat.div_eq_of_lt hx,add_zero,ih ht]
+
+lemma unpack_get (w n x i : ℕ) (hi : i<n) :
+    (unpack w n x)[i]'(by rwa [unpack_length]) = (x/2^((w+1)*i))%2^(w+1) := by
+  induction n generalizing x i with
+  | zero => omega
+  | succ n ih =>
+    cases i with
+    | zero => simp [unpack]
+    | succ i =>
+      change (unpack w n (x/2^(w+1)))[i]'(by rw [unpack_length]; omega) = _
+      rw [ih _ i (by omega),Nat.mul_succ,pow_add _ ((w+1)*i) (w+1),Nat.mul_comm (2^((w+1)*i)),Nat.div_div_eq_div_mul]
+
+lemma unpack_split (w l h x : ℕ) (hx : x<2^((w+1)*(l+h))) :
+    unpack w (l+h) x = unpack w l (x%2^((w+1)*l)) ++ unpack w h (x/2^((w+1)*l)) := by
+  let y:=unpack w l (x%2^((w+1)*l)) ++ unpack w h (x/2^((w+1)*l))
+  have hlen : y.length=l+h := by simp [y,unpack_length]
+  have hy : ∀ a∈y,a<2^(w+1) := by
+    intro a ha
+    rcases List.mem_append.mp ha with h|h <;> exact unpack_bounded _ _ _ _ h
+  have hilo : x/2^((w+1)*l)<2^((w+1)*h) := by
+    apply (Nat.div_lt_iff_lt_mul (by positivity)).2
+    rw [←pow_add]
+    convert hx using 2 <;> ring
+  have hp : pack w y=x := by
+    unfold y
+    rw [pack_append,unpack_length,pack_unpack _ _ _ hilo,pack_unpack _ _ _ (Nat.mod_lt _ (by positivity))]
+    exact (Nat.add_comm _ _).trans (Nat.mod_add_div _ _)
+  have H := unpack_pack w y hy
+  rw [hlen,hp] at H
+  exact H
+
+/-- Expand packed digits to a new stride, with optional reversal, in logarithmic-depth recursion. -/
+def convertWord (src dst : ℕ) (rev : Bool) : ℕ → ℕ → ℕ → ℕ
+  | 0,_,x => x
+  | f+1,n,x =>
+    if n≤1 then x else
+      let l:=n/2
+      let h:=n-l
+      let lo:=x%2^((src+1)*l)
+      let hi:=x/2^((src+1)*l)
+      let a:=convertWord src dst rev f l lo
+      let b:=convertWord src dst rev f h hi
+      if rev then 2^((dst+1)*h)*a+b else 2^((dst+1)*l)*b+a
+
+theorem convertWord_correct (src dst f n x : ℕ) (rev : Bool) (hn : n≤2^f) (hx : x<2^((src+1)*n)) :
+    convertWord src dst rev f n x=pack dst (if rev then (unpack src n x).reverse else unpack src n x) := by
+  induction f generalizing n x with
+  | zero =>
+    have hh : n≤1 := by simpa using hn
+    interval_cases n
+    · have hx0 : x=0 := by simp at hx; omega
+      subst x; cases rev <;> rfl
+    · have h' : x<2^(src+1) := by simpa using hx
+      cases rev <;> simp [convertWord,unpack,pack,Nat.mod_eq_of_lt h']
+  | succ f ih =>
+    rw [convertWord]
+    split
+    · rename_i h
+      interval_cases n
+      · have hx0 : x=0 := by simp at hx; omega
+        subst x; cases rev <;> rfl
+      · have h' : x<2^(src+1) := by simpa using hx
+        cases rev <;> simp [unpack,pack,Nat.mod_eq_of_lt h']
+    · let l:=n/2
+      let h:=n-l
+      have hl : l+h=n := by dsimp [l,h]; omega
+      have h₁ : l≤2^f := by dsimp [l]; rw [pow_succ] at hn; omega
+      have h₂ : h≤2^f := by dsimp [h,l]; rw [pow_succ] at hn; omega
+      have hhi : x/2^((src+1)*l)<2^((src+1)*h) := by
+        apply (Nat.div_lt_iff_lt_mul (by positivity)).2
+        rw [←pow_add,←Nat.mul_add,show h+l=n by omega]
+        exact hx
+      have hs := unpack_split src l h x (by rwa [hl])
+      rw [hl] at hs
+      change (if rev then
+        2^((dst+1)*h)*convertWord src dst rev f l (x%2^((src+1)*l))+convertWord src dst rev f h (x/2^((src+1)*l)) else
+        2^((dst+1)*l)*convertWord src dst rev f h (x/2^((src+1)*l))+convertWord src dst rev f l (x%2^((src+1)*l))) = _
+      rw [ih _ _ h₁ (Nat.mod_lt _ (by positivity)),ih _ _ h₂ hhi,hs]
+      cases rev <;> simp [pack_append,List.reverse_append,unpack_length]
+
+lemma ones_mul (w n : ℕ) : (2^(w+1)-1)*pack w (List.replicate n 1)=2^((w+1)*n)-1 := by
+  induction n with
+  | zero => simp [pack]
+  | succ n ih =>
+    let R:=(2:ℕ)^(w+1)
+    have hR : 0<R := by dsimp [R]; positivity
+    have hpow : 0<R^n := pow_pos hR _
+    simp only [List.replicate_succ,pack]
+    conv_rhs => rw [Nat.mul_succ,pow_add,pow_mul]
+    change (R-1)*(R*pack w (List.replicate n 1)+1)=R^n*R-1
+    rw [pow_mul] at ih
+    change (R-1)*pack w (List.replicate n 1)=R^n-1 at ih
+    calc
+      (R-1)*(R*pack w (List.replicate n 1)+1)=R*((R-1)*pack w (List.replicate n 1))+(R-1) := by ring
+      _ = R*(R^n-1)+(R-1) := by rw [ih]
+      _ = R^n*R-1 := by
+        rw [Nat.mul_sub_left_distrib,Nat.mul_one,Nat.mul_comm R (R^n)]
+        have hle : R ≤ R^n*R := by
+          have h := Nat.mul_le_mul_right R (show 1≤R^n by omega)
+          simpa using h
+        omega
+
+def onesFast (w n : ℕ) : ℕ := (2^((w+1)*n)-1)/(2^(w+1)-1)
+lemma onesFast_eq (w n : ℕ) : onesFast w n=pack w (List.replicate n 1) := by
+  unfold onesFast
+  rw [←ones_mul]
+  apply Nat.mul_div_cancel_left
+  have h : 1<(2:ℕ)^(w+1) := one_lt_pow₀ (by decide) (by omega)
+  omega
+
+def wordCheck (w n F R t k mask : ℕ) : Bool :=
+  let z := (2^w-k)*onesFast w n+F+R/2^((w+1)*(n-1-t))
+  (((z &&& mask) ||| (2^w ||| 2^((w+1)*t+w)))==mask)
+
+theorem wordCheck_eq (w : ℕ) (xs : List ℕ) (t k mask : ℕ) :
+    wordCheck w xs.length (pack w xs) (pack w xs.reverse) t k mask=packedCheck w xs t k mask := by
+  unfold wordCheck packedCheck
+  rw [onesFast_eq]
+
+#print axioms convertWord_correct
+#print axioms wordCheck_eq
+end FamilyWord
+namespace FamilyMask
+
+def repeatBlock (x q : ℕ) : ℕ → ℕ
+ | 0 => 0
+ | n+1 => 2^q * repeatBlock x q n + x
+
+lemma repeatBlock_lt (x q n : ℕ) (hx : x < 2^q) : repeatBlock x q n < 2^(q*n) := by
+ induction n with
+ | zero => simp [repeatBlock]
+ | succ n ih =>
+   rw [repeatBlock,Nat.mul_succ,pow_add]
+   calc
+     2^q * repeatBlock x q n+x < 2^q*(repeatBlock x q n+1) := by rw [Nat.mul_add,Nat.mul_one]; omega
+     _ ≤ 2^q*2^(q*n) := Nat.mul_le_mul_left _ (by omega)
+     _ = 2^(q*n)*2^q := Nat.mul_comm _ _
+
+lemma repeatBlock_bit (x q n j i : ℕ) (hx : x<2^q) (hi : i<q) (hj : j<n) :
+ (repeatBlock x q n).testBit (q*j+i) = x.testBit i := by
+ induction j generalizing n with
+ | zero =>
+   cases n with
+   | zero => omega
+   | succ n => simp only [repeatBlock,Nat.mul_zero,zero_add,Nat.testBit_two_pow_mul_add _ hx,if_pos hi]
+ | succ j ih =>
+   cases n with
+   | zero => omega
+   | succ n =>
+     rw [repeatBlock,Nat.testBit_two_pow_mul_add _ hx,Nat.mul_succ]
+     have hge : ¬ q*j+q+i<q := by omega
+     rw [if_neg hge]
+     have heq : q*j+q+i-q=q*j+i := by omega
+     rw [heq]
+     exact ih n (by omega)
+
+abbrev Box := List (ℕ×ℕ)
+def extent : Box → ℕ
+ | [] => 1
+ | (r,_)::bs => r*extent bs
+
+def rank : Box → List ℕ → ℕ
+ | (r,a)::bs,b::cs => b*extent bs+rank bs cs
+ | _,_ => 0
+
+def alphaRank : Box → ℕ
+ | [] => 0
+ | (_,a)::bs => a*extent bs+alphaRank bs
+
+def comp : Box → List ℕ → List ℕ
+ | (_,a)::bs,b::cs => (a-b)::comp bs cs
+ | _,_ => []
+
+def Inside : Box → List ℕ → Prop
+ | [],[] => True
+ | (r,a)::bs,b::cs => b≤a ∧ a<r ∧ Inside bs cs
+ | _,_ => False
+
+def mask (w : ℕ) : Box → ℕ
+ | [] => 2^w
+ | (_,a)::bs => repeatBlock (mask w bs) ((w+1)*extent bs) (a+1)
+
+lemma rank_lt {bs : Box} {cs : List ℕ} (h : Inside bs cs) : rank bs cs < extent bs := by
+ induction bs generalizing cs with
+ | nil => cases cs <;> simp_all [Inside,rank,extent]
+ | cons f bs ih =>
+   rcases f with ⟨r,a⟩
+   cases cs with
+   | nil => simp [Inside] at h
+   | cons b cs =>
+     obtain ⟨hba,har,ht⟩ := h
+     have hlt := ih ht
+     simp only [rank,extent]
+     calc
+       b*extent bs+rank bs cs < b*extent bs+extent bs := Nat.add_lt_add_left hlt _
+       _ = (b+1)*extent bs := by ring
+       _ ≤ r*extent bs := Nat.mul_le_mul_right _ (by omega)
+
+lemma mask_lt (w : ℕ) {bs : Box} {cs : List ℕ} (h : Inside bs cs) :
+ mask w bs < 2^((w+1)*extent bs) := by
+ induction bs generalizing cs with
+ | nil => simp only [mask,extent,Nat.mul_one]; exact Nat.pow_lt_pow_right (by decide) (by omega)
+ | cons f bs ih =>
+   rcases f with ⟨r,a⟩
+   cases cs with
+   | nil => simp [Inside] at h
+   | cons b cs =>
+     obtain ⟨_,har,ht⟩ := h
+     simp only [mask,extent]
+     refine (repeatBlock_lt _ _ _ (ih ht)).trans_le ?_
+     apply Nat.pow_le_pow_right (by decide)
+     calc
+       ((w+1)*extent bs)*(a+1) ≤ ((w+1)*extent bs)*r := Nat.mul_le_mul_left _ (by omega)
+       _ = _ := by ring
+
+theorem mask_bit (w : ℕ) {bs : Box} {cs : List ℕ} (h : Inside bs cs) :
+ (mask w bs).testBit ((w+1)*rank bs cs+w)=true := by
+ induction bs generalizing cs with
+ | nil => cases cs <;> simp_all [Inside,mask,rank,Nat.testBit_two_pow]
+ | cons f bs ih =>
+   rcases f with ⟨r,a⟩
+   cases cs with
+   | nil => simp [Inside] at h
+   | cons b cs =>
+     obtain ⟨hba,har,ht⟩ := h
+     have hlt := rank_lt ht
+     have hidx : (w+1)*rank bs cs+w < (w+1)*extent bs := by
+       have hle := Nat.mul_le_mul_left (w+1) (show rank bs cs+1≤extent bs from by omega)
+       rw [Nat.mul_add,Nat.mul_one] at hle
+       omega
+     simp only [mask,rank]
+     rw [show (w+1)*(b*extent bs+rank bs cs)+w = ((w+1)*extent bs)*b+((w+1)*rank bs cs+w) by ring]
+     rw [repeatBlock_bit _ _ _ _ _ (mask_lt w ht) hidx (by omega)]
+     exact ih ht
+
+lemma comp_inside {bs : Box} {cs : List ℕ} (h : Inside bs cs) : Inside bs (comp bs cs) := by
+ induction bs generalizing cs with
+ | nil => cases cs <;> simp_all [Inside,comp]
+ | cons f bs ih =>
+   rcases f with ⟨r,a⟩
+   cases cs with
+   | nil => simp [Inside] at h
+   | cons b cs =>
+     obtain ⟨hba,har,ht⟩ := h
+     exact ⟨by omega,har,ih ht⟩
+
+lemma rank_comp {bs : Box} {cs : List ℕ} (h : Inside bs cs) : rank bs cs+rank bs (comp bs cs)=alphaRank bs := by
+ induction bs generalizing cs with
+ | nil => cases cs <;> simp_all [Inside,rank,comp,alphaRank]
+ | cons f bs ih =>
+   rcases f with ⟨r,a⟩
+   cases cs with
+   | nil => simp [Inside] at h
+   | cons b cs =>
+     obtain ⟨hba,har,ht⟩ := h
+     have hsum := ih ht
+     simp only [rank,comp,alphaRank]
+     calc
+       b*extent bs+rank bs cs+((a-b)*extent bs+rank bs (comp bs cs)) =
+         (b+(a-b))*extent bs+(rank bs cs+rank bs (comp bs cs)) := by ring
+       _ = _ := by rw [hsum,Nat.add_sub_of_le hba]
+
+end FamilyMask
+namespace FamilyFactor
+open FamilyMask
+
+structure Dim where
+  p : ℕ
+  r : ℕ
+  a : ℕ
+  w : ℕ
+
+def box (ds : List Dim) : Box := ds.map fun d => (d.r,d.a)
+def alpha (ds : List Dim) : List ℕ := ds.map Dim.a
+
+def value : List Dim → List ℕ → ℕ
+ | d::ds,b::bs => d.p^b*value ds bs
+ | _,_ => 1
+
+def weight : List Dim → List ℕ → ℕ
+ | d::ds,b::bs => d.w*b+weight ds bs
+ | _,_ => 0
+
+def Valid (ds : List Dim) : Prop := ∀ d∈ds, Nat.Prime d.p ∧ d.a<d.r
+
+lemma alpha_inside {ds : List Dim} (h : Valid ds) : Inside (box ds) (alpha ds) := by
+ induction ds with
+ | nil => trivial
+ | cons d ds ih =>
+   exact ⟨le_rfl,(h d (by simp)).2,ih (fun x hx => h x (by simp [hx]))⟩
+
+lemma divisor_inside {ds : List Dim} (h : Valid ds) {x : ℕ} (hx : x ∣ value ds (alpha ds)) :
+    ∃ bs, Inside (box ds) bs ∧ value ds bs=x := by
+ induction ds generalizing x with
+ | nil =>
+   have hx1 : x=1 := Nat.dvd_one.mp hx
+   exact ⟨[],trivial,hx1.symm⟩
+ | cons d ds ih =>
+   have hd := h d (by simp)
+   change x ∣ d.p^d.a*value ds (alpha ds) at hx
+   obtain ⟨u,v,hu,hv,rfl⟩ := Nat.dvd_mul.mp hx
+   obtain ⟨b,hb,rfl⟩ := (Nat.dvd_prime_pow hd.1).mp hu
+   obtain ⟨cs,hcs,he⟩ := ih (fun z hz => h z (by simp [hz])) hv
+   exact ⟨b::cs,⟨hb,hd.2,hcs⟩,by simp [value,he]⟩
+
+lemma value_comp {ds : List Dim} {bs : List ℕ} (h : Inside (box ds) bs) :
+    value ds bs*value ds (comp (box ds) bs)=value ds (alpha ds) := by
+ induction ds generalizing bs with
+ | nil => cases bs <;> simp_all [box,Inside,value,comp,alpha]
+ | cons d ds ih =>
+   cases bs with
+   | nil => simp [box,Inside] at h
+   | cons b bs =>
+     obtain ⟨hb,_,ht⟩ := h
+     change (d.p^b*value ds bs)*(d.p^(d.a-b)*value ds (comp (box ds) bs)) = d.p^d.a*value ds (alpha ds)
+     calc
+       _ = (d.p^b*d.p^(d.a-b))*(value ds bs*value ds (comp (box ds) bs)) := by ring
+       _ = _ := by rw [←pow_add,Nat.add_sub_of_le hb,ih ht]
+
+lemma weight_comp {ds : List Dim} {bs : List ℕ} (h : Inside (box ds) bs) :
+    weight ds bs+weight ds (comp (box ds) bs)=weight ds (alpha ds) := by
+ induction ds generalizing bs with
+ | nil => cases bs <;> simp_all [box,Inside,weight,comp,alpha]
+ | cons d ds ih =>
+   cases bs with
+   | nil => simp [box,Inside] at h
+   | cons b bs =>
+     obtain ⟨hb,_,ht⟩ := h
+     change (d.w*b+weight ds bs)+(d.w*(d.a-b)+weight ds (comp (box ds) bs))=d.w*d.a+weight ds (alpha ds)
+     calc
+       _ = d.w*(b+(d.a-b))+(weight ds bs+weight ds (comp (box ds) bs)) := by ring
+       _ = _ := by rw [Nat.add_sub_of_le hb,ih ht]
+
+lemma rank_zero_value_one {ds : List Dim} {bs : List ℕ} (h : Inside (box ds) bs)
+    (hz : rank (box ds) bs=0) : value ds bs=1 := by
+ induction ds generalizing bs with
+ | nil => rfl
+ | cons d ds ih =>
+   cases bs with
+   | nil => simp [box,Inside] at h
+   | cons b bs =>
+     obtain ⟨hb,hr,ht⟩ := h
+     have hext : 0<extent (box ds) := by exact Nat.lt_of_le_of_lt (Nat.zero_le _) (rank_lt ht)
+     change b*extent (box ds)+rank (box ds) bs=0 at hz
+     have hm : b*extent (box ds)=0 := by omega
+     have hb0 : b=0 := (Nat.mul_eq_zero.mp hm).resolve_right (by omega)
+     have hbr : rank (box ds) bs=0 := by omega
+     simp [value,hb0,ih ht hbr]
+
+def decode : Box → ℕ → List ℕ
+ | [] , _ => []
+ | _::bs,i => i/extent bs :: decode bs (i%extent bs)
+
+lemma decode_rank {bs : Box} {cs : List ℕ} (h : Inside bs cs) : decode bs (rank bs cs)=cs := by
+ induction bs generalizing cs with
+ | nil => cases cs <;> simp_all [decode,Inside]
+ | cons d bs ih =>
+   rcases d with ⟨r,a⟩
+   cases cs with
+   | nil => simp [Inside] at h
+   | cons b cs =>
+     obtain ⟨_,_,ht⟩ := h
+     have hh:=rank_lt ht
+     simp only [decode,rank]
+     rw [Nat.mul_comm b, Nat.mul_add_div (by omega),Nat.div_eq_of_lt hh,add_zero,Nat.mul_add_mod,Nat.mod_eq_of_lt hh,ih ht]
+
+lemma alphaRank_eq (ds : List Dim) : rank (box ds) (alpha ds)=alphaRank (box ds) := by
+ induction ds with
+ | nil => rfl
+ | cons d ds ih =>
+   change d.a*extent (box ds)+rank (box ds) (alpha ds)=d.a*extent (box ds)+alphaRank (box ds)
+   rw [ih]
+
+/-- Every proper factor pair of a given box value has complementary, strictly interior ranks. -/
+theorem proper_factor_pair {ds : List Dim} (h : Valid ds) {x y : ℕ}
+    (hx : 1<x) (hy : 1<y) (hm : x*y=value ds (alpha ds)) :
+    ∃ bs, Inside (box ds) bs ∧ value ds bs=x ∧ value ds (comp (box ds) bs)=y ∧
+      0<rank (box ds) bs ∧ rank (box ds) bs<alphaRank (box ds) := by
+  obtain ⟨bs,hbs,hxval⟩ := divisor_inside h ⟨y,hm.symm⟩
+  have hc := value_comp hbs
+  rw [hxval,←hm] at hc
+  have hyval : value ds (comp (box ds) bs)=y := Nat.eq_of_mul_eq_mul_left (by omega) hc
+  have hpos : 0<rank (box ds) bs := by
+    by_contra! h0
+    have hh:=rank_zero_value_one hbs (by omega)
+    omega
+  have hcpos : 0<rank (box ds) (comp (box ds) bs) := by
+    by_contra! h0
+    have hh:=rank_zero_value_one (comp_inside hbs) (by omega)
+    omega
+  have hsum:=rank_comp hbs
+  exact ⟨bs,hbs,hxval,hyval,hpos,by omega⟩
+
+#print axioms proper_factor_pair
+#print axioms weight_comp
+#print axioms decode_rank
+end FamilyFactor
+namespace FamilyWeighted
+open FamilyMask FamilyFactor FamilyGuard FamilyWord PackedBounds
+
+/-- A single packed comparison certifies every proper factor pair, with an
+additive weight on the prime-exponent coordinates of the divisor box. -/
+theorem bound {ds : List Dim} {xs : List ℕ} {w O k x y : ℕ}
+    (hd : Valid ds) (hx : 1<x) (hy : 1<y)
+    (hm : x*y=value ds (alpha ds))
+    (hlen : xs.length=extent (box ds))
+    (hB : ∀ z∈xs,2*z<2^w)
+    (hk : k-1+2*O-weight ds (alpha ds)≤2^w)
+    (hc : wordCheck w xs.length (pack w xs) (pack w xs.reverse)
+      (alphaRank (box ds)) (k-1+2*O-weight ds (alpha ds)) (mask w (box ds))=true) :
+    ∃ i j : ℕ, ∃ hi : i<xs.length, ∃ hj : j<xs.length,
+      value ds (decode (box ds) i)=x ∧ value ds (decode (box ds) j)=y ∧
+      k ≤ (weight ds (decode (box ds) i)+xs[i]-O)+
+          (weight ds (decode (box ds) j)+xs[j]-O)+1 := by
+  obtain ⟨bs,hbs,hxv,hyv,hip,hit⟩ := proper_factor_pair hd hx hy hm
+  let i := rank (box ds) bs
+  let j := rank (box ds) (comp (box ds) bs)
+  have hsum : i+j=alphaRank (box ds) := rank_comp hbs
+  have hi : i<xs.length := by rw [hlen]; exact rank_lt hbs
+  have hj : j<xs.length := by rw [hlen]; exact rank_lt (comp_inside hbs)
+  have ht : alphaRank (box ds)<xs.length := by
+    rw [hlen,←alphaRank_eq]; exact rank_lt (alpha_inside hd)
+  rw [wordCheck_eq] at hc
+  have hsumR := packedCheck_sound ht ⟨hip,hit⟩ hk hB (mask_bit w hbs) hc
+  have hji : alphaRank (box ds)-i=j := by omega
+  change k-1+2*O-weight ds (alpha ds)≤xs[i]+xs[alphaRank (box ds)-i] at hsumR
+  simp only [hji] at hsumR
+  have hsumW := weight_comp hbs
+  refine ⟨i,j,hi,hj,?_,?_,?_⟩
+  · rw [show decode (box ds) i=bs from decode_rank hbs]; exact hxv
+  · rw [show decode (box ds) j=comp (box ds) bs from decode_rank (comp_inside hbs)]; exact hyv
+  · rw [show decode (box ds) i=bs from decode_rank hbs,
+        show decode (box ds) j=comp (box ds) bs from decode_rank (comp_inside hbs)]
+    omega
+#print axioms bound
+end FamilyWeighted
+namespace FamilyCompact
+open FamilyMask FamilyFactor FamilyWord FamilyGuard PackedBounds
+
+def digit (src code i : ℕ) : ℕ := (code/2^((src+1)*i))%2^(src+1)
+
+def costAt (ds : List Dim) (src code O i : ℕ) : ℕ :=
+  weight ds (decode (box ds) i)+digit src code i-O
+
+def valueAt (ds : List Dim) (i : ℕ) : ℕ := value ds (decode (box ds) i)
+
+lemma digit_lt (src code i : ℕ) : digit src code i < 2^(src+1) :=
+  Nat.mod_lt _ (by positivity)
+
+lemma digit_small {src w code i : ℕ} (h : src+2≤w) : 2*digit src code i<2^w := by
+  have hd := digit_lt src code i
+  have hh : 2^(src+2)≤(2:ℕ)^w := Nat.pow_le_pow_right (by decide) h
+  rw [show src+2=src+1+1 by omega,pow_succ] at hh
+  omega
+
+theorem check_sound {ds : List Dim} {src w f code O k x y : ℕ}
+    (hd : Valid ds) (hx : 1<x) (hy : 1<y) (hm : x*y=value ds (alpha ds))
+    (hn : extent (box ds)≤2^f) (hcode : code<2^((src+1)*extent (box ds)))
+    (hwidth : src+2≤w) (hk : k-1+2*O-weight ds (alpha ds)≤2^w)
+    (hc : wordCheck w (extent (box ds))
+        (convertWord src w false f (extent (box ds)) code)
+        (convertWord src w true f (extent (box ds)) code)
+        (alphaRank (box ds)) (k-1+2*O-weight ds (alpha ds)) (mask w (box ds))=true) :
+    ∃ i j : ℕ, i<extent (box ds) ∧ j<extent (box ds) ∧
+      valueAt ds i=x ∧ valueAt ds j=y ∧ k≤costAt ds src code O i+costAt ds src code O j+1 := by
+  let xs := unpack src (extent (box ds)) code
+  have hlen : xs.length=extent (box ds) := unpack_length _ _ _
+  have hB : ∀ z∈xs,2*z<2^w := by
+    intro z hz
+    obtain ⟨i,hi,rfl⟩ := List.getElem_of_mem hz
+    have hi' : i<extent (box ds) := by omega
+    have hg := unpack_get src _ code i hi'
+    change xs[i]=digit src code i at hg
+    rw [hg]
+    exact digit_small hwidth
+  rw [convertWord_correct _ _ _ _ _ _ hn hcode,convertWord_correct _ _ _ _ _ _ hn hcode] at hc
+  simp only [Bool.false_eq_true,if_false,if_true] at hc
+  change wordCheck w (extent (box ds)) (pack w xs) (pack w xs.reverse)
+    (alphaRank (box ds)) (k-1+2*O-weight ds (alpha ds)) (mask w (box ds))=true at hc
+  rw [←hlen] at hc
+  obtain ⟨i,j,hi,hj,hiv,hjv,hcost⟩ := FamilyWeighted.bound hd hx hy hm hlen hB hk hc
+  have hi' : i<extent (box ds) := by omega
+  have hj' : j<extent (box ds) := by omega
+  have hgi := unpack_get src _ code i hi'
+  have hgj := unpack_get src _ code j hj'
+  change xs[i]=digit src code i at hgi
+  change xs[j]=digit src code j at hgj
+  rw [hgi,hgj] at hcost
+  exact ⟨i,j,hi',hj',hiv,hjv,hcost⟩
+
+#print axioms check_sound
+end FamilyCompact
+namespace FastDecode
+open FamilyMask FamilyFactor FamilyCompact
+/-- Carry the current mixed-radix extent through the recursion. -/
+def decodeFast : Box → ℕ → ℕ → List ℕ
+  | [],_,_ => []
+  | (r,_)::bs,n,i =>
+    let q:=n/r
+    i/q :: decodeFast bs q (i%q)
+
+theorem decodeFast_eq (bs : Box) (i : ℕ) (hr : ∀ b∈bs,0<b.1) :
+    decodeFast bs (extent bs) i=decode bs i := by
+  induction bs generalizing i with
+  | nil => rfl
+  | cons b bs ih =>
+    rcases b with ⟨r,a⟩
+    have hp := hr (r,a) (by simp)
+    have ht : ∀ b∈bs,0<b.1 := fun b hb => hr b (by simp [hb])
+    simp only [extent,decodeFast,decode]
+    rw [Nat.mul_div_cancel_left _ hp,ih _ ht]
+
+/-- Jointly compute value and additive weight from one pass. -/
+def evalDigits : List Dim → List ℕ → ℕ × ℕ
+  | d::ds,b::bs =>
+    let z:=evalDigits ds bs
+    (d.p^b*z.1,d.w*b+z.2)
+  | _,_ => (1,0)
+lemma evalDigits_eq (ds : List Dim) (bs : List ℕ) :
+    evalDigits ds bs=(value ds bs,weight ds bs) := by
+  induction ds generalizing bs with
+  | nil => rfl
+  | cons d ds ih => cases bs <;> simp [evalDigits,value,weight,ih]
+def evalAt (ds : List Dim) (i : ℕ) : ℕ × ℕ :=
+  evalDigits ds (decodeFast (box ds) (extent (box ds)) i)
+theorem evalAt_eq {ds : List Dim} (h : Valid ds) (i : ℕ) :
+    evalAt ds i=(valueAt ds i,weight ds (decode (box ds) i)) := by
+  have hr : ∀ b∈box ds,0<b.1 := by
+    intro b hb
+    obtain ⟨d,hd,rfl⟩ := List.mem_map.mp hb
+    exact Nat.lt_of_le_of_lt (Nat.zero_le _) (h d hd).2
+  simp [evalAt,decodeFast_eq _ _ hr,evalDigits_eq,valueAt]
+#print axioms evalAt_eq
+end FastDecode
