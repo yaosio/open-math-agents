@@ -1,0 +1,9 @@
+macro trie 133 good 19314 / 181545
+prepared 40 types, 1364 queues
+K 5 states 2145 edges 28053 live 1304
+macro trie 133 good 70915 / 726313
+prepared 40 types, 5460 queues
+K 6 states 14597 edges 71185 live 6415
+macro trie 133 good 299079 / 2905385
+prepared 40 types, 21844 queues
+CAP 100002 processed 66248

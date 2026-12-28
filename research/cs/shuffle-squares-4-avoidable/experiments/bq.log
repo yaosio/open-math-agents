@@ -1,0 +1,15 @@
+2047 K2 queues 20 states 123 edges 249 tail-live 120
+2047 K3 queues 84 states 1142 edges 1680 tail-live 847
+2047 K4 queues 340 states 3181 edges 4477 tail-live 2096
+4087 K2 queues 20 states 51 edges 97 tail-live 50
+4087 K3 queues 84 states 270 edges 412 tail-live 244
+4087 K4 queues 340 states 832 edges 1182 tail-live 714
+8183 K2 queues 20 states 67 edges 136 tail-live 65
+8183 K3 queues 84 states 481 edges 749 tail-live 428
+8183 K4 queues 340 states 3299 edges 4702 tail-live 2847
+4095 K2 queues 20 states 24 edges 55 tail-live 24
+4095 K3 queues 84 states 300 edges 504 tail-live 280
+4095 K4 queues 340 states 2085 edges 3372 tail-live 1913
+16380 K2 queues 20 states 9 edges 17 tail-live 9
+16380 K3 queues 84 states 57 edges 93 tail-live 57
+16380 K4 queues 340 states 1182 edges 1555 tail-live 897

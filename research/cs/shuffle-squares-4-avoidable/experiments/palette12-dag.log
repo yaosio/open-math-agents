@@ -1,0 +1,12 @@
+Verified literal masks 2211
+DAG 7935 patterns 7534 trie 129457 graph 128016 maxlen 978
+DAG 15615 patterns 560 trie 6767 graph 25432 maxlen 99
+DAG 15839 patterns 554 trie 6851 graph 7162 maxlen 282
+DAG 15855 patterns 1062 trie 10367 graph 10022 maxlen 175
+DAG 15870 patterns 598 trie 3433 graph 4416 maxlen 160
+DAG 27135 patterns 58 trie 201 graph 1148 maxlen 12
+DAG 27583 patterns 304 trie 1749 graph 1820 maxlen 30
+DAG 27615 patterns 78 trie 411 graph 784 maxlen 36
+DAG 27645 patterns 346 trie 3981 graph 4058 maxlen 62
+DAG 28662 patterns 48 trie 349 graph 1260 maxlen 20
+DAG 28665 patterns 186 trie 1777 graph 6404 maxlen 38

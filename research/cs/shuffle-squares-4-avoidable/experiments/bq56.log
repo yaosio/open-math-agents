@@ -1,0 +1,10 @@
+2047 K5 queues 1364 states 86358 edges 119665 tail-live 54554
+2047 K6 CAP 100001 processed 86694
+4087 K5 queues 1364 states 18246 edges 24530 tail-live 15280
+4087 K6 CAP 100001 processed 88286
+8183 K5 CAP 100001 processed 99914
+8183 K6 CAP 100001 processed 83157
+4095 K5 CAP 100001 processed 87892
+4095 K6 CAP 100001 processed 71130
+16380 K5 queues 1364 states 18864 edges 25141 tail-live 13593
+16380 K6 CAP 100001 processed 97105

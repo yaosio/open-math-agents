@@ -1,0 +1,15 @@
+2047 K4 good 6739 queues 340 states 2104 edges 3042 tail-live 1341
+2047 K5 good 25632 queues 1364 states 70529 edges 102924 tail-live 47832
+2047 K6 CAP 100001 processed 87841
+4087 K4 good 6204 queues 340 states 450 edges 651 tail-live 372
+4087 K5 good 24088 queues 1364 states 13780 edges 19766 tail-live 12123
+4087 K6 CAP 100001 processed 88498
+8183 K4 good 8160 queues 340 states 2548 edges 3913 tail-live 2259
+8183 K5 good 32544 queues 1364 states 83798 edges 128451 tail-live 70821
+8183 K6 CAP 100001 processed 83334
+4095 K4 good 8432 queues 340 states 1288 edges 2122 tail-live 1166
+4095 K5 CAP 100003 processed 88603
+4095 K6 CAP 100002 processed 71198
+16380 K4 good 8256 queues 340 states 1087 edges 1435 tail-live 808
+16380 K5 good 33024 queues 1364 states 16434 edges 22104 tail-live 11854
+16380 K6 CAP 100001 processed 97540

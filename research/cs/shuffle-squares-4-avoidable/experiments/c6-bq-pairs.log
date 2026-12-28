@@ -1,0 +1,12 @@
+macro trie 133 good 19314 / 181545
+prepared 40 types, 1364 queues
+pair coaccessible 5396 / 54560
+K 5 states 2162 edges 27951 live 1322
+macro trie 133 good 70915 / 726313
+prepared 40 types, 5460 queues
+pair coaccessible 19574 / 218400
+K 6 states 14545 edges 70473 live 6401
+macro trie 133 good 299079 / 2905385
+prepared 40 types, 21844 queues
+pair coaccessible 83802 / 873760
+CAP 100005 processed 67533

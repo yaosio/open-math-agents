@@ -1,0 +1,25 @@
+macro trie 133 good 299079 / 2905385
+prepared 40 types, 21844 queues
+pair coaccessible 83802 / 873760
+meanQ 34.7088 maxQ 82
+K 7 states 296911 edges 2163916 live 134594
+SCC states 121152 edges 1424092 components 945
+refine 0 classes 962
+refine 1 classes 9625
+refine 2 classes 22316
+refine 3 classes 34356
+refine 4 classes 43346
+refine 5 classes 48306
+refine 6 classes 50588
+refine 7 classes 51817
+refine 8 classes 52762
+refine 9 classes 53126
+refine 10 classes 53461
+refine 11 classes 53684
+refine 12 classes 53773
+refine 13 classes 53804
+refine 14 classes 53806
+refine 15 classes 53809
+refine 16 classes 53815
+refine 17 classes 53815
+MINIMIZED 53815
