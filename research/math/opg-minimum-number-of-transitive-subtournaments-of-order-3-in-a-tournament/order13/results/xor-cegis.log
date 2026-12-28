@@ -1,0 +1,10 @@
+xor 20 114 0.01 [0, 20, 0, 0] {'restarts': 5, 'conflicts': 305, 'decisions': 2485, 'propagations': 9487}
+xor 40 232 0.01 [0, 39, 1, 0] {'restarts': 5, 'conflicts': 554, 'decisions': 3549, 'propagations': 20050}
+xor 60 362 0.02 [0, 59, 1, 0] {'restarts': 26, 'conflicts': 700, 'decisions': 4880, 'propagations': 29565}
+xor 80 475 0.03 [0, 79, 1, 0] {'restarts': 26, 'conflicts': 1172, 'decisions': 6161, 'propagations': 43609}
+xor 100 562 0.04 [0, 97, 3, 0] {'restarts': 49, 'conflicts': 1476, 'decisions': 7441, 'propagations': 56262}
+xor 120 658 0.05 [0, 116, 4, 0] {'restarts': 141, 'conflicts': 1939, 'decisions': 9376, 'propagations': 75480}
+xor 140 775 0.07 [0, 133, 7, 0] {'restarts': 153, 'conflicts': 3180, 'decisions': 11381, 'propagations': 109610}
+xor 160 872 0.08 [0, 144, 16, 0] {'restarts': 153, 'conflicts': 3326, 'decisions': 12206, 'propagations': 118595}
+xor 180 956 0.09 [0, 158, 22, 0] {'restarts': 153, 'conflicts': 4150, 'decisions': 13760, 'propagations': 145530}
+FINAL xor UNSAT 195 1028 0.10627043099520961 [0, 168, 27, 0] {'restarts': 153, 'conflicts': 5034, 'decisions': 15129, 'propagations': 172703}

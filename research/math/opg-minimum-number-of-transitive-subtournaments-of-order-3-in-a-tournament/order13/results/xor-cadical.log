@@ -1,0 +1,128 @@
+c --- [ banner ] -------------------------------------------------------------
+c 
+c CaDiCaL SAT Solver
+c Copyright (c) 2016-2024
+c A. Biere, M. Fleury, N. Froleyks, K. Fazekas, F. Pollitt, T. Faller
+c JKU Linz, University of Freiburg, TU Wien
+c 
+c Version 2.1.2
+c clang++-Clang 22.1.4 (https://github.com/llvm/llvm-project 35990504507d79e0b9deb809c8ee5e1b34ceef20)
+c Jan  1 1980 00:00:00
+c 
+c --- [ proof tracing ] ------------------------------------------------------
+c 
+c opening file to write 'results/13repair-xor-trim3.lrat'
+c writing non-binary proof trace to 'results/13repair-xor-trim3.lrat'
+c 
+c --- [ parsing input ] ------------------------------------------------------
+c 
+c reading DIMACS file from 'results/13repair-xor-trim3.cnf'
+c opening file to read 'results/13repair-xor-trim3.cnf'
+c found 'p cnf 364 2978' header
+c parsed 2978 clauses in 0.00 seconds process time
+c 
+c --- [ options ] ------------------------------------------------------------
+c 
+c   --binary=false                 (different from default 'true')
+c   --lrat=true                    (different from default 'false')
+c 
+c --- [ solving ] ------------------------------------------------------------
+c 
+c time measured in process time since initialization
+c 
+c  seconds  reductions  redundant irredundant
+c         MB    restarts       trail    variables
+c          level   conflicts       glue     remaining
+c 
+c *  0.00  3  0 0   0    0    0  0% 0 2832 345 95%
+c {  0.00  3  0 0   0    0    0  0% 0 2832 345 95%
+c -  0.00  3 46 1   0  302  116 47% 11 2650 345 95%
+c -  0.01  4 20 2   0  903  525 32% 7 2609 345 95%
+c }  0.01  4 19 2   0 1000  601 31% 7 2603 345 95%
+c [  0.01  4  0 2   0 1000  601  0% 0 2603 345 95%
+c O  0.01  4 23 2   0 1002  603 36% 8 2603 345 95%
+c -  0.02  4 10 3   0 1806  939 26% 5 2573 345 95%
+c i  0.03  4  8 3   1 2762 1366 25% 5 2551 343 94%
+c i  0.03  4  8 3   1 2788 1388 25% 6 2551 342 94%
+c i  0.03  4  8 3   1 2793 1391 25% 6 2551 341 94%
+c i  0.03  4  8 3   1 2795 1392 25% 6 2551 340 93%
+c ]  0.04  4  8 3   1 3000 1504 25% 6 2544 340 93%
+c {  0.04  4 19 3   1 3000 1504 31% 7 2544 340 93%
+c -  0.04  4 19 4   1 3006  803 31% 7 2472 340 93%
+c F  0.04  4 19 4   1 3007  803 31% 7 2472 340 93%
+c i  0.04  4 19 4   1 3007  803 31% 7 2472 339 93%
+c i  0.05  4 12 4   1 3842 1341 27% 6 2458 337 93%
+c i  0.05  4 11 4   1 4115 1444 27% 6 2454 336 92%
+c i  0.05  4 11 4   1 4279 1517 27% 6 2454 335 92%
+c 
+c  seconds  reductions  redundant irredundant
+c         MB    restarts       trail    variables
+c          level   conflicts       glue     remaining
+c 
+c i  0.06  4 11 4   1 4358 1543 27% 5 2450 332 91%
+c i  0.06  4 10 4   1 4415 1569 26% 5 2450 331 91%
+c i  0.06  4 10 4   1 4430 1575 26% 5 2450 330 91%
+c i  0.06  4 10 4   1 4438 1580 26% 5 2450 329 90%
+c i  0.06  4 10 4   1 4444 1584 26% 5 2450 326 90%
+c }  0.06  4 10 4   1 4447 1585 26% 5 2450 308 85%
+c 0  0.06  4 10 4   1 4447 1585 26% 5 2450 308 85%
+c 
+c --- [ closing proof ] ------------------------------------------------------
+c 
+c LRAT proof file 'results/13repair-xor-trim3.lrat' closed
+c LRAT 5282 added clauses 55.89%
+c LRAT 4168 deleted clauses 44.11%
+c LRAT 654722 bytes (0.62 MB)
+c 
+c --- [ result ] -------------------------------------------------------------
+c 
+s UNSATISFIABLE
+c 
+c --- [ run-time profiling ] -------------------------------------------------
+c 
+c process time taken by individual solving procedures
+c (percentage relative to process time for solving)
+c 
+c         0.06   99.75% search
+c         0.03   54.25% unstable
+c         0.03   45.10% stable
+c         0.00    1.97% parse
+c         0.00    0.36% lucky
+c         0.00    0.00% simplify
+c   =================================
+c         0.06   97.59% solve
+c 
+c last line shows process time for solving
+c (percentage relative to total process time)
+c 
+c --- [ statistics ] ---------------------------------------------------------
+c 
+c chronological:               587        13.20 %  of conflicts
+c conflicts:                  4447     77129.87    per second
+c decisions:                  6275    108835.16    per second
+c fixed:                        56        15.38 %  of all variables
+c learned:                    3974        89.36 %  per conflict
+c learned_lits:              55277       100.00 %  learned literals
+c minimized:                     0         0.00 %  learned literals
+c shrunken:                  13425        24.29 %  learned literals
+c minishrunken:               4810         8.70 %  learned literals
+c otfs:                        549        12.35 %  of conflict
+c propagations:              96071         1.67 M  per second
+c reduced:                     485        10.91 %  per conflict
+c rephased:                      2      2223.50    interval
+c restarts:                      1      4447.00    interval
+c stabilizing:                   1        43.58 %  of conflicts
+c subsumed:                   1888        27.80 %  of all clauses
+c strengthened:                320         4.71 %  of all clauses
+c 
+c seconds are measured in process time for solving
+c 
+c --- [ resources ] ----------------------------------------------------------
+c 
+c total process time since initialization:         0.06    seconds
+c total real time since initialization:            0.06    seconds
+c maximum resident set size of process:            3.61    MB
+c 
+c --- [ shutting down ] ------------------------------------------------------
+c 
+c exit 20

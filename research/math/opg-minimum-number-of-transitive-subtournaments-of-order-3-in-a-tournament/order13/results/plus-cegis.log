@@ -1,0 +1,9 @@
+plus 20 133 0.01 [0, 20, 0, 0] {'restarts': 2, 'conflicts': 371, 'decisions': 2503, 'propagations': 10206}
+plus 40 256 0.02 [0, 40, 0, 0] {'restarts': 13, 'conflicts': 614, 'decisions': 3725, 'propagations': 20579}
+plus 60 365 0.02 [0, 60, 0, 0] {'restarts': 28, 'conflicts': 844, 'decisions': 5017, 'propagations': 31461}
+plus 80 474 0.03 [0, 77, 3, 0] {'restarts': 28, 'conflicts': 1137, 'decisions': 6047, 'propagations': 43745}
+plus 100 569 0.04 [0, 96, 4, 0] {'restarts': 28, 'conflicts': 1330, 'decisions': 6969, 'propagations': 54377}
+plus 120 668 0.06 [0, 111, 9, 0] {'restarts': 28, 'conflicts': 2006, 'decisions': 8385, 'propagations': 75711}
+plus 140 759 0.07 [0, 126, 14, 0] {'restarts': 125, 'conflicts': 2504, 'decisions': 10416, 'propagations': 98027}
+plus 160 870 0.1 [0, 142, 18, 0] {'restarts': 130, 'conflicts': 3995, 'decisions': 12629, 'propagations': 142238}
+FINAL plus UNSAT 173 935 0.12434004799433751 [0, 150, 23, 0] {'restarts': 130, 'conflicts': 4945, 'decisions': 13979, 'propagations': 171019}

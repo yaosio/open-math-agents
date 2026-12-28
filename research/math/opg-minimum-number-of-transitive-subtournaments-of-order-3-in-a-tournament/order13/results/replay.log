@@ -1,0 +1,16 @@
+plus.json.xz: OK
+plus.lrat.xz: OK
+xor.json.xz: OK
+xor.lrat.xz: OK
+Latin normalization: 576 squares × 16 marked cells, 4 reduced tables, 2 canonical forms; all passed
+Local K5: always two TT3s; forbidden spoke condition exactly 24/1024 orientation masks; cycle extension check passed
+xor 666 templates; removed-prior histogram {0: 41, 1: 559, 2: 66} clauses 2978 sha256 9255dbb9b04a6930aac608023661d846f59d488fed6d61869326bab0f9fc660d
+PASS vars=364 initial=2978 additions=5282 hints=78503 deletions=4168 empty=1
+Latin normalization: 576 squares × 16 marked cells, 4 reduced tables, 2 canonical forms; all passed
+Local K5: always two TT3s; forbidden spoke condition exactly 24/1024 orientation masks; cycle extension check passed
+plus 608 templates; removed-prior histogram {0: 35, 1: 511, 2: 62} clauses 2920 sha256 7619241644ea0011ad92847bb17b76cd75ff6fef4a0f7b4d4b68374c959b878f
+PASS vars=364 initial=2920 additions=7436 hints=89020 deletions=7164 empty=1
+
+real	0m2.307s
+user	0m1.900s
+sys	0m0.405s

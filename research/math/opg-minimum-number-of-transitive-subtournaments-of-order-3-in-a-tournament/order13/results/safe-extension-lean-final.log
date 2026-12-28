@@ -1,0 +1,6 @@
+'SafeExtension.safe_spoke' depends on axioms: [propext]
+'SafeExtension.cycle_spoke' does not depend on any axioms
+
+real	0m4.898s
+user	0m3.269s
+sys	0m1.912s

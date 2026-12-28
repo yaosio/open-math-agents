@@ -1,0 +1,3 @@
+Latin normalization: 576 squares × 16 marked cells, 4 reduced tables, 2 canonical forms; all passed
+Local K5: always two TT3s; forbidden spoke condition exactly 24/1024 orientation masks; cycle extension check passed
+xor 666 templates; removed-prior histogram {0: 41, 1: 559, 2: 66} clauses 2978 sha256 9255dbb9b04a6930aac608023661d846f59d488fed6d61869326bab0f9fc660d
