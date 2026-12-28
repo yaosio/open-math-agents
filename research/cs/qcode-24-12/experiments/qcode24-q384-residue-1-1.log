@@ -1,0 +1,2 @@
+idx 1 bits 1 vars 2341 clauses 12763
+status True seconds 0.0038127760017232504 {'restarts': 8, 'conflicts': 371, 'decisions': 983, 'propagations': 24098}

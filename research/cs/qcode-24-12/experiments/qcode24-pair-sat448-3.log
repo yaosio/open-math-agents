@@ -1,0 +1,9 @@
+mode 448 case 3 degree4 image rank 130 checks 200
+sizes (4, 8, 10, 12, 10, 12, 12, 10, 10, 14, 10, 14, 14, 10) table [(0, 1726)] vars 108982 clauses 970842
+status True seconds 0.8171438919998764 {'restarts': 2, 'conflicts': 1389, 'decisions': 23264, 'propagations': 974176}
+sizes (4, 8, 10, 12, 10, 12, 12, 10, 10, 14, 14, 10, 10, 14) table [(0, 1726)] vars 108987 clauses 970862
+status True seconds 0.5049158129986608 {'restarts': 3, 'conflicts': 1192, 'decisions': 28938, 'propagations': 830374}
+sizes (4, 8, 10, 12, 10, 12, 12, 10, 14, 10, 10, 14, 10, 14) table [(0, 1726)] vars 108987 clauses 970862
+status True seconds 0.45207075600046664 {'restarts': 3, 'conflicts': 1076, 'decisions': 24510, 'propagations': 676317}
+sizes (4, 8, 10, 12, 10, 12, 12, 10, 14, 10, 14, 10, 14, 10) table [(0, 1726)] vars 108997 clauses 970902
+status True seconds 3.425367047999316 {'restarts': 136, 'conflicts': 4455, 'decisions': 268493, 'propagations': 12963295}

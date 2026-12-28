@@ -1,0 +1,2 @@
+case 2 vars 84248 clauses 325197 TWW base -1232 pairs 384
+status None seconds 38.392971150999074 {'restarts': 16159, 'conflicts': 200000, 'decisions': 855647, 'propagations': 126752116}

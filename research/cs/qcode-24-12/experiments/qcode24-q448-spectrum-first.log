@@ -1,0 +1,30 @@
+case 0 a (4, 4, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12) vars 19025 rows 75
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+case 1 a (4, 8, 8, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12) vars 5234 rows 45
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+case 2 a (8, 8, 8, 12, 12, 12, 12, 12, 8, 12, 12, 12, 12, 12) vars 5702 rows 45
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+case 3 a (4, 8, 10, 12, 10, 12, 12, 10, 10, 14, 10, 14, 14, 10) vars 1864 rows 30
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+case 3 a (4, 8, 10, 12, 10, 12, 12, 10, 10, 14, 14, 10, 10, 14) vars 1864 rows 30
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+case 3 a (4, 8, 10, 12, 10, 12, 12, 10, 14, 10, 10, 14, 10, 14) vars 1864 rows 30
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+exact replay True
+case 3 a (4, 8, 10, 12, 10, 12, 12, 10, 14, 10, 14, 10, 14, 10) vars 1864 rows 30
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+exact replay True
+case 4 a (10, 8, 10, 12, 10, 12, 12, 10, 8, 10, 10, 14, 10, 14) vars 1672 rows 30
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+case 4 a (10, 8, 10, 12, 10, 12, 12, 10, 8, 10, 14, 10, 14, 10) vars 1672 rows 30
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+exact replay True

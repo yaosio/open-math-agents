@@ -1,0 +1,36 @@
+case 0 a (4, 4, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12) vars 19025 rows 19
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+exact replay True
+case 1 a (4, 8, 8, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12) vars 5234 rows 17
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+exact replay True
+case 2 a (8, 8, 8, 12, 12, 12, 12, 12, 8, 12, 12, 12, 12, 12) vars 5702 rows 17
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+exact replay True
+case 3 a (4, 8, 10, 12, 10, 12, 12, 10, 10, 14, 10, 14, 14, 10) vars 1864 rows 16
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+exact replay True
+case 3 a (4, 8, 10, 12, 10, 12, 12, 10, 10, 14, 14, 10, 10, 14) vars 1864 rows 16
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+exact replay True
+case 3 a (4, 8, 10, 12, 10, 12, 12, 10, 14, 10, 10, 14, 10, 14) vars 1864 rows 16
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+exact replay True
+case 3 a (4, 8, 10, 12, 10, 12, 12, 10, 14, 10, 14, 10, 14, 10) vars 1864 rows 16
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+exact replay True
+case 4 a (10, 8, 10, 12, 10, 12, 12, 10, 8, 10, 10, 14, 10, 14) vars 1672 rows 16
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+exact replay True
+case 4 a (10, 8, 10, 12, 10, 12, 12, 10, 8, 10, 14, 10, 14, 10) vars 1672 rows 16
+lp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+milp 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+exact replay True

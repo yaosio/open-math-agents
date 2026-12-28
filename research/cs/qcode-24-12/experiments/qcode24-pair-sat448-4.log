@@ -1,0 +1,5 @@
+mode 448 case 4 degree4 image rank 130 checks 200
+sizes (10, 8, 10, 12, 10, 12, 12, 10, 8, 10, 10, 14, 10, 14) table [(0, 1588)] vars 100911 clauses 895778
+status True seconds 0.9278046020008333 {'restarts': 3, 'conflicts': 1696, 'decisions': 30974, 'propagations': 930614}
+sizes (10, 8, 10, 12, 10, 12, 12, 10, 8, 10, 14, 10, 14, 10) table [(0, 1588)] vars 100921 clauses 895818
+status True seconds 0.9650831179969828 {'restarts': 1, 'conflicts': 1813, 'decisions': 24954, 'propagations': 1520349}

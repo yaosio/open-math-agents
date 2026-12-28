@@ -1,0 +1,2 @@
+vars 379808 clauses 1340421 moment terms 7040 goal 160
+status None seconds 59.81607409499702 {'restarts': 6876, 'conflicts': 100000, 'decisions': 597851, 'propagations': 107254898}
