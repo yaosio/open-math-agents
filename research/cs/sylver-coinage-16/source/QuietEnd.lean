@@ -513,5 +513,24 @@ theorem reply40_odd (n : ℕ) (hn : 3≤n) (hno : Odd n) :
     Win (insert n ({16,40}:Finset ℕ)) := by
   simpa using scaled_two_generator_odd 5 n (by decide) (by decide) hn hno
 
+
+/-- Strategy stealing for a comparable move. The move t need not be the
+greatest gap or an end. It suffices that every safe reply still legal after
+t would itself make t redundant. This proves the original position winning
+without evaluating a potentially enormous child game. -/
+theorem comparable_move_win {S : Finset ℕ} {t : ℕ}
+    (ht : Legal S t) (ht1 : t ≠ 1)
+    (hc : ∀ u, Legal (insert t S) u → u ≠ 1 → t ∈ C (insert u S)) :
+    Win S := by
+  rcases total (insert t S) with hw | hl
+  · cases hw with
+    | intro _ u hu hu1 hul =>
+      have hlegalu : Legal S u := ⟨hu.1,fun h => hu.2 (old_subset S t h)⟩
+      have he : C (insert u (insert t S)) = C (insert u S) := by
+        rw [insert_comm]
+        exact redundant_insert (hc u hu hu1)
+      exact Win.intro S u hlegalu hu1 (lose_transfer he hul)
+  · exact Win.intro S t ht ht1 hl
+
 end QuietEnd
 end OMA.S_sylver_coinage_16

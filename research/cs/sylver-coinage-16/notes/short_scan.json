@@ -1,0 +1,1374 @@
+[
+  {
+    "reply": 42,
+    "base": [
+      16,
+      40,
+      42
+    ],
+    "moves": [
+      9,
+      11,
+      15,
+      19,
+      17,
+      23,
+      27,
+      31,
+      25,
+      35
+    ],
+    "results": [
+      [
+        "9",
+        "N",
+        "10",
+        "71",
+        "340"
+      ],
+      [
+        "11",
+        "N",
+        "26",
+        "79",
+        "5047"
+      ],
+      [
+        "15",
+        "N",
+        "36",
+        "83",
+        "35824"
+      ],
+      [
+        "19",
+        "N",
+        "26",
+        "87",
+        "178263"
+      ],
+      [
+        "17",
+        "N",
+        "36",
+        "111",
+        "257257"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=9 N winning_move=10 frobenius=71 cumulative_states=340\nmove=11 N winning_move=26 frobenius=79 cumulative_states=5047\nmove=15 N winning_move=36 frobenius=83 cumulative_states=35824\nmove=19 N winning_move=26 frobenius=87 cumulative_states=178263\nmove=17 N winning_move=36 frobenius=111 cumulative_states=257257\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=23 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 50,
+    "base": [
+      16,
+      40,
+      50
+    ],
+    "moves": [
+      7,
+      11,
+      13,
+      15,
+      19,
+      23,
+      27,
+      21,
+      31,
+      35
+    ],
+    "results": [
+      [
+        "7",
+        "N",
+        "6",
+        "59",
+        "31"
+      ],
+      [
+        "11",
+        "P",
+        "none",
+        "85",
+        "7446"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [
+      [
+        "11",
+        "P",
+        "none",
+        "85",
+        "7446"
+      ]
+    ],
+    "stdout": "move=7 N winning_move=6 frobenius=59 cumulative_states=31\nmove=11 P winning_move=none frobenius=85 cumulative_states=7446\nverified entries=7446\n",
+    "stderr": "kunz_solver: memo verified (7446 entries)\n"
+  },
+  {
+    "reply": 54,
+    "base": [
+      16,
+      40,
+      54
+    ],
+    "moves": [
+      5,
+      13,
+      15,
+      17,
+      21,
+      25,
+      29,
+      23,
+      33,
+      37
+    ],
+    "results": [
+      [
+        "5",
+        "N",
+        "18",
+        "49",
+        "62"
+      ],
+      [
+        "13",
+        "N",
+        "18",
+        "89",
+        "6098"
+      ],
+      [
+        "15",
+        "N",
+        "22",
+        "113",
+        "24998"
+      ],
+      [
+        "17",
+        "N",
+        "27",
+        "109",
+        "74792"
+      ],
+      [
+        "21",
+        "N",
+        "30",
+        "113",
+        "395740"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=5 N winning_move=18 frobenius=49 cumulative_states=62\nmove=13 N winning_move=18 frobenius=89 cumulative_states=6098\nmove=15 N winning_move=22 frobenius=113 cumulative_states=24998\nmove=17 N winning_move=27 frobenius=109 cumulative_states=74792\nmove=21 N winning_move=30 frobenius=113 cumulative_states=395740\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=25 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 58,
+    "base": [
+      16,
+      40,
+      58
+    ],
+    "moves": [
+      11,
+      15,
+      19,
+      17,
+      23,
+      27,
+      31,
+      25,
+      35,
+      39
+    ],
+    "results": [
+      [
+        "11",
+        "N",
+        "26",
+        "79",
+        "4808"
+      ],
+      [
+        "15",
+        "N",
+        "20",
+        "99",
+        "21849"
+      ],
+      [
+        "19",
+        "N",
+        "26",
+        "119",
+        "167689"
+      ],
+      [
+        "17",
+        "N",
+        "127",
+        "127",
+        "387179"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=11 N winning_move=26 frobenius=79 cumulative_states=4808\nmove=15 N winning_move=20 frobenius=99 cumulative_states=21849\nmove=19 N winning_move=26 frobenius=119 cumulative_states=167689\nmove=17 N winning_move=127 frobenius=127 cumulative_states=387179\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=23 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 62,
+    "base": [
+      16,
+      40,
+      62
+    ],
+    "moves": [
+      9,
+      13,
+      17,
+      21,
+      19,
+      25,
+      29,
+      33,
+      37,
+      27
+    ],
+    "results": [
+      [
+        "9",
+        "N",
+        "10",
+        "69",
+        "340"
+      ],
+      [
+        "13",
+        "N",
+        "18",
+        "99",
+        "6295"
+      ],
+      [
+        "17",
+        "N",
+        "26",
+        "109",
+        "55629"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=9 N winning_move=10 frobenius=69 cumulative_states=340\nmove=13 N winning_move=18 frobenius=99 cumulative_states=6295\nmove=17 N winning_move=26 frobenius=109 cumulative_states=55629\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=21 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 66,
+    "base": [
+      16,
+      40,
+      66
+    ],
+    "moves": [
+      7,
+      15,
+      19,
+      23,
+      21,
+      27,
+      31,
+      35,
+      39,
+      29
+    ],
+    "results": [
+      [
+        "7",
+        "N",
+        "6",
+        "59",
+        "31"
+      ],
+      [
+        "15",
+        "N",
+        "22",
+        "99",
+        "21434"
+      ],
+      [
+        "19",
+        "N",
+        "26",
+        "119",
+        "168279"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=7 N winning_move=6 frobenius=59 cumulative_states=31\nmove=15 N winning_move=22 frobenius=99 cumulative_states=21434\nmove=19 N winning_move=26 frobenius=119 cumulative_states=168279\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=23 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 70,
+    "base": [
+      16,
+      40,
+      70
+    ],
+    "moves": [
+      13,
+      17,
+      21,
+      25,
+      29,
+      23,
+      33,
+      37,
+      41,
+      31
+    ],
+    "results": [
+      [
+        "13",
+        "N",
+        "18",
+        "89",
+        "6066"
+      ],
+      [
+        "17",
+        "N",
+        "26",
+        "111",
+        "55878"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=13 N winning_move=18 frobenius=89 cumulative_states=6066\nmove=17 N winning_move=26 frobenius=111 cumulative_states=55878\nverified entries=401409\n",
+    "stderr": "kunz_solver: sweep stopped during move=21 (memo holds 401409 states)\nkunz_solver: memo verified (401409 entries)\n"
+  },
+  {
+    "reply": 74,
+    "base": [
+      16,
+      40,
+      74
+    ],
+    "moves": [
+      11,
+      15,
+      19,
+      23,
+      27,
+      31,
+      25,
+      35,
+      39,
+      43
+    ],
+    "results": [
+      [
+        "11",
+        "N",
+        "26",
+        "79",
+        "4808"
+      ],
+      [
+        "15",
+        "N",
+        "22",
+        "113",
+        "25081"
+      ],
+      [
+        "19",
+        "N",
+        "26",
+        "119",
+        "171109"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=11 N winning_move=26 frobenius=79 cumulative_states=4808\nmove=15 N winning_move=22 frobenius=113 cumulative_states=25081\nmove=19 N winning_move=26 frobenius=119 cumulative_states=171109\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=23 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 78,
+    "base": [
+      16,
+      40,
+      78
+    ],
+    "moves": [
+      9,
+      17,
+      21,
+      25,
+      29,
+      33,
+      27,
+      37,
+      41,
+      45
+    ],
+    "results": [
+      [
+        "9",
+        "N",
+        "10",
+        "71",
+        "340"
+      ],
+      [
+        "17",
+        "N",
+        "27",
+        "109",
+        "69339"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=9 N winning_move=10 frobenius=71 cumulative_states=340\nmove=17 N winning_move=27 frobenius=109 cumulative_states=69339\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=21 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 82,
+    "base": [
+      16,
+      40,
+      82
+    ],
+    "moves": [
+      15,
+      19,
+      23,
+      27,
+      31,
+      35,
+      39,
+      29,
+      43,
+      47
+    ],
+    "results": [
+      [
+        "15",
+        "N",
+        "22",
+        "99",
+        "21542"
+      ],
+      [
+        "19",
+        "N",
+        "26",
+        "125",
+        "168874"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=15 N winning_move=22 frobenius=99 cumulative_states=21542\nmove=19 N winning_move=26 frobenius=125 cumulative_states=168874\nverified entries=401412\n",
+    "stderr": "kunz_solver: sweep stopped during move=23 (memo holds 401412 states)\nkunz_solver: memo verified (401412 entries)\n"
+  },
+  {
+    "reply": 86,
+    "base": [
+      16,
+      40,
+      86
+    ],
+    "moves": [
+      13,
+      17,
+      21,
+      25,
+      29,
+      33,
+      37,
+      41,
+      31,
+      45
+    ],
+    "results": [
+      [
+        "13",
+        "N",
+        "18",
+        "89",
+        "6066"
+      ],
+      [
+        "17",
+        "N",
+        "27",
+        "127",
+        "73278"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=13 N winning_move=18 frobenius=89 cumulative_states=6066\nmove=17 N winning_move=27 frobenius=127 cumulative_states=73278\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=21 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 90,
+    "base": [
+      16,
+      40,
+      90
+    ],
+    "moves": [
+      11,
+      19,
+      23,
+      27,
+      31,
+      35,
+      39,
+      43,
+      33,
+      47
+    ],
+    "results": [
+      [
+        "11",
+        "N",
+        "26",
+        "85",
+        "4808"
+      ],
+      [
+        "19",
+        "N",
+        "26",
+        "119",
+        "155875"
+      ],
+      [
+        "23",
+        "N",
+        "20",
+        "139",
+        "235394"
+      ],
+      [
+        "27",
+        "N",
+        "17",
+        "159",
+        "287035"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=11 N winning_move=26 frobenius=85 cumulative_states=4808\nmove=19 N winning_move=26 frobenius=119 cumulative_states=155875\nmove=23 N winning_move=20 frobenius=139 cumulative_states=235394\nmove=27 N winning_move=17 frobenius=159 cumulative_states=287035\nverified entries=401412\n",
+    "stderr": "kunz_solver: sweep stopped during move=31 (memo holds 401412 states)\nkunz_solver: memo verified (401412 entries)\n"
+  },
+  {
+    "reply": 94,
+    "base": [
+      16,
+      40,
+      94
+    ],
+    "moves": [
+      17,
+      21,
+      25,
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      35
+    ],
+    "results": [
+      [
+        "17",
+        "N",
+        "27",
+        "109",
+        "69246"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=17 N winning_move=27 frobenius=109 cumulative_states=69246\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=21 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 98,
+    "base": [
+      16,
+      40,
+      98
+    ],
+    "moves": [
+      15,
+      19,
+      23,
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51
+    ],
+    "results": [
+      [
+        "15",
+        "N",
+        "22",
+        "99",
+        "21546"
+      ],
+      [
+        "19",
+        "N",
+        "26",
+        "141",
+        "168878"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=15 N winning_move=22 frobenius=99 cumulative_states=21546\nmove=19 N winning_move=26 frobenius=141 cumulative_states=168878\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=23 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 102,
+    "base": [
+      16,
+      40,
+      102
+    ],
+    "moves": [
+      13,
+      21,
+      25,
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53
+    ],
+    "results": [
+      [
+        "13",
+        "N",
+        "18",
+        "99",
+        "6066"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=13 N winning_move=18 frobenius=99 cumulative_states=6066\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=21 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 106,
+    "base": [
+      16,
+      40,
+      106
+    ],
+    "moves": [
+      19,
+      23,
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55
+    ],
+    "results": [
+      [
+        "19",
+        "N",
+        "26",
+        "119",
+        "153102"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=19 N winning_move=26 frobenius=119 cumulative_states=153102\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=23 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 110,
+    "base": [
+      16,
+      40,
+      110
+    ],
+    "moves": [
+      17,
+      21,
+      25,
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53
+    ],
+    "results": [
+      [
+        "17",
+        "N",
+        "27",
+        "111",
+        "69246"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=17 N winning_move=27 frobenius=111 cumulative_states=69246\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=21 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 114,
+    "base": [
+      16,
+      40,
+      114
+    ],
+    "moves": [
+      15,
+      23,
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55
+    ],
+    "results": [
+      [
+        "15",
+        "N",
+        "22",
+        "113",
+        "21546"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=15 N winning_move=22 frobenius=113 cumulative_states=21546\nverified entries=401409\n",
+    "stderr": "kunz_solver: sweep stopped during move=23 (memo holds 401409 states)\nkunz_solver: memo verified (401409 entries)\n"
+  },
+  {
+    "reply": 118,
+    "base": [
+      16,
+      40,
+      118
+    ],
+    "moves": [
+      21,
+      25,
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57
+    ],
+    "results": [
+      [
+        "21",
+        "N",
+        "24",
+        "131",
+        "292074"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=21 N winning_move=24 frobenius=131 cumulative_states=292074\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=25 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 122,
+    "base": [
+      16,
+      40,
+      122
+    ],
+    "moves": [
+      19,
+      23,
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55
+    ],
+    "results": [
+      [
+        "19",
+        "N",
+        "26",
+        "125",
+        "153102"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=19 N winning_move=26 frobenius=125 cumulative_states=153102\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=23 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 126,
+    "base": [
+      16,
+      40,
+      126
+    ],
+    "moves": [
+      17,
+      25,
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57
+    ],
+    "results": [
+      [
+        "17",
+        "N",
+        "27",
+        "127",
+        "69246"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=17 N winning_move=27 frobenius=127 cumulative_states=69246\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=25 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 130,
+    "base": [
+      16,
+      40,
+      130
+    ],
+    "moves": [
+      23,
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=23 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 134,
+    "base": [
+      16,
+      40,
+      134
+    ],
+    "moves": [
+      21,
+      25,
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=21 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 138,
+    "base": [
+      16,
+      40,
+      138
+    ],
+    "moves": [
+      19,
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59
+    ],
+    "results": [
+      [
+        "19",
+        "N",
+        "26",
+        "141",
+        "153102"
+      ],
+      [
+        "27",
+        "N",
+        "17",
+        "173",
+        "212965"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=19 N winning_move=26 frobenius=141 cumulative_states=153102\nmove=27 N winning_move=17 frobenius=173 cumulative_states=212965\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=31 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 142,
+    "base": [
+      16,
+      40,
+      142
+    ],
+    "moves": [
+      25,
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57,
+      61
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=25 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 146,
+    "base": [
+      16,
+      40,
+      146
+    ],
+    "moves": [
+      23,
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=23 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 150,
+    "base": [
+      16,
+      40,
+      150
+    ],
+    "moves": [
+      21,
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57,
+      61
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=21 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 154,
+    "base": [
+      16,
+      40,
+      154
+    ],
+    "moves": [
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59,
+      63
+    ],
+    "results": [
+      [
+        "27",
+        "N",
+        "17",
+        "173",
+        "76169"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=27 N winning_move=17 frobenius=173 cumulative_states=76169\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=31 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 158,
+    "base": [
+      16,
+      40,
+      158
+    ],
+    "moves": [
+      25,
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57,
+      61
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=25 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 162,
+    "base": [
+      16,
+      40,
+      162
+    ],
+    "moves": [
+      23,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59,
+      63
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=23 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 166,
+    "base": [
+      16,
+      40,
+      166
+    ],
+    "moves": [
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57,
+      61,
+      65
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=29 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 170,
+    "base": [
+      16,
+      40,
+      170
+    ],
+    "moves": [
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59,
+      63
+    ],
+    "results": [
+      [
+        "27",
+        "N",
+        "17",
+        "181",
+        "76169"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=27 N winning_move=17 frobenius=181 cumulative_states=76169\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=31 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 174,
+    "base": [
+      16,
+      40,
+      174
+    ],
+    "moves": [
+      25,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57,
+      61,
+      65
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=25 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 178,
+    "base": [
+      16,
+      40,
+      178
+    ],
+    "moves": [
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59,
+      63,
+      67
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401410\n",
+    "stderr": "kunz_solver: sweep stopped during move=31 (memo holds 401410 states)\nkunz_solver: memo verified (401410 entries)\n"
+  },
+  {
+    "reply": 182,
+    "base": [
+      16,
+      40,
+      182
+    ],
+    "moves": [
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57,
+      61,
+      65
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=29 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 186,
+    "base": [
+      16,
+      40,
+      186
+    ],
+    "moves": [
+      27,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59,
+      63,
+      67
+    ],
+    "results": [
+      [
+        "27",
+        "N",
+        "17",
+        "197",
+        "76169"
+      ]
+    ],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "move=27 N winning_move=17 frobenius=197 cumulative_states=76169\nverified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=35 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 190,
+    "base": [
+      16,
+      40,
+      190
+    ],
+    "moves": [
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57,
+      61,
+      65,
+      69
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401412\n",
+    "stderr": "kunz_solver: sweep stopped during move=33 (memo holds 401412 states)\nkunz_solver: memo verified (401412 entries)\n"
+  },
+  {
+    "reply": 194,
+    "base": [
+      16,
+      40,
+      194
+    ],
+    "moves": [
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59,
+      63,
+      67
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=31 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  },
+  {
+    "reply": 198,
+    "base": [
+      16,
+      40,
+      198
+    ],
+    "moves": [
+      29,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57,
+      61,
+      65,
+      69
+    ],
+    "results": [],
+    "verified": true,
+    "witnesses": [],
+    "stdout": "verified entries=401408\n",
+    "stderr": "kunz_solver: sweep stopped during move=29 (memo holds 401408 states)\nkunz_solver: memo verified (401408 entries)\n"
+  }
+]

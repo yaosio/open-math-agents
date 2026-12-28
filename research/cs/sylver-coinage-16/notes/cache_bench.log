@@ -1,0 +1,4 @@
+benchmark roots 20
+separate exact states 448564 time 6.244497034000233
+shared exact states 271404 time 4.401482109999051 identical True
+verified 271404

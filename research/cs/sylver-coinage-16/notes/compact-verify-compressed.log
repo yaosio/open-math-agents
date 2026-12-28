@@ -1,0 +1,5 @@
+P independently verified: [11, 16, 26, 40] F= 61
+P independently verified: [16, 19, 26, 40] F= 81
+P independently verified: [11, 16, 40, 50] F= 85
+Verified 11446 P nodes, 176605 reciprocal pairs, 28367 theorem children, 2114604 witness lookups, 6.759 s
+direct closure cache CacheInfo(hits=530445, misses=392896, maxsize=500000, currsize=392896) theorem cache CacheInfo(hits=194739, misses=73974, maxsize=300000, currsize=73974)

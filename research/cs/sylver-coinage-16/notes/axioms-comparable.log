@@ -1,0 +1,8 @@
+/workspace/scratch/dafcb3ee3e4b/sylver/notes/QuietEnd-check.lean:312:12: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'OMA.S_sylver_coinage_16.QuietEnd.comparable_move_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_sylver_coinage_16.QuietEnd.closed_reply_strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_sylver_coinage_16.QuietEnd.glued_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_sylver_coinage_16.QuietEnd.scaled_two_generator_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_sylver_coinage_16.QuietEnd.opening16_odd' depends on axioms: [propext, Classical.choice, Quot.sound]

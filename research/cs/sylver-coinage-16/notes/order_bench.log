@@ -1,0 +1,6 @@
+benchmark roots 20
+{'mode': 'base', 'roots': 20, 'states': 271404, 'time': 4.4402, 'edges': 3198725, 'cache_wins': 0, 'shortcuts': 0, 'paired': 1242508}
+{'mode': 'cache_first', 'roots': 20, 'states': 225425, 'time': 4.6838, 'edges': 225406, 'cache_wins': 161026, 'shortcuts': 0, 'paired': 406907}
+{'mode': 'cache_small', 'roots': 20, 'states': 225714, 'time': 4.5582, 'edges': 225695, 'cache_wins': 161807, 'shortcuts': 0, 'paired': 395709}
+{'mode': 'ender_witness', 'roots': 20, 'states': 271452, 'time': 5.3125, 'edges': 3179301, 'cache_wins': 0, 'shortcuts': 2061, 'paired': 1234641}
+{'mode': 'comparable_witness', 'roots': 20, 'states': 271452, 'time': 6.8702, 'edges': 3179301, 'cache_wins': 0, 'shortcuts': 2061, 'paired': 1234641}
