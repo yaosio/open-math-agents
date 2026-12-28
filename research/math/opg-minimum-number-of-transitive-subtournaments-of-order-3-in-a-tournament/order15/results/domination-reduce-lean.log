@@ -1,0 +1,8 @@
+'TT3Domination.greedy_fifteen' depends on axioms: [propext, Quot.sound]
+'TT3Domination.atMostOneLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TT3Domination.noVeryLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TT3Domination.parity_obstruction' depends on axioms: [propext, Quot.sound]
+
+real	0m16.664s
+user	0m5.851s
+sys	0m3.589s

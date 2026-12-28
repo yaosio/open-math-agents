@@ -1,0 +1,30 @@
+FINAL xor 0 0 UNSAT 21 125 0.7081889149994822 [0, 18, 3, 0, 0, 0] {'restarts': 444, 'conflicts': 8595, 'decisions': 86783, 'propagations': 1665842}
+xor 0 125 witnesses {1: 101, 2: 24} base clauses 7990 vars 6554 total clauses 25096 sha256 3b4f675acd6b4e0e7bc509111b18222947723af8528166bc88b47df2cd5f589c
+PASS vars=6554 initial=25096 additions=24688 hints=137937 deletions=33515 empty=1
+15-dom-xor00 CaDiCaL wall 0.3 s
+
+FINAL plus 0 0 UNSAT 24 157 0.7482945699957781 [0, 22, 2, 0, 0, 0] {'restarts': 656, 'conflicts': 12210, 'decisions': 87931, 'propagations': 1756643}
+plus 0 157 witnesses {1: 141, 2: 16} base clauses 7002 vars 5993 total clauses 24713 sha256 da89449c612aa8011e5a412c981545a5ebc4ead883b02b5085fd4850fd4741ff
+PASS vars=5993 initial=24713 additions=29358 hints=175738 deletions=35190 empty=1
+15-dom-plus00 CaDiCaL wall 0.36 s
+
+FINAL xor 1 0 UNSAT 196 1507 91.03303245900315 [0, 196, 0, 0, 0, 0] {'restarts': 21072, 'conflicts': 378503, 'decisions': 1212887, 'propagations': 76734046}
+xor 1 1507 witnesses {0: 110, 1: 1397} base clauses 7410 vars 11747 total clauses 83289 sha256 f969dc78dcf54c10aac6e12cf634f5450f348592ccddf61f6c56ef745dc516a7
+PASS vars=11747 initial=83289 additions=500082 hints=7941987 deletions=486592 empty=1
+15-dom-xor10 CaDiCaL wall 60.97 s
+
+FINAL plus 1 0 UNSAT 198 1551 114.47258487100044 [0, 198, 0, 0, 0, 0] {'restarts': 24916, 'conflicts': 481846, 'decisions': 1411017, 'propagations': 87996271}
+plus 1 1551 witnesses {0: 112, 1: 1439} base clauses 7196 vars 11769 total clauses 80632 sha256 126922b63b654071dbd3dc0f8846d457599134c6cad8a35aa6a1c61eed91cebf
+PASS vars=11769 initial=80632 additions=646265 hints=9776748 deletions=609645 empty=1
+15-dom-plus10 CaDiCaL wall 78.64 s
+
+FINAL xor 1 0 UNSAT 113 837 26.08535842099809 [0, 113, 0, 0, 0, 0] {'restarts': 9279, 'conflicts': 176399, 'decisions': 593514, 'propagations': 27154438}
+xor 1 837 witnesses {0: 66, 1: 771} base clauses 7077 vars 9712 total clauses 55980 sha256 3f57e55957f36ebd2411890f4ecd7405d4e0f09b64bbbe36e64c49154c7cc0be
+PASS vars=9712 initial=55980 additions=238312 hints=3095800 deletions=240989 empty=1
+15-domzero-xor10 CaDiCaL wall 15.87 s
+
+FINAL plus 1 0 UNSAT 118 879 39.68309778399998 [0, 118, 0, 0, 0, 0] {'restarts': 13308, 'conflicts': 254551, 'decisions': 745492, 'propagations': 37089078}
+plus 1 879 witnesses {0: 70, 1: 809} base clauses 6863 vars 10208 total clauses 59865 sha256 fc0fba41c27e3325fbd6ef841df1fcdc239157de9037f1842219ea2e371fd53b
+PASS vars=10208 initial=59865 additions=272456 hints=3435627 deletions=295203 empty=1
+15-domzero-plus10 CaDiCaL wall 19.46 s
+

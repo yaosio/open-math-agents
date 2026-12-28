@@ -1,0 +1,56 @@
+#include <array>
+#include <vector>
+#include <algorithm>
+#include <cstdint>
+#include <functional>
+using namespace std;using U=uint64_t;using W=unsigned __int128;
+struct Tri{W edges,cyc1,cyc2;array<int,3>v;};static vector<Tri>tri;static int eid[15][15],tid[15][15][15];static vector<int>local[3];static W xy[3];static vector<array<int,3>> alloc;
+struct Pack{W m;array<int,7>ids;int n,shared;};static vector<Pack>allpacks[3];
+extern "C" void init_repair(){
+ if(!tri.empty())return;int e=0;
+ for(int i=0;i<15;i++)for(int j=i+1;j<15;j++)eid[i][j]=eid[j][i]=e++;xy[0]=W(1)<<eid[12][13];xy[1]=W(1)<<eid[12][14];xy[2]=W(1)<<eid[13][14];for(int a=0;a<8;a++)for(int b=0;b<8;b++)if(!(a&b))alloc.push_back({a,b,7^(a|b)});
+ for(int i=0;i<15;i++)for(int j=i+1;j<15;j++)for(int k=j+1;k<15;k++){
+  W a=W(1)<<eid[i][j],b=W(1)<<eid[i][k],c=W(1)<<eid[j][k];
+  int q=tri.size();tid[i][j][k]=q;tri.push_back({a|b|c,a|c,b,{i,j,k}});
+  if(i>=12){for(int g=0;g<3;g++)local[g].push_back(q);}else if((j>=12||i/4==j/4)&&(k>=12||i/4==k/4))local[i/4].push_back(q);
+ }
+ for(int g=0;g<3;g++){Pack p{0,{},0,0};function<void(int)> rec=[&](int start){p.shared=0;for(int i=0;i<3;i++)if(p.m&xy[i])p.shared|=1<<i;allpacks[g].push_back(p);if(p.n==7)return;for(int j=start;j<(int)local[g].size();j++){int q=local[g][j];W em=tri[q].edges;if(p.m&em)continue;p.ids[p.n++]=q;p.m|=em;rec(j+1);p.m^=em;p.n--;}};rec(0);sort(allpacks[g].begin(),allpacks[g].end(),[](auto&a,auto&b){return a.n>b.n;});}
+}
+extern "C" int find_repair(U lo,U hi,int type,int ncyc,int maxremove,int* out,int lim,U seed){
+ W val=W(lo)|(W(hi)<<64);bool good[455];for(int i=0;i<455;i++){auto&t=tri[i];W v=val&t.edges;good[i]=v!=t.cyc1&&v!=t.cyc2;}
+ vector<int>known;W all=0;for(int i=0;i<4;i++)for(int j=0;j<4;j++){int q=tid[i][4+j][8+(type?(i+j)%4:(i^j))];if(!ncyc||i||j){if(!good[q])return -1;known.push_back(q);all|=tri[q].edges;}}
+ if(ncyc&&good[tid[0][4][8]])return -1;
+ int nk=known.size();W base=((W(1)<<105)-1)^all;
+ vector<Pack>packs[3];for(int g=0;g<3;g++)for(auto p:allpacks[g]){bool ok=true;for(int j=0;j<p.n;j++)if(!good[p.ids[j]]){ok=false;break;}if(ok)packs[g].push_back(p);}
+ int found=0;vector<int>selected;bool retained[455]={};for(int i:known)retained[i]=true;
+ auto solve=[&](W avail,int k){
+  vector<int>cross;
+  for(int i=0;i<455;i++)if(good[i]&&!(tri[i].edges&~avail)){
+   auto v=tri[i].v;if((v[1]<12&&v[0]/4!=v[1]/4)||(v[2]<12&&v[0]/4!=v[2]/4))cross.push_back(i);
+  }
+  stable_sort(cross.begin(),cross.end(),[](int a,int b){return tri[a].v[2]>=12&&tri[b].v[2]<12;});
+  auto record=[&](array<Pack,3> p){int q=0;for(int i:known)if(retained[i])out[30*found+q++]=i;for(int i:selected)if(q<30)out[30*found+q++]=i;for(auto t:p)for(int j=0;j<t.n&&q<30;j++)out[30*found+q++]=t.ids[j];if(q==30){found++;return true;}return false;};
+  function<bool(int,W)>dfs=[&](int start,W used){
+   array<Pack,3>p;Pack* best[3][8]{};int sum=-1;
+   for(int g=0;g<3;g++){
+    for(auto &t:packs[g])if(!(t.m&used)){
+     for(int z=0;z<8;z++)if((t.shared&z)==t.shared&&!best[g][z])best[g][z]=&t;
+     if(best[g][0])break;
+    }
+    if(!best[g][0])return false;
+   }
+   for(auto a:alloc){int v=selected.size()+best[0][a[0]]->n+best[1][a[1]]->n+best[2][a[2]]->n;if(v>sum){sum=v;for(int g=0;g<3;g++)p[g]=*best[g][a[g]];}}
+   if(sum>=k)return record(p);
+   if((int)selected.size()+(int)cross.size()-start+21<k)return false;
+   for(int j=start;j<(int)cross.size();j++){int q=cross[j];W em=tri[q].edges;if(used&em)continue;selected.push_back(q);if(dfs(j+1,used|em)){selected.pop_back();return true;}selected.pop_back();}
+   return false;
+  };
+  dfs(0,0);return found==lim;
+ };
+ int off=seed%nk;rotate(known.begin(),known.begin()+off,known.end());
+ for(int r=0;r<=maxremove;r++){
+  function<bool(int,int,W)>rec=[&](int start,int n,W avail){if(!n)return solve(avail,30-nk+r);for(int i=start;i<=nk-n;i++){int q=known[i];retained[q]=false;if(rec(i+1,n-1,avail|tri[q].edges)){retained[q]=true;return true;}retained[q]=true;}return false;};
+  if(rec(0,r,base))return found;
+ }
+ return found;
+}

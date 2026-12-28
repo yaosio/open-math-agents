@@ -1,0 +1,8 @@
+Identical first 100 CEGIS rounds, sequential same CPU; no claim of full proof in benchmark.
+profile 0 [[2, 3, 3, 4, 3, 4, 4, 5], [2, 3, 3, 4, 3, 4, 4, 5], [6, 6, 6, 6, 6, 6, 6, 7]] forbidden clauses 528
+xor 0 0 100 737 7233 19.78 [0, 0, 88, 12, 0, 0] {'restarts': 651, 'conflicts': 3516, 'decisions': 467570, 'propagations': 1377405}
+FINAL xor 0 0 timeout 100 737 19.78013562200067 [0, 0, 88, 12, 0, 0] {'restarts': 651, 'conflicts': 3516, 'decisions': 467570, 'propagations': 1377405}
+profile 0 [[2, 3, 3, 4, 3, 4, 4, 5], [2, 3, 3, 4, 3, 4, 4, 5], [6, 6, 6, 6, 6, 6, 6, 7]] forbidden clauses 528
+xor 0 0 100 737 7233 1.25 [0, 0, 88, 12, 0, 0] {'restarts': 651, 'conflicts': 3516, 'decisions': 467570, 'propagations': 1377405}
+FINAL xor 0 0 timeout 100 737 1.2556460600026185 [0, 0, 88, 12, 0, 0] {'restarts': 651, 'conflicts': 3516, 'decisions': 467570, 'propagations': 1377405}
+IDENTICAL 737 templates SHA256 3e98c3e71d0b03d28611c96a76a6548445d565d0b0f9a82ec5f1e8b6046a8e82

@@ -1,0 +1,29 @@
+15-dom-plus00.json.xz: OK
+15-dom-plus10.json.xz: OK
+15-dom-xor00.json.xz: OK
+15-dom-xor10.json.xz: OK
+15-domzero-plus10.json.xz: OK
+15-domzero-xor10.json.xz: OK
+15-dom-merged-profiles.json: OK
+15-domzero-merged-profiles.json: OK
+local7-profiles.json: OK
+pack count 5596
+Independent capacity vectors agree for all 2^21 orientations; 5.082746024003427 seconds
+all 2^21 capacity vectors verify low profile implications; histograms [26, 21] minima [2, 3, 3, 4, 3, 4, 4, 5] low {(3, 1, 3): 256, (3, 1, 2): 1152, (2, 2, 2): 192, (3, 2, 2): 768, (3, 2, 1): 1152, (3, 3, 1): 256}
+old cycle 0 all ordered failing profiles 48 covered by 3 merged bounds and 4 symmetry variants
+old cycle 1 all ordered failing profiles 1855 covered by 8 merged bounds and 30 symmetry variants
+all 2^21 capacity vectors verify low profile implications; histograms [26, 21] minima [2, 3, 3, 4, 3, 4, 4, 5] low {(3, 1, 3): 256, (3, 1, 2): 1152, (2, 2, 2): 192, (3, 2, 2): 768, (3, 2, 1): 1152, (3, 3, 1): 256}
+old cycle 0 all ordered failing profiles 48 covered by 3 merged bounds and 4 symmetry variants
+old cycle 1 all ordered failing profiles 1267 covered by 7 merged bounds and 27 symmetry variants
+xor 0 125 witnesses {1: 101, 2: 24} base clauses 7990 vars 6554 total clauses 25096 sha256 3b4f675acd6b4e0e7bc509111b18222947723af8528166bc88b47df2cd5f589c
+PASS vars=6554 initial=25096 additions=24688 hints=137937 deletions=33515 empty=1
+xor 1 837 witnesses {0: 66, 1: 771} base clauses 7077 vars 9712 total clauses 55980 sha256 3f57e55957f36ebd2411890f4ecd7405d4e0f09b64bbbe36e64c49154c7cc0be
+PASS vars=9712 initial=55980 additions=238312 hints=3095800 deletions=240989 empty=1
+plus 0 157 witnesses {1: 141, 2: 16} base clauses 7002 vars 5993 total clauses 24713 sha256 da89449c612aa8011e5a412c981545a5ebc4ead883b02b5085fd4850fd4741ff
+PASS vars=5993 initial=24713 additions=29358 hints=175738 deletions=35190 empty=1
+plus 1 879 witnesses {0: 70, 1: 809} base clauses 6863 vars 10208 total clauses 59865 sha256 fc0fba41c27e3325fbd6ef841df1fcdc239157de9037f1842219ea2e371fd53b
+PASS vars=10208 initial=59865 additions=272456 hints=3435627 deletions=295203 empty=1
+
+real	0m44.713s
+user	0m43.025s
+sys	0m1.594s
