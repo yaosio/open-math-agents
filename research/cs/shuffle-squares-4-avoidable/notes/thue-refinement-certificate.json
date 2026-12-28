@@ -1,0 +1,248 @@
+{
+  "base": "012021012102012021020121012021012102012101202102",
+  "cases": {
+    "0": {
+      "prefix_length": 32,
+      "witnesses": [
+        {
+          "i": 2,
+          "j": 8,
+          "mask": 11,
+          "newly_covered": 16384
+        },
+        {
+          "i": 7,
+          "j": 13,
+          "mask": 11,
+          "newly_covered": 8192
+        },
+        {
+          "i": 18,
+          "j": 24,
+          "mask": 11,
+          "newly_covered": 4096
+        },
+        {
+          "i": 23,
+          "j": 29,
+          "mask": 11,
+          "newly_covered": 2048
+        },
+        {
+          "i": 26,
+          "j": 32,
+          "mask": 11,
+          "newly_covered": 1024
+        },
+        {
+          "i": 4,
+          "j": 16,
+          "mask": 399,
+          "newly_covered": 256
+        },
+        {
+          "i": 5,
+          "j": 17,
+          "mask": 111,
+          "newly_covered": 256
+        },
+        {
+          "i": 5,
+          "j": 23,
+          "mask": 1019,
+          "newly_covered": 256
+        },
+        {
+          "i": 4,
+          "j": 22,
+          "mask": 11663,
+          "newly_covered": 128
+        },
+        {
+          "i": 14,
+          "j": 26,
+          "mask": 619,
+          "newly_covered": 64
+        },
+        {
+          "i": 14,
+          "j": 32,
+          "mask": 3947,
+          "newly_covered": 64
+        }
+      ]
+    },
+    "1": {
+      "prefix_length": 45,
+      "witnesses": [
+        {
+          "i": 2,
+          "j": 8,
+          "mask": 11,
+          "newly_covered": 16384
+        },
+        {
+          "i": 7,
+          "j": 13,
+          "mask": 11,
+          "newly_covered": 8192
+        },
+        {
+          "i": 4,
+          "j": 16,
+          "mask": 399,
+          "newly_covered": 4096
+        },
+        {
+          "i": 10,
+          "j": 20,
+          "mask": 107,
+          "newly_covered": 2048
+        },
+        {
+          "i": 18,
+          "j": 24,
+          "mask": 11,
+          "newly_covered": 1024
+        },
+        {
+          "i": 23,
+          "j": 29,
+          "mask": 11,
+          "newly_covered": 512
+        },
+        {
+          "i": 14,
+          "j": 26,
+          "mask": 159,
+          "newly_covered": 256
+        },
+        {
+          "i": 26,
+          "j": 32,
+          "mask": 11,
+          "newly_covered": 128
+        },
+        {
+          "i": 14,
+          "j": 32,
+          "mask": 3947,
+          "newly_covered": 64
+        },
+        {
+          "i": 31,
+          "j": 37,
+          "mask": 11,
+          "newly_covered": 32
+        },
+        {
+          "i": 34,
+          "j": 40,
+          "mask": 11,
+          "newly_covered": 16
+        },
+        {
+          "i": 11,
+          "j": 41,
+          "mask": 9498103,
+          "newly_covered": 8
+        },
+        {
+          "i": 28,
+          "j": 42,
+          "mask": 2447,
+          "newly_covered": 4
+        },
+        {
+          "i": 15,
+          "j": 45,
+          "mask": 172401527,
+          "newly_covered": 4
+        }
+      ]
+    },
+    "2": {
+      "prefix_length": 34,
+      "witnesses": [
+        {
+          "i": 2,
+          "j": 8,
+          "mask": 11,
+          "newly_covered": 16384
+        },
+        {
+          "i": 7,
+          "j": 13,
+          "mask": 11,
+          "newly_covered": 8192
+        },
+        {
+          "i": 18,
+          "j": 24,
+          "mask": 11,
+          "newly_covered": 4096
+        },
+        {
+          "i": 23,
+          "j": 29,
+          "mask": 11,
+          "newly_covered": 2048
+        },
+        {
+          "i": 4,
+          "j": 16,
+          "mask": 399,
+          "newly_covered": 512
+        },
+        {
+          "i": 5,
+          "j": 17,
+          "mask": 111,
+          "newly_covered": 512
+        },
+        {
+          "i": 14,
+          "j": 32,
+          "mask": 3947,
+          "newly_covered": 384
+        },
+        {
+          "i": 15,
+          "j": 27,
+          "mask": 231,
+          "newly_covered": 256
+        },
+        {
+          "i": 5,
+          "j": 23,
+          "mask": 1019,
+          "newly_covered": 128
+        },
+        {
+          "i": 0,
+          "j": 24,
+          "mask": 2213591,
+          "newly_covered": 128
+        },
+        {
+          "i": 10,
+          "j": 20,
+          "mask": 107,
+          "newly_covered": 64
+        },
+        {
+          "i": 15,
+          "j": 33,
+          "mask": 3679,
+          "newly_covered": 32
+        },
+        {
+          "i": 20,
+          "j": 34,
+          "mask": 2447,
+          "newly_covered": 32
+        }
+      ]
+    }
+  }
+}
