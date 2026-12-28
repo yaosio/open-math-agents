@@ -1,0 +1,2 @@
+initial bank 3048 4420
+FINAL mixed UNSAT 0 0 10.281207893996907 {'restarts': 254, 'conflicts': 88166, 'decisions': 106873, 'propagations': 3705622}

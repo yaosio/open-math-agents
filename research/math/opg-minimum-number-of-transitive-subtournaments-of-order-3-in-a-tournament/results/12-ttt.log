@@ -1,0 +1,3 @@
+ttt 100 2000 0.92 {'restarts': 349, 'conflicts': 26968, 'decisions': 35726, 'propagations': 1063199}
+ttt 200 4000 304.89 {'restarts': 59692, 'conflicts': 1901215, 'decisions': 2706834, 'propagations': 67974669}
+FINAL ttt timeout 200 4000 304.89185675000044 {'restarts': 59692, 'conflicts': 1901215, 'decisions': 2706834, 'propagations': 67974669}

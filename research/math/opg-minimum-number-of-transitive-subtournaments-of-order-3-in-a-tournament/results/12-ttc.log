@@ -1,0 +1,3 @@
+ttc 100 2000 0.38 {'restarts': 294, 'conflicts': 10751, 'decisions': 17905, 'propagations': 449480}
+ttc 200 4000 49.32 {'restarts': 16246, 'conflicts': 692723, 'decisions': 925019, 'propagations': 25746957}
+FINAL ttc timeout 236 4720 304.8074399140023 {'restarts': 56130, 'conflicts': 1988214, 'decisions': 2744160, 'propagations': 71762948}

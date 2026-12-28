@@ -1,0 +1,18 @@
+==== tt
+PASS vars=220 initial=100876 additions=312499 hints=2817575 deletions=326481 empty=1
+==== cyc
+PASS vars=220 initial=63076 additions=288777 hints=3335614 deletions=295696 empty=1
+==== no4
+PASS vars=220 initial=19637 additions=31362 hints=185995 deletions=29915 empty=1
+==== 12-latin-ttt
+PASS vars=286 initial=37109 additions=412633 hints=7614866 deletions=429622 empty=1
+==== 12-latin-ttc
+PASS vars=286 initial=46965 additions=621010 hints=11778230 deletions=633334 empty=1
+==== fresh-source
+PASS vars=286 initial=9090 additions=60842 hints=1488998 deletions=59645 empty=1
+==== fresh-mixed
+PASS vars=286 initial=9218 additions=67935 hints=1798826 deletions=74584 empty=1
+
+real	0m9.699s
+user	0m8.424s
+sys	0m1.213s

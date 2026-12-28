@@ -1,0 +1,2 @@
+initial bank 0 0
+FINAL source UNSAT 12 96 2.339531331002945 {'restarts': 291, 'conflicts': 64613, 'decisions': 84732, 'propagations': 2949866}

@@ -1,0 +1,3 @@
+source latin12 3104 valid templates 3104 distinct 51443 clauses ffdb5e093dacb447e32f3486634d8edd8d712018a5fa3e9025d8eaefa09a4216
+source match12 4440 valid templates 4440 distinct 6219 clauses 50ed4726915ecbaccbbc642de7dbe68d1c67ad006cfdd0878b217c9c18c5584e
+source no3 5775 Latin 3104 match 4440 CNF clauses 61658 a81b488cd26f2126a9a6920f404b1b92aaf275601d1190d6e79191d67939ddf4

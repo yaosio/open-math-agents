@@ -1,0 +1,2 @@
+UNSAT no4 templates 174 rounds 29 seconds 0.07890466700337129 stats {'restarts': 64, 'conflicts': 5656, 'decisions': 9316, 'propagations': 186320}
+FINAL no4 UNSAT 174 0.07975310100300703

@@ -1,0 +1,4 @@
+cyc round 40 templates 240 time 0.3 stats {'restarts': 210, 'conflicts': 35064, 'decisions': 45612, 'propagations': 1232990}
+cyc round 80 templates 480 time 2.26 stats {'restarts': 979, 'conflicts': 223237, 'decisions': 270445, 'propagations': 7491516}
+UNSAT cyc templates 588 rounds 98 seconds 6.051252979996207 stats {'restarts': 1969, 'conflicts': 494070, 'decisions': 584017, 'propagations': 16337151}
+FINAL cyc UNSAT 588 6.056602792996273

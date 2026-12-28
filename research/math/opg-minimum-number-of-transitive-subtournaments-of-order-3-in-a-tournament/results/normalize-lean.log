@@ -1,0 +1,7 @@
+'TT3Normalize.normalize_four' depends on axioms: [propext]
+'TT3Normalize.no_cycle_four' depends on axioms: [propext]
+'TT3Normalize.triple_noncycle' does not depend on any axioms
+
+real	0m8.791s
+user	0m7.728s
+sys	0m1.992s

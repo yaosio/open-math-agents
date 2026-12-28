@@ -1,0 +1,5 @@
+tt round 40 templates 240 time 0.05 stats {'restarts': 81, 'conflicts': 6421, 'decisions': 10176, 'propagations': 216248}
+tt round 80 templates 480 time 0.27 stats {'restarts': 258, 'conflicts': 30866, 'decisions': 40497, 'propagations': 986235}
+tt round 120 templates 720 time 1.96 stats {'restarts': 884, 'conflicts': 170660, 'decisions': 204529, 'propagations': 5554267}
+UNSAT tt templates 948 rounds 158 seconds 4.669977677993302 stats {'restarts': 1648, 'conflicts': 351500, 'decisions': 413054, 'propagations': 11647721}
+FINAL tt UNSAT 948 4.671119697995891

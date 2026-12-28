@@ -1,0 +1,2 @@
+initial bank 3104 4440
+FINAL source UNSAT 0 0 8.083601559999806 {'restarts': 210, 'conflicts': 67901, 'decisions': 82772, 'propagations': 2869313}

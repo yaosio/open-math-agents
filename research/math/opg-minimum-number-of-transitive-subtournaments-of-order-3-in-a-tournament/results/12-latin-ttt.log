@@ -1,0 +1,6 @@
+ttt 50 400 0.23 {'restarts': 158, 'conflicts': 20105, 'decisions': 29805, 'propagations': 945270}
+ttt 100 800 1.8 {'restarts': 775, 'conflicts': 139290, 'decisions': 177744, 'propagations': 6277813}
+ttt 150 1200 6.06 {'restarts': 1826, 'conflicts': 391309, 'decisions': 476064, 'propagations': 17037258}
+ttt 200 1600 25.42 {'restarts': 4060, 'conflicts': 1089498, 'decisions': 1286173, 'propagations': 47394618}
+ttt 250 2000 37.43 {'restarts': 5350, 'conflicts': 1427905, 'decisions': 1680546, 'propagations': 62317590}
+FINAL ttt UNSAT 276 2208 48.37419479500386 {'restarts': 6398, 'conflicts': 1737231, 'decisions': 2037664, 'propagations': 75559182}

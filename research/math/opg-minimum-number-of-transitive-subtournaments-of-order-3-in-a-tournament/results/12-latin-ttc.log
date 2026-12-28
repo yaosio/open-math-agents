@@ -1,0 +1,8 @@
+ttc 50 400 0.06 {'restarts': 81, 'conflicts': 5499, 'decisions': 10824, 'propagations': 252393}
+ttc 100 800 0.41 {'restarts': 276, 'conflicts': 31559, 'decisions': 44820, 'propagations': 1425112}
+ttc 150 1200 1.83 {'restarts': 734, 'conflicts': 120117, 'decisions': 153779, 'propagations': 5475776}
+ttc 200 1600 5.84 {'restarts': 1528, 'conflicts': 306542, 'decisions': 375115, 'propagations': 13805302}
+ttc 250 2000 13.11 {'restarts': 2653, 'conflicts': 589404, 'decisions': 706662, 'propagations': 26234784}
+ttc 300 2400 112.23 {'restarts': 8150, 'conflicts': 2498283, 'decisions': 2903568, 'propagations': 108381377}
+ttc 350 2800 157.49 {'restarts': 11056, 'conflicts': 3501049, 'decisions': 4050085, 'propagations': 151373733}
+FINAL ttc UNSAT 353 2824 157.67255270800524 {'restarts': 11090, 'conflicts': 3505993, 'decisions': 4055773, 'propagations': 151584933}

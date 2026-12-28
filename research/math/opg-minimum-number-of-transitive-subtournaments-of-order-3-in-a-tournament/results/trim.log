@@ -1,0 +1,9 @@
+tt.lrat learned 312499 used 172864 base 38841 bytes 41430761 -> 26039353
+PASS vars=220 initial=100876 additions=172864 hints=2328147 deletions=0 empty=1
+-rw-r--r-- 1 agent agent 4.5M Dec 28 04:43 tt3/results/tt.trim.lrat.xz
+cyc.lrat learned 288777 used 190560 base 31223 bytes 43643948 -> 31119299
+PASS vars=220 initial=63076 additions=190560 hints=2867436 deletions=0 empty=1
+-rw-r--r-- 1 agent agent 5.5M Dec 28 04:44 tt3/results/cyc.trim.lrat.xz
+no4.lrat learned 31362 used 8302 base 4108 bytes 3046086 -> 1027975
+PASS vars=220 initial=19637 additions=8302 hints=108914 deletions=0 empty=1
+-rw-r--r-- 1 agent agent 172K Dec 28 04:44 tt3/results/no4.trim.lrat.xz

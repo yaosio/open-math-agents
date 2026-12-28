@@ -1,0 +1,11 @@
+'SmallPacking.packing_extend_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallPacking.packing_of_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallPacking.packing_to_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallPacking.tt3_pack_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallPacking.tt3_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallPacking.tt3_pack_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallPacking.tt4_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m25.473s
+user	0m33.248s
+sys	0m2.643s

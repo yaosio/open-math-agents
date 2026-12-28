@@ -1,0 +1,3 @@
+source 100 2000 0.96 {'restarts': 79, 'conflicts': 26579, 'decisions': 30175, 'propagations': 1042335}
+source 200 4000 34.53 {'restarts': 11360, 'conflicts': 525259, 'decisions': 715652, 'propagations': 19957140}
+FINAL source timeout 222 4440 323.50951845799864 {'restarts': 51918, 'conflicts': 1935616, 'decisions': 2733766, 'propagations': 70786056}
