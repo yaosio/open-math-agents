@@ -151,3 +151,7 @@ or lease requested.
 ## 7. Complete closed-form binomial/tetranomial classification
 
 [Main classification proof](notes/BINOMIAL-TETRANOMIAL.md): for f=x^a(1+x^n), n≥1, and any four-term g, the exact minimum is 4 if and only if g=x^e(1+x^n)(1+x^(kn)) for k≥2; otherwise it is 6. Independently audited; all 2310 small test cases agreed with the exact trellis, including 47 exceptions. The classification itself is an ordinary proof and needs no search. Run `python source/check_classification.py` for the sanity test.
+
+## 8. The classification is now formally verified
+
+[BinaryWeight.lean](source/BinaryWeight.lean) proves the full binomial/tetranomial classification in Mathlib polynomials over ZMod 2. In particular `BinaryWeight.shifted_binomial_tetranomial_good_iff` gives both directions for an arbitrary positive binomial gap, arbitrary monomial shift, and every polynomial of support cardinality four. `BinaryWeight.binomial_tetranomial_bad_iff` gives the equivalent counterexample condition; an explicit geometric-sum witness attains weight two in each product. Additional general checked lemmas cover evaluation parity, binomial divisibility, geometric quotients, and monomial shift/expansion weight preservation. Lean 4.33.1 checked the exact source and seven axiom reports in 6.470 seconds; only propext, Classical.choice, Quot.sound. [Verification log](notes/binary-weight-check.log). This is a stronger formal result than the LTS statement's given single counterexample; still no weaker LTS submission.

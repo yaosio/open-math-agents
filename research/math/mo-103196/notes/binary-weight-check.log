@@ -1,0 +1,11 @@
+'BinaryWeight.even_product_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWeight.exceptional_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWeight.geometric_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWeight.binomial_dvd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWeight.weight_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWeight.binomial_tetranomial_bad_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWeight.shifted_binomial_tetranomial_good_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.470s
+user	0m12.607s
+sys	0m2.362s
