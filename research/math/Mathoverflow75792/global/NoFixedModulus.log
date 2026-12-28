@@ -1,0 +1,5 @@
+'Mathoverflow75792.fixed_modulus_insufficient' depends on axioms: [propext, Quot.sound]
+
+real	0m13.422s
+user	0m4.377s
+sys	0m2.801s
