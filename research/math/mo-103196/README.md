@@ -140,3 +140,7 @@ degree test for all generator pairs over ZMod 2 (equivalence of the
 universal inequality with testing all nonzero p of degree ≤2^d−1), and/or
 the binomial/four-term residue family theorem above. No weaker submission
 or lease requested.
+
+## 6. Kernel-checked reusable trellis certificate
+
+[source/TrellisPotential.lean](source/TrellisPotential.lean) proves by induction a potential lower bound for every finite path in an arbitrary weighted deterministic transition system, with no length cutoff. The 64-state GSM instantiation checks every edge inequality by ordinary `decide`; it certifies weight ≥14 for every terminated input beginning with 1 and attains 14 on the input 1 followed by six zeros. Lean 4.33.1 passes the proof and axiom audit in 10.458 seconds. The generic lemma uses only `propext`; GSM lower and achieved use standard axioms only. See [log](notes/lean-check.log). The correspondence between binary polynomials and these paths is the ordinary proof above, not a separate Lean proof about Mathlib.Polynomial.

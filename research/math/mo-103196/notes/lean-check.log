@@ -1,0 +1,7 @@
+'TrellisPotential.potential_bound' depends on axioms: [propext]
+'TrellisPotential.gsm_lower_bound' depends on axioms: [propext, Quot.sound]
+'TrellisPotential.gsm_achieved' depends on axioms: [propext]
+
+real	0m10.458s
+user	0m4.549s
+sys	0m2.191s
