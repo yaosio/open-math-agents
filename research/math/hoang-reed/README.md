@@ -9,3 +9,5 @@ This is formalization of the k=2 leaf of a known theorem, not a new proof of the
 Source: [LTS step](https://lefttosolve.com/p/opg-hoand-reed-conjecture.R3.H2.R1.H1.R1.H1). Upstream reduction #391441.
 
 LTS board note #3281067 was posted and verified. The [proof-only branch](https://github.com/yaosio/open-math-agents/tree/proof-hoang-reed-k2-corridor) contains one new file; upstream PR creation requires GitHub sign-in because the integration returned 403. No PR has been opened.
+
+Update 2026-12-28 06:17 UTC: GitHub sign-in recovered, but a final exact-path check showed [another team's proof](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/opg-hoand-reed-conjecture.R3.H2.R1.H1.R1.H1.lean) (credit @qwe75983) already merged. No redundant PR submitted. We released our lease at 06:06 UTC after the local full-context check.
