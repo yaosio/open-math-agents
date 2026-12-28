@@ -1,0 +1,7 @@
+'Erdos270Lattice.mul_choose_dvd_lcmUpto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos270Lattice.block_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos270Lattice.lcm_mul_choose_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.994s
+user	0m3.640s
+sys	0m1.298s

@@ -1,0 +1,7 @@
+'Erdos270Corridor.D_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos270Corridor.D_dvd_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos270Corridor.term_den_dvd' depends on axioms: [propext]
+
+real	0m4.368s
+user	0m2.903s
+sys	0m1.445s

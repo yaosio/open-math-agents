@@ -1,0 +1,14 @@
+exact identities 3240
+n,h 1000 100 old log-L 996.681 new log-M 772.167 log reduction 22.53 %
+n,h 1000 250 old log-L 996.681 new log-M 622.675 log reduction 37.53 %
+n,h 1000 500 old log-L 996.681 new log-M 552.117 log reduction 44.6 %
+n,h 1000 1000 old log-L 996.681 new log-M 605.276 log reduction 39.27 %
+n,h 10000 1000 old log-L 10013.397 new log-M 7650.417 log reduction 23.6 %
+n,h 10000 2500 old log-L 10013.397 new log-M 6229.857 log reduction 37.78 %
+n,h 10000 5000 old log-L 10013.397 new log-M 5439.817 log reduction 45.67 %
+n,h 10000 10000 old log-L 10013.397 new log-M 6109.534 log reduction 38.99 %
+n,h 100000 10000 old log-L 100051.564 new log-M 76507.709 log reduction 23.53 %
+n,h 100000 25000 old log-L 100051.564 new log-M 62446.512 log reduction 37.59 %
+n,h 100000 50000 old log-L 100051.564 new log-M 54564.675 log reduction 45.46 %
+n,h 100000 100000 old log-L 100051.564 new log-M 61392.319 log reduction 38.64 %
+seconds 0.1057645160035463
