@@ -1,0 +1,5 @@
+/bin/bash: line 4:    11 Killed                  lean intcomplexity/lean/LocalChunkRange46to59.lean
+
+real	9m35.505s
+user	10m18.400s
+sys	0m41.596s

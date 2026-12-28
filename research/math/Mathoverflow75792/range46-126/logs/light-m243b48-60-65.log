@@ -1,0 +1,3 @@
+rows 500 pending 720 cost cache 106207 sec 27.51215927099838
+rows 1000 pending 352 cost cache 106207 sec 27.640341856000305
+done rows 1450 primes 231 cost cache 106207 pairs 811913 thresholds 827509 seconds 27.685583694001252

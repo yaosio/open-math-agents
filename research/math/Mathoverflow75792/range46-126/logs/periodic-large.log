@@ -1,0 +1,9 @@
+exact residue table 243 seconds 2.034179452995886
+periodic 243 30 passes 4 cells 8019 seconds 1.2050924860013765
+periodic 243 36 passes 3 cells 9477 seconds 1.4888011000002734
+periodic 243 42 passes 3 cells 10935 seconds 1.897340670999256
+periodic 243 48 passes 2 cells 12393 seconds 1.9028778669962776
+exact residue table 729 seconds 18.730911144004494
+periodic 729 30 passes 5 cells 24057 seconds 12.939730427999166
+periodic 729 36 passes 4 cells 28431 seconds 21.298397045997262
+periodic 729 42 passes 3 cells 32805 seconds 18.92229091899935

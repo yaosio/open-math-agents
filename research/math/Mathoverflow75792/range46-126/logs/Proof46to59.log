@@ -1,0 +1,18 @@
+PowerTwoRange46to59.c199 : Cert
+PowerTwoRange46to59.c399 : Cert
+PowerTwoRange46to59.c599 : Cert
+PowerTwoRange46to59.c799 : Cert
+PowerTwoRange46to59.c999 : Cert
+PowerTwoRange46to59.c1199 : Cert
+PowerTwoRange46to59.c1399 : Cert
+PowerTwoRange46to59.c1599 : Cert
+PowerTwoRange46to59.c1799 : Cert
+PowerTwoRange46to59.c1999 : Cert
+PowerTwoRange46to59.c2199 : Cert
+PowerTwoRange46to59.c2399 : Cert
+PowerTwoRange46to59.c2599 : Cert
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	8m35.290s
+user	9m11.224s
+sys	0m23.346s

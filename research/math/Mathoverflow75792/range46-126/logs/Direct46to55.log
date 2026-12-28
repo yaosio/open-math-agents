@@ -1,0 +1,20 @@
+PowerTwoRange46to55.c99 : Cert
+PowerTwoRange46to55.c199 : Cert
+PowerTwoRange46to55.c299 : Cert
+PowerTwoRange46to55.c399 : Cert
+PowerTwoRange46to55.c499 : Cert
+PowerTwoRange46to55.c599 : Cert
+PowerTwoRange46to55.c699 : Cert
+PowerTwoRange46to55.c799 : Cert
+PowerTwoRange46to55.c899 : Cert
+PowerTwoRange46to55.c999 : Cert
+PowerTwoRange46to55.c1099 : Cert
+PowerTwoRange46to55.c1199 : Cert
+PowerTwoRange46to55.c1299 : Cert
+PowerTwoRange46to55.c1399 : Cert
+PowerTwoRange46to55.c1499 : Cert
+'PowerTwoRange46to55.all_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	5m14.262s
+user	5m44.655s
+sys	0m12.276s

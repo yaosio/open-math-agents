@@ -1,0 +1,7 @@
+parsing took 110ms
+parsing took 862ms
+/bin/bash: line 4:    11 Killed                  lean intcomplexity/lean/LocalIndexedRange46to59.lean
+
+real	2m46.967s
+user	2m43.070s
+sys	0m30.550s

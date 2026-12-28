@@ -60,6 +60,7 @@ theorem pair_closed {m B : ℕ} {t : T} (hc : Small m B t) (a b r s : ℕ)
   generalize he : a+b = n
   induction n using Nat.strong_induction_on generalizing a b r s with
   | h n ih =>
+    rw [← he]
     by_cases A : B+3 ≤ a
     · have ra : a = (a-3)+3 := by omega
       have rn : a+b = ((a-3)+b)+3 := by omega

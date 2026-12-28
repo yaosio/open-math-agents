@@ -1,0 +1,5 @@
+'PeriodicMod.bound' depends on axioms: [propext, Quot.sound]
+
+real	0m6.256s
+user	0m6.008s
+sys	0m2.027s
