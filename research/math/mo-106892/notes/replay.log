@@ -1,0 +1,7 @@
+n=1, sorted=False, graphs=2, tuples=5, valid_graphs=1, distinct_sorted_orders=None
+n=1, sorted=True, graphs=2, tuples=5, valid_graphs=1, distinct_sorted_orders=1
+n=2, sorted=False, graphs=16, tuples=25, valid_graphs=12, distinct_sorted_orders=None
+n=2, sorted=True, graphs=16, tuples=15, valid_graphs=14, distinct_sorted_orders=4
+n=3, sorted=False, graphs=512, tuples=125, valid_graphs=332, distinct_sorted_orders=None
+n=3, sorted=True, graphs=512, tuples=35, valid_graphs=496, distinct_sorted_orders=13
+elapsed=0.525s

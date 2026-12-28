@@ -1,0 +1,10 @@
+'CrossOrder.composition_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossOrder.strict_partial_order_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossOrder.finite_irreflexive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossOrder.sorted_composition_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossOrder.finite_sorted_strict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossOrder.sorted_drop_forward' depends on axioms: [propext]
+
+real	0m4.335s
+user	0m3.501s
+sys	0m1.620s
