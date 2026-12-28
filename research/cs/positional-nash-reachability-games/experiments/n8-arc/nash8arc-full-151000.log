@@ -1,0 +1,6 @@
+progress eligible=160000 canonical=340862 tested=27410954 propfail=43766 rounds=43766 nodes=0
+progress eligible=170000 canonical=360504 tested=57870954 propfail=105157 rounds=105157 nodes=0
+progress eligible=180000 canonical=380842 tested=88330954 propfail=134015 rounds=134015 nodes=0
+progress eligible=190000 canonical=399152 tested=118790954 propfail=135864 rounds=135864 nodes=0
+progress eligible=200000 canonical=413457 tested=149250954 propfail=161967 rounds=161967 nodes=0
+CAP eligible=200000 tested=149254000 propfail=161967 rounds=161967 nodes=0 empty=134690582
