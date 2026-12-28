@@ -80,13 +80,13 @@ timing benchmark.
 
 ## 3. An infinite family beyond the examples given in the question
 
-**Theorem.** Let n≥3 and f=1+x^n. Let g be any binary polynomial with exactly
-four nonzero coefficients, whose support meets at least three distinct
+**Theorem.** Let n≥2 and f=1+x^n. Let g be any binary polynomial with exactly
+four nonzero coefficients, whose support meets at least two distinct
 residue classes modulo n. Then for every nonzero binary polynomial p,
 
     wt(fp)+wt(gp) ≥ 6 = wt(f)+wt(g).
 
-In particular g=1+x+x²+x^n works for every n≥3, and all independent shifts
+In particular g=1+x+x²+x^n works for every n≥3, and g=1+x+x^n+x^(n+1) works for every n≥2, and all independent shifts
 and simultaneous dilations work as well. There is no restriction on the
 highest exponent of g apart from the four distinct terms and residue condition.
 
@@ -98,12 +98,15 @@ agree and b−a=kn for k≥1. Cancellation in the polynomial domain gives
 
     p=x^a(1+x^n+...+x^((k−1)n)).
 
-Now decompose g into its modulo-n residue components. Multiplication by the
-nonzero geometric sum preserves each nonzero component, because F2[x] is an
-integral domain and the components remain in distinct residue classes;
-the monomial shift only permutes classes. Therefore gp has at least three
-nonzero coefficients, and its weight is even, so it has at least four.
-This contradicts the alleged weight two. Equality is attained by p=1. ∎
+If k=1, p is a monomial, so gp already has weight four. If k≥2,
+decompose g into its modulo-n residue components. Multiplication of each
+nonzero component by the nonmonomial geometric sum has at least two terms:
+the lowest and highest exponents of a product are respectively the sums of
+the lowest and highest exponents of the factors, with nonzero coefficients.
+These components remain in distinct residue classes, and the monomial shift
+only permutes classes. At least two components therefore contribute at least
+four terms to gp. This contradicts the alleged weight two. Equality is attained
+by p=1. ∎
 
 Independent audit confirmed the proof, and separately computed GSM distance
 14 via a forward dynamic-programming calculation as well as the Dijkstra
@@ -144,3 +147,7 @@ or lease requested.
 ## 6. Kernel-checked reusable trellis certificate
 
 [source/TrellisPotential.lean](source/TrellisPotential.lean) proves by induction a potential lower bound for every finite path in an arbitrary weighted deterministic transition system, with no length cutoff. The 64-state GSM instantiation checks every edge inequality by ordinary `decide`; it certifies weight ≥14 for every terminated input beginning with 1 and attains 14 on the input 1 followed by six zeros. Lean 4.33.1 passes the proof and axiom audit in 10.458 seconds. The generic lemma uses only `propext`; GSM lower and achieved use standard axioms only. See [log](notes/lean-check.log). The correspondence between binary polynomials and these paths is the ordinary proof above, not a separate Lean proof about Mathlib.Polynomial.
+
+## 7. Complete closed-form binomial/tetranomial classification
+
+[Main classification proof](notes/BINOMIAL-TETRANOMIAL.md): for f=x^a(1+x^n), n≥1, and any four-term g, the exact minimum is 4 if and only if g=x^e(1+x^n)(1+x^(kn)) for k≥2; otherwise it is 6. Independently audited; all 2310 small test cases agreed with the exact trellis, including 47 exceptions. The classification itself is an ordinary proof and needs no search. Run `python source/check_classification.py` for the sanity test.
