@@ -1,0 +1,91 @@
+exception 3 0 swap False full True
+exception 3 1 swap False full True
+exception 3 2 swap False full True
+exception 3 3 swap False full True
+exception 3 4 swap False full True
+exception 3 5 swap False full True
+exception 3 6 swap False full True
+exception 3 7 swap False full True
+exception 3 8 swap False full True
+exception 3 9 swap False full True
+exception 3 10 swap False full True
+exception 3 11 swap False full True
+exception 3 12 swap False full True
+exception 3 13 swap False full True
+exception 3 14 swap False full True
+exception 3 15 swap False full True
+exception 3 16 swap False full True
+exception 3 17 swap False full True
+exception 3 18 swap False full True
+exception 3 19 swap False full True
+exception 3 20 swap False full True
+exception 3 21 swap False full True
+exception 3 22 swap False full True
+exception 3 23 swap False full True
+exception 3 24 swap False full True
+exception 3 25 swap False full True
+exception 3 26 swap False full True
+exception 3 27 swap False full True
+exception 3 28 swap False full True
+exception 3 29 swap False full True
+k 3 fails 30 swap 0.004 full 0.005
+k 4 fails 0 swap 0.004 full 0.007
+exception 5 0 swap False full True
+exception 5 1 swap False full True
+exception 5 2 swap False full True
+exception 5 3 swap False full True
+exception 5 4 swap False full True
+exception 5 5 swap False full True
+exception 5 6 swap False full True
+exception 5 7 swap False full True
+exception 5 8 swap False full True
+exception 5 9 swap False full True
+exception 5 10 swap False full True
+exception 5 11 swap False full True
+exception 5 12 swap False full True
+exception 5 13 swap False full True
+exception 5 14 swap False full True
+exception 5 15 swap False full True
+exception 5 16 swap False full True
+exception 5 17 swap False full True
+exception 5 18 swap False full True
+exception 5 19 swap False full True
+exception 5 20 swap False full True
+exception 5 21 swap False full True
+exception 5 22 swap False full True
+exception 5 23 swap False full True
+exception 5 24 swap False full True
+exception 5 25 swap False full True
+exception 5 26 swap False full True
+exception 5 27 swap False full True
+exception 5 28 swap False full True
+exception 5 29 swap False full True
+k 5 fails 30 swap 0.007 full 0.013
+exception 6 7 swap False full True
+exception 6 10 swap False full True
+k 6 fails 2 swap 0.009 full 0.017
+exception 7 10 swap False full True
+k 7 fails 1 swap 0.012 full 0.023
+k 8 fails 0 swap 0.016 full 0.032
+k 9 fails 0 swap 0.021 full 0.044
+k 10 fails 0 swap 0.026 full 0.059
+k 11 fails 0 swap 0.034 full 0.09
+k 12 fails 0 swap 0.041 full 0.113
+k 13 fails 0 swap 0.051 full 0.143
+k 14 fails 0 swap 0.06 full 0.174
+k 15 fails 0 swap 0.088 full 0.216
+k 16 fails 0 swap 0.098 full 0.24
+k 17 fails 0 swap 0.135 full 0.322
+k 18 fails 0 swap 0.159 full 0.383
+k 19 fails 0 swap 0.171 full 0.445
+k 20 fails 0 swap 0.199 full 0.535
+k 21 fails 0 swap 0.233 full 0.863
+k 22 fails 0 swap 0.272 full 0.953
+k 23 fails 0 swap 0.307 full 1.12
+k 24 fails 0 swap 0.346 full 1.268
+k 25 fails 0 swap 0.39 full 1.492
+k 26 fails 0 swap 0.444 full 1.684
+k 27 fails 0 swap 0.503 full 1.857
+k 28 fails 0 swap 0.554 full 2.034
+k 29 fails 0 swap 0.604 full 2.215
+k 30 fails 0 swap 0.885 full 2.547

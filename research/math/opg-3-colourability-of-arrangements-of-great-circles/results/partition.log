@@ -1,0 +1,4 @@
+circles/exception-5-0.json {'answer': True, 'iterations': 10, 'cuts': 7, 'full_blocks': 2, 'H_count': 12, 'edge_count': 20, 'quotient_sizes': [4, 2], 'seconds': 0.0038295410049613565}
+circles/exception-6-7.json {'answer': True, 'iterations': 9, 'cuts': 6, 'full_blocks': 2, 'H_count': 12, 'edge_count': 30, 'quotient_sizes': [3, 7], 'seconds': 0.0036324460015748627}
+circles/exception-7-10.json {'answer': True, 'iterations': 106, 'cuts': 33, 'full_blocks': 72, 'H_count': 18, 'edge_count': 42, 'quotient_sizes': [4, 7], 'seconds': 0.06155327400483657}
+circles/prior-work/WITNESS.json {'answer': True, 'iterations': 1, 'cuts': 0, 'full_blocks': 0, 'H_count': 0, 'edge_count': 650, 'quotient_sizes': [1, 325], 'seconds': 0.06463998500112211}

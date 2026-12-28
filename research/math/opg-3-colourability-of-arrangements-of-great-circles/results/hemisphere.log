@@ -1,0 +1,6 @@
+list checks 2 49
+list checks 4 2401
+list checks 6 117649
+aligned length 2 bad 0 first None seconds 4.0090002585202456e-05
+aligned length 4 bad 0 first None seconds 0.00015593400166835636
+aligned length 6 bad 12 first (0, 0, 0, 0, 1, 1) seconds 0.0013249900002847426

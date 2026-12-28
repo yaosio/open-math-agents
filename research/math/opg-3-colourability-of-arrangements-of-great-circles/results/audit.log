@@ -1,0 +1,10 @@
+Four independent valid 26-circle colorings verified.
+Ternary midpoint kernel: (325, 215, 215, 215, (132, 0), 3)
+Binary edge-partition kernel: (650, 430, 220, Counter({3: 215, 6: 66, 5: 28, 7: 17}))
+mixed partition 5 10 [4, 2]
+exact h enumeration 5 (81, 21, 10, 6)
+mixed partition 6 9 [3, 7]
+exact h enumeration 6 (81, 11, 10, 10)
+mixed partition 7 106 [4, 7]
+Exact graph, face and sweep builders agree on 840 random arrangements.
+30/30 six-port pentagon boundary words obstructed.

@@ -1,0 +1,6 @@
+8 {'n': 28, 'rank': 11, 'kernel_dim': 17, 'sampled': 1000, 'component_survivors': 0, 'real_colorings': 0, 'smallest_component_count': None, 'seconds': 0.03152083399618277}
+12 {'n': 66, 'rank': 24, 'kernel_dim': 42, 'sampled': 1000, 'component_survivors': 0, 'real_colorings': 0, 'smallest_component_count': None, 'seconds': 0.0950383969975519}
+20 {'n': 190, 'rank': 62, 'kernel_dim': 128, 'sampled': 1000, 'component_survivors': 0, 'real_colorings': 0, 'smallest_component_count': None, 'seconds': 0.2645086030024686}
+26 {'n': 325, 'rank': 108, 'kernel_dim': 217, 'sampled': 1000, 'component_survivors': 0, 'real_colorings': 0, 'smallest_component_count': None, 'seconds': 0.44173532399872784}
+40 {'n': 780, 'rank': 245, 'kernel_dim': 535, 'sampled': 1000, 'component_survivors': 0, 'real_colorings': 0, 'smallest_component_count': None, 'seconds': 1.2682826859963825}
+26 witness {'n': 325, 'rank': 215, 'kernel_dim': 110, 'sampled': 1000, 'component_survivors': 0, 'real_colorings': 0, 'smallest_component_count': None, 'seconds': 0.48779417899640976}

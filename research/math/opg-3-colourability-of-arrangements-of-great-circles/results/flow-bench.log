@@ -1,0 +1,4 @@
+8 seconds full swap flow contracted 0.0255 0.0153 0.1005 0.0826 vars [3360, 1680, 2240, 1408] exceptions {}
+16 seconds full swap flow contracted 0.1318 0.0854 0.6863 0.508 vars [14400, 7200, 9600, 6368] exceptions {}
+26 seconds full swap flow contracted 0.2644 0.1294 2.0608 1.8501 vars [39000, 19500, 26000, 17752] exceptions {}
+40 seconds full swap flow contracted 0.68 0.3569 6.8158 6.0642 vars [93600, 46800, 62400, 43128] exceptions {}

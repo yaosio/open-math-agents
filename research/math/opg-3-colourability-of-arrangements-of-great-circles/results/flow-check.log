@@ -1,0 +1,3 @@
+'SignedColour.triangle_contract' depends on axioms: [propext]
+'SignedColour.quad_balance' depends on axioms: [propext]
+'SignedColour.flow_formula' depends on axioms: [propext]

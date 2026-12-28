@@ -1,0 +1,21 @@
+circles/lean/Quotient.lean:37:137: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+circles/lean/Quotient.lean:41:137: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+circles/lean/Quotient.lean:43:149: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+circles/lean/Quotient.lean:37:137: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+circles/lean/Quotient.lean:41:137: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+circles/lean/Quotient.lean:43:149: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'SignedColour.compatible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedColour.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedColour.lift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
