@@ -1,0 +1,10 @@
+Latin autotopisms 96 lex leaders 24 4 constraints 894
+exact profile rectangles 768 unique group bounds 467
+local failure clauses 545562 vars 3001
+xor 0 0 100 100 40197 22.56 [0, 97, 3, 0, 0, 0] {'restarts': 173, 'conflicts': 6671, 'decisions': 1865746, 'propagations': 4398512}
+xor 0 0 200 200 54323 44.03 [0, 189, 11, 0, 0, 0] {'restarts': 365, 'conflicts': 11884, 'decisions': 5500163, 'propagations': 10422905}
+xor 0 0 300 300 64802 70.9 [0, 274, 26, 0, 0, 0] {'restarts': 811, 'conflicts': 21160, 'decisions': 7805266, 'propagations': 18450185}
+xor 0 0 400 400 77167 101.72 [0, 357, 43, 0, 0, 0] {'restarts': 1516, 'conflicts': 32757, 'decisions': 9696225, 'propagations': 25116546}
+xor 0 0 500 500 85583 134.24 [0, 444, 56, 0, 0, 0] {'restarts': 2219, 'conflicts': 48815, 'decisions': 12382983, 'propagations': 34390148}
+xor 0 0 600 600 91408 166.69 [0, 523, 77, 0, 0, 0] {'restarts': 3021, 'conflicts': 60139, 'decisions': 13578536, 'propagations': 39651187}
+FINAL xor 0 0 timeout 630 630 180.99161634199845 [0, 547, 83, 0, 0, 0] {'restarts': 3307, 'conflicts': 67674, 'decisions': 14157467, 'propagations': 42005013}

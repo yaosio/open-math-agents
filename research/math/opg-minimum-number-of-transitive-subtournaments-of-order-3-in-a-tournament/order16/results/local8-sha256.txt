@@ -1,0 +1,8 @@
+a70e72311e3ae0193962d93f4f739135ef40caf66889bf20d4ed6272a28123d4  tt3/results/local8-bitset-0.bin
+a0fd368d03020d82ef2b0ef0c549b3156ad595efc9c42ea8403036421321610b  tt3/results/local8-bitset-1.bin
+8793753157fea4f609f1d03309b2bc6a34a4fac9c70a759660cd9ae8ab661da0  tt3/results/local8-bitset-2.bin
+76b181e839d85baeba16a43fd1ad05c6591f61a1cadbf8e8152c47cd83c4fcc8  tt3/results/local8-bitset-3.bin
+7bfd56d540160b66801fe81c36752aaa1baed74fa55b2b5f932d12e51bfd6aa8  tt3/results/local8-bitset-4.bin
+de5ce58708f54aca9ba7eb8de19deb973694fa81380178d82960173e74be3332  tt3/results/local8-bitset-5.bin
+07484156ac724e666a862fb4662374b0b23841ad68dfafd6a23f7e3310546c91  tt3/results/local8-bitset-6.bin
+f01a342b61d035ed79e0287b6e751942a8ba8f2c2000dde9c05b4b50e8644498  tt3/results/local8-bitset-7.bin

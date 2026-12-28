@@ -1,0 +1,80 @@
+pattern 0 target 19 pairs 10744361 pruned 10742874 checked 1487 fail 98409 pass 31671665207
+
+real	0m0.094s
+user	0m0.090s
+sys	0m0.004s
+pattern 0 target 20 pairs 10744361 pruned 10635780 checked 108581 fail 3549030 pass 31668214586
+
+real	0m0.590s
+user	0m0.590s
+sys	0m0.000s
+pattern 1 target 19 pairs 10566747 pruned 10564386 checked 2361 fail 149202 pass 30883186237
+
+real	0m0.117s
+user	0m0.113s
+sys	0m0.004s
+pattern 1 target 20 pairs 10566747 pruned 10447538 checked 119209 fail 4584953 pass 30878750486
+
+real	0m0.562s
+user	0m0.559s
+sys	0m0.003s
+pattern 2 target 19 pairs 10067719 pruned 10066208 checked 1511 fail 111939 pass 28588887911
+
+real	0m0.099s
+user	0m0.094s
+sys	0m0.004s
+pattern 2 target 20 pairs 10067719 pruned 9976450 checked 91269 fail 3777340 pass 28585222510
+
+real	0m0.432s
+user	0m0.427s
+sys	0m0.004s
+pattern 3 target 19 pairs 10228447 pruned 10225990 checked 2457 fail 163188 pass 29281371827
+
+real	0m0.097s
+user	0m0.096s
+sys	0m0.000s
+pattern 3 target 20 pairs 10228447 pruned 10113581 checked 114866 fail 4893037 pass 29276641978
+
+real	0m0.525s
+user	0m0.510s
+sys	0m0.005s
+pattern 4 target 19 pairs 9310737 pruned 9310035 checked 702 fail 57479 pass 25356856986
+
+real	0m0.100s
+user	0m0.090s
+sys	0m0.010s
+pattern 4 target 20 pairs 9310737 pruned 9248445 checked 62292 fail 2283744 pass 25354630721
+
+real	0m0.353s
+user	0m0.342s
+sys	0m0.012s
+pattern 5 target 19 pairs 9900147 pruned 9898489 checked 1658 fail 112528 pass 27744757786
+
+real	0m0.091s
+user	0m0.087s
+sys	0m0.004s
+pattern 5 target 20 pairs 9900147 pruned 9797329 checked 102818 fail 3659926 pass 27741210388
+
+real	0m0.447s
+user	0m0.447s
+sys	0m0.001s
+pattern 6 target 19 pairs 9302226 pruned 9301406 checked 820 fail 73400 pass 25246752290
+
+real	0m0.094s
+user	0m0.086s
+sys	0m0.008s
+pattern 6 target 20 pairs 9302226 pruned 9237630 checked 64596 fail 2750460 pass 25244075230
+
+real	0m0.366s
+user	0m0.358s
+sys	0m0.009s
+pattern 7 target 19 pairs 9874985 pruned 9873160 checked 1825 fail 128945 pass 27545999345
+
+real	0m0.097s
+user	0m0.093s
+sys	0m0.003s
+pattern 7 target 20 pairs 9874985 pruned 9758891 checked 116094 fail 4169454 pass 27541958836
+
+real	0m0.490s
+user	0m0.490s
+sys	0m0.000s

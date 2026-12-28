@@ -1,0 +1,10 @@
+Latin autotopisms 96 lex leaders 24 4 constraints 894
+local failure clauses 545562 vars 1766
+xor 0 0 100 100 24911 22.83 [0, 93, 7, 0, 0, 0] {'restarts': 978, 'conflicts': 11859, 'decisions': 1384599, 'propagations': 3271804}
+xor 0 0 200 200 48533 43.34 [0, 191, 9, 0, 0, 0] {'restarts': 1932, 'conflicts': 20409, 'decisions': 3797049, 'propagations': 9518088}
+xor 0 0 300 300 60433 62.06 [0, 288, 12, 0, 0, 0] {'restarts': 2818, 'conflicts': 26918, 'decisions': 5228974, 'propagations': 12481184}
+xor 0 0 400 400 67584 81.46 [0, 378, 22, 0, 0, 0] {'restarts': 3526, 'conflicts': 33531, 'decisions': 7861669, 'propagations': 17717178}
+xor 0 0 500 500 74585 106.49 [0, 472, 28, 0, 0, 0] {'restarts': 4294, 'conflicts': 41784, 'decisions': 11244412, 'propagations': 24214956}
+xor 0 0 600 600 79302 137.71 [0, 553, 47, 0, 0, 0] {'restarts': 5320, 'conflicts': 55301, 'decisions': 14295977, 'propagations': 33254376}
+xor 0 0 700 700 85209 178.86 [0, 616, 84, 0, 0, 0] {'restarts': 6505, 'conflicts': 70979, 'decisions': 15291168, 'propagations': 36903761}
+FINAL xor 0 0 timeout 704 704 180.4016357559958 [0, 619, 85, 0, 0, 0] {'restarts': 6612, 'conflicts': 71945, 'decisions': 15354994, 'propagations': 37200005}
