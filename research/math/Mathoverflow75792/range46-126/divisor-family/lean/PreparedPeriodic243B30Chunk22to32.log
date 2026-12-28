@@ -1,0 +1,16 @@
+PackedPeriodic.cb22_32 : checkCosts 22 32 = true
+PackedPeriodic.cb23_32 : checkCosts 23 32 = true
+PackedPeriodic.cb24_32 : checkCosts 24 32 = true
+PackedPeriodic.cb25_32 : checkCosts 25 32 = true
+PackedPeriodic.cb26_32 : checkCosts 26 32 = true
+PackedPeriodic.cb27_32 : checkCosts 27 32 = true
+PackedPeriodic.cb28_32 : checkCosts 28 32 = true
+PackedPeriodic.cb29_32 : checkCosts 29 32 = true
+PackedPeriodic.cb30_32 : checkCosts 30 32 = true
+PackedPeriodic.cb31_32 : checkCosts 31 32 = true
+PackedPeriodic.cb32_32 : checkCosts 32 32 = true
+'PackedPeriodic.chunkCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	3m23.717s
+user	3m7.749s
+sys	0m12.257s
