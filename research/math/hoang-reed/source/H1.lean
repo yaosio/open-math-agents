@@ -1,5 +1,9 @@
 import OMAReductions.R_opg_hoand_reed_conjecture_R3_H2_R1_H1_R1
 
+-- Step opg-hoand-reed-conjecture.R3.H2.R1.H1.R1.H1
+-- Credit: @yaosio
+-- Elementary triangle-corridor contradiction, for the k=2 reduction leaf.
+
 open OMA.S_opg_hoand_reed_conjecture Finset Relation
 
 theorem OMA.solution : OMA.R_opg_hoand_reed_conjecture_R3_H2_R1_H1_R1.H1 := by
@@ -45,9 +49,8 @@ theorem OMA.solution : OMA.R_opg_hoand_reed_conjecture_R3_H2_R1_H1_R1.H1 := by
       simp only [mem_filter,mem_univ,true_and]
       exact ⟨And.right,fun hw => ⟨closed u w hu hw,hw⟩⟩
     rw [same] at hsmall
-    have hd := hdeg u
-    unfold outdegree at hd
-    omega
+    have hd : 2 ≤ (univ.filter (G.Adj u)).card := hdeg u
+    exact (not_lt_of_ge hd) hsmall
   let P (z x : V) : Finset V := univ.filter fun v => R z v ∧ R v x
   have memP (z x v : V) : v ∈ P z x ↔ R z v ∧ R v x := by simp [P]
   have corridor (z x t : V) (hzx : R z x) (hxt : G.Adj x t)
@@ -134,4 +137,3 @@ theorem OMA.solution : OMA.R_opg_hoand_reed_conjecture_R3_H2_R1_H1_R1.H1 := by
   rw [Set.ncard_singleton] at up
   omega
 
-#print axioms OMA.solution

@@ -15,4 +15,8 @@ for f in \
 do
   lake env lean -R "$UP" -o "$UP/$f.olean" "$UP/$f.lean"
 done
-lake env lean "$ROOT/hoang-reed/source/H1.lean"
+TMP="$ROOT/hoang-reed/source/CheckH1.lean"
+trap 'rm -f "$TMP"' EXIT
+cp "$ROOT/hoang-reed/source/H1.lean" "$TMP"
+printf "\n#print axioms OMA.solution\n" >> "$TMP"
+lake env lean "$TMP"
