@@ -1,0 +1,8 @@
+n 9 owners [0, 1, 2, 3, 4, 0, 1, 2, 3] targets [1, 4, 5, 2, 3] budget 90.0
+best equilibria 92 round 1 encoded 174 constraints 14 elapsed 0.21
+best equilibria 64 round 2 encoded 304 constraints 38 elapsed 0.41
+best equilibria 14 round 3 encoded 385 constraints 62 elapsed 0.8
+best equilibria 4 round 11 encoded 512 constraints 210 elapsed 15.99
+best equilibria 2 round 22 encoded 512 constraints 274 elapsed 53.75
+TIMEOUT
+final rounds 26 best 2 vars 45630 encoded 512 constraints 294

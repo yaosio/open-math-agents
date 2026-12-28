@@ -1,0 +1,3 @@
+n 9 owners [0, 1, 2, 3, 4, 0, 1, 2, 3] unknown edge targets; max winners 3 budget 120.0
+TIMEOUT
+final rounds 0 best 512 vars 81255 encoded 512 constraints 14

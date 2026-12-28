@@ -1,0 +1,8 @@
+n 9 owners [0, 1, 2, 3, 4, 0, 1, 2, 3] unknown edge targets; max winners 3 budget 120.0
+best equilibria 192 round 1 encoded 174 constraints 14 elapsed 0.3
+best equilibria 40 round 2 encoded 336 constraints 38 elapsed 1.9
+best equilibria 32 round 3 encoded 410 constraints 62 elapsed 6.4
+best equilibria 26 round 5 encoded 479 constraints 110 elapsed 25.0
+oracle blocks 5 completions 204 checks 323
+TIMEOUT
+final rounds 6 best 26 vars 75563 encoded 508 constraints 158 oracle 6 222 360

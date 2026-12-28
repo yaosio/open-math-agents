@@ -1,0 +1,8 @@
+n 9 owners [0, 1, 2, 3, 4, 0, 1, 2, 3] unknown edge targets; max winners 3 budget 120.0
+best equilibria 205 round 1 encoded 174 constraints 14 elapsed 0.31
+best equilibria 39 round 2 encoded 342 constraints 38 elapsed 0.66
+best equilibria 36 round 4 encoded 444 constraints 86 elapsed 2.53
+best equilibria 30 round 7 encoded 504 constraints 158 elapsed 31.33
+best equilibria 9 round 8 encoded 507 constraints 182 elapsed 72.63
+TIMEOUT
+final rounds 9 best 9 vars 68156 encoded 511 constraints 203
