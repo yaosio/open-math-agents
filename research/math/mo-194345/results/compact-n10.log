@@ -1,0 +1,6 @@
+states 1:1 2:9 3:31 4:141 5:283 6:257 7:95 8:26 9:5 10:1 total=849 transitions=6373 cached=2462 coefficient_bytes=344376
+elapsed 0.00990117s
+
+real	0m0.013s
+user	0m0.009s
+sys	0m0.004s

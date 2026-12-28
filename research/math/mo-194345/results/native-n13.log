@@ -1,0 +1,5 @@
+/bin/bash: line 1:     6 Killed                  /tmp/native_distance 13 > oddtri/results/native-n13.csv
+
+real	1m0.604s
+user	0m52.136s
+sys	0m8.361s

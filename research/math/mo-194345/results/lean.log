@@ -1,0 +1,12 @@
+/workspace/scratch/dafcb3ee3e4b/oddtri/formal/DistanceSuffices.lean:92:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OddTripleCut.crossOdd_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddTripleCut.same_crossOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddTripleCut.switch_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddTripleCut.add_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddTripleCut.opposite_crossOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddTripleCut.crossOdd_mod2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddTripleCut.same_histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddTripleCut.sample_same_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddTripleCut.sample_not_switchisomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]

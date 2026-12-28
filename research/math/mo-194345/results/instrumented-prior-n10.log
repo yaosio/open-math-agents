@@ -1,0 +1,5 @@
+states {1: 10, 2: 95, 3: 734, 4: 3250, 5: 5624, 6: 3250, 7: 734, 8: 95, 9: 10, 10: 1} total 13803 transitions 209565 canonical CacheInfo(hits=60545, misses=149020, maxsize=None, currsize=149020)
+
+real	0m14.440s
+user	0m13.628s
+sys	0m0.666s
