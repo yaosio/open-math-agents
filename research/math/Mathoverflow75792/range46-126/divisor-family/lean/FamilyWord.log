@@ -1,0 +1,9 @@
+intcomplexity/lean/FamilyWord.lean:595:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'FamilyWord.convertWord_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FamilyWord.wordCheck_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m7.671s
+user	0m13.141s
+sys	0m2.344s

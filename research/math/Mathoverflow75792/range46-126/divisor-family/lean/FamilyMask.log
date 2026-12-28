@@ -1,0 +1,32 @@
+intcomplexity/lean/FamilyMask.lean:42:4: warning: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+intcomplexity/lean/FamilyMask.lean:42:6: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+intcomplexity/lean/FamilyMask.lean:98:50: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [Inside, mask, rank]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+intcomplexity/lean/FamilyMask.lean:128:45: warning: This simp argument is unused:
+  comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [Inside, rank, alphaRank]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FamilyMask.mask_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FamilyMask.rank_comp' depends on axioms: [propext]
+
+real	0m19.033s
+user	0m7.677s
+sys	0m3.713s
