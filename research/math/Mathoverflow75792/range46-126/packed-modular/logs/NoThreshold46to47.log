@@ -1,0 +1,19 @@
+intcomplexity/lean/LocalNoThreshold46to47.lean:668:39: warning: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hd, Bool.and_eq_true] at hs
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+intcomplexity/lean/LocalNoThreshold46to47.lean:703:39: warning: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hd, Bool.and_eq_true] at hs
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PowerTwoRange46to47.all_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	2m29.832s
+user	2m35.351s
+sys	0m4.905s

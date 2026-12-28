@@ -1,0 +1,5 @@
+'GroupedMod.groupCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.529s
+user	0m7.336s
+sys	0m1.403s

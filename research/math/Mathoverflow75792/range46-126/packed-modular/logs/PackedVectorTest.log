@@ -1,0 +1,5 @@
+'verified' depends on axioms: [propext]
+
+real	0m7.814s
+user	0m6.515s
+sys	0m1.438s

@@ -1,0 +1,14 @@
+'PackedBounds.checkLe_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackedBounds.pack_mul' depends on axioms: [propext]
+'PackedBounds.pack_add_const' depends on axioms: [propext]
+'PackedBounds.pack_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackedBounds.pack_add_pos' depends on axioms: [propext]
+'PackedBounds.rotated_get' depends on axioms: [propext, Quot.sound]
+'PackedBounds.mulOne_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackedBounds.addOne_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackedBounds.mulCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackedBounds.addCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m5.614s
+user	0m7.498s
+sys	0m1.694s

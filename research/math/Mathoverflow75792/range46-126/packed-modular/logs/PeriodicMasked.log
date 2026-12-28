@@ -1,0 +1,5 @@
+'PeriodicMasked.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.256s
+user	0m3.931s
+sys	0m1.240s

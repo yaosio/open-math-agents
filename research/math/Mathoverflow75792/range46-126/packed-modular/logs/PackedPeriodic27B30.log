@@ -1,0 +1,38 @@
+PackedPeriodic.ca0 : checkA 0 = true
+PackedPeriodic.ca1 : checkA 1 = true
+PackedPeriodic.ca2 : checkA 2 = true
+PackedPeriodic.ca3 : checkA 3 = true
+PackedPeriodic.ca4 : checkA 4 = true
+PackedPeriodic.ca5 : checkA 5 = true
+PackedPeriodic.ca6 : checkA 6 = true
+PackedPeriodic.ca7 : checkA 7 = true
+PackedPeriodic.ca8 : checkA 8 = true
+PackedPeriodic.ca9 : checkA 9 = true
+PackedPeriodic.ca10 : checkA 10 = true
+PackedPeriodic.ca11 : checkA 11 = true
+PackedPeriodic.ca12 : checkA 12 = true
+PackedPeriodic.ca13 : checkA 13 = true
+PackedPeriodic.ca14 : checkA 14 = true
+PackedPeriodic.ca15 : checkA 15 = true
+PackedPeriodic.ca16 : checkA 16 = true
+PackedPeriodic.ca17 : checkA 17 = true
+PackedPeriodic.ca18 : checkA 18 = true
+PackedPeriodic.ca19 : checkA 19 = true
+PackedPeriodic.ca20 : checkA 20 = true
+PackedPeriodic.ca21 : checkA 21 = true
+PackedPeriodic.ca22 : checkA 22 = true
+PackedPeriodic.ca23 : checkA 23 = true
+PackedPeriodic.ca24 : checkA 24 = true
+PackedPeriodic.ca25 : checkA 25 = true
+PackedPeriodic.ca26 : checkA 26 = true
+PackedPeriodic.ca27 : checkA 27 = true
+PackedPeriodic.ca28 : checkA 28 = true
+PackedPeriodic.ca29 : checkA 29 = true
+PackedPeriodic.ca30 : checkA 30 = true
+PackedPeriodic.ca31 : checkA 31 = true
+PackedPeriodic.ca32 : checkA 32 = true
+'PackedPeriodic.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	2m41.141s
+user	2m39.525s
+sys	0m7.650s
