@@ -1,0 +1,86 @@
+binary parent 0 exact direct 0.0110438s FWHT 5.99e-05s speed 184.37
+best 827 rows 3060 2586 124 2847 1833 3784 1425 168 3482 984 1780 357  sweeps 0 elapsed 8.964e-06
+best 746 rows 3060 2586 124 2847 1833 3784 1425 168 3734 984 1780 357  sweeps 0 elapsed 0.000174773
+best 654 rows 3060 2586 124 495 1833 3784 1425 168 3734 984 1780 357  sweeps 0 elapsed 0.000335043
+best 612 rows 3060 2586 124 495 1833 1619 1425 168 3734 984 1780 357  sweeps 0 elapsed 0.00105101
+best 525 rows 3060 2586 124 495 1833 1619 3447 168 3734 984 1780 357  sweeps 0 elapsed 0.00127762
+best 522 rows 3155 2586 124 495 1833 1619 3447 168 3734 984 1780 357  sweeps 0 elapsed 0.0018872
+best 504 rows 3155 2925 124 495 1833 1619 3447 168 3734 984 1780 357  sweeps 1 elapsed 0.00256512
+best 498 rows 3155 2925 2736 2630 1138 188 3447 168 3218 686 454 353  sweeps 4 elapsed 0.00502392
+best 477 rows 3155 2925 2736 2630 1138 188 3447 168 2314 686 454 353  sweeps 4 elapsed 0.00517985
+best 474 rows 3283 2035 1559 2931 481 188 811 2580 682 1901 1935 2950  sweeps 30 elapsed 0.0233942
+best 468 rows 3388 1391 739 2745 2861 1514 1859 2780 4041 546 3286 2175  sweeps 49 elapsed 0.0366407
+best 453 rows 1522 1391 739 1215 2861 1514 1139 2107 4041 546 3286 2685  sweeps 74 elapsed 0.05288
+best 450 rows 129 1192 2372 2521 977 3942 2773 2155 3801 1844 858 678  sweeps 998 elapsed 0.755792
+progress 1000 best 450 sweeps/s 1321.19
+best 444 rows 2285 3599 2372 2189 1009 3942 1972 2155 1753 3185 858 678  sweeps 1026 elapsed 0.7736
+progress 2000 best 444 sweeps/s 1413.14
+best 441 rows 905 140 790 3773 3226 3640 1023 440 3434 2077 4071 2867  sweeps 2617 elapsed 1.87289
+progress 3000 best 441 sweeps/s 1395.47
+progress 4000 best 441 sweeps/s 1422.47
+progress 5000 best 441 sweeps/s 1440.55
+progress 6000 best 441 sweeps/s 1437.11
+progress 7000 best 441 sweeps/s 1451.93
+progress 8000 best 441 sweeps/s 1461.55
+progress 9000 best 441 sweeps/s 1456.98
+progress 10000 best 441 sweeps/s 1457.48
+progress 11000 best 441 sweeps/s 1467.29
+progress 12000 best 441 sweeps/s 1469.18
+progress 13000 best 441 sweeps/s 1469.85
+progress 14000 best 441 sweeps/s 1471.24
+progress 15000 best 441 sweeps/s 1481.09
+progress 16000 best 441 sweeps/s 1486.17
+progress 17000 best 441 sweeps/s 1487.89
+progress 18000 best 441 sweeps/s 1493.16
+best 423 rows 3798 2770 3745 2887 1421 441 2029 3890 3438 1809 2105 2598  sweeps 18172 elapsed 12.1647
+progress 19000 best 423 sweeps/s 1494.99
+progress 20000 best 423 sweeps/s 1498.21
+progress 21000 best 423 sweeps/s 1498.73
+progress 22000 best 423 sweeps/s 1501.02
+progress 23000 best 423 sweeps/s 1503.75
+progress 24000 best 423 sweeps/s 1501.95
+progress 25000 best 423 sweeps/s 1500.79
+progress 26000 best 423 sweeps/s 1501.25
+progress 27000 best 423 sweeps/s 1501.12
+progress 28000 best 423 sweeps/s 1500.68
+progress 29000 best 423 sweeps/s 1502.8
+progress 30000 best 423 sweeps/s 1503.1
+progress 31000 best 423 sweeps/s 1503.07
+progress 32000 best 423 sweeps/s 1503.82
+progress 33000 best 423 sweeps/s 1506.4
+progress 34000 best 423 sweeps/s 1508.43
+progress 35000 best 423 sweeps/s 1509.57
+progress 36000 best 423 sweeps/s 1511.32
+progress 37000 best 423 sweeps/s 1511.47
+progress 38000 best 423 sweeps/s 1511.14
+progress 39000 best 423 sweeps/s 1512.42
+progress 40000 best 423 sweeps/s 1510.83
+progress 41000 best 423 sweeps/s 1512.31
+progress 42000 best 423 sweeps/s 1514.03
+progress 43000 best 423 sweeps/s 1515.77
+progress 44000 best 423 sweeps/s 1518.6
+progress 45000 best 423 sweeps/s 1522.2
+progress 46000 best 423 sweeps/s 1526.26
+progress 47000 best 423 sweeps/s 1528.61
+progress 48000 best 423 sweeps/s 1531.03
+progress 49000 best 423 sweeps/s 1532.18
+progress 50000 best 423 sweeps/s 1533.02
+progress 51000 best 423 sweeps/s 1532.91
+progress 52000 best 423 sweeps/s 1533.57
+progress 53000 best 423 sweeps/s 1535.24
+progress 54000 best 423 sweeps/s 1536.75
+progress 55000 best 423 sweeps/s 1534.61
+progress 56000 best 423 sweeps/s 1534.75
+progress 57000 best 423 sweeps/s 1536.25
+progress 58000 best 423 sweeps/s 1537.14
+progress 59000 best 423 sweeps/s 1538.39
+progress 60000 best 423 sweeps/s 1531.21
+progress 61000 best 423 sweeps/s 1530.01
+progress 62000 best 423 sweeps/s 1531.38
+progress 63000 best 423 sweeps/s 1531.63
+progress 64000 best 423 sweeps/s 1531.94
+progress 65000 best 423 sweeps/s 1528.12
+progress 66000 best 423 sweeps/s 1527.47
+progress 67000 best 423 sweeps/s 1525.92
+progress 68000 best 423 sweeps/s 1524.74
+DONE binary parent 0 seed 321 best 423 sweeps 68604 rows 823248
