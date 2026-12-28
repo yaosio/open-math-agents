@@ -1,0 +1,6 @@
+'OMA.S_sylver_coinage_16.QuietEnd.win_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_sylver_coinage_16.QuietEnd.lose_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_sylver_coinage_16.QuietEnd.finite_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_sylver_coinage_16.QuietEnd.ender_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_sylver_coinage_16.QuietEnd.coprime_pair_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_sylver_coinage_16.QuietEnd.opening16_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
