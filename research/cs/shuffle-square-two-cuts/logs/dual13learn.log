@@ -1,0 +1,10 @@
+cell 256/1024, learned 123, leaves 815
+cell 512/1024, learned 3191, leaves 13914
+cell 768/1024, learned 5254, leaves 23605
+cell 1024/1024, learned 10855, leaves 47817
+13 runs, 2048 cells, 1024 reps, 47817 leaves, depth 63. Verified without extreme-ray geometry.
+direct 314262, exact pairs 132148, cached proofs 23578, new exact LP 10855, pivots 140057, reused row checks 140778, loaded 0
+
+real	0m2.152s
+user	0m2.086s
+sys	0m0.048s

@@ -1,0 +1,15 @@
+'DegreeCertificate.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DegreeCertificate.cone_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/dafcb3ee3e4b/shuffle2/source/StandaloneLemmas.lean:102:38: warning: `Int.ofNat_nonneg` has been deprecated: Use `Int.natCast_nonneg` instead
+'SignCertificate.nonneg_of_combo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignCertificate.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedPairs.Mix.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedPairs.ordered_pairs_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedPairs.ordered_pairs_degree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotonePath.extend_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotonePath.half_path_length' depends on axioms: [propext, Quot.sound]
+'MonotonePath.initial_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m5.372s
+user	0m5.837s
+sys	0m1.589s

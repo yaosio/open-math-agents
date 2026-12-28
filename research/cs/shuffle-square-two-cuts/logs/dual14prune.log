@@ -1,0 +1,7 @@
+retained 126659 used certificates
+14 runs, 4096 cells, 2080 reps, 533873 leaves, depth 87. Verified without extreme-ray geometry.
+direct 1025165, exact pairs 922040, cached proofs 520317, new exact LP 0, pivots 0, reused row checks 5006700, loaded 133495
+
+real	0m11.843s
+user	0m11.556s
+sys	0m0.228s

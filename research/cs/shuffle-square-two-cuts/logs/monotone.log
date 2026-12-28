@@ -1,0 +1,2 @@
+'MonotonePath.extend_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MonotonePath.half_path_length' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,12 @@
+14 runs, 4096 cells, 2080 reps, 533873 leaves, depth 87. Verified.
+inverse systems 41305, edge queries 42210382, new row checks 5971288, reused 1502934, max rays 186, max coordinate 70
+
+real	0m4.696s
+user	0m4.553s
+sys	0m0.115s
+14 runs, 4096 cells, 2080 reps, 533873 leaves, depth 87. Verified without extreme-ray geometry.
+direct 1025165, exact pairs 922040, cached proofs 520317, new exact LP 0, pivots 0, reused row checks 5006700, loaded 126659
+
+real	0m9.113s
+user	0m8.761s
+sys	0m0.307s

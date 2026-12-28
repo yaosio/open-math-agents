@@ -1,0 +1,6 @@
+14 runs, 4096 cells, 2080 reps, 533873 leaves, depth 87. Verified without extreme-ray geometry.
+direct 3666406, exact pairs 1690280, cached proofs 614602, new exact LP 0, pivots 0, reused row checks 1502934, loaded 133495
+
+real	0m28.440s
+user	0m27.956s
+sys	0m0.375s

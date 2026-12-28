@@ -1,0 +1,6 @@
+13 runs, 2048 cells, 1024 reps, 47817 leaves, depth 63. Verified.
+{'inverse systems': 14364, 'leaves': 47817, 'max depth': 63, 'new row checks': 480843, 'edge queries': 3697705, 'reused row checks': 140778}
+
+real	0m13.081s
+user	0m12.847s
+sys	0m0.183s

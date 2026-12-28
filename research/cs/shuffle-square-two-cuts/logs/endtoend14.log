@@ -1,0 +1,11 @@
+14 runs; 51,973,617 JSON bytes -> 21,346,609 packed bytes
+
+real	0m6.005s
+user	0m4.435s
+sys	0m1.531s
+14 runs, 4096 cells, 2080 reps, 533873 leaves, depth 87. Verified.
+inverse systems 41305, edge queries 42210382, new row checks 5971288, reused 1502934, max rays 186, max coordinate 70
+
+real	0m5.304s
+user	0m5.179s
+sys	0m0.106s

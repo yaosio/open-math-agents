@@ -1,0 +1,14 @@
+cell 256/2080, learned 1425, leaves 6631
+cell 512/2080, learned 3914, leaves 17315
+cell 768/2080, learned 11535, leaves 51077
+cell 1024/2080, learned 54669, leaves 214239
+cell 1280/2080, learned 64046, leaves 252627
+cell 1536/2080, learned 87080, leaves 359406
+cell 1792/2080, learned 116560, leaves 500559
+cell 2048/2080, learned 122640, leaves 533841
+14 runs, 4096 cells, 2080 reps, 533873 leaves, depth 87. Verified without extreme-ray geometry.
+direct 3666406, exact pairs 1712092, cached proofs 470150, new exact LP 122640, pivots 1813170, reused row checks 1502934, loaded 10855
+
+real	0m52.680s
+user	0m52.143s
+sys	0m0.444s

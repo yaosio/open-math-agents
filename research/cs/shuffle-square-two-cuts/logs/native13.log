@@ -1,0 +1,6 @@
+13 runs, 2048 cells, 1024 reps, 47817 leaves, depth 63. Verified.
+inverse systems 14364, edge queries 3697705, new row checks 480843, reused 140778, max rays 145, max coordinate 57
+
+real	0m0.444s
+user	0m0.432s
+sys	0m0.012s
