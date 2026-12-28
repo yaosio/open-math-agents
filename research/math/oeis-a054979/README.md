@@ -4,16 +4,16 @@
 We sharpen the necessary exponent of 2 in an exponential-perfect integer
 not divisible by 3. The result uses exact rational inequalities and small
 prime-state incompatibilities rather than enumeration of integers. The
-generic certificate multiplication and linear-programming dual rules
-are separately checked in Lean 4.33.1; the number-theory bridge and numerical
+generic certificate multiplication, linear-programming dual rules and
+local exponential-divisor ratio bounds are separately checked in Lean 4.33.1; the number-theory bridge and numerical
 certificates are ordinary mathematics and independently replayable Python.
 
 ## Current exact result
 
-Any 3-free e-perfect integer N must satisfy **v₂(N) ≥ 1848**. Equivalently,
-2^1848 divides N if N is a counterexample of this type. The existing
+Any 3-free e-perfect integer N must satisfy **v₂(N) ≥ 2641**. Equivalently,
+2^2641 divides N if N is a counterexample of this type. The existing
 LTS reduction excluded through exponent 230; the new proof excludes the
-whole interval 231 through 1847 (not just a collection of examples).
+whole interval 231 through 2640 (not just a collection of examples).
 If v₃(N)=1, stripping the single factor of 3 preserves e-perfectness
 and v₂(N), so the same bound holds for a hypothetical failure of
 9 | N. This does not settle the conjecture.
@@ -29,14 +29,23 @@ and v₂(N), so the same bound holds for a hypothetical failure of
 | Aggregate valuation inequalities, t=40000 | 1619 | 1.50 s |
 | Aggregate valuation inequalities, t=60000 | 1688 | 2.79 s |
 | Adaptive aggregate cuts, t=40000 | 1847 | 1.55 s |
+| Active-set refinement, t=60000 | 2219 | 2.62 s |
+| Active-set transfer, t=80000 | 2466 | 3.35 s |
+| Final active-set refinement, t=120000 | 2640 | 4.28 s |
 
-The final adaptive certificate has 4,201 primes below the cutoff,
-3,647 retained exact states, 1,499 one-state rows, 484 forbidden-tuple
-rows, 230 aggregate rows and 3 small-group rows. The independent
-checker examined 46,700 local group assignments; the rest is rational
-arithmetic. Its exact log upper bound is about 0.693131334853,
+The final adaptive certificate has 11,299 primes below the cutoff,
+9,721 retained exact states, 3,898 one-state rows, 723 forbidden-tuple
+rows, 682 aggregate rows and 3 small-group rows. The independent
+checker examined just 72 local group assignments; the rest is rational
+arithmetic. Its exact log upper bound is about 0.693145165724,
 strictly below log 2 (about 0.693147180560).
 Approximate decimal printing is not part of the check.
+
+Reusing the nonzero rows of an existing exact dual reduced one same-bound
+LP solve from 352,690 rows in 16.21 seconds to 6,131 rows in 0.34 seconds
+(98.3% fewer rows, about 48x faster). The old dual remains an upper-bound
+certificate on this smaller LP. New violated aggregate and tuple cuts
+are generated at each fractional solution. See notes/speedup.md.
 
 ## Prior work and scope
 
@@ -197,9 +206,14 @@ python verify_log_dual.py ../certificates/dualagg24000.json.gz
 python verify_log_dual.py ../certificates/dualagg40000.json.gz
 python verify_log_dual.py ../certificates/dualagg60000.json.gz
 python verify_log_dual.py ../certificates/dualadapt40000.json.gz
+python verify_log_dual.py ../certificates/dualactive60000.json.gz
+python verify_log_dual.py ../certificates/dualactive80000-snapshot.json.gz
+python verify_log_dual.py ../certificates/dualactive120000.json.gz
 ```
 
 All verifier scripts use only Python's standard library. Optional
 generators require NumPy/SciPy; they do not form part of the proof.
-`GroupBudget.lean` and `LinearBudget.lean` compile with the pinned
+`GroupBudget.lean`, `LinearBudget.lean` and `LocalRatio.lean` compile with the pinned
 Mathlib and only standard axioms. See logs in notes/.
+
+The finite exclusion was extended by over elevenfold relative to the cited upstream threshold. The last cut rounds added only one or two exponent values each; this scoped campaign stops here. A general proof or construction for the remaining unbounded exponents is not established.

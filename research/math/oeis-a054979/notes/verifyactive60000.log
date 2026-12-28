@@ -1,0 +1,4 @@
+Independent log dual certificate PASS
+Cutoff 60000; primes=6055, states=5242; rows={'one-state': 2042, 'forbidden': 531, 'aggregate': 375, 'group': 4}, assignments=70056
+Exact exclusion 231<=A<=2219; log bound=0.693137628534, lower log2=0.693147180560
+Elapsed 2.617 s

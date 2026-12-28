@@ -1,0 +1,122 @@
+initial 5242 6098
+Round 0 gain 0.653520223083 exact bound 2219, rows 6098, seconds 0.26
+violated cuts 112
+Round 1 gain 0.653444633013 exact bound 2224, rows 6210, seconds 0.18
+violated cuts 198
+Round 2 gain 0.653370402465 exact bound 2228, rows 6408, seconds 0.19
+violated cuts 122
+Round 3 gain 0.653226357319 exact bound 2237, rows 6530, seconds 0.22
+violated cuts 169
+Round 4 gain 0.653102758434 exact bound 2244, rows 6699, seconds 0.74
+violated cuts 154
+Round 5 gain 0.653007538919 exact bound 2250, rows 6853, seconds 0.28
+violated cuts 143
+Round 6 gain 0.652934087014 exact bound 2254, rows 6996, seconds 0.23
+violated cuts 76
+Round 7 gain 0.652839525260 exact bound 2260, rows 7072, seconds 0.27
+violated cuts 85
+Round 8 gain 0.652745272738 exact bound 2266, rows 7157, seconds 0.24
+violated cuts 69
+Round 9 gain 0.652656490624 exact bound 2271, rows 7226, seconds 0.38
+violated cuts 69
+Round 10 gain 0.652589353642 exact bound 2275, rows 7295, seconds 0.69
+violated cuts 47
+Round 11 gain 0.652507073740 exact bound 2280, rows 7342, seconds 0.34
+violated cuts 64
+Round 12 gain 0.652452483345 exact bound 2283, rows 7406, seconds 0.30
+violated cuts 92
+Round 13 gain 0.652370334410 exact bound 2288, rows 7498, seconds 0.28
+violated cuts 51
+Round 14 gain 0.652287144567 exact bound 2293, rows 7549, seconds 0.39
+violated cuts 111
+Round 15 gain 0.652236522517 exact bound 2296, rows 7660, seconds 0.71
+violated cuts 75
+Round 16 gain 0.652172874214 exact bound 2300, rows 7735, seconds 0.33
+violated cuts 36
+Round 17 gain 0.652091955373 exact bound 2305, rows 7771, seconds 0.37
+violated cuts 47
+Round 18 gain 0.652011577079 exact bound 2310, rows 7818, seconds 0.31
+violated cuts 52
+Round 19 gain 0.651947791982 exact bound 2313, rows 7870, seconds 0.48
+violated cuts 78
+Round 20 gain 0.651863791155 exact bound 2318, rows 7948, seconds 0.75
+violated cuts 43
+Round 21 gain 0.651764907803 exact bound 2324, rows 7991, seconds 0.33
+violated cuts 53
+Round 22 gain 0.651695171084 exact bound 2329, rows 8044, seconds 0.37
+violated cuts 74
+Round 23 gain 0.651629061564 exact bound 2333, rows 8118, seconds 0.40
+violated cuts 62
+Round 24 gain 0.651557900006 exact bound 2337, rows 8180, seconds 0.33
+violated cuts 75
+Round 25 gain 0.651499494916 exact bound 2340, rows 8255, seconds 0.82
+violated cuts 53
+Round 26 gain 0.651428868462 exact bound 2345, rows 8308, seconds 0.48
+violated cuts 48
+Round 27 gain 0.651385785273 exact bound 2347, rows 8356, seconds 0.46
+violated cuts 75
+Round 28 gain 0.651325327539 exact bound 2351, rows 8431, seconds 0.61
+violated cuts 58
+Round 29 gain 0.651285053840 exact bound 2353, rows 8489, seconds 0.85
+violated cuts 50
+Round 30 gain 0.651237239730 exact bound 2356, rows 8539, seconds 1.05
+violated cuts 50
+Round 31 gain 0.651189509148 exact bound 2359, rows 8589, seconds 1.07
+violated cuts 24
+Round 32 gain 0.651142974073 exact bound 2362, rows 8613, seconds 0.62
+violated cuts 38
+Round 33 gain 0.651093078905 exact bound 2365, rows 8651, seconds 0.50
+violated cuts 58
+Round 34 gain 0.651036461317 exact bound 2368, rows 8709, seconds 0.83
+violated cuts 53
+Round 35 gain 0.650946245968 exact bound 2374, rows 8762, seconds 0.65
+violated cuts 53
+Round 36 gain 0.650881697459 exact bound 2377, rows 8815, seconds 0.78
+violated cuts 53
+Round 37 gain 0.650829826949 exact bound 2380, rows 8868, seconds 1.20
+violated cuts 49
+Round 38 gain 0.650796486880 exact bound 2382, rows 8917, seconds 0.61
+violated cuts 46
+Round 39 gain 0.650771239524 exact bound 2384, rows 8963, seconds 1.25
+violated cuts 32
+Round 40 gain 0.650710031586 exact bound 2388, rows 8995, seconds 0.66
+violated cuts 48
+Round 41 gain 0.650675428266 exact bound 2390, rows 9043, seconds 0.69
+violated cuts 45
+Round 42 gain 0.650637665501 exact bound 2392, rows 9088, seconds 0.90
+violated cuts 30
+Round 43 gain 0.650574569143 exact bound 2396, rows 9118, seconds 0.63
+violated cuts 29
+Round 44 gain 0.650535772708 exact bound 2398, rows 9147, seconds 0.77
+violated cuts 41
+Round 45 gain 0.650483041332 exact bound 2401, rows 9188, seconds 1.11
+violated cuts 46
+Round 46 gain 0.650447115744 exact bound 2403, rows 9234, seconds 0.72
+violated cuts 49
+Round 47 gain 0.650383254917 exact bound 2407, rows 9283, seconds 0.98
+violated cuts 40
+Round 48 gain 0.650341418431 exact bound 2410, rows 9323, seconds 0.68
+violated cuts 30
+Round 49 gain 0.650306703261 exact bound 2412, rows 9353, seconds 0.77
+violated cuts 22
+Round 50 gain 0.650276758687 exact bound 2414, rows 9375, seconds 0.88
+violated cuts 42
+Round 51 gain 0.650233921100 exact bound 2416, rows 9417, seconds 0.72
+violated cuts 36
+Round 52 gain 0.650170991760 exact bound 2420, rows 9453, seconds 0.75
+violated cuts 25
+Round 53 gain 0.650121842176 exact bound 2423, rows 9478, seconds 1.02
+violated cuts 23
+Round 54 gain 0.650082606578 exact bound 2425, rows 9501, seconds 1.15
+violated cuts 24
+Round 55 gain 0.650011958267 exact bound 2430, rows 9525, seconds 1.28
+violated cuts 24
+Round 56 gain 0.649984047988 exact bound 2431, rows 9549, seconds 0.80
+violated cuts 32
+Round 57 gain 0.649943396015 exact bound 2434, rows 9581, seconds 0.64
+violated cuts 25
+Round 58 gain 0.649900044094 exact bound 2436, rows 9606, seconds 0.79
+violated cuts 24
+Round 59 gain 0.649872047281 exact bound 2438, rows 9630, seconds 1.00
+violated cuts 27
+Round 60 gain 0.649826448115 exact bound 2441, rows 9657, seconds 1.85

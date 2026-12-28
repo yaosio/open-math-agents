@@ -1,0 +1,4 @@
+'ExponentialRatio.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialRatio.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialRatio.large_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialRatio.five' depends on axioms: [propext, Classical.choice, Quot.sound]
