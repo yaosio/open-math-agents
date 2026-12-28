@@ -105,3 +105,45 @@ for s,coeff,h,sh,D in [
                 if (a,b,w)==(0,0,0):assert Q-2048*h==D
                 count+=1
     print('odd exclusion',s,'checked types',count,'fixed excess',D)
+# GF(4)-linear stabilizer: Hermitian form vanishes because all scalar multiples
+# occur and trace symplectic form vanishes. Normalize a chosen word g to 1 on
+# its support. The support symbol counts have identical parity, and translation
+# by multiples of g plus multiplication by nonzero scalars induces A4.
+from itertools import permutations
+perms=[p for p in permutations(range(4)) if sum(p[i]>p[j] for i in range(4) for j in range(i+1,4))%2==0]
+assert len(perms)==12
+terms4=[(0,0,4,0),(0,2,2,0),(1,1,1,0),(1,1,1,1),(0,0,2,0),(0,0,2,1),(0,0,2,2),(0,0,0,0),(0,0,0,1),(0,0,0,2),(0,0,0,3),(0,0,0,4)]
+def symbol_poly(r):
+    p={(0,0,0):1}
+    for a,o in enumerate(r):
+        for _ in range(o):
+            new=dict(p)
+            for v,x in p.items():
+                if sum(v)==4:continue
+                for k in range(1,4):
+                    z=list(v);z[k-1]+=1;z=tuple(z)
+                    new[z]=new.get(z,0)+x*(-1 if a and a!=k else 1)
+            p=new
+    return p
+for s,coeff,fixed in [
+(10,[21,9,9,1,75,15,9,1014,187,93,21,7],946176),
+(14,[21,9,9,1,99,15,9,726,139,69,21,7],73728),
+(18,[9,13,13,5,199,43,13,1166,167,65,9,3],61440),
+(22,[21,9,9,1,147,15,9,726,43,21,0,0],73728)]:
+    seen=set();count=0
+    for a in range(s+1):
+        for b in range(s-a+1):
+            for c in range(s-a-b+1):
+                d=s-a-b-c;r=(a,b,c,d)
+                if len({x%2 for x in r})!=1 or r in seen:continue
+                O={tuple(r[j] for j in p) for p in perms};seen.update(O)
+                polys={rr:symbol_poly(rr) for rr in O}
+                for w in range(25-s):
+                    if any((s-rr[0]+w)%2 or (0<s-rr[0]+w<10) for rr in O):continue
+                    Q=sum(m*(polys[rr].get((b1,c1,d1),0)*K(j,w,24-s)-4096*(rr==(s-b1-c1-d1,b1,c1,d1) and w==j)) for rr in O for (b1,c1,d1,j),m in zip(terms4,coeff))
+                    assert Q>=0,(s,O,w,Q)
+                    if (s,0,0,0) in O and w==0:assert Q==fixed
+                    count+=1
+    print('GF4 exclusion',s,'admissible orbit-weight pairs',count,'mandatory',fixed)
+assert 41472%640!=0
+print('GF4 linear impossible: moment residual 41472 not divisible by 640')
