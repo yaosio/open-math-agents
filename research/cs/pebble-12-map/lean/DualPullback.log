@@ -1,0 +1,6 @@
+'PebbleDual.nonhalt_of_no_dual' depends on axioms: [propext, Quot.sound]
+'PebbleDual.narrow_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.337s
+user	0m3.243s
+sys	0m1.079s

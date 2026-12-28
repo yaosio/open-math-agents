@@ -1,0 +1,25 @@
+DualEquiv.lean:45:14: warning: This simp argument is unused:
+  Bad
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [zB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+DualEquiv.lean:51:16: warning: This simp argument is unused:
+  Bad
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [zA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+DualEquiv.lean:46:8: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DualEquiv.lean:52:10: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'PebbleDual.dual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m5.352s
+user	0m4.189s
+sys	0m1.147s

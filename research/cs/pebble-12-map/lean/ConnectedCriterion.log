@@ -1,0 +1,13 @@
+ConnectedCriterion.lean:23:33: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [iter]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PebbleDual.nonhalt_of_unbounded_component' depends on axioms: [propext, Quot.sound]
+'PebbleDual.bridge' depends on axioms: [propext, Quot.sound]
+
+real	0m4.866s
+user	0m3.469s
+sys	0m1.390s
