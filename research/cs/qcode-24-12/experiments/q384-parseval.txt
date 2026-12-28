@@ -1,0 +1,12 @@
+case (0, 1, 2, 7, 11, 15) -1 counts 1 {0: 12, 33: 32}
+survived aggregate/per-coordinate bounds 1 [((22, 22, 22, 18, 22, 22), {0: 12, 33: 32})]
+rare tri 0 TTW pair 0 required cubic -21504
+TWW total min/max -92160 36864 target TWW range times64 -57344 -57344
+case (1, 1, 2, 2, 7, 7) -1 counts 1 {0: 8, 10: 30, 34: 30, 40: 30}
+survived aggregate/per-coordinate bounds 1 [((24, 24, 20, 20, 20, 20), {0: 8, 10: 30, 34: 30, 40: 30})]
+rare tri 0 TTW pair 0 required cubic -21504
+TWW total min/max -159744 52224 target TWW range times64 -57344 -57344
+case (1, 1, 2, 4, 8, 14) 1 counts 1 {0: 14, 34: 25}
+survived aggregate/per-coordinate bounds 1 [((20, 22, 22, 24, 18, 20), {0: 14, 34: 25})]
+rare tri 0 TTW pair 1 required cubic -23808
+TWW total min/max -149248 44288 target TWW range times64 -66560 -62464

@@ -1,0 +1,2 @@
+Counter({'T0': 3504, 'orbits': 38, 'T6': 2, 'T7': 1}) cache CacheInfo(hits=0, misses=76, maxsize=None, currsize=76)
+first [((0, 1, 2, 7, 11, 15), -1), ((1, 1, 2, 2, 7, 7), -1), ((1, 1, 2, 4, 8, 14), 1)]

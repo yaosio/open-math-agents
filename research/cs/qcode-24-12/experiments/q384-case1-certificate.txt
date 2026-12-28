@@ -1,0 +1,1 @@
+Q384 first profile impossible: nonnegative weighted spectrum sum equals -24576
