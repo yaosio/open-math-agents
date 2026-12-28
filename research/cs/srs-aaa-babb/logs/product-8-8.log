@@ -1,0 +1,6 @@
+states 43046721 edges 24816759 initial_nonzero 21220981
+pruned 43046721 remaining 0
+
+real	0m1.748s
+user	0m1.032s
+sys	0m0.714s

@@ -1,0 +1,7 @@
+'TraceRankCounterexample.first_edge' does not depend on any axioms
+'TraceRankCounterexample.opposite_edge' does not depend on any axioms
+'TraceRankCounterexample.no_prefix_lex_orientation' depends on axioms: [propext]
+
+real	0m19.302s
+user	0m5.805s
+sys	0m4.323s

@@ -1,0 +1,11 @@
+depth 1 raw 3 quotient 3 edges 4 t 5.21689944434911e-05
+depth 2 raw 9 quotient 9 edges 13 t 0.0003233259922126308
+depth 3 raw 27 quotient 27 edges 41 t 0.0011134529922856018
+depth 4 raw 81 quotient 81 edges 126 t 0.0034352119982941076
+depth 5 raw 243 quotient 243 edges 389 t 0.011191204990609549
+depth 6 raw 729 quotient 729 edges 1188 t 0.051992138993227854
+depth 7 raw 2187 quotient 2187 edges 3614 t 0.3292261259921361
+depth 8 raw 6561 quotient 6561 edges 10951 t 2.5022907049860805
+depth 9 raw 19683 quotient 19683 edges 33173 t 21.051701888995012
+depth 10 raw 59049 quotient 59049 edges 100253 t 28.019139797994285
+STOP growth limit

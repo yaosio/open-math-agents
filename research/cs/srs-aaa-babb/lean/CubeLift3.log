@@ -1,0 +1,7 @@
+'SrsCubeLift.full_iff_neutral' depends on axioms: [propext, Quot.sound]
+'SrsCubeLift.neutral_yields_both' depends on axioms: [propext, Quot.sound]
+'SrsCubeLift.full_iff_restricted' depends on axioms: [propext, Quot.sound]
+
+real	0m9.231s
+user	0m4.167s
+sys	0m1.878s

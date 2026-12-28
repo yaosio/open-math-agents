@@ -1,0 +1,47 @@
+LOOKAHEAD 1
+depth 1 languages 1 total states 5 max states 5 time 0.001987736002774909
+depth 2 languages 1 total states 3 max states 3 time 0.003185216002748348
+depth 3 languages 1 total states 2 max states 2 time 0.000570996999158524
+SPURIOUS OR POSSIBLE TERMINAL 4 0010 states 2
+LOOKAHEAD 2
+depth 1 languages 1 total states 6 max states 6 time 0.0017202739982167259
+depth 2 languages 1 total states 7 max states 7 time 0.001097608997952193
+depth 3 languages 1 total states 5 max states 5 time 0.0014150950009934604
+SPURIOUS OR POSSIBLE TERMINAL 4 0010 states 2
+LOOKAHEAD 3
+depth 1 languages 1 total states 5 max states 5 time 0.0018682059890124947
+depth 2 languages 1 total states 10 max states 10 time 0.00117942200449761
+depth 3 languages 1 total states 39 max states 39 time 0.0034240929962834343
+depth 4 languages 1 total states 23 max states 23 time 0.03866398301033769
+SPURIOUS OR POSSIBLE TERMINAL 5 00101 states 58
+LOOKAHEAD 4
+depth 1 languages 1 total states 5 max states 5 time 0.0017628579953452572
+depth 2 languages 1 total states 21 max states 21 time 0.0013133130123605952
+depth 3 languages 1 total states 87 max states 87 time 0.00919133800198324
+depth 4 languages 1 total states 118 max states 118 time 0.06695743699674495
+depth 5 languages 1 total states 634 max states 634 time 0.15908759900776204
+STOP determinization cap 6 00101 0
+LOOKAHEAD 5
+depth 1 languages 1 total states 5 max states 5 time 0.0015864229935687035
+depth 2 languages 1 total states 31 max states 31 time 0.0024310209992108867
+depth 3 languages 1 total states 233 max states 233 time 0.020297291994211264
+depth 4 languages 1 total states 984 max states 984 time 0.41844839599798433
+STOP determinization cap 5 0010 0
+LOOKAHEAD 6
+depth 1 languages 1 total states 5 max states 5 time 0.0027708230045391247
+depth 2 languages 1 total states 11 max states 11 time 0.002297942992299795
+depth 3 languages 1 total states 146 max states 146 time 0.005011618006392382
+depth 4 languages 1 total states 8929 max states 8929 time 0.5748852510005236
+STOP determinization cap 5 0010 0
+LOOKAHEAD 7
+depth 1 languages 1 total states 5 max states 5 time 0.0015714210021542385
+depth 2 languages 1 total states 11 max states 11 time 0.0010150350135518238
+depth 3 languages 1 total states 164 max states 164 time 0.004429414999322034
+depth 4 languages 1 total states 6756 max states 6756 time 0.6868022499984363
+STOP determinization cap 5 0010 0
+LOOKAHEAD 8
+depth 1 languages 1 total states 5 max states 5 time 0.0029585040028905496
+depth 2 languages 1 total states 11 max states 11 time 0.0019182419928256422
+depth 3 languages 1 total states 264 max states 264 time 0.007094347995007411
+depth 4 languages 1 total states 3041 max states 3041 time 0.6620455899974331
+STOP determinization cap 5 0010 0

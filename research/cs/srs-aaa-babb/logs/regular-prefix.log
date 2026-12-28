@@ -1,0 +1,9 @@
+depth 1 languages 1 total states 5 max states 5 time 0.002394557013758458
+depth 2 languages 1 total states 11 max states 11 time 0.0020581510034389794
+depth 3 languages 1 total states 29 max states 29 time 0.003889031009748578
+depth 4 languages 1 total states 83 max states 83 time 0.01587432299857028
+depth 5 languages 1 total states 247 max states 247 time 0.03930287199909799
+depth 6 languages 2 total states 1466 max states 733 time 0.19325508699694183
+depth 7 languages 3 total states 6576 max states 2194 time 1.0007908270054031
+depth 8 languages 5 total states 32840 max states 6574 time 7.771179276998737
+STOP determinization cap 9 00101010 0

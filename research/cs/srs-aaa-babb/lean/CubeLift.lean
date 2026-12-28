@@ -84,6 +84,51 @@ theorem full_iff_neutral : FullInv ↔ NeutralInv := by
       have e := trip_replicate n 2
       exact hf (n+n+n) (by omega) (e ▸ neutral_trip (List.replicate n 2)) (e ▸ h)
 
+/- Every cube belongs to K; no closure assumption on K itself is needed.
+   Both sides of synchronized rotation and transduction are cubes.
+   This permits stronger group-valued or cyclic-factor restrictions. -/
+def RestrictedInv (K : List ℕ → Prop) : Prop :=
+  ∃ P : List ℕ → Prop,
+    (∀ a, a ≠ [] → (∀ r ∈ a, r % 3 = 0) → K (seed a) → P (seed a)) ∧
+    (∀ u v, K (u ++ v) → K (v ++ u) → P (u ++ v) → P (v ++ u)) ∧
+    (∀ q, valid q → K (src q) → K (dst q) → P (src q) → P (dst q)) ∧
+    ∀ n : ℕ, 0 < n → K (List.replicate n 2) → ¬ P (List.replicate n 2)
+
+theorem full_iff_restricted (K : List ℕ → Prop)
+    (hK : ∀ w, K (trip w)) : FullInv ↔ RestrictedInv K := by
+  constructor
+  · rintro ⟨P, hs, hr, ht, hf⟩
+    exact ⟨P, fun a ha hv _ => hs a ha hv, fun u v _ _ => hr u v,
+      fun q hq _ _ => ht q hq, fun n hn _ => hf n hn⟩
+  · rintro ⟨P, hs, hr, ht, hf⟩
+    refine ⟨fun w => P (trip w), ?_, ?_, ?_, ?_⟩
+    · intro a ha hv
+      have hne : trip a ≠ [] := by simpa [trip] using ha
+      have hvalid : ∀ r ∈ trip a, r % 3 = 0 := by
+        intro r h
+        simp only [trip, List.mem_append] at h
+        rcases h with (h|h)|h <;> exact hv r h
+      have eq : seed (trip a) = trip (seed a) := by
+        simp [seed, trip, List.flatMap_append]
+      rw [← eq]
+      exact hs _ hne hvalid (eq ▸ hK (seed a))
+    · intro u v h
+      obtain ⟨a,b,ha,hb⟩ := rotate_trip u v
+      rw [hb]
+      exact hr a b (ha ▸ hK (u ++ v)) (hb ▸ hK (v ++ u)) (ha ▸ h)
+    · intro q hv h
+      have hvalid : valid (trip q) := by
+        intro b hb
+        simp only [trip, List.mem_append] at hb
+        rcases hb with (hb|hb)|hb <;> exact hv b hb
+      have es : src (trip q) = trip (src q) := by simp [src, trip, List.flatMap_append]
+      have ed : dst (trip q) = trip (dst q) := by simp [dst, trip, List.flatMap_append]
+      rw [← ed]
+      exact ht _ hvalid (es ▸ hK (src q)) (ed ▸ hK (dst q)) (es ▸ h)
+    · intro n hn h
+      have e := trip_replicate n 2
+      exact hf (n+n+n) (by omega) (e ▸ hK (List.replicate n 2)) (e ▸ h)
+
 -- Exact H1/H2 assumptions of upstream srs-aaa-babb.R1.H2.R1, factored
 -- through the definitional abbreviations src,dst,valid,seed above.
 def UpstreamH1 : Prop :=
@@ -121,4 +166,5 @@ theorem neutral_yields_both (h : NeutralInv) : UpstreamH1 ∧ UpstreamH2 := by
 
 #print axioms full_iff_neutral
 #print axioms neutral_yields_both
+#print axioms full_iff_restricted
 end SrsCubeLift
