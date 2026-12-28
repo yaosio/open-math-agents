@@ -1,0 +1,181 @@
+palette orbits 27
+P 2047 n 5 raw 264 overlap 264 fullTests 0 actual 0 SCC 264 comps 1 largest 145 sym 2
+P 2047 n 10 raw 1421 overlap 1525 fullTests 396 actual 70 SCC 1119 comps 1 largest 782 sym 2
+P 2047 n 15 raw 2318 overlap 2318 fullTests 0 actual 0 SCC 2318 comps 1 largest 1780 sym 2
+P 2047 n 20 raw 4424 overlap 4497 fullTests 638 actual 314 SCC 3628 comps 1 largest 2996 sym 2
+P 2047 n 25 raw 7030 overlap 7030 fullTests 0 actual 0 SCC 7030 comps 1 largest 5946 sym 2
+P 2047 n 30 raw 13755 overlap 13793 fullTests 1809 actual 904 SCC 12965 comps 1 largest 11078 sym 2
+P 2047 n 35 raw 17794 overlap 17794 fullTests 0 actual 0 SCC 17794 comps 1 largest 15661 sym 2
+P 2047 n 40 raw 26389 overlap 26569 fullTests 5842 actual 2922 SCC 23743 comps 1 largest 21276 sym 2
+P 2047 n 45 raw 32766 overlap 32766 fullTests 0 actual 0 SCC 32766 comps 1 largest 29649 sym 2
+P 2047 n 50 raw 34468 overlap 34966 fullTests 8255 actual 4128 SCC 23960 comps 1 largest 22258 sym 2
+P 2047 n 55 raw 6876 overlap 6876 fullTests 0 actual 0 SCC 6876 comps 3 largest 6427 sym 2
+P 2047 n 60 raw 6801 overlap 6821 fullTests 1667 actual 834 SCC 2886 comps 4 largest 1357 sym 2
+P 2047 n 65 raw 356 overlap 356 fullTests 0 actual 0 SCC 356 comps 2 largest 175 sym 2
+P 2047 n 70 raw 378 overlap 386 fullTests 80 actual 40 SCC 124 comps 2 largest 62 sym 2
+P 2047 n 72 raw 122 overlap 124 fullTests 48 actual 24 SCC 0 comps 0 largest 0 sym 2
+RESULT 2047 72 time 3.68238
+P 4087 n 5 raw 82 overlap 82 fullTests 0 actual 0 SCC 82 comps 1 largest 50 sym 4
+P 4087 n 10 raw 422 overlap 438 fullTests 110 actual 46 SCC 384 comps 1 largest 274 sym 4
+P 4087 n 15 raw 1552 overlap 1552 fullTests 0 actual 0 SCC 1552 comps 1 largest 1161 sym 4
+P 4087 n 20 raw 4005 overlap 4109 fullTests 1251 actual 617 SCC 3272 comps 1 largest 2622 sym 4
+P 4087 n 25 raw 7984 overlap 7984 fullTests 0 actual 0 SCC 7984 comps 1 largest 6578 sym 4
+P 4087 n 30 raw 17623 overlap 17701 fullTests 3383 actual 1692 SCC 16930 comps 1 largest 14130 sym 4
+P 4087 n 35 raw 36190 overlap 36190 fullTests 0 actual 0 SCC 36190 comps 1 largest 30646 sym 4
+P 4087 n 40 raw 61073 overlap 62651 fullTests 17050 actual 8533 SCC 45545 comps 1 largest 39900 sym 4
+P 4087 n 45 raw 62566 overlap 62566 fullTests 0 actual 0 SCC 62566 comps 1 largest 55918 sym 4
+P 4087 n 50 raw 90026 overlap 90520 fullTests 15304 actual 7652 SCC 81643 comps 1 largest 73900 sym 4
+P 4087 n 55 raw 87564 overlap 87564 fullTests 0 actual 0 SCC 87564 comps 1 largest 80346 sym 4
+P 4087 n 60 raw 27255 overlap 27594 fullTests 5566 actual 2787 SCC 14858 comps 1 largest 14104 sym 4
+P 4087 n 65 raw 12660 overlap 12660 fullTests 0 actual 0 SCC 12660 comps 1 largest 12016 sym 4
+P 4087 n 70 raw 13800 overlap 13858 fullTests 1870 actual 935 SCC 9504 comps 1 largest 9078 sym 4
+P 4087 n 75 raw 1186 overlap 1186 fullTests 0 actual 0 SCC 1186 comps 5 largest 518 sym 4
+P 4087 n 80 raw 140 overlap 140 fullTests 23 actual 12 SCC 140 comps 3 largest 48 sym 4
+P 4087 n 85 raw 92 overlap 92 fullTests 0 actual 0 SCC 92 comps 2 largest 46 sym 4
+P 4087 n 90 raw 92 overlap 92 fullTests 0 actual 0 SCC 92 comps 2 largest 46 sym 4
+P 4087 n 92 raw 0 overlap 92 fullTests 92 actual 46 SCC 0 comps 0 largest 0 sym 4
+RESULT 4087 92 time 23.0685
+P 5887 n 5 raw 40 overlap 40 fullTests 0 actual 0 SCC 40 comps 1 largest 24 sym 6
+P 5887 n 10 raw 16 overlap 32 fullTests 16 actual 1 SCC 0 comps 0 largest 0 sym 6
+RESULT 5887 10 time 0.00078564
+P 6015 n 5 raw 14 overlap 14 fullTests 0 actual 0 SCC 14 comps 1 largest 9 sym 24
+P 6015 n 10 raw 28 overlap 29 fullTests 3 actual 2 SCC 28 comps 1 largest 24 sym 24
+P 6015 n 15 raw 48 overlap 48 fullTests 0 actual 0 SCC 48 comps 1 largest 44 sym 24
+P 6015 n 16 raw 47 overlap 53 fullTests 30 actual 17 SCC 0 comps 0 largest 0 sym 24
+RESULT 6015 16 time 0.00258618
+P 6079 n 5 raw 172 overlap 172 fullTests 0 actual 0 SCC 172 comps 1 largest 105 sym 2
+P 6079 n 10 raw 563 overlap 589 fullTests 150 actual 44 SCC 519 comps 1 largest 398 sym 2
+P 6079 n 15 raw 1056 overlap 1056 fullTests 0 actual 0 SCC 1056 comps 1 largest 854 sym 2
+P 6079 n 20 raw 320 overlap 322 fullTests 58 actual 29 SCC 310 comps 4 largest 135 sym 2
+P 6079 n 25 raw 252 overlap 252 fullTests 0 actual 0 SCC 252 comps 4 largest 111 sym 2
+P 6079 n 30 raw 284 overlap 284 fullTests 32 actual 16 SCC 284 comps 4 largest 126 sym 2
+P 6079 n 35 raw 184 overlap 184 fullTests 0 actual 0 SCC 184 comps 4 largest 71 sym 2
+P 6079 n 40 raw 154 overlap 174 fullTests 26 actual 13 SCC 150 comps 4 largest 56 sym 2
+P 6079 n 45 raw 108 overlap 108 fullTests 0 actual 0 SCC 108 comps 4 largest 36 sym 2
+P 6079 n 50 raw 108 overlap 108 fullTests 12 actual 6 SCC 108 comps 4 largest 36 sym 2
+P 6079 n 54 raw 32 overlap 36 fullTests 14 actual 7 SCC 0 comps 0 largest 0 sym 2
+RESULT 6079 54 time 0.0410361
+P 6127 n 5 raw 100 overlap 100 fullTests 0 actual 0 SCC 100 comps 1 largest 70 sym 2
+P 6127 n 10 raw 16 overlap 16 fullTests 0 actual 0 SCC 16 comps 2 largest 8 sym 2
+P 6127 n 15 raw 16 overlap 16 fullTests 0 actual 0 SCC 16 comps 2 largest 8 sym 2
+P 6127 n 16 raw 0 overlap 16 fullTests 16 actual 2 SCC 0 comps 0 largest 0 sym 2
+RESULT 6127 16 time 0.00114408
+P 6142 n 5 raw 40 overlap 40 fullTests 0 actual 0 SCC 40 comps 1 largest 25 sym 6
+P 6142 n 10 raw 117 overlap 127 fullTests 38 actual 20 SCC 87 comps 1 largest 72 sym 6
+P 6142 n 15 raw 60 overlap 60 fullTests 0 actual 0 SCC 60 comps 1 largest 55 sym 6
+P 6142 n 20 raw 16 overlap 16 fullTests 0 actual 0 SCC 16 comps 2 largest 8 sym 6
+P 6142 n 25 raw 16 overlap 16 fullTests 0 actual 0 SCC 16 comps 2 largest 8 sym 6
+P 6142 n 30 raw 16 overlap 16 fullTests 0 actual 0 SCC 16 comps 2 largest 8 sym 6
+P 6142 n 32 raw 0 overlap 16 fullTests 16 actual 8 SCC 0 comps 0 largest 0 sym 6
+RESULT 6142 32 time 0.00395694
+P 6655 n 5 raw 174 overlap 174 fullTests 0 actual 0 SCC 174 comps 1 largest 100 sym 2
+P 6655 n 10 raw 408 overlap 468 fullTests 136 actual 23 SCC 188 comps 1 largest 148 sym 2
+P 6655 n 15 raw 44 overlap 44 fullTests 0 actual 0 SCC 44 comps 2 largest 20 sym 2
+P 6655 n 20 raw 16 overlap 16 fullTests 0 actual 0 SCC 16 comps 2 largest 8 sym 2
+P 6655 n 25 raw 16 overlap 16 fullTests 0 actual 0 SCC 16 comps 2 largest 8 sym 2
+P 6655 n 30 raw 16 overlap 16 fullTests 0 actual 0 SCC 16 comps 2 largest 8 sym 2
+P 6655 n 32 raw 0 overlap 16 fullTests 16 actual 4 SCC 0 comps 0 largest 0 sym 2
+RESULT 6655 32 time 0.00503486
+P 7135 n 5 raw 166 overlap 166 fullTests 0 actual 0 SCC 166 comps 1 largest 101 sym 2
+P 7135 n 10 raw 737 overlap 767 fullTests 186 actual 39 SCC 645 comps 1 largest 476 sym 2
+P 7135 n 15 raw 1994 overlap 1994 fullTests 0 actual 0 SCC 1994 comps 1 largest 1569 sym 2
+P 7135 n 20 raw 1030 overlap 1032 fullTests 178 actual 71 SCC 1008 comps 2 largest 440 sym 2
+P 7135 n 25 raw 622 overlap 622 fullTests 0 actual 0 SCC 622 comps 4 largest 238 sym 2
+P 7135 n 30 raw 782 overlap 786 fullTests 170 actual 81 SCC 656 comps 4 largest 246 sym 2
+P 7135 n 35 raw 848 overlap 848 fullTests 0 actual 0 SCC 848 comps 4 largest 378 sym 2
+P 7135 n 40 raw 1094 overlap 1152 fullTests 382 actual 181 SCC 704 comps 4 largest 319 sym 2
+P 7135 n 45 raw 934 overlap 934 fullTests 0 actual 0 SCC 934 comps 4 largest 425 sym 2
+P 7135 n 50 raw 1066 overlap 1068 fullTests 182 actual 91 SCC 954 comps 2 largest 455 sym 2
+P 7135 n 55 raw 488 overlap 488 fullTests 0 actual 0 SCC 488 comps 4 largest 208 sym 2
+P 7135 n 60 raw 508 overlap 568 fullTests 60 actual 30 SCC 508 comps 2 largest 246 sym 2
+P 7135 n 65 raw 176 overlap 176 fullTests 0 actual 0 SCC 176 comps 4 largest 44 sym 2
+P 7135 n 70 raw 88 overlap 88 fullTests 10 actual 5 SCC 88 comps 2 largest 44 sym 2
+P 7135 n 75 raw 88 overlap 88 fullTests 0 actual 0 SCC 88 comps 2 largest 44 sym 2
+P 7135 n 76 raw 86 overlap 88 fullTests 18 actual 9 SCC 0 comps 0 largest 0 sym 2
+RESULT 7135 76 time 0.422719
+P 7151 n 5 raw 212 overlap 212 fullTests 0 actual 0 SCC 212 comps 1 largest 144 sym 1
+P 7151 n 10 raw 228 overlap 244 fullTests 88 actual 22 SCC 184 comps 1 largest 164 sym 1
+P 7151 n 15 raw 16 overlap 16 fullTests 0 actual 0 SCC 16 comps 2 largest 8 sym 1
+P 7151 n 16 raw 0 overlap 16 fullTests 16 actual 2 SCC 0 comps 0 largest 0 sym 1
+RESULT 7151 16 time 0.00267273
+P 7165 n 5 raw 222 overlap 222 fullTests 0 actual 0 SCC 222 comps 1 largest 144 sym 1
+P 7165 n 10 raw 458 overlap 498 fullTests 156 actual 41 SCC 356 comps 1 largest 302 sym 1
+P 7165 n 15 raw 320 overlap 320 fullTests 0 actual 0 SCC 320 comps 1 largest 290 sym 1
+P 7165 n 18 raw 120 overlap 128 fullTests 56 actual 28 SCC 0 comps 0 largest 0 sym 1
+RESULT 7165 18 time 0.00662084
+P 7919 n 5 raw 52 overlap 52 fullTests 0 actual 0 SCC 52 comps 1 largest 36 sym 4
+P 7919 n 10 raw 44 overlap 46 fullTests 6 actual 2 SCC 44 comps 1 largest 40 sym 4
+P 7919 n 15 raw 64 overlap 64 fullTests 0 actual 0 SCC 64 comps 1 largest 60 sym 4
+P 7919 n 16 raw 58 overlap 70 fullTests 44 actual 13 SCC 0 comps 0 largest 0 sym 4
+RESULT 7919 16 time 0.00138965
+P 7927 n 5 raw 72 overlap 72 fullTests 0 actual 0 SCC 72 comps 1 largest 51 sym 2
+P 7927 n 10 raw 48 overlap 52 fullTests 24 actual 12 SCC 36 comps 1 largest 32 sym 2
+P 7927 n 15 raw 8 overlap 8 fullTests 0 actual 0 SCC 8 comps 1 largest 8 sym 2
+P 7927 n 16 raw 0 overlap 8 fullTests 8 actual 2 SCC 0 comps 0 largest 0 sym 2
+RESULT 7927 16 time 0.00102356
+P 7931 n 5 raw 98 overlap 98 fullTests 0 actual 0 SCC 98 comps 1 largest 76 sym 1
+P 7931 n 10 raw 16 overlap 16 fullTests 0 actual 0 SCC 16 comps 2 largest 8 sym 1
+P 7931 n 15 raw 16 overlap 16 fullTests 0 actual 0 SCC 16 comps 2 largest 8 sym 1
+P 7931 n 16 raw 0 overlap 16 fullTests 16 actual 2 SCC 0 comps 0 largest 0 sym 1
+RESULT 7931 16 time 0.000857698
+P 7934 n 5 raw 106 overlap 106 fullTests 0 actual 0 SCC 106 comps 1 largest 71 sym 2
+P 7934 n 10 raw 317 overlap 328 fullTests 73 actual 30 SCC 287 comps 1 largest 228 sym 2
+P 7934 n 15 raw 714 overlap 714 fullTests 0 actual 0 SCC 714 comps 1 largest 593 sym 2
+P 7934 n 20 raw 36 overlap 36 fullTests 20 actual 10 SCC 36 comps 4 largest 10 sym 2
+P 7934 n 25 raw 36 overlap 36 fullTests 0 actual 0 SCC 36 comps 4 largest 10 sym 2
+P 7934 n 30 raw 36 overlap 36 fullTests 8 actual 4 SCC 36 comps 4 largest 10 sym 2
+P 7934 n 35 raw 20 overlap 20 fullTests 0 actual 0 SCC 20 comps 2 largest 10 sym 2
+P 7934 n 40 raw 0 overlap 20 fullTests 20 actual 10 SCC 0 comps 0 largest 0 sym 2
+RESULT 7934 40 time 0.0112155
+P 8179 n 5 raw 82 overlap 82 fullTests 0 actual 0 SCC 82 comps 1 largest 58 sym 2
+P 8179 n 10 raw 128 overlap 140 fullTests 34 actual 11 SCC 44 comps 2 largest 20 sym 2
+P 8179 n 15 raw 72 overlap 72 fullTests 0 actual 0 SCC 72 comps 2 largest 32 sym 2
+P 8179 n 20 raw 68 overlap 76 fullTests 48 actual 12 SCC 12 comps 2 largest 6 sym 2
+P 8179 n 24 raw 0 overlap 12 fullTests 12 actual 3 SCC 0 comps 0 largest 0 sym 2
+RESULT 8179 24 time 0.00254353
+P 8182 n 5 raw 32 overlap 32 fullTests 0 actual 0 SCC 32 comps 1 largest 22 sym 4
+P 8182 n 10 raw 55 overlap 70 fullTests 21 actual 8 SCC 41 comps 2 largest 22 sym 4
+P 8182 n 15 raw 26 overlap 26 fullTests 0 actual 0 SCC 26 comps 2 largest 21 sym 4
+P 8182 n 16 raw 19 overlap 28 fullTests 13 actual 5 SCC 0 comps 0 largest 0 sym 4
+RESULT 8182 16 time 0.00101896
+P 8185 n 5 raw 20 overlap 20 fullTests 0 actual 0 SCC 20 comps 1 largest 16 sym 4
+P 8185 n 10 raw 8 overlap 8 fullTests 0 actual 0 SCC 8 comps 1 largest 8 sym 4
+P 8185 n 15 raw 8 overlap 8 fullTests 0 actual 0 SCC 8 comps 1 largest 8 sym 4
+P 8185 n 16 raw 0 overlap 8 fullTests 8 actual 2 SCC 0 comps 0 largest 0 sym 4
+RESULT 8185 16 time 0.000515734
+P 8186 n 5 raw 102 overlap 102 fullTests 0 actual 0 SCC 102 comps 1 largest 66 sym 2
+P 8186 n 10 raw 292 overlap 330 fullTests 104 actual 26 SCC 174 comps 1 largest 152 sym 2
+P 8186 n 15 raw 72 overlap 72 fullTests 0 actual 0 SCC 72 comps 2 largest 32 sym 2
+P 8186 n 20 raw 68 overlap 76 fullTests 48 actual 12 SCC 12 comps 2 largest 6 sym 2
+P 8186 n 24 raw 0 overlap 12 fullTests 12 actual 3 SCC 0 comps 0 largest 0 sym 2
+RESULT 8186 24 time 0.00363771
+P 15583 n 5 raw 52 overlap 52 fullTests 0 actual 0 SCC 52 comps 1 largest 39 sym 2
+P 15583 n 8 raw 22 overlap 24 fullTests 18 actual 6 SCC 0 comps 0 largest 0 sym 2
+RESULT 15583 8 time 0.000371518
+P 15831 n 5 raw 8 overlap 8 fullTests 0 actual 0 SCC 8 comps 1 largest 7 sym 6
+P 15831 n 6 raw 6 overlap 10 fullTests 8 actual 3 SCC 0 comps 0 largest 0 sym 6
+RESULT 15831 6 time 8.662e-05
+P 15835 n 5 raw 42 overlap 42 fullTests 0 actual 0 SCC 42 comps 1 largest 31 sym 2
+P 15835 n 10 raw 8 overlap 8 fullTests 0 actual 0 SCC 8 comps 1 largest 8 sym 2
+P 15835 n 15 raw 8 overlap 8 fullTests 0 actual 0 SCC 8 comps 1 largest 8 sym 2
+P 15835 n 16 raw 0 overlap 8 fullTests 8 actual 2 SCC 0 comps 0 largest 0 sym 2
+RESULT 15835 16 time 0.000393702
+P 15838 n 5 raw 34 overlap 34 fullTests 0 actual 0 SCC 34 comps 1 largest 28 sym 2
+P 15838 n 8 raw 22 overlap 28 fullTests 24 actual 7 SCC 0 comps 0 largest 0 sym 2
+RESULT 15838 8 time 0.000243476
+P 15853 n 5 raw 62 overlap 62 fullTests 0 actual 0 SCC 62 comps 1 largest 46 sym 2
+P 15853 n 10 raw 111 overlap 123 fullTests 38 actual 10 SCC 35 comps 1 largest 32 sym 2
+P 15853 n 15 raw 8 overlap 8 fullTests 0 actual 0 SCC 8 comps 1 largest 8 sym 2
+P 15853 n 16 raw 0 overlap 8 fullTests 8 actual 2 SCC 0 comps 0 largest 0 sym 2
+RESULT 15853 16 time 0.00116643
+P 27071 n 5 raw 8 overlap 8 fullTests 0 actual 0 SCC 8 comps 1 largest 7 sym 6
+P 27071 n 6 raw 6 overlap 10 fullTests 8 actual 3 SCC 0 comps 0 largest 0 sym 6
+RESULT 27071 6 time 8.8813e-05
+P 27581 n 5 raw 4 overlap 4 fullTests 0 actual 0 SCC 4 comps 1 largest 3 sym 24
+P 27581 n 10 raw 2 overlap 2 fullTests 0 actual 0 SCC 2 comps 1 largest 2 sym 24
+P 27581 n 15 raw 2 overlap 2 fullTests 0 actual 0 SCC 2 comps 1 largest 2 sym 24
+P 27581 n 16 raw 0 overlap 2 fullTests 2 actual 2 SCC 0 comps 0 largest 0 sym 24
+RESULT 27581 16 time 0.000361423
+P 27607 n 4 raw 3 overlap 7 fullTests 4 actual 1 SCC 0 comps 0 largest 0 sym 8
+RESULT 27607 4 time 5.3811e-05
+TOTAL 27 / 27
