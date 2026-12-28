@@ -1,0 +1,44 @@
+plus0ccc.json.xz: OK
+plus0d.json.xz: OK
+plus1d.json.xz: OK
+plus1noa.json.xz: OK
+plus1onea.json.xz: OK
+xor0ccc.json.xz: OK
+xor0d.json.xz: OK
+xor1d.json.xz: OK
+xor1noa.json.xz: OK
+xor1onea.json.xz: OK
+Latin normalization: 576 squares × 16 marked cells, 4 reduced tables, 2 canonical forms; all passed
+xor 0 d 992 templates 992 distinct signatures; removed {0: 2, 1: 39, 2: 567, 3: 384} base 2977 vars 2008 total 15152 sha256 44c12440ee78d2a96a27ca4e4ad85f87448ca669cb5722db20d8e2731919ba9f
+PASS vars=2008 initial=15152 additions=68794 hints=1113830 deletions=70399 empty=1
+Latin normalization: 576 squares × 16 marked cells, 4 reduced tables, 2 canonical forms; all passed
+plus 0 d 1081 templates 1081 distinct signatures; removed {0: 2, 1: 40, 2: 615, 3: 424} base 2977 vars 2098 total 15878 sha256 304324b0e29bd7300f02e3fcab6f2c0f3763ae7be150091a26855abbde43e75b
+PASS vars=2098 initial=15878 additions=60096 hints=914894 deletions=62731 empty=1
+Latin normalization: 576 squares × 16 marked cells, 4 reduced tables, 2 canonical forms; all passed
+xor 0 ccc 1241 templates 1241 distinct signatures; removed {1: 131, 2: 734, 3: 376} base 3019 vars 2046 total 16037 sha256 21248bf89d4fd57fe4b26afe94ae7a54dbc6c20e297c3661f4d8b81fa452c2ac
+PASS vars=2046 initial=16037 additions=32725 hints=457924 deletions=35057 empty=1
+Latin normalization: 576 squares × 16 marked cells, 4 reduced tables, 2 canonical forms; all passed
+plus 0 ccc 1256 templates 1256 distinct signatures; removed {1: 126, 2: 746, 3: 384} base 3019 vars 2112 total 16692 sha256 86e174fa93649bec066e17f6d458c5137318cfd063c70e44c91f5fcc96dbe588
+PASS vars=2112 initial=16692 additions=30654 hints=358620 deletions=34141 empty=1
+Latin normalization: 576 squares × 16 marked cells, 4 reduced tables, 2 canonical forms; all passed
+xor 1 d 1236 templates 1236 distinct signatures; removed {0: 9, 1: 459, 2: 768} base 2979 vars 2222 total 15990 sha256 4ed0138bbf638ef1fe1d822c25e557003b377c81837a16880621503ab28404c3
+PASS vars=2222 initial=15990 additions=69368 hints=800505 deletions=69878 empty=1
+Latin normalization: 576 squares × 16 marked cells, 4 reduced tables, 2 canonical forms; all passed
+plus 1 d 1269 templates 1269 distinct signatures; removed {0: 9, 1: 460, 2: 800} base 2979 vars 2245 total 16071 sha256 0528c5694e7776828249712a05d67a1207c72e94dc6c87bb8a19018d4af5a18f
+PASS vars=2245 initial=16071 additions=61714 hints=837220 deletions=62045 empty=1
+Latin normalization: 576 squares × 16 marked cells, 4 reduced tables, 2 canonical forms; all passed
+xor 1 noa 2138 templates 2138 distinct signatures; removed {0: 21, 1: 882, 2: 1235} base 2949 vars 2675 total 20603 sha256 85686640abcad3beb504b844d41e0faa4ef2acf65c1d3ba66226f3a35aea1a5b
+PASS vars=2675 initial=20603 additions=165007 hints=3614233 deletions=148239 empty=1
+Latin normalization: 576 squares × 16 marked cells, 4 reduced tables, 2 canonical forms; all passed
+plus 1 noa 1982 templates 1982 distinct signatures; removed {0: 25, 1: 885, 2: 1072} base 2949 vars 2609 total 19633 sha256 19e3016f2b6f3c5dc0b92f8abe7b4fe6e673306493908b1b18fc1d6290123230
+PASS vars=2609 initial=19633 additions=194331 hints=3950822 deletions=186803 empty=1
+Latin normalization: 576 squares × 16 marked cells, 4 reduced tables, 2 canonical forms; all passed
+xor 1 onea 1353 templates 1353 distinct signatures; removed {0: 20, 1: 590, 2: 743} base 2991 vars 2203 total 15985 sha256 89a046cb5d80aab5d45c8c63be45966a81326c6ed63d35d8ec21124237ffcffc
+PASS vars=2203 initial=15985 additions=51758 hints=730409 deletions=54816 empty=1
+Latin normalization: 576 squares × 16 marked cells, 4 reduced tables, 2 canonical forms; all passed
+plus 1 onea 1262 templates 1262 distinct signatures; removed {0: 21, 1: 633, 2: 608} base 2991 vars 2122 total 15423 sha256 77dd4e11e17b8fac8a7ef8c66700b67ef9483a1bdfc34802c75aaca7c0fe9f00
+PASS vars=2122 initial=15423 additions=49393 hints=576498 deletions=51991 empty=1
+
+real	0m40.275s
+user	0m38.687s
+sys	0m1.473s

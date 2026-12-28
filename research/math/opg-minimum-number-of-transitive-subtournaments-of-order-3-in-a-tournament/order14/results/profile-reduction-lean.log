@@ -1,0 +1,24 @@
+/workspace/scratch/dafcb3ee3e4b/tt3/formal/ProfileReduction.lean:19:5: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/tt3/formal/ProfileReduction.lean:19:18: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/dafcb3ee3e4b/tt3/formal/ProfileReduction.lean:19:31: warning: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'TT3Profile.zero_cycle_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TT3Profile.one_cycle_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m16.225s
+user	0m5.285s
+sys	0m3.776s
