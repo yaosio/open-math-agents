@@ -1,0 +1,6 @@
+states 1:1 2:12 3:67 4:687 5:5024 6:23684 7:41151 8:22354 9:4200 10:494 11:56 12:7 13:1 total=97738 transitions=2623928 canon_calls=2623928 hits=1333110 cached=1290740
+elapsed 68.5837s peak_RSS_KiB=3977048
+
+real	1m9.407s
+user	0m57.311s
+sys	0m11.842s

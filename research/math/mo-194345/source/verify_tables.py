@@ -65,7 +65,7 @@ def check(n,tab,prev=None):
         assert counts[2][e]==disjoint*d+overlap*o
         want=sum(num*sum(v*C(E-u,e-k) for k,v in dist.items()) for u,dist,num in polys.values())
         assert counts[3][e]==want
-    print(f'n={n}: {len(tab)} coefficients, total={sum(tab.values())}, all edge marginals, switching marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; tri-overlap patterns={len(patterns)}')
+    print(f'n={n}: {len(tab)} coefficients, total={sum(tab.values())}, edge marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; switching marginal={"PASS" if prev is not None else "not tested (no predecessor table)"}; tri-overlap patterns={len(patterns)}')
 
 if __name__=='__main__':
     root=Path(sys.argv[1] if len(sys.argv)>1 else 'oddtri/results')

@@ -1,7 +1,7 @@
-n=8: 349 coefficients, total=268435456, all edge marginals, switching marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; tri-overlap patterns=5
-n=9: 657 coefficients, total=68719476736, all edge marginals, switching marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; tri-overlap patterns=5
-n=10: 1250 coefficients, total=35184372088832, all edge marginals, switching marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; tri-overlap patterns=5
-n=11: 2056 coefficients, total=36028797018963968, all edge marginals, switching marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; tri-overlap patterns=5
-n=12: 3467 coefficients, total=73786976294838206464, all edge marginals, switching marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; tri-overlap patterns=5
-n=13: 5295 coefficients, total=302231454903657293676544, all edge marginals, switching marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; tri-overlap patterns=5
-n=14: 8112 coefficients, total=2475880078570760549798248448, all edge marginals, switching marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; tri-overlap patterns=5
+n=8: 349 coefficients, total=268435456, edge marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; switching marginal=not tested (no predecessor table); tri-overlap patterns=5
+n=9: 657 coefficients, total=68719476736, edge marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; switching marginal=PASS; tri-overlap patterns=5
+n=10: 1250 coefficients, total=35184372088832, edge marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; switching marginal=PASS; tri-overlap patterns=5
+n=11: 2056 coefficients, total=36028797018963968, edge marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; switching marginal=PASS; tri-overlap patterns=5
+n=12: 3467 coefficients, total=73786976294838206464, edge marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; switching marginal=PASS; tri-overlap patterns=5
+n=13: 5295 coefficients, total=302231454903657293676544, edge marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; switching marginal=PASS; tri-overlap patterns=5
+n=14: 8112 coefficients, total=2475880078570760549798248448, edge marginals, complement, parity, 1st/2nd/3rd factorial moments PASS; switching marginal=PASS; tri-overlap patterns=5
