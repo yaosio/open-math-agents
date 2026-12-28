@@ -1,0 +1,9 @@
+'ShortestCycle.minimal_cycle_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignCube.principal_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseSpectrum.sign_binomial_iff_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseSpectrum.sign_polygon_iff_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseSpectrum.unitary_phase_family_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m7.690s
+user	0m12.402s
+sys	0m3.089s

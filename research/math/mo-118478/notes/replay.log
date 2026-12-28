@@ -1,0 +1,6 @@
+n=1, binary matrices=2, invertible=1, single cycles=1
+n=2, binary matrices=16, invertible=6, single cycles=1
+n=3, binary matrices=512, invertible=174, single cycles=2
+n=4, binary matrices=65536, invertible=22560, single cycles=6
+n=4 random signed matrices=2000, invertible=1777, cycles=0; 96 weighted cycles verified
+elapsed=3.369s
