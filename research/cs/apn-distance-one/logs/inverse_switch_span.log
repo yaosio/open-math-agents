@@ -1,0 +1,14 @@
+n 5 planes 1240 histogram Counter({6: 465, 5: 217, 3: 155, 4: 155})
+rank d=1 22 minimum switching nullity 10
+PARITY COUNTEREXAMPLE 2 2 switchmask 4084340352 weight 14 multiplicities 3 6
+
+real	0m0.036s
+user	0m0.029s
+sys	0m0.009s
+n 7 planes 85344 histogram Counter({19: 3556, 21: 2921, 23: 2667, 20: 2667, 22: 1778, 24: 1778, 18: 889})
+rank d=1 114 minimum switching nullity 14
+PARITY COUNTEREXAMPLE 2 6 switchmask 28844657563620129019644350636385642496 weight 60 multiplicities 21 20
+
+real	0m0.261s
+user	0m0.235s
+sys	0m0.025s

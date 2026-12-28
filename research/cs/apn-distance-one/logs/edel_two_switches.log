@@ -1,0 +1,24 @@
+d 18 nontrivial quotient representatives 16
+d 36 nontrivial quotient representatives 2
+first nontrivial distinct maps 16
+closed 1 / 16 elapsed 0.25712104499689303
+closed 2 / 16 elapsed 0.4400847619981505
+closed 3 / 16 elapsed 0.47236712399171665
+closed 4 / 16 elapsed 0.6403661489894148
+closed 5 / 16 elapsed 0.6681507989997044
+closed 6 / 16 elapsed 0.696769496993511
+closed 7 / 16 elapsed 0.872457998993923
+closed 8 / 16 elapsed 0.8962570059957216
+closed 9 / 16 elapsed 1.0630439529923024
+closed 10 / 16 elapsed 1.26607393399172
+closed 11 / 16 elapsed 1.2907454519881867
+closed 12 / 16 elapsed 1.463842069992097
+closed 13 / 16 elapsed 1.516573355998844
+closed 14 / 16 elapsed 1.579076397989411
+closed 15 / 16 elapsed 1.8266664029943058
+closed 16 / 16 elapsed 1.8543915279879002
+All two-switch representatives preserve oddness 1.8544500859861728
+
+real	0m1.926s
+user	0m1.892s
+sys	0m0.028s

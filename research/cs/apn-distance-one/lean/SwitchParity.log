@@ -1,0 +1,7 @@
+'APNSwitchParity.parity_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APNSwitchParity.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'APNSwitchParity.equal_at_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.294s
+user	0m3.145s
+sys	0m1.130s

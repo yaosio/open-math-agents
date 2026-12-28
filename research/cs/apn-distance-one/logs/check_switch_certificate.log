@@ -1,0 +1,17 @@
+1 closed transitions 16
+2 closed transitions 112
+3 closed transitions 218
+4 closed transitions 323
+5 closed transitions 438
+6 closed transitions 539
+7 closed transitions 815
+8 closed transitions 857
+9 closed transitions 940
+10 closed transitions 1024
+11 closed transitions 1125
+12 closed transitions 1231
+VERIFIED: entire switching-connected component (up to EA) covered by 12 representatives; all odd. Seconds: 1.1072273009922355
+
+real	0m1.212s
+user	0m1.169s
+sys	0m0.037s
