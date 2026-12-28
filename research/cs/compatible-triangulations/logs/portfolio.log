@@ -1,0 +1,4 @@
+matrix 55235 457 cardinality min/mean/max 26.0 183.68398660269756 322.0
+0 30 LP upper 0.6666666666666667 global lower 0.0 support 5 time 0.04318756800785195
+1 130 LP upper 0.4 global lower 0.09090909090909086 support 14 time 0.0847107920126291
+EXACT DUAL OBSTRUCTION {'weights': [(0, 20), (17549, 20), (35661, 20), (55195, 20), (55230, 20)], 'total': 100, 'max': 40}

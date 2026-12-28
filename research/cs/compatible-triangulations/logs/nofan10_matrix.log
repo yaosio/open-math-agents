@@ -1,0 +1,5 @@
+idx 0 visited 1 triangulations 582 maps 530 antichain 0 universal 530 sec 0.00136144
+idx 1000 visited 1001 triangulations 982048 maps 2892 antichain 0 universal 0 sec 1.07983
+idx 2000 visited 2001 triangulations 2194243 maps 2925 antichain 0 universal 0 sec 2.55158
+COMPLETE 2408 triangulations 2599763 maps 2925 antichain 0 universal 0 sec 3.02098
+UNIVERSAL
