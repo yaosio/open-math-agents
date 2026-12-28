@@ -1,0 +1,8 @@
+UNSAT rules 2 iterations 2 samples 25 sec 0.00042858399683609605
+UNSAT rules 3 iterations 1 samples 30 sec 0.00034876400604844093
+UNSAT rules 4 iterations 2 samples 53 sec 0.003790183996898122
+UNSAT rules 5 iterations 1 samples 66 sec 0.005505780995008536
+UNSAT rules 6 iterations 1 samples 78 sec 0.05216063700208906
+UNSAT rules 7 iterations 2 samples 112 sec 0.20494735999091063
+UNSAT rules 8 iterations 0 samples 112 sec 2.47030112700304
+UNSAT rules 9 iterations 1 samples 132 sec 23.17350806199829

@@ -1,0 +1,17 @@
+N 2 vars 332 clauses 607
+verdict False sec 7.104700489435345e-05
+N 3 vars 1089 clauses 2078
+verdict False sec 0.0007720299909124151
+N 4 vars 2640 clauses 5004
+verdict False sec 0.01587415400717873
+N 5 vars 5375 clauses 9941
+verdict False sec 0.21873184700962156
+N 6 vars 9756 clauses 17484
+verdict False sec 3.1009324900078354
+N 7 vars 16317 clauses 28267
+verdict False sec 33.411359130986966
+N 8 vars 25664 clauses 42963
+verdict None sec 63.34607910401246
+N 9 vars 38475 clauses 62284
+verdict None sec 63.49515665600484
+N 10 vars 55500 clauses 86981

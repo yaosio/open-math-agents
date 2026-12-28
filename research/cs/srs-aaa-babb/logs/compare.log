@@ -1,0 +1,2 @@
+Synth 132 SAT? False sec 0.06179077200067695 stats {'restarts': 2, 'conflicts': 334, 'decisions': 785, 'propagations': 47590}
+Baseline 132 SAT? False sec 28.75861052700202 stats {'restarts': 567, 'conflicts': 427855, 'decisions': 615145, 'propagations': 46072747}
