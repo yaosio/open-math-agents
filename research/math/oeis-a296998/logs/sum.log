@@ -1,0 +1,2 @@
+'GridGeometry.twice_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGeometry.cast_choose4' depends on axioms: [propext, Classical.choice, Quot.sound]

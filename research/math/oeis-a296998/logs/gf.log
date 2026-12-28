@@ -1,0 +1,9 @@
+/workspace/scratch/dafcb3ee3e4b/grid296998/source/GeneratingFunction.lean:152:41: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.reduceSub, if_true, a_0, a_1, a_2, a_3, a_4, a_5, a_6, a_7, a_8, a_9, a_10, a_11, a_12, a_13,
+    a_14, a_15, a_16, a_17, a_18, a_19, a_20, a_21]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GridGF.generating_function' depends on axioms: [propext, Classical.choice, Quot.sound]

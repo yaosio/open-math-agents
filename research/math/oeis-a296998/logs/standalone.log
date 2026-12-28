@@ -1,0 +1,59 @@
+/workspace/scratch/dafcb3ee3e4b/grid296998/source/Standalone.lean:52:37: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GridIncidence.count_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridTriples.card_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridTriples.card_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGeometry.two_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGeometry.count_erase_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGeometry.indexAP_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGeometry.countIndex_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridDoubles.mem_RowDoubles_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridDoubles.card_RowDoubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/dafcb3ee3e4b/grid296998/source/Standalone.lean:665:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/dafcb3ee3e4b/grid296998/source/Standalone.lean:673:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/dafcb3ee3e4b/grid296998/source/Standalone.lean:681:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/dafcb3ee3e4b/grid296998/source/Standalone.lean:717:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'GridCount.counted_scaled' depends on axioms: [propext, Quot.sound]
+'GridCount.two_aps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCount.at_most_two' depends on axioms: [propext, Quot.sound]
+'GridCount.scaled_recurrence' depends on axioms: [propext, Quot.sound]
+'GridGeometry.countBad_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/dafcb3ee3e4b/grid296998/source/Standalone.lean:910:48: warning: This simp argument is unused:
+  Function.Embedding.coeFn_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_map, mem_univ, true_and, rowEmbed, mem_insert, mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GridGeometry.twice_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGeometry.cast_choose4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridResult.rectangle_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridResult.square_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridResult.correct_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridResult.signed_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/dafcb3ee3e4b/grid296998/source/Standalone.lean:1370:41: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.reduceSub, if_true, a_0, a_1, a_2, a_3, a_4, a_5, a_6, a_7, a_8, a_9, a_10, a_11, a_12, a_13,
+    a_14, a_15, a_16, a_17, a_18, a_19, a_20, a_21]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GridGF.generating_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m47.743s
+user	1m16.511s
+sys	0m4.082s

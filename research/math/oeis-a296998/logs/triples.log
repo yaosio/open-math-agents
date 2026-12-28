@@ -1,0 +1,2 @@
+'GridTriples.card_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridTriples.card_bad' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+/workspace/scratch/dafcb3ee3e4b/grid296998/source/DoubleLink.lean:20:48: warning: This simp argument is unused:
+  Function.Embedding.coeFn_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_map, mem_univ, true_and, rowEmbed, mem_insert, mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

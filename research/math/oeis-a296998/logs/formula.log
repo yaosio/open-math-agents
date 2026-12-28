@@ -1,0 +1,16 @@
+/workspace/scratch/dafcb3ee3e4b/grid296998/source/Formula.lean:56:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/dafcb3ee3e4b/grid296998/source/Formula.lean:64:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/dafcb3ee3e4b/grid296998/source/Formula.lean:72:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/dafcb3ee3e4b/grid296998/source/Formula.lean:108:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'GridCount.counted_scaled' depends on axioms: [propext, Quot.sound]
+'GridCount.two_aps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCount.at_most_two' depends on axioms: [propext, Quot.sound]
+'GridCount.scaled_recurrence' depends on axioms: [propext, Quot.sound]
