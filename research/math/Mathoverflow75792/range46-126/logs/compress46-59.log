@@ -1,0 +1,15 @@
+root 46 closure 205 cache 23774 seconds 3.0762193109985674
+root 47 closure 212 cache 23901 seconds 3.0862786149955355
+root 48 closure 619 cache 30940 seconds 4.0044055889957235
+root 49 closure 662 cache 34106 seconds 4.794644593996054
+root 50 closure 826 cache 38167 seconds 5.455775468995853
+root 51 closure 898 cache 41047 seconds 6.041385097996681
+root 52 closure 1033 cache 43987 seconds 6.444361413996376
+root 53 closure 1083 cache 45474 seconds 6.603641356996377
+root 54 closure 1370 cache 49815 seconds 7.086276257999998
+root 55 closure 1563 cache 53951 seconds 7.73729196399654
+root 56 closure 2113 cache 61014 seconds 9.077225991000887
+root 57 closure 2334 cache 64433 seconds 10.03832519599382
+root 58 closure 2561 cache 68013 seconds 10.78287838599499
+root 59 closure 2626 cache 70724 seconds 11.237714693997987
+rows 2626 primes 412 cutoffs Counter({2: 2252, 3: 323, 4: 36, 5: 12, 6: 3}) additive checks 3072 seconds 11.3309328739997

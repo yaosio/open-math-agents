@@ -1,0 +1,2 @@
+'FastPrime.lucas_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FastPrime.checkPs_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

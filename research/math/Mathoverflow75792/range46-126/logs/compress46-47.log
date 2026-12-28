@@ -1,0 +1,3 @@
+root 46 closure 205 cache 23774 seconds 4.479884608001157
+root 47 closure 212 cache 23901 seconds 4.50125883200235
+rows 212 primes 55 cutoffs Counter({2: 177, 3: 25, 4: 10}) additive checks 257 seconds 4.5668946229998255

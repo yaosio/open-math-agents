@@ -1,0 +1,5 @@
+'PowerTwoRange46to47.all_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	2m31.274s
+user	2m19.094s
+sys	0m17.595s

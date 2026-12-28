@@ -1,0 +1,55 @@
+tactic execution of Mathlib.Tactic.normNum took 107ms
+linting took 124ms
+tactic execution of Mathlib.Tactic.nlinarith took 143ms
+type checking took 5.43s
+tactic execution of Lean.Parser.Tactic.decide took 157ms
+type checking took 128ms
+type checking took 5.13s
+type checking took 6.71s
+tactic execution of Lean.Parser.Tactic.omega took 107ms
+type checking took 172ms
+type checking took 108ms
+type checking took 106ms
+type checking took 7.43s
+type checking took 4.47s
+elaboration took 278ms
+type checking took 6.31s
+elaboration took 1.14s
+tacticAnalysis took 108ms
+linting took 321ms
+type checking took 38.6s
+linting took 174ms
+type checking took 38.7s
+'PowerTwoRange46to47.all_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 39.3s
+cumulative profiling times:
+	aesop 246ms
+	attribute application 8.61ms
+	compilation (IR) 17.8ms
+	compilation (LCNF base) 163ms
+	compilation (LCNF impure) 82.2ms
+	compilation (LCNF mono) 147ms
+	congr simp thm 36.3ms
+	dsimp 10.7ms
+	elaboration 41.6s
+	fix level params 4.66ms
+	instantiate metavars 47.4ms
+	interpretation 9.48ms
+	let-to-have transformation 23.8ms
+	linting 1.68s
+	module linting 0.00162ms
+	norm_num 619ms
+	overlappingInstancesLinter 66.7ms
+	parsing 245ms
+	process pre-definitions 176ms
+	ring 53.1ms
+	share common exprs 63.2ms
+	simp 967ms
+	tactic execution 5.52s
+	tacticAnalysis 437ms
+	type checking 117s
+	typeclass inference 5.07s
+
+real	0m59.586s
+user	1m7.270s
+sys	0m4.572s

@@ -1,0 +1,84 @@
+/-- Check all possible additive small-summand values with one cost threshold per value. -/
+def sumSplits (L : List Row) (m k : ℕ) : List ℕ → ℕ → Bool
+  | [], _ => true
+  | x :: xs, z =>
+    if 0 < x ∧ x < m then
+      let a := z % 1000
+      decide (a < k) && blocked L x a && blocked L (m-x) (k-a-1) &&
+        sumSplits L m k xs (z / 1000)
+    else sumSplits L m k xs z
+
+lemma sumSplits_sound {L : List Row} {m k : ℕ} (ih : Below L m)
+    (hk : k ≤ MAXK) (xs : List ℕ) (z : ℕ) (hs : sumSplits L m k xs z = true)
+    {x y a b : ℕ} (hm : x ∈ xs) (hx : x < m) (hy : y < m)
+    (hadd : x+y=m) (hr : Reachable x a) (hr' : Reachable y b) : k < a+b := by
+  induction xs generalizing z with
+  | nil => simp at hm
+  | cons d ds step =>
+    rw [sumSplits] at hs
+    rcases List.mem_cons.mp hm with he | hm
+    · subst d
+      have hpos : 0 < x := by
+        obtain ⟨_, _, hv, _⟩ := hr.dec
+        omega
+      have hd : m-x=y := by omega
+      rw [if_pos ⟨hpos,hx⟩] at hs
+      simp only [hd, Bool.and_eq_true, decide_eq_true_eq] at hs
+      obtain ⟨⟨⟨hzk,hx₀⟩,hy₀⟩,_⟩ := hs
+      have ha := blocked_sound ih hx (by omega) hx₀ hr
+      have hb := blocked_sound ih hy (by omega) hy₀ hr'
+      omega
+    · dsimp only at hs
+      split at hs
+      · rw [Bool.and_eq_true] at hs
+        exact step _ hs.2 hm
+      · exact step _ hs hm
+
+lemma E_mono_small {a b : ℕ} (h : a ≤ b) (hb : b ≤ MAXK) : E a ≤ E b := by
+  have h' : ∀ i j : Fin MAXFIN, i.val ≤ j.val → E i.val ≤ E j.val := by
+    decide +kernel
+  exact h' ⟨a,by omega⟩ ⟨b,by omega⟩ h
+
+def checkRow (primes : List ℕ) (L : List Row) (r : Row) : Bool :=
+  decide (2 ≤ r.m) && decide (r.k ≤ MAXK) && decide (2 ≤ r.c) &&
+  decide (2*r.c ≤ r.k) && decide (E r.c + E (r.k-r.c) < r.m) &&
+  r.fs.all (fun f => primes.contains f.1) && (r.m == value r.fs) &&
+  sumSplits L r.m r.k (List.range (E (r.c-1)+1)) r.addCode &&
+  splits L r.m r.k (divs r.fs) r.code
+
+lemma row_sound {primes : List ℕ} (hp : ∀ p ∈ primes, Nat.Prime p)
+    {L : List Row} (r : Row) (ih : Below L r.m)
+    (hc : checkRow primes L r = true) : ¬ Reachable r.m r.k := by
+  simp only [checkRow, Bool.and_eq_true, decide_eq_true_eq, beq_iff_eq] at hc
+  obtain ⟨⟨⟨⟨⟨⟨⟨⟨hm,hk⟩,hc2⟩,hck⟩,hcut⟩,hf⟩,he⟩,haddCheck⟩,hs⟩ := hc
+  have hpr : ∀ f ∈ r.fs, Nat.Prime f.1 :=
+    fun f h => hp _ (List.contains_iff_mem.mp (List.all_eq_true.mp hf f h))
+  intro hr
+  obtain ⟨x,hx,y,hy,a,ha,b,hb,hab,hrx,hry,h⟩ :=
+    (reachable_iff_of_two_le _ _ hm).mp hr
+  rcases h with hadd | hmul
+  · by_cases hac : a < r.c
+    · have hxE : x ≤ E a := reachable_le_E hrx
+      have hxB : x ≤ E (r.c-1) := hxE.trans (E_mono_small (by omega) (by omega))
+      have hmem : x ∈ List.range (E (r.c-1)+1) := List.mem_range.mpr (by omega)
+      have := sumSplits_sound ih hk _ _ haddCheck hmem hx hy hadd hrx hry
+      omega
+    by_cases hbc : b < r.c
+    · have hyE : y ≤ E b := reachable_le_E hry
+      have hyB : y ≤ E (r.c-1) := hyE.trans (E_mono_small (by omega) (by omega))
+      have hmem : y ∈ List.range (E (r.c-1)+1) := List.mem_range.mpr (by omega)
+      have := sumSplits_sound ih hk _ _ haddCheck hmem hy hx ((Nat.add_comm _ _).trans hadd) hry hrx
+      omega
+    have hsum := pairE r.c a b (by omega) (by omega) (by omega)
+    rw [hab] at hsum
+    have hxe : x ≤ E a := reachable_le_E hrx
+    have hye : y ≤ E b := reachable_le_E hry
+    omega
+  · rcases le_total x y with hle | hle
+    · have hmem : x ∈ divs r.fs := mem_divs hpr ⟨y,he.symm.trans hmul.symm⟩
+      have := splits_sound ih hk _ _ hs hmem hx hy hle hmul hrx hry
+      omega
+    · have hmul' := (Nat.mul_comm _ _).trans hmul
+      have hmem : y ∈ divs r.fs := mem_divs hpr ⟨x,he.symm.trans hmul'.symm⟩
+      have := splits_sound ih hk _ _ hs hmem hy hx hle hmul' hry hrx
+      omega

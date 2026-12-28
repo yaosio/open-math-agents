@@ -1,0 +1,22 @@
+45 result False new 856 total DAG 856 unique 793 seconds 0.18
+46 result False new 55 total DAG 911 unique 846 seconds 0.011
+47 result False new 35 total DAG 946 unique 878 seconds 0.003
+48 result False new 1526 total DAG 2472 unique 2171 seconds 0.145
+49 result False new 404 total DAG 2876 unique 2554 seconds 0.094
+50 result False new 772 total DAG 3648 unique 3207 seconds 0.101
+51 result False new 395 total DAG 4043 unique 3559 seconds 0.058
+52 result False new 586 total DAG 4629 unique 4055 seconds 0.101
+53 result False new 195 total DAG 4824 unique 4217 seconds 0.084
+54 result False new 894 total DAG 5718 unique 4991 seconds 0.105
+55 result False new 644 total DAG 6362 unique 5512 seconds 0.07
+56 result False new 1847 total DAG 8209 unique 6945 seconds 0.199
+57 result False new 603 total DAG 8812 unique 7393 seconds 0.105
+58 result False new 781 total DAG 9593 unique 7968 seconds 0.081
+59 result False new 201 total DAG 9794 unique 8122 seconds 0.018
+60 result False new 43817 total DAG 53611 unique 38893 seconds 4.964
+61 result False new 10652 total DAG 64263 unique 46056 seconds 3.047
+62 result False new 8125 total DAG 72388 unique 51483 seconds 2.57
+63 result False new 6126 total DAG 78514 unique 56009 seconds 2.726
+64 result False new 6789 total DAG 85303 unique 60907 seconds 3.022
+65 result False new 2369 total DAG 87672 unique 62921 seconds 1.406
+total time 19.091499508002016 last 65
