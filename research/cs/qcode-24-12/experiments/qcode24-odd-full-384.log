@@ -1,0 +1,2 @@
+q384 m 5 Q 384 vars 640 rows 510
+q384 status 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)

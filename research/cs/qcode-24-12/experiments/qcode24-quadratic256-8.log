@@ -1,0 +1,3 @@
+q256 m 3 Q 256 vars 168 rows 136
+q256 status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+replay True T 15 shadow1/2 0 global [(9, np.int64(0)), (10, np.int64(0)), (11, np.int64(0)), (12, np.int64(12)), (13, np.int64(0)), (14, np.int64(55)), (15, np.int64(452)), (16, np.int64(838)), (17, np.int64(564)), (18, np.int64(178)), (19, np.int64(588)), (20, np.int64(938)), (21, np.int64(444)), (22, np.int64(23)), (23, np.int64(0)), (24, np.int64(3))]

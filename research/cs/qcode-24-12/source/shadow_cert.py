@@ -272,3 +272,64 @@ assert 4*16+3*8<16*6
 # E=36+4*T_R. But at least24 of63 nonzero chars forbidden.
 assert 36+4*5>63-len(forbidden)
 print('ALL EVEN ADDITIVE stabilizers excluded by two moment identities and cubic classification')
+# Odd q0=256 or384 or448: parity syndrome p cannot have a weight1/2 error.
+# If e_p=1, T=A12+A24 <= floor((496-Q-32)/16).
+# Q256 monomial: three nonzero annihilator forms of its affine target,
+# with q0=0 affine halves; each Rsum>=512+128-256=384 => >=12 words.
+assert 3*12//2>(496-256-32)//16
+# Q384 factor positive in affine half; its linear complement R>=640 if e_p=1.
+assert (640-320)//32>(496-384-32)//16
+# Q448 disjoint cubic sum: choose nonzero forms vanishing on target points,
+# both equal1 gives affine codim2 inside H entirely q0=0. R Fourier there
+# is 256+64*(e_p-E_u-E_v+E_uv) with each E_x in {0,1,2}.
+assert (256+64*(1-2-2))//32>(496-448-32)//16
+print('all odd types have parity syndrome minimum Pauli weight >=3')
+# Q448 disjoint cubic sum when origin lies in BOTH monomial supports:
+# the 7x7 affine intersections lA=lB=1 are q0=0 and contain no zero.
+# e_p=0 and T<=3 gives E_u+E_v-E_uv>=3; E_uv<=1.
+# Etotal <= 7*2+7*2+49=77; radical D size32 R sum gives 76+8T_D.
+assert 7*2+7*2+49==77 and 76+8>77
+# If one unmixed bucket has <=1, corresponding seven mixed buckets all0:
+assert 77-1-7<76
+# Thus both unmixed groups all2, Etotal=76 => mixed sum48.
+# Each affine intersection then has 2E_uv words wt12/24.
+# Any one word belongs to at most 4*4 intersections, so T<=3 contradicts.
+assert 2*48>3*4*4
+print('odd Q448 origin-in-both-supports orientation excluded')
+# Odd q0=0 exclusion by Fourier of low-error occupancy on H.
+# F(w)=1+K1+K2, values253 at weights12/24, -3 at16/20, F0=2557.
+for w in (0,12,16,20,24):
+    assert 1+K(1,w)+K(2,w)=={0:2557,12:253,16:-3,20:-3,24:253}[w]
+# ep=0 and q0=0 give T=A12+A24=22 by R moment on H.
+assert (1024-320)//32==22
+# For every nonzero H character, occupancy n=0,1,2 implies
+# 8n=10+sum_{t in T}(-1)^character(t), binary evaluation weight8,12,16.
+assert {(22-(8*n-10))//2 for n in (0,1,2)}=={8,12,16}
+# Thus evaluation code has dimension11, length22, all weights divisible4.
+# It is selforthogonal hence selfdual; contains all-ones of weight22,
+# not divisible4. Contradiction (no external coding theorem required).
+assert 22==2*11 and 22%4!=0
+print('odd Q=0 excluded via impossible doubly-even self-dual length22 code')
+# Odd Q256: third moment of low-syndrome occupancy.
+# ep=0, T between12 and15 (3 all-q0 affine halfs need >=8, each word counted twice).
+# A10=0 by QO slack. A18=3Q/4-44+2T, C=W\A18=Q/4+44-2T.
+# g'=8*1_T +4*1_C -1_W. Fourier value64n-80 for nonzero
+# characters, 176 at zero. Parseval implies c2=3Q/4+12T+402.
+# Cubic Fourier moment = sum_{x,y}g'(x)g'(y)g'(x+y).
+Q=256;results=[]
+for T in range(12,16):
+    C=Q//4+44-2*T
+    c2=3*Q//4+12*T+402;c0=c2-509;c1=2048-c0-c2
+    cub=((-80)**3*c0+(-16)**3*(c1-1)+48**3*c2+176**3)//2048
+    assert cub==47616-144*Q-2304*T
+    for parts in ((4,4,4),(6,6,2)):
+        TD=T-sum(parts)
+        if TD<0:continue
+        # TTW pairs can only occur between different lifts of same nonzero
+        # quotient category; at most sum floor(m_i^2/4). Worst W factor -1.
+        tt=-384*sum((m*m)//4 for m in parts)
+        # TWW requires t in D, each shifted overlap is Q-8*C+16|C cap(C+t)|.
+        ww=24*TD*(Q-8*C)
+        if tt+ww<=cub:results.append((T,parts,TD))
+assert results==[(14,(4,4,4),2),(15,(4,4,4),3)]
+print('odd Q256 rare weights reduced to T=14 or15, category sizes4,4,4 and radical2 or3')

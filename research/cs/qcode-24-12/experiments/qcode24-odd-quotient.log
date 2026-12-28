@@ -1,0 +1,9 @@
+q0 m 0 Q 0 status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+replay True T 22 m0 0 Mtotal 0 weight1 0
+q256 m 3 Q 256 status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+replay True T 14 m0 0 Mtotal 8 weight1 4
+q384 m 5 Q 384 status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+replay True T 7 m0 0 Mtotal 36 weight1 8
+q448 origin both1 m 6 Q 448 status 2 The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+q448 origin both0 m 6 Q 448 status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+replay True T 2 m0 0 Mtotal 76 weight1 10

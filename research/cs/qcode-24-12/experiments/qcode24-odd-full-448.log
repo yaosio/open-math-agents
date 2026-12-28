@@ -1,0 +1,2 @@
+q448 origin both0 m 6 Q 448 vars 1280 rows 1022
+q448 origin both0 status 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
