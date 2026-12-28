@@ -1,0 +1,3 @@
+cutoff=6000, primes=781, nontrivial_groups=25, group_assignments=64534, rejected=40241
+Exact exclusion 231<=A<=505; total_cap_at_A≈1.999960752149; next≈2.000294078941
+elapsed=1.029s
