@@ -20,3 +20,4 @@ small-shadow-q1.log TOTAL Q 1 states 2152080 cycles 24 surviving 0 maxBound 2167
 small-shadow-q2.log TOTAL Q 2 states 492057720 cycles 0 surviving 0 maxBound 19 maxR 4 seconds 20.2715
 tree-q2.log TOTAL TREE 2 nodes 278306 maxlen 7 unresolved R 0 seconds 1.2733958610042464
 Random CRT domains independently agree 18332
+reused-q15.log TOTAL 15 nodes 19096833 maxlen 60 unresolved R 0 seconds 111.63796819099662
