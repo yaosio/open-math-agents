@@ -1,0 +1,14 @@
+2 UNSAT 0 counterexamples 0.0030797460058238357
+3 UNSAT 0 counterexamples 0.0032951890025287867
+4 UNSAT 1 counterexamples 0.00715814100112766
+5 UNSAT 5 counterexamples 0.01158524000493344
+6 UNSAT 3 counterexamples 0.031673762990976684
+7 UNSAT 34 counterexamples 0.1606230759934988
+8 round 50 prefixes 324 seconds 1.0248357490054332
+8 UNSAT 86 counterexamples 1.984555575007107
+9 round 50 prefixes 551 seconds 3.0022181780077517
+9 round 100 prefixes 674 seconds 6.751444185996661
+9 round 150 prefixes 814 seconds 12.323736777005251
+9 capped 154 seconds 17.168099475005874
+10 round 50 prefixes 937 seconds 11.217160134008736
+10 capped 54 seconds 15.09643361599592

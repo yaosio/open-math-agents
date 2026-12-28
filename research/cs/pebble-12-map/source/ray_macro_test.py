@@ -3,8 +3,9 @@
 from fractions import Fraction as F
 from math import gcd,lcm,ceil
 import sys
+from pathlib import Path
 N=int(sys.argv[1]) if len(sys.argv)>1 else 10
-exec(open('pebble-12-map/source/macro_search.py').read().split('for k in range(1,N+1)')[0])
+exec(Path(__file__).with_name('macro_search.py').read_text().split('for k in range(1,N+1)')[0])
 def egcd(a,b):
  if b==0:return abs(a),1 if a>0 else -1,0
  g,x,y=egcd(b,a%b);return g,y,x-(a//b)*y

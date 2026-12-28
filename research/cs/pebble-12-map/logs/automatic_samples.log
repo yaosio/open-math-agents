@@ -1,0 +1,3 @@
+automatic_constraints.json {'imp': 317, 'neg': 64, 'pos': 16}
+nfa_constraints.json {'imp': 319, 'eq': 10, 'neg': 64, 'pos': 16}
+msb_constraints.json {'imp': 341, 'neg': 69, 'pos': 16}

@@ -1,0 +1,5 @@
+'PebbleDual.two_step_weight' depends on axioms: [propext, Quot.sound]
+
+real	0m13.909s
+user	0m4.541s
+sys	0m2.518s

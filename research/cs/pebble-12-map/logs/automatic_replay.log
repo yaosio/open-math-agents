@@ -1,0 +1,3 @@
+automatic_constraints.json Glucose4 False seconds 0.4146379300073022 {'restarts': 20, 'conflicts': 10797, 'decisions': 21314, 'propagations': 3087653}
+msb_constraints.json Glucose4 False seconds 1.486267858010251 {'restarts': 41, 'conflicts': 31330, 'decisions': 52284, 'propagations': 11120629}
+nfa_constraints.json Glucose4 False seconds 0.3960021310049342 {'restarts': 3, 'conflicts': 1020, 'decisions': 1588, 'propagations': 3887645}
