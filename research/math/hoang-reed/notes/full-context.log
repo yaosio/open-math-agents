@@ -1,0 +1,6 @@
+../../hoang-reed/source/FullContextCheck.lean:37:8: warning: declaration uses `sorry`
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	7m12.135s
+user	0m41.428s
+sys	2m21.212s
