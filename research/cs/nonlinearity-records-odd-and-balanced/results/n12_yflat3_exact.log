@@ -1,0 +1,8 @@
+progress 50 survive 0 nodes 311026
+progress 100 survive 0 nodes 973055
+progress 150 survive 0 nodes 1504536
+progress 200 survive 0 nodes 2525610
+progress 250 survive 0 nodes 3203392
+progress 300 survive 0 nodes 4409720
+survive 2 2 2 6 2 6 6 6 |X=16 T=2048 inside 128 128 128 160 128 160 160 160
+done 330 survive 1 nodes 4986973

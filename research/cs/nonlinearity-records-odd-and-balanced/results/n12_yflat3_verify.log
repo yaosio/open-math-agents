@@ -1,0 +1,6 @@
+sole energy-equality pattern (2, 2, 2, 6, 2, 6, 6, 6) outside 16 inside [128, 128, 128, 160, 128, 160, 160, 160]
+fiber 3 exactly 7 maximal characters, contradiction
+fiber 5 exactly 7 maximal characters, contradiction
+fiber 6 exactly 7 maximal characters, contradiction
+fiber 7 exactly 7 maximal characters, contradiction
+PASS all 330 normalized profiles, no minimal flip set supported in affine 3-flat

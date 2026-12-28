@@ -1,0 +1,16 @@
+types 0000 mag compatible 512 balanced signs 512 affine feasible 0
+types 0001 mag compatible 0 balanced signs 0 affine feasible 0
+types 0002 mag compatible 0 balanced signs 0 affine feasible 0
+types 0011 mag compatible 512 balanced signs 512 affine feasible 0
+types 0012 mag compatible 0 balanced signs 0 affine feasible 0
+types 0022 mag compatible 512 balanced signs 512 affine feasible 0
+types 0111 mag compatible 0 balanced signs 0 affine feasible 0
+types 0112 mag compatible 0 balanced signs 0 affine feasible 0
+types 0122 mag compatible 0 balanced signs 0 affine feasible 0
+types 0222 mag compatible 0 balanced signs 0 affine feasible 0
+types 1111 mag compatible 512 balanced signs 512 affine feasible 0
+types 1112 mag compatible 0 balanced signs 0 affine feasible 0
+types 1122 mag compatible 512 balanced signs 512 affine feasible 0
+types 1222 mag compatible 0 balanced signs 0 affine feasible 0
+types 2222 mag compatible 512 balanced signs 512 affine feasible 0
+TOTAL 3072 3072 0

@@ -1,0 +1,5 @@
+pointwise (5,5,5,2) feasible correction tuples=50: claims verified
+seed 1: M=280, candidates=149, budget=92, bad_weight_limit=46, nodes=[1, 74, 2917, 11598, 45, 0], survivors=0
+seed 2: M=1056, candidates=117, budget=352, bad_weight_limit=176, nodes=[1, 72, 2628, 7194, 45, 0], survivors=0
+seed 3: M=2720, candidates=161, budget=906, bad_weight_limit=453, nodes=[1, 95, 4744, 14822, 45, 0], survivors=0
+PASS: no odd correction with 17 flips improves any published KY9+bent2 lift.

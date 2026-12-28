@@ -1,0 +1,8 @@
+seed 0 best 136 sample 0 basis 640 32134 8986 29624 char 1
+seed 0 best 128 sample 12 basis 160 1984 975 13827 char 7
+seed 0 best 120 sample 735 basis 32 9461 23618 4136 char 2
+seed0 200000 samples rows 159759340 best 120
+seed 1 best 136 sample 0 basis 12 16101 21554 25900 char 3
+seed 1 best 128 sample 7 basis 8 26470 10587 30184 char 5
+seed 1 best 120 sample 189 basis 1 176 11150 31305 char 15
+seed1 200000 samples rows 159013302 best 120

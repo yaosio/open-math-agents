@@ -1,0 +1,4 @@
+seed 1: 210 peaks; Y=1400, M=280; tight=71, positive_rows=74, pairs=2485, triple_tests=57155, raw_hits=60, valid_hits=0
+seed 2: 210 peaks; Y=5280, M=1056; tight=73, positive_rows=86, pairs=2628, triple_tests=62196, raw_hits=60, valid_hits=0
+seed 3: 210 peaks; Y=13600, M=2720; tight=86, positive_rows=85, pairs=3655, triple_tests=102340, raw_hits=60, valid_hits=0
+PASS: no odd correction with <=15 flips improves any published KY9+bent2 lift.

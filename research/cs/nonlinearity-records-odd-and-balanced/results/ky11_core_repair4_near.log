@@ -1,0 +1,47 @@
+core 0 pairs 126308 join upper 65533792 pass60 0 pass56 0 solutions 0
+core 1 pairs 126030 join upper 63850077 pass60 0 pass56 0 solutions 0
+near core 2 viol 46 extras 274 1 283 8
+near core 2 viol 29 extras 274 1 448 211
+near core 2 viol 46 extras 274 8 283 1
+near core 2 viol 29 extras 274 211 448 1
+near core 2 viol 15 extras 283 8 448 211
+near core 2 viol 15 extras 283 211 448 8
+near core 2 viol 41 extras 274 0 219 8
+near core 2 viol 22 extras 274 0 219 211
+near core 2 viol 46 extras 274 1 218 8
+near core 2 viol 29 extras 274 1 218 211
+near core 2 viol 46 extras 274 8 218 1
+near core 2 viol 20 extras 274 8 218 211
+near core 2 viol 41 extras 274 8 219 0
+near core 2 viol 20 extras 274 8 219 211
+near core 2 viol 29 extras 274 211 218 1
+near core 2 viol 20 extras 274 211 218 8
+near core 2 viol 22 extras 274 211 219 0
+near core 2 viol 20 extras 274 211 219 8
+near core 2 viol 31 extras 283 0 219 8
+near core 2 viol 22 extras 283 0 219 211
+near core 2 viol 46 extras 283 1 218 8
+near core 2 viol 43 extras 283 1 218 211
+near core 2 viol 46 extras 283 8 218 1
+near core 2 viol 15 extras 283 8 218 211
+near core 2 viol 31 extras 283 8 219 0
+near core 2 viol 15 extras 283 8 219 211
+near core 2 viol 43 extras 283 211 218 1
+near core 2 viol 15 extras 283 211 218 8
+near core 2 viol 22 extras 283 211 219 0
+near core 2 viol 15 extras 283 211 219 8
+near core 2 viol 41 extras 448 0 219 8
+near core 2 viol 50 extras 448 0 219 211
+near core 2 viol 26 extras 448 1 218 8
+near core 2 viol 29 extras 448 1 218 211
+near core 2 viol 26 extras 448 8 218 1
+near core 2 viol 15 extras 448 8 218 211
+near core 2 viol 41 extras 448 8 219 0
+near core 2 viol 15 extras 448 8 219 211
+near core 2 viol 29 extras 448 211 218 1
+near core 2 viol 15 extras 448 211 218 8
+near core 2 viol 50 extras 448 211 219 0
+near core 2 viol 15 extras 448 211 219 8
+core 2 pairs 122907 join upper 83039689 pass60 42 pass56 0 solutions 0
+core 3 pairs 126184 join upper 64528119 pass60 0 pass56 0 solutions 0
+core 4 pairs 126494 join upper 66137814 pass60 0 pass56 0 solutions 0
