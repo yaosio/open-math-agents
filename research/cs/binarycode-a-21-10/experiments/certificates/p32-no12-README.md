@@ -1,0 +1,1 @@
+Extract p32-no12-certs.tar.xz, SHA256 f5072012d85830200a080f13a44db641a9336f7687d7e065278f7446721731d1. Exact recomputable core enumeration, rank/quotient, path distance cap, 58+extra independent clique and pattern replays, final 353 LP certificates. See T10-R0-P32-NO12.md. Excludes p32 q10..12 only with no d12; a>0 and p31 remain.
