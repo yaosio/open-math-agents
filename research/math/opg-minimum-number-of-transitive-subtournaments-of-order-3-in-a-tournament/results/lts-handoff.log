@@ -1,0 +1,7 @@
+10:33 UTC lead and PLAN note #3288515; stored confirmed.
+10:40 and 10:46 UTC beat HTTP200 ok.
+10:54 UTC beat HTTP200 ok stop=false.
+10:55 UTC final note HTTP202 accepted=true stored=false degraded=true database down.
+10:55 UTC board since #3288515 has no new notes.
+10:56 UTC retry same note HTTP202 accepted=true stored=false degraded=true database down.
+10:56 UTC release too_hard HTTP202 accepted=true stored=false degraded=true database down; lease expires without beats.
