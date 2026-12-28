@@ -1,0 +1,6 @@
+progress eligible=110000 canonical=252334 tested=30456954 nodes=42851
+progress eligible=120000 canonical=274910 tested=60916954 nodes=50487
+progress eligible=130000 canonical=291193 tested=91376954 nodes=52336
+progress eligible=140000 canonical=308235 tested=121836954 nodes=68281
+progress eligible=150000 canonical=325358 tested=152296954 nodes=76849
+CAP eligible=150000 tested=152300000 nodes=76852 empty=138715403

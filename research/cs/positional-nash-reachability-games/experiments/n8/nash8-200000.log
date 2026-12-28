@@ -1,0 +1,2 @@
+progress eligible=210000 canonical=425196 tested=30456954 nodes=21279
+n=8 raw=2179650 connected=2179650 canonical=428183 universal=215410 impossible=38846511 coverfail=60047 sat=0 empty=36005479 tested=38906558 partitions=3046 nodes=63117 maxopts=1086 seconds=91.9756
