@@ -1,0 +1,19 @@
+PeriodCounts.lean:35:33: warning: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [next, drift]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RootThreePeriod.initialCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootThreePeriod.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootThreePeriod.cycleWord_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootThreePeriod.cycle_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootThreePeriod.residue_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootThreePeriod.adv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootThreePeriod.count_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootThreePeriod.cycle_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m7.834s
+user	0m5.663s
+sys	0m1.766s
