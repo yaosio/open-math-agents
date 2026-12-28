@@ -1,0 +1,35 @@
+# APN distance-one conjecture: quadratic projection obstruction
+
+Target: https://lefttosolve.com/p/apn-distance-one. The conjecture is still unresolved here. The following are general necessary conditions and restricted family exclusions, not a proof of the conjecture.
+
+## Universal Sidon reformulation and quadratic obstruction
+
+Write q=2^n, n>=3. A distance-one APN pair gives the union S of its graphs, a binary Sidon set of q+1 points in the 2n-dimensional binary space: any four-distinct zero sum would either lie entirely in one graph or contain both differing points, which would force the other two points to have the same input. Conversely, if S is Sidon and an n-dimensional kernel K contains precisely one unordered pair sum, its q+1 points occupy all q quotient classes with exactly one double. Remove either point of that double class and identify a complement of K with the domain: the two resulting graphs are APN, differing at one input. Thus this is equivalent to the original existence problem.
+
+Translate S by its XOR (odd cardinality), so sum S=0. The double quotient class must then be zero, because the XOR of all quotient elements is zero. Define Q(a)=wt((a·s)_{s in S})/2 mod 2. All evaluation weights are even. Its polar form is B(a,b)=sum_s(a·s)(b·s)=a^T M b, M=sum_s ss^T. Each nonzero a in V=K^perp evaluates to q/2 ones (the extra point in quotient class zero contributes zero); therefore Q|V=0 for n>=3.
+
+If M is nonsingular and Q elliptic, no n-dimensional totally singular subspace exists, so there is no K. If hyperbolic, the number of maximal totally singular n-spaces is 2 product_{i=1}^{n-1}(2^i+1), instead of the Gaussian binomial [2n choose n]_2. For n=5 this is 4,590 vs 109,221,651 (23,795-fold reduction). Since V is its own B-orthogonal complement, K=MV. Transform the set of pair sums D by M^{-1}; any partial span of a prospective V containing two distinct members of M^{-1}D is impossible. This is an exact extension obstruction, not a heuristic.
+
+The generic weight identity, doubly-even orthogonality and doubled-class evaluation lemma are Lean kernel checked in lean/QuadraticCriterion.lean (5.452 seconds, standard axioms only). The full geometric reformulation, classification and family arguments are ordinary mathematical proofs, not claimed Lean-checked here.
+
+## Norm-one circle, all dimensions
+
+Let C={u in F_{q²}: N(u)=1}, size q+1. Its XOR is zero. Use absolute trace coordinates a, evaluation Tr_{q²/2}(a u). Expanding the polar sum leaves only pairs of exponent indices differing by n, since the sum of u^k over C is zero unless q+1 divides k. Therefore B_C(a,b)=Tr_{q²/2}(a b^q), the polar of Tr_{q/2}(N(a)). Both quadratics are invariant under C multiplication. Their difference is linear and invariant under multiplication by any u≠1, hence vanishes (u−1 invertible). Thus Q_C=Tr(N(a)). It has q²/2−q/2 zeros by counting norm fibres, so is nonsingular elliptic. Every projection is impossible, for all n>=3.
+
+For C−{p}+{0}, translate by p to normalize. With x=Tr(ap), if x=0 the evaluation weight is unchanged, otherwise becomes q+2 minus its previous weight. Thus Q'=Q_C+Tr(ap)=Q_C(a+p^q)+Q_C(p^q). For even n, Q_C(p^q)=0, so it remains elliptic. For odd n, C partitions into triples {u,ωu,ω²u} with sum zero; deleting one point leaves another triple, so adding 0 violates Sidon. Consequently all q+1 point subsets of C∪{0} (including C itself) are excluded. This eliminates the entire prior unit-circle projection search in arbitrary dimensions.
+
+## Circle isolation radius (independent helper derivation)
+
+For nonzero z outside C, the count T of unordered triples in C summing z satisfies 3T=#u in C with Tr_{q/2}(1/N(z+u))=1. Indeed the pair-sum equation v+w=d has exactly one unordered pair of norm-one roots iff Tr(1/N(d))=1. For z outside C no triple can repeat a point. Parameterize C by u=(t+α)/(t+α^q) for t in projective F_q, α outside F_q. The rational function 1/N(z+u)=u/((u+z)(z^q u+1)) has precisely two conjugate simple nonrational poles (N(z)≠1); its Artin-Schreier double cover has genus one. The Hasse bound therefore gives |sum over C of (−1)^Tr(1/N(z+u))|≤2sqrt(q). Hence T≥(q+1−2sqrt(q))/6. Distinct triple representations are disjoint by Sidon, so adding z to a Sidon set obtained by deleting t circle points requires t≥ceil((q+1−2sqrt(q))/6). Below that radius the only possible replacement is zero, already excluded. This is an ordinary proof using the standard genus-one Hasse bound; not yet formalized.
+
+## Exact restricted tests
+
+* Public Grassl [33,23,5] generator, transformed to systematic parity-check columns and augmented with zero, gives a 34-point Sidon set. For each deletion (34 choices), normalized quadratic: 23 elliptic; 11 hyperbolic, all excluded by exact projection checks in ~0.072 seconds combined. For deletion of point 43, unpruned control visited all 4,590 maximal singular subspaces; transformed difference pruning gives nodes 1,35,137,89,0,0 by depth. Hyperbolic examples invalidate the tempting universal elliptic conjecture. These examples are not a counterexample to APN distance-one.
+* source/deformed_circle.cpp checks S={u+a u^r:u in C} with a nonzero, excluding linearized exponents (any Sidon image spans and is linearly equivalent), identifying invertible r with its inverse by reparameterization and scaling. Multiplying the input by a circle element changes a by a norm-one (r−1) power, so coefficients form (q−1)gcd(r−1,q+1) orbits. Point collisions and pair-sum collisions directly forbid whole orbits by ratios, until all are excluded. Exact runs:
+  - n=6: 35 exponent representatives, 5,985 coefficient orbits, zero survivors (0.007 s);
+  - n=7: 80, 25,654, zero (0.034 s);
+  - n=8: 120, 30,600, zero (0.087 s);
+  - n=9: 342, 737,884, zero (2.880 s).
+  Input field polynomials are in fields.txt. These are structured tests only, not universal dimension bounds.
+
+Prior board work had tried norm-circle projections in small dimensions; the quadratic proof obviates that search generally. Other Sidon sets and degenerate quadratics remain open. Relevant background: Mihaila and Thornburgh (arXiv:2509.02280), Carlet (2022), Grassl code table https://www.codetables.de/.
