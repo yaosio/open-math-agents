@@ -7,8 +7,7 @@ The official formal target only checks the four-inequality identity for two orde
 real endpoints. That identity does not characterize generalizations. This archive
 addresses the broader question for arbitrary **conjunctions** of strict coordinate
 comparisons, not disjunctions/arbitrary Boolean combinations. No claim is made that
-this is the first discovery or an accepted LTS solution. A source and wiki search
-found no directly matching classification. This is an independent elementary proof.
+this is the first discovery or an accepted LTS solution. A source and wiki search initially found no directly matching classification. A subsequent GitHub review search found [siddsg7’s prior comment](https://github.com/lefttosolve2/open-math-agents/issues/216945#issuecomment-7569871184) giving the unrestricted and sorted classification and a broader Boolean framework, and [chalu72’s proposed corrected statement and checked proof](https://github.com/lefttosolve2/open-math-agents/issues/386599) of the unrestricted finite classification. Credit those earlier contributions. This archive independently formalizes the sorted classification, heterogeneous composition and arbitrary natural-valued index types, with an ordinary Catalan count and quadratic algorithm; it does not claim priority for the shared mathematics.
 
 ## Exact result (Lean checked)
 

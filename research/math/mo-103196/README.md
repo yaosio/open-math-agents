@@ -56,6 +56,7 @@ multiplies the witness polynomial.
 The underlying trellis/free-distance method is standard in convolutional
 coding; for context see [MIT 6.02 Viterbi notes](https://www.cs.princeton.edu/courses/archive/spring18/cos463/papers/6.02-chap8.pdf).
 No priority claim is made for the standard characterization.
+A subsequent GitHub review search found the prior [issue #225299](https://github.com/lefttosolve2/open-math-agents/issues/225299) (alecdibble, Dec 7), which already derives the trellis and GSM certificate and gives further deterministic families and random-pair results. The independent binomial/tetranomial exact classification below is a different, narrower closed-form theorem; it is not a priority claim for that earlier result.
 
 ## 2. An exact structural compression
 
@@ -143,15 +144,3 @@ degree test for all generator pairs over ZMod 2 (equivalence of the
 universal inequality with testing all nonzero p of degree ≤2^d−1), and/or
 the binomial/four-term residue family theorem above. No weaker submission
 or lease requested.
-
-## 6. Kernel-checked reusable trellis certificate
-
-[source/TrellisPotential.lean](source/TrellisPotential.lean) proves by induction a potential lower bound for every finite path in an arbitrary weighted deterministic transition system, with no length cutoff. The 64-state GSM instantiation checks every edge inequality by ordinary `decide`; it certifies weight ≥14 for every terminated input beginning with 1 and attains 14 on the input 1 followed by six zeros. Lean 4.33.1 passes the proof and axiom audit in 10.458 seconds. The generic lemma uses only `propext`; GSM lower and achieved use standard axioms only. See [log](notes/lean-check.log). The correspondence between binary polynomials and these paths is the ordinary proof above, not a separate Lean proof about Mathlib.Polynomial.
-
-## 7. Complete closed-form binomial/tetranomial classification
-
-[Main classification proof](notes/BINOMIAL-TETRANOMIAL.md): for f=x^a(1+x^n), n≥1, and any four-term g, the exact minimum is 4 if and only if g=x^e(1+x^n)(1+x^(kn)) for k≥2; otherwise it is 6. Independently audited; all 2310 small test cases agreed with the exact trellis, including 47 exceptions. The classification itself is an ordinary proof and needs no search. Run `python source/check_classification.py` for the sanity test.
-
-## 8. The classification is now formally verified
-
-[BinaryWeight.lean](source/BinaryWeight.lean) proves the full binomial/tetranomial classification in Mathlib polynomials over ZMod 2. In particular `BinaryWeight.shifted_binomial_tetranomial_good_iff` gives both directions for an arbitrary positive binomial gap, arbitrary monomial shift, and every polynomial of support cardinality four. `BinaryWeight.binomial_tetranomial_bad_iff` gives the equivalent counterexample condition; an explicit geometric-sum witness attains weight two in each product. Additional general checked lemmas cover evaluation parity, binomial divisibility, geometric quotients, and monomial shift/expansion weight preservation. Lean 4.33.1 checked the exact source and seven axiom reports in 6.470 seconds; only propext, Classical.choice, Quot.sound. [Verification log](notes/binary-weight-check.log). This is a stronger formal result than the LTS statement's given single counterexample; still no weaker LTS submission.
