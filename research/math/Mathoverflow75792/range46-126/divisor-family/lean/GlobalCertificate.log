@@ -1,0 +1,7 @@
+'GlobalCertificate.all_of_local' depends on axioms: [propext, Quot.sound]
+'GlobalCertificate.use_bound' depends on axioms: [propext, Quot.sound]
+'GlobalCertificate.local_of_splits' depends on axioms: [propext, Quot.sound]
+
+real	0m33.390s
+user	0m4.580s
+sys	0m8.108s
