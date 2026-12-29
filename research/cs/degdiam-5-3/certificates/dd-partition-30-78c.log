@@ -1,0 +1,5 @@
+drop (30,) bins 698 forced pairs 61562 excluded 66934 clauses 892755 build 0.45332407401292585
+partition 1 sizes {4: 9, 5: 1, 3: 4}
+n 78 core 59 outer vars 171 missing base pairs 480 forced outer 0 term vars 31636 clauses 94886 build seconds 0.8988195490092039 DNF size histogram Counter({18: 270, 290: 59, 5: 54, 274: 44, 31: 20, 6: 12, 33: 10, 210: 6, 259: 5})
+partition fail exact 1 elapsed 14.536356149998028
+exhausted 1 seconds 114.9734958899935

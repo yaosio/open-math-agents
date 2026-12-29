@@ -1,0 +1,2 @@
+n 77 free regions [] edge vars 2014 missing base pairs 1504 path vars 194676 clauses 601168 build 3.210561460000463
+decision 77 [] dropped () None seconds 192.03877926801215 {'restarts': 3975, 'conflicts': 100001, 'decisions': 443648, 'propagations': 953419842}

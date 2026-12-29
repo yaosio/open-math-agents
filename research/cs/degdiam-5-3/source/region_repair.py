@@ -11,7 +11,7 @@ from pysat.solvers import Solver
 from fixed_interface import bad_pairs
 
 REGIONS=[list(range(0,12)),list(range(12,24)),list(range(36,48)),list(range(48,60))]
-def build(n,E,free,core=60,factorized=True,symmetry=True,allowed_bad=(),merge_groups=False,global_interface=False,core_full=True,closure=False,core_add=None):
+def build(n,E,free,core=60,factorized=True,symmetry=True,allowed_bad=(),merge_groups=False,global_interface=False,core_full=True,closure=False,core_add=None,strong_degree=False):
     outer=set(range(core,n))
     E=set(map(tuple,E));fixed=set(E)
     variables={e for e in it.combinations(sorted(outer),2)}
@@ -51,6 +51,38 @@ def build(n,E,free,core=60,factorized=True,symmetry=True,allowed_bad=(),merge_gr
         cap=5-len(A[a])
         if a<core and core_full:eq(inc[a],cap)
         else:clauses.extend(CardEnc.atmost(inc[a],cap,vpool=pool,encoding=EncType.seqcounter).clauses)
+    if strong_degree:
+        assert n>=77
+        # deg 3 reaches at most 64. At a degree-4 root, two degree-4
+        # neighbors reduce the Moore bound from 85 to 75.
+        d4=[]
+        for a in range(n):
+            lo=max(0,4-len(A[a]))
+            if len(inc[a])<lo:clauses.append([])
+            elif lo:clauses+=CardEnc.atleast(inc[a],lo,vpool=pool,encoding=EncType.seqcounter).clauses
+            x=pool.id(('degree4',a));d4.append(x)
+            if len(A[a])==5:clauses.append([-x]);continue
+            clauses.extend([[-x]+c for c in CardEnc.atmost(inc[a],4-len(A[a]),vpool=pool,encoding=EncType.seqcounter).clauses])
+            if len(inc[a])<5-len(A[a]):clauses.append([x])
+            else:clauses.extend([[x]+c for c in CardEnc.atleast(inc[a],5-len(A[a]),vpool=pool,encoding=EncType.seqcounter).clauses])
+        for a in range(n):
+            low=[]
+            for b in B[a]:
+                e=lit.get(tuple(sorted((a,b))))
+                if e is None:low.append(d4[b])
+                else:
+                    y=pool.id(('low-neighbor',a,b));low.append(y)
+                    clauses.extend([[-y,e],[-y,d4[b]],[-e,-d4[b],y]])
+            clauses.extend([[-d4[a]]+c for c in CardEnc.atmost(low,1,vpool=pool,encoding=EncType.seqcounter).clauses])
+        # A triangle at a degree-four root wastes two radius-two slots:
+        # <=1+4+14+4*14=75 vertices. Any such root must have degree five.
+        for a in range(n):
+            for b in sorted(B[a]):
+                if b<=a:continue
+                for c in B[a]&B[b]:
+                    if c<=b:continue
+                    guard=[-lit[e] for e in ((a,b),(a,c),(b,c)) if e in lit]
+                    clauses.extend(guard+[-d4[v]] for v in (a,b,c))
     for b,k in frozen_bins:eq([lit[a,b] for a in range(core) if (a,b) in variables],k)
     if core_add is not None:
         vv=[x for (a,b),x in lit.items() if b<core]
@@ -206,7 +238,7 @@ def build(n,E,free,core=60,factorized=True,symmetry=True,allowed_bad=(),merge_gr
     print('n',n,'free regions',free,'edge vars',len(variables),'missing base pairs',len(targets),'path vars',len(terms),'clauses',len(clauses),'build',time.monotonic()-t0,flush=True)
     return fixed,lit,clauses
 
-def run(n,free,limit=50000,factorized=True,symmetry=True,merge_groups=False,global_interface=False,core_full=True,core=60,dropped=(),base_n=None,closure=False,core_add=None):
+def run(n,free,limit=50000,factorized=True,symmetry=True,merge_groups=False,global_interface=False,core_full=True,core=60,dropped=(),base_n=None,closure=False,core_add=None,strong_degree=False):
     j=json.load(open(pathlib.Path(__file__).resolve().parent.parent/f'certificates/source-nearmiss-{base_n or n}.json'))
     E=list(map(tuple,j['edges']))
     if dropped:
@@ -215,7 +247,7 @@ def run(n,free,limit=50000,factorized=True,symmetry=True,merge_groups=False,glob
         perm={a:i for i,a in enumerate(order)}
         E=[tuple(sorted((perm[a],perm[b]))) for a,b in E]
         core=len(keep)
-    F,L,cl=build(n,E,free,core=core,factorized=factorized,symmetry=symmetry,merge_groups=merge_groups,global_interface=global_interface,core_full=core_full,closure=closure,core_add=core_add)
+    F,L,cl=build(n,E,free,core=core,factorized=factorized,symmetry=symmetry,merge_groups=merge_groups,global_interface=global_interface,core_full=core_full,closure=closure,core_add=core_add,strong_degree=strong_degree)
     t=time.monotonic()
     with Solver(name='cadical153',bootstrap_with=cl) as sat:
         sat.conf_budget(limit);ans=sat.solve_limited()

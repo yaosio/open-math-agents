@@ -1,0 +1,71 @@
+type 2 clauses 184319 build 0.3723279830010142
+result 2 False elapsed 1.6627548890101025 {'restarts': 119, 'conflicts': 1553, 'decisions': 3412, 'propagations': 5952865}
+type 3 clauses 184372 build 0.6302061659953324
+result 3 False elapsed 1.9884953589935321 {'restarts': 71, 'conflicts': 2021, 'decisions': 3008, 'propagations': 7491923}
+type 4 clauses 184332 build 0.6721517359983409
+result 4 False elapsed 2.2758012260019314 {'restarts': 19, 'conflicts': 1959, 'decisions': 3309, 'propagations': 8175226}
+type 5 clauses 184310 build 0.7993073660036316
+result 5 False elapsed 2.4414822820108384 {'restarts': 26, 'conflicts': 2276, 'decisions': 3220, 'propagations': 8602586}
+type 6 clauses 184296 build 1.0723894969996763
+result 6 False elapsed 7.522410717007006 {'restarts': 302, 'conflicts': 8821, 'decisions': 17221, 'propagations': 29015830}
+type 7 clauses 184255 build 1.6840150589996483
+result 7 False elapsed 4.38567118399078 {'restarts': 83, 'conflicts': 1927, 'decisions': 3889, 'propagations': 7302829}
+type 8 clauses 184308 build 1.1277919249987463
+result 8 False elapsed 2.994561466999585 {'restarts': 58, 'conflicts': 1718, 'decisions': 3414, 'propagations': 8178901}
+type 9 clauses 184278 build 1.0856437549955444
+result 9 False elapsed 4.560561786987819 {'restarts': 59, 'conflicts': 2125, 'decisions': 4155, 'propagations': 9398757}
+type 10 clauses 184300 build 1.0861300639953697
+result 10 False elapsed 3.2142678100062767 {'restarts': 84, 'conflicts': 2721, 'decisions': 4117, 'propagations': 12129362}
+type 11 clauses 184262 build 1.328326802002266
+result 11 False elapsed 2.751759671009495 {'restarts': 94, 'conflicts': 1543, 'decisions': 2656, 'propagations': 7086150}
+type 12 clauses 184242 build 1.413633457996184
+result 12 False elapsed 3.2089538109867135 {'restarts': 23, 'conflicts': 1267, 'decisions': 2538, 'propagations': 5554112}
+type 13 clauses 184284 build 1.1183819219877478
+result 13 False elapsed 8.820560084990575 {'restarts': 495, 'conflicts': 9871, 'decisions': 20336, 'propagations': 31917396}
+type 14 clauses 184252 build 0.963816087009036
+result 14 False elapsed 3.173056511004688 {'restarts': 96, 'conflicts': 2189, 'decisions': 4612, 'propagations': 9628057}
+type 15 clauses 184267 build 1.4265913399867713
+result 15 False elapsed 3.101348052994581 {'restarts': 36, 'conflicts': 2152, 'decisions': 3819, 'propagations': 9049257}
+type 16 clauses 184302 build 1.7870303480012808
+result 16 False elapsed 4.178046293003717 {'restarts': 79, 'conflicts': 1873, 'decisions': 4198, 'propagations': 7425473}
+type 17 clauses 184302 build 1.6778224339941517
+result 17 False elapsed 3.703771724991384 {'restarts': 73, 'conflicts': 1817, 'decisions': 3872, 'propagations': 8744549}
+type 18 clauses 184294 build 1.1257722779992037
+result 18 False elapsed 3.2587389730033465 {'restarts': 79, 'conflicts': 2214, 'decisions': 4133, 'propagations': 9239496}
+type 19 clauses 184278 build 1.4270225140062394
+result 19 False elapsed 2.5452440369990654 {'restarts': 48, 'conflicts': 1367, 'decisions': 2073, 'propagations': 5845060}
+type 20 clauses 184275 build 1.3477993820124539
+result 20 False elapsed 5.875110424007289 {'restarts': 96, 'conflicts': 3613, 'decisions': 5846, 'propagations': 16502718}
+type 21 clauses 184274 build 0.9806715799932135
+result 21 False elapsed 1.6568707809929037 {'restarts': 14, 'conflicts': 841, 'decisions': 1485, 'propagations': 3094119}
+type 22 clauses 184259 build 0.929630336991977
+result 22 False elapsed 2.024072699001408 {'restarts': 19, 'conflicts': 1377, 'decisions': 2029, 'propagations': 5521444}
+type 23 clauses 184290 build 1.2510427040106151
+result 23 False elapsed 2.2118756450072397 {'restarts': 40, 'conflicts': 1001, 'decisions': 1606, 'propagations': 4461297}
+type 24 clauses 184292 build 1.2648557869979413
+result 24 False elapsed 2.4079845279920846 {'restarts': 23, 'conflicts': 1356, 'decisions': 1746, 'propagations': 5968559}
+type 25 clauses 184271 build 1.0736345650075236
+result 25 False elapsed 2.2598447170021245 {'restarts': 19, 'conflicts': 1239, 'decisions': 1769, 'propagations': 5818992}
+type 26 clauses 184384 build 1.0033348050055793
+result 26 False elapsed 7.865303996994044 {'restarts': 384, 'conflicts': 10062, 'decisions': 19743, 'propagations': 33241762}
+type 27 clauses 184352 build 1.2715346659970237
+result 27 False elapsed 2.8990904849924846 {'restarts': 87, 'conflicts': 1650, 'decisions': 3347, 'propagations': 8338696}
+type 28 clauses 184352 build 1.0385122279985808
+result 28 False elapsed 2.504835440995521 {'restarts': 34, 'conflicts': 1721, 'decisions': 3439, 'propagations': 8125635}
+type 29 clauses 184344 build 1.400271692997194
+result 29 False elapsed 3.046067817005678 {'restarts': 66, 'conflicts': 2119, 'decisions': 3578, 'propagations': 8965616}
+type 30 clauses 184303 build 1.3941987220023293
+result 30 False elapsed 2.6748551390046487 {'restarts': 31, 'conflicts': 1094, 'decisions': 1817, 'propagations': 4434683}
+type 31 clauses 184344 build 1.178506058990024
+result 31 False elapsed 2.633331946999533 {'restarts': 94, 'conflicts': 1814, 'decisions': 3590, 'propagations': 7366990}
+type 32 clauses 184328 build 1.283055459993193
+result 32 False elapsed 2.407389868996688 {'restarts': 32, 'conflicts': 1279, 'decisions': 2515, 'propagations': 5116797}
+type 33 clauses 184299 build 1.043163515991182
+result 33 False elapsed 2.0833856940007536 {'restarts': 32, 'conflicts': 1499, 'decisions': 2954, 'propagations': 6091179}
+type 34 clauses 184303 build 0.9671431269962341
+result 34 False elapsed 2.241225186007796 {'restarts': 26, 'conflicts': 1277, 'decisions': 1970, 'propagations': 5629694}
+type 35 clauses 184309 build 0.9625146350008436
+result 35 False elapsed 1.9435547050088644 {'restarts': 25, 'conflicts': 1127, 'decisions': 1879, 'propagations': 4519558}
+type 36 clauses 184325 build 1.3442930189921753
+result 36 False elapsed 3.2494967179954983 {'restarts': 119, 'conflicts': 2449, 'decisions': 4276, 'propagations': 10162748}
+type 37 clauses 184352 build 1.1198643459938467

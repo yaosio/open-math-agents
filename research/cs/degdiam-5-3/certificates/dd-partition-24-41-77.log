@@ -1,0 +1,11 @@
+drop (24, 41) bins 1575 forced pairs 224664 excluded 243241 clauses 416875 build 2.056998731000931
+partition 1 sizes {5: 3, 4: 7, 3: 3, 2: 1}
+n 77 core 58 outer vars 171 missing base pairs 533 forced outer 0 term vars 31570 clauses 94449 build seconds 0.686308165997616 DNF size histogram Counter({18: 257, 274: 48, 5: 39, 6: 33, 290: 28, 32: 26, 31: 19, 2: 17, 258: 17, 259: 12, 34: 10, 244: 10, 33: 9, 4: 7, 230: 1})
+partition fail exact 1 elapsed 1.116831297011231
+partition 2 sizes {5: 4, 4: 6, 3: 3}
+n 77 core 58 outer vars 171 missing base pairs 565 forced outer 1 term vars 33073 clauses 98930 build seconds 1.1615158729982795 DNF size histogram Counter({18: 288, 274: 59, 5: 57, 290: 34, 6: 20, 2: 19, 32: 19, 31: 19, 258: 13, 34: 10, 259: 10, 33: 9, 244: 4, 4: 3, 1: 1})
+partition fail exact 2 elapsed 2.423090634998516
+partition 3 sizes {5: 4, 4: 6, 3: 3, 1: 1}
+n 77 core 58 outer vars 171 missing base pairs 545 forced outer 0 term vars 31861 clauses 95287 build seconds 0.7813635790080298 DNF size histogram Counter({18: 266, 274: 58, 5: 48, 32: 27, 6: 26, 259: 21, 290: 21, 31: 19, 2: 16, 34: 10, 258: 10, 33: 9, 4: 7, 244: 7})
+partition fail exact 3 elapsed 3.3406284890079405
+CAP 3 seconds 3.377003417001106

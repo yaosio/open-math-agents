@@ -1,0 +1,32 @@
+drop (30,) bins 698 forced pairs 61562 excluded 66934 clauses 136155 build 0.223842428997159
+partition 1 sizes {4: 6, 5: 4, 3: 3}
+n 78 core 59 outer vars 171 missing base pairs 547 forced outer 0 term vars 33306 clauses 99737 build seconds 0.9223258629936026 DNF size histogram Counter({18: 301, 5: 62, 290: 57, 274: 41, 31: 18, 33: 14, 6: 12, 32: 10, 259: 7, 242: 7, 2: 6, 258: 6, 4: 4, 244: 2})
+partition fail exact 1 elapsed 1.1716994650050765
+partition 2 sizes {4: 6, 5: 4, 3: 3}
+n 78 core 59 outer vars 171 missing base pairs 548 forced outer 0 term vars 33274 clauses 99643 build seconds 0.9000056609947933 DNF size histogram Counter({18: 301, 5: 62, 290: 57, 274: 39, 31: 19, 33: 14, 6: 12, 32: 9, 259: 8, 242: 7, 258: 7, 2: 6, 4: 5, 244: 2})
+partition fail exact 2 elapsed 2.280041682999581
+partition 3 sizes {4: 7, 5: 3, 3: 3}
+n 78 core 59 outer vars 171 missing base pairs 555 forced outer 0 term vars 34053 clauses 102008 build seconds 1.012286207987927 DNF size histogram Counter({18: 311, 5: 62, 290: 57, 274: 48, 33: 16, 6: 12, 32: 10, 31: 10, 259: 10, 2: 8, 258: 7, 4: 4})
+partition fail exact 3 elapsed 3.4676775830012048
+partition 4 sizes {4: 6, 5: 4, 3: 3}
+n 78 core 59 outer vars 171 missing base pairs 551 forced outer 0 term vars 33535 clauses 100393 build seconds 1.036528269003611 DNF size histogram Counter({18: 300, 5: 62, 274: 52, 290: 49, 32: 19, 33: 16, 259: 13, 6: 12, 31: 10, 2: 7, 242: 7, 4: 4})
+partition fail exact 4 elapsed 4.6216496209963225
+partition 5 sizes {4: 8, 5: 3, 3: 2}
+n 78 core 59 outer vars 171 missing base pairs 549 forced outer 0 term vars 33796 clauses 101220 build seconds 1.1906022509938339 DNF size histogram Counter({18: 299, 5: 60, 274: 56, 290: 49, 31: 18, 33: 16, 6: 12, 32: 10, 259: 10, 2: 7, 242: 7, 4: 5})
+partition fail exact 5 elapsed 5.942815065005561
+partition 6 sizes {4: 8, 5: 3, 3: 2}
+n 78 core 59 outer vars 171 missing base pairs 548 forced outer 0 term vars 33796 clauses 101219 build seconds 0.9776433139923029 DNF size histogram Counter({18: 299, 5: 60, 274: 56, 290: 49, 31: 18, 33: 16, 6: 12, 32: 10, 259: 10, 2: 7, 242: 7, 4: 4})
+partition fail exact 6 elapsed 7.042219804003253
+partition 7 sizes {4: 7, 5: 3, 3: 3, 1: 1}
+n 78 core 59 outer vars 171 missing base pairs 534 forced outer 0 term vars 32673 clauses 97854 build seconds 1.124251956003718 DNF size histogram Counter({18: 292, 5: 58, 274: 51, 290: 46, 31: 18, 259: 15, 33: 14, 6: 12, 32: 10, 2: 7, 242: 6, 4: 5})
+partition fail exact 7 elapsed 8.28308133300743
+partition 8 sizes {4: 8, 5: 3, 3: 2}
+n 78 core 59 outer vars 171 missing base pairs 550 forced outer 0 term vars 33572 clauses 100549 build seconds 0.9030107559956377 DNF size histogram Counter({18: 299, 5: 62, 274: 56, 290: 49, 31: 18, 33: 16, 6: 12, 32: 10, 259: 10, 2: 7, 242: 6, 4: 5})
+partition fail exact 8 elapsed 9.299980369003606
+partition 9 sizes {4: 8, 3: 3, 5: 2}
+n 78 core 59 outer vars 171 missing base pairs 578 forced outer 7 term vars 34776 clauses 104189 build seconds 1.0240231579955434 DNF size histogram Counter({18: 323, 5: 77, 290: 68, 274: 54, 31: 20, 2: 13, 1: 11, 32: 10, 4: 1, 259: 1})
+partition fail exact 9 elapsed 10.436668228008784
+partition 10 sizes {4: 8, 1: 1, 3: 3, 5: 2}
+n 78 core 59 outer vars 171 missing base pairs 560 forced outer 3 term vars 33753 clauses 101111 build seconds 1.126042738003889 DNF size histogram Counter({18: 302, 5: 67, 274: 63, 290: 47, 31: 20, 2: 16, 259: 11, 32: 10, 33: 9, 6: 6, 1: 5, 4: 4})
+partition fail exact 10 elapsed 11.675808686995879
+CAP 10 seconds 11.688005610005348

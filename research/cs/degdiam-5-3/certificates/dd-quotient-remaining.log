@@ -1,0 +1,7 @@
+type 37 clauses 129464 build 0.2640134639950702
+result 37 False elapsed 7.709149988004356 {'restarts': 273, 'conflicts': 14671, 'decisions': 25927, 'propagations': 46374646}
+type 38 clauses 129290 build 0.7413774190063123
+result 38 False elapsed 3.415382176011917 {'restarts': 149, 'conflicts': 5116, 'decisions': 9010, 'propagations': 17767650}
+type 39 clauses 129072 build 0.5549172710016137
+result 39 False elapsed 9.615934531990206 {'restarts': 344, 'conflicts': 16728, 'decisions': 27989, 'propagations': 59123957}
+type 40 clauses 129440 build 0.84358994300419

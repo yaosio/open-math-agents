@@ -1,0 +1,6 @@
+structural 0 True 20832 0.15052873801323585
+independent BFS satisfied forced pair families; total missing 352
+structural 1 False 21024 0.21611728200514335
+structural 103 True 21416 0.05291693900653627
+independent BFS satisfied forced pair families; total missing 301
+structural 50 False 21467 0.13458870399335865
