@@ -1,0 +1,27 @@
+pairs 2000 strongskip 504 eligible 1824951 secs 0.241851
+pairs 4000 strongskip 1104 eligible 3637260 secs 0.50497
+pairs 6000 strongskip 1610 eligible 5539430 secs 1.01603
+pairs 8000 strongskip 2332 eligible 7250149 secs 1.29324
+pairs 10000 strongskip 3192 eligible 8784133 secs 1.54764
+pairs 12000 strongskip 3835 eligible 10676189 secs 1.81472
+pairs 14000 strongskip 4476 eligible 12647553 secs 2.09542
+pairs 16000 strongskip 4945 eligible 14961434 secs 2.39247
+pairs 18000 strongskip 5510 eligible 17232767 secs 2.682
+pairs 20000 strongskip 6172 eligible 19394634 secs 3.34239
+pairs 22000 strongskip 6808 eligible 21630585 secs 3.75305
+pairs 24000 strongskip 7384 eligible 23719485 secs 4.05269
+pairs 26000 strongskip 8015 eligible 25838483 secs 4.34203
+pairs 28000 strongskip 8444 eligible 28337979 secs 4.73053
+pairs 30000 strongskip 9047 eligible 30532961 secs 5.14682
+pairs 32000 strongskip 9735 eligible 32573491 secs 5.44728
+pairs 34000 strongskip 10407 eligible 34774638 secs 5.73993
+pairs 36000 strongskip 11086 eligible 36908491 secs 6.02159
+pairs 38000 strongskip 11888 eligible 38654496 secs 6.28519
+pairs 40000 strongskip 12623 eligible 40596191 secs 6.55226
+pairs 42000 strongskip 13214 eligible 42878109 secs 6.84737
+pairs 44000 strongskip 13720 eligible 45069466 secs 7.24632
+pairs 46000 strongskip 13728 eligible 45115770 secs 7.26702
+pairs 48000 strongskip 13739 eligible 45166341 secs 7.28567
+pairs 50000 strongskip 13752 eligible 45217406 secs 7.31326
+pairs 52000 strongskip 13782 eligible 45268767 secs 7.33219
+END pairs 52003 strongskip 13783 eligible 45268779 secs 7.33223

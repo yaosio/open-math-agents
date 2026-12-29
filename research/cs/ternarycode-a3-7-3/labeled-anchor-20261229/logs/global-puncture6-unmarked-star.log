@@ -1,0 +1,13 @@
+iteration 0 contraction 1 algebraicSeed 1 motifs 48 literalNew 48 core 13 new 3446 total 3446 contractionCount 1 elapsed 36.9359
+iteration 1 contraction 1 algebraicSeed 1 motifs 26 literalNew 25 core 8 new 2323 total 5769 contractionCount 2 elapsed 45.5865
+iteration 2 contraction 1 algebraicSeed 1 motifs 8 literalNew 8 core 18 new 1409 total 7178 contractionCount 3 elapsed 67.2951
+iteration 3 contraction 1 algebraicSeed 1 motifs 37 literalNew 37 core 10 new 2885 total 10063 contractionCount 4 elapsed 97.8068
+iteration 4 contraction 1 algebraicSeed 1 motifs 14 literalNew 14 core 18 new 1713 total 11776 contractionCount 5 elapsed 119.137
+iteration 5 contraction 1 algebraicSeed 1 motifs 23 literalNew 23 core 20 new 2171 total 13947 contractionCount 6 elapsed 128.532
+iteration 6 contraction 1 algebraicSeed 1 motifs 34 literalNew 34 core 13 new 2734 total 16681 contractionCount 7 elapsed 144.121
+iteration 7 contraction 1 algebraicSeed 1 motifs 31 literalNew 31 core 9 new 2579 total 19260 contractionCount 8 elapsed 175.494
+iteration 8 contraction 1 algebraicSeed 1 motifs 17 literalNew 17 core 24 new 1868 total 21128 contractionCount 9 elapsed 208.023
+iteration 9 contraction 1 algebraicSeed 1 motifs 12 literalNew 12 core 17 new 1611 total 22739 contractionCount 10 elapsed 213.705
+iteration 10 contraction 1 algebraicSeed 1 motifs 43 literalNew 43 core 19 new 3186 total 25925 contractionCount 11 elapsed 232.397
+iteration 11 contraction 1 algebraicSeed 1 motifs 13 literalNew 13 core 14 new 1662 total 27587 contractionCount 12 elapsed 261.85
+iteration 12 contraction 1 algebraicSeed 1 motifs 9 literalNew 9 core 13 new 1458 total 29045 contractionCount 13 elapsed 264.853

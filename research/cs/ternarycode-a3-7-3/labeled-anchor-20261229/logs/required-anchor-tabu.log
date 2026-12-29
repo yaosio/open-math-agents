@@ -1,0 +1,76 @@
+global best defects 46 anchor 4011 step 2
+global best defects 44 anchor 4011 step 3
+global best defects 42 anchor 4011 step 5
+global best defects 41 anchor 4011 step 6
+global best defects 40 anchor 4011 step 7
+global best defects 39 anchor 4011 step 8
+global best defects 38 anchor 4011 step 13
+global best defects 37 anchor 4011 step 17
+global best defects 36 anchor 4011 step 27
+global best defects 35 anchor 4011 step 53
+global best defects 34 anchor 4011 step 79
+global best defects 33 anchor 4011 step 93
+global best defects 32 anchor 4011 step 117
+global best defects 31 anchor 4011 step 119
+global best defects 30 anchor 4011 step 122
+global best defects 29 anchor 4011 step 169
+global best defects 28 anchor 4011 step 172
+global best defects 27 anchor 4011 step 174
+global best defects 26 anchor 4011 step 175
+global best defects 25 anchor 4011 step 249
+global best defects 24 anchor 4011 step 253
+global best defects 23 anchor 4011 step 328
+global best defects 22 anchor 4011 step 378
+global best defects 21 anchor 4011 step 466
+global best defects 20 anchor 4011 step 475
+global best defects 19 anchor 4011 step 480
+global best defects 18 anchor 4011 step 990
+global best defects 17 anchor 4011 step 1301
+global best defects 16 anchor 4011 step 1304
+global best defects 15 anchor 4011 step 1981
+global best defects 14 anchor 4011 step 1997
+global best defects 13 anchor 4011 step 2019
+global best defects 12 anchor 4011 step 2021
+global best defects 11 anchor 4011 step 4085
+global best defects 10 anchor 4011 step 4172
+global best defects 9 anchor 4011 step 124576
+global best defects 8 anchor 4011 step 124584
+global best defects 7 anchor 4011 step 124763
+global best defects 6 anchor 4011 step 144861
+anchor 4011 first greedy 66 best defects 6 steps 251047 eligible 1596
+anchor 2202 first greedy 67 best defects 9 steps 275915 eligible 1595
+anchor 3304 first greedy 72 best defects 6 steps 278170 eligible 1595
+global best defects 5 anchor 3841 step 139869
+anchor 3841 first greedy 67 best defects 5 steps 270369 eligible 1595
+anchor 1339 first greedy 70 best defects 9 steps 256772 eligible 1594
+anchor 2004 first greedy 67 best defects 9 steps 199062 eligible 1594
+anchor 3454 first greedy 69 best defects 11 steps 189137 eligible 1594
+anchor 3902 first greedy 70 best defects 10 steps 282345 eligible 1594
+anchor 1060 first greedy 63 best defects 8 steps 242231 eligible 1593
+anchor 1866 first greedy 70 best defects 9 steps 139434 eligible 1593
+anchor 1964 first greedy 67 best defects 8 steps 296129 eligible 1593
+anchor 4042 first greedy 68 best defects 10 steps 255342 eligible 1593
+anchor 46 first greedy 71 best defects 8 steps 235257 eligible 1580
+anchor 386 first greedy 70 best defects 10 steps 253729 eligible 1577
+anchor 3765 first greedy 67 best defects 8 steps 218117 eligible 1582
+anchor 3972 first greedy 67 best defects 11 steps 221126 eligible 1575
+anchor 47 first greedy 70 best defects 9 steps 245866 eligible 1581
+anchor 4106 first greedy 63 best defects 10 steps 275891 eligible 1564
+anchor 2081 first greedy 68 best defects 9 steps 300620 eligible 1571
+anchor 3331 first greedy 66 best defects 8 steps 296718 eligible 1584
+anchor 1063 first greedy 68 best defects 10 steps 280904 eligible 1588
+anchor 1486 first greedy 69 best defects 9 steps 224841 eligible 1573
+anchor 1698 first greedy 71 best defects 8 steps 166268 eligible 1574
+anchor 2459 first greedy 69 best defects 11 steps 225124 eligible 1582
+anchor 1266 first greedy 68 best defects 9 steps 231715 eligible 1585
+anchor 2641 first greedy 70 best defects 10 steps 246146 eligible 1582
+anchor 2328 first greedy 64 best defects 7 steps 218655 eligible 1580
+anchor 1832 first greedy 66 best defects 10 steps 256004 eligible 1579
+anchor 2391 first greedy 69 best defects 7 steps 274150 eligible 1579
+anchor 647 first greedy 69 best defects 8 steps 241461 eligible 1577
+anchor 2522 first greedy 67 best defects 9 steps 224676 eligible 1577
+global best defects 4 anchor 458 step 193641
+global best defects 3 anchor 458 step 194172
+global best defects 2 anchor 458 step 195323
+global best defects 1 anchor 458 step 195371
+anchor 458 first greedy 68 best defects 1 steps 244502 eligible 1576

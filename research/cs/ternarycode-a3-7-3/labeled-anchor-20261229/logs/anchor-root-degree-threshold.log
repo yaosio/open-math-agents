@@ -1,0 +1,18 @@
+anchors 1 eliminated 0 capped 0 nodes 0 secs 4.4087e-05
+anchors 251 eliminated 0 capped 0 nodes 0 secs 0.00524717
+anchors 501 eliminated 0 capped 0 nodes 0 secs 0.00720542
+anchors 751 eliminated 0 capped 0 nodes 0 secs 0.0123147
+anchors 1001 eliminated 0 capped 0 nodes 0 secs 0.0141633
+anchors 1251 eliminated 0 capped 0 nodes 0 secs 0.0165082
+anchors 1501 eliminated 0 capped 0 nodes 0 secs 0.018308
+anchors 1751 eliminated 0 capped 0 nodes 0 secs 0.0201572
+anchors 2001 eliminated 0 capped 0 nodes 0 secs 0.0220154
+anchors 2251 eliminated 0 capped 0 nodes 0 secs 0.0238532
+anchors 2501 eliminated 0 capped 0 nodes 0 secs 0.0257074
+anchors 2751 eliminated 0 capped 0 nodes 0 secs 0.0275525
+anchors 3001 eliminated 0 capped 0 nodes 0 secs 0.029392
+anchors 3251 eliminated 0 capped 0 nodes 0 secs 0.0311941
+anchors 3501 eliminated 0 capped 0 nodes 0 secs 0.0330175
+anchors 3751 eliminated 0 capped 0 nodes 0 secs 0.0348398
+anchors 4001 eliminated 0 capped 0 nodes 0 secs 0.036747
+END anchors 4232 eliminated 0 capped 0 maxPool 135 nodes 0 secs 0.038457 hist 24:130 25:1224 26:2242 27:320 28:316

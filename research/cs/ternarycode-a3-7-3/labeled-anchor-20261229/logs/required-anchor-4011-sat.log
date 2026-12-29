@@ -1,0 +1,16 @@
+c --- [ banner ] -------------------------------------------------------------
+c 
+c CaDiCaL SAT Solver
+c Copyright (c) 2016-2024
+c A. Biere, M. Fleury, N. Froleyks, K. Fazekas, F. Pollitt, T. Faller
+... progress omitted ...
+c 
+c --- [ resources ] ----------------------------------------------------------
+c 
+c total process time since initialization:        29.88    seconds
+c total real time since initialization:           30.06    seconds
+c maximum resident set size of process:           36.46    MB
+c 
+c --- [ shutting down ] ------------------------------------------------------
+c 
+c exit 0

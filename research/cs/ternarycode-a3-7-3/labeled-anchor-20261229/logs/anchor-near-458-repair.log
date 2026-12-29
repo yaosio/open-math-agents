@@ -1,0 +1,11 @@
+radius 1 UNSAT n 0 kernel 0 nodes 1 missing 0 forced 0 coverprune 0 cache 0 seconds 8.4697e-05
+radius 2 UNSAT n 11 kernel 0 nodes 1 missing 0 forced 0 coverprune 0 cache 0 seconds 4e-05
+radius 3 UNSAT n 81 kernel 5 nodes 2 missing 0 forced 0 coverprune 0 cache 0 seconds 5.3921e-05
+radius 4 UNSAT n 284 kernel 22 nodes 27 missing 15 forced 10 coverprune 0 cache 12 seconds 7.7807e-05
+radius 5 UNSAT n 849 kernel 119 nodes 340 missing 233 forced 99 coverprune 0 cache 222 seconds 0.000816717
+radius 6 UNSAT n 1737 kernel 357 nodes 1953 missing 1484 forced 436 coverprune 0 cache 1391 seconds 0.0053964
+radius 7 UNSAT n 2016 kernel 894 nodes 9163 missing 7814 forced 1266 coverprune 0 cache 7870 seconds 0.0679731
+radius 8 UNSAT n 2087 kernel 1699 nodes 42347 missing 37265 forced 4852 coverprune 0 cache 37270 seconds 0.398066
+radius 9 UNSAT n 2087 kernel 2003 nodes 128022 missing 29880 forced 14815 coverprune 0 cavities 112369 hits 29638 cavitynodes 112619 cache 112369 seconds 0.448529
+radius 10 UNSAT n 2087 kernel 2080 nodes 395657 missing 89337 forced 50162 coverprune 0 cavities 333457 hits 95159 cavitynodes 334249 cache 333457 seconds 1.75398
+radius 11 UNSAT n 2087 kernel 2087 nodes 1323627 missing 295803 forced 167397 coverprune 0 cavities 1073847 hits 331575 cavitynodes 1075454 cache 1073847 seconds 6.86863
