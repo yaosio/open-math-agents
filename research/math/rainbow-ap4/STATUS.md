@@ -17,3 +17,6 @@ Target: https://lefttosolve.com/p/opg-rainbow-ap-4-in-an-almost-equinumerous-col
 
 ## Prior work and scope
 Cameron–Jungić–Radoičić (2007), DOI 10.1007/s00373-007-0723-2; Jana–Das arXiv:2502.01086; prior LTS notes on finite-geometry counterexamples, periodic lifts, and local linear programming. Those examples do not prove the original assertion over all sufficiently large primes. The present interval and uniformity criteria leave intermediate/nonaligned structure unresolved. No arbitrary finite verification campaign is proposed.
+
+## Remaining obstruction after additional attacks
+A single fixed interval color with arbitrary second class gave connected completion graphs on every balanced-small-class choice tested at p=17,23,29 (715, 8,568, 170,544 arrangements respectively) and an oversized component in every first 200,001 arrangements at p=31, but this is evidence only, not a uniform proof. The local three-color pair-marginal relaxation remains feasible through 14 positions (stronger triple/quad law relaxation feasible at 8, unknown at 10 within a 60s cap). These directions do not yet yield a general theorem. The surviving arbitrary colorings can have all four individual indicators U³-structured, and every pairing must fail the relative uniformity criterion; moving from inverse-structure information to an unconditional 4-AP is the unresolved global step.

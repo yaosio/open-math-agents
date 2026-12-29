@@ -1,0 +1,5 @@
+p=17 all 715 cases largest component 9
+p=23 all 8568 cases largest component 13
+p=29 all 170544 cases largest component 15
+p=31 first 200001 cases: largest 17 in 199993, largest 16 in 8 (not complete)
+All q-size A,B; A=[0,q). Exploratory only.
