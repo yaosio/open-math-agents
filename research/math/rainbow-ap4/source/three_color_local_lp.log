@@ -1,0 +1,6 @@
+n=6 patterns 159 feasible
+n=8 patterns 918 feasible
+n=10 patterns 5276 feasible
+n=12 patterns 29226 feasible
+n=14 patterns 152113 feasible
+HiGHS reported optimal feasibility for unconstrained affine-window pair marginal relaxation; floating diagnostic only.

@@ -1,0 +1,3 @@
+n=8 patterns 918 constraints (2047,918) nnz250139: feasible.
+n=10 patterns 5276 constraints (6691,5276) nnz4113111: timeout/unknown (not proof of infeasibility).
+This stronger relaxation additionally imposes affine-equivalent triple and quadruple marginals and exact pair marginals.
