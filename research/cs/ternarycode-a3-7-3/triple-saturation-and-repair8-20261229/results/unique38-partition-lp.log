@@ -1,0 +1,6 @@
+coord 1 bounds [Fraction(3249377, 125000), Fraction(13867051, 500000), Fraction(13077273, 500000)] floors [25, 27, 26] sum 78 elapsed 0.17217722900022636
+coord 2 bounds [Fraction(13077273, 500000), Fraction(3249377, 125000), Fraction(13867051, 500000)] floors [26, 25, 27] sum 78 elapsed 0.34073603299839306
+coord 3 bounds [Fraction(28666627, 1000000), Fraction(26334937, 1000000), Fraction(26334937, 1000000)] floors [28, 26, 26] sum 80 elapsed 0.4815086640010122
+coord 4 bounds [Fraction(28666621, 1000000), Fraction(5266987, 200000), Fraction(5266987, 200000)] floors [28, 26, 26] sum 80 elapsed 0.6286452089989325
+coord 5 bounds [Fraction(3249377, 125000), Fraction(13867051, 500000), Fraction(26154547, 1000000)] floors [25, 27, 26] sum 78 elapsed 0.7763785460010695
+coord 6 bounds [Fraction(13867051, 500000), Fraction(26154547, 1000000), Fraction(3249377, 125000)] floors [27, 26, 25] sum 78 elapsed 0.9046322369977133

@@ -1,0 +1,24 @@
+dual coefficients [Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)] exact E3 bound 179900/243 740.3292181069959 integer lower 741
+['0000000', '1110000', '1201000', '2100100'] eligible non-anchor 1849
+['0000000', '1210000', '2120000', '1101000'] eligible non-anchor 1849
+0 master 0.126 sign 0.017 core 16 -> 15 cert 0.125 global False new 8 total 8
+1 master 0.096 sign 0.036 core 20 -> 17 cert 0.255 global False new 8 total 16
+2 master 0.128 sign 0.041 core 25 -> 19 cert 0.175 global False new 8 total 24
+3 master 0.143 sign 0.036 core 24 -> 21 cert 0.179 global False new 8 total 32
+4 master 0.203 sign 0.002 core 11 -> 11 cert 0.084 global False new 4 total 36
+5 master 0.185 sign 0.003 core 14 -> 13 cert 0.141 global False new 4 total 40
+6 master 0.58 sign 0.0 core 5 -> 5 cert 0.075 global False new 1 total 41
+7 master 0.224 sign 0.002 core 15 -> 15 cert 0.074 global False new 8 total 49
+8 master 0.144 sign 0.115 core 29 -> 26 cert 0.098 global False new 8 total 57
+9 master 0.193 sign 0.001 core 7 -> 7 cert 0.081 global False new 1 total 58
+10 master 0.446 sign 0.125 core 27 -> 18 cert 0.212 global False new 8 total 66
+11 master 0.368 sign 0.006 core 41 -> 33 cert 0.141 global False new 8 total 74
+12 master 0.654 sign 0.004 core 11 -> 10 cert 0.179 global False new 4 total 78
+13 master 0.221 sign 0.006 core 24 -> 19 cert 0.15 global False new 8 total 86
+14 master 0.143 sign 0.004 core 28 -> 20 cert 0.131 global False new 4 total 90
+15 master 0.67 sign 0.002 core 6 -> 6 cert 0.089 global False new 4 total 94
+16 master 0.28 sign 0.004 core 14 -> 14 cert 0.176 global False new 8 total 102
+17 master 0.304 sign 0.0 core 7 -> 7 cert 0.684 global False new 1 total 103
+18 master 0.685 sign 0.004 core 11 -> 11 cert 0.127 global False new 4 total 107
+19 master 0.388 sign 0.01 core 32 -> 28 cert 0.264 global False new 8 total 115
+total 20 20.00333039999896

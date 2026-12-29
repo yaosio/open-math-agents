@@ -1,0 +1,19 @@
+0 vertices 15 -> 11 constraints 50 -> 31
+1 vertices 17 -> 13 constraints 53 -> 37
+2 vertices 19 -> 15 constraints 68 -> 47
+3 vertices 21 -> 17 constraints 75 -> 50
+4 vertices 11 -> 10 constraints 39 -> 31
+6 vertices 16 -> 16 constraints 62 -> 54
+8 vertices 16 -> 13 constraints 65 -> 46
+9 vertices 23 -> 22 constraints 91 -> 72
+10 vertices 16 -> 12 constraints 60 -> 37
+14 vertices 26 -> 26 constraints 127 -> 93
+18 vertices 28 -> 27 constraints 145 -> 109
+20 vertices 23 -> 22 constraints 115 -> 84
+21 vertices 18 -> 18 constraints 68 -> 56
+25 vertices 18 -> 15 constraints 79 -> 49
+26 vertices 18 -> 14 constraints 73 -> 44
+30 vertices 14 -> 13 constraints 44 -> 35
+31 vertices 18 -> 18 constraints 67 -> 56
+33 vertices 15 -> 14 constraints 62 -> 45
+total 18 seconds 10.06455026599724

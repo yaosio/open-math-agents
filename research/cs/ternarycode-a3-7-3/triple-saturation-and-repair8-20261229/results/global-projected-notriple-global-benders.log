@@ -1,0 +1,44 @@
+dual coefficients [Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)] exact E3 bound 179900/243 740.3292181069959 integer lower 741
+['0000000', '1110000', '1201000', '2100100'] eligible non-anchor 1849
+['0000000', '1210000', '2120000', '1101000'] eligible non-anchor 1849
+0 master 0.181 sign 0.025 core 16 -> 15 cert 0.01 global True new 20000 total 20000
+1 master 0.129 sign 0.048 core 20 -> 17 cert 0.008 global True new 20001 total 40001
+2 master 0.097 sign 0.031 core 25 -> 19 cert 0.012 global True new 20000 total 60001
+3 master 0.116 sign 0.035 core 24 -> 21 cert 0.044 global True new 20001 total 80002
+4 master 0.205 sign 0.002 core 11 -> 11 cert 0.007 global True new 20001 total 100003
+5 master 0.204 sign 0.001 core 10 -> 10 cert 0.136 global False new 4 total 100007
+6 master 0.365 sign 0.002 core 21 -> 16 cert 0.004 global True new 20000 total 120007
+7 master 0.138 sign 0.0 core 5 -> 5 cert 0.067 global False new 1 total 120008
+8 master 0.195 sign 0.002 core 22 -> 16 cert 0.004 global True new 20000 total 140008
+9 master 0.117 sign 0.021 core 24 -> 23 cert 0.015 global True new 20000 total 160008
+10 master 0.123 sign 0.005 core 22 -> 16 cert 0.011 global True new 20001 total 180009
+11 master 0.126 sign 0.002 core 22 -> 17 cert 0.127 global False new 8 total 180017
+12 master 0.153 sign 0.002 core 19 -> 18 cert 0.09 global False new 8 total 180025
+13 master 0.248 sign 0.036 core 22 -> 21 cert 0.159 global False new 8 total 180033
+14 master 0.607 sign 0.003 core 27 -> 26 cert 0.007 global True new 20000 total 200033
+15 master 0.407 sign 0.002 core 18 -> 15 cert 0.087 global False new 8 total 200041
+16 master 0.177 sign 0.009 core 38 -> 28 cert 0.199 global False new 8 total 200049
+17 master 0.211 sign 0.03 core 33 -> 31 cert 0.093 global False new 8 total 200057
+18 master 0.213 sign 0.001 core 31 -> 28 cert 0.028 global True new 20001 total 220058
+19 master 0.179 sign 0.001 core 26 -> 25 cert 0.105 global False new 8 total 220066
+20 master 0.212 sign 0.003 core 24 -> 23 cert 0.016 global True new 20000 total 240066
+21 master 1.025 sign 0.007 core 19 -> 18 cert 0.023 global True new 20000 total 260066
+22 master 0.4 sign 0.001 core 10 -> 10 cert 0.582 global False new 1 total 260067
+23 master 0.389 sign 0.003 core 13 -> 12 cert 0.092 global False new 4 total 260071
+24 master 1.309 sign 0.02 core 36 -> 30 cert 0.162 global False new 8 total 260079
+25 master 0.203 sign 0.01 core 40 -> 18 cert 0.008 global True new 20001 total 280080
+26 master 0.392 sign 0.01 core 24 -> 18 cert 0.054 global True new 20001 total 300081
+27 master 0.284 sign 0.003 core 24 -> 23 cert 0.156 global False new 8 total 300089
+28 master 0.504 sign 0.006 core 14 -> 14 cert 0.115 global False new 4 total 300093
+29 master 0.136 sign 0.001 core 14 -> 14 cert 0.068 global False new 4 total 300097
+30 master 0.994 sign 0.009 core 14 -> 14 cert 0.079 global True new 20001 total 320098
+31 master 0.248 sign 0.025 core 18 -> 18 cert 0.007 global True new 20000 total 340098
+32 master 0.276 sign 0.01 core 24 -> 19 cert 0.109 global False new 8 total 340106
+33 master 0.207 sign 0.005 core 27 -> 15 cert 0.006 global True new 20000 total 360106
+34 master 0.195 sign 0.014 core 37 -> 33 cert 0.19 global False new 8 total 360114
+35 master 0.14 sign 0.001 core 13 -> 13 cert 0.126 global False new 4 total 360118
+36 master 0.138 sign 0.007 core 33 -> 26 cert 0.106 global False new 8 total 360126
+37 master 0.193 sign 0.002 core 28 -> 24 cert 0.079 global False new 8 total 360134
+38 master 0.359 sign 0.011 core 31 -> 25 cert 0.128 global False new 8 total 360142
+39 master 0.123 sign 0.001 core 25 -> 23 cert 0.08 global False new 8 total 360150
+total 40 47.687821576000715

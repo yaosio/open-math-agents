@@ -1,0 +1,4 @@
+vertices 470 max cliques 3360 rows 4361
+exact LP upper 1776871/25000 71.07484 seconds 1.1435624780024227
+MILP 1 value -53.99999999999524 bound -70.0
+code size 92
