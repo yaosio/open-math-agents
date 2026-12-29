@@ -1,0 +1,4 @@
+orbseed-1.txt coords (4, 5, 6) blocker count histogram [  0 135  24 432 852 540 204]
+orbseed-2.txt coords (4, 5, 6) blocker count histogram [   0  135   36  342 1008  450  216]
+orbseed-3.txt coords (2, 3, 6) blocker count histogram [  0 135   0 594 576 702 180]
+all 18 classes 2 seconds 1.299157228997501

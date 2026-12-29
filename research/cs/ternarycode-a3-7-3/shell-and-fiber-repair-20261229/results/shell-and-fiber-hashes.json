@@ -1,0 +1,22 @@
+{
+  "shell-augment-center-orbits.json": {
+    "bytes": 143766,
+    "sha256": "69c0b05f188055a431cd00dd955ba903cdba967d9676a99f69631c39525acc29"
+  },
+  "shell-augment-lp-orbits-manifest.json": {
+    "bytes": 649163,
+    "sha256": "4321f10bdd7814d1a4e3883a67483d7f230a9cc75fb19370e697a2c209e3a717"
+  },
+  "triple-moment-block-no-cuts.json": {
+    "bytes": 7095633,
+    "sha256": "517836c7d8dbcd57a360d9a0bd4b6b7530490a16cdbf3259a8bba61808fe3eac"
+  },
+  "full-fiber-repair5-manifest.json": {
+    "bytes": 2704,
+    "sha256": "2db4926d24fffc174a8d55617f70d0a85eeab8b221ea33345cf214caa3ef1541"
+  },
+  "full-fiber-capacity7-export.log": {
+    "bytes": 452,
+    "sha256": "38a6c926a222e1f6eda4e2f01233ef533f0422d4d16068c16a90a41014bede38"
+  }
+}

@@ -1,0 +1,9 @@
+orbseed-1.txt coords (4, 5, 6) blocker count histogram [  0 135  24 432 852 540 204]
+prepared orbseed-1.txt 4 mask count 40920 candidate words 1443 time 1.5693910400004825
+orbseed-1.txt 4 all removals 40920 pool pass 20218 tail cap pass 0 color pass 0 nodes 0 maxpool 48 seconds 1.7519146369995724
+orbseed-2.txt coords (4, 5, 6) blocker count histogram [   0  135   36  342 1008  450  216]
+prepared orbseed-2.txt 4 mask count 40920 candidate words 1521 time 1.0056266089995916
+orbseed-2.txt 4 all removals 40920 pool pass 17952 tail cap pass 0 color pass 0 nodes 0 maxpool 48 seconds 1.2618173379996733
+orbseed-3.txt coords (2, 3, 6) blocker count histogram [  0 135   0 594 576 702 180]
+prepared orbseed-3.txt 4 mask count 40920 candidate words 1305 time 1.3390973710011167
+orbseed-3.txt 4 all removals 40920 pool pass 17643 tail cap pass 0 color pass 0 nodes 0 maxpool 48 seconds 1.6321446479996666

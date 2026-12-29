@@ -1,0 +1,2 @@
+4 1 vars 9762 rows 17747 3996
+stop 0 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)

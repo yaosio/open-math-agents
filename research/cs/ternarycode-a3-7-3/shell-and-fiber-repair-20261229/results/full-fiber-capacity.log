@@ -1,0 +1,36 @@
+/tmp/a373-fiber-seed-orbseed-1.txt
+k 4 removals 40920 masks 681,617,0 maxcap 12 surviving 0 sec 0.00950203
+8:37332 9:2116 10:1448 12:24 
+/tmp/a373-fiber-seed-orbseed-2.txt
+k 4 removals 40920 masks 477,513,0 maxcap 12 surviving 0 sec 0.00437176
+8:39360 10:1536 12:24 
+/tmp/a373-fiber-seed-orbseed-3.txt
+k 4 removals 40920 masks 423,423,0 maxcap 12 surviving 0 sec 0.00417993
+8:38040 10:2856 12:24 
+/tmp/a373-fiber-seed-orbseed-1.txt
+k 5 removals 237336 masks 969,1571,711 maxcap 19 surviving 6 sec 0.06332
+11:187310 12:26284 13:21960 14:688 15:1088 19:6 
+/tmp/a373-fiber-seed-orbseed-2.txt
+k 5 removals 237336 masks 627,1059,669 maxcap 19 surviving 6 sec 0.244492
+11:213444 13:22812 15:1074 19:6 
+/tmp/a373-fiber-seed-orbseed-3.txt
+k 5 removals 237336 masks 657,1119,699 maxcap 19 surviving 6 sec 0.129279
+11:196542 13:39060 15:1728 19:6 
+/tmp/a373-fiber-seed-orbseed-1.txt
+k 6 removals 1107568 masks 1053,2501,1159 maxcap 22 surviving 1548 sec 1.63732
+14:680166 15:186692 16:196642 17:20684 18:21836 19:580 20:800 22:168 
+/tmp/a373-fiber-seed-orbseed-2.txt
+k 6 removals 1107568 masks 699,1599,933 maxcap 22 surviving 840 sec 1.74768
+14:879844 16:205236 18:21648 20:672 22:168 
+/tmp/a373-fiber-seed-orbseed-3.txt
+k 6 removals 1107568 masks 717,1779,939 maxcap 22 surviving 1440 sec 1.2789
+14:748804 16:317760 18:39564 20:1224 22:216 
+/tmp/a373-fiber-seed-orbseed-1.txt
+k 7 removals 4272048 masks 1053,2971,1537 maxcap 27 surviving 55160 sec 11.3467
+17:1779050 18:819524 19:1113872 20:251976 21:252466 22:25376 23:25268 24:1024 25:3300 26:28 27:164 
+/tmp/a373-fiber-seed-orbseed-2.txt
+k 7 removals 4272048 masks 699,1995,1167 maxcap 27 surviving 26058 sec 10.7376
+17:2767278 19:1227408 21:251304 23:22896 25:3018 27:144 
+/tmp/a373-fiber-seed-orbseed-3.txt
+k 7 removals 4272048 masks 717,2115,1185 maxcap 27 surviving 51000 sec 10.2131
+17:2094912 19:1671624 21:454512 23:45564 25:5268 27:168 

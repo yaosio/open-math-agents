@@ -1,0 +1,16 @@
+4 1 vars 1782 rows 6223 2
+0 E3 bound 769.0 new PSD cuts 1 new integer Fourier cuts 3 marginal cuts 4 max gap 25.807502245483025 5045.634056482464 217.08871825008555 elapsed 2.631079168000724
+1 E3 bound 769.0 new PSD cuts 0 new integer Fourier cuts 3 marginal cuts 4 max gap 0 5114.555733204819 167.64253314817324 elapsed 5.130304987000272
+2 E3 bound 769.0 new PSD cuts 2 new integer Fourier cuts 3 marginal cuts 4 max gap 1292.888785476936 15722.391218177974 120.13963330354454 elapsed 9.257701368998823
+3 E3 bound 769.0 new PSD cuts 1 new integer Fourier cuts 3 marginal cuts 2 max gap 26.343581380767823 14703.927591279149 115.7369219496195 elapsed 11.522873935999087
+4 E3 bound 769.0 new PSD cuts 1 new integer Fourier cuts 3 marginal cuts 2 max gap 64.20833244794584 15860.551340350881 118.49693505206506 elapsed 14.155460976999166
+5 E3 bound 769.0 new PSD cuts 2 new integer Fourier cuts 4 marginal cuts 4 max gap 76.836789677531 14805.209843168035 131.54510962259792 elapsed 16.459771972000453
+6 E3 bound 769.0 new PSD cuts 1 new integer Fourier cuts 3 marginal cuts 2 max gap 32.66723781073666 14211.452413570136 88.85486233908341 elapsed 19.93316093300018
+7 E3 bound 769.0 new PSD cuts 1 new integer Fourier cuts 3 marginal cuts 2 max gap 27.051722631328584 13419.269707426429 119.49650500378175 elapsed 22.710401080999873
+8 E3 bound 769.0 new PSD cuts 1 new integer Fourier cuts 3 marginal cuts 4 max gap 13.04667862449047 5225.456688879989 188.218053845364 elapsed 25.225071023000055
+9 E3 bound 769.0 new PSD cuts 2 new integer Fourier cuts 4 marginal cuts 4 max gap 57.998575136335376 14273.806088544428 138.80519636518147 elapsed 28.05166201999964
+10 E3 bound 769.0 new PSD cuts 2 new integer Fourier cuts 3 marginal cuts 2 max gap 36.22911705032849 13836.792533440515 101.94321948587276 elapsed 31.387971180000022
+11 E3 bound 769.0 new PSD cuts 1 new integer Fourier cuts 3 marginal cuts 4 max gap 27.419294372636212 4970.533238002099 174.81047256805232 elapsed 34.66635984700042
+12 E3 bound 769.0 new PSD cuts 1 new integer Fourier cuts 3 marginal cuts 2 max gap 56.912833049454214 15981.730743186548 75.8591168846906 elapsed 38.2944558449999
+13 E3 bound 769.0 new PSD cuts 1 new integer Fourier cuts 3 marginal cuts 4 max gap 49.87202406098539 4906.594740186818 197.984803934517 elapsed 41.78103975799968
+14 E3 bound 769.0 new PSD cuts 1 new integer Fourier cuts 3 marginal cuts 2 max gap 28.15412698409772 14142.169195299968 109.14646285768868 elapsed 45.527884218998224

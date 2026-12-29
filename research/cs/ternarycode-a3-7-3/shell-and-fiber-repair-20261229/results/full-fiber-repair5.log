@@ -1,0 +1,22 @@
+orbseed-1.txt coords (4, 5, 6) blocker count histogram [  0 135  24 432 852 540 204]
+orbseed-1.txt 0 20 39 0.283
+orbseed-1.txt 1 20 39 0.092
+orbseed-1.txt 2 20 39 0.114
+orbseed-1.txt 3 20 39 0.093
+orbseed-1.txt 4 20 39 0.079
+orbseed-1.txt 5 20 39 0.167
+orbseed-2.txt coords (4, 5, 6) blocker count histogram [   0  135   36  342 1008  450  216]
+orbseed-2.txt 0 20 39 0.071
+orbseed-2.txt 1 20 39 0.102
+orbseed-2.txt 2 20 39 0.111
+orbseed-2.txt 3 20 39 0.075
+orbseed-2.txt 4 20 39 0.432
+orbseed-2.txt 5 20 39 0.085
+orbseed-3.txt coords (2, 3, 6) blocker count histogram [  0 135   0 594 576 702 180]
+orbseed-3.txt 0 20 39 0.076
+orbseed-3.txt 1 20 39 0.094
+orbseed-3.txt 2 20 39 0.077
+orbseed-3.txt 3 20 39 0.072
+orbseed-3.txt 4 20 39 0.075
+orbseed-3.txt 5 20 39 0.138
+total 18 verified 18

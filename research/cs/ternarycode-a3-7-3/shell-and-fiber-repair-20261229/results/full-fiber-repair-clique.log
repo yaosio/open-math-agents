@@ -1,0 +1,6 @@
+/tmp/a373-fiber-seed-orbseed-1.txt k 5 cases 6 nodes 6 maxpool 39 seconds 0.000184628
+/tmp/a373-fiber-seed-orbseed-2.txt k 5 cases 6 nodes 8 maxpool 39 seconds 0.000144347
+/tmp/a373-fiber-seed-orbseed-3.txt k 5 cases 6 nodes 20 maxpool 39 seconds 0.00204731
+/tmp/a373-fiber-seed-orbseed-1.txt k 6 cases 1548 nodes 2293 maxpool 54 seconds 0.0353827
+/tmp/a373-fiber-seed-orbseed-2.txt k 6 cases 840 nodes 1598 maxpool 54 seconds 0.0192457
+/tmp/a373-fiber-seed-orbseed-3.txt k 6 cases 1440 nodes 3524 maxpool 54 seconds 0.0337007
