@@ -1,0 +1,4 @@
+catalog sha256 125a58f0dfa552821eefd5e4496d98cd31e8ec90d80d10e1746183a7b91fefe3
+valid labelled input cases {28: 49, 27: 1474} distinct normalized by sorted point pairs {28: 49, 27: 1474}
+d 28 residual count min/max (717, 730) min 5coord bins (159, 166) excluded capacity 0
+d 27 residual count min/max (733, 756) min 5coord bins (160, 171) excluded capacity 0
