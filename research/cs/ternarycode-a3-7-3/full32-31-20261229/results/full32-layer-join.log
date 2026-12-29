@@ -1,0 +1,16 @@
+8,12,12 reps 6 pairs 0 checks 0 count 0 sec 0.399192
+9,11,12 reps 6 pairs 7115 checks 98434 count 232 sec 0.407715
+9,12,11 reps 6 pairs 7115 checks 98434 count 232 sec 0.414455
+10,10,12 reps 6 pairs 2072 checks 161816 count 168 sec 0.419468
+10,11,11 reps 137 pairs 59418 checks 2471538 count 3816 sec 0.536763
+10,12,10 reps 6 pairs 2072 checks 161816 count 168 sec 0.539554
+11,9,12 reps 6 pairs 9532 checks 70263 count 0 sec 0.547329
+11,10,11 reps 73 pairs 50909 checks 2187996 count 1176 sec 0.607165
+11,11,10 reps 73 pairs 50909 checks 2187996 count 1176 sec 0.706092
+11,12,9 reps 6 pairs 9532 checks 70263 count 0 sec 0.715966
+12,8,12 reps 3 pairs 0 checks 0 count 0 sec 0.716356
+12,9,11 reps 3 pairs 5739 checks 79758 count 0 sec 0.721041
+12,10,10 reps 3 pairs 1356 checks 153228 count 0 sec 0.723323
+12,11,9 reps 3 pairs 5739 checks 79758 count 0 sec 0.727882
+12,12,8 reps 3 pairs 0 checks 0 count 0 sec 0.728017
+TOTAL 6968

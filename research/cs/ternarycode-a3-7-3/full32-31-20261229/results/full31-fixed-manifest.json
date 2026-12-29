@@ -1,0 +1,1 @@
+[{"case": 0, "rc": 20, "seconds": 2.530822460001218, "vars": 10592, "clauses": 344820, "verified": true}, {"case": 1, "rc": 20, "seconds": 1.2593909339993843, "vars": 10592, "clauses": 344820, "verified": true}]
