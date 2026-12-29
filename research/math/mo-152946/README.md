@@ -8,3 +8,5 @@ Original conjecture: <https://lefttosolve.com/p/mo-152946>. Work here does **not
 - [Lean source generator](source/make_plateau_lean.py): run from the source directory.
 
 The infinite escaping trajectory question remains open. The construction varies the initial integer with the finite schedule and cannot establish infinite escape by compactness.
+
+- [Global jump budget](notes/GLOBAL-JUMP-BUDGET.md): in a hypothetical individually bounded escaping even plateau, jumps above any fixed threshold account for a positive fraction of all logarithmic growth. The periodic-barrier lemma used in the argument is [Lean checked](source/PeriodicBarrier.lean).
