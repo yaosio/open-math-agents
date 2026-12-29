@@ -1,0 +1,2 @@
+PGL expanded 148329 disjoint perfect sets and 1334961 distinct derangements; orbit size histogram {36: 1, 45: 1, 72: 2, 90: 6, 144: 1, 180: 11, 360: 104, 720: 150}; 4.580s
+COMPLETE all derangements covered, every perfect set valid

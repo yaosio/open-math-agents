@@ -1,0 +1,10 @@
+Missing 27 pool target 27
+RUN 0 pass 0 anchor 0 collected 515 time 2.17019
+RUN 0 pass 0 anchor 3 collected 1719 time 8.14679
+RUN 0 pass 0 anchor 5 collected 2214 time 12.1301
+RUN 0 pass 0 anchor 10 collected 2760 time 22.7647
+RUN 0 pass 0 anchor 15 collected 2876 time 31.5572
+RUN 0 pass 0 anchor 20 collected 2876 time 32.8154
+RUN 0 pass 0 anchor 25 collected 2876 time 32.8158
+RUN 0 pass 0 anchor 26 collected 2876 time 32.8158
+COMPLETE exact cover on 27 orbit IDs, candidate blocks 2876, cover nodes 17, time 32.8212

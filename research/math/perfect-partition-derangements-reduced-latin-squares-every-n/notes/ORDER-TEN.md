@@ -1,4 +1,6 @@
-# Perfect derangement partitions at order ten
+# Perfect derangement partitions at order ten (initial checkpoint)
+
+**Superseded by the complete [order-ten result](ORDER-TEN-COMPLETE.md).** This file preserves initial PSL search and largest-group obstruction for reproducibility.
 
 Original universal problem: https://lefttosolve.com/p/perfect-partition-derangements-reduced-latin-squares-every-n (Brualdi–Chiang–Li). Ferreri, Parameswaran and Yu, arXiv:2611.07118, settled n=7. Hongmin Li's subsequent manuscript [Perfect Partitions of Derangements and Even Derangements for n≤9](https://rstation.ai/problems/math/papers/23) gives invariant partitions at n=8 and n=9. We extend its subgroup-orbit method to n=10. This is not a claim of the original all-n conjecture.
 

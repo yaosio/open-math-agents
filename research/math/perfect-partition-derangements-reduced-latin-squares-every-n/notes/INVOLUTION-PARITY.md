@@ -1,0 +1,9 @@
+# Parity obstruction for a fixed-point-free involution
+
+Let n=2m and k be a fixed-point-free involution on the n symbols. Suppose a perfect block B of n-1 derangements is invariant under conjugation by k. Then among the rows of B commuting with k, the number of odd permutations is congruent to m modulo 2. In particular at order ten a block with exactly one commuting row requires that row to be odd.
+
+Proof: label the two points of each k-orbit 0 and 1. A directed non-diagonal cell (x,y) has type flip if the labels of x and y differ. This property is invariant under simultaneous action of k on x,y. For each of m² ordered pairs of point-orbits there is one orbit of flip cells (including the diagonal orbit-pair, where only flip cells are allowed), so exactly m² flip-cell orbits must be covered by the block.
+
+A noncommuting pair of rows {p,kpk} is disjoint, and therefore its cells meet each of the covered k-cell orbits once in p. Every permutation p maps m bit-0 and m bit-1 points bijectively to the same counts: the number of flip cells of p is even. Thus each noncommuting row pair contributes even parity to the total number of flip-cell orbits. A commuting row instead maps entire point pairs to point pairs and contributes one flip-cell orbit for each pair whose orientation is reversed. Its permutation sign is (-1) raised to the number of reversed pairs, since permuting entire pairs is even. Summing the two types of row-orbits yields the claimed parity m² ≡ m (mod 2).
+
+This explains why treating the two order-two PGL residual anchors as independent singleton blocks is not valid. One, 1240375968, has even sign. If its centralizer is the fixed-point-free involution, it requires at least two additional commuting rows in a block. This is a necessary condition only, not a nonexistence proof for PGL-invariant partitions.

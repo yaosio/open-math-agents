@@ -1,0 +1,20 @@
+generic 138/150 remain 108
+SOLVED block rem 99 nodes 26 time 0.0080121
+BEST 139/150 remaining 99 time 0.00819198
+SOLVED block rem 90 nodes 163 time 0.010768
+BEST 140/150 remaining 90 time 0.0108051
+SOLVED block rem 81 nodes 32 time 0.012104
+BEST 141/150 remaining 81 time 0.0121482
+SOLVED block rem 72 nodes 99 time 0.0135007
+BEST 142/150 remaining 72 time 0.0135607
+SOLVED block rem 63 nodes 53 time 0.0147137
+BEST 143/150 remaining 63 time 0.0147386
+SOLVED block rem 54 nodes 163 time 0.0159385
+BEST 144/150 remaining 54 time 0.0159626
+SOLVED block rem 45 nodes 393 time 0.0170656
+BEST 145/150 remaining 45 time 0.0170886
+SOLVED block rem 36 nodes 1228 time 0.0184961
+BEST 146/150 remaining 36 time 0.0185196
+SOLVED block rem 27 nodes 1529 time 0.0203763
+BEST 147/150 remaining 27 time 0.0204043
+CUT remainder 27 time 0.0205471

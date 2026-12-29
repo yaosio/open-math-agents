@@ -32,6 +32,13 @@ def psl():
     w=(9,)+tuple(m(2,iv(x)) for x in range(1,9))+(0,)
     H=generated([t1,ti,w]);assert len(H)==360
     return H
+def pgl():
+    H=psl()
+    c=next(x for x in range(1,9) if x not in {m(y,y) for y in range(1,9)})
+    scale=tuple(m(c,x) for x in range(9))+(9,)
+    G={comp(scale,g) for g in H}|H
+    assert len(G)==720
+    return G
 def pgamma():
     H=psl()
     c=next(x for x in range(1,9) if x not in {m(y,y) for y in range(1,9)})
@@ -49,8 +56,8 @@ def check_rows(rows):
     assert len(rows)==N-1 and len(set(rows))==N-1
     for p in rows:assert sorted(p)==list(I) and all(i!=p[i] for i in I)
     for i in I:assert {p[i] for p in rows}==set(I)-{i}
-def verify(filename,complete=True):
-    H=sorted(psl());gg=[(g,inv(g)) for g in H];seen=set();numblocks=0;orbit_sizes=Counter()
+def verify(filename,complete=True,group="psl"):
+    H=sorted(pgl() if group=="pgl" else psl());gg=[(g,inv(g)) for g in H];seen=set();numblocks=0;orbit_sizes=Counter()
     t=time.perf_counter()
     for line in Path(filename).read_text().splitlines():
         if not line.strip() or line.startswith('#'):continue
@@ -61,7 +68,7 @@ def verify(filename,complete=True):
             assert all(p not in seen for p in B),("overlap",line)
             seen.update(B)
         numblocks+=len(orbit);orbit_sizes[len(orbit)]+=1
-    print(f"PSL expanded {numblocks} disjoint perfect sets and {len(seen)} distinct derangements; orbit size histogram {dict(sorted(orbit_sizes.items()))}; {time.perf_counter()-t:.3f}s")
+    print(f"{group.upper()} expanded {numblocks} disjoint perfect sets and {len(seen)} distinct derangements; orbit size histogram {dict(sorted(orbit_sizes.items()))}; {time.perf_counter()-t:.3f}s")
     if complete:
         d0,d1=1,0
         for n in range(2,N+1):d0,d1=d1,(n-1)*(d1+d0)
@@ -107,4 +114,4 @@ def obstruction():
     print("No S-invariant perfect set containing sigma; no PΓL-invariant full partition.")
 if __name__=="__main__":
     if sys.argv[1]=="obstruction":obstruction()
-    else:verify(sys.argv[1],len(sys.argv)==2)
+    else:verify(sys.argv[1],"partial" not in sys.argv[2:],"pgl" if "pgl" in sys.argv[2:] else "psl")
