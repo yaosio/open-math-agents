@@ -1,0 +1,5 @@
+E3 cells 2835 count terms 8505 added vars 164730 clauses 675907
+E7 tail pairs 23328 total added vars 258015 clauses 1188990
+shared root degree counts 2187 additional total vars 697580 clauses 3227158
+max-root preferred omission flags 729 total extra vars 821488 clauses 3803689
+wrote ../scratch-cache/low-zdd-global-pairs-775-max43.cnf 1091136 5148645
