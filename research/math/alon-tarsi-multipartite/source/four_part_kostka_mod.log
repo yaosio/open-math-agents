@@ -1,0 +1,8 @@
+k=2 n=4 mod=2480625 D=45 blocks=8 states=5 seconds=3.1627e-05
+k=3 n=4 mod=2480625 D=16605 blocks=33 states=24 seconds=0.000134732
+k=4 n=4 mod=2480625 D=2239272 blocks=86 states=140 seconds=5.0436e-05
+k=5 n=4 mod=2480625 D=1177254 blocks=177 states=903 seconds=0.000248143
+k=6 n=4 mod=2480625 D=136971 blocks=318 states=6519 seconds=0.00273209
+k=7 n=4 mod=2480625 D=530469 blocks=519 states=49293 seconds=0.0358796
+k=8 n=4 mod=2480625 D=1156275 blocks=790 states=385459 seconds=1.35318
+k=9 n=4 mod=2480625 D=1013553 blocks=1143 states=3093687 seconds=13.997

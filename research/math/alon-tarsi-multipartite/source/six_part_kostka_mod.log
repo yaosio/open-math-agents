@@ -1,0 +1,14 @@
+blocks=8 gen seconds=5.9579e-05
+k=2 n=4 mod=2480625 D=45 blocks=8 states=5 seconds=7.922e-06
+blocks=33 gen seconds=6.0541e-05
+k=3 n=4 mod=2480625 D=16605 blocks=33 states=24 seconds=1.0485e-05
+blocks=86 gen seconds=7.8588e-05
+k=4 n=4 mod=2480625 D=2239272 blocks=86 states=140 seconds=3.6414e-05
+blocks=58 gen seconds=8.7681e-05
+k=2 n=6 mod=2480625 D=148600 blocks=58 states=30 seconds=1.3951e-05
+blocks=676 gen seconds=0.000902015
+k=3 n=6 mod=2480625 D=169750 blocks=676 states=493 seconds=0.000181142
+blocks=3486 gen seconds=0.00511796
+k=4 n=6 mod=2480625 D=1405000 blocks=3486 states=14582 seconds=0.0218144
+blocks=11963 gen seconds=0.0505245
+k=5 n=6 mod=2480625 D=1720000 blocks=11963 states=411646 seconds=4.22265

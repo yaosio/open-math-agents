@@ -4,7 +4,7 @@ For k>=2 and positive even n, put C_a=C(k,2^a n), U_a=the unsigned count of bala
 
     D_a ≡ D_(a−1) (mod 2^a).
 
-Unlike the direct two-primary argument, this does not lose v_2(k!). The stronger a=1,2 claims are not asserted.
+Unlike the direct two-primary argument, this does not lose v_2(k!). The missing a=1,2 cases are now proved in FIRST-LAYER-TWO.md, giving modulus 2^max(a,2) for all a>=1.
 
 ## Free Sylow-2 action on part labels
 
