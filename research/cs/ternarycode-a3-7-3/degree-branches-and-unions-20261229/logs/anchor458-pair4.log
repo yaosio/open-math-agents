@@ -1,0 +1,16 @@
+pairs 25 singleton 17365 pair 2872706 deeper 75049 nodes 38977 partnerprune 10712 forced 1773 altprune 16857 elapsed 0.356672
+pairs 50 singleton 34794 pair 5686592 deeper 141998 nodes 75177 partnerprune 20757 forced 3619 altprune 30479 elapsed 0.42334
+pairs 75 singleton 51615 pair 8327961 deeper 204846 nodes 105865 partnerprune 28759 forced 5057 altprune 60825 elapsed 0.493329
+pairs 100 singleton 69840 pair 11470275 deeper 260540 nodes 136017 partnerprune 36468 forced 6663 altprune 60825 elapsed 0.562475
+pairs 125 singleton 88960 pair 14542612 deeper 369384 nodes 184736 partnerprune 50140 forced 8777 altprune 83830 elapsed 0.638295
+... progress omitted ...
+pairs 7925 singleton 5783083 pair 924582157 deeper 26862856 nodes 13379447 partnerprune 3423906 forced 570139 altprune 8725226 elapsed 28.2189
+pairs 7950 singleton 5801220 pair 927420946 deeper 26972643 nodes 13426930 partnerprune 3437350 forced 571868 altprune 8775819 elapsed 28.3002
+pairs 7975 singleton 5819933 pair 930415612 deeper 27068913 nodes 13472483 partnerprune 3446952 forced 573703 altprune 8831681 elapsed 28.3835
+pairs 8000 singleton 5838373 pair 933398019 deeper 27181165 nodes 13523633 partnerprune 3462424 forced 575798 altprune 8865615 elapsed 28.4687
+pairs 8025 singleton 5854714 pair 935796109 deeper 27245305 nodes 13554198 partnerprune 3470972 forced 577219 altprune 8884871 elapsed 28.7628
+pairs 8050 singleton 5871699 pair 938222531 deeper 27336357 nodes 13593946 partnerprune 3481801 forced 578646 altprune 8966241 elapsed 28.8633
+pairs 8075 singleton 5889998 pair 940931392 deeper 27467048 nodes 13645223 partnerprune 3495227 forced 580208 altprune 9065977 elapsed 28.9447
+pairs 8100 singleton 5908744 pair 943765390 deeper 27583826 nodes 13691980 partnerprune 3507495 forced 581990 altprune 9135473 elapsed 29.0267
+pairs 8125 singleton 5926510 pair 946131509 deeper 27620019 nodes 13714295 partnerprune 3512075 forced 583117 altprune 9200706 elapsed 29.0918
+END pairs 8128 singleton 5927872 pair 946337013 deeper 27620910 nodes 13715080 partnerprune 3512239 forced 583220 altprune 9200706 elapsed 29.0941

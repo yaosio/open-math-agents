@@ -1,0 +1,16 @@
+pairs 25 singleton 6626 pair 318610 deeper 12642 nodes 4118 partnerprune 655 forced 150 altprune 1756 elapsed 0.17838
+pairs 50 singleton 13060 pair 616190 deeper 24226 nodes 7886 partnerprune 1234 forced 304 altprune 3409 elapsed 0.186172
+pairs 75 singleton 19361 pair 888779 deeper 33570 nodes 11145 partnerprune 1696 forced 432 altprune 7227 elapsed 0.195468
+pairs 100 singleton 26112 pair 1200044 deeper 42674 nodes 14491 partnerprune 2174 forced 578 altprune 7227 elapsed 0.204327
+pairs 125 singleton 33398 pair 1538754 deeper 59663 nodes 19405 partnerprune 2989 forced 763 altprune 9498 elapsed 0.215408
+... progress omitted ...
+pairs 7925 singleton 2223239 pair 101229747 deeper 4213378 nodes 1309437 partnerprune 214812 forced 33784 altprune 1160960 elapsed 3.54447
+pairs 7950 singleton 2230245 pair 101516710 deeper 4230199 nodes 1313933 partnerprune 215762 forced 33866 altprune 1167889 elapsed 3.55422
+pairs 7975 singleton 2237679 pair 101814508 deeper 4244777 nodes 1318480 partnerprune 216492 forced 33958 altprune 1175657 elapsed 3.5647
+pairs 8000 singleton 2244256 pair 102097649 deeper 4263710 nodes 1323643 partnerprune 217719 forced 34136 altprune 1180040 elapsed 3.57465
+pairs 8025 singleton 2250083 pair 102315113 deeper 4275379 nodes 1326949 partnerprune 218428 forced 34216 altprune 1182522 elapsed 3.58331
+pairs 8050 singleton 2256504 pair 102543480 deeper 4291665 nodes 1331190 partnerprune 219236 forced 34275 altprune 1193701 elapsed 3.5917
+pairs 8075 singleton 2263627 pair 102812796 deeper 4314070 nodes 1336368 partnerprune 220272 forced 34337 altprune 1207411 elapsed 3.60192
+pairs 8100 singleton 2271023 pair 103113318 deeper 4332046 nodes 1340944 partnerprune 221171 forced 34412 altprune 1215711 elapsed 3.61141
+pairs 8125 singleton 2277727 pair 103337666 deeper 4338196 nodes 1343436 partnerprune 221644 forced 34452 altprune 1225626 elapsed 3.61909
+END pairs 8128 singleton 2278179 pair 103357577 deeper 4338252 nodes 1343492 partnerprune 221653 forced 34456 altprune 1225626 elapsed 3.6195

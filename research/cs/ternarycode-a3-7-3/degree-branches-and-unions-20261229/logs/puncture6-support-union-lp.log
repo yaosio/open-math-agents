@@ -1,0 +1,69 @@
+EXCLUDED 0 n 100 deletion lower 1.0 budget 0
+EXCLUDED 1 n 100 deletion lower 1.0 budget 0
+EXCLUDED 3 n 100 deletion lower 1.0 budget 0
+EXCLUDED 4 n 100 deletion lower 1.0 budget 0
+EXCLUDED 6 n 100 deletion lower 1.0 budget 0
+EXCLUDED 7 n 100 deletion lower 1.0 budget 0
+EXCLUDED 10 n 100 deletion lower 1.0 budget 0
+EXCLUDED 13 n 100 deletion lower 1.0 budget 0
+EXCLUDED 14 n 100 deletion lower 1.0 budget 0
+EXCLUDED 19 n 100 deletion lower 1.0 budget 0
+cases 20 excluded 10 sec 0.7145903760028887
+EXCLUDED 20 n 100 deletion lower 1.0 budget 0
+EXCLUDED 21 n 100 deletion lower 1.0 budget 0
+EXCLUDED 23 n 100 deletion lower 1.0 budget 0
+EXCLUDED 24 n 100 deletion lower 1.0 budget 0
+EXCLUDED 25 n 100 deletion lower 1.0 budget 0
+EXCLUDED 26 n 100 deletion lower 1.0 budget 0
+EXCLUDED 27 n 100 deletion lower 1.0 budget 0
+EXCLUDED 30 n 100 deletion lower 1.0 budget 0
+EXCLUDED 31 n 100 deletion lower 1.0 budget 0
+EXCLUDED 32 n 100 deletion lower 1.0 budget 0
+EXCLUDED 33 n 100 deletion lower 1.0 budget 0
+EXCLUDED 34 n 100 deletion lower 1.0 budget 0
+EXCLUDED 35 n 100 deletion lower 1.0 budget 0
+EXCLUDED 36 n 100 deletion lower 1.0 budget 0
+EXCLUDED 37 n 100 deletion lower 1.0 budget 0
+EXCLUDED 38 n 100 deletion lower 1.0 budget 0
+EXCLUDED 39 n 100 deletion lower 1.0 budget 0
+cases 40 excluded 27 sec 1.3831238150014542
+EXCLUDED 40 n 100 deletion lower 1.0 budget 0
+EXCLUDED 41 n 100 deletion lower 1.0 budget 0
+EXCLUDED 42 n 100 deletion lower 1.0 budget 0
+EXCLUDED 43 n 100 deletion lower 1.0 budget 0
+EXCLUDED 44 n 100 deletion lower 1.0 budget 0
+EXCLUDED 45 n 100 deletion lower 1.0 budget 0
+EXCLUDED 46 n 100 deletion lower 1.0 budget 0
+EXCLUDED 48 n 100 deletion lower 1.0 budget 0
+EXCLUDED 49 n 100 deletion lower 1.0 budget 0
+EXCLUDED 51 n 100 deletion lower 1.0 budget 0
+EXCLUDED 52 n 100 deletion lower 1.0 budget 0
+EXCLUDED 56 n 100 deletion lower 1.0 budget 0
+EXCLUDED 57 n 100 deletion lower 1.0 budget 0
+EXCLUDED 58 n 100 deletion lower 1.0 budget 0
+EXCLUDED 59 n 100 deletion lower 1.0 budget 0
+cases 60 excluded 42 sec 2.12492919700162
+EXCLUDED 61 n 100 deletion lower 1.0 budget 0
+EXCLUDED 62 n 100 deletion lower 1.0 budget 0
+EXCLUDED 64 n 100 deletion lower 1.0 budget 0
+EXCLUDED 66 n 100 deletion lower 1.0 budget 0
+EXCLUDED 67 n 100 deletion lower 1.0 budget 0
+EXCLUDED 68 n 100 deletion lower 1.0 budget 0
+EXCLUDED 69 n 100 deletion lower 1.0 budget 0
+EXCLUDED 71 n 100 deletion lower 1.0 budget 0
+EXCLUDED 72 n 100 deletion lower 1.0 budget 0
+EXCLUDED 74 n 100 deletion lower 1.0 budget 0
+EXCLUDED 75 n 100 deletion lower 1.0 budget 0
+EXCLUDED 76 n 100 deletion lower 1.0 budget 0
+EXCLUDED 77 n 100 deletion lower 1.0 budget 0
+EXCLUDED 78 n 100 deletion lower 1.0 budget 0
+EXCLUDED 79 n 100 deletion lower 1.0 budget 0
+cases 80 excluded 57 sec 2.710123010998359
+cases 100 excluded 57 sec 3.668247039997368
+EXCLUDED 116 n 138 deletion lower 38.999997 budget 38
+EXCLUDED 117 n 138 deletion lower 39.0 budget 38
+cases 120 excluded 59 sec 4.73323415699997
+EXCLUDED 139 n 142 deletion lower 43.0 budget 42
+cases 140 excluded 60 sec 5.622513854003046
+cases 160 excluded 60 sec 6.576362847001292
+END cases 160 excluded 60 sec 6.578472815999703
