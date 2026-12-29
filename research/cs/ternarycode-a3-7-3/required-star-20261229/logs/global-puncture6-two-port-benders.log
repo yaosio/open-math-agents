@@ -1,0 +1,4 @@
+iteration 0 contraction 1 algebraicSeed 1 motifs 18 literalNew 18 core 9 new 1919 total 1919 contractionCount 1 elapsed 35.0993
+iteration 1 contraction 1 algebraicSeed 1 motifs 28 literalNew 27 core 8 new 2426 total 4345 contractionCount 2 elapsed 40.6989
+iteration 2 contraction 1 algebraicSeed 1 motifs 13 literalNew 12 core 7 new 1656 total 6001 contractionCount 3 elapsed 65.5949
+iteration 3 contraction 1 algebraicSeed 1 motifs 23 literalNew 23 core 11 new 2174 total 8175 contractionCount 4 elapsed 71.9265
