@@ -1,0 +1,15 @@
+# Remaining barrier to the planar root
+
+The new uniform obstacle theorem for tree × arbitrarily many fixed path factors × bounded cliques is genuinely global, but planar product structure is H × P × K_3 with H of treewidth at most 3, NOT necessarily of bounded tree-partition width. In fact wheels give a structural obstacle to replacing H by an actual tree in a fixed-dimensional product: all hub neighbors have path coordinates in a constant set and tree coordinate either the hub's own or one of its tree-neighbor branches. At most 3^l w are in any given such tree-index box; deleting the hub tree-index box disconnects the different branches; a simple rim cycle can visit only a bounded number of branches, so its length is bounded. Arbitrarily large wheels are planar.
+
+A further extension to arbitrary subgraphs of TWO arbitrary tree factors cannot hold, since a product of two m-leaf stars contains K_{m,m} between vertices (leaf_i,center) and (center,leaf_j). Arbitrary bipartite graphs have unbounded obstacle number (Pach–Sarioz, cited in arXiv:1706.06992). Thus some structural restriction is indispensable.
+
+The bounded-ancestor-distance generalization allows arbitrary branches and skips of fixed length, including bounded treedepth × paths. But a planar bounded-treewidth factor can have unbounded ancestor skips to persistent separator vertices. Encoding each color's active ancestor separately into one scalar is not yet achieved. The corresponding tree-partition argument duplicates vertices along overlapping bags; contracting those copies is unsafe for obstacle drawings. A uniform result for a constant number of path factors plus arbitrary bounded-treewidth H remains open in this research.
+
+Other attempts considered after the product theorem:
+* One affine channel for each edge of a finite quotient: exact periodic monodromy forced commuting tree transformations; the successful wide-band method bypassed this only for path factors, not arbitrary repeated-clique scopes.
+* Assigning independent star-forest parent IDs to scalar digits: two transversal tests can read a single separated band but cannot isolate each of many digit blocks simultaneously; arbitrary periodic gaps need many obstacles unless a new connectivity argument is found.
+* Pure-3-DIR angle-interface blockers: near each cluster vertex, an inner sector between retained directions can be cut off from the shared external obstacle by edge cycles; the previously audited convex-order counterexample shows that simply combining the two-direction mutual-interval proof is not valid.
+* Inductively attaching 3-tree vertices near an existing clique corner: the wedge inside a separating triangle can be trapped and introducing a fresh obstacle each time loses uniformity. The known reducible outside-obstacle proof for partial 2-trees (Firman et al., https://www.cgt-journal.org/index.php/cgt/article/view/64) explicitly leaves planar treewidth-3 OOR open. No sound bounded-obstacle induction for 3-trees obtained.
+
+These are limitations of attempted methods, NOT negative statements about the original conjecture or about existence of an alternative uniform planar drawing.

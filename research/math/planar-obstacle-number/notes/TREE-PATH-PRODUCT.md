@@ -78,3 +78,22 @@ Therefore
     obs(G) <= m+3 binom(m,2)
 
 for every arbitrary subgraph of the displayed product. For ℓ=1, m=9w 2^(3w). For ℓ=0, this recovers bounded tree-partition width without any max-degree assumption. This proof is infinite-class and does not rely on finite ranges. Its main limitation is that **the bounded-treewidth factor of the actual planar product theorem is not necessarily of bounded tree-partition width**. Even a wheel shows why one cannot replace the factor with a tree and finitely many paths at fixed clique width: all neighbors of the hub lie in at most 3^ℓ path-coordinate boxes and its tree neighbors; different tree-neighbor branches are disconnected after removing the bounded number of vertices in the hub's own tree-index box, so a rim cycle of unbounded size cannot fit. Thus the full planar conjecture still needs a more general graph representation.
+
+## Further finite-radius ancestor generalization
+
+Let T^{anc,b} be obtained from a rooted tree by adding edges between an ancestor and a proper descendant at distance at most b (no edges between different branches). For fixed b, w, ℓ, arbitrary subgraphs of T^{anc,b} strong-product P_1 ... strong-product P_ℓ strong-product K_w have uniform obstacle number, even when T has arbitrary branching and depth.
+
+Use tree depth modulo 2b+1, so a pair of labels at different residues determines a unique signed possible ancestor distance h with 1<=|h|<=b. Include in each label the actual adjacency subsets of ancestor slots at every distance h and relative path offset vector. In the dominant-prefix proof replace q by q^h in the multiplier Q=q^h prod r_i^delta_i. When the prefix cancels, S_y-q^h S_x is an integer in [1,q^h-1] exactly when x is the ancestor h steps above y, by radix quotient and known depth difference; any skipped invalid digit sequence cannot occur among actual tree nodes. Other integers are <=0 or >=q^h. Choose path factors even closer to 1, product r_i^N_i<1+1/(2q^b), so the same strict wide-band separation holds. q^h is large but each designated protected point remains near the appropriate endpoint. For same-depth labels the horizontal equality selector is unchanged. This gives at most
+
+    m=(2b+1) 3^ℓ w · 2^(b·3^ℓ w),    obs<=m+3 binom(m,2).
+
+For b=0 only horizontal matching relations remain. In particular, all graphs of bounded treedepth (subgraphs of the closure of rooted forests of bounded height) crossed with any fixed number of unbounded paths and a fixed clique factor have a uniform bound. This is not a proof for all bounded-treewidth graphs, whose necessary ancestor jumps can be unbounded. All arguments use finite sets of unequal polynomial expressions; algebraically independent reals can be replaced by sufficiently nearby rational numbers for any finite graph, preserving every strict inequality and all required identities.
+
+## Exact arithmetic checks for the unrestricted-degree and ancestor products
+
+[radix_product_check.py](../source/radix_product_check.py) implements the dominant-prefix arithmetic with rational path factors having separate prime denominators, computes a strictly sufficient R from the smallest nonzero prefix discrepancy, and checks every ordered pair whose labels allow an orientation. These checks are separate from the geometric skeleton verifier, which is in affine_channels.py.
+
+* Eight-child star × P5: 45 vertices, 1,780 exact label-oriented pair tests, 176 admissible directed pairs; 0 mismatches, 0.006 s.
+* Complete ternary depth-2 tree, ancestor radius 2 × P4 × P3: 156 vertices, 18,564 exact pair tests, 2,224 admissible pairs; 0 mismatches, 0.073 s.
+
+The group labels carrying deletion subsets merely reject an entire admissible band when the desired edge flag is absent; exact selector checks already tested arbitrary deleted horizontal matchings in the previous affine diagnostic. These experiments are illustrative independent arithmetic checks, not proof by finite enumeration.
