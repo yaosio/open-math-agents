@@ -1,0 +1,4 @@
+/tmp/a373-interface-materialized-master.cnf startup 1.9196891089995916 checks 1.0669969290029258 total 2.9866860380025173 statuses {20: 3, 10: 27}
+/tmp/a373-interface-gated.cnf startup 1.36364814999979 checks 2.2371756410066155 total 3.6008237910064054 statuses {20: 3, 10: 27}
+/tmp/a373-interface-binary.cnf startup 1.1633847430002788 checks 2.2005586129998846 total 3.3639433560001635 statuses {20: 3, 10: 27}
+all 30 exactly identical case outcomes
