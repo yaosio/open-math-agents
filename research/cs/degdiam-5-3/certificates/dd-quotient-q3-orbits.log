@@ -1,0 +1,3 @@
+B triple orbits 51 of 2024
+vars 796 clauses 246128 build 0.6641855859925272
+result None 49.20433580299141 {'restarts': 2724, 'conflicts': 100000, 'decisions': 296046, 'propagations': 267285833}

@@ -1,0 +1,2 @@
+vars 796 clauses 229532 build 1.1274157919979189
+result None 72.13571372299339 {'restarts': 7336, 'conflicts': 100001, 'decisions': 654106, 'propagations': 350474453}

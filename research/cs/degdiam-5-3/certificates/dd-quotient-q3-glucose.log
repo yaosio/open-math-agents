@@ -1,0 +1,2 @@
+clauses 229532 build 1.3325652209896361
+None 73.7337950719957 {'restarts': 631, 'conflicts': 150450, 'decisions': 425143, 'propagations': 241314289}

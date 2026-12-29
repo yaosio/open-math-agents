@@ -1,0 +1,4 @@
+B triple orbits 51 of 2024
+411736
+50 False 9.457446329994127 {'restarts': 381, 'conflicts': 8087, 'decisions': 18348, 'propagations': 22355332}
+49 False 15.585725678000017 {'restarts': 930, 'conflicts': 19687, 'decisions': 43753, 'propagations': 49635127}

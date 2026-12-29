@@ -1,1 +1,2 @@
 vars 796 clauses 212732 build 0.7297527080081636
+result None 59.29665596999985 {'restarts': 5712, 'conflicts': 100001, 'decisions': 537632, 'propagations': 282836329}
