@@ -8,6 +8,7 @@ Original target: [Alspach–Rosenfeld conjecture, Left to Solve](https://lefttos
 - [Mixed-cycle core compression](notes/MIXED-CORE.md): universal pseudoforest and connector characterization, exact polynomial tight/one-surplus cases, three-edge-cut obstructions, and independently replayed ~58× acceleration.
 - [Open-cap matrix test](notes/OPEN-CAP-MATRIX.md): all three majority pairings, determinant DP, exact signature caching and counterexample to both cap-compatible pairings.
 - [Robust atom composition](notes/ROBUST-ATOMS.md): arbitrary trees of K4 and all six cyclically 4-edge-connected planar atoms with face lengths at most five, exact interval certificates and a universal maximal-branch theorem.
+- [Polynomial answer to Rosenfeld–Xiang’s fixed-cycle decision questions](notes/FIXED-CYCLE-DECISION.md): exact reduction to binary delta-matroid parity.
 - [Polynomial fixed-ribbon partition witness search](notes/SYMMETRIC-PARTITION.md): GF(256) rank-two determinant updates and deterministic even delta-matroid reduction.
 - [Single-cycle rank repair and pentagon certificates](notes/SINGLE-CYCLE-RANK.md): polynomial connector choices; 1,586 independently lifted pentagon witnesses.
 - [Pentagon connectivity and local obstructions](notes/PENTAGON-CONNECTIVITY.md): at least three valid smoothings and 372 failed fixed-color adjacent-pentagon replacements.

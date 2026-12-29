@@ -8,7 +8,7 @@ from mixed_core import core,reconstruct
 from core_ribbon import traced_core
 from ribbon_twins import rank
 
-def basis_partition(groups,target):
+def basis_partition(groups,target,maximal=False):
     """One element per group, independent in a binary linear matroid."""
     E=[];by=[]
     for g,L in enumerate(groups):
@@ -39,7 +39,9 @@ def basis_partition(groups,target):
                 nxt=(cur[j] for j in range(len(cur)) if w>>j&1)
             for v in nxt:
                 if v not in prev:prev[v]=e;Q.append(v)
-        if sink is None:return None
+        if sink is None:
+            if maximal:break
+            return None
         path=[];e=sink
         while e is not None:path.append(e);e=prev[e]
         I.symmetric_difference_update(path)
