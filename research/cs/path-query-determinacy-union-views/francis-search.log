@@ -1,0 +1,10 @@
+n 10 packed True variables 3040 clauses 12524 build 0.011926003004191443
+result None seconds 11.071166469992022 stats {'restarts': 340, 'conflicts': 202351, 'decisions': 344319, 'propagations': 59087184}
+n 12 packed True variables 5030 clauses 20854 build 0.007797711994498968
+result None seconds 11.493544279001071 stats {'restarts': 463, 'conflicts': 204069, 'decisions': 429476, 'propagations': 86835887}
+n 16 packed True variables 11350 clauses 47174 build 0.04695441100921016
+result None seconds 16.164924683005665 stats {'restarts': 731, 'conflicts': 200736, 'decisions': 804998, 'propagations': 157610454}
+n 20 packed True variables 21590 clauses 89574 build 0.06255012800102122
+result None seconds 29.78411946700362 stats {'restarts': 637, 'conflicts': 200854, 'decisions': 1221248, 'propagations': 326240319}
+n 24 packed True cuts False dag False variables 36710 clauses 151894 build 0.10772082800394855
+result None seconds 50.244887834007386 stats {'restarts': 656, 'conflicts': 200043, 'decisions': 1887838, 'propagations': 537849990}

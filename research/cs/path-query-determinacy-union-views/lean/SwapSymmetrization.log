@@ -1,0 +1,5 @@
+'OMA.S_path_query_determinacy_union_views.determines_iff_swapDetermines' depends on axioms: [propext, Quot.sound]
+
+real	0m2.164s
+user	0m1.554s
+sys	0m0.596s

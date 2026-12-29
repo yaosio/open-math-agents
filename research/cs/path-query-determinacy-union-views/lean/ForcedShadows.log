@@ -1,0 +1,6 @@
+'OMA.S_path_query_determinacy_union_views.discrepancy_segment' depends on axioms: [propext, Quot.sound]
+'OMA.S_path_query_determinacy_union_views.forced_shadow_extend' depends on axioms: [propext, Quot.sound]
+
+real	0m1.957s
+user	0m1.330s
+sys	0m0.620s

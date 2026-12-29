@@ -1,0 +1,6 @@
+n 32 packed False cuts False dag True variables 14726 clauses 68922 build 0.08577854599570855
+result False seconds 1.264133390999632 stats {'restarts': 104, 'conflicts': 30852, 'decisions': 85221, 'propagations': 14319117}
+n 32 packed True cuts False dag True variables 11734 clauses 59514 build 0.04962323200015817
+result False seconds 0.9021801679919008 stats {'restarts': 83, 'conflicts': 26532, 'decisions': 85347, 'propagations': 10741920}
+n 32 packed True cuts True dag True variables 22358 clauses 101690 build 0.10507754099671729
+result False seconds 1.3514340499968966 stats {'restarts': 67, 'conflicts': 28815, 'decisions': 44259, 'propagations': 12476418}
