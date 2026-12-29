@@ -1,0 +1,32 @@
+one conflict distinct 1 step 1
+one conflict distinct 2 step 891
+one conflict distinct 3 step 2036
+one conflict distinct 4 step 3329
+one conflict distinct 5 step 5084
+one conflict distinct 6 step 7153
+one conflict distinct 7 step 8342
+one conflict distinct 8 step 10881
+one conflict distinct 9 step 13133
+one conflict distinct 10 step 13967
+one conflict distinct 11 step 14996
+one conflict distinct 12 step 19472
+one conflict distinct 13 step 20914
+one conflict distinct 14 step 22736
+one conflict distinct 15 step 48113
+one conflict distinct 16 step 73895
+steps 100000 current 20 best 1 one 10411 saved 16
+steps 200000 current 1 best 1 one 10411 saved 16
+one conflict distinct 17 step 200995
+one conflict distinct 18 step 330020
+one conflict distinct 19 step 330759
+one conflict distinct 20 step 332055
+one conflict distinct 21 step 333155
+one conflict distinct 22 step 333674
+one conflict distinct 23 step 334964
+one conflict distinct 24 step 337587
+steps 600000 current 1 best 1 one 59113 saved 24
+steps 700000 current 4 best 1 one 76685 saved 24
+steps 800000 current 1 best 1 one 89750 saved 24
+steps 900000 current 3 best 1 one 106711 saved 24
+steps 1000000 current 3 best 1 one 118917 saved 24
+END steps 1000000 best 1 one 118917 distinct 24 rule-clean 118917 exact-near 63528 seconds 5.44369 pairMoves 350163 pairTests 4845938 poolTotal 10177577

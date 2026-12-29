@@ -1,0 +1,3 @@
+shared 47419 status {'locally implied': 47414, 'nontrivial': 5, 'compatible expansions': 15} raw distinct 15 sizes {(2, 0): 2, (3, 0): 2, (3, 1): 2, (3, 2): 4, (3, 3): 3, (4, 2): 1, (4, 3): 1} sec 1.1312874279974494
+minimal distinct 13 sizes {(2, 0): 2, (3, 1): 2, (3, 2): 4, (3, 3): 3, (4, 2): 1, (4, 3): 1}
+unconditional []

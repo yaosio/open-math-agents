@@ -1,0 +1,34 @@
+
+c parsing input formula with 271454 variables and 1369107 clauses
+
+c WARNING: detected and deleted duplicate literal -730 at position 3 of proof line 1309868
+
+c WARNING: detected and deleted duplicate literal -730 at position 3 of proof line 1309897
+
+c WARNING: detected and deleted duplicate literal -730 at position 3 of proof line 1309926
+
+c WARNING: detected and deleted duplicate literal -730 at position 3 of proof line 1309955
+
+c WARNING: detected and deleted duplicate literal -730 at position 3 of proof line 1310237
+
+c WARNING: detected and deleted duplicate literal -730 at position 3 of proof line 1310238
+
+c finished parsing
+
+c start forward verification
+
+c 53623 of 1369107 clauses in core                            
+
+c 4796 of 47430 lemmas in core using 304965 resolution steps
+
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+
+c optimized proofs are not supported for forward checking
+
+c VERIFIED derivation: all lemmas preserve satisfiability
+
+c WARNING: no empty clause detected, this is not a refutation
+
+s DERIVATION
+
+c verification time: 7.929 seconds

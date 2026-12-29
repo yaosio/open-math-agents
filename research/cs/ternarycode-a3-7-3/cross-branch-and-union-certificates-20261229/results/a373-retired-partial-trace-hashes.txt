@@ -1,0 +1,10 @@
+f856bd6dfd58fd24fe2c77bb268a88af1740d467551cbc6504d01bf2f6d3c6c3  high-full-long.drat
+-rw-r--r-- 1 1000 1000 587174983 Dec 29 15:23 high-full-long.drat
+0ef05be7fec74d298431194086443c61a71df27e11198cb0234c85a8d9f6ae93  high-full-major-long.drat
+-rw-r--r-- 1 1000 1000 955989927 Dec 29 15:53 high-full-major-long.drat
+281ec34ca34c390e0d673c0b9b24536a74a132f8dbc9ac4d1353e8ccf350bfcc  low-full-sign-long.drat
+-rw-r--r-- 1 1000 1000 595587491 Dec 29 15:32 low-full-sign-long.drat
+c9825ab39a69cbf13f35983b1e627f1b1d1d400ddaad0a8f352cd7f87270ba25  low-full-two-max-long.drat
+-rw-r--r-- 1 1000 1000 819270409 Dec 29 16:02 low-full-two-max-long.drat
+e14866f0edea97c5cc70704e469b769e7c11eb10ba20d78e70e35606066904ec  high-full-all-subset-long.drat
+-rw-r--r-- 1 1000 1000 97648640 Dec 29 15:55 high-full-all-subset-long.drat
