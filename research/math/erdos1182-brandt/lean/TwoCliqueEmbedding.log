@@ -1,0 +1,6 @@
+'TwoCliqueEmbedding.embed_of_frontier_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCliqueEmbedding.embed_of_three_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m2.731s
+user	0m2.074s
+sys	0m0.648s

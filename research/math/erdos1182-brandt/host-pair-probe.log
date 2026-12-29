@@ -1,0 +1,18 @@
+base n 8 3-colorable 100 qualifying 96 success 96
+base n 9 3-colorable 200 qualifying 280 success 280
+base n 10 3-colorable 300 qualifying 437 success 437
+base n 11 3-colorable 399 qualifying 735 success 735
+base n 12 3-colorable 497 qualifying 1044 success 1044
+base n 13 3-colorable 595 qualifying 1466 success 1466
+base n 14 3-colorable 691 qualifying 1876 success 1876
+base n 15 3-colorable 783 qualifying 2325 success 2325
+base n 16 3-colorable 867 qualifying 2830 success 2830
+base n 17 3-colorable 940 qualifying 3311 success 3311
+base n 18 3-colorable 1014 qualifying 3766 success 3766
+base n 19 3-colorable 1084 qualifying 4275 success 4275
+base n 20 3-colorable 1140 qualifying 4675 success 4675
+base n 21 3-colorable 1179 qualifying 4969 success 4969
+base n 22 3-colorable 1212 qualifying 5242 success 5242
+base n 23 3-colorable 1232 qualifying 5411 success 5411
+base n 24 3-colorable 1242 qualifying 5498 success 5498
+did not find obstruction 7.059665923006833
