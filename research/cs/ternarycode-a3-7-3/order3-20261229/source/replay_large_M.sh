@@ -15,7 +15,7 @@ for c in 1 2 3 4 5 6; do
     test "$status" = 20
     grep '^s UNSATISFIABLE' "$p.out"
     "$DRAT_TRIM" "$p.cnf" "$p.drat" > "$p.verify" 2>&1
-    grep '^s VERIFIED' "$p.verify"
+    tr '\r' '\n' < "$p.verify" | grep '^s VERIFIED'
     sha256sum "$p.cnf" "$p.drat"
   done
 done

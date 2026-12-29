@@ -19,15 +19,27 @@ for i,q in enumerate(Q):
   elif d==2:
    for c in cmap[q].keys()&cmap[r].keys():C.add(-cmap[q][c],-cmap[r][c])
 C.exact([sel[q] for q in Q if len(q)==1],f-1)
-ps=list(it.product(range(3),repeat=3));rot=lambda a:a[1:]+a[:1];canon=lambda a:min(a,rot(a),rot(rot(a)));reps=sorted({canon(p) for p in ps});indicators=[]
+ps=list(it.product(range(3),repeat=3));rot=lambda a:a[1:]+a[:1];canon=lambda a:min(a,rot(a),rot(rot(a)));reps=sorted({canon(p) for p in ps});indicators=[];unary=[]
 for p in reps:
- xs=[sel[q] for q in Q if len(q)==3 and canon(tuple(W[3*q[0],:3]))==p]; cap=2 if len(set(p))==1 else 6;C.atmost(xs,cap);indicators.extend(C.count(xs,j) for j in range(1,min(cap,len(xs))+1))
-C.exact(indicators,(100-f)//3)
+ xs=[sel[q] for q in Q if len(q)==3 and canon(tuple(W[3*q[0],:3]))==p]; cap=2 if len(set(p))==1 else 6;C.atmost(xs,cap);part=[C.count(xs,j) for j in range(1,min(cap,len(xs))+1)];indicators.extend(part);unary.append(part)
+if len(sys.argv)>2 and sys.argv[2]=="totalizer":C.exact_groups(unary,(100-f)//3)
+else:C.exact(indicators,(100-f)//3)
 for axis in (0,3):
  counts={}; offs={}
  for p in reps:
   counts[p]=[sel[q] for q in Q for v in q if tuple(W[3*v,axis:axis+3])==p];offs[p]=int(tuple(W[0,axis:axis+3])==p)
   if len(set(p))>=2:C.atmost(counts[p],6)
+ # Coordinate and same-triple pair section constraints using existing unary fiber counts, never thousands of word variables.
+ if len(sys.argv)>2 and sys.argv[2]=='balance':
+  for k,limit,lower in ((1,37,30),(2,18,0)):
+   for value in it.product(range(3),repeat=k):
+    inds=[]
+    for p in reps:
+     orp={p,rot(p),rot(rot(p))};mult=sum(tuple(q[:k])==value for q in orp)
+     if not mult:continue
+     # complete fiber size including the normalized fixed word
+     for t in range(1,(9 if len(orp)==1 else 6)+1):inds.extend([C.count(counts[p],t-offs[p])]*mult)
+    C.atmost(inds,limit);C.add(C.count(inds,lower))
  for p,q in it.combinations(reps,2):
   if min(sum(a!=b for a,b in zip(p,r)) for r in (q,rot(q),rot(rot(q))))!=1:continue
   for a in range(7,10):
@@ -45,4 +57,4 @@ for G in gens:
 for y in range(N):
  if g[y]!=y or y==0:continue
  xs=[i for i,o in enumerate(S,1) if len(o)==3 and D[y,o[0]]<=2];C.atmost(xs,(7-(D[y,0]<=2))//3)
-fn=f'/tmp/a373-projected-{f}.cnf';C.dump(fn);print(f,'vars',C.n,'clauses',len(C.C),'projected',len(Q),'colored',len(S),flush=True)
+fn=f'/tmp/a373-projected-{f}'+('-'+sys.argv[2] if len(sys.argv)>2 else '')+'.cnf';C.dump(fn);print(f,'vars',C.n,'clauses',len(C.C),'projected',len(Q),'colored',len(S),flush=True)
