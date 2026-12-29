@@ -74,6 +74,20 @@ def build():
                 for r in range(2):
                     opts.append(AND([x,var(14+2*b+r,54+i)]))
             eq(opts,1)
+    # Redundant label-level identities derived by summing the exact
+    # B->C endpoint partitions over each two-member C block.
+    LC={}
+    for i in range(24):
+        for b in range(8):
+            x,y=var(14+2*b,54+i),var(15+2*b,54+i)
+            z=pool.id(('L-label',i,b));LC[i,b]=z
+            cl.extend([[-x,z],[-y,z],[-z,x,y]])
+    for b,c in it.combinations(range(8),2):
+        p=[AND([LC[i,b],LC[i,c]]) for i in range(24)]
+        l=[AND([var(6+b,30+i),LC[i,c]]) for i in range(24)]
+        r=[AND([var(6+c,30+i),LC[i,b]]) for i in range(24)]
+        t=[var(14+2*b+x,14+2*c+y) for x in range(2) for y in range(2)]
+        eq(p+l+t,2);eq(p+r+t,2)
     A=[set() for _ in range(78)]
     for u,v in F|set(V):A[u].add(v);A[v].add(u)
     def edge(u,v):return V.get(tuple(sorted((u,v))),True)

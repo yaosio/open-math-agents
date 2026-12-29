@@ -11,3 +11,18 @@ partition fail exact 3 elapsed 177.48714483500225
 partition 4 sizes {4: 7, 2: 2, 5: 1, 1: 2, 3: 5}
 n 77 core 58 outer vars 171 missing base pairs 492 forced outer 2 term vars 29336 clauses 87834 build seconds 0.551435212008073 DNF size histogram Counter({18: 225, 274: 38, 5: 33, 6: 27, 2: 26, 32: 26, 290: 21, 31: 17, 259: 17, 33: 16, 258: 16, 244: 15, 4: 9, 1: 4, 230: 2})
 partition fail exact 4 elapsed 178.5861476919963
+partition 5 sizes {4: 10, 3: 4, 2: 1}
+n 77 core 58 outer vars 171 missing base pairs 492 forced outer 0 term vars 30638 clauses 91689 build seconds 1.291401565002161 DNF size histogram Counter({18: 239, 274: 41, 5: 32, 290: 32, 6: 29, 32: 25, 31: 17, 33: 16, 2: 12, 258: 11, 259: 11, 4: 9, 242: 7, 244: 6, 229: 3, 216: 1, 230: 1})
+partition fail exact 5 elapsed 307.76553937800054
+partition 6 sizes {4: 10, 2: 2, 3: 3}
+n 77 core 58 outer vars 171 missing base pairs 501 forced outer 3 term vars 31211 clauses 93405 build seconds 0.858021849009674 DNF size histogram Counter({18: 254, 5: 38, 290: 38, 274: 36, 6: 24, 258: 20, 31: 18, 33: 16, 32: 16, 2: 10, 259: 10, 244: 8, 4: 7, 1: 4, 230: 2})
+partition fail exact 6 elapsed 309.4971533469943
+partition 7 sizes {4: 10, 2: 2, 1: 1, 3: 3}
+n 77 core 58 outer vars 171 missing base pairs 482 forced outer 0 term vars 30035 clauses 89866 build seconds 0.543142518014065 DNF size histogram Counter({18: 232, 274: 41, 5: 30, 6: 28, 32: 26, 290: 24, 31: 18, 33: 16, 259: 16, 258: 15, 244: 13, 2: 12, 4: 9, 230: 2})
+partition fail exact 7 elapsed 310.5962665900006
+partition 8 sizes {4: 11, 3: 3}
+n 77 core 58 outer vars 171 missing base pairs 518 forced outer 3 term vars 31726 clauses 94964 build seconds 1.6741664849978406 DNF size histogram Counter({18: 267, 290: 48, 274: 42, 5: 41, 6: 25, 31: 18, 33: 16, 32: 16, 2: 10, 259: 10, 4: 6, 226: 6, 258: 6, 1: 4, 214: 2, 244: 1})
+partition fail exact 8 elapsed 329.8256134319963
+partition 9 sizes {4: 11, 1: 1, 3: 3}
+n 77 core 58 outer vars 171 missing base pairs 499 forced outer 0 term vars 30547 clauses 91417 build seconds 0.6307374030002393 DNF size histogram Counter({18: 245, 274: 49, 5: 33, 290: 32, 6: 29, 32: 26, 31: 18, 33: 16, 259: 16, 2: 12, 4: 8, 226: 5, 258: 4, 214: 3, 244: 3})
+partition fail exact 9 elapsed 330.98528519499814

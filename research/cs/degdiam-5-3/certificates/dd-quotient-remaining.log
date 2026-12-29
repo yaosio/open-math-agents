@@ -5,3 +5,48 @@ result 38 False elapsed 3.415382176011917 {'restarts': 149, 'conflicts': 5116, '
 type 39 clauses 129072 build 0.5549172710016137
 result 39 False elapsed 9.615934531990206 {'restarts': 344, 'conflicts': 16728, 'decisions': 27989, 'propagations': 59123957}
 type 40 clauses 129440 build 0.84358994300419
+result 40 False elapsed 4.226794175992836 {'restarts': 380, 'conflicts': 6545, 'decisions': 13133, 'propagations': 23001348}
+type 41 clauses 129278 build 0.6536003860092023
+result 41 False elapsed 2.5408508140099 {'restarts': 77, 'conflicts': 2374, 'decisions': 4084, 'propagations': 10660567}
+type 42 clauses 129072 build 0.8325001670018537
+result 42 False elapsed 3.7921266589983134 {'restarts': 176, 'conflicts': 5232, 'decisions': 9474, 'propagations': 18849502}
+type 43 clauses 129086 build 0.8123355669958983
+result 43 False elapsed 3.218001479006489 {'restarts': 23, 'conflicts': 2319, 'decisions': 3495, 'propagations': 10310369}
+type 53 clauses 129432 build 0.9812362579978071
+result 53 False elapsed 3.7085955959919374 {'restarts': 114, 'conflicts': 4530, 'decisions': 7359, 'propagations': 16997140}
+type 54 clauses 129274 build 0.9499383239890449
+result 54 False elapsed 3.105718694991083 {'restarts': 84, 'conflicts': 2328, 'decisions': 3675, 'propagations': 11749961}
+type 56 clauses 129424 build 1.0320739269955084
+result 56 False elapsed 2.3284265469992533 {'restarts': 120, 'conflicts': 1913, 'decisions': 3719, 'propagations': 9122299}
+type 61 clauses 129042 build 0.9823961319925729
+result 61 False elapsed 3.2358365370018873 {'restarts': 79, 'conflicts': 4497, 'decisions': 6391, 'propagations': 17154847}
+type 62 clauses 129058 build 0.8141318090056302
+result 62 False elapsed 1.9147518940008013 {'restarts': 40, 'conflicts': 1867, 'decisions': 3677, 'propagations': 8250929}
+type 64 clauses 129114 build 1.1551389490050497
+result 64 False elapsed 2.9903529490111396 {'restarts': 23, 'conflicts': 2468, 'decisions': 4192, 'propagations': 10514522}
+type 65 clauses 129486 build 0.7646939819969703
+result 65 False elapsed 2.0841463940014364 {'restarts': 47, 'conflicts': 1824, 'decisions': 4060, 'propagations': 8051990}
+type 76 clauses 129498 build 0.8044417490018532
+result 76 False elapsed 2.8359507189888973 {'restarts': 52, 'conflicts': 2497, 'decisions': 3811, 'propagations': 10627748}
+type 79 clauses 129880 build 0.9452642289979849
+result 79 False elapsed 3.1092898969945963 {'restarts': 65, 'conflicts': 2763, 'decisions': 5671, 'propagations': 11859311}
+type 82 clauses 129720 build 0.8036655899923062
+result 82 False elapsed 1.9823022249911446 {'restarts': 15, 'conflicts': 1896, 'decisions': 3303, 'propagations': 7833870}
+type 84 clauses 129896 build 0.96983252800419
+result 84 False elapsed 2.0483501290000277 {'restarts': 34, 'conflicts': 1756, 'decisions': 3912, 'propagations': 7074793}
+type 91 clauses 129896 build 1.2711103369947523
+result 91 False elapsed 3.8678120499971556 {'restarts': 10, 'conflicts': 2331, 'decisions': 3454, 'propagations': 10039938}
+type 92 clauses 129864 build 1.0929870960098924
+result 92 False elapsed 3.369908310007304 {'restarts': 42, 'conflicts': 2078, 'decisions': 3745, 'propagations': 10825142}
+type 94 clauses 129880 build 0.975951572007034
+result 94 False elapsed 3.408486364001874 {'restarts': 137, 'conflicts': 4175, 'decisions': 7547, 'propagations': 14251553}
+type 95 clauses 129692 build 0.7958781659981469
+result 95 False elapsed 2.754764830999193 {'restarts': 39, 'conflicts': 2686, 'decisions': 4250, 'propagations': 11513721}
+type 96 clauses 130408 build 0.7227229600102874
+result 96 False elapsed 9.943880668011843 {'restarts': 605, 'conflicts': 19657, 'decisions': 39429, 'propagations': 61583973}
+type 99 clauses 130280 build 0.9177225309977075
+result 99 False elapsed 5.7504556119965855 {'restarts': 517, 'conflicts': 8853, 'decisions': 18389, 'propagations': 29537957}
+type 101 clauses 130240 build 1.2869987730082357
+result 101 False elapsed 3.721346928010462 {'restarts': 68, 'conflicts': 2523, 'decisions': 4449, 'propagations': 11459544}
+type 102 clauses 130248 build 1.1609843300102511
+result 102 False elapsed 10.602787267998792 {'restarts': 513, 'conflicts': 18849, 'decisions': 35329, 'propagations': 54293702}
