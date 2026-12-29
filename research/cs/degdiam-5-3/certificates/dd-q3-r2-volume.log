@@ -1,0 +1,5 @@
+B triple orbits 51 of 2024
+1131656
+48 None 120.62175549501262 {'restarts': 1545, 'conflicts': 60001, 'decisions': 198234, 'propagations': 313679580}
+47 None 235.55450567501248 {'restarts': 3195, 'conflicts': 120001, 'decisions': 312064, 'propagations': 612082839}
+46 None 332.45496103000187 {'restarts': 5431, 'conflicts': 180001, 'decisions': 446404, 'propagations': 870404950}

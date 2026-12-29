@@ -1,0 +1,9 @@
+base 77 2 186920 6
+0 True time 4.529478067008313 clauses 186920 targets 6 {'restarts': 77, 'conflicts': 1018, 'decisions': 6364, 'propagations': 24998657}
+BEST 29 edits 2 1
+1 True time 23.128054449000047 clauses 388958 targets 35 {'restarts': 189, 'conflicts': 3394, 'decisions': 32388, 'propagations': 116676989}
+BEST 7 edits 2 2
+2 True time 44.0171059610002 clauses 411306 targets 42 {'restarts': 253, 'conflicts': 5432, 'decisions': 44142, 'propagations': 227862904}
+BEST 6 edits 2 2
+3 True time 44.73198281500663 clauses 450717 targets 48 {'restarts': 253, 'conflicts': 5446, 'decisions': 45947, 'propagations': 229606734}
+4 False time 53.01512822500081 clauses 486655 targets 67 {'restarts': 311, 'conflicts': 6338, 'decisions': 53815, 'propagations': 274380849}

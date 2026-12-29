@@ -10,7 +10,7 @@ from pysat.card import CardEnc,EncType
 from pysat.solvers import Solver
 from fixed_interface import bad_pairs
 
-def build(path_checks=True,orbit_flags=False):
+def build(path_checks=True,orbit_flags=False,heavy_cuts=True,lazy=False,volume_cuts=False,label_cuts=True):
     pool=IDPool();cl=[];F=set();V={}
     def eq(xs,k):
         if k>len(xs):cl.append([])
@@ -108,18 +108,35 @@ def build(path_checks=True,orbit_flags=False):
             eq(opts,1)
     # Redundant label-level identities derived by summing the exact
     # B->C endpoint partitions over each two-member C block.
-    LC={}
+    LC={};PT={}
     for i in range(24):
         for b in range(8):
             x,y=var(14+2*b,54+i),var(15+2*b,54+i)
             z=pool.id(('L-label',i,b));LC[i,b]=z
             cl.extend([[-x,z],[-y,z],[-z,x,y]])
-    for b,c in it.combinations(range(8),2):
+    for b,c in (it.combinations(range(8),2) if label_cuts or heavy_cuts else []):
         p=[AND([LC[i,b],LC[i,c]]) for i in range(24)]
         l=[AND([var(6+b,30+i),LC[i,c]]) for i in range(24)]
         r=[AND([var(6+c,30+i),LC[i,b]]) for i in range(24)]
         t=[var(14+2*b+x,14+2*c+y) for x in range(2) for y in range(2)]
         eq(p+l+t,2);eq(p+r+t,2)
+        # Unary weight count 0..4, shared across all subset inequalities.
+        if heavy_cuts:
+            W=[pool.id(('W-label',b,c,i)) for i in range(4)]
+            eq(p+t+t+[-w for w in W],4)
+            cl.extend([[-W[i],W[i-1]] for i in range(1,4)])
+            PT[b,c]=W
+    # Three-label incidence matrix R has row sum9 and 24 columns,
+    # each of weight3; RR^T=5I+4J-P-2T. For any label subset S of
+    # size s<=4, a split column contributes exactly2 crossing pairs,
+    # so W=P+2T has cross weight >=4s(8-s)-2min(24,9s,9(8-s)).
+    # Since every W row sums10, impose the internal weight upper bound.
+    for k in ((3,4) if heavy_cuts else ()):
+        for ss in it.combinations(range(8),k):
+            if k==4 and 0 not in ss:continue
+            cross=4*k*(8-k)-2*min(24,9*k,9*(8-k))
+            terms=[x for b,c in it.combinations(ss,2) for x in PT[b,c]]
+            cl+=CardEnc.atmost(terms,(10*k-cross)//2,vpool=pool,encoding=EncType.seqcounter).clauses
     # C-matching double block yields MJ=JM at all four endpoints,
     # a duplicate C target. A triangle C_x-E_i-E_j-C_x consumes all
     # four radius-three C-walk slack, so those events cannot coexist.
@@ -137,18 +154,37 @@ def build(path_checks=True,orbit_flags=False):
         opts=[var(14+2*b+x,14+2*c+y) for x in range(2) for y in range(2)]
         for (u,v),e in list(V.items()):
             if not (30<=u<v<54):continue
-            opts.append(AND([var(6+b,u),var(6+c,v),e]))
-            opts.append(AND([var(6+c,u),var(6+b,v),e]))
+            opts.append(AND([var(6+b,u),var(6+c,v),e],heavy_cuts))
+            opts.append(AND([var(6+c,u),var(6+b,v),e],heavy_cuts))
+        if not heavy_cuts:cl.append(opts);continue
         extra=[pool.id(('BB-excess',b,c,k)) for k in range(4)]
         for j in range(1,4):cl.append([-extra[j],extra[j-1]])
         eq(opts+[-z for z in extra],5)
         BBsurplus[b].extend(extra);BBsurplus[c].extend(extra)
-    for b in range(8):
+    for b in (range(8) if heavy_cuts else []):
         xs=BBsurplus[b][:]
         for (u,v),e in list(V.items()):
             if 30<=u<v<54:
                 z=AND([var(6+b,u),var(6+b,v),e]);xs.extend([z,z])
         eq(xs,4)
+    # Exact A->B,C,E coverage using shared A-label incidences.
+    U={};W={}
+    for c in range(16):
+        for a in range(6):
+            for table,opts in [(U,[var(14+c,54+i) for i,(d,e) in enumerate(cells) if d==a]),
+                               (W,[var(14+c,54+i) for i,(d,e) in enumerate(cells) if e==a])]:
+                z=pool.id(('A-incidence',table is W,c,a));table[c,a]=z
+                cl.extend([[-x,z] for x in opts]);cl.append([-z,*opts])
+    for a in range(6):
+        for b in range(8):
+            cl.append([U[2*b,a],U[2*b+1,a]]+[var(6+b,30+i) for i,(d,e) in enumerate(cells) if d==a])
+        for c in range(16):
+            opts=[U[c,a],U[c,a^1],W[c,a]]
+            opts.extend(AND([var(14+c,14+d),U[d,a]],False) for d in range(16) if c//2!=d//2)
+            cl.append(opts)
+        for i,(d,e) in enumerate(cells):
+            if a//2 in (d//2,e//2):continue
+            cl.append([AND([var(14+c,54+i),U[c,a]],False) for c in range(16)])
     if not path_checks:return (F,V,cl,flags,canonical) if orbit_flags else (F,V,cl)
     A=[set() for _ in range(78)]
     for u,v in F|set(V):A[u].add(v);A[v].add(u)
@@ -172,12 +208,39 @@ def build(path_checks=True,orbit_flags=False):
             elif len(opts)==1:z=opts[0]
             else:z=pool.id(('r2',k));cl.append([-z,*opts])
         cache[k]=z;return z
-    for u,v in it.combinations(range(78),2):
-        if u<6 and (v<6 or 30<=v<54):continue
-        if 6<=u<14 and 6<=v<30:continue
+    covered=set()
+    def demand(u,v):
+        if (u,v) in covered:return
+        covered.add((u,v))
         opts=[r2(u,v)]+[join(edge(v,w),r2(u,w)) for w in A[v]]
-        if any(x is True for x in opts):continue
+        if any(x is True for x in opts):return
         cl.append(sorted(set(x for x in opts if x is not False)))
+    if lazy:return F,V,cl,flags,canonical,demand
+    for u,v in it.combinations(range(78),2):
+        if u<6:continue
+        if 6<=u<14 and 6<=v<30:continue
+        demand(u,v)
+    # Radius-two volume requirements for the equitable quotient, using
+    # shared positive reachability predicates. For a root in cell i,
+    # m_j counts its <=2 ball in cell j. There are m_j - Q_ij - delta_ij
+    # layer-two vertices there. Every new distance-three vertex in cell k
+    # is reached via one of these, so m_k+sum_j Q_jk*(m_j-Q_ij-delta_ij)>=s_k.
+    # Graph regular degree5 also gives radius-two ball >=21 at order78.
+    Q=((1,0,0,0,4),(0,0,2,3,0),(0,1,1,0,3),(0,1,0,3,1),(1,0,2,1,1))
+    cellsizes=(6,8,16,24,24);ranges=(range(6),range(6,14),range(14,30),range(30,54),range(54,78))
+    def atleast(opts,need):
+        need-=sum(x is True for x in opts)
+        opts=[x for x in opts if x is not True and x is not False]
+        if need>len(opts):cl.append([])
+        elif need>0:cl.extend(CardEnc.atleast(opts,need,vpool=pool,encoding=EncType.seqcounter).clauses)
+    for i,roots in (enumerate(ranges) if volume_cuts else []):
+      for u in roots:
+        groups=[[r2(u,v) for v in vs] for vs in ranges]
+        atleast([x for g0 in groups for x in g0],21)
+        for k in range(5):
+            opts=[x for j in range(5) for _ in range(Q[j][k]+(j==k)) for x in groups[j]]
+            need=cellsizes[k]+sum(Q[j][k]*(Q[i][j]+(i==j)) for j in range(5))
+            atleast(opts,need)
     return (F,V,cl,flags,canonical) if orbit_flags else (F,V,cl)
 if __name__=='__main__':
     t=time.monotonic();F,V,cl=build();print('vars',len(V),'clauses',len(cl),'build',time.monotonic()-t,flush=True)

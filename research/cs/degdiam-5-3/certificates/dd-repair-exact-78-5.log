@@ -1,0 +1,6 @@
+k 0 sets 1 cover 0 relaxbad 0 maximal leaves 0 orig bad 0 valid 0 elapsed 1.062e-06
+k 1 sets 195 cover 0 relaxbad 0 maximal leaves 0 orig bad 0 valid 0 elapsed 5.3661e-05
+k 2 sets 18915 cover 16 relaxbad 16 maximal leaves 0 orig bad 0 valid 0 elapsed 0.000136175
+k 3 sets 1216865 cover 6006 relaxbad 6006 maximal leaves 0 orig bad 0 valid 0 elapsed 0.00921839
+k 4 sets 58409520 cover 854519 relaxbad 854463 maximal leaves 4576 orig bad 4416 valid 0 elapsed 0.697877
+k 5 sets 2231243664 cover 66677795 relaxbad 66675643 maximal leaves 1592992 orig bad 1567200 valid 0 elapsed 47.5985

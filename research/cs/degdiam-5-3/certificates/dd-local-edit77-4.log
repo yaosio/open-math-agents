@@ -1,0 +1,11 @@
+base 77 4 192619 6
+0 True time 3.8711696899990784 clauses 192619 targets 6 {'restarts': 68, 'conflicts': 780, 'decisions': 22026, 'propagations': 18556535}
+BEST 77 edits 4 3
+1 True time 10.250109536995296 clauses 322781 targets 36 {'restarts': 68, 'conflicts': 1743, 'decisions': 26606, 'propagations': 60805132}
+BEST 55 edits 4 4
+2 True time 17.330083965993254 clauses 434068 targets 66 {'restarts': 85, 'conflicts': 2102, 'decisions': 37954, 'propagations': 88753599}
+3 True time 19.680125783997937 clauses 491599 targets 96 {'restarts': 91, 'conflicts': 3142, 'decisions': 43306, 'propagations': 94959193}
+BEST 47 edits 4 3
+4 True time 23.338942293994478 clauses 540674 targets 126 {'restarts': 108, 'conflicts': 3466, 'decisions': 52806, 'propagations': 115483014}
+5 True time 129.33701522898627 clauses 567401 targets 156 {'restarts': 531, 'conflicts': 18570, 'decisions': 242907, 'propagations': 567016929}
+6 None time 284.9538373319956 clauses 576914 targets 186 {'restarts': 998, 'conflicts': 48570, 'decisions': 416050, 'propagations': 1208869080}

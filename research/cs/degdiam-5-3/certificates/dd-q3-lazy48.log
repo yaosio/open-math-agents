@@ -1,0 +1,3 @@
+B triple orbits 51 of 2024
+orbit 48 base clauses 123744
+0 None total sec 8.080440767997061 clauses 123744 {'restarts': 1517, 'conflicts': 20002, 'decisions': 146545, 'propagations': 34450368}

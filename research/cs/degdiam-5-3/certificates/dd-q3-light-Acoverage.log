@@ -1,0 +1,7 @@
+B triple orbits 51 of 2024
+246704
+50 False 6.867117829009658 {'restarts': 350, 'conflicts': 9036, 'decisions': 18679, 'propagations': 18737036}
+49 False 10.935281609999947 {'restarts': 959, 'conflicts': 20958, 'decisions': 45582, 'propagations': 42705076}
+48 None 36.96151436799846 {'restarts': 4037, 'conflicts': 80959, 'decisions': 184946, 'propagations': 202300670}
+47 None 66.34249418100808 {'restarts': 6391, 'conflicts': 140959, 'decisions': 312691, 'propagations': 354093585}
+46 None 94.93054939901049 {'restarts': 9192, 'conflicts': 200959, 'decisions': 457669, 'propagations': 508304115}

@@ -1,0 +1,6 @@
+essential neighborhood conditions 10320
+k 0 nodes 1 sets 0 cover 0 essentialbad 0 relaxbad 0 maximal leaves 0 orig bad 0 valid 0 elapsed 1.132e-06
+k 1 nodes 29 sets 0 cover 0 essentialbad 0 relaxbad 0 maximal leaves 0 orig bad 0 valid 0 elapsed 0.000110716
+k 2 nodes 692 sets 4 cover 4 essentialbad 0 relaxbad 4 maximal leaves 0 orig bad 0 valid 0 elapsed 0.000184617
+k 3 nodes 16597 sets 52 cover 52 essentialbad 0 relaxbad 52 maximal leaves 0 orig bad 0 valid 0 elapsed 0.00247729
+k 4 nodes 385231 sets 631 cover 631 essentialbad 0 relaxbad 575 maximal leaves 4576 orig bad 4416 valid 0 elapsed 0.0830842
