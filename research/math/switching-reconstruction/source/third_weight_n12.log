@@ -1,0 +1,4 @@
+Cyclic U,V: (23, 46, 57, 75, 92, 101, 114) (29, 39, 58, 78, 83, 105, 116) moment counts [('candidates', 13824), ('mom1', 13824), ('mom10', 2656), ('mom11', 2656), ('mom2', 4928), ('mom3', 2784), ('mom4', 2656), ('mom5', 2656), ('mom6', 2656), ('mom7', 2656), ('mom8', 2656), ('mom9', 2656)] survivors 2656
+exception support perms 336
+exact opposite-sign automorphisms 2656 unresolved 0
+n8 counts [('candidates', 16), ('mom1', 16), ('mom2', 16), ('mom3', 16), ('mom4', 16), ('mom5', 16), ('mom6', 16), ('mom7', 16)] survivors 16 opposite 16 unresolved 0
