@@ -1,0 +1,8 @@
+budget 7 kernel 907
+budget 8 kernel 1741
+budget 9 kernel 2015
+budget 10 kernel 2082
+budget 11 kernel 2087
+budget 12 kernel 2087
+build 0 7 12 n 49433 clauses 2304678 prep 5.9289612529973965
+CAP no conclusion 0

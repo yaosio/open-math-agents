@@ -1,0 +1,6 @@
+dcad1b7310f613da55d60f38ef7d5b5af885c442d933e31a0ace3299de4ff3ad  /tmp/a373-puncture6-high-all-subset-master.cnf
+c0d1fe2aa139255f526e70496cd6bd11bd02918cc43bcb4c53417eadb69d3fd1  /tmp/a373-puncture6-critical-triple.cnf
+ab4f3042b7073ae69900901f1f1fe0805bb4b4289cd006441c5d131134d847f4  scratch-cache/high-all-subset-combined.cnf
+e969cf36d3f698b1dd2af8cf20e8694634b3d4438173a3b277cc988a483a9099  /tmp/a373-puncture6-low-full-two-max-master.cnf
+1cfa6bf48c9976eaf4464736e89c20d45c286cd13e9c416e75a451a1607ba583  /tmp/a373-high-reused-rup.cnf
+d7372fda9884dc803226769a2dcefd4ed57f6d94280ecb3dec38db8ec7a4fa7f  /tmp/a373-low-reused-rup.cnf
