@@ -1,0 +1,19 @@
+0 299188 test 0 4 rc 20 cat 585 reps 67
+0 300180 test 0 4 rc 20 cat 612 reps 68
+0 300321 test 0 4 rc 20 cat 1362 reps 154
+0 307408 test 1 4 rc 10 cat 840 reps 104
+0 307408 test 4 1 rc 10 cat 840 reps 104
+0 307408 test 3 6 rc 10 cat 840 reps 104
+0 307408 test 6 3 rc 10 cat 840 reps 104
+0 2392658 test 0 3 rc 20 cat 1320 reps 150
+0 2392738 test 1 5 rc 10 cat 498 reps 64
+0 2392738 test 5 1 rc 10 cat 498 reps 64
+0 2392738 test 2 6 rc 10 cat 498 reps 64
+0 2392738 test 6 2 rc 10 cat 498 reps 64
+0 2393169 test 0 3 rc 20 cat 666 reps 78
+0 2393170 test 0 3 rc 20 cat 3756 reps 420
+1 3179618 test 0 1 rc 10 cat 5664 reps 636
+1 3179618 test 1 0 rc 10 cat 5664 reps 636
+1 3179618 test 3 0 rc 10 cat 9051 reps 1013
+1 3179618 test 5 1 rc 10 cat 4710 reps 526
+families 9 excluded 6 unknown 0 elapsed 0.842087

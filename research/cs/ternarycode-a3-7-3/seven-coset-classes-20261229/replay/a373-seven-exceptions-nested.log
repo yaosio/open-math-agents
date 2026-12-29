@@ -1,0 +1,6 @@
+0 307424 projection 0 12 1272 reps 146 13 9 reps 1
+ inner 0 rc13 20 rc12 20 nodes 1325190
+family 0 307424 excluded 1
+1 307536 projection 0 12 966 reps 112 13 9 reps 1
+ inner 0 rc13 20 rc12 20 nodes 45168
+family 1 307536 excluded 1
