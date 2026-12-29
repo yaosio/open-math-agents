@@ -1,0 +1,16 @@
+quad pilot 100 exact excluded 99 unknown 1 max nodes 3925 elapsed 3.154330931000004
+quad pilot 200 exact excluded 198 unknown 2 max nodes 3925 elapsed 6.082409696999093
+quad pilot 300 exact excluded 298 unknown 2 max nodes 3925 elapsed 8.609869133000757
+quad pilot 400 exact excluded 398 unknown 2 max nodes 3925 elapsed 11.026919938998617
+quad pilot 500 exact excluded 497 unknown 3 max nodes 4475 elapsed 13.949293428999226
+quad pilot 600 exact excluded 597 unknown 3 max nodes 4475 elapsed 16.075620921001246
+quad pilot 700 exact excluded 697 unknown 3 max nodes 4475 elapsed 18.35952275800082
+quad pilot 800 exact excluded 796 unknown 4 max nodes 4475 elapsed 20.980435131998092
+quad pilot 900 exact excluded 896 unknown 4 max nodes 4475 elapsed 23.210652598998422
+quad pilot 1000 exact excluded 996 unknown 4 max nodes 4475 elapsed 25.0537531580012
+quad pilot 1100 exact excluded 1096 unknown 4 max nodes 4475 elapsed 27.590744643999642
+quad pilot 1200 exact excluded 1195 unknown 5 max nodes 6193 elapsed 30.480903823998233
+quad pilot 1300 exact excluded 1295 unknown 5 max nodes 6193 elapsed 32.92228429199895
+quad pilot 1400 exact excluded 1394 unknown 6 max nodes 6193 elapsed 35.90488595399802
+quad pilot 1500 exact excluded 1492 unknown 8 max nodes 6193 elapsed 39.3647351719992
+total 1500 elapsed 39.38162476599973

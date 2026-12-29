@@ -1,0 +1,6 @@
+triple pilot 100 exact excluded 100 unknown 0 max nodes 135 elapsed 0.2191537700018671
+triple pilot 200 exact excluded 200 unknown 0 max nodes 207 elapsed 0.4012946960028785
+triple pilot 300 exact excluded 300 unknown 0 max nodes 417 elapsed 0.6547309660018072
+triple pilot 400 exact excluded 400 unknown 0 max nodes 417 elapsed 0.8195626100023219
+triple pilot 500 exact excluded 499 unknown 1 max nodes 1024 elapsed 1.6020348020028905
+total 500 elapsed 1.62507381800242

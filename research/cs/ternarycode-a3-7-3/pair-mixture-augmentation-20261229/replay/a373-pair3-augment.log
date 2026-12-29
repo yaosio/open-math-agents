@@ -1,0 +1,9 @@
+pairs 25 singleton 6419 pair 62336 deeper 6664 nodes 3755 elapsed 0.00866021
+pairs 50 singleton 22268 pair 145719 deeper 13947 nodes 7994 elapsed 0.0329181
+pairs 75 singleton 32198 pair 216116 deeper 19382 nodes 11443 elapsed 0.0472157
+pairs 100 singleton 43427 pair 292990 deeper 23394 nodes 14542 elapsed 0.0701834
+pairs 125 singleton 53042 pair 363120 deeper 28312 nodes 17872 elapsed 0.090774
+pairs 150 singleton 64056 pair 440423 deeper 32746 nodes 21170 elapsed 0.10118
+pairs 175 singleton 75489 pair 529452 deeper 37911 nodes 24845 elapsed 0.113611
+pairs 200 singleton 84242 pair 598118 deeper 42991 nodes 28298 elapsed 0.123931
+END pairs 200 singleton 84242 pair 598118 deeper 42991 nodes 28298 elapsed 0.123955

@@ -1,0 +1,9 @@
+pairs 25 singleton 34612 pair 518887 deeper 49137 nodes 46342 partnerprune 2021 forced 1367 altprune 189623 elapsed 0.110561
+pairs 50 singleton 80737 pair 2822900 deeper 159527 nodes 152444 partnerprune 3428 forced 2080 altprune 1221051 elapsed 0.717804
+pairs 75 singleton 118549 pair 4000523 deeper 231499 nodes 220849 partnerprune 4867 forced 3110 altprune 1733635 elapsed 0.984404
+pairs 100 singleton 160960 pair 5310011 deeper 281642 nodes 269212 partnerprune 6412 forced 4404 altprune 2303461 elapsed 1.21657
+pairs 125 singleton 199940 pair 6443339 deeper 338151 nodes 323105 partnerprune 8287 forced 5631 altprune 2813355 elapsed 1.41698
+pairs 150 singleton 241370 pair 7745625 deeper 405541 nodes 386897 partnerprune 9974 forced 7022 altprune 3376033 elapsed 1.63613
+pairs 175 singleton 284726 pair 9134030 deeper 473288 nodes 450573 partnerprune 12009 forced 8589 altprune 3966864 elapsed 2.0833
+pairs 200 singleton 322251 pair 10103334 deeper 536311 nodes 510526 partnerprune 13908 forced 10058 altprune 4389457 elapsed 2.24467
+END pairs 200 singleton 322251 pair 10103334 deeper 536311 nodes 510526 partnerprune 13908 forced 10058 altprune 4389457 elapsed 2.2447

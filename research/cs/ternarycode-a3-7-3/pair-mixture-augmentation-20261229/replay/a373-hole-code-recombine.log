@@ -1,0 +1,22 @@
+initial exact99 parents 67
+processed 0 pool 67 pair unions 0 max SCC 0 elapsed 8.335600068676285e-05
+processed 20 pool 400 pair unions 210 max SCC 12 elapsed 0.3305167110011098
+processed 40 pool 400 pair unions 820 max SCC 12 elapsed 1.3312445560004562
+processed 60 pool 400 pair unions 1830 max SCC 14 elapsed 2.6233373089999077
+processed 80 pool 400 pair unions 3240 max SCC 14 elapsed 5.801638517001265
+processed 100 pool 400 pair unions 4840 max SCC 14 elapsed 7.7575247599997965
+processed 120 pool 400 pair unions 6440 max SCC 14 elapsed 9.931226745000458
+processed 140 pool 400 pair unions 8040 max SCC 14 elapsed 12.296021146001294
+processed 160 pool 400 pair unions 9640 max SCC 14 elapsed 14.522484893997898
+processed 180 pool 400 pair unions 11240 max SCC 14 elapsed 17.00900232499771
+processed 200 pool 400 pair unions 12840 max SCC 14 elapsed 19.984763149001083
+processed 220 pool 400 pair unions 14440 max SCC 14 elapsed 23.480016205998254
+processed 240 pool 400 pair unions 16040 max SCC 14 elapsed 26.23673435800083
+processed 260 pool 400 pair unions 17640 max SCC 14 elapsed 28.723159414999827
+processed 280 pool 400 pair unions 19240 max SCC 14 elapsed 31.3428081489983
+processed 300 pool 400 pair unions 20840 max SCC 14 elapsed 34.08308686500095
+processed 320 pool 400 pair unions 22440 max SCC 14 elapsed 36.43736977699882
+processed 340 pool 400 pair unions 24040 max SCC 14 elapsed 38.6880915239999
+processed 360 pool 400 pair unions 25640 max SCC 14 elapsed 41.277532576998055
+processed 380 pool 400 pair unions 27240 max SCC 14 elapsed 43.52319197899851
+complete pilot 400 parents 400 pair unions 28760 SCC histogram {8: 2443, 3: 3015, 6: 4525, 2: 1967, 1: 1568, 7: 3647, 10: 723, 9: 1452, 5: 4875, 4: 4229, 11: 254, 12: 47, 13: 11, 14: 4} elapsed 47.3976367030009
