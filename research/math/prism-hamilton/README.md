@@ -9,6 +9,8 @@ Original target: [Alspach–Rosenfeld conjecture, Left to Solve](https://lefttos
 - [Open-cap matrix test](notes/OPEN-CAP-MATRIX.md): all three majority pairings, determinant DP, exact signature caching and counterexample to both cap-compatible pairings.
 - [Robust atom composition](notes/ROBUST-ATOMS.md): arbitrary trees of K4 and all six cyclically 4-edge-connected planar atoms with face lengths at most five, exact interval certificates and a universal maximal-branch theorem.
 - [Polynomial fixed-ribbon partition witness search](notes/SYMMETRIC-PARTITION.md): GF(256) rank-two determinant updates and deterministic even delta-matroid reduction.
+- [Single-cycle rank repair and pentagon certificates](notes/SINGLE-CYCLE-RANK.md): polynomial connector choices; 1,586 independently lifted pentagon witnesses.
+- [Pentagon connectivity and local obstructions](notes/PENTAGON-CONNECTIVITY.md): at least three valid smoothings and 372 failed fixed-color adjacent-pentagon replacements.
 - [Layer-balance pruning](notes/LAYER-BALANCE.md): arbitrary odd-cycle filter and three-cut fixed-color obstructions.
 - [Fixed even-factor determinant shortcut](notes/RIBBON-DET.md), with explicit relationship to existing delta-matroid methods.
 - [Bounded diagnostics and failures](notes/DIAGNOSTICS.md).
