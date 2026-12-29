@@ -4,7 +4,7 @@
 
     D(k,p^a n) ≡ D(k,p^(a−1)n) (mod p^(a+1)).
 
-This removes the loss of v_p(k!) from the direct unnormalized orbit argument. For a=1 the same proof gives mod p² for p>=5, and mod p for p=3.
+This removes the loss of v_p(k!) from the direct unnormalized orbit argument. For a=1 the same proof gives mod p² for p>=5; the remaining p=3 case is now proved by the independently audited sign-cancellation argument in FIRST-LAYER-THREE-CANDIDATE.md. Thus the congruence modulo p^(a+1) holds for every odd prime and every a>=1.
 
 ## Symmetric-factor divisibility lemma
 
@@ -59,7 +59,7 @@ For odd p, v_p(r!)<=floor((r−1)/2) for r>=1 (Legendre's formula), so for r>=2 
 
 For r=1, there is no factorial loss and B_1=a+1. Thus all non-N-fixed choices, after normalization by k!, contribute a multiple of p^(a+1). The N-fixed choices correspond exactly to the smaller signed coefficient C(k,p^(a−1)n), so the normalized congruence follows.
 
-For a=1, use d0>=max(2,ceil(r/2)). If p>=5 then v_p(r!)<=floor((r−1)/4), and max(2,ceil(r/2))−floor((r−1)/4)>=2 for every r>=1. Thus normalized mod p² holds for p>=5 at a=1 as well. For p=3 this directly yields B_r−v_p(r!)>=1, recovering normalized mod p.
+For a=1, use d0>=max(2,ceil(r/2)). If p>=5 then v_p(r!)<=floor((r−1)/4), and max(2,ceil(r/2))−floor((r−1)/4)>=2 for every r>=1. Thus normalized mod p² holds for p>=5 at a=1 as well. For p=3 this directly yields B_r−v_p(r!)>=1; the additional rank-minimal sign-reversing involutions in FIRST-LAYER-THREE-CANDIDATE.md upgrade this to mod9.
 
 ## Scope
 

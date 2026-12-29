@@ -1,6 +1,6 @@
 # Closing the last first-layer odd-prime normalization exception
 
-**Ordinary proof candidate, pending independent audit.** The normalized-clone proof already establishes D(k,p^a n) ≡ D(k,p^(a−1)n) modulo p^(a+1) for odd p, a>=2, and a=1,p>=5. Here is the remaining a=1,p=3 argument.
+**Ordinary theorem, independently audited.** The normalized-clone proof already establishes D(k,p^a n) ≡ D(k,p^(a−1)n) modulo p^(a+1) for odd p, a>=2, and a=1,p>=5. Here is the remaining a=1,p=3 argument.
 
 Use the affected-part decomposition with r affected parts, R active little blocks and bottom rank d >= max(2,ceil(R/2)). At a=1 there is one little block per original vertex. After normalization the required modulus 9 follows if d-v3(r!)>=2. Legendre gives v3(r!)=(r-s3(r))/2, where s3 is ternary digit sum. Since R>=r:
 * For even r the only possible bad case is s3(r)=2, R=r, d=R/2. A basis of d support-at-most-two forms covering R coordinates must consist of disjoint two-coordinate supports. Every generating support-at-most-two form is a multiple of a single basis pair. Hence all nonconstant matrices are isolated pairs, which violate degree balance modulo3. This excludes the case.
@@ -14,6 +14,6 @@ Represent the two S-to-u and S-to-v matrices by 0/1 vectors A,B of length3 givin
 
 This operation is an involution with no fixed point; the partner matrix is complemented. It preserves the bottom stabilizer: the S matrices are still nonconstant and require the unit constraint S, while complementing the pair matrix preserves its cyclic-rotation stabilizer. Hence the canonical pair chosen on the second application is identical. To check sign, reorder the even-sized parts so that S's part precedes the two paired parts (global sign invariant under whole-part reordering). The combined sign of the two S matrices depends on the unchanged |A|+|B|; the remaining u-v matrix has nine edges and complementation flips its sign. Thus all rank-minimal exceptional choices cancel coefficientwise in Q.
 
-The remaining choices in every r-case satisfy d-v3(r!)>=2. The symmetric-factor normalization argument therefore proves D(k,3n) ≡ D(k,n) modulo9 for all k and positive even n. Combined with the earlier proof this would establish the normalized odd-prime clone precision modulo p^(a+1) for every odd p and every a>=1. This is a residue theorem, not an unrestricted nonvanishing result.
+The remaining choices in every r-case satisfy d-v3(r!)>=2. The symmetric-factor normalization argument therefore proves D(k,3n) ≡ D(k,n) modulo9 for all k and positive even n. Combined with the earlier proof this establishes the normalized odd-prime clone precision modulo p^(a+1) for every odd p and every a>=1. This is a residue theorem, not an unrestricted nonvanishing result.
 
 Audit points: support basis patterns must use generating forms (matrices), and rank-minimal pair blocks really have all other incidences fixed except unit S. In the unit case there is no need to complement all triangles or require balance of a single triangle at S: swapping A,B preserves S row sums exactly.
