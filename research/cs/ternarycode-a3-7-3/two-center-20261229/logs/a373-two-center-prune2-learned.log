@@ -1,0 +1,6 @@
+linear capacity rows (31148, 473)
+atlas plus learned threshold clauses 82824
+case 0 orbseed-1.txt
+two-deletion pairs 3837 outside slots 376 active capacity rows 11493 pair restrictions 70500 prep 3.153
+raw edits 33723393000 -> pair+parity 937225 -> all capacity 886876 surviving triples 24199 of 24315 scan seconds 0.318
+active addition slots 168 active addition pairs 3894 active deletion pairs 3837

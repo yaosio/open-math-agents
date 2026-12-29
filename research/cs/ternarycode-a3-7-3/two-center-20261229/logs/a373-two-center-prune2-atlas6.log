@@ -1,0 +1,6 @@
+linear capacity rows (31148, 473)
+complete local threshold clauses 292535
+case 0 orbseed-1.txt
+two-deletion pairs 3837 outside slots 376 active capacity rows 11493 pair restrictions 70500 prep 1.718
+raw edits 33723393000 -> pair+parity 389408 -> all capacity 386924 surviving triples 15217 of 15247 scan seconds 0.198
+active addition slots 157 active addition pairs 2776 active deletion pairs 3837

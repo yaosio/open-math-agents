@@ -1,0 +1,5 @@
+3 types 17 instantiated 7512 new 7512 seconds 0.097
+4 types 4 instantiated 6396 new 6396 seconds 0.164
+5 types 26 instantiated 53772 new 53772 seconds 1.237
+6 types 95 instantiated 224855 new 224855 seconds 8.737
+total exact local threshold exclusions 292535 {3: 7512, 4: 6396, 5: 53772, 6: 224855}

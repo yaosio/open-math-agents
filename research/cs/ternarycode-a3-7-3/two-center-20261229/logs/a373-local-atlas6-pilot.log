@@ -1,0 +1,29 @@
+prefix patterns 310124 suffix raw 766480 -> 3250 row-isometry reps, joint screen 1007903000
+completed 25 skipped disconnected 193 high 17 types 18 secs 1.86853
+completed 50 skipped disconnected 246 high 33 types 23 secs 2.04489
+completed 75 skipped disconnected 454 high 73 types 23 secs 2.18862
+completed 100 skipped disconnected 633 high 83 types 23 secs 2.3331
+completed 125 skipped disconnected 800 high 88 types 23 secs 2.50394
+completed 150 skipped disconnected 906 high 103 types 23 secs 2.62355
+completed 175 skipped disconnected 945 high 106 types 23 secs 2.75148
+completed 200 skipped disconnected 1005 high 118 types 23 secs 2.89193
+completed 225 skipped disconnected 1027 high 133 types 23 secs 3.0281
+completed 250 skipped disconnected 1305 high 164 types 23 secs 3.16737
+completed 275 skipped disconnected 1374 high 165 types 23 secs 3.29909
+completed 300 skipped disconnected 1547 high 169 types 23 secs 3.4401
+completed 325 skipped disconnected 1623 high 177 types 24 secs 3.57937
+completed 350 skipped disconnected 1716 high 181 types 24 secs 3.72453
+completed 375 skipped disconnected 1758 high 182 types 24 secs 3.86389
+completed 400 skipped disconnected 1787 high 186 types 24 secs 4.11658
+completed 425 skipped disconnected 1828 high 193 types 25 secs 4.26478
+completed 450 skipped disconnected 1869 high 201 types 26 secs 4.40998
+completed 475 skipped disconnected 1981 high 234 types 27 secs 4.56986
+completed 500 skipped disconnected 2070 high 235 types 27 secs 4.73701
+completed 525 skipped disconnected 2103 high 237 types 27 secs 4.87535
+completed 550 skipped disconnected 2154 high 241 types 27 secs 5.02055
+completed 575 skipped disconnected 2179 high 247 types 27 secs 5.20945
+completed 600 skipped disconnected 2201 high 254 types 27 secs 5.34838
+completed 625 skipped disconnected 2217 high 270 types 27 secs 5.48515
+completed 650 skipped disconnected 2266 high 300 types 27 secs 5.66813
+total mixed DP states 11102816 infeasible reps 5288998 minimal reps 232 canonical6 27 seconds 5.67859
+completed 651 skipped disconnected 2272 high 327

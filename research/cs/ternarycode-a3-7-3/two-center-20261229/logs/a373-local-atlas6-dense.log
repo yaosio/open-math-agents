@@ -1,0 +1,38 @@
+prefix patterns 310124 suffix raw 766480 -> 3250 row-isometry reps, joint screen 1007903000
+completed 25 skipped disconnected 123 high 2 types 38 secs 2.72711
+completed 50 skipped disconnected 212 high 5 types 45 secs 3.09115
+completed 75 skipped disconnected 246 high 8 types 47 secs 3.61958
+completed 100 skipped disconnected 254 high 15 types 51 secs 4.0531
+completed 125 skipped disconnected 462 high 29 types 51 secs 4.39532
+completed 150 skipped disconnected 625 high 31 types 51 secs 4.68606
+completed 175 skipped disconnected 779 high 32 types 51 secs 4.97927
+completed 200 skipped disconnected 832 high 32 types 51 secs 5.23217
+completed 225 skipped disconnected 915 high 34 types 51 secs 5.69203
+completed 250 skipped disconnected 949 high 34 types 51 secs 5.96413
+completed 275 skipped disconnected 996 high 35 types 51 secs 6.33653
+completed 300 skipped disconnected 1012 high 36 types 51 secs 6.57513
+completed 325 skipped disconnected 1029 high 39 types 51 secs 6.84861
+completed 350 skipped disconnected 1189 high 52 types 51 secs 7.29456
+completed 375 skipped disconnected 1363 high 52 types 51 secs 7.5339
+completed 400 skipped disconnected 1466 high 53 types 51 secs 7.705
+completed 425 skipped disconnected 1569 high 53 types 51 secs 7.86166
+completed 450 skipped disconnected 1626 high 54 types 52 secs 8.03761
+completed 475 skipped disconnected 1715 high 55 types 52 secs 8.16857
+completed 500 skipped disconnected 1756 high 55 types 52 secs 8.29668
+completed 525 skipped disconnected 1784 high 55 types 52 secs 8.47493
+completed 550 skipped disconnected 1820 high 56 types 52 secs 8.65805
+completed 575 skipped disconnected 1836 high 56 types 53 secs 8.87309
+completed 600 skipped disconnected 1872 high 57 types 55 secs 9.17378
+completed 625 skipped disconnected 1901 high 58 types 55 secs 9.6278
+completed 650 skipped disconnected 2007 high 67 types 56 secs 10.1137
+completed 675 skipped disconnected 2076 high 67 types 56 secs 10.28
+completed 700 skipped disconnected 2108 high 67 types 56 secs 10.4648
+completed 725 skipped disconnected 2156 high 68 types 56 secs 10.5958
+completed 750 skipped disconnected 2178 high 69 types 56 secs 10.8871
+completed 775 skipped disconnected 2200 high 70 types 56 secs 11.217
+completed 800 skipped disconnected 2205 high 70 types 56 secs 11.4568
+completed 825 skipped disconnected 2217 high 72 types 56 secs 12.0521
+completed 850 skipped disconnected 2260 high 80 types 57 secs 12.4539
+completed 875 skipped disconnected 2267 high 82 types 58 secs 12.9541
+total mixed DP states 76963800 infeasible reps 9341942 minimal reps 1039 canonical6 58 seconds 13.2975
+completed 882 skipped disconnected 2272 high 96

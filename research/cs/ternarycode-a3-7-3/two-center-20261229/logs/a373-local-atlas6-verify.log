@@ -1,0 +1,11 @@
+independent 6-word suffix BFS 766480 -> 3250, prefix 310124
+verified suffix reps 100 types 53 elapsed 4.59112
+verified suffix reps 200 types 73 elapsed 6.33068
+verified suffix reps 300 types 73 elapsed 7.70438
+verified suffix reps 400 types 77 elapsed 9.13649
+verified suffix reps 500 types 78 elapsed 10.1721
+verified suffix reps 600 types 78 elapsed 11.5718
+verified suffix reps 700 types 84 elapsed 13.6059
+verified suffix reps 800 types 86 elapsed 14.5235
+verified suffix reps 900 types 87 elapsed 16.1517
+independent complete atlas6 processed 978 separator-skipped 2272 canonical 95 exact agreement seconds 18.488
