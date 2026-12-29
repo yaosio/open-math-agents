@@ -1,0 +1,26 @@
+0 master 0.027 sign 0.374 core 15 -> 7 cert 1.502 new 96 total 96
+1 master 0.042 sign 0.107 core 15 -> 12 cert 1.371 new 96 total 192
+2 master 0.02 sign 0.446 core 19 -> 10 cert 0.911 new 48 total 240
+3 master 0.012 sign 0.017 core 20 -> 8 cert 0.479 new 96 total 336
+4 master 0.025 sign 0.044 core 19 -> 8 cert 0.571 new 24 total 360
+5 master 0.023 sign 0.038 core 14 -> 11 cert 1.006 new 96 total 456
+6 master 0.019 sign 0.071 core 26 -> 9 cert 1.475 new 96 total 552
+7 master 0.025 sign 0.585 core 29 -> 20 cert 0.87 new 24 total 576
+8 master 0.031 sign 0.052 core 34 -> 10 cert 1.061 new 192 total 768
+9 master 0.038 sign 0.034 core 33 -> 10 cert 0.844 new 192 total 960
+10 master 0.028 sign 0.048 core 31 -> 23 cert 1.365 new 192 total 1152
+11 master 0.047 sign 0.021 core 27 -> 14 cert 1.075 new 192 total 1344
+12 master 0.016 sign 0.051 core 39 -> 20 cert 1.988 new 192 total 1536
+13 master 0.021 sign 0.032 core 31 -> 18 cert 1.193 new 192 total 1728
+14 master 0.024 sign 0.007 core 38 -> 30 cert 2.688 new 384 total 2112
+15 master 0.021 sign 0.019 core 31 -> 14 cert 1.176 new 96 total 2208
+16 master 0.019 sign 0.003 core 37 -> 31 cert 1.418 new 384 total 2592
+17 master 0.049 sign 0.007 core 30 -> 27 cert 0.839 new 192 total 2784
+18 master 0.016 sign 0.016 core 32 -> 23 cert 0.9 new 384 total 3168
+19 master 0.018 sign 0.025 core 32 -> 17 cert 1.077 new 192 total 3360
+20 master 0.016 sign 0.062 core 15 -> 7 cert 0.989 new 96 total 3456
+21 master 0.006 sign 0.018 core 23 -> 7 cert 0.676 new 96 total 3552
+22 master 0.004 sign 0.003 core 22 -> 8 cert 0.739 new 96 total 3648
+23 master 0.011 sign 0.016 core 12 -> 7 cert 0.764 new 96 total 3744
+24 master 0.005 sign 0.01 core 18 -> 8 cert 0.551 new 192 total 3936
+total 25 time 35.37433243099804

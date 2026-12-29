@@ -1,0 +1,36 @@
+candidate orbseed-1.txt 14 outside 24 pool 38 cover 15 prep 0.078
+candidate orbseed-1.txt 14 outside 36 pool 50 cover 17 prep 0.062
+candidate orbseed-1.txt 18 outside 50 pool 68 cover 20 prep 0.105
+candidate orbseed-1.txt 18 outside 37 pool 55 cover 20 prep 0.047
+candidate orbseed-1.txt 22 outside 57 pool 79 cover 24 prep 0.069
+candidate orbseed-1.txt 22 outside 58 pool 80 cover 26 prep 0.057
+candidate orbseed-1.txt 26 outside 79 pool 105 cover 31 prep 0.039
+candidate orbseed-1.txt 26 outside 94 pool 120 cover 29 prep 0.072
+candidate orbseed-2.txt 14 outside 37 pool 51 cover 18 prep 0.027
+candidate orbseed-2.txt 14 outside 25 pool 39 cover 15 prep 0.01
+candidate orbseed-2.txt 18 outside 38 pool 56 cover 19 prep 0.021
+candidate orbseed-2.txt 18 outside 41 pool 59 cover 19 prep 0.021
+candidate orbseed-2.txt 22 outside 61 pool 83 cover 25 prep 0.025
+candidate orbseed-2.txt 22 outside 55 pool 77 cover 26 prep 0.044
+candidate orbseed-2.txt 26 outside 77 pool 103 cover 31 prep 0.087
+candidate orbseed-2.txt 26 outside 82 pool 108 cover 31 prep 0.087
+candidate orbseed-3.txt 14 outside 24 pool 38 cover 15 prep 0.018
+candidate orbseed-3.txt 14 outside 32 pool 46 cover 16 prep 0.015
+candidate orbseed-3.txt 18 outside 44 pool 62 cover 20 prep 0.03
+candidate orbseed-3.txt 18 outside 42 pool 60 cover 21 prep 0.03
+candidate orbseed-3.txt 22 outside 59 pool 81 cover 27 prep 0.051
+candidate orbseed-3.txt 22 outside 61 pool 83 cover 26 prep 0.056
+candidate orbseed-3.txt 26 outside 82 pool 108 cover 32 prep 0.095
+candidate orbseed-3.txt 26 outside 76 pool 102 cover 29 prep 0.129
+solve orbseed-3.txt 26 pool 108 upper slack 6 status 20 True sec 0.081
+solve orbseed-2.txt 26 pool 108 upper slack 5 status 20 True sec 0.049
+solve orbseed-1.txt 26 pool 105 upper slack 5 status 20 True sec 0.013
+solve orbseed-2.txt 26 pool 103 upper slack 5 status 20 True sec 0.038
+solve orbseed-3.txt 22 pool 81 upper slack 5 status 20 True sec 0.018
+solve orbseed-3.txt 22 pool 83 upper slack 4 status 20 True sec 0.028
+solve orbseed-2.txt 14 pool 51 upper slack 4 status 20 True sec 0.012
+solve orbseed-1.txt 22 pool 80 upper slack 4 status 20 True sec 0.028
+solve orbseed-2.txt 22 pool 77 upper slack 4 status 20 True sec 0.019
+solve orbseed-1.txt 26 pool 120 upper slack 3 status 20 True sec 0.052
+solve orbseed-3.txt 26 pool 102 upper slack 3 status 20 True sec 0.026
+solve orbseed-2.txt 22 pool 83 upper slack 3 status 20 True sec 0.021

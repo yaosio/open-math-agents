@@ -1,0 +1,71 @@
+// Direct near-code repair: enumerate compatible new-word cliques with bounded blocker union.
+// Exact if completed; any cap is UNKNOWN. No reliance on the local-pattern atlases.
+#include <algorithm>
+#include <array>
+#include <chrono>
+#include <cstdint>
+#include <fstream>
+#include <iostream>
+#include <vector>
+#include <unordered_map>
+using namespace std;using U=__uint128_t;using L=uint64_t;
+int F[2187][7],W[100],r,n,words;long long nodes=0;int maxsec;auto start=chrono::steady_clock::now();
+struct Cand{int w;U m;};vector<Cand>C;vector<U>covers;vector<vector<L>> adj;vector<int>chosen,answer;U ansmask=0;
+struct Hash{size_t operator()(U a)const{return ((L)a*0x9e3779b97f4a7c15ULL)^((L)(a>>64)*0x517cc1b727220a95ULL);}};unordered_map<U,vector<int>,Hash>byMask;unordered_map<U,vector<L>,Hash>memo;
+int pop(U q){return __builtin_popcountll((L)q)+__builtin_popcountll((L)(q>>64));}
+int need(U q){int n=pop(q),v=101;for(U c:covers)v=min(v,pop(c&~q));return n+v;}
+int dist(int a,int b){int d=0;for(int i=0;i<7;i++)d+=F[a][i]!=F[b][i];return d;}
+bool bit(const vector<L>&b,int x){return b[x/64]>>(x%64)&1;}
+void clear(vector<L>&b,int x){b[x/64]&=~(L(1)<<(x%64));}
+int first(const vector<L>&b){for(int i=0;i<words;i++)if(b[i])return 64*i+__builtin_ctzll(b[i]);return -1;}
+bool empty(const vector<L>&b){return first(b)<0;}
+bool dfs(vector<L>P,U mask,int depth){
+ if((++nodes&4095)==0&&chrono::duration<double>(chrono::steady_clock::now()-start).count()>maxsec)throw 1;
+ if(depth==r){answer=chosen;ansmask=mask;return true;}
+ if(mask&&need(mask)==r){
+  vector<L> allow(words,0);
+  for(U c:covers){U D=mask|c;if(pop(D)!=r)continue;
+   auto it=memo.find(D);
+   if(it!=memo.end()){for(int j=0;j<words;j++)allow[j]|=it->second[j];continue;}
+   vector<L> b(words,0);U q=D;
+   while(true){auto p=byMask.find(q);if(p!=byMask.end())for(int x:p->second)b[x/64]|=L(1)<<(x%64);if(!q)break;q=(q-1)&D;}
+   if(memo.size()<120000)memo.emplace(D,b);
+   for(int j=0;j<words;j++)allow[j]|=b[j];
+  }
+  for(int j=0;j<words;j++)P[j]&=allow[j];
+ }else if(mask){
+  for(int j=0;j<words;j++){L q=P[j];while(q){int b=__builtin_ctzll(q);q&=q-1;int i=64*j+b;if(need(mask|C[i].m)>r)clear(P,i);}}
+ }
+ vector<int>order,col;vector<L>un=P;int k=0;
+ while(!empty(un)){++k;auto q=un;while(!empty(q)){int v=first(q);order.push_back(v);col.push_back(k);clear(q,v);clear(un,v);for(int j=0;j<words;j++)q[j]&=~adj[v][j];}}
+ for(int i=(int)order.size()-1;i>=0;i--){
+  if(depth+col[i]<r)return false;
+  int v=order[i];if(!bit(P,v))continue;
+  auto Q=P;for(int j=0;j<words;j++)Q[j]&=adj[v][j];
+  chosen.push_back(v);if(dfs(Q,mask|C[v].m,depth+1))return true;chosen.pop_back();clear(P,v);
+ }
+ return false;
+}
+int main(int argc,char**argv){
+ r=stoi(argv[1]);maxsec=stoi(argv[2]);for(int i=0;i<2187;i++){int x=i;for(int j=6;j>=0;j--)F[i][j]=x%3,x/=3;}for(int i=0;i<100;i++)cin>>W[i];
+ vector<pair<int,int>>bad;U endpoints=0;vector<bool>in(2187);
+ for(int i=0;i<100;i++){in[W[i]]=true;for(int j=0;j<i;j++)if(dist(W[i],W[j])<3){bad.push_back({i,j});endpoints|=(U)1<<i|(U)1<<j;}}
+ vector<int>ep;for(int i=0;i<100;i++)if(endpoints>>i&1)ep.push_back(i);
+ for(int k=1;k<(1<<(int)ep.size());k++){U v=0;for(int a=0;a<(int)ep.size();a++)if(k>>a&1)v|=(U)1<<ep[a];bool ok=true;for(auto[a,b]:bad)if(!((v>>a|v>>b)&1)){ok=false;break;}if(ok)covers.push_back(v);}
+ {vector<U>keep;for(U c:covers){bool min=true;for(U d:covers)if(d!=c&&(d&c)==d){min=false;break;}if(min)keep.push_back(c);}covers=keep;}
+ for(int w=0;w<2187;w++)if(!in[w]){U m=0;for(int i=0;i<100;i++)if(dist(w,W[i])<3)m|=(U)1<<i;if(need(m)<=r)C.push_back({w,m});}
+ // Build pair graph requiring both distance compatibility and feasible union budget.
+ n=C.size();words=(n+63)/64;adj.assign(n,vector<L>(words));for(int i=0;i<n;i++)byMask[C[i].m].push_back(i);
+ for(int i=0;i<n;i++)for(int j=i+1;j<n;j++)if(need(C[i].m|C[j].m)<=r&&dist(C[i].w,C[j].w)>=3){adj[i][j/64]|=L(1)<<(j%64);adj[j][i/64]|=L(1)<<(i%64);}
+ vector<L>P(words,~L(0));if(n%64)P.back()=(L(1)<<(n%64))-1;
+ // Minimal repair partner constraint, non-defect blockers can each require
+ // another compatible new word. For exact r this is sound cumulatively
+ // after smaller repairs have been tested.
+ vector<vector<L>> B(100,vector<L>(words));for(int i=0;i<n;i++)for(int j=0;j<100;j++)if(C[i].m>>j&1)B[j][i/64]|=L(1)<<(i%64);
+ int removed=0;
+ while(true){vector<int>dead;for(int i=0;i<n;i++)if(bit(P,i)){U q=C[i].m&~endpoints;for(int j=0;j<100;j++)if(q>>j&1){bool ok=false;for(int k=0;k<words;k++)if(P[k]&adj[i][k]&B[j][k]){ok=true;break;}if(!ok){dead.push_back(i);break;}}}if(dead.empty())break;for(int i:dead)clear(P,i);removed+=dead.size();}
+ start=chrono::steady_clock::now();try{bool ok=dfs(P,0,0);cout<<(ok?"SAT":"UNSAT");if(ok){U d=ansmask;U best=0;int v=101;for(U c:covers)if(pop(c&~d)<v)v=pop(c&~d),best=c;d|=best;
+ for(int j=0;j<100&&pop(d)<r;j++)if(!(d>>j&1))d|=(U)1<<j;cout<<" WORDS";for(int j=0;j<100;j++)if(!(d>>j&1))cout<<" "<<W[j];for(int j:answer)cout<<" "<<C[j].w;cout<<"\n";}}
+ catch(int){cout<<"UNKNOWN";}
+ cout<<" n "<<n<<" kernel "<<n-removed<<" nodes "<<nodes<<" cache "<<memo.size()<<" seconds "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<"\n";
+}

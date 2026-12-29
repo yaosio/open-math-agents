@@ -1,0 +1,16 @@
+0 master 1.819 sign 0.048 core 11 -> 11 cert 0.015 new 20000 total 457400
+1 master 5.634 sign 0.014 core 21 -> 13 cert 0.013 new 20001 total 477401
+2 master 10.1 sign 0.029 core 24 -> 13 cert 0.015 new 20000 total 497401
+3 master 5.964 sign 0.008 core 15 -> 13 cert 0.008 new 20000 total 517401
+4 master 12.531 sign 0.004 core 18 -> 16 cert 0.008 new 20001 total 537402
+5 master 6.036 sign 0.01 core 16 -> 15 cert 0.006 new 20001 total 557403
+6 master 5.527 sign 0.001 core 13 -> 12 cert 0.005 new 20000 total 577403
+7 master 4.99 sign 0.014 core 16 -> 11 cert 0.014 new 20000 total 597403
+8 master 7.191 sign 0.006 core 18 -> 12 cert 0.012 new 20000 total 617403
+9 master 3.989 sign 0.002 core 15 -> 14 cert 0.005 new 20000 total 637403
+10 master 4.749 sign 0.021 core 28 -> 26 cert 0.013 new 20001 total 657404
+11 master 4.486 sign 0.004 core 22 -> 15 cert 0.007 new 20000 total 677404
+12 master 3.925 sign 0.003 core 15 -> 14 cert 0.004 new 20001 total 697405
+13 master 3.099 sign 0.003 core 15 -> 15 cert 0.005 new 20001 total 717406
+master 0 iteration 14 seconds 20.009131679998973
+total 14 112.83941511599915

@@ -1,0 +1,182 @@
+[
+  {
+    "i": 0,
+    "r": 5,
+    "eligible": 1739,
+    "kernel": 14,
+    "rounds": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.006484931996965315
+  },
+  {
+    "i": 1,
+    "r": 5,
+    "eligible": 1730,
+    "kernel": 15,
+    "rounds": 5,
+    "status": 20,
+    "verified": true,
+    "sec": 0.007059824998577824
+  },
+  {
+    "i": 2,
+    "r": 5,
+    "eligible": 1744,
+    "kernel": 33,
+    "rounds": 3,
+    "status": 20,
+    "verified": true,
+    "sec": 0.007186704999185167
+  },
+  {
+    "i": 3,
+    "r": 5,
+    "eligible": 1731,
+    "kernel": 22,
+    "rounds": 2,
+    "status": 20,
+    "verified": true,
+    "sec": 0.004839138997340342
+  },
+  {
+    "i": 4,
+    "r": 5,
+    "eligible": 1744,
+    "kernel": 17,
+    "rounds": 3,
+    "status": 20,
+    "verified": true,
+    "sec": 0.007179264001024421
+  },
+  {
+    "i": 5,
+    "r": 5,
+    "eligible": 1738,
+    "kernel": 56,
+    "rounds": 3,
+    "status": 20,
+    "verified": true,
+    "sec": 0.01613506599824177
+  },
+  {
+    "i": 0,
+    "r": 6,
+    "eligible": 2031,
+    "kernel": 274,
+    "rounds": 3,
+    "status": 20,
+    "verified": true,
+    "sec": 0.08973752499878174
+  },
+  {
+    "i": 1,
+    "r": 6,
+    "eligible": 2037,
+    "kernel": 274,
+    "rounds": 2,
+    "status": 20,
+    "verified": true,
+    "sec": 0.1821619920010562
+  },
+  {
+    "i": 2,
+    "r": 6,
+    "eligible": 2033,
+    "kernel": 271,
+    "rounds": 2,
+    "status": 20,
+    "verified": true,
+    "sec": 0.1354255930018553
+  },
+  {
+    "i": 3,
+    "r": 6,
+    "eligible": 2030,
+    "kernel": 32,
+    "rounds": 5,
+    "status": 20,
+    "verified": true,
+    "sec": 0.011598757999308873
+  },
+  {
+    "i": 4,
+    "r": 6,
+    "eligible": 2021,
+    "kernel": 28,
+    "rounds": 5,
+    "status": 20,
+    "verified": true,
+    "sec": 0.018136040998797398
+  },
+  {
+    "i": 5,
+    "r": 6,
+    "eligible": 2031,
+    "kernel": 264,
+    "rounds": 2,
+    "status": 20,
+    "verified": true,
+    "sec": 0.12347652300013578
+  },
+  {
+    "i": 0,
+    "r": 7,
+    "eligible": 2087,
+    "kernel": 884,
+    "rounds": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 3.589986217000842
+  },
+  {
+    "i": 1,
+    "r": 7,
+    "eligible": 2087,
+    "kernel": 895,
+    "rounds": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 5.67022507799993
+  },
+  {
+    "i": 2,
+    "r": 7,
+    "eligible": 2087,
+    "kernel": 888,
+    "rounds": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 4.268956071999128
+  },
+  {
+    "i": 3,
+    "r": 7,
+    "eligible": 2084,
+    "kernel": 349,
+    "rounds": 2,
+    "status": 20,
+    "verified": true,
+    "sec": 0.2085165539974696
+  },
+  {
+    "i": 4,
+    "r": 7,
+    "eligible": 2084,
+    "kernel": 361,
+    "rounds": 2,
+    "status": 20,
+    "verified": true,
+    "sec": 0.198236819000158
+  },
+  {
+    "i": 5,
+    "r": 7,
+    "eligible": 2087,
+    "kernel": 916,
+    "rounds": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 5.783039006000763
+  }
+]

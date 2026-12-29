@@ -1,0 +1,7 @@
+500 raw 24338 unique 5880 sec 5.6876
+1000 raw 49014 unique 12936 sec 11.6713
+1500 raw 73974 unique 19670 sec 17.9783
+2000 raw 99175 unique 24794 sec 23.9529
+2500 raw 124255 unique 27599 sec 29.8614
+3000 raw 149533 unique 30568 sec 34.7335
+parents 3211 raw 160314 star 5752 raw distinct 135006 canonical 30827 infeasible 900 minimal 17 sec 36.6323

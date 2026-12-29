@@ -1,0 +1,14 @@
+cap 2 center 0 profiles 126 bad 0 minimal 0 beyond volume/full caps 0 cache 619 sec 0.015185460000793682
+extra []
+cap 2 center 1 profiles 126 bad 0 minimal 0 beyond volume/full caps 0 cache 558 sec 0.005789667000499321
+extra []
+cap 2 center 2 profiles 126 bad 8 minimal 2 beyond volume/full caps 2 cache 1567 sec 0.009793140001420397
+extra [((0, 0), (2, 2), (2, 2), (2, 2)), ((0, 2), (1, 2), (2, 2), (2, 2))]
+cap 3 center 0 profiles 715 bad 4 minimal 2 beyond volume/full caps 2 cache 5951 sec 0.06126779999976861
+extra [((1, 3), (3, 3), (3, 3), (3, 3)), ((2, 3), (2, 3), (3, 3), (3, 3))]
+cap 3 center 1 profiles 715 bad 164 minimal 1 beyond volume/full caps 1 cache 5900 sec 0.03183542999977362
+extra [((0, 0), (0, 0), (0, 3), (3, 3))]
+cap 3 center 2 profiles 715 bad 459 minimal 10 beyond volume/full caps 10 cache 4098 sec 0.018560168999101734
+extra [((0, 0), (0, 0), (0, 2), (3, 3)), ((0, 0), (0, 0), (0, 3), (2, 3)), ((0, 0), (0, 0), (1, 3), (1, 3)), ((0, 0), (0, 0), (2, 2), (2, 3)), ((0, 0), (0, 2), (0, 2), (2, 3)), ((0, 0), (0, 2), (0, 3), (0, 3)), ((0, 0), (0, 3), (2, 2), (2, 2)), ((0, 0), (2, 2), (2, 2), (2, 2)), ((0, 2), (0, 2), (0, 3), (2, 2)), ((0, 2), (1, 2), (2, 2), (2, 2))]
+cap 3 center 3 profiles 715 bad 659 minimal 26 beyond volume/full caps 2 cache 904 sec 0.0031614889994671103
+extra [((0, 0), (0, 0), (0, 2), (2, 2)), ((0, 0), (0, 2), (0, 2), (0, 2))]

@@ -1,0 +1,36 @@
+candidate orbseed-1.txt 36 outside 166 pool 202 cover 42 prep 0.163
+candidate orbseed-1.txt 36 outside 157 pool 193 cover 41 prep 0.1
+candidate orbseed-1.txt 44 outside 224 pool 268 cover 55 prep 0.136
+candidate orbseed-1.txt 44 outside 228 pool 272 cover 55 prep 0.161
+candidate orbseed-1.txt 52 outside 313 pool 365 cover 66 prep 0.222
+candidate orbseed-1.txt 52 outside 317 pool 369 cover 67 prep 0.23
+candidate orbseed-1.txt 60 outside 441 pool 501 cover 80 prep 0.218
+candidate orbseed-1.txt 60 outside 454 pool 514 cover 79 prep 0.611
+candidate orbseed-2.txt 36 outside 132 pool 168 cover 41 prep 0.175
+candidate orbseed-2.txt 36 outside 131 pool 167 cover 45 prep 0.15
+candidate orbseed-2.txt 44 outside 191 pool 235 cover 52 prep 0.162
+candidate orbseed-2.txt 44 outside 200 pool 244 cover 58 prep 0.346
+candidate orbseed-2.txt 52 outside 292 pool 344 cover 67 prep 0.458
+candidate orbseed-2.txt 52 outside 348 pool 400 cover 74 prep 0.452
+candidate orbseed-2.txt 60 outside 430 pool 490 cover 86 prep 1.036
+candidate orbseed-2.txt 60 outside 459 pool 519 cover 94 prep 0.674
+candidate orbseed-3.txt 36 outside 151 pool 187 cover 43 prep 0.221
+candidate orbseed-3.txt 36 outside 136 pool 172 cover 43 prep 0.412
+candidate orbseed-3.txt 44 outside 254 pool 298 cover 59 prep 1.14
+candidate orbseed-3.txt 44 outside 261 pool 305 cover 59 prep 0.585
+candidate orbseed-3.txt 52 outside 355 pool 407 cover 76 prep 0.346
+candidate orbseed-3.txt 52 outside 355 pool 407 cover 72 prep 0.336
+candidate orbseed-3.txt 60 outside 459 pool 519 cover 91 prep 0.299
+candidate orbseed-3.txt 60 outside 467 pool 527 cover 89 prep 1.014
+solve orbseed-2.txt 60 pool 519 upper slack 34 status 0 False sec 10.026
+solve orbseed-3.txt 60 pool 519 upper slack 31 status 0 False sec 10.018
+solve orbseed-3.txt 60 pool 527 upper slack 29 status 0 False sec 10.01
+solve orbseed-2.txt 60 pool 490 upper slack 26 status 0 False sec 10.01
+solve orbseed-3.txt 52 pool 407 upper slack 24 status 0 False sec 10.009
+solve orbseed-2.txt 52 pool 400 upper slack 22 status 0 False sec 10.181
+solve orbseed-1.txt 60 pool 501 upper slack 20 status 0 False sec 10.01
+solve orbseed-3.txt 52 pool 407 upper slack 20 status 0 False sec 10.012
+solve orbseed-1.txt 60 pool 514 upper slack 19 status 0 False sec 10.01
+solve orbseed-1.txt 52 pool 369 upper slack 15 status 0 False sec 10.017
+solve orbseed-3.txt 44 pool 305 upper slack 15 status 0 False sec 10.021
+solve orbseed-3.txt 44 pool 298 upper slack 15 status 0 False sec 10.016

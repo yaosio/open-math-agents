@@ -1,0 +1,14 @@
+parents 250 raw 12128 degree-pruned 783 unique 2743 sec 4.867609334000008
+parents 500 raw 24338 degree-pruned 1400 unique 5880 sec 11.34099656899889
+parents 750 raw 36707 degree-pruned 1722 unique 10440 sec 14.44873671499954
+parents 1000 raw 49014 degree-pruned 2455 unique 12936 sec 16.763289276999785
+parents 1250 raw 61485 degree-pruned 2939 unique 16589 sec 18.98099310899852
+parents 1500 raw 73974 degree-pruned 3313 unique 19670 sec 21.189081285998327
+parents 1750 raw 86584 degree-pruned 3655 unique 22378 sec 23.527877399999852
+parents 2000 raw 99175 degree-pruned 3778 unique 24794 sec 25.89753180199841
+parents 2250 raw 111665 degree-pruned 4354 unique 25894 sec 27.865741259998686
+parents 2500 raw 124255 degree-pruned 4696 unique 27599 sec 29.54315368599964
+parents 2750 raw 136893 degree-pruned 5098 unique 29846 sec 31.05881983299878
+parents 3000 raw 149533 degree-pruned 5518 unique 30568 sec 32.4286989839984
+generation complete 3211 raw 160314 degree-pruned 5752 unique 30827 sec 33.691191317999255
+checked 30827 infeasible 900 minimal connected 17 classification seconds 1.1465140719992633

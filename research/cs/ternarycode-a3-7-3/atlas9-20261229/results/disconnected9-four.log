@@ -1,0 +1,6 @@
+paw shape [[0, 0, 0, 0, 0], [0, 0, 0, 0, 1], [0, 0, 0, 0, 2], [0, 0, 0, 1, 0]] candidate 0 star 0 infeasible 0 sec 4.639000144379679e-05
+square shape [[0, 0, 0, 0, 0], [0, 0, 0, 0, 1], [0, 0, 0, 1, 1], [0, 0, 0, 1, 0]] candidate 9606 star 0 infeasible 0 sec 1.0120050120003725
+path shape [[0, 0, 0, 1, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 1], [0, 0, 0, 2, 1]] candidate 0 star 0 infeasible 0 sec 0.0005666520009981468
+star shape [[0, 0, 0, 0, 0], [0, 0, 0, 0, 1], [0, 0, 0, 1, 0], [0, 0, 1, 0, 0]] candidate 2547 star 0 infeasible 0 sec 0.22358069300025818
+path shape [[0, 0, 0, 1, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 1], [0, 0, 1, 0, 1]] candidate 0 star 0 infeasible 0 sec 3.9348999052890576e-05
+total minimal 0 time 1.6298037249998742

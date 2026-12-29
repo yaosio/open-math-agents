@@ -1,0 +1,74 @@
+[
+  {
+    "i": 0,
+    "r": 8,
+    "result": "UNSAT n 2087 kernel 1761 nodes 731110 cache 120000 seconds 5.04922",
+    "elapsed": 5.180719561001752
+  },
+  {
+    "i": 1,
+    "r": 8,
+    "result": "UNSAT n 2087 kernel 1760 nodes 687469 cache 120000 seconds 6.10054",
+    "elapsed": 6.211241463002807
+  },
+  {
+    "i": 2,
+    "r": 8,
+    "result": "UNSAT n 2087 kernel 1783 nodes 546046 cache 120000 seconds 3.4714",
+    "elapsed": 3.571865161997266
+  },
+  {
+    "i": 3,
+    "r": 8,
+    "result": "UNSAT n 2037 kernel 984 nodes 258643 cache 101472 seconds 1.03196",
+    "elapsed": 1.110607593000168
+  },
+  {
+    "i": 4,
+    "r": 8,
+    "result": "UNSAT n 2037 kernel 1011 nodes 309052 cache 93524 seconds 1.12413",
+    "elapsed": 1.2468348210022668
+  },
+  {
+    "i": 5,
+    "r": 8,
+    "result": "UNSAT n 2087 kernel 1771 nodes 590963 cache 120000 seconds 4.19456",
+    "elapsed": 4.330548469999485
+  },
+  {
+    "i": 0,
+    "r": 9,
+    "result": "UNKNOWN n 2087 kernel 2024 nodes 1036288 cache 120000 seconds 15.0044",
+    "elapsed": 15.117713597999682
+  },
+  {
+    "i": 1,
+    "r": 9,
+    "result": "UNKNOWN n 2087 kernel 2036 nodes 1114112 cache 120000 seconds 15.0197",
+    "elapsed": 15.131758495001122
+  },
+  {
+    "i": 2,
+    "r": 9,
+    "result": "UNKNOWN n 2087 kernel 2027 nodes 913408 cache 120000 seconds 15.045",
+    "elapsed": 15.260192048001045
+  },
+  {
+    "i": 3,
+    "r": 9,
+    "result": "UNKNOWN n 2087 kernel 1830 nodes 634880 cache 120000 seconds 15.0622",
+    "elapsed": 15.177547870000126
+  },
+  {
+    "i": 4,
+    "r": 9,
+    "result": "UNKNOWN n 2087 kernel 1833 nodes 675840 cache 120000 seconds 15.0309",
+    "elapsed": 15.170483328998671
+  },
+  {
+    "i": 5,
+    "r": 9,
+    "result": "UNKNOWN n 2087 kernel 2037 nodes 786432 cache 120000 seconds 15.1712",
+    "elapsed": 15.40540358999715
+  }
+]

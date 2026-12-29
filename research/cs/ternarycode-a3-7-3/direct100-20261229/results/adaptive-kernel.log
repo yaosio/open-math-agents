@@ -1,0 +1,48 @@
+orbseed-1.txt 36 0 outside 166 kernel 163 components [(36, 163)] rounds 1 sec 0.023
+solve kernel-orbseed-1-36-0-0 20 True 0.44
+orbseed-1.txt 36 1 outside 157 kernel 151 components [(36, 151)] rounds 1 sec 0.02
+solve kernel-orbseed-1-36-1-0 20 True 0.359
+orbseed-1.txt 44 0 outside 224 kernel 222 components [(44, 222)] rounds 1 sec 0.032
+solve kernel-orbseed-1-44-0-0 20 True 1.056
+orbseed-1.txt 44 1 outside 228 kernel 228 components [(44, 228)] rounds 0 sec 0.041
+solve kernel-orbseed-1-44-1-0 20 True 2.637
+orbseed-1.txt 52 0 outside 313 kernel 313 components [(52, 313)] rounds 0 sec 0.055
+solve kernel-orbseed-1-52-0-0 0 False 6.011
+orbseed-1.txt 52 1 outside 317 kernel 317 components [(52, 317)] rounds 0 sec 0.06
+solve kernel-orbseed-1-52-1-0 0 False 6.018
+orbseed-1.txt 60 0 outside 441 kernel 441 components [(60, 441)] rounds 0 sec 0.084
+solve kernel-orbseed-1-60-0-0 0 False 6.013
+orbseed-1.txt 60 1 outside 454 kernel 454 components [(60, 454)] rounds 0 sec 0.088
+solve kernel-orbseed-1-60-1-0 0 False 6.008
+orbseed-2.txt 36 0 outside 132 kernel 128 components [(36, 128)] rounds 2 sec 0.016
+solve kernel-orbseed-2-36-0-0 20 True 0.203
+orbseed-2.txt 36 1 outside 131 kernel 127 components [(36, 127)] rounds 1 sec 0.021
+solve kernel-orbseed-2-36-1-0 20 True 0.17
+orbseed-2.txt 44 0 outside 191 kernel 187 components [(44, 187)] rounds 1 sec 0.028
+solve kernel-orbseed-2-44-0-0 20 True 0.744
+orbseed-2.txt 44 1 outside 200 kernel 196 components [(44, 196)] rounds 1 sec 0.027
+solve kernel-orbseed-2-44-1-0 20 True 0.921
+orbseed-2.txt 52 0 outside 292 kernel 292 components [(52, 292)] rounds 0 sec 0.049
+solve kernel-orbseed-2-52-0-0 0 False 6.006
+orbseed-2.txt 52 1 outside 348 kernel 345 components [(51, 345)] rounds 1 sec 0.139
+solve kernel-orbseed-2-52-1-0 0 False 6.016
+orbseed-2.txt 60 0 outside 430 kernel 430 components [(60, 430)] rounds 0 sec 0.081
+solve kernel-orbseed-2-60-0-0 0 False 6.012
+orbseed-2.txt 60 1 outside 459 kernel 458 components [(60, 458)] rounds 1 sec 0.179
+solve kernel-orbseed-2-60-1-0 0 False 6.023
+orbseed-3.txt 36 0 outside 151 kernel 151 components [(36, 151)] rounds 0 sec 0.019
+solve kernel-orbseed-3-36-0-0 20 True 0.347
+orbseed-3.txt 36 1 outside 136 kernel 135 components [(36, 135)] rounds 1 sec 0.013
+solve kernel-orbseed-3-36-1-0 20 True 0.212
+orbseed-3.txt 44 0 outside 254 kernel 250 components [(43, 250)] rounds 1 sec 0.122
+solve kernel-orbseed-3-44-0-0 0 False 6.152
+orbseed-3.txt 44 1 outside 261 kernel 260 components [(44, 260)] rounds 1 sec 0.055
+solve kernel-orbseed-3-44-1-0 0 False 6.017
+orbseed-3.txt 52 0 outside 355 kernel 355 components [(52, 355)] rounds 0 sec 0.072
+solve kernel-orbseed-3-52-0-0 0 False 6.014
+orbseed-3.txt 52 1 outside 355 kernel 355 components [(52, 355)] rounds 0 sec 0.059
+solve kernel-orbseed-3-52-1-0 0 False 6.028
+orbseed-3.txt 60 0 outside 459 kernel 458 components [(60, 458)] rounds 1 sec 0.076
+solve kernel-orbseed-3-60-0-0 0 False 6.014
+orbseed-3.txt 60 1 outside 467 kernel 467 components [(60, 467)] rounds 0 sec 0.088
+solve kernel-orbseed-3-60-1-0 0 False 6.046

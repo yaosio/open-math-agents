@@ -1,0 +1,6 @@
+forbidden triple lines after anchors 80169
+direct blocks words 2003 vars 178528 clauses 996093
+0 orbseed-1.txt 15 1 0 25.004152374000114
+1 orbseed-1.txt 15 11 0 25.00632743100141
+2 orbseed-1.txt 15 12 0 25.004154401998676
+3 orbseed-2.txt 0 1 0 25.007935734000057

@@ -1,0 +1,4 @@
+t33 direct vars 79011 clauses 433889 line choices 2560
+orbseed-1.txt initial conflicts 3 eligible full 30 rc 0 seconds 26.032218804000877
+orbseed-2.txt initial conflicts 3 eligible full 30 rc 0 seconds 26.927309280999907
+orbseed-3.txt initial conflicts 3 eligible full 30 rc 0 seconds 25.00307789100043

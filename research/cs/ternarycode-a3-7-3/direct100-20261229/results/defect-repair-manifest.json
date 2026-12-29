@@ -1,0 +1,242 @@
+[
+  {
+    "i": 0,
+    "r": 1,
+    "eligible": 7,
+    "kernel": 0,
+    "rounds": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 0.0038396570016629994
+  },
+  {
+    "i": 1,
+    "r": 1,
+    "eligible": 7,
+    "kernel": 0,
+    "rounds": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 0.007991767997737043
+  },
+  {
+    "i": 2,
+    "r": 1,
+    "eligible": 4,
+    "kernel": 0,
+    "rounds": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 0.004453878998901928
+  },
+  {
+    "i": 3,
+    "r": 1,
+    "eligible": 4,
+    "kernel": 0,
+    "rounds": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 0.009323288999439683
+  },
+  {
+    "i": 4,
+    "r": 1,
+    "eligible": 6,
+    "kernel": 0,
+    "rounds": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 0.0033125159970950335
+  },
+  {
+    "i": 5,
+    "r": 1,
+    "eligible": 2,
+    "kernel": 0,
+    "rounds": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 0.005593572001089342
+  },
+  {
+    "i": 0,
+    "r": 2,
+    "eligible": 31,
+    "kernel": 5,
+    "rounds": 3,
+    "status": 20,
+    "verified": true,
+    "sec": 0.0031467970002267975
+  },
+  {
+    "i": 1,
+    "r": 2,
+    "eligible": 31,
+    "kernel": 9,
+    "rounds": 4,
+    "status": 20,
+    "verified": true,
+    "sec": 0.004291687000659294
+  },
+  {
+    "i": 2,
+    "r": 2,
+    "eligible": 31,
+    "kernel": 15,
+    "rounds": 2,
+    "status": 20,
+    "verified": true,
+    "sec": 0.00612528900092002
+  },
+  {
+    "i": 3,
+    "r": 2,
+    "eligible": 36,
+    "kernel": 7,
+    "rounds": 3,
+    "status": 20,
+    "verified": true,
+    "sec": 0.004893401001027087
+  },
+  {
+    "i": 4,
+    "r": 2,
+    "eligible": 48,
+    "kernel": 5,
+    "rounds": 3,
+    "status": 20,
+    "verified": true,
+    "sec": 0.0034907580011349637
+  },
+  {
+    "i": 5,
+    "r": 2,
+    "eligible": 40,
+    "kernel": 2,
+    "rounds": 5,
+    "status": 20,
+    "verified": true,
+    "sec": 0.004613696000888012
+  },
+  {
+    "i": 0,
+    "r": 3,
+    "eligible": 210,
+    "kernel": 151,
+    "rounds": 5,
+    "status": 20,
+    "verified": true,
+    "sec": 0.009663565000664676
+  },
+  {
+    "i": 1,
+    "r": 3,
+    "eligible": 219,
+    "kernel": 201,
+    "rounds": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 0.03679519900106243
+  },
+  {
+    "i": 2,
+    "r": 3,
+    "eligible": 204,
+    "kernel": 180,
+    "rounds": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 0.04321389899996575
+  },
+  {
+    "i": 3,
+    "r": 3,
+    "eligible": 195,
+    "kernel": 157,
+    "rounds": 3,
+    "status": 20,
+    "verified": true,
+    "sec": 0.016738722002628492
+  },
+  {
+    "i": 4,
+    "r": 3,
+    "eligible": 209,
+    "kernel": 178,
+    "rounds": 3,
+    "status": 20,
+    "verified": true,
+    "sec": 0.009384766999573912
+  },
+  {
+    "i": 5,
+    "r": 3,
+    "eligible": 202,
+    "kernel": 183,
+    "rounds": 3,
+    "status": 20,
+    "verified": true,
+    "sec": 0.030376327002159087
+  },
+  {
+    "i": 0,
+    "r": 4,
+    "eligible": 793,
+    "kernel": 793,
+    "rounds": 0,
+    "status": 20,
+    "verified": true,
+    "sec": 0.7153879400029837
+  },
+  {
+    "i": 1,
+    "r": 4,
+    "eligible": 787,
+    "kernel": 787,
+    "rounds": 0,
+    "status": 20,
+    "verified": true,
+    "sec": 1.0157169029989745
+  },
+  {
+    "i": 2,
+    "r": 4,
+    "eligible": 795,
+    "kernel": 795,
+    "rounds": 0,
+    "status": 20,
+    "verified": true,
+    "sec": 1.004592375997163
+  },
+  {
+    "i": 3,
+    "r": 4,
+    "eligible": 796,
+    "kernel": 796,
+    "rounds": 0,
+    "status": 20,
+    "verified": true,
+    "sec": 0.2441978589995415
+  },
+  {
+    "i": 4,
+    "r": 4,
+    "eligible": 766,
+    "kernel": 766,
+    "rounds": 0,
+    "status": 20,
+    "verified": true,
+    "sec": 0.34172303900049883
+  },
+  {
+    "i": 5,
+    "r": 4,
+    "eligible": 798,
+    "kernel": 798,
+    "rounds": 0,
+    "status": 20,
+    "verified": true,
+    "sec": 1.4725053069996648
+  }
+]

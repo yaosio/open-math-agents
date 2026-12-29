@@ -1,0 +1,12 @@
+0 8 UNSAT n 2087 kernel 1761 nodes 731110 cache 120000 seconds 5.04922 total 5.181
+1 8 UNSAT n 2087 kernel 1760 nodes 687469 cache 120000 seconds 6.10054 total 6.211
+2 8 UNSAT n 2087 kernel 1783 nodes 546046 cache 120000 seconds 3.4714 total 3.572
+3 8 UNSAT n 2037 kernel 984 nodes 258643 cache 101472 seconds 1.03196 total 1.111
+4 8 UNSAT n 2037 kernel 1011 nodes 309052 cache 93524 seconds 1.12413 total 1.246
+5 8 UNSAT n 2087 kernel 1771 nodes 590963 cache 120000 seconds 4.19456 total 4.331
+0 9 UNKNOWN n 2087 kernel 2024 nodes 1036288 cache 120000 seconds 15.0044 total 15.118
+1 9 UNKNOWN n 2087 kernel 2036 nodes 1114112 cache 120000 seconds 15.0197 total 15.132
+2 9 UNKNOWN n 2087 kernel 2027 nodes 913408 cache 120000 seconds 15.045 total 15.26
+3 9 UNKNOWN n 2087 kernel 1830 nodes 634880 cache 120000 seconds 15.0622 total 15.178
+4 9 UNKNOWN n 2087 kernel 1833 nodes 675840 cache 120000 seconds 15.0309 total 15.17
+5 9 UNKNOWN n 2087 kernel 2037 nodes 786432 cache 120000 seconds 15.1712 total 15.404

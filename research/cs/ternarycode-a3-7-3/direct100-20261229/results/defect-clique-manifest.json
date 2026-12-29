@@ -1,0 +1,146 @@
+[
+  {
+    "i": 0,
+    "r": 5,
+    "result": "UNSAT n 857 kernel 14 nodes 26 seconds 0.000107021",
+    "elapsed": 0.03108757600057288
+  },
+  {
+    "i": 1,
+    "r": 5,
+    "result": "UNSAT n 861 kernel 15 nodes 10 seconds 8.8894e-05",
+    "elapsed": 0.017354388000967447
+  },
+  {
+    "i": 2,
+    "r": 5,
+    "result": "UNSAT n 855 kernel 33 nodes 121 seconds 0.000174713",
+    "elapsed": 0.009328771997388685
+  },
+  {
+    "i": 3,
+    "r": 5,
+    "result": "UNSAT n 284 kernel 25 nodes 45 seconds 7.1438e-05",
+    "elapsed": 0.00781725699926028
+  },
+  {
+    "i": 4,
+    "r": 5,
+    "result": "UNSAT n 282 kernel 20 nodes 13 seconds 4.9294e-05",
+    "elapsed": 0.00720988999819383
+  },
+  {
+    "i": 5,
+    "r": 5,
+    "result": "UNSAT n 874 kernel 56 nodes 259 seconds 0.0003395",
+    "elapsed": 0.019588017999922158
+  },
+  {
+    "i": 0,
+    "r": 6,
+    "result": "UNSAT n 1777 kernel 274 nodes 9018 seconds 0.024821",
+    "elapsed": 0.054675551000400446
+  },
+  {
+    "i": 1,
+    "r": 6,
+    "result": "UNSAT n 1770 kernel 274 nodes 8421 seconds 0.0195929",
+    "elapsed": 0.043458598000142956
+  },
+  {
+    "i": 2,
+    "r": 6,
+    "result": "UNSAT n 1783 kernel 271 nodes 7286 seconds 0.0172484",
+    "elapsed": 0.035553042998799356
+  },
+  {
+    "i": 3,
+    "r": 6,
+    "result": "UNSAT n 922 kernel 35 nodes 687 seconds 0.00077247",
+    "elapsed": 0.013041128997429041
+  },
+  {
+    "i": 4,
+    "r": 6,
+    "result": "UNSAT n 893 kernel 31 nodes 146 seconds 0.000232529",
+    "elapsed": 0.012303640000027372
+  },
+  {
+    "i": 5,
+    "r": 6,
+    "result": "UNSAT n 1777 kernel 264 nodes 5398 seconds 0.0133666",
+    "elapsed": 0.034845158999814885
+  },
+  {
+    "i": 0,
+    "r": 7,
+    "result": "UNSAT n 2035 kernel 884 nodes 80169 seconds 0.285087",
+    "elapsed": 0.3172381000003952
+  },
+  {
+    "i": 1,
+    "r": 7,
+    "result": "UNSAT n 2039 kernel 895 nodes 73276 seconds 0.294484",
+    "elapsed": 0.34031015500295325
+  },
+  {
+    "i": 2,
+    "r": 7,
+    "result": "UNSAT n 2039 kernel 888 nodes 56789 seconds 0.162352",
+    "elapsed": 0.19929573300032644
+  },
+  {
+    "i": 3,
+    "r": 7,
+    "result": "UNSAT n 1826 kernel 352 nodes 29697 seconds 0.0720871",
+    "elapsed": 0.11153736599953845
+  },
+  {
+    "i": 4,
+    "r": 7,
+    "result": "UNSAT n 1829 kernel 364 nodes 36194 seconds 0.0870203",
+    "elapsed": 0.11798941700180876
+  },
+  {
+    "i": 5,
+    "r": 7,
+    "result": "UNSAT n 2037 kernel 916 nodes 57914 seconds 0.169627",
+    "elapsed": 0.1995356740007992
+  },
+  {
+    "i": 0,
+    "r": 8,
+    "result": "UNSAT n 2087 kernel 1761 nodes 731110 seconds 2.22407",
+    "elapsed": 2.2534939650031447
+  },
+  {
+    "i": 1,
+    "r": 8,
+    "result": "UNSAT n 2087 kernel 1760 nodes 687469 seconds 2.20852",
+    "elapsed": 2.2580444699997315
+  },
+  {
+    "i": 2,
+    "r": 8,
+    "result": "UNSAT n 2087 kernel 1783 nodes 546046 seconds 1.87176",
+    "elapsed": 1.9017190739978105
+  },
+  {
+    "i": 3,
+    "r": 8,
+    "result": "UNSAT n 2037 kernel 984 nodes 258643 seconds 1.14898",
+    "elapsed": 1.1988208779985143
+  },
+  {
+    "i": 4,
+    "r": 8,
+    "result": "UNSAT n 2037 kernel 1011 nodes 309052 seconds 1.02165",
+    "elapsed": 1.0606872320022376
+  },
+  {
+    "i": 5,
+    "r": 8,
+    "result": "UNSAT n 2087 kernel 1771 nodes 590963 seconds 2.4373",
+    "elapsed": 2.479633160000958
+  }
+]

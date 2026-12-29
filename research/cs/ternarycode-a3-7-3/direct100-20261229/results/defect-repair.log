@@ -1,0 +1,45 @@
+0 1 eligible 7 kernel 0 rounds 1 rc 20 True sec 0.0038 prep 0.2659
+1 1 eligible 7 kernel 0 rounds 1 rc 20 True sec 0.008 prep 0.2413
+2 1 eligible 4 kernel 0 rounds 1 rc 20 True sec 0.0045 prep 0.3732
+3 1 eligible 4 kernel 0 rounds 1 rc 20 True sec 0.0093 prep 0.1328
+4 1 eligible 6 kernel 0 rounds 1 rc 20 True sec 0.0033 prep 0.092
+5 1 eligible 2 kernel 0 rounds 1 rc 20 True sec 0.0056 prep 0.1381
+0 2 eligible 31 kernel 5 rounds 3 rc 20 True sec 0.0031 prep 0.1064
+1 2 eligible 31 kernel 9 rounds 4 rc 20 True sec 0.0043 prep 0.2176
+2 2 eligible 31 kernel 15 rounds 2 rc 20 True sec 0.0061 prep 0.4421
+3 2 eligible 36 kernel 7 rounds 3 rc 20 True sec 0.0049 prep 0.0973
+4 2 eligible 48 kernel 5 rounds 3 rc 20 True sec 0.0035 prep 0.1617
+5 2 eligible 40 kernel 2 rounds 5 rc 20 True sec 0.0046 prep 0.3478
+0 3 eligible 210 kernel 151 rounds 5 rc 20 True sec 0.0097 prep 0.1651
+1 3 eligible 219 kernel 201 rounds 1 rc 20 True sec 0.0368 prep 0.1609
+2 3 eligible 204 kernel 180 rounds 1 rc 20 True sec 0.0432 prep 0.229
+3 3 eligible 195 kernel 157 rounds 3 rc 20 True sec 0.0167 prep 0.1472
+4 3 eligible 209 kernel 178 rounds 3 rc 20 True sec 0.0094 prep 0.1554
+5 3 eligible 202 kernel 183 rounds 3 rc 20 True sec 0.0304 prep 0.5036
+0 4 eligible 793 kernel 793 rounds 0 rc 20 True sec 0.7154 prep 1.263
+1 4 eligible 787 kernel 787 rounds 0 rc 20 True sec 1.0157 prep 1.4691
+2 4 eligible 795 kernel 795 rounds 0 rc 20 True sec 1.0046 prep 1.509
+3 4 eligible 796 kernel 796 rounds 0 rc 20 True sec 0.2442 prep 1.4835
+4 4 eligible 766 kernel 766 rounds 0 rc 20 True sec 0.3417 prep 1.4561
+5 4 eligible 798 kernel 798 rounds 0 rc 20 True sec 1.4725 prep 2.1883
+Traceback (most recent call last):
+  File "/workspace/scratch/dafcb3ee3e4b/research/cs/ternarycode-a3-7-3/source/defect_repair.py", line 39, in <module>
+    t=time.monotonic();C,X,Y,n,k,rounds,conf=model(W,r);f=Path(f'/tmp/a373-defect-{i}-r{r}.cnf');C.dump(f);rc,ok,sec,o=run(f,cad,trim,lim)
+                                             ^^^^^^^^^^
+  File "/workspace/scratch/dafcb3ee3e4b/research/cs/ternarycode-a3-7-3/source/defect_repair.py", line 27, in model
+    C=CNF(0);X=[C.var() for _ in range(100)];Y={x:C.var() for x in out};[C.add(X[i],X[j]) for i,j in bad];C.exact(X,r);C.exact(list(Y.values()),r)
+                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/dafcb3ee3e4b/research/cs/ternarycode-a3-7-3/source/cnf_counter.py", line 13, in exact
+    def exact(self,xs,k):self.add(self.count(xs,k));self.add(-self.count(xs,k+1))
+                                  ^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/dafcb3ee3e4b/research/cs/ternarycode-a3-7-3/source/cnf_counter.py", line 11, in count
+    a=self.count(xs[:-1],j);b=self.count(xs[:-1],j-1);x=xs[-1];y=self.var();self.Y[key]=y
+      ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/dafcb3ee3e4b/research/cs/ternarycode-a3-7-3/source/cnf_counter.py", line 11, in count
+    a=self.count(xs[:-1],j);b=self.count(xs[:-1],j-1);x=xs[-1];y=self.var();self.Y[key]=y
+      ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/dafcb3ee3e4b/research/cs/ternarycode-a3-7-3/source/cnf_counter.py", line 11, in count
+    a=self.count(xs[:-1],j);b=self.count(xs[:-1],j-1);x=xs[-1];y=self.var();self.Y[key]=y
+      ^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 994 more times]
+RecursionError: maximum recursion depth exceeded
