@@ -1,0 +1,67 @@
+pgamma 1440
+pgl 720
+psigma 720
+twisted 720
+psl 360
+orbits=2000 derangements=1334961 stabilizer histogram: 1:1730 2:237 4:11 5:6 8:6 10:8 16:1 20:1
+PGL expanded 40329 disjoint perfect sets and 362961 distinct derangements; orbit size histogram {36: 1, 45: 1, 72: 2, 90: 6, 144: 1, 180: 11, 360: 104}; 1.819s
+PARTIAL ONLY
+generic remainder 1350 residue distribution {0: 168, 1: 165, 2: 160, 3: 167, 4: 178, 5: 175, 6: 164, 7: 173} sum modulo 8 0
+Residue budget passed; not a sufficiency proof.
+generic orbit IDs 1350 blocks 150
+BEST 10/150 remain 1260 total leaves 143 time 0.00021997
+BEST 20/150 remain 1170 total leaves 290 time 0.00235943
+BEST 30/150 remain 1080 total leaves 432 time 0.0026135
+BEST 40/150 remain 990 total leaves 653 time 0.00296998
+BEST 50/150 remain 900 total leaves 924 time 0.00320936
+BEST 60/150 remain 810 total leaves 1275 time 0.00362834
+BEST 70/150 remain 720 total leaves 1682 time 0.00395321
+BEST 80/150 remain 630 total leaves 2321 time 0.00429661
+BEST 90/150 remain 540 total leaves 4478 time 0.00493397
+BEST 100/150 remain 450 total leaves 7396 time 0.0058835
+BEST 110/150 remain 360 total leaves 10821 time 0.00773379
+BEST 120/150 remain 270 total leaves 19377 time 0.00965058
+BEST 130/150 remain 180 total leaves 76042 time 0.0198174
+BEST 131/150 remain 171 total leaves 76110 time 0.0200295
+BEST 132/150 remain 162 total leaves 93449 time 0.0232281
+BEST 133/150 remain 153 total leaves 131385 time 0.0303901
+BEST 134/150 remain 144 total leaves 132842 time 0.030875
+BEST 135/150 remain 135 total leaves 160917 time 0.0366383
+BEST 136/150 remain 126 total leaves 314813 time 0.0774854
+BEST 137/150 remain 117 total leaves 368961 time 0.0863502
+BEST 138/150 remain 108 total leaves 369924 time 0.0867522
+CUT remainder 108 time 0.0868979
+generic 138/150 remain 108
+SOLVED block rem 99 nodes 26 time 0.0209126
+BEST 139/150 remaining 99 time 0.0210786
+SOLVED block rem 90 nodes 163 time 0.0255468
+BEST 140/150 remaining 90 time 0.0255948
+SOLVED block rem 81 nodes 32 time 0.0276669
+BEST 141/150 remaining 81 time 0.0277725
+SOLVED block rem 72 nodes 99 time 0.0289923
+BEST 142/150 remaining 72 time 0.0290187
+SOLVED block rem 63 nodes 53 time 0.0311477
+BEST 143/150 remaining 63 time 0.0311879
+SOLVED block rem 54 nodes 163 time 0.032427
+BEST 144/150 remaining 54 time 0.0324545
+SOLVED block rem 45 nodes 393 time 0.0341101
+BEST 145/150 remaining 45 time 0.0341427
+SOLVED block rem 36 nodes 1228 time 0.0360017
+BEST 146/150 remaining 36 time 0.0360385
+SOLVED block rem 27 nodes 1529 time 0.0376393
+BEST 147/150 remaining 27 time 0.0376677
+CUT remainder 27 time 0.037814
+Missing 27 pool target 27
+RUN 0 pass 0 anchor 0 collected 515 time 2.03496
+RUN 0 pass 0 anchor 3 collected 1719 time 9.08671
+RUN 0 pass 0 anchor 5 collected 2214 time 13.4437
+RUN 0 pass 0 anchor 10 collected 2760 time 24.4442
+RUN 0 pass 0 anchor 15 collected 2876 time 33.7099
+RUN 0 pass 0 anchor 20 collected 2876 time 34.905
+RUN 0 pass 0 anchor 25 collected 2876 time 34.9053
+RUN 0 pass 0 anchor 26 collected 2876 time 34.9053
+COMPLETE exact cover on 27 orbit IDs, candidate blocks 2876, cover nodes 17, time 34.9091
+PGL expanded 148329 disjoint perfect sets and 1334961 distinct derangements; orbit size histogram {36: 1, 45: 1, 72: 2, 90: 6, 144: 1, 180: 11, 360: 104, 720: 150}; 5.100s
+COMPLETE all derangements covered, every perfect set valid
+PGL expanded 148329 disjoint perfect sets and 1334961 distinct derangements; orbit size histogram {36: 1, 45: 1, 72: 2, 90: 6, 144: 1, 180: 11, 360: 104, 720: 150}; 5.020s
+COMPLETE all derangements covered, every perfect set valid

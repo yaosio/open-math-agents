@@ -28,3 +28,5 @@ This is a complete finite certificate plus a general invariant, not a proof that
 From this directory's parent (the research task directory):
 - `python source/verify.py certificates/pgl-order10-complete.txt pgl` verifies the entire certificate independently.
 - `bash notes/REPRODUCE-PGL.sh` regenerates PGL, orbit ranks and reruns the successful generic search from its verified balanced special-block seed. It also checks the determinant budget and complete certificate. A compiler's iteration-order choices can alter the search path; the standalone certificate remains definitive.
+
+On a fresh reconstructed workspace, the complete reproduction shell script exited zero, independently generated exactly the same certificate SHA256, and verified both copies. Final reduced exact search 34.9091s, two verifications 5.100s and 5.020s. See certificates/pgl-independent-replay.log.
