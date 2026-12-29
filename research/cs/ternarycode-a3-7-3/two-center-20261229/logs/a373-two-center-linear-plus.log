@@ -1,0 +1,8 @@
+tight triangles 35952
+master 0 core 3 equations 13 rank 12 seconds 0.0005
+master 1 core 3 equations 11 rank 10 seconds 0.0033
+master 2 core 3 equations 13 rank 12 seconds 0.0004
+master 3 core 3 equations 15 rank 14 seconds 0.0003
+master 4 core 3 equations 33 rank 32 seconds 0.0006
+master 5 core 4 equations 38 rank 37 seconds 0.0007
+seed add-one sample 47 of 150 linear refutations, min core 3

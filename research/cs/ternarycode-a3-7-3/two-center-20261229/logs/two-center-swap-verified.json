@@ -1,0 +1,56 @@
+[
+  {
+    "kind": "seedswap",
+    "case": 0,
+    "cnf": "3e3f70fcbdd296e058bcc3e980e808697318e86282893f72f6a21a1bbb60e9b3",
+    "proof": "b1c7d99710deac3ae819e001f28d354008d67c6de2cc9f13c8ea9cb415843a3c"
+  },
+  {
+    "kind": "seedswap",
+    "case": 1,
+    "cnf": "4e59e8ec0d43f28fee57bae816967df2393d6b1d8474e931469a41d989598318",
+    "proof": "766cfc5b741ff8ccf5a4a2f3c2a385e6814679aa306bdb753e9928d01dafc0a3"
+  },
+  {
+    "kind": "seedswap",
+    "case": 2,
+    "cnf": "002ace5918ccf69b40268fdea9da2730f648d0f0aeda53a8de558326495d0df9",
+    "proof": "b5def4812c965cd9b5a903cb645068456ddc903ba9b29a238d306e209dde9b8a"
+  },
+  {
+    "kind": "seedswap",
+    "case": 3,
+    "cnf": "a87e833e6594f41415b0274f6c9f83a2e72e36493b09bdddfe4ac7ebc0424ce6",
+    "proof": "ccbc4dd9fd4e05fb897a27f693f7b78774fefbeecd64b4f6526f3606106aeb45"
+  },
+  {
+    "kind": "seedswap",
+    "case": 4,
+    "cnf": "818abb3a9e0acf2af3630f3bed0136a49019339a61f204164cbce2e95e4b5bd6",
+    "proof": "0038a489452f09c84b5b151a3ea83744b7e5282d149a3f33cadb29c727f65f45"
+  },
+  {
+    "kind": "seedswap",
+    "case": 5,
+    "cnf": "c38f382d716564f083635f22abbed502afc40af2c10fba182d649fb73ee64868",
+    "proof": "f0344ed04a2a65e51845915c35a15e65e42716f901a482e3414c74df67465d54"
+  },
+  {
+    "kind": "seedswap2",
+    "case": 2,
+    "cnf": "54fa1b52d797e6dbe654668abbd3cefd73f574b0cd4673dc0bbcd720cf52460b",
+    "proof": "a978f96b86c463a0413f9cfcbf99a307a57517aa8a1809f52ff7ad4d623ff465"
+  },
+  {
+    "kind": "seedatlas2",
+    "case": 0,
+    "cnf": "9f6a0b406f84f7f50427fa8b5e97c6ecde98f217e8d0f578f9379d5bd5abfea1",
+    "proof": "f4e7c262f9ca5c8cf9743b66f871b1713812c44d7dc03c33f105f0068e971c16"
+  },
+  {
+    "kind": "seedlinear2",
+    "case": 0,
+    "cnf": "445c12cc96d07c22e79a34061f41657b9ed11e5c965924198cc1fcb334562195",
+    "proof": "2a7480506038bbabb7acae3ba095108cd349f3668f607b34cd0bc6501a777e09"
+  }
+]
