@@ -1,0 +1,42 @@
+{
+  "layer-join-reps.txt": {
+    "bytes": 61222331,
+    "sha256": "3ce8e97a2d9a3a28560a1ad2e449d61378c1c67524b63b238cdb59f19a0bea27"
+  },
+  "layer-join-verify-reps.txt": {
+    "bytes": 55340774,
+    "sha256": "c29f7a9a87a3b3726789560d1808f27063e58a27525672f2a52284ad5df03f9f"
+  },
+  "extra-screen-isometry.txt": {
+    "bytes": 3479493,
+    "sha256": "cf809ca097bb05a6ad527a5ed9316c71d654476da0fa25347f61d3f16e10b414"
+  },
+  "orbit-capacity-rejected.txt": {
+    "bytes": 2168034,
+    "sha256": "ab7a56f253d0ec41c4a8ece724c9f15e4ace0d2428d59ff421541dbc989b6af6"
+  },
+  "component-sym-feasible.txt": {
+    "bytes": 4854,
+    "sha256": "2823bc77b05ea6f43a0018bf3e4ea363e3069e05f96007ab02808438ba9f8faf"
+  },
+  "literal-sym-feasible.txt": {
+    "bytes": 4854,
+    "sha256": "2823bc77b05ea6f43a0018bf3e4ea363e3069e05f96007ab02808438ba9f8faf"
+  },
+  "component-extra-fast-infeasible.txt": {
+    "bytes": 4854,
+    "sha256": "2823bc77b05ea6f43a0018bf3e4ea363e3069e05f96007ab02808438ba9f8faf"
+  },
+  "fixed-manifest.json": {
+    "bytes": 16765,
+    "sha256": "7a9e404396884080830b07537af490319ebe298a98e072c322fc6cda11c3fbbc"
+  },
+  "fixed-classes.json": {
+    "bytes": 18814,
+    "sha256": "2fd2bcf676054ae5ea46025be83fbf32bfb3ebda46e565c7a8f95a83cc3f3639"
+  },
+  "orbit-capacity-unresolved.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

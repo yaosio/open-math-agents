@@ -1,0 +1,16 @@
+checked 10 nodes 1
+checked 20 nodes 1
+checked 30 nodes 3
+checked 40 nodes 1
+checked 50 nodes 1
+checked 60 nodes 1
+checked 70 nodes 4
+checked 80 nodes 1
+checked 90 nodes 1
+checked 100 nodes 1
+checked 110 nodes 1
+checked 120 nodes 9
+checked 130 nodes 1
+checked 140 nodes 1
+checked 150 nodes 123
+t 30 total 158 full-only feasible 0 nodes 1121 leaf 0 extraNodes 0 sec 0.257644
