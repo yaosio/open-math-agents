@@ -34,7 +34,7 @@ def score(Q):
     const, factors = char.factor_list()
     assert sp.Poly(const, char.gens[0])*sp.prod(p**e for p,e in factors) == char
     b = sum(p.degree()-1 for p,e in factors if e==1)
-    return b, sorted((p.degree(),e) for p,e in factors), n % 4 != 0 or (n>=8 and 2*b>=n) or (n>=24 and 2*b>=n-2)
+    return b, sorted((p.degree(),e) for p,e in factors), n % 4 != 0 or (n>=8 and 2*b>=n-2)
 
 
 def exact_moment_fibers(Q):
@@ -60,11 +60,11 @@ def calibration():
     for Q in atlas_seeds(geng):
         b, f, certified=score(Q); hist[b]+=1
         # Maximum actual moment-fiber cardinal, audited only for boundary score.
-        if b>=4:
+        if b>=3:
             maxfiber=exact_moment_fibers(Q)
             assert maxfiber<=2**(8-b), (b,f,maxfiber)
             maxratio=max(maxratio,maxfiber/2**(8-b))
-    print('order-8 representative seeds:',sum(hist.values()),'score histogram:',sorted(hist.items()),'factor-certified:',sum(v for b,v in hist.items() if b>=4),'fiber controls matched; maximum ratio',maxratio,'seconds',round(perf_counter()-start,3))
+    print('order-8 representative seeds:',sum(hist.values()),'score histogram:',sorted(hist.items()),'factor-certified:',sum(v for b,v in hist.items() if b>=3),'fiber controls matched; maximum ratio',maxratio,'seconds',round(perf_counter()-start,3))
 
 
 def large_twin_controls():

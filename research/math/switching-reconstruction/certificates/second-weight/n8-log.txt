@@ -1,0 +1,4 @@
+one6 rank5 normalized sets 14 rank6 96
+one6 support reps 1
+one6 (7, 11, 13, 14, 19, 28, 35, 44, 49, 50, 52, 56) perms 96 {'interior': 172, 'moments': 880, 'opposite': 880}
+two4 {'cases': 800, 'moments': 60, 'opposite': 60}

@@ -1,0 +1,1 @@
+FINAL 75296 degree_pass 75296 opposite_iso 75296 orbit_too_small 0 FULL 0

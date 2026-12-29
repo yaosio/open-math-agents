@@ -4,13 +4,13 @@ Ordinary mathematical argument; unrestricted Stanley conjecture still open. Buil
 
 **Theorem.** For a hypothetical same-deck nonisomorphic pair on n=2m=4k>=8, their union of switching sign-orbits has size w. If w<2^(m+1), it has weight
 
-    w = 2^(m+1) - 2^(m+1-mu),  mu>=2,
+    w = 2^(m+1) - 2^(m+1-mu),  mu>=3,
 
 and necessarily n <= 4D^2 + 2D + 4mu for D=2mu - bitlength(mu) (in particular n <= 16mu²−8mu+2). Consequently all counterexamples satisfy
 
-    w >= 2^(m+1) * (1 - 2^(-max(2,ceil((sqrt(n-1)+1)/4)))).
+    w >= 2^(m+1) * (1 - 2^(-max(3,ceil((sqrt(n-1)+1)/4)))).
 
-In particular the new necessary bound tends to twice the generic hypercube minimum support, with relative deficit exponentially small in sqrt(n). This is a family-wide genuine bound, not finite-range verification. The second-weight special argument in `SECOND-WEIGHT.md` is sharper at small mu.
+In particular the new necessary bound tends to twice the generic hypercube minimum support, with relative deficit exponentially small in sqrt(n). This is a family-wide genuine bound, not finite-range verification. The completed second-weight argument in `SECOND-WEIGHT.md` excludes mu=2 entirely, including exact residual witnesses for orders 8 and 12.
 
 ## 1. Low weight and parity
 

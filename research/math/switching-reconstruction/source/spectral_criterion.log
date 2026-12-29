@@ -1,12 +1,12 @@
-random n 12 factor degrees/multiplicities [(12, 1)] score 11 certified True seconds 0.00496
-random n 16 factor degrees/multiplicities [(16, 1)] score 15 certified True seconds 0.0086
-random n 24 factor degrees/multiplicities [(24, 1)] score 23 certified True seconds 0.01874
-random n 32 factor degrees/multiplicities [(32, 1)] score 31 certified True seconds 0.04068
-random n 48 factor degrees/multiplicities [(48, 1)] score 47 certified True seconds 0.21484
-random n 64 factor degrees/multiplicities [(64, 1)] score 63 certified True seconds 0.46014
-random n 96 factor degrees/multiplicities [(96, 1)] score 95 certified True seconds 2.36505
-random n 128 factor degrees/multiplicities [(128, 1)] score 127 certified True seconds 6.42418
+random n 12 factor degrees/multiplicities [(12, 1)] score 11 certified True seconds 0.00453
+random n 16 factor degrees/multiplicities [(16, 1)] score 15 certified True seconds 0.00688
+random n 24 factor degrees/multiplicities [(24, 1)] score 23 certified True seconds 0.01956
+random n 32 factor degrees/multiplicities [(32, 1)] score 31 certified True seconds 0.03399
+random n 48 factor degrees/multiplicities [(48, 1)] score 47 certified True seconds 0.1816
+random n 64 factor degrees/multiplicities [(64, 1)] score 63 certified True seconds 0.49965
+random n 96 factor degrees/multiplicities [(96, 1)] score 95 certified True seconds 2.36256
+random n 128 factor degrees/multiplicities [(128, 1)] score 127 certified True seconds 6.90617
 large-twin boundary n 24 twin class 13 seed 0 factor degrees/multiplicities [(1, 12), (12, 1)] score 11 aut group size at least 6227020800 certified by improved threshold
 large-twin boundary n 32 twin class 17 seed 0 factor degrees/multiplicities [(1, 16), (16, 1)] score 15 aut group size at least 355687428096000 certified by improved threshold
 large-twin boundary n 48 twin class 25 seed 0 factor degrees/multiplicities [(1, 24), (24, 1)] score 23 aut group size at least 15511210043330985984000000 certified by improved threshold
-order-8 representative seeds: 1044 score histogram: [(0, 20), (1, 74), (2, 142), (3, 184), (4, 280), (5, 176), (6, 160), (7, 8)] factor-certified: 624 fiber controls matched; maximum ratio 1.0 seconds 7.056
+order-8 representative seeds: 1044 score histogram: [(0, 20), (1, 74), (2, 142), (3, 184), (4, 280), (5, 176), (6, 160), (7, 8)] factor-certified: 808 fiber controls matched; maximum ratio 1.0 seconds 9.264

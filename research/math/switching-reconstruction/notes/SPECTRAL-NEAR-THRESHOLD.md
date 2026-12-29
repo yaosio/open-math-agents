@@ -1,8 +1,8 @@
 # Improving the spectral-factor threshold by another full dimension
 
-Ordinary mathematical proof, uses the strict second-weight exclusion for n>=24 in `SECOND-WEIGHT.md`. No root solution claimed.
+Ordinary mathematical proof, uses the strict second-weight exclusion for all n>=8 in `SECOND-WEIGHT.md`. No root solution claimed.
 
-Let n=2m=4k>=24 and b(Q)=sum_{irreducible rational factors p of multiplicity one}(deg p−1) as in `SPECTRAL-FACTOR-CRITERION.md`. Then **b(Q)>=m−1 suffices for reconstructibility of every graph in the switching class of Q**, improving the threshold m. More generally the same statement holds at any order n>=8 at which second weight 3·2^(m−1) for a hypothetical collision has been excluded.
+Let n=2m=4k>=8 and b(Q)=sum_{irreducible rational factors p of multiplicity one}(deg p−1) as in `SPECTRAL-FACTOR-CRITERION.md`. Then **b(Q)>=m−1 suffices for reconstructibility of every graph in the switching class of Q**, improving the threshold m. More generally the same statement holds at any order n>=8 at which second weight 3·2^(m−1) for a hypothetical collision has been excluded.
 
 ## 1. Linear parameterization of the entire moment fiber
 
@@ -10,7 +10,7 @@ Let x be a sign vector and let V_i be rational eigensummands. As already proved,
 
 ## 2. A nontrivial output coordinate cuts at least one quarter of parameter choices
 
-If any output row of T has at least two nonzero coefficients a,b, condition on the other binary parameters. The four possible values are c+a+b, c+a−b, c−a+b, c−a−b. At most three can be in {−1,1}, because if all four were ±1 then the nonzero differences 2a and 2b force a,b∈{−1,1}; the two diagonally opposite corners then have difference 4 or −4, impossible. Thus only <=3·2^(m−1) valid sign vectors can occur. Any output row with all zero coefficients, or with one coefficient not ±1, instead makes the sign-vector fiber empty. By exclusion of minimum and second weight, the nontrivial-row case is impossible for a collision at n>=24.
+If any output row of T has at least two nonzero coefficients a,b, condition on the other binary parameters. The four possible values are c+a+b, c+a−b, c−a+b, c−a−b. At most three can be in {−1,1}, because if all four were ±1 then the nonzero differences 2a and 2b force a,b∈{−1,1}; the two diagonally opposite corners then have difference 4 or −4, impossible. Thus only <=3·2^(m−1) valid sign vectors can occur. Any output row with all zero coefficients, or with one coefficient not ±1, instead makes the sign-vector fiber empty. By exclusion of minimum and second weight, the nontrivial-row case is impossible for a collision at n>=8.
 
 Hence all output rows must contain exactly one nonzero coefficient ±1. Injectivity implies that each of the m+1 parameter indices occurs in some row. After sign gauge/relabeling, T's image on sign vectors is the full grouped cube of m+1 independent signs on nonempty disjoint coordinate groups, constant within each group. The orbit difference f vanishes off this grouped cube.
 
