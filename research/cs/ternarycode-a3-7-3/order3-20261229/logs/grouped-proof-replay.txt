@@ -1,0 +1,57 @@
+Grouped CNF (6 representatives x 3 fixed counts): all 18 UNSAT; all 18 DRAT-trim independent checks VERIFIED.
+CaDiCaL 2.1.2, drat-trim C source from upstream marijnheule/drat-trim (downloaded Dec29).
+Independent checker seconds by case: 1-1 .923,1-4 2.300,1-7 5.525;2-1 .733,2-4 3.768,2-7 2.781;3-1 1.308,3-4 4.425,3-7 4.960;4-1 1.012,4-4 2.398,4-7 7.712;5-1 1.636,5-4 5.192,5-7 9.562;6-1 .717,6-4 1.836,6-7 2.224.
+8a1ee300c669f61e7a96a6805a942a60970717d4bd0dc792b519248b9d72a604  a373-largeM-1-1-grouped.cnf
+5f9c9deecd8e273abfd470a6ad1ae24f94420a69166d0a2c4b3b591a4e8de4a4  a373-largeM-1-4-grouped.cnf
+00626fb83a07899bb03c22050192d4e1e7235d299e1f69f9c007928cd6121069  a373-largeM-1-7-grouped.cnf
+5d51f23df64d7eaf35f0548cfd45a7e11e5116d04a4107fd6c377d6e4a35dd2a  a373-largeM-2-1-grouped.cnf
+e859dc9bcdb4271061f8bc97fdaee4ad5566efcf57a0e0d3ec70057129bb2d9c  a373-largeM-2-4-grouped.cnf
+177aac9dd5a0b45eee32bb01c29f8e51dbd2a5d9d76e70b79b90acf9529d66ba  a373-largeM-2-7-grouped.cnf
+268b249bef72b8c73c6ebc75ef12b3919c6d6a84a4c4d09244d5a44fcf52b648  a373-largeM-3-1-grouped.cnf
+19d5e2461d23ba8fc3fc9ba7f2c7ec67beb879c4c07982da9c62e09e6481dc6f  a373-largeM-3-4-grouped.cnf
+08d62f74dd27a0a67b8ba32dd8f2ef2abc3e995b779bdae82006d0075b2c53c7  a373-largeM-3-7-grouped.cnf
+52b0a203ea36cb40d179376bea0d072a7cfe0f239e73e104fa6b2b87c70ce921  a373-largeM-4-1-grouped.cnf
+d44a7fb20f62ffd42eb301ad7d30b9f8dfe56e504d7e98f86d61e3090af0596d  a373-largeM-4-4-grouped.cnf
+b850488b9e6f547276def3d5e94b7ae8acde16bb3b2c9f2ca26b997bf25f04cf  a373-largeM-4-7-grouped.cnf
+af9bf1b369cc7226473b28df7619e88bdfa68b5782b227339251bdf838a3c593  a373-largeM-5-1-grouped.cnf
+ad11483805ba63d06395cfe7d251c1c8f883e778d9461d75f42425d23b2fee38  a373-largeM-5-4-grouped.cnf
+b9103514968d365fe1e878ffe5c3bde950e26ba5051c1e9b8a9e33c2a4313e9b  a373-largeM-5-7-grouped.cnf
+9ab220dc1cb8310c7cb67f6e6cd501c20b1e09e7e82a25e63107874e90ed41ed  a373-largeM-6-1-grouped.cnf
+0703476282d99d9a22d4e86b4f2b1b067fbe1914bbc19fe388c1dcd2a6b23215  a373-largeM-6-4-grouped.cnf
+94c6de2aceef598eed440904c9a2df143a842a3ba03db3f5a69303e8ec431016  a373-largeM-6-7-grouped.cnf
+81a32d335fb96f93ead85bc7f027296d35a3d523f2af6cf94e962085254e4ba6  a373-largeM-1-1-grouped.drat
+109dab8133a29981a7f8073ae2c8778215c838de137b0db404a8d75fd26c08fd  a373-largeM-1-4-grouped.drat
+65501cfec724b506f04615f7aad4ad54eff0ca8d639913f11ccbd97f507b35bd  a373-largeM-1-7-grouped.drat
+1cace4db602dbecf735915c9279b8b7a8ec19e247b8a8e0617b6ac277073c9b4  a373-largeM-2-1-grouped.drat
+6994f32167bab75366f222736b9b11fc3d87c809d96a0fa6582ceb04477a5a32  a373-largeM-2-4-grouped.drat
+e322b59b80b5abcdb324b369b7a5bbccfe4722eeca661564e479413a9ff2d611  a373-largeM-2-7-grouped.drat
+19997e3c66ddb0a1e550671bc0ef9728ede016e0e87e03d3fbc43a99cccfc0cf  a373-largeM-3-1-grouped.drat
+735fae2c866d1522d025d71323067e44f0cb9058c2a7fdcce4af4d0a33a9fa74  a373-largeM-3-4-grouped.drat
+daf3b21c67bc569f141254244b185925d4c511476145d752fa7af73e4d65b672  a373-largeM-3-7-grouped.drat
+503a6f934349a9fbc60749cf61b5079b537b19d15d145382e3055ec0e9a5de5f  a373-largeM-4-1-grouped.drat
+5a9ed74f60c98a67ae40628b2d92f51ec14a11556b2d6de823fb7af15d8fbaf4  a373-largeM-4-4-grouped.drat
+e27b0edca4ae38263c510a2f9ac13037d39afdd83de5ff701c4c5ed6180abea3  a373-largeM-4-7-grouped.drat
+e88ed35e89fdaf419e6838035ab42a52facfdf071c534e9f0c1e07a350e7ae11  a373-largeM-5-1-grouped.drat
+9905db0d1728a8fc08d6f4578333b5e6f675a6172fe899492e3aa5a8a8c84906  a373-largeM-5-4-grouped.drat
+f6a2d3f3dbd3cb96fce59826578af6c3f182b3682eab0c234b340517f9651fdc  a373-largeM-5-7-grouped.drat
+330c50ed0a4234766ae375744884f83fad546bd8a6bba6049cd07f4769cb1380  a373-largeM-6-1-grouped.drat
+6f73cb8d949fb078e1ad97ea9c45b72f6fb9055e064ceb024c5451c0f8b1eda2  a373-largeM-6-4-grouped.drat
+6d3b5f658d1523920b87a1d47ea12b13aa34c960c18637764c9dbbd7ddf77c85  a373-largeM-6-7-grouped.drat
+a373-largeM-1-1-grouped.out: s UNSATISFIABLE
+a373-largeM-1-4-grouped.out: s UNSATISFIABLE
+a373-largeM-1-7-grouped.out: s UNSATISFIABLE
+a373-largeM-2-1-grouped.out: s UNSATISFIABLE
+a373-largeM-2-4-grouped.out: s UNSATISFIABLE
+a373-largeM-2-7-grouped.out: s UNSATISFIABLE
+a373-largeM-3-1-grouped.out: s UNSATISFIABLE
+a373-largeM-3-4-grouped.out: s UNSATISFIABLE
+a373-largeM-3-7-grouped.out: s UNSATISFIABLE
+a373-largeM-4-1-grouped.out: s UNSATISFIABLE
+a373-largeM-4-4-grouped.out: s UNSATISFIABLE
+a373-largeM-4-7-grouped.out: s UNSATISFIABLE
+a373-largeM-5-1-grouped.out: s UNSATISFIABLE
+a373-largeM-5-4-grouped.out: s UNSATISFIABLE
+a373-largeM-5-7-grouped.out: s UNSATISFIABLE
+a373-largeM-6-1-grouped.out: s UNSATISFIABLE
+a373-largeM-6-4-grouped.out: s UNSATISFIABLE
+a373-largeM-6-7-grouped.out: s UNSATISFIABLE
