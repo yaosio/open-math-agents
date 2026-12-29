@@ -1,0 +1,47 @@
+diag 0000000 lb 0 min 218 survive 21
+GRAPH 1
+GRAPH 2
+GRAPH 4
+GRAPH 8
+GRAPH 16
+GRAPH 32
+GRAPH 64
+GRAPH 128
+GRAPH 256
+GRAPH 512
+GRAPH 1024
+GRAPH 2048
+GRAPH 4096
+GRAPH 8192
+GRAPH 16384
+GRAPH 32768
+GRAPH 65536
+GRAPH 131072
+GRAPH 262144
+GRAPH 524288
+GRAPH 1048576
+diag 0000001 lb 184 min 999 survive 0
+diag 0000002 lb 126 min 999 survive 0
+diag 0000012 lb 150 min 999 survive 0
+diag 0000022 lb 214 min 999 survive 0
+diag 0000111 lb 216 min 999 survive 0
+diag 0000112 lb 208 min 999 survive 0
+diag 0000122 lb 204 min 999 survive 0
+diag 0001112 lb 216 min 999 survive 0
+diag 0001122 lb 174 min 999 survive 0
+diag 0011111 lb 192 min 999 survive 0
+diag 0011112 lb 186 min 999 survive 0
+diag 0011122 lb 214 min 999 survive 0
+diag 0011222 lb 210 min 999 survive 0
+diag 0012222 lb 186 min 999 survive 0
+diag 0111111 lb 162 min 999 survive 0
+diag 0111222 lb 180 min 999 survive 0
+diag 0112222 lb 208 min 999 survive 0
+diag 0122222 lb 204 min 999 survive 0
+diag 0222222 lb 144 min 999 survive 0
+diag 1111122 lb 192 min 999 survive 0
+diag 1111222 lb 202 min 999 survive 0
+diag 1112222 lb 198 min 999 survive 0
+diag 1122222 lb 174 min 999 survive 0
+diag 1222222 lb 202 min 999 survive 0
+diag 2222222 lb 144 min 999 survive 0
