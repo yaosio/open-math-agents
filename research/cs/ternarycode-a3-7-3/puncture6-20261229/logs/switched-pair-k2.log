@@ -1,0 +1,16 @@
+pairs 25 singleton 48248 pair 7509 deeper 618 nodes 643 partnerprune 0 forced 0 altprune 14855 elapsed 0.0173608
+pairs 50 singleton 96805 pair 14778 deeper 1255 nodes 1305 partnerprune 0 forced 0 altprune 29882 elapsed 0.0403676
+pairs 75 singleton 145457 pair 20728 deeper 1823 nodes 1898 partnerprune 0 forced 0 altprune 44848 elapsed 0.0568278
+pairs 100 singleton 194071 pair 25676 deeper 2346 nodes 2446 partnerprune 0 forced 0 altprune 59272 elapsed 0.0743264
+pairs 125 singleton 243059 pair 30328 deeper 2843 nodes 2968 partnerprune 0 forced 0 altprune 74038 elapsed 0.101421
+... progress omitted ...
+pairs 16500 singleton 32071748 pair 2694582 deeper 300863 nodes 317363 partnerprune 0 forced 0 altprune 9537220 elapsed 11.58
+pairs 16525 singleton 32119908 pair 2697573 deeper 301275 nodes 317800 partnerprune 0 forced 0 altprune 9551307 elapsed 11.6001
+pairs 16550 singleton 32168676 pair 2701409 deeper 301719 nodes 318269 partnerprune 0 forced 0 altprune 9565603 elapsed 11.6182
+pairs 16575 singleton 32217493 pair 2704592 deeper 302147 nodes 318722 partnerprune 0 forced 0 altprune 9580292 elapsed 11.6417
+pairs 16600 singleton 32266286 pair 2707823 deeper 302557 nodes 319157 partnerprune 0 forced 0 altprune 9594856 elapsed 11.6965
+pairs 16625 singleton 32315173 pair 2711021 deeper 302985 nodes 319610 partnerprune 0 forced 0 altprune 9609430 elapsed 11.7146
+pairs 16650 singleton 32363258 pair 2713595 deeper 303347 nodes 319997 partnerprune 0 forced 0 altprune 9623473 elapsed 11.7361
+pairs 16675 singleton 32412018 pair 2715705 deeper 303688 nodes 320363 partnerprune 0 forced 0 altprune 9637524 elapsed 11.7585
+pairs 16700 singleton 32461129 pair 2718559 deeper 304053 nodes 320753 partnerprune 0 forced 0 altprune 9651736 elapsed 11.7793
+END pairs 16704 singleton 32469081 pair 2719035 deeper 304119 nodes 320823 partnerprune 0 forced 0 altprune 9654136 elapsed 11.7827

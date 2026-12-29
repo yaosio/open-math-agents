@@ -1,0 +1,6 @@
+iteration 0 contraction 1 core 19 new 1999 total 1999 contractionCount 1 elapsed 0.717814
+iteration 1 contraction 1 core 6 new 1973 total 3972 contractionCount 2 elapsed 8.27177
+iteration 2 contraction 1 core 10 new 1996 total 5968 contractionCount 3 elapsed 24.7763
+iteration 3 contraction 1 core 37 new 2001 total 7969 contractionCount 4 elapsed 24.8026
+iteration 4 contraction 1 core 24 new 1999 total 9968 contractionCount 5 elapsed 24.8232
+iteration 5 contraction 1 core 10 new 1999 total 11967 contractionCount 6 elapsed 39.1315

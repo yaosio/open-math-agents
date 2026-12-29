@@ -1,0 +1,5 @@
+distinct 25 deleted 121275 early 56212 eligible 358069 contrad 338498 closed 0 survivors 19571 unknown 0 pairs 3067 pairContrad 2196 pairUnknown 0 triples 0 tripContrad 0 tripUnknown 0 nodes 26646 secs 0.538997
+distinct 50 deleted 242550 early 107002 eligible 779722 contrad 742695 closed 0 survivors 37027 unknown 0 pairs 5194 pairContrad 3465 pairUnknown 0 triples 2 tripContrad 2 tripUnknown 0 nodes 51937 secs 1.12757
+distinct 75 deleted 363825 early 170909 eligible 1086385 contrad 1031011 closed 0 survivors 55374 unknown 0 pairs 8663 pairContrad 6122 pairUnknown 0 triples 4 tripContrad 4 tripUnknown 0 nodes 79932 secs 1.56629
+distinct 100 deleted 485100 early 220620 eligible 1530784 contrad 1458947 closed 0 survivors 71837 unknown 0 pairs 10840 pairContrad 7511 pairUnknown 0 triples 6 tripContrad 6 tripUnknown 0 nodes 101646 secs 2.40003
+END distinct 100 deleted 485100 early 220620 eligible 1530784 contrad 1458947 closed 0 survivors 71837 unknown 0 pairs 10840 pairContrad 7511 pairUnknown 0 triples 6 tripContrad 6 tripUnknown 0 nodes 101646 secs 2.40049

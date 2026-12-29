@@ -1,0 +1,23 @@
+projections 1023 distinct 1000 zero 210 eligible 2653 tested 2653 contrad 2653 closed 2653 unknown 0 nodes 0 secs 0.0252562
+projections 2066 distinct 2000 zero 390 eligible 5454 tested 5454 contrad 5454 closed 5454 unknown 0 nodes 0 secs 0.0659741
+projections 3126 distinct 3000 zero 633 eligible 8350 tested 8350 contrad 8350 closed 8350 unknown 0 nodes 0 secs 0.0956069
+projections 4237 distinct 4000 zero 933 eligible 10496 tested 10496 contrad 10496 closed 10496 unknown 0 nodes 0 secs 0.116266
+projections 5395 distinct 5000 zero 1071 eligible 13510 tested 13510 contrad 13510 closed 13510 unknown 0 nodes 0 secs 0.138692
+projections 6549 distinct 6000 zero 1293 eligible 16177 tested 16177 contrad 16177 closed 16177 unknown 0 nodes 0 secs 0.162119
+projections 7704 distinct 7000 zero 1461 eligible 19272 tested 19272 contrad 19272 closed 19272 unknown 0 nodes 0 secs 0.185326
+projections 8844 distinct 8000 zero 1674 eligible 22432 tested 22432 contrad 22432 closed 22432 unknown 0 nodes 0 secs 0.207902
+projections 10259 distinct 9000 zero 2439 eligible 22949 tested 22949 contrad 22949 closed 22949 unknown 0 nodes 0 secs 0.21775
+projections 11431 distinct 10000 zero 2615 eligible 25648 tested 25648 contrad 25648 closed 25648 unknown 0 nodes 0 secs 0.239639
+projections 12564 distinct 11000 zero 3040 eligible 27384 tested 27384 contrad 27384 closed 27384 unknown 0 nodes 0 secs 0.257772
+projections 13771 distinct 12000 zero 3419 eligible 29536 tested 29536 contrad 29536 closed 29536 unknown 0 nodes 0 secs 0.276584
+projections 14948 distinct 13000 zero 3587 eligible 32921 tested 32921 contrad 32921 closed 32921 unknown 0 nodes 0 secs 0.302164
+projections 16126 distinct 14000 zero 3919 eligible 34720 tested 34720 contrad 34720 closed 34720 unknown 0 nodes 0 secs 0.322776
+projections 17302 distinct 15000 zero 4075 eligible 38180 tested 38180 contrad 38180 closed 38180 unknown 0 nodes 0 secs 0.354929
+projections 18563 distinct 16000 zero 4395 eligible 40959 tested 40959 contrad 40959 closed 40959 unknown 0 nodes 0 secs 0.381031
+projections 20369 distinct 17000 zero 5395 eligible 40959 tested 40959 contrad 40959 closed 40959 unknown 0 nodes 0 secs 0.387858
+projections 22165 distinct 18000 zero 6291 eligible 41153 tested 41153 contrad 41153 closed 41153 unknown 0 nodes 0 secs 0.397067
+projections 23435 distinct 19000 zero 6625 eligible 42730 tested 42730 contrad 42730 closed 42730 unknown 0 nodes 0 secs 0.422057
+projections 24648 distinct 20000 zero 6782 eligible 45314 tested 45314 contrad 45314 closed 45314 unknown 0 nodes 0 secs 0.450245
+projections 25840 distinct 21000 zero 7032 eligible 47769 tested 47769 contrad 47769 closed 47769 unknown 0 nodes 0 secs 0.475871
+projections 27015 distinct 22000 zero 7264 eligible 50495 tested 50495 contrad 50495 closed 50495 unknown 0 nodes 0 secs 0.499885
+END projections 28000 distinct 22832 zero 7649 eligible 51786 tested 51786 contrad 51786 closed 51786 unknown 0 nodes 0 minbase 3 maxbase 9 sumBase 53286 sumAfter 0 secs 0.518108

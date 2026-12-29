@@ -1,0 +1,16 @@
+pairs 25 singleton 49748 pair 98577 deeper 9553 nodes 4857 partnerprune 9 forced 3 altprune 25872 elapsed 0.0771195
+pairs 50 singleton 99508 pair 197266 deeper 20191 nodes 9990 partnerprune 13 forced 6 altprune 52125 elapsed 0.177559
+pairs 75 singleton 149255 pair 302057 deeper 28871 nodes 14706 partnerprune 21 forced 14 altprune 82061 elapsed 0.258905
+pairs 100 singleton 198988 pair 402075 deeper 36043 nodes 18966 partnerprune 27 forced 17 altprune 110040 elapsed 0.350759
+pairs 125 singleton 248749 pair 506626 deeper 42764 nodes 23134 partnerprune 48 forced 23 altprune 136811 elapsed 0.497932
+... progress omitted ...
+pairs 16500 singleton 32769095 pair 56776573 deeper 4737574 nodes 2597541 partnerprune 11328 forced 4451 altprune 16642825 elapsed 56.0118
+pairs 16525 singleton 32818402 pair 56863567 deeper 4742786 nodes 2601141 partnerprune 11338 forced 4460 altprune 16668729 elapsed 56.0787
+pairs 16550 singleton 32868184 pair 56953606 deeper 4749556 nodes 2605080 partnerprune 11349 forced 4468 altprune 16693520 elapsed 56.1468
+pairs 16575 singleton 32917886 pair 57036324 deeper 4755244 nodes 2608760 partnerprune 11349 forced 4472 altprune 16718226 elapsed 56.2106
+pairs 16600 singleton 32967609 pair 57113884 deeper 4760594 nodes 2612254 partnerprune 11368 forced 4478 altprune 16741299 elapsed 56.2734
+pairs 16625 singleton 33017387 pair 57192500 deeper 4766067 nodes 2615823 partnerprune 11374 forced 4488 altprune 16764513 elapsed 56.3452
+pairs 16650 singleton 33066680 pair 57267470 deeper 4770800 nodes 2619098 partnerprune 11388 forced 4502 altprune 16787839 elapsed 56.4123
+pairs 16675 singleton 33116336 pair 57355826 deeper 4775200 nodes 2622379 partnerprune 11395 forced 4506 altprune 16813907 elapsed 56.4828
+pairs 16700 singleton 33166131 pair 57435322 deeper 4780242 nodes 2625668 partnerprune 11419 forced 4516 altprune 16838042 elapsed 56.5496
+END pairs 16704 singleton 33174095 pair 57447652 deeper 4781189 nodes 2626251 partnerprune 11419 forced 4516 altprune 16841513 elapsed 56.562

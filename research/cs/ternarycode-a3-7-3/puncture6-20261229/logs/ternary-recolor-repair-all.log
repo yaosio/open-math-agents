@@ -1,0 +1,16 @@
+distinct 25 deleted 2475 eligible 7534 contrad 7315 closed 0 survivors 219 unknown 0 pairs 19 pairContrad 19 pairUnknown 0 nodes 280 secs 0.0584665
+distinct 50 deleted 4950 eligible 16136 contrad 15706 closed 0 survivors 430 unknown 0 pairs 29 pairContrad 29 pairUnknown 0 nodes 595 secs 0.10955
+distinct 75 deleted 7425 eligible 22370 contrad 21724 closed 0 survivors 646 unknown 0 pairs 53 pairContrad 53 pairUnknown 0 nodes 902 secs 0.158472
+distinct 100 deleted 9900 eligible 31289 contrad 30440 closed 0 survivors 849 unknown 0 pairs 65 pairContrad 65 pairUnknown 0 nodes 1158 secs 0.205518
+distinct 125 deleted 12375 eligible 41188 contrad 40102 closed 0 survivors 1086 unknown 0 pairs 88 pairContrad 88 pairUnknown 0 nodes 1467 secs 0.330237
+... progress omitted ...
+distinct 22625 deleted 2239875 eligible 6091321 contrad 5921137 closed 0 survivors 170184 unknown 0 pairs 17097 pairContrad 17097 pairUnknown 0 nodes 261103 secs 40.8867
+distinct 22650 deleted 2242350 eligible 6099304 contrad 5928894 closed 0 survivors 170410 unknown 0 pairs 17099 pairContrad 17099 pairUnknown 0 nodes 261430 secs 40.9333
+distinct 22675 deleted 2244825 eligible 6099988 contrad 5929578 closed 0 survivors 170410 unknown 0 pairs 17099 pairContrad 17099 pairUnknown 0 nodes 261430 secs 40.9764
+distinct 22700 deleted 2247300 eligible 6100714 contrad 5930304 closed 0 survivors 170410 unknown 0 pairs 17099 pairContrad 17099 pairUnknown 0 nodes 261430 secs 41.017
+distinct 22725 deleted 2249775 eligible 6101467 contrad 5931057 closed 0 survivors 170410 unknown 0 pairs 17099 pairContrad 17099 pairUnknown 0 nodes 261430 secs 41.0522
+distinct 22750 deleted 2252250 eligible 6102160 contrad 5931750 closed 0 survivors 170410 unknown 0 pairs 17099 pairContrad 17099 pairUnknown 0 nodes 261430 secs 41.09
+distinct 22775 deleted 2254725 eligible 6102816 contrad 5932406 closed 0 survivors 170410 unknown 0 pairs 17099 pairContrad 17099 pairUnknown 0 nodes 261430 secs 41.1293
+distinct 22800 deleted 2257200 eligible 6103468 contrad 5933058 closed 0 survivors 170410 unknown 0 pairs 17099 pairContrad 17099 pairUnknown 0 nodes 261430 secs 41.1705
+distinct 22825 deleted 2259675 eligible 6104242 contrad 5933832 closed 0 survivors 170410 unknown 0 pairs 17099 pairContrad 17099 pairUnknown 0 nodes 261430 secs 41.208
+END distinct 22832 deleted 2260368 eligible 6104448 contrad 5934038 closed 0 survivors 170410 unknown 0 pairs 17099 pairContrad 17099 pairUnknown 0 nodes 261430 secs 41.2176
