@@ -1,0 +1,9 @@
+five-point support types [(0, 0, 2), (0, 1, 1), (1, 1, 1)]
+five-point support types [(0, 0, 2), (0, 1, 1), (1, 1, 1)]
+type (0, 0, 2) stabilizer 12 classes 195 ball 125 dual 0 live 70
+type (0, 1, 1) stabilizer 8 classes 268 ball 169 dual 0 live 99
+type (1, 1, 1) stabilizer 24 classes 106 ball 69 dual 0 live 37
+seconds 0.7705106870016607 row cache 177 live 206 dual 0
+20 confirmed 15909 strict margin 6011596
+19 confirmed 29894 strict margin 1121690
+verified 2 time 0.5610153800007538

@@ -1,0 +1,4 @@
+d8372a7e3bb42c4387cc193bac7e6604f1e4e7ce7a52673bf069d0ca10af568a  /tmp/a373-coset-five-owner129-sat.cnf
+6a9dafb4930b0390bcbd33fc15150651e815ca4590aac172e81e98bb04e5f958  /tmp/a373-coset-five-owner129-sat.drat
+f583f3e35c13e42a34fb8be0601f2f8030774649c4e088dc4a2c2c48fdd5e14b  /tmp/a373-coset-five-owner129-relax.cnf
+b0421724f6ec93a2e93d582c990132b6e20eb0b427037caf4c74f38b1bd6211d  /tmp/a373-coset-five-owner129-relax.drat

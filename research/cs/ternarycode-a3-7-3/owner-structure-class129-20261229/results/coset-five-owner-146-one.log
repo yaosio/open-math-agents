@@ -1,0 +1,7 @@
+five-point support types [(0, 0, 2), (0, 1, 1), (1, 1, 1)]
+type (0, 0, 2) stabilizer 12 classes 195 ball 125 dual 0 live 70
+type (0, 1, 1) stabilizer 8 classes 268 ball 169 dual 0 live 99
+type (1, 1, 1) stabilizer 24 classes 106 ball 69 dual 0 live 37
+seconds 0.6922543100008625 row cache 177 live 206 dual 0
+best {'i': 146, 'rule': {'v': (1, 0, 0), 'c': 0, 'out': 1, 'kind': 'hall', 'k': 0, 'axes': [1, 2, 3], 'domains': [[(0, 0), (2, 0)], [(2, 0)], [(0, 0)]], 'hole_lower': 26}, 'priority': (0, 4, 2, 1, 3), 'local_counts': {0: 0, 1: 2, 2: 0, 3: 2, 4: 0}, 'relative_counts': {'1,1': 14, '1,3': 19, '3,1': 19, '3,3': 30}, 'smax': 4, 'nodes': 2396, 'lower': 27}
+case 146 best {'i': 146, 'rule': {'v': (1, 0, 0), 'c': 0, 'out': 1, 'kind': 'hall', 'k': 0, 'axes': [1, 2, 3], 'domains': [[(0, 0), (2, 0)], [(2, 0)], [(0, 0)]], 'hole_lower': 26}, 'priority': (0, 4, 2, 1, 3), 'local_counts': {0: 0, 1: 2, 2: 0, 3: 2, 4: 0}, 'relative_counts': {'1,1': 14, '1,3': 19, '3,1': 19, '3,3': 30}, 'smax': 4, 'nodes': 2396, 'lower': 27} elapsed 0.0581587929991656
