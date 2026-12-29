@@ -1,0 +1,6 @@
+orbseed-3-01 mixed-7 overlap 64 union 134 sec 0.3948616020006739
+orbseed-3-01 mixed-0 overlap 63 union 135 sec 0.7317122820004442
+orbseed-1-01 mixed-7 overlap 63 union 135 sec 0.9426025409993599
+mixed-0 mixed-7 overlap 96 union 102 sec 0.45188940899970476
+orbseed-1-01 orbseed-3-01 overlap 89 union 109 sec 0.4397665229989798
+orbseed-2-01 orbseed-3-01 overlap 90 union 108 sec 0.33917306900002586

@@ -1,0 +1,7 @@
+0 demand [0, 0, 0, 2, 2, 2, 1, 2, 0, 2, 2, 2, 2, 0, 2, 1, 1, 1, 0, 1, 1] roots 80 placements 19440 nodes 1611 seconds 0.0517228469998372
+1 demand [0, 0, 0, 1, 2, 2, 1, 2, 1, 0, 2, 2, 1, 2, 0, 2, 1, 1, 2, 2, 0] roots 80 placements 19440 nodes 1611 seconds 0.03967764400113083
+2 demand [0, 0, 0, 1, 2, 2, 1, 2, 0, 1, 2, 2, 2, 1, 0, 1, 2, 1, 2, 0, 2] roots 480 placements 116640 nodes 1211 seconds 0.2303430740012118
+3 demand [0, 0, 0, 1, 2, 2, 0, 1, 2, 0, 2, 2, 1, 2, 0, 2, 1, 1, 2, 2, 1] roots 480 placements 116640 nodes 1211 seconds 0.20233696299874282
+4 demand [0, 0, 0, 1, 2, 2, 2, 2, 1, 0, 1, 2, 1, 0, 1, 2, 0, 2, 2, 1, 2] roots 240 placements 58320 nodes 1221 seconds 0.17558025299877045
+5 demand [0, 0, 0, 1, 2, 2, 0, 2, 1, 0, 2, 2, 1, 2, 0, 2, 1, 1, 2, 2, 1] roots 80 placements 19440 nodes 1611 seconds 0.03993951700067555
+total distinct 194400

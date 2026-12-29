@@ -1,0 +1,28 @@
+groups 26 orbits 439 patterns 6606
+0 size 20 pool 108 20 True 1.183 covered 306 queue 25
+1 size 6 pool 103 20 True 1.125 covered 396 queue 24
+2 size 20 pool 108 20 True 1.693 covered 711 queue 23
+3 size 6 pool 103 20 True 0.586 covered 783 queue 22
+4 size 20 pool 109 20 True 3.14 covered 1080 queue 21
+5 size 13 pool 105 20 True 1.347 covered 1269 queue 20
+6 size 20 pool 109 20 True 1.01 covered 1566 queue 19
+7 size 13 pool 106 20 True 1.157 covered 1755 queue 18
+8 size 20 pool 109 20 True 1.37 covered 2052 queue 17
+9 size 13 pool 105 20 True 1.025 covered 2241 queue 16
+10 size 20 pool 110 20 True 1.603 covered 2556 queue 15
+11 size 16 pool 106 20 True 1.253 covered 2799 queue 14
+12 size 20 pool 110 20 True 4.999 covered 3114 queue 13
+13 size 17 pool 107 20 True 1.701 covered 3375 queue 12
+14 size 20 pool 110 20 True 0.958 covered 3699 queue 11
+15 size 17 pool 107 20 True 0.931 covered 3960 queue 10
+16 size 20 pool 110 20 True 1.098 covered 4248 queue 9
+17 size 20 pool 107 20 True 0.918 covered 4527 queue 8
+18 size 20 pool 111 20 True 0.63 covered 4833 queue 7
+19 size 20 pool 107 20 True 1.052 covered 5148 queue 6
+20 size 4 pool 102 20 True 0.391 covered 5202 queue 5
+21 size 20 pool 117 20 True 0.292 covered 5544 queue 4
+22 size 20 pool 114 20 True 0.507 covered 5859 queue 3
+23 size 20 pool 110 20 True 4.096 covered 6102 queue 2
+24 size 20 pool 109 20 True 2.807 covered 6399 queue 1
+25 size 14 pool 106 20 True 2.336 covered 6606 queue 0
+total coverage 6606 time 82.34682799199982

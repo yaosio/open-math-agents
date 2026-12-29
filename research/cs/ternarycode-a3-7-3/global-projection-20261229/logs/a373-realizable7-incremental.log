@@ -1,0 +1,9 @@
+partitions 365 suffix signatures 66795
+0 demands 24 orbit 2520 total 2520 solve 0.18053 time 0.2153
+1 demands 24 orbit 2520 total 5040 solve 0.03467 time 0.0812
+2 demands 24 orbit 5040 total 10080 solve 0.17703 time 0.2379
+3 demands 24 orbit 5040 total 15120 solve 0.03611 time 0.1086
+4 demands 24 orbit 2520 total 17640 solve 0.30907 time 0.3578
+5 demands 24 orbit 840 total 18480 solve 0.39872 time 0.4298
+status 0 types 6 sec 10.000781158998507 total 11.439774771000884
+finished 6 time 11.445576282001639

@@ -1,0 +1,87 @@
+[
+  {
+    "type": 0,
+    "demands": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "rooted": 0,
+    "placements": 0,
+    "representative": null
+  },
+  {
+    "type": 1,
+    "demands": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "rooted": 0,
+    "placements": 0,
+    "representative": null
+  },
+  {
+    "type": 4,
+    "demands": [
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2,
+      1,
+      2,
+      0,
+      0
+    ],
+    "rooted": 0,
+    "placements": 0,
+    "representative": null
+  },
+  {
+    "type": 5,
+    "demands": [
+      1,
+      2,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      2,
+      0,
+      0
+    ],
+    "rooted": 120,
+    "placements": 29160,
+    "representative": [
+      0,
+      1,
+      2,
+      3,
+      9,
+      12
+    ]
+  }
+]

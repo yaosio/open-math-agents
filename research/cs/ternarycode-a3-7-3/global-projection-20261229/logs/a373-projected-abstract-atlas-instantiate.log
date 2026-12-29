@@ -1,0 +1,8 @@
+0 demand [2, 2, 2, 2, 2, 1] roots 0 placements 0 nodes 11 seconds 6.603899964829907e-05
+1 demand [1, 2, 2, 2, 2, 2, 2, 1, 1, 1] roots 0 placements 0 nodes 91 seconds 0.000223727000047802
+2 star-covered
+3 star-covered
+4 demand [0, 2, 0, 2, 2, 2, 2, 0, 2, 2, 2, 1, 2, 0, 0] roots 0 placements 0 nodes 11 seconds 3.33400003000861e-05
+5 demand [1, 2, 1, 1, 2, 2, 1, 1, 2, 2, 2, 1, 2, 0, 0] roots 120 placements 29160 nodes 1131 seconds 0.036725284000567626
+6 star-covered
+total distinct 29160

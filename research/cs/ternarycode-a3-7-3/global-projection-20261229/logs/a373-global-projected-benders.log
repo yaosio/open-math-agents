@@ -1,0 +1,9 @@
+0 master 6.489 sign 0.166 core 7 -> 7 cert 0.006 new 6720 total 475200
+1 master 6.742 sign 0.03 core 13 -> 11 cert 0.009 new 20000 total 495200
+2 master 7.468 sign 0.016 core 19 -> 14 cert 0.005 new 20000 total 515200
+3 master 1.108 sign 0.079 core 20 -> 18 cert 0.008 new 20001 total 535201
+4 master 1.192 sign 1.126 core 31 -> 6 cert 0.004 new 720 total 535921
+5 master 0.575 sign 0.011 core 12 -> 10 cert 0.004 new 20001 total 555922
+6 master 5.669 sign 0.012 core 15 -> 8 cert 0.005 new 15360 total 571282
+master 0 iteration 7 seconds 20.581602414998997
+total 7 61.76871301000028

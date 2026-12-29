@@ -1,0 +1,43 @@
+0 lower 0 core 42 -> 36 seconds 1.251
+proved min deletions >= 1 with 1 cores
+1 lower 1 core 44 -> 37 seconds 0.714
+2 lower 1 core 52 -> 38 seconds 0.895
+3 lower 1 core 55 -> 36 seconds 1.089
+4 lower 1 core 51 -> 34 seconds 0.682
+5 lower 1 core 43 -> 28 seconds 0.631
+6 lower 1 core 55 -> 33 seconds 0.762
+7 lower 1 core 55 -> 42 seconds 0.352
+8 lower 1 core 58 -> 42 seconds 1.728
+9 lower 1 core 60 -> 44 seconds 3.008
+10 lower 1 core 53 -> 23 seconds 1.176
+11 lower 1 core 51 -> 31 seconds 0.982
+12 lower 1 core 39 -> 24 seconds 0.307
+13 lower 1 core 36 -> 26 seconds 0.727
+14 lower 1 core 60 -> 44 seconds 1.193
+15 lower 1 core 68 -> 34 seconds 4.99
+16 lower 1 core 61 -> 44 seconds 2.468
+17 lower 1 core 55 -> 39 seconds 1.995
+proved min deletions >= 2 with 18 cores
+18 lower 2 core 63 -> 40 seconds 1.829
+19 lower 2 core 59 -> 43 seconds 2.847
+20 lower 2 core 70 -> 44 seconds 1.518
+21 lower 2 core 49 -> 43 seconds 0.491
+22 lower 2 core 71 -> 51 seconds 10.678
+23 lower 2 core 56 -> 40 seconds 1.971
+24 lower 2 core 71 -> 45 seconds 7.332
+25 lower 2 core 75 -> 55 seconds 11.089
+26 lower 2 core 73 -> 44 seconds 12.382
+27 lower 2 core 72 -> 58 seconds 22.832
+28 lower 2 core 64 -> 43 seconds 6.002
+29 lower 2 core 59 -> 37 seconds 2.176
+30 lower 2 core 48 -> 36 seconds 3.06
+31 lower 2 core 62 -> 38 seconds 2.818
+32 lower 2 core 59 -> 39 seconds 2.488
+33 lower 2 core 72 -> 50 seconds 11.687
+34 lower 2 core 59 -> 42 seconds 2.304
+35 lower 2 core 65 -> 45 seconds 5.542
+36 lower 2 core 75 -> 56 seconds 15.594
+37 lower 2 core 75 -> 51 seconds 16.583
+38 lower 2 core 75 -> 44 seconds 12.348
+39 lower 2 core 72 -> 57 seconds 22.959
+final lower 2 cores 40

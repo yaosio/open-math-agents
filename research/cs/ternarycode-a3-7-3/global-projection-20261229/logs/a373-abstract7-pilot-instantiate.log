@@ -1,0 +1,57 @@
+0 star-covered
+1 star-covered
+2 demand [0, 0, 0, 1, 2, 2, 2, 2, 0, 0, 2, 2, 0, 0, 2, 2, 0, 0, 2, 0, 2] roots 0 placements 0 nodes 21 seconds 0.00012773199887305964
+3 demand [0, 0, 0, 1, 2, 2, 0, 2, 0, 2, 2, 2, 2, 0, 2, 2, 2, 0, 2, 0, 0] roots 0 placements 0 nodes 11 seconds 6.545900032506324e-05
+4 demand [0, 0, 0, 1, 2, 2, 2, 2, 0, 2, 2, 2, 2, 0, 0, 2, 0, 0, 0, 0, 2] roots 0 placements 0 nodes 21 seconds 8.5849000242888e-05
+5 demand [0, 0, 0, 1, 2, 2, 2, 2, 0, 0, 2, 2, 0, 0, 2, 0, 2, 0, 2, 2, 0] roots 0 placements 0 nodes 21 seconds 7.007500062172767e-05
+6 demand [0, 0, 0, 1, 2, 2, 0, 2, 2, 0, 2, 2, 2, 2, 0, 0, 2, 2, 0, 0, 2] roots 0 placements 0 nodes 11 seconds 5.200800114835147e-05
+7 demand [0, 0, 0, 1, 2, 2, 2, 2, 0, 0, 2, 2, 2, 0, 0, 2, 0, 0, 2, 0, 2] roots 0 placements 0 nodes 21 seconds 7.937900045362767e-05
+8 demand [0, 0, 0, 1, 2, 2, 1, 2, 2, 0, 1, 2, 2, 0, 1, 0, 2, 2, 0, 2, 2] roots 0 placements 0 nodes 11 seconds 4.924399945593905e-05
+9 demand [0, 0, 0, 2, 2, 2, 1, 2, 0, 1, 2, 2, 2, 1, 0, 0, 2, 1, 2, 0, 2] roots 0 placements 0 nodes 91 seconds 0.0003716889987117611
+10 star-covered
+11 star-covered
+12 star-covered
+13 star-covered
+14 star-covered
+15 demand [0, 0, 0, 2, 2, 2, 1, 2, 0, 1, 2, 2, 1, 1, 1, 2, 2, 0, 2, 0, 1] roots 0 placements 0 nodes 21 seconds 0.00010557899986451957
+16 demand [0, 0, 0, 1, 2, 2, 2, 2, 1, 1, 2, 2, 1, 1, 2, 2, 2, 0, 1, 0, 0] roots 0 placements 0 nodes 21 seconds 8.082199929049239e-05
+17 demand [0, 0, 0, 1, 2, 2, 2, 2, 0, 0, 2, 2, 1, 2, 1, 1, 2, 1, 2, 1, 0] roots 0 placements 0 nodes 21 seconds 8.05710005806759e-05
+18 demand [0, 0, 0, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 1, 1, 0, 2, 2, 1, 1, 2] roots 0 placements 0 nodes 21 seconds 0.002874241001336486
+19 demand [0, 0, 0, 1, 2, 2, 2, 2, 1, 1, 2, 2, 1, 1, 2, 2, 0, 0, 1, 0, 2] roots 0 placements 0 nodes 21 seconds 8.28849988465663e-05
+20 demand [0, 0, 0, 2, 2, 2, 2, 2, 0, 1, 1, 2, 0, 1, 1, 2, 0, 2, 1, 2, 1] roots 0 placements 0 nodes 21 seconds 8.722100028535351e-05
+21 demand [0, 0, 0, 1, 2, 2, 1, 2, 2, 1, 1, 2, 2, 1, 1, 0, 2, 2, 0, 0, 2] roots 0 placements 0 nodes 21 seconds 7.920899952296168e-05
+22 demand [0, 0, 0, 1, 2, 2, 2, 2, 0, 0, 2, 2, 2, 1, 1, 2, 1, 1, 2, 0, 1] roots 0 placements 0 nodes 11 seconds 5.4721998822060414e-05
+23 demand [0, 0, 0, 1, 2, 2, 2, 2, 1, 0, 1, 2, 1, 0, 1, 2, 0, 2, 2, 1, 2] roots 240 placements 58320 nodes 1221 seconds 0.24626566799997818
+24 demand [0, 0, 0, 2, 2, 2, 1, 2, 0, 1, 2, 2, 2, 0, 2, 2, 2, 0, 1, 0, 0] roots 0 placements 0 nodes 181 seconds 0.030423700000028475
+25 demand [0, 0, 0, 2, 2, 2, 0, 2, 0, 2, 2, 2, 2, 0, 2, 1, 2, 0, 2, 0, 0] roots 0 placements 0 nodes 181 seconds 0.003202283000064199
+26 star-covered
+27 demand [0, 0, 0, 2, 2, 2, 2, 2, 0, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1] roots 0 placements 0 nodes 661 seconds 0.005034217001593788
+28 star-covered
+29 star-covered
+30 star-covered
+31 star-covered
+32 star-covered
+33 star-covered
+34 star-covered
+35 star-covered
+36 demand [0, 0, 0, 1, 2, 2, 1, 2, 2, 0, 1, 2, 2, 2, 0, 1, 0, 2, 2, 2, 0] roots 0 placements 0 nodes 101 seconds 0.00045207899893284775
+37 star-covered
+38 demand [0, 0, 0, 1, 2, 2, 0, 1, 2, 0, 2, 2, 1, 2, 0, 2, 1, 1, 2, 2, 1] roots 480 placements 116640 nodes 1211 seconds 0.4242677519996505
+39 star-covered
+40 demand [0, 0, 0, 1, 2, 2, 2, 2, 0, 0, 2, 2, 1, 2, 1, 2, 0, 0, 2, 0, 2] roots 0 placements 0 nodes 251 seconds 0.005653518001054181
+41 demand [0, 0, 1, 1, 2, 2, 2, 1, 2, 0, 2, 2, 1, 1, 1, 0, 2, 2, 2, 0, 1] roots 0 placements 0 nodes 251 seconds 0.0008778999999776715
+42 demand [0, 0, 0, 2, 2, 2, 1, 2, 0, 1, 2, 2, 2, 0, 2, 2, 2, 1, 0, 0, 2] roots 0 placements 0 nodes 101 seconds 0.0002485329987393925
+43 demand [0, 0, 0, 1, 2, 2, 2, 2, 0, 0, 2, 2, 0, 2, 0, 2, 1, 1, 2, 2, 0] roots 0 placements 0 nodes 251 seconds 0.0030463289986073505
+44 demand [0, 0, 0, 2, 2, 2, 1, 2, 0, 1, 2, 2, 2, 1, 2, 1, 2, 0, 2, 0, 0] roots 0 placements 0 nodes 251 seconds 0.000557549001314328
+45 demand [0, 0, 0, 2, 2, 2, 1, 2, 0, 2, 2, 2, 2, 0, 2, 1, 1, 1, 0, 1, 1] roots 80 placements 19440 nodes 1611 seconds 0.044765907998225885
+46 demand [0, 0, 0, 1, 2, 2, 1, 2, 1, 0, 2, 2, 1, 0, 2, 2, 2, 0, 2, 2, 0] roots 0 placements 0 nodes 101 seconds 0.0019308829996589338
+47 demand [0, 0, 0, 1, 2, 2, 1, 2, 1, 1, 2, 2, 1, 1, 2, 2, 2, 0, 2, 0, 0] roots 0 placements 0 nodes 661 seconds 0.002305505999174784
+48 demand [0, 0, 0, 2, 2, 2, 1, 2, 1, 1, 2, 2, 1, 1, 2, 2, 2, 0, 1, 0, 0] roots 0 placements 0 nodes 341 seconds 0.0008699080008227611
+49 demand [0, 0, 0, 1, 2, 2, 1, 2, 0, 1, 2, 2, 0, 1, 2, 2, 2, 0, 2, 0, 2] roots 0 placements 0 nodes 101 seconds 0.00024721099907765165
+50 demand [0, 0, 0, 1, 2, 2, 1, 2, 0, 1, 2, 2, 2, 1, 0, 1, 2, 1, 2, 0, 2] roots 480 placements 116640 nodes 1211 seconds 0.2706437159995403
+51 demand [0, 0, 1, 1, 2, 2, 1, 2, 2, 0, 1, 2, 2, 2, 0, 1, 1, 2, 1, 2, 0] roots 0 placements 0 nodes 91 seconds 0.05842862099962076
+52 demand [0, 0, 1, 1, 2, 2, 1, 2, 2, 0, 1, 2, 2, 1, 0, 1, 2, 2, 2, 2, 0] roots 0 placements 0 nodes 91 seconds 0.0004493060005188454
+53 demand [0, 0, 2, 2, 2, 2, 2, 0, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] roots 0 placements 0 nodes 101 seconds 0.0005283739992592018
+54 demand [0, 0, 0, 1, 2, 2, 2, 2, 0, 1, 1, 2, 0, 1, 1, 0, 2, 2, 2, 2, 1] roots 0 placements 0 nodes 181 seconds 0.0015768100001878338
+55 star-covered
+total distinct 194400

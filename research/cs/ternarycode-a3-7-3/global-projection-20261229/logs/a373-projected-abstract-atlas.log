@@ -1,0 +1,5 @@
+2 partitions 2 states 3 infeasible 0 minimal labeled 0 types 0 seconds 0.00019986
+3 partitions 5 states 27 infeasible 0 minimal labeled 0 types 0 seconds 5.638e-06
+4 partitions 14 states 729 infeasible 7 minimal labeled 6 types 1 seconds 1.313e-05
+5 partitions 41 states 59049 infeasible 2426 minimal labeled 10 types 1 seconds 0.000181493
+6 partitions 122 states 14348907 infeasible 1500348 minimal labeled 1266 types 5 seconds 0.0862089

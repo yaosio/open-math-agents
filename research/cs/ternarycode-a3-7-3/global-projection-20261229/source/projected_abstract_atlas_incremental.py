@@ -1,0 +1,56 @@
+"""Complete minimal abstract two-color obstruction enumeration without a 3^21 table."""
+from itertools import product,combinations,permutations
+from pathlib import Path
+import sys,json,time,subprocess
+k=int(sys.argv[1]);lim=int(sys.argv[2]);iterations=int(sys.argv[3]);E=list(combinations(range(k),2));m=len(E);ix={e:i for i,e in enumerate(E)}
+part=sorted({sum(1<<j for j,(a,b) in enumerate(E) if p[a]!=p[b]) for p in product(range(3),repeat=k)})
+S=sorted({(a|b,a&b) for i,a in enumerate(part) for b in part[i:]});print('partitions',len(part),'suffix signatures',len(S),flush=True)
+# Build exact obstruction CNF; each actual suffix pair must fail at least one demand.
+clauses=set()
+for a,b in S:
+ q=tuple(2*i+1 if not a>>i&1 else 2*i+2 for i in range(m) if not b>>i&1)
+ clauses.add(q)
+for i in range(m):clauses.add((-(2*i+2),2*i+1))
+B1=[sum(1<<j for j,(a,b) in enumerate(S) if a>>i&1) for i in range(m)]
+B2=[sum(1<<j for j,(a,b) in enumerate(S) if b>>i&1) for i in range(m)]
+ALL=(1<<len(S))-1
+def possible(q):
+ mask=ALL
+ for i,d in enumerate(q):
+  if d:mask &= B1[i] if d==1 else B2[i]
+  if not mask:return False
+ return True
+# Permanently block all patterns containing a smaller-row minimal demand.
+def block(q):return tuple(-(2*i+d) for i,d in enumerate(q) if d)
+maps=[tuple(ix[tuple(sorted((p[a],p[b])))] for a,b in E) for p in permutations(range(k))]
+def orbit(q):
+ return {tuple(q[j] for j in p) for p in maps}
+for l in open('/tmp/a373-projected-abstract-atlas.txt'):
+ u,*d=map(int,l.split())
+ if u>=k:continue
+ ee=list(combinations(range(u),2));q=[0]*m
+ for (a,b),x in zip(ee,d):q[ix[a,b]]=x
+ clauses.update(block(r) for r in orbit(q))
+f=Path(f'/tmp/a373-abstract{k}-master.cnf');f.write_text(f'p cnf {2*m} {len(clauses)}\n'+'\n'.join(' '.join(map(str,q))+' 0' for q in sorted(clauses))+'\n')
+dummy=Path('/tmp/a373-abstract-dummy.cnf');dummy.write_text('p cnf 1 1\n1 0\n');sl=Path(f'/tmp/a373-abstract{k}.slots');sl.write_text(' '.join(map(str,range(1,2*m+1)))+'\n')
+p=subprocess.Popen(['/tmp/a373-incremental-phase',str(f),str(dummy),str(sl)],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,bufsize=1);assert p.stdout.readline().strip()=='READY'
+reps=[];total=0;t0=time.monotonic()
+for it in range(iterations):
+ t=time.monotonic();p.stdin.write(f'M {lim}\n');p.stdin.flush();rc,*q=map(int,p.stdout.readline().split());st=time.monotonic()-t
+ if rc!=10:print('status',rc,'types',len(reps),'sec',st,'total',time.monotonic()-t0,flush=True);break
+ q=set(q);d=[2 if 2*i+2 in q else int(2*i+1 in q) for i in range(m)];assert not possible(d)
+ for i in range(m):
+  while d[i]:
+   d[i]-=1
+   if possible(d):d[i]+=1;break
+ assert not possible(d)
+ for i in range(m):
+  if d[i]:
+   a=d[:];a[i]-=1;assert possible(a)
+ O=orbit(d);rep=min(O);assert rep not in reps;reps.append(rep)
+ no={block(r) for r in O}-clauses;clauses.update(no);total+=len(no)
+ p.stdin.write(f'ADD {len(no)}\n'+'\n'.join(' '.join(map(str,q))+' 0' for q in sorted(no))+'\n');p.stdin.flush();assert p.stdout.readline().strip()=='OK'
+ print(it,'demands',sum(d),'orbit',len(no),'total',total,'solve',round(st,5),'time',round(time.monotonic()-t,4),flush=True)
+ json.dump(reps,open(f'/tmp/a373-abstract{k}-incremental-reps.json','w'))
+p.stdin.write('Q\n');p.stdin.flush();p.wait()
+print('finished',len(reps),'time',time.monotonic()-t0,flush=True)
