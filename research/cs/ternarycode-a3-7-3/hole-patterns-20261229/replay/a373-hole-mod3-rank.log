@@ -1,0 +1,4 @@
+GF(3) shell2 check rank 665 dimension 1522 secs 0.2756978489996982
+seed 1 range 18 54 all shell2 counts divisible by3
+seed 2 range 21 42 all shell2 counts divisible by3
+seed 3 range 21 54 all shell2 counts divisible by3
