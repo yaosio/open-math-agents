@@ -1,0 +1,6 @@
+prefix shape ((0, 0), (0, 1), (0, 2), (1, 0), (1, 1)) multiplicity 36 lift True nodes 12
+prefix shape ((0, 0), (0, 1), (0, 2), (1, 0), (2, 0)) multiplicity 9 lift True nodes 12
+prefix shape ((0, 0), (0, 1), (0, 2), (1, 0), (2, 1)) multiplicity 36 lift True nodes 13
+prefix shape ((0, 0), (0, 1), (1, 0), (1, 1), (2, 2)) multiplicity 9 lift True nodes 33
+prefix shape ((0, 0), (0, 1), (1, 0), (1, 2), (2, 1)) multiplicity 36 lift True nodes 12
+shapes 5 total 126 feasible 126 seconds 0.018808172000717605

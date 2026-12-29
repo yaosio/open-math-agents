@@ -1,0 +1,4 @@
+five-point support types [(0, 0, 2), (0, 1, 1), (1, 1, 1)]
+146 [0, 1, 1] (0, 2, 6, 7, 8, 9, 10) counts 70200 it 62 margin -5361742 PSD True excluded False elapsed 13.789252842998394
+129 [0, 1, 1] (0, 2, 4, 6, 8, 9, 11) counts 148995 it 89 margin -848382 PSD True excluded False elapsed 42.638094393001666
+total 2 excluded 0 seconds 42.63889784999992

@@ -1,0 +1,59 @@
+five-point support types [(0, 0, 2), (0, 1, 1), (1, 1, 1)]
+five-point support types [(0, 0, 2), (0, 1, 1), (1, 1, 1)]
+type (0, 0, 2) stabilizer 12 classes 195 ball 125 dual 0 live 70
+type (0, 1, 1) stabilizer 8 classes 268 ball 169 dual 0 live 99
+type (1, 1, 1) stabilizer 24 classes 106 ball 69 dual 0 live 37
+seconds 1.3556188010006736 row cache 177 live 206 dual 0
+200 confirmed 70200 strict margin 8113454
+199 confirmed 148995 strict margin 2262350
+198 confirmed 70200 strict margin 8542894
+197 confirmed 148995 strict margin 7755896
+194 confirmed 148995 strict margin 6351446
+193 confirmed 70200 strict margin 7776920
+188 confirmed 70200 strict margin 2512918
+182 confirmed 148995 strict margin 2044870
+181 confirmed 70200 strict margin 3576028
+179 confirmed 148995 strict margin 1490752
+177 confirmed 70200 strict margin 6225886
+173 confirmed 70200 strict margin 13751120
+172 confirmed 70200 strict margin 18382508
+169 confirmed 70200 strict margin 11078902
+157 confirmed 70200 strict margin 7123654
+156 confirmed 70200 strict margin 7630932
+151 confirmed 70200 strict margin 5961734
+145 confirmed 70200 strict margin 7790330
+137 confirmed 70200 strict margin 3944294
+135 confirmed 148995 strict margin 2999546
+126 confirmed 148995 strict margin 3839926
+125 confirmed 70200 strict margin 3081026
+124 confirmed 70200 strict margin 3877786
+123 confirmed 70200 strict margin 3206796
+106 confirmed 70200 strict margin 17730124
+99 confirmed 148995 strict margin 2836894
+98 confirmed 70200 strict margin 9593390
+95 confirmed 148995 strict margin 4538698
+89 confirmed 70200 strict margin 2488612
+87 confirmed 70200 strict margin 3817098
+86 confirmed 148995 strict margin 2368712
+85 confirmed 70200 strict margin 15805858
+79 confirmed 148995 strict margin 6431696
+78 confirmed 70200 strict margin 7540742
+70 confirmed 148995 strict margin 6553008
+68 confirmed 148995 strict margin 2385606
+65 confirmed 148995 strict margin 2425078
+62 confirmed 70200 strict margin 9415088
+60 confirmed 70200 strict margin 8952892
+59 confirmed 148995 strict margin 3366294
+58 confirmed 148995 strict margin 2803034
+54 confirmed 148995 strict margin 2573682
+53 confirmed 70200 strict margin 7969728
+48 confirmed 70200 strict margin 9922526
+47 confirmed 70200 strict margin 6077684
+39 confirmed 148995 strict margin 5843512
+37 confirmed 70200 strict margin 5979226
+24 confirmed 148995 strict margin 464540
+22 confirmed 70200 strict margin 2592228
+17 confirmed 148995 strict margin 4244156
+14 confirmed 148995 strict margin 3580032
+3 confirmed 148995 strict margin 3478730
+verified 52 time 18.039194298002258
