@@ -6,6 +6,7 @@ W=np.array(list(it.product(range(3),repeat=7)),dtype=np.int8);N=len(W);P=np.arra
 O=[tuple(sorted({i,g[i],g[g[i]]})) for i in range(N) if i==min(i,g[i],g[g[i]]) and (i==g[i] or D[i,g[i]]>=3)]
 from cnf_counter import CNF
 oreps=np.array([o[0] for o in O]);oconf=np.stack([D[oreps[:,None],np.array(o)[None,:]].min(axis=1)<3 for o in O],axis=1)
+local_cache={}
 def generate(case,f,mode=""):
 
  if case==0:forced=[0] # normalize one fixed word; conditional on exclusion of all large nonconstant fibers
@@ -20,13 +21,13 @@ def generate(case,f,mode=""):
  for i,j in np.argwhere(np.tril(oconf[np.ix_(indices,indices)],k=-1)):
   C.add(-int(i+1),-int(j+1))
  C.exact([i for i,o in enumerate(S,1) if len(o)==1],f-F0)
- if mode in ('grouped','sym','totalizer','holes','adjcap') or mode.startswith('adjcap-d2-'):
+ if mode in ('grouped','sym','totalizer','holes','adjcap','localcap') or mode.startswith('adjcap-d2-'):
   # Partition moving orbit variables by the cyclic type of their first triple. Count locally then sum unary thresholds.
   ps=list(it.product(range(3),repeat=3));rot=lambda a:a[1:]+a[:1];canon=lambda a:min(a,rot(a),rot(rot(a))); groups={p:[] for p in sorted({canon(p) for p in ps})}
   for i,o in enumerate(S,1):
    if len(o)==3:groups[canon(tuple(W[o[0],:3]))].append(i)
   adjacent_cap=6
-  if mode.startswith('adjcap'):
+  if mode.startswith('adjcap') or mode=='localcap':
    assert 200<=case<300
    H=[i for i in range(81) if min(D[405+i,[x for x in forced if x//81==5]])>=2]
    Hm=[sum(1<<j for j,y in enumerate(H) if D[405+x,405+y]>=3) for x in H];best=0
@@ -40,7 +41,7 @@ def generate(case,f,mode=""):
   indicators=[]; unary=[]
   for p,xs in groups.items():
    off=sum(canon(tuple(W[x,:3]))==p for x in forced)//3
-   cap={1:2,2:(adjacent_cap if mode.startswith("adjcap") else (6 if case<=0 or case>=100 else 9)),3:6}[len(set(p))]-off
+   cap={1:2,2:(adjacent_cap if mode.startswith("adjcap") or mode=="localcap" else (6 if case<=0 or case>=100 else 9)),3:6}[len(set(p))]-off
    # Adjacent-to-forced-first-fiber bounds can reduce nonconstant types; constant moving is already zero there.
    if len(set(p))>1:
     for q in (tuple(W[x,:3]) for x in forced):
@@ -72,6 +73,75 @@ def generate(case,f,mode=""):
   for p in reps:
    counts[p]=[i for i,o in enumerate(S,1) for x in o if tuple(W[x,axis:axis+3])==p];offs[p]=sum(tuple(W[x,axis:axis+3])==p for x in forced)
    if len(set(p))==3 or ((case<=0 or case>=100) and len(set(p))==2):C.atmost(counts[p],6-offs[p])
+  if mode=='localcap':
+   # Exact orbit-compatible clique bounds for single and paired nonconstant fibers.
+   bounds={}; verified=[]
+   def verify_cut(xs,b):
+    # Independent decision search: rebuild graph by checking EVERY pair of orbit members.
+    n=len(xs); G=[]
+    for i,x in enumerate(xs):
+     G.append(sum(1<<j for j,y in enumerate(xs) if i!=j and all(D[a,z]>=3 for a in S[x-1] for z in S[y-1])))
+    def search(P,k):
+     if k<=0:return True
+     if P.bit_count()<k:return False
+     # iteratively remove vertices incapable of belonging to a k-clique
+     while True:
+      q=P;bad=0;iv=[]
+      while q:
+       z=q&-q;q-=z;v=z.bit_length()-1;d=(P&G[v]).bit_count()
+       if d<k-1:bad|=z
+       else:iv.append((d,v))
+      if not bad:break
+      P&=~bad
+      if P.bit_count()<k:return False
+     if k==1:return bool(P)
+     # use an independently ordered color upper bound on the remaining graph
+     order=sorted(iv,reverse=True);colors=[]
+     for _,v in order:
+      for j,c in enumerate(colors):
+       if not(c&G[v]):colors[j]|=1<<v;break
+      else:colors.append(1<<v)
+     if len(colors)<k:return False
+     _,v=min(iv);return search(P&G[v],k-1) or search(P&~(1<<v),k)
+    assert not search((1<<n)-1,b+1),(case,axis,xs,b);verified.append((n,b))
+   def maxclique(xs,upper):
+    n=len(xs); adj=[]
+    for i,a in enumerate(xs):adj.append(sum(1<<j for j,b in enumerate(xs) if j!=i and not oconf[indices[a-1],indices[b-1]]))
+    best=0
+    def dfs(P,d):
+     nonlocal best
+     if d>best:best=d
+     if best>=upper:return
+     order=[];colors=[];q=P;nb=0
+     while q:
+      nb+=1;r=q
+      while r:
+       z=r&-r;v=z.bit_length()-1;q-=z;r-=z;r&=~adj[v];order.append(v);colors.append(nb)
+     for v,c in reversed(list(zip(order,colors))):
+      if best>=upper or d+c<=best:return
+      dfs(P&adj[v],d+1);P&=~(1<<v)
+    dfs((1<<n)-1,0);return best
+   non=[p for p in reps if len(set(p))>1]
+   for p in non:
+    xs=counts[p]; upper=min(len(xs),6-offs[p])
+    if axis==0 and len(set(p))==2:upper=min(upper,adjacent_cap-offs[p])
+    if upper<0:upper=0
+    key=(case,axis,tuple(xs),upper); b=local_cache.get(key)
+    if b is None:
+     b=maxclique(xs,upper)
+     if b<upper:verify_cut(xs,b)
+     local_cache[key]=b
+    bounds[p]=b;C.atmost(xs,b)
+   for p,q in it.combinations(non,2):
+    upper=bounds[p]+bounds[q];xs=counts[p]+counts[q]
+    if len(xs)>65 or upper==0:continue
+    key=(case,axis,tuple(xs),upper); b=local_cache.get(key)
+    if b is None:
+     b=maxclique(xs,upper)
+     if b<upper:verify_cut(xs,b)
+     local_cache[key]=b
+    if b<upper:C.atmost(xs,b)
+   print("local tightened independently verified",case,axis,len(verified),flush=True)
   for p,q in it.combinations(reps,2):
    if min(sum(a!=b for a,b in zip(p,r)) for r in (q,rot(q),rot(rot(q))))!=1:continue
    for a in range(7,10):

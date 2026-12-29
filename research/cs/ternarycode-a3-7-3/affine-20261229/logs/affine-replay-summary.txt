@@ -1,0 +1,19 @@
+affine-three-outliers.log SHA256 185502d71c6fa798aea77fabf0c497ab2e81e735974d1c4c3a12c709478034b4
+222222 011112 1 [0, 0, 6] pairs 0 0 max pool 0 0 EXCLUDED
+222222 011222 1 [0, 0, 0] pairs 0 0 max pool 0 0 EXCLUDED
+222222 111111 0 [0, 0, 0] pairs 0 0 max pool 0 0 EXCLUDED
+222222 111122 0 [0, 6, 6] pairs 0 6 max pool 0 7 EXCLUDED
+222222 111222 0 [0, 0, 6] pairs 0 6 max pool 0 7 EXCLUDED
+excluded 791 found 0 total 791
+affine-four-outliers.log SHA256 fc67381801e3c9187d7b1a6b60ed667694f1c1571f3a2ad7777d08107ef6f36b
+5198 001122 121211 222101 raw [0, 0, 0] tests [0, 0, 0] EXCLUDED
+5199 011111 101222 222012 raw [0, 0, 0] tests [0, 0, 0] EXCLUDED
+5200 011112 102222 220121 raw [0, 0, 0] tests [0, 0, 0] EXCLUDED
+PROGRESS 5200 excluded 5200 found 0 seconds 7.61
+5201 011222 102122 221100 raw [0, 0, 0] tests [0, 0, 0] EXCLUDED
+TOTAL 5201 0 cache CacheInfo(hits=48578, misses=138658, maxsize=12000, currsize=12000)
+one optimal33 + 34/33: 25-second pilot UNKNOWN; no exclusion.
+one optimal33 + 35/32: 25-second pilot UNKNOWN; no exclusion.
+one optimal33 + 36/31: 25-second pilot UNKNOWN; no exclusion.
+one optimal33 + 37/30: 25-second pilot UNKNOWN; no exclusion.
+one optimal33 + 38/29: 25-second pilot UNKNOWN; no exclusion.

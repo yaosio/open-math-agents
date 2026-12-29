@@ -1,0 +1,6 @@
+two-zero33 exact SAT, case1/2 UNSAT and independent DRAT-trim VERIFIED
+case1 solver20s checker17.108s; case2 solver12s checker5.965s; case3 no outside candidates
+6b7027982fd4c2db5e7da02683b6c0af2363efb1904611d421f00cf236cdb18c  a373-two33-1.cnf
+166f8382e2d7f9042a18c249f947a9bba782b0992f74913714acf66b8284abcc  a373-two33-2.cnf
+ef756e475a8cebcdd23ff9b22594a2fd9ef306f3171c1187518598236a836589  a373-two33-1.drat
+c3318b2e29f1f82fb025d20d3f070b3abe0ed8bca290e83961900cff8f72bcea  a373-two33-2.drat
