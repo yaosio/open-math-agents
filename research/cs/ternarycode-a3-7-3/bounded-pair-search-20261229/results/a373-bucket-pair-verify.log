@@ -1,0 +1,5 @@
+one conflict distinct 1 step 1
+one conflict distinct 2 step 27
+one conflict distinct 3 step 109
+one conflict distinct 4 step 222
+END steps 500 best 1 one 17 distinct 4 exact-near 13 seconds 0.807743 pairMoves 240 pairTests 3622 poolTotal 3434

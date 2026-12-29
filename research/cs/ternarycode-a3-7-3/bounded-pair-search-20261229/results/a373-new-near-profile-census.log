@@ -1,0 +1,3 @@
+old {'n': 323, 'E3': [839, 911], 'degree_hist': {21: 125, 20: 68, 19: 3, 22: 91, 23: 34, 24: 2}, 'maxcoord_hist': {10: 44, 12: 78, 11: 201}, 'saturated_hist': {2: 150, 3: 92, 1: 79, 4: 2}, 'full_triples': [0, 37]}
+new {'n': 764, 'E3': [875, 914], 'degree_hist': {22: 472, 23: 240, 21: 43, 24: 9}, 'maxcoord_hist': {11: 733, 12: 26, 10: 5}, 'saturated_hist': {2: 288, 3: 463, 4: 7, 1: 6}, 'full_triples': [0, 6]}
+near defect distance {2: 300, 1: 84} endpoint degree 10 21

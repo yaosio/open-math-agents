@@ -1,0 +1,12 @@
+pairs 2000 strongskip 1139 eligible 1467155 secs 0.219541
+pairs 4000 strongskip 2083 eligible 3350484 secs 0.460731
+pairs 6000 strongskip 2703 eligible 5530919 secs 0.726034
+pairs 8000 strongskip 3203 eligible 7954871 secs 0.995531
+pairs 10000 strongskip 3977 eligible 9843536 secs 1.22734
+pairs 12000 strongskip 4697 eligible 11871725 secs 1.4699
+pairs 14000 strongskip 4907 eligible 12519625 secs 1.57179
+pairs 16000 strongskip 5006 eligible 12712949 secs 1.6131
+pairs 18000 strongskip 5097 eligible 12902160 secs 1.65426
+pairs 20000 strongskip 5157 eligible 13094986 secs 1.69665
+pairs 22000 strongskip 5248 eligible 13270363 secs 1.7354
+END pairs 22688 strongskip 5281 eligible 13333265 secs 1.74851
