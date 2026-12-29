@@ -1,0 +1,5 @@
+4 normalized 2275 neighbor caps Counter({(10, 3): 5760, (12, 3): 5040, (12, 4): 840, (8, 4): 720, (14, 3): 720, (12, 2): 480, (16, 4): 90}) profiles Counter({(3, 3, 3, 3, 3, 3): 1560, (3, 3, 3, 3, 4, 4): 540, (2, 2, 2, 2, 4, 4): 90, (2, 2, 4, 4, 4, 4): 60, (4, 4, 4, 4, 4, 4): 25}) seconds 0.5938986960009061
+5 normalized 3150 neighbor caps Counter({(8, 3): 7200, (8, 2): 3600, (6, 3): 3600, (6, 2): 3600, (10, 3): 900}) profiles Counter({(2, 2, 3, 3, 3, 3): 1800, (2, 2, 2, 2, 3, 3): 900, (3, 3, 3, 3, 3, 3): 450}) seconds 0.7034895010001492
+6 normalized 1260 neighbor caps Counter({(4, 2): 6480, (6, 2): 1080}) profiles Counter({(2, 2, 2, 2, 2, 2): 1260}) seconds 0.23545959100010805
+7 normalized 210 neighbor caps Counter({(2, 1): 1260}) profiles Counter({(1, 1, 1, 1, 1, 1): 210}) seconds 0.03796897499887564
+8 normalized 30 neighbor caps Counter({(0, 0): 180}) profiles Counter({(0, 0, 0, 0, 0, 0): 30}) seconds 0.007120121001207735

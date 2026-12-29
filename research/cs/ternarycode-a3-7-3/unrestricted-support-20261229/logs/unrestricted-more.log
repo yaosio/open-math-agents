@@ -1,0 +1,12 @@
+initial universal cuts 10046
+including previous proof-backed cuts 12062
+0 master 2.562 sub 1.191 check 1.08 core 11 new cuts 72 total 72
+1 master 8.765 sub 0.453 check 0.48 core 13 new cuts 144 total 216
+2 master 5.804 sub 0.363 check 0.501 core 21 new cuts 144 total 360
+3 master 6.281 sub 0.437 check 1.155 core 8 new cuts 72 total 432
+4 master 6.81 sub 0.536 check 0.492 core 12 new cuts 144 total 576
+5 master 10.453 sub 0.729 check 0.938 core 18 new cuts 144 total 720
+6 master 2.527 sub 3.457 check 2.881 core 14 new cuts 36 total 756
+7 master 3.356 sub 0.232 check 0.632 core 6 new cuts 36 total 792
+8 master 9.833 sub 3.17 check 3.132 core 34 new cuts 144 total 936
+9 master 9.029 sub 2.662 check 1.157 core 26 new cuts 144 total 1080
