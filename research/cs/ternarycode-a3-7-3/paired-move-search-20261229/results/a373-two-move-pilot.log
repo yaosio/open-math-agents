@@ -1,0 +1,44 @@
+one conflict distinct 1 step 1
+one conflict distinct 2 step 84
+one conflict distinct 3 step 246
+one conflict distinct 4 step 313
+one conflict distinct 5 step 347
+one conflict distinct 6 step 419
+one conflict distinct 7 step 959
+one conflict distinct 8 step 1863
+one conflict distinct 9 step 1952
+one conflict distinct 10 step 2419
+one conflict distinct 11 step 2572
+one conflict distinct 12 step 2831
+one conflict distinct 13 step 3057
+one conflict distinct 14 step 3211
+one conflict distinct 15 step 3309
+one conflict distinct 16 step 4194
+one conflict distinct 17 step 5040
+one conflict distinct 18 step 5086
+one conflict distinct 19 step 5207
+one conflict distinct 20 step 5328
+one conflict distinct 21 step 5493
+one conflict distinct 22 step 5513
+one conflict distinct 23 step 5558
+one conflict distinct 24 step 5706
+steps 200000 current 1 best 1 one 1221 saved 24
+steps 300000 current 25 best 1 one 8965 saved 24
+steps 400000 current 1 best 1 one 8965 saved 24
+steps 500000 current 5 best 1 one 18967 saved 24
+steps 700000 current 15 best 1 one 29602 saved 24
+steps 800000 current 1 best 1 one 29602 saved 24
+steps 900000 current 1 best 1 one 47768 saved 24
+steps 1000000 current 1 best 1 one 51206 saved 24
+steps 1100000 current 18 best 1 one 59520 saved 24
+steps 1300000 current 21 best 1 one 59520 saved 24
+steps 1400000 current 1 best 1 one 59520 saved 24
+steps 1600000 current 1 best 1 one 81820 saved 24
+steps 1900000 current 27 best 1 one 117379 saved 24
+steps 2000000 current 1 best 1 one 117379 saved 24
+steps 2100000 current 5 best 1 one 133497 saved 24
+steps 2200000 current 1 best 1 one 152916 saved 24
+steps 2300000 current 21 best 1 one 155150 saved 24
+steps 2400000 current 1 best 1 one 155150 saved 24
+steps 2500000 current 6 best 1 one 170697 saved 24
+END steps 2844328 best 1 one 174313 distinct 24
