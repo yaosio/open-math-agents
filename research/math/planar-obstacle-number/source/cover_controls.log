@@ -1,0 +1,4 @@
+100 exact cover vs exhaustive subset controls agree.
+convex hub-first K2,n 6 cover (5,) {'rows': 1, 'faces': 1, 'states': 1}
+convex hub-first K2,n 12 cover (11,) {'rows': 1, 'faces': 1, 'states': 1}
+convex hub-first K2,n 20 cover (19,) {'rows': 1, 'faces': 1, 'states': 1}

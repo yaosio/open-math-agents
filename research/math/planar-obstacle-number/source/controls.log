@@ -1,0 +1,7 @@
+K2,n fixed dual-like drawing 3 faces 3 disjoint nonedge face sets 2 seconds 0.0023904709960334003
+K2,n fixed dual-like drawing 8 faces 8 disjoint nonedge face sets 7 seconds 0.00744050600042101
+K2,n fixed dual-like drawing 20 faces 20 disjoint nonedge face sets 19 seconds 0.19154806900769472
+K2,n fixed dual-like drawing 40 faces 40 disjoint nonedge face sets 39 seconds 1.255226829991443
+K2,n convex alternative 3 faces 6 one outside face covers all 4 seconds 0.00179934200423304
+K2,n convex alternative 8 faces 36 one outside face covers all 29 seconds 0.01012847300444264
+K2,n convex alternative 20 faces 210 one outside face covers all 191 seconds 0.13591460599855054

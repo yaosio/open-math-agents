@@ -1,0 +1,4 @@
+20 random connected convex drawings matched exact midpoint winding replay.
+K2,6 convex: faces=21, nonedges=16, wedge=0.001503s naive=0.026775s speedup=17.82x
+K2,10 convex: faces=55, nonedges=46, wedge=0.010371s naive=0.337889s speedup=32.58x
+K2,14 convex: faces=105, nonedges=92, wedge=0.029980s naive=1.891662s speedup=63.10x
