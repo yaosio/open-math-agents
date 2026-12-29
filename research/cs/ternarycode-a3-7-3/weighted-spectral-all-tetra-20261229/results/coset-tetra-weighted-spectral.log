@@ -1,0 +1,13 @@
+tetra classes 106 exact ball row exclusions 94 live [(0, 1, 2, 6, 8, 9, 10), (0, 1, 2, 6, 8, 9, 11), (0, 1, 2, 6, 9, 10, 11), (0, 1, 3, 5, 7, 8, 9), (0, 1, 3, 5, 7, 9, 11), (0, 1, 3, 5, 7, 9, 12), (0, 1, 5, 7, 8, 9, 11), (0, 1, 5, 7, 8, 9, 12), (0, 1, 5, 8, 9, 10, 11), (0, 1, 5, 8, 9, 10, 12), (0, 1, 5, 8, 10, 11, 12), (0, 1, 6, 9, 10, 11, 12)]
+(0, 1, 2, 6, 8, 9, 10) counts 2925 w [4, 4, 5, 5] iterations 3 num [35002, 35002, 60002, 60002] margin -7550956 PSD True numeric margin -753.9999961523836
+(0, 1, 2, 6, 8, 9, 11) counts 15180 w [5, 4, 5, 6] iterations 20 num [48636, 39764, 56080, 46982] margin -12135136 PSD True numeric margin -1212.1320358582707
+(0, 1, 2, 6, 9, 10, 11) counts 2925 w [5, 4, 5, 5] iterations 9 num [40394, 39355, 51461, 51461] margin -9733066 PSD True numeric margin -971.9359732776438
+(0, 1, 3, 5, 7, 8, 9) counts 2925 w [5, 4, 5, 5] iterations 27 num [55576, 47090, 43313, 55576] margin -36004372 PSD True numeric margin -3599.208336785344
+(0, 1, 3, 5, 7, 9, 11) counts 15180 w [6, 4, 5, 5] iterations 6 num [50002, 50002, 45409, 45424] margin -5641364 PSD True numeric margin -562.8195918665178
+(0, 1, 3, 5, 7, 9, 12) counts 2925 w [6, 4, 5, 5] iterations 11 num [38810, 38841, 51076, 52940] margin 1696934 PSD True numeric margin 170.99354320777366
+(0, 1, 5, 7, 8, 9, 11) counts 15180 w [6, 5, 5, 5] iterations 12 num [49542, 47387, 40648, 40649] margin -5436684 PSD True numeric margin -542.3968140829393
+(0, 1, 5, 7, 8, 9, 12) counts 2925 w [6, 5, 5, 5] iterations 19 num [42530, 39044, 48212, 48704] margin 7182420 PSD True numeric margin 719.8082604826886
+(0, 1, 5, 8, 9, 10, 11) counts 2925 w [5, 5, 5, 5] iterations 32 num [45489, 44565, 45493, 44556] margin -17414346 PSD True numeric margin -1739.9762481741636
+(0, 1, 5, 8, 9, 10, 12) counts 2925 w [5, 5, 5, 5] iterations 18 num [40004, 50008, 40001, 49997] margin -6693640 PSD True numeric margin -667.9998509520101
+(0, 1, 5, 8, 10, 11, 12) counts 2925 w [5, 5, 5, 5] iterations 11 num [50002, 40003, 50003, 40002] margin 9586196 PSD True numeric margin 960.0000376513526
+(0, 1, 6, 9, 10, 11, 12) counts 2925 w [5, 5, 5, 5] iterations 17 num [49996, 50009, 50001, 50004] margin -5014000 PSD True numeric margin -499.9999999999982

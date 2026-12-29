@@ -1,0 +1,14 @@
+tetra classes 106 exact ball row exclusions 94 live [(0, 1, 2, 6, 8, 9, 10), (0, 1, 2, 6, 8, 9, 11), (0, 1, 2, 6, 9, 10, 11), (0, 1, 3, 5, 7, 8, 9), (0, 1, 3, 5, 7, 9, 11), (0, 1, 3, 5, 7, 9, 12), (0, 1, 5, 7, 8, 9, 11), (0, 1, 5, 7, 8, 9, 12), (0, 1, 5, 8, 9, 10, 11), (0, 1, 5, 8, 9, 10, 12), (0, 1, 5, 8, 10, 11, 12), (0, 1, 6, 9, 10, 11, 12)]
+weighted (0, 1, 3, 5, 7, 9, 12) strict margin 1696934 certified
+weighted (0, 1, 5, 7, 8, 9, 12) strict margin 7182420 certified
+weighted (0, 1, 5, 8, 10, 11, 12) strict margin 9586196 certified
+edge-weighted (0, 1, 2, 6, 8, 9, 10) strict margin 16628430 certified
+individual (0, 1, 5, 7, 8, 9, 11) strict margin 7390768 certified
+individual (0, 1, 5, 8, 9, 10, 12) strict margin 20137686 certified
+individual (0, 1, 2, 6, 8, 9, 11) strict margin 12603430 certified
+individual (0, 1, 2, 6, 9, 10, 11) strict margin 10725154 certified
+individual (0, 1, 3, 5, 7, 8, 9) strict margin 18740774 certified
+individual (0, 1, 3, 5, 7, 9, 11) strict margin 11429950 certified
+individual (0, 1, 5, 8, 9, 10, 11) strict margin 11455172 certified
+individual (0, 1, 6, 9, 10, 11, 12) strict margin 52198786 certified
+exact weighted certificates 12 ALL 12 live classes excluded; total 106

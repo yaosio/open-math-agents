@@ -1,0 +1,13 @@
+tetra classes 106 exact ball row exclusions 94 live [(0, 1, 2, 6, 8, 9, 10), (0, 1, 2, 6, 8, 9, 11), (0, 1, 2, 6, 9, 10, 11), (0, 1, 3, 5, 7, 8, 9), (0, 1, 3, 5, 7, 9, 11), (0, 1, 3, 5, 7, 9, 12), (0, 1, 5, 7, 8, 9, 11), (0, 1, 5, 7, 8, 9, 12), (0, 1, 5, 8, 9, 10, 11), (0, 1, 5, 8, 9, 10, 12), (0, 1, 5, 8, 10, 11, 12), (0, 1, 6, 9, 10, 11, 12)]
+iter 0 LP margin 23626.144404222996 actual 18201.4726011351 min eigen -10.862547599211238 occupancy constraints 44
+(0, 1, 2, 6, 8, 9, 11) iter 11 m 21 margin 12603430 PSD True numeric 2292.7609162685867
+iter 0 LP margin 24328.11794379124 actual 21575.69531187263 min eigen -9.879534212354988 occupancy constraints 44
+(0, 1, 2, 6, 9, 10, 11) iter 10 m 20 margin 10725154 PSD True numeric 2370.1299472376313
+iter 0 LP margin 24328.11794379124 actual 21575.69531187263 min eigen -8.837033736499835 occupancy constraints 44
+(0, 1, 3, 5, 7, 8, 9) iter 10 m 20 margin 18740774 PSD True numeric 2886.800736696312
+iter 0 LP margin 23641.911603821747 actual 17480.311177562216 min eigen -10.770614046330788 occupancy constraints 44
+(0, 1, 3, 5, 7, 9, 11) iter 11 m 21 margin 11429950 PSD True numeric 2615.9533501222495
+iter 0 LP margin 23111.712046601675 actual 20496.910546279003 min eigen -8.395182049674846 occupancy constraints 44
+(0, 1, 5, 8, 9, 10, 11) iter 11 m 19 margin 11455172 PSD True numeric 1739.6512535951974
+iter 0 LP margin 26760.929738170365 actual 23733.264843059893 min eigen -10.867487633590489 occupancy constraints 44
+(0, 1, 6, 9, 10, 11, 12) iter 5 m 22 margin 52198786 PSD True numeric 7266.805990618402
