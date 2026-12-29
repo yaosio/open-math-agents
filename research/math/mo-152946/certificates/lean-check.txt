@@ -1,0 +1,6 @@
+'PlateauActivation.newPermanent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateauActivation.evenPlateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m7.744s
+user	0m17.696s
+sys	0m1.713s
