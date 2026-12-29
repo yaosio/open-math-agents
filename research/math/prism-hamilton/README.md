@@ -7,7 +7,7 @@ Original target: [Alspach–Rosenfeld conjecture, Left to Solve](https://lefttos
 - `notes/ladder-certificate.json`, `notes/ladder-orbit-certificate.json`, `notes/square-certificate.json`, `notes/square-monochrome-certificate.json`: explicit witness masks, 11 orbit representatives for the ladder and 14 for the square.
 - [Mixed-cycle core compression](notes/MIXED-CORE.md): universal pseudoforest and connector characterization, exact polynomial tight/one-surplus cases, three-edge-cut obstructions, and independently replayed ~58× acceleration.
 - [Open-cap matrix test](notes/OPEN-CAP-MATRIX.md): all three majority pairings, determinant DP, exact signature caching and counterexample to both cap-compatible pairings.
-- [Robust atom composition](notes/ROBUST-ATOMS.md): arbitrary K4 atom trees and cube chain positions, exact adversarial response tables.
+- [Robust atom composition](notes/ROBUST-ATOMS.md): arbitrary trees of K4 and all six cyclically 4-edge-connected planar atoms with face lengths at most five, exact interval certificates and a universal maximal-branch theorem.
 - [Layer-balance pruning](notes/LAYER-BALANCE.md): arbitrary odd-cycle filter and three-cut fixed-color obstructions.
 - [Fixed even-factor determinant shortcut](notes/RIBBON-DET.md), with explicit relationship to existing delta-matroid methods.
 - [Bounded diagnostics and failures](notes/DIAGNOSTICS.md).

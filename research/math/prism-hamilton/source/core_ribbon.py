@@ -5,12 +5,15 @@ from ribbon_twins import rank,solve
 from itertools import product
 import random
 
-def traced_core(C,phase,opt,mask,with_dirs=False):
+def traced_core(C,phase,opt,mask,with_dirs=False,twisted=()):
     # Return the cycle components and labelled edge order of red trace.
     S={v for c in C for v in c}; n=max(S)+1
     V=S|{v+n for v in S};edges=[];R=set();m=len(opt)
     for i,(u,v,_) in enumerate(opt):
-        if mask>>i&1:edges.extend(((u,v,('C',i,0)),(u+n,v+n,('C',i,1))));R.update((u,v))
+        if mask>>i&1:
+            if i in twisted:edges.extend(((u,v+n,('C',i,0)),(u+n,v,('C',i,1))))
+            else:edges.extend(((u,v,('C',i,0)),(u+n,v+n,('C',i,1))))
+            R.update((u,v))
     for j,(c,p) in enumerate(zip(C,phase)):
         for i,u in enumerate(c):v=c[(i+1)%len(c)];z=(i+p)%2;edges.append((u+n*z,v+n*z,('M',j,i)))
     edges.extend((u,u+n,('R',u)) for u in S-R)

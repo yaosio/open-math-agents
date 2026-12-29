@@ -106,7 +106,7 @@ def solve_core(G,C,stats=None):
                 if conn(V,re) and conn(V,be):return opt,colors,phase
     return None
 
-def reconstruct(G,C,witness,require_connected=True):
+def reconstruct(G,C,witness,require_connected=True,outer_blue=None):
     n,A=graph(G);S,mixed,comps,choices=core(G,C); opt,colors,phase=witness
     colored={};used=set();idx={tuple(sorted(e)):i for i,e in enumerate(G)}
     # Mixed edges encoded by opposite layer bits; other edges by two equal bits.
@@ -118,6 +118,9 @@ def reconstruct(G,C,witness,require_connected=True):
     def branch(u,parent,col,U):
         nxt=[(v,e) for v,e in A[u] if e!=parent]
         assert len(nxt)==2
+        # An outer excursion not directly on the through path may prescribe its final stub blue.
+        if outer_blue is not None and any(v==outer_blue for v,e in nxt):
+            nxt.sort(key=lambda ve: (ve[0]!=outer_blue) if col==0 else (ve[0]==outer_blue))
         for i,(v,e) in enumerate(nxt):
             assert e not in colored; cc=col if i==0 else 1-col;colored[e]=3*cc
             if v in U:branch(v,e,cc,U)
@@ -134,6 +137,7 @@ def reconstruct(G,C,witness,require_connected=True):
                     if v in U:branch(v,e,1-col,U)
         else:
             # Find unique cycle by peeling leaves.
+            prior=set(colored)
             Q0=set(Q);d={v:sum(w in Q0 for w,_ in A[v]) for v in Q0};todo=[v for v in Q0 if d[v]<=1]
             for u in todo:
                 Q0.remove(u)
@@ -155,6 +159,13 @@ def reconstruct(G,C,witness,require_connected=True):
                     if e in es:continue
                     assert e not in colored;colored[e]=3*col
                     if v in U:branch(v,e,col,U)
+            if outer_blue is not None:
+                outer_stub=next((e for u,v,e in ports if v==outer_blue),None)
+                if outer_stub is not None and colored[outer_stub]!=0:
+                    for e in set(colored)-prior:colored[e]=3-colored[e]
+    if outer_blue is not None:
+        e=next(i for v,i in A[outer_blue] if tuple(sorted((outer_blue,v))) not in mixed)
+        assert colored[e]==0
     assert len(colored)==len(G)
     allE=[[],[]];deg=[[0]*(2*n),[0]*(2*n)]
     for e,(u,v) in enumerate(G):
