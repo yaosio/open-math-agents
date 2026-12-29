@@ -8,7 +8,7 @@
 using namespace std;
 using U=__uint128_t;using I=uint64_t;
 int n,m,K;vector<pair<int,int>> E,bad;vector<U> A,base,R1,R2,Q;vector<U> masks;vector<vector<U>> req;vector<vector<pair<int,int>>> critical,critical2;
-U ALL,extra;U goal,initial;using EB=bitset<256>;vector<EB> inc,bycond;I nodes=0; vector<pair<int,int>> newedges;vector<U> demands;U allowed;int lid[110][110];I bridge_nodes=0;
+U ALL,extra;U goal,initial;using EB=bitset<256>;vector<EB> inc,bycond;I nodes=0; vector<pair<int,int>> newedges;vector<U> demands;U allowed;int lid[110][110];I bridge_nodes=0,path_nodes=0;bool path_mode=false,port_mode=false;struct HashU{size_t operator()(U x)const{return hash<I>{}((I)x)^(hash<I>{}((I)(x>>64))*0x9e3779b97f4a7c15ULL);}};unordered_set<U,HashU> port_seen;I portskip=0;vector<vector<int>> autos;vector<int> orbit;I weighted=0,canonical_skips=0;
 I sets=0,cover=0,essentialbad=0,relaxbad=0,leaves=0,origbad=0,valid=0;vector<int> rem,ports;int cap[110],leftcap[110];
 U bit(int x){return U(1)<<x;}
 int pop(U x){return __builtin_popcountll((I)x)+__builtin_popcountll((I)(x>>64));}
@@ -50,13 +50,70 @@ void addrec(int at){
  for(int k=at+1;k<(int)ports.size();k++){int w=ports[k];if(leftcap[w]&&lid[v][w]>=0&&(allowed&bit(lid[v][w]))&&!(A[v]&bit(w)))cand.push_back(w);}
  for(int z=max(0,c-1);z<=c;z++)subset(at,v,cand,0,z,c-z);
 }
+// Lazy exact path branching for remaining radius-three failures.
+// Every possible future completion is a subset of current available edges.
+// A missing pair's paths in that relaxation yield a necessary edge set
+// (intersection when nonempty, otherwise union). Choose rarest demand.
+U path_options(int u,int v,const vector<U>& pot){
+ U uni=0,inter=~U(0);bool any=false;
+ auto use=[&](initializer_list<int> p){
+    int prev=-1,oldnew=0;U t=0;
+    for(int x:p){
+      if(prev>=0){
+        bool fresh=!(A[prev]&bit(x));if(fresh){
+          int j=lid[prev][x];assert(j>=0);t|=bit(j);
+          if(oldnew&&leftcap[prev]<2)return;
+        }
+        oldnew=fresh;
+      }
+      prev=x;
+    }
+    assert(t);uni|=t;inter&=t;any=true;
+ };
+ if(pot[u]&bit(v))use({u,v});
+ U x=pot[u]&pot[v];while(x){int a=low(x);x&=x-1;use({u,a,v});}
+ x=pot[u]&~bit(v);while(x){int a=low(x);x&=x-1;U y=pot[a]&pot[v]&~bit(u);while(y){int b=low(y);y&=y-1;use({u,a,b,v});}}
+ return any?(inter?inter:uni):0;
+}
+void path_search(U avail){
+ if(found)return;path_nodes++;
+ vector<U> pot=A;U x=avail;
+ while(x){int i=low(x);x&=x-1;auto [u,v]=newedges[i];pot[u]|=bit(v);pot[v]|=bit(u);}
+ U cand=0;int best=1000;bool miss=false;
+ auto consider=[&](int u,int v){
+   miss=true;U c=path_options(u,v,pot);int z=pop(c);
+   if(z<best){best=z;cand=c;}return z>0;
+ };
+ for(auto [u,v]:bad){U r=expand(expand(bit(u),A),A);if(!(r&(bit(v)|A[v]))&&!consider(u,v))return;if(best==1)break;}
+ if(best!=1){
+   int count=0;for(int u=0;u<n;u++){
+      U r=expand(expand(expand(bit(u),A),A),A),d=(ALL&~r)&~(bit(u+1)-1);
+      while(d){int v=low(d);d&=d-1;if(!consider(u,v))return;if(best==1||++count>=16)break;}
+      if(best==1||count>=16)break;
+   }
+ }
+ if(!miss){
+   if(!diam(A))return;valid++;found=true;ofstream o("/tmp/degdiam-solution-"+to_string(n)+".txt");int edges=0;for(int i=0;i<n;i++)edges+=pop(A[i]);o<<n<<" "<<edges/2<<"\n";
+   for(int i=0;i<n;i++)for(int j=i+1;j<n;j++)if(A[i]&bit(j))o<<i<<" "<<j<<"\n";
+   cout<<"VALID\n"<<flush;return;
+ }
+ while(cand){
+   int i=low(cand);U b=bit(i);cand&=cand-1;avail&=~b;
+   auto [u,v]=newedges[i];assert(leftcap[u]&&leftcap[v]);
+   A[u]|=bit(v);A[v]|=bit(u);leftcap[u]--;leftcap[v]--;
+   U a=avail;if(!leftcap[u]||!leftcap[v])for(int j=0;j<(int)newedges.size();j++){auto [x,y]=newedges[j];if(!leftcap[x]||!leftcap[y])a&=~bit(j);}
+   path_search(a);
+   leftcap[u]++;leftcap[v]++;A[u]&=~bit(v);A[v]&=~bit(u);
+   if(found)return;
+ }
+}
 void bridge_search(U avail,U chosen){
  if(found)return;bridge_nodes++;
  U cand=0;int best=1000;
  for(U d:demands)if(!(d&chosen)){
    U c=d&avail;int z=pop(c);if(!z)return;if(z<best){best=z;cand=c;}
  }
- if(best==1000){allowed=avail;addrec(0);return;}
+ if(best==1000){if(path_mode)path_search(avail);else{allowed=avail;addrec(0);}return;}
  while(cand){int i=low(cand);U b=bit(i);cand&=cand-1;avail&=~b;
    auto [u,v]=newedges[i];assert(leftcap[u]&&leftcap[v]);
    A[u]|=bit(v);A[v]|=bit(u);leftcap[u]--;leftcap[v]--;
@@ -70,6 +127,15 @@ void bridge_search(U avail,U chosen){
 }
 void process(U F){
  cover++;
+ if(!autos.empty()){
+    vector<int> r=rem;sort(r.begin(),r.end());int stab=0;
+    for(auto &p:autos){
+      vector<int> q;for(int e:r)q.push_back(p[e]);sort(q.begin(),q.end());
+      if(q<r){canonical_skips++;return;}if(q==r)stab++;
+    }
+    assert(stab&&autos.size()%stab==0);weighted+=autos.size()/stab;
+ }
+ else weighted++;
  for(int e:rem)for(auto [u,v]:critical[e]){
     if(F&(bit(u)|bit(v)))continue;
     U x=F&base[u],y=F&base[v];bool ok=false;
@@ -82,11 +148,18 @@ void process(U F){
  vector<U> relax=A;
  for(int u:ports)relax[u]|=F&~bit(u)&~base[u];
  if(!orig(relax)||!diam(relax)){relaxbad++;return;}
+ if(port_mode){
+   // Once a specific deletion set passes the exact-deletion optimistic
+   // screen, consider ALL rewires of the induced available-port set.
+   // This strengthens the restriction and permits reuse for identical F.
+   if(!port_seen.insert(F).second){portskip++;return;}
+   A=base;for(int u:ports){A[u]&=~F;cap[u]=leftcap[u]=5-pop(A[u]);}
+ }
  // Each missing pair outside the port set must take exactly one
  // new edge between its old neighbor sets. Reuse the same obligation
  // branching for new edges and prune competing demands with degree caps.
  newedges.clear();memset(lid,-1,sizeof(lid));demands.clear();
- for(int u:ports)for(int v:ports)if(u<v&&!(base[u]&bit(v))){
+ for(int u:ports)for(int v:ports)if(u<v&&(port_mode||!(base[u]&bit(v)))){
    lid[u][v]=lid[v][u]=newedges.size();newedges.push_back({u,v});
  }
  assert(newedges.size()<128);
@@ -143,8 +216,29 @@ void guided(EB avail,int k,U cov,U F,const vector<pair<int,int>>& pending){
    rem.push_back(i);guided(avail,k-1,cov|masks[i],G,next);rem.pop_back();if(found)return;
  }
 }
+// An ordered canonical prefix: under the subgroup fixing all chosen
+// earlier edges, the next edge of the lex-min representative is an
+// orbit minimum. Remaining edges must have orbit minima >= it.
+// Once stabilizer trivial, switch back to obligation-guided branching.
+void canonical_seed(EB avail,int k,U cov,U F,const vector<pair<int,int>>& pending,const vector<int>& group,int depth){
+ if(found)return;
+ if(!k||group.size()<=1||depth>=3){guided(avail,k,cov,F,pending);return;}
+ vector<int> r(m);iota(r.begin(),r.end(),0);
+ for(int g:group)for(int i=0;i<m;i++)r[i]=min(r[i],autos[g][i]);
+ for(int e=0;e<m;e++)if(avail[e]&&r[e]==e){
+   EB a=avail;
+   for(int j=0;j<m;j++)if(r[j]<e||j==e)a.reset(j);
+   auto [u,v]=E[e];U G=F|bit(u)|bit(v);vector<pair<int,int>> next;
+   auto check=[&](const vector<pair<int,int>>& src){for(auto p:src)if(!bridge_ok(p,G)){if(k==1)return false;next.push_back(p);}return true;};
+   if(!check(pending)||!check(critical[e]))continue;
+   bool ok=true;for(int j:rem)if(!check(critical2[min(e,j)*m+max(e,j)])){ok=false;break;}if(!ok)continue;
+   vector<int> stabilizer;for(int g:group)if(autos[g][e]==e)stabilizer.push_back(g);
+   rem.push_back(e);canonical_seed(a,k-1,cov|masks[e],G,next,stabilizer,depth+1);rem.pop_back();
+   if(found)return;
+ }
+}
 int main(int argc,char**argv){
- K=atoi(argv[1]);cin>>n>>m;A.assign(n,0);for(int t=0;t<m;t++){int a,b;cin>>a>>b;E.push_back({a,b});A[a]|=bit(b);A[b]|=bit(a);}
+ K=atoi(argv[1]);path_mode=argc>3;port_mode=argc>6;cin>>n>>m;A.assign(n,0);for(int t=0;t<m;t++){int a,b;cin>>a>>b;E.push_back({a,b});A[a]|=bit(b);A[b]|=bit(a);}
  base=A;ALL=(U(1)<<n)-1;extra=0;R1.resize(n);R2.resize(n);
  for(int i=0;i<n;i++){R1[i]=A[i]|bit(i);R2[i]=expand(R1[i],A);if(pop(A[i])<5)extra|=bit(i);}
  for(int u=0;u<n;u++){U s=expand(R2[u],A);for(int v=u+1;v<n;v++)if(!(s&bit(v))){bad.push_back({u,v});Q.push_back(R2[u]);Q.push_back(R2[v]);Q.push_back(R1[u]|bit(v));Q.push_back(R1[v]|bit(u));}}
@@ -180,12 +274,31 @@ int main(int argc,char**argv){
  I pc=0;for(auto &a:critical2)pc+=a.size();cout<<"essential neighborhood conditions "<<totalreq<<" two-edge critical pairs "<<pc<<endl;
 
  inc.resize(n);bycond.resize(Q.size());EB avail;for(int i=0;i<m;i++){avail.set(i);auto [u,v]=E[i];inc[u].set(i);inc[v].set(i);for(int j=0;j<(int)Q.size();j++)if(masks[i]>>j&1)bycond[j].set(i);}
+ if(argc>4){
+   ifstream f(argv[4]);int g,mm;f>>g>>mm;assert(mm==m&&g>0);
+   autos.assign(g,vector<int>(m));orbit.resize(m);iota(orbit.begin(),orbit.end(),0);
+   for(auto &p:autos){vector<bool> seen(m);for(int i=0;i<m;i++){f>>p[i];assert(0<=p[i]&&p[i]<m&&!seen[p[i]]);seen[p[i]]=true;orbit[i]=min(orbit[i],p[i]);}}
+   for(int i=1;i<m;i++)assert(E[i-1]<E[i]);
+   cout<<"verified input edge permutations "<<g<<" orbit reps "<<set<int>(orbit.begin(),orbit.end()).size()<<endl;
+ }
  auto t=chrono::steady_clock::now();
  for(int k=0;k<=K;k++){
-  I s0=sets,c0=cover,e0=essentialbad,r0=relaxbad,l0=leaves,b0=origbad,n0=nodes,br0=bridge_nodes;
-  if(argc>2){vector<pair<int,int>> p;for(auto x:bad)if(!bridge_ok(x,extra))p.push_back(x);guided(avail,k,initial,extra,p);}else rec(0,k,initial,extra);
+  I s0=sets,c0=cover,e0=essentialbad,r0=relaxbad,l0=leaves,b0=origbad,n0=nodes,br0=bridge_nodes,p0=path_nodes,w0=weighted,sx0=canonical_skips,ps0=portskip;
+  if(argc>2){
+    vector<pair<int,int>> p;for(auto x:bad)if(!bridge_ok(x,extra))p.push_back(x);
+    if(autos.empty()||!k)guided(avail,k,initial,extra,p);
+    else if(argc>5&&string(argv[5])=="prefix"){vector<int> g(autos.size());iota(g.begin(),g.end(),0);canonical_seed(avail,k,initial,extra,p,g,0);}
+
+    else for(int e=0;e<m;e++)if(orbit[e]==e){
+      EB a=avail;for(int j=0;j<m;j++)if(orbit[j]<e||j==e)a.reset(j);
+      auto [u,v]=E[e];U G=extra|bit(u)|bit(v);vector<pair<int,int>> next;
+      for(auto x:p)if(!bridge_ok(x,G))next.push_back(x);
+      for(auto x:critical[e])if(!bridge_ok(x,G))next.push_back(x);
+      rem.push_back(e);guided(a,k-1,initial|masks[e],G,next);rem.pop_back();if(found)break;
+    }
+  }else rec(0,k,initial,extra);
   double sec=chrono::duration<double>(chrono::steady_clock::now()-t).count();
-  cout<<"k "<<k<<" nodes "<<nodes-n0<<" sets "<<sets-s0<<" cover "<<cover-c0<<" essentialbad "<<essentialbad-e0<<" relaxbad "<<relaxbad-r0<<" bridge nodes "<<bridge_nodes-br0<<" maximal leaves "<<leaves-l0<<" orig bad "<<origbad-b0<<" valid "<<valid<<" elapsed "<<sec<<endl;
+  cout<<"k "<<k<<" nodes "<<nodes-n0<<" sets "<<sets-s0<<" cover "<<cover-c0<<" weighted "<<weighted-w0<<" port duplicates "<<portskip-ps0<<" canonical skips "<<canonical_skips-sx0<<" essentialbad "<<essentialbad-e0<<" relaxbad "<<relaxbad-r0<<" bridge nodes "<<bridge_nodes-br0<<" path nodes "<<path_nodes-p0<<" maximal leaves "<<leaves-l0<<" orig bad "<<origbad-b0<<" valid "<<valid<<" elapsed "<<sec<<endl;
   if(found)break;
  }
 }

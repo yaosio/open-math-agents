@@ -1,0 +1,8 @@
+essential neighborhood conditions 9500 two-edge critical pairs 5583
+k 0 nodes 1 sets 0 cover 0 essentialbad 0 relaxbad 0 bridge nodes 0 path nodes 0 maximal leaves 0 orig bad 0 valid 0 elapsed 7.5794e-05
+k 1 nodes 2 sets 1 cover 1 essentialbad 0 relaxbad 0 bridge nodes 2 path nodes 1 maximal leaves 0 orig bad 0 valid 0 elapsed 0.000338198
+k 2 nodes 44 sets 13 cover 13 essentialbad 0 relaxbad 12 bridge nodes 2 path nodes 2 maximal leaves 0 orig bad 0 valid 0 elapsed 0.00118675
+k 3 nodes 1179 sets 190 cover 190 essentialbad 0 relaxbad 172 bridge nodes 60 path nodes 22 maximal leaves 0 orig bad 0 valid 0 elapsed 0.00640788
+k 4 nodes 28289 sets 3544 cover 3544 essentialbad 0 relaxbad 3126 bridge nodes 1235 path nodes 305 maximal leaves 0 orig bad 0 valid 0 elapsed 0.0516713
+k 5 nodes 756636 sets 158832 cover 158832 essentialbad 0 relaxbad 123987 bridge nodes 77093 path nodes 3790 maximal leaves 0 orig bad 0 valid 0 elapsed 1.66214
+k 6 nodes 23631583 sets 9303851 cover 9303851 essentialbad 0 relaxbad 5889674 bridge nodes 7125449 path nodes 54945 maximal leaves 0 orig bad 0 valid 0 elapsed 89.8608

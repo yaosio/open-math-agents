@@ -1,0 +1,7 @@
+essential neighborhood conditions 9500 two-edge critical pairs 5583
+verified input edge permutations 3 orbit reps 70
+k 0 nodes 1 sets 0 cover 0 weighted 0 canonical skips 0 essentialbad 0 relaxbad 0 bridge nodes 0 path nodes 0 maximal leaves 0 orig bad 0 valid 0 elapsed 1.492e-06
+k 1 nodes 70 sets 1 cover 1 weighted 1 canonical skips 0 essentialbad 0 relaxbad 0 bridge nodes 2 path nodes 1 maximal leaves 0 orig bad 0 valid 0 elapsed 0.000110235
+k 2 nodes 79 sets 9 cover 9 weighted 13 canonical skips 0 essentialbad 0 relaxbad 8 bridge nodes 2 path nodes 2 maximal leaves 0 orig bad 0 valid 0 elapsed 0.00110456
+k 3 nodes 920 sets 93 cover 93 weighted 190 canonical skips 15 essentialbad 0 relaxbad 72 bridge nodes 20 path nodes 8 maximal leaves 0 orig bad 0 valid 0 elapsed 0.00198118
+k 4 nodes 15236 sets 1373 cover 1373 weighted 3544 canonical skips 163 essentialbad 0 relaxbad 1068 bridge nodes 427 path nodes 106 maximal leaves 0 orig bad 0 valid 0 elapsed 0.0405891

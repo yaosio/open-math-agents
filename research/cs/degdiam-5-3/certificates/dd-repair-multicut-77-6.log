@@ -5,3 +5,4 @@ k 2 nodes 44 sets 13 cover 13 essentialbad 0 relaxbad 12 bridge nodes 2 maximal 
 k 3 nodes 1179 sets 190 cover 190 essentialbad 0 relaxbad 172 bridge nodes 60 maximal leaves 123 orig bad 102 valid 0 elapsed 0.00139692
 k 4 nodes 28289 sets 3544 cover 3544 essentialbad 0 relaxbad 3126 bridge nodes 1235 maximal leaves 4041 orig bad 3099 valid 0 elapsed 0.0471364
 k 5 nodes 756636 sets 158832 cover 158832 essentialbad 0 relaxbad 123987 bridge nodes 77093 maximal leaves 151833 orig bad 115053 valid 0 elapsed 1.79818
+k 6 nodes 23631583 sets 9303851 cover 9303851 essentialbad 0 relaxbad 5889674 bridge nodes 7125449 maximal leaves 6393651 orig bad 5196588 valid 0 elapsed 97.2769
