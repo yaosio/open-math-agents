@@ -70,3 +70,14 @@ uses log-averaged radial primitive p-power norms and does not assume
 progression equidistribution. This does not rule out all rational
 row libraries, let alone arbitrary rows. Both this theorem and exact
 theta norm/tail theorem independently audited without identified errors.
+
+GHOST-GROWTH.md is a stronger unrestricted necessary condition, audited
+independently. For integral dyadic chain T_a≡1+y mod2, its logarithmic
+derivative coefficients b_a(n) satisfy b_a(n)≡−1 modulo 2^(v₂(n)+1).
+A direct proof works for any two congruent integral unit series and any
+prime, via the logarithm of 1+pU. Exact primitive dyadic twists force
+some |b_a(n)|≥sqrt(n)/20 infinitely often across the chains if F is flat.
+No assumption of rationality or zero-free factors is needed for that
+necessary condition; the hypothetically small growth itself would
+imply zero-freeness. This is not a contradiction for general tables,
+since no upper bound of that kind follows from flatness so far.
