@@ -1,0 +1,5 @@
+128 exact graph controls match independent direct AP enumeration.
+p=251 same full components=[127] direct=0.005548s bitset=0.000933s ratio=5.95 visited=127; certified giant=79 after 1 queried rows, 0.000146s
+p=1009 same full components=[505] direct=0.112611s bitset=0.004799s ratio=23.47 visited=505; certified giant=264 after 1 queried rows, 0.000803s
+p=5003 same full components=[2503] direct=3.042143s bitset=0.037481s ratio=81.17 visited=2503; certified giant=1318 after 1 queried rows, 0.006076s
+p=10007 same full components=[5005] direct=11.973571s bitset=0.133484s ratio=89.70 visited=5005; certified giant=2587 after 1 queried rows, 0.024511s

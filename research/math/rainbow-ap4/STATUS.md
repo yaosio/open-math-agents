@@ -1,0 +1,16 @@
+# Balanced rainbow four-term arithmetic progressions
+Target: https://lefttosolve.com/p/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring
+
+**Partial progress, not a solution.** The original universal sufficiently-large-prime conjecture remains open. The following statements are ordinary mathematical proofs except where Lean verification is explicitly indicated.
+
+## Results
+* Fix two disjoint classes A,B and let E be their complement. Join two distinct x,y in E when {a,b,x,y} is a four-term AP for some a in A, b in B. A completion by the remaining two colors avoids every rainbow AP exactly when each graph component is monochromatic. Thus balanced completion is precisely a subset-sum of component sizes. This is a universal exact reduction, not just a necessary test. See source/components.py for six affine pair formulas and independent direct-AP validation.
+* [Interval theorem](notes/INTERVAL.md): two classes that are intervals in the same affine coordinate force a rainbow AP for sufficiently large primes. The proof is analytic; the finite diagnostic independently checks all 15,266 valid interval cases through p=479. 
+* [Robust interval theorem](notes/NEAR-INTERVAL.md): if q=floor(p/4), two classes each contain a disjoint interval of length at least q-k, then q>=300k+400 suffices. For disjoint q-length templates with total m missing correctly-colored points, q>=150m+400 suffices. These hold for every prime satisfying their bounds.
+* [Fourier-extremal boundary](notes/FOURIER-EXTREMAL-BOUNDARY.md): two classes within 10^-9 p of maximal Fourier magnitude at a common nonzero frequency force a rainbow AP for p>=100000.
+* [Binary split and uniformity](notes/BINARY-SPLIT-AND-UNIFORMITY.md): any merged balanced binary partition has at least 3/16 of nonconstant 4-APs with exactly two points in each side. A quantitative relative U^3-uniformity criterion then forces a rainbow progression even when the merged partition itself is structured. Polynomial identities in the argument are kernel-checked in source/BinaryBalance.lean, not the whole conjecture.
+* [Bitset implementation](source/bitset_components.py) computes the identical completion graph lazily and rejects immediately upon finding an oversized component. 128 independent graph tests pass. At p=10007 the same full component computation goes from 11.973571 seconds to 0.133484 seconds (89.70x); rejection on the same instance needs one row and 0.024511 seconds. These are benchmark instances, not a universal running-time claim.
+* Negative diagnostic: a simple edge-count bound is insufficient. At p=101 the search finds a completion graph with 503 edges, below the proposed 600-edge density cutoff, yet its 51 vertices are connected. Use connectivity, not density alone.
+
+## Prior work and scope
+Cameron–Jungić–Radoičić (2007), DOI 10.1007/s00373-007-0723-2; Jana–Das arXiv:2502.01086; prior LTS notes on finite-geometry counterexamples, periodic lifts, and local linear programming. Those examples do not prove the original assertion over all sufficiently large primes. The present interval and uniformity criteria leave intermediate/nonaligned structure unresolved. No arbitrary finite verification campaign is proposed.

@@ -1,0 +1,21 @@
+Six-completion formula matches independent AP enumeration on 128 controls.
+p 5 q 1 min largest 1 best (2, 2, 2, [1]) balanced completions 0
+p 7 q 1 min largest 3 best (2, 2, 2, [3]) balanced completions 0
+p 11 q 2 min largest 5 best (3, 3, 3, [5]) balanced completions 0
+p 13 q 3 min largest 5 best (4, 4, 4, [5]) balanced completions 0
+p 17 q 4 min largest 7 best (5, 5, 5, [7]) balanced completions 0
+p 19 q 4 min largest 9 best (5, 5, 5, [9]) balanced completions 0
+p 23 q 5 min largest 11 best (6, 6, 6, [11]) balanced completions 0
+p 29 q 7 min largest 13 best (8, 8, 8, [13]) balanced completions 0
+p 31 q 7 min largest 15 best (8, 8, 8, [15]) balanced completions 0
+p 37 q 9 min largest 17 best (10, 10, 10, [17]) balanced completions 0
+p 41 q 10 min largest 19 best (11, 11, 11, [19]) balanced completions 0
+p 43 q 10 min largest 21 best (11, 11, 11, [21]) balanced completions 0
+p 53 q 13 min largest 25 best (14, 14, 14, [25]) balanced completions 0
+p 67 q 16 min largest 33 best (17, 17, 17, [33]) balanced completions 0
+p 83 q 20 min largest 41 best (21, 21, 21, [41]) balanced completions 0
+p 101 q 25 min largest 49 best (26, 26, 26, [49]) balanced completions 0
+p 127 q 31 min largest 63 best (32, 32, 32, [63]) balanced completions 0
+p 151 q 37 min largest 75 best (38, 38, 38, [75]) balanced completions 0
+p 199 q 49 min largest 99 best (50, 50, 50, [99]) balanced completions 0
+p 251 q 62 min largest 125 best (63, 63, 63, [125]) balanced completions 0
