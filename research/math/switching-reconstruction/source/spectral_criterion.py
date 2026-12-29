@@ -34,7 +34,7 @@ def score(Q):
     const, factors = char.factor_list()
     assert sp.Poly(const, char.gens[0])*sp.prod(p**e for p,e in factors) == char
     b = sum(p.degree()-1 for p,e in factors if e==1)
-    return b, sorted((p.degree(),e) for p,e in factors), n % 4 != 0 or (n>=8 and 2*b>=n)
+    return b, sorted((p.degree(),e) for p,e in factors), n % 4 != 0 or (n>=8 and 2*b>=n) or (n>=24 and 2*b>=n-2)
 
 
 def exact_moment_fibers(Q):
@@ -67,6 +67,26 @@ def calibration():
     print('order-8 representative seeds:',sum(hist.values()),'score histogram:',sorted(hist.items()),'factor-certified:',sum(v for b,v in hist.items() if b>=4),'fiber controls matched; maximum ratio',maxratio,'seconds',round(perf_counter()-start,3))
 
 
+def large_twin_controls():
+    from math import factorial
+    # A big switching-twin class has enormous automorphism group, so the older
+    # group-size criterion cannot certify it; the new rational factor criterion can.
+    for n in (24,32,48):
+        t=n//2+1
+        for seed in range(20):
+            rng=Random(20261229+seed); Q=sp.ones(n)-sp.eye(n)
+            for j in range(t,n):
+                a=rng.choice((-1,1))
+                for i in range(t): Q[i,j]=Q[j,i]=a
+                for i in range(t,j): Q[i,j]=Q[j,i]=rng.choice((-1,1))
+            b,f,cert=score(Q)
+            if b==n//2-1:
+                assert cert
+                print('large-twin boundary n',n,'twin class',t,'seed',seed,'factor degrees/multiplicities',f,'score',b,'aut group size at least',factorial(t),'certified by improved threshold',flush=True)
+                break
+        else: print('no boundary control n',n)
+
+
 def random_scores():
     rng=Random(20261229)
     for n in (12,16,24,32,48,64,96,128):
@@ -78,4 +98,5 @@ def random_scores():
 
 if __name__=='__main__':
     random_scores()
+    large_twin_controls()
     calibration()

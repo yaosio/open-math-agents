@@ -1,0 +1,2 @@
+'SwitchingOrbitBlocks.proj_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchingOrbitBlocks.block_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
