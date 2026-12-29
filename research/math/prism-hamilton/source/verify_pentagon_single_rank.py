@@ -1,6 +1,6 @@
 """Independently expand every small rank certificate into the original graph
 using exact pentagon path-cover table, and check actual two spanning cycles."""
-import json,time
+import json,time,sys
 from itertools import combinations
 from collections import Counter
 from local_replacement import sig
@@ -45,5 +45,5 @@ def lift(row,table):
     return n
 if __name__=='__main__':
     t=time.monotonic();T,_=sig([(i,(i+1)%5) for i in range(5)],list(range(5)),5);S=Counter()
-    for row in json.load(open('prism-hamilton/notes/pentagon-single-rank.json')):S[lift(row,T)]+=1
+    for row in json.load(open(sys.argv[1] if len(sys.argv)>1 else 'prism-hamilton/notes/pentagon-single-rank.json')):S[lift(row,T)]+=1
     print('independent lifted prism verification',S,'total',sum(S.values()),'seconds',time.monotonic()-t)
