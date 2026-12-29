@@ -7,3 +7,4 @@ k 3 nodes 245 sets 11 cover 11 weighted 52 port duplicates 0 canonical skips 5 e
 k 4 nodes 3376 sets 150 cover 150 weighted 631 port duplicates 0 canonical skips 99 essentialbad 0 relaxbad 45 bridge nodes 123 path nodes 78 maximal leaves 0 orig bad 0 valid 0 elapsed 0.00457451
 k 5 nodes 60631 sets 3041 cover 3041 weighted 15309 port duplicates 3 canonical skips 2309 essentialbad 0 relaxbad 615 bridge nodes 2224 path nodes 1379 maximal leaves 0 orig bad 0 valid 0 elapsed 0.0761843
 k 6 nodes 1313470 sets 150415 cover 150415 weighted 1014161 port duplicates 97 canonical skips 114525 essentialbad 0 relaxbad 27283 bridge nodes 141899 path nodes 65706 maximal leaves 0 orig bad 0 valid 0 elapsed 2.10095
+k 7 nodes 34138178 sets 9642409 cover 9642409 weighted 75391296 port duplicates 32017 canonical skips 7195957 essentialbad 0 relaxbad 1518405 bridge nodes 15407593 path nodes 4761041 maximal leaves 0 orig bad 0 valid 0 elapsed 92.8883
