@@ -27,7 +27,7 @@ for coords in combinations(range(7),4):
   assert len(q) in (9,27)
   a=C.count(q,2);b=C.count(q,3);terms.extend((a,b,b));cells+=1
 assert cells==2835
-bits=binsum(C,terms);ge(C,bits,772)
+bits=binsum(C,terms);ge(C,bits,774)
 if low:le(C,bits,800)
 print('E3 cells',cells,'count terms',len(terms),'added vars',C.n-nv,'clauses',len(C.C),flush=True)
 if low and '--e7' in sys.argv:
