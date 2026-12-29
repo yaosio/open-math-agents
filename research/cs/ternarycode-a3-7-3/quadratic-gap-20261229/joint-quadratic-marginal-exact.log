@@ -1,0 +1,15 @@
+PAIR SURVIVOR 772 0 (5, 5, 5, 5, 5, 5, 5) 42 0 120 [(0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2)]
+E3 772 R 0 before 493 after 35 exact after 1 nodes 1290 profiles 1 min Q cost 0 example ((5, 5, 5, 5, 5, 5, 5), 42, 0, 120, 0)
+PAIR SURVIVOR 772 1 (5, 5, 5, 5, 5, 5, 5) 42 9 84 [(0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2)]
+E3 772 R 1 before 158 after 7 exact after 1 nodes 133 profiles 1 min Q cost 0 example ((5, 5, 5, 5, 5, 5, 5), 42, 9, 84, 0)
+PAIR SURVIVOR 772 2 (5, 5, 5, 5, 5, 5, 5) 42 18 48 [(0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2)]
+E3 772 R 2 before 49 after 4 exact after 1 nodes 67 profiles 1 min Q cost 0 example ((5, 5, 5, 5, 5, 5, 5), 42, 18, 48, 0)
+E3 772 R 3 before 13 after 1 exact after 0 nodes 1 profiles 0 min Q cost 0 example None
+E3 772 R 4 before 3 after 0 exact after 0 nodes 0 profiles 0 min Q cost 0 example None
+E3 772 R 5 before 222 after 19 exact after 0 nodes 265 profiles 0 min Q cost 0 example None
+E3 772 R 6 before 63 after 4 exact after 0 nodes 35 profiles 0 min Q cost 0 example None
+E3 772 R 7 before 20 after 3 exact after 0 nodes 19 profiles 0 min Q cost 0 example None
+E3 772 R 8 before 4 after 0 exact after 0 nodes 0 profiles 0 min Q cost 0 example None
+E3 772 R 9 before 0 after 0 exact after 0 nodes 0 profiles 0 min Q cost 9999 example None
+E3 772 R 10 before 0 after 0 exact after 0 nodes 0 profiles 0 min Q cost 9999 example None
+E3 772 R 11 before 0 after 0 exact after 0 nodes 0 profiles 0 min Q cost 9999 example None

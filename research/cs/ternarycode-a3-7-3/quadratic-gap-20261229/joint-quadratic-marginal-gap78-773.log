@@ -1,0 +1,22 @@
+PAIR SURVIVOR 773 0 (5, 5, 5, 5, 5, 5, 5) 42 0 201 [(0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2)]
+E3 773 R 0 before 4404 after 220 exact after 1 nodes 534060 profiles 1 min Q cost 0 example ((5, 5, 5, 5, 5, 5, 5), 42, 0, 201, 0)
+PAIR SURVIVOR 773 1 (2, 2, 2, 2, 2, 2, 8) 81 39 0 [(0, 0, 2), (0, 0, 2), (0, 0, 5), (0, 0, 5), (0, 0, 5), (0, 0, 2), (0, 0, 5), (0, 0, 5), (0, 0, 5), (0, 0, 5), (0, 0, 2), (0, 0, 5), (0, 0, 5), (0, 0, 5), (0, 0, 2), (0, 0, 5), (0, 0, 5), (0, 0, 2), (0, 0, 5), (0, 0, 2), (0, 0, 2)]
+PAIR SURVIVOR 773 1 (5, 5, 5, 5, 5, 5, 5) 42 9 165 [(0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2)]
+E3 773 R 1 before 3308 after 66 exact after 2 nodes 83507 profiles 2 min Q cost 0 example ((2, 2, 2, 2, 2, 2, 8), 81, 39, 0, 0)
+PAIR SURVIVOR 773 2 (5, 5, 5, 5, 5, 5, 5) 42 18 129 [(0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2)]
+E3 773 R 2 before 1899 after 28 exact after 1 nodes 16675 profiles 1 min Q cost 0 example ((5, 5, 5, 5, 5, 5, 5), 42, 18, 129, 0)
+PAIR SURVIVOR 773 3 (5, 5, 5, 5, 5, 5, 5) 42 27 93 [(0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2)]
+E3 773 R 3 before 1087 after 6 exact after 1 nodes 405 profiles 1 min Q cost 0 example ((5, 5, 5, 5, 5, 5, 5), 42, 27, 93, 0)
+E3 773 R 4 before 578 after 3 exact after 0 nodes 45 profiles 0 min Q cost 0 example None
+E3 773 R 5 before 3783 after 105 exact after 0 nodes 5534 profiles 0 min Q cost 0 example None
+PAIR SURVIVOR 773 6 (5, 5, 5, 5, 5, 5, 5) 45 39 0 [(0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (0, 0, 2), (1, 0, 5)]
+E3 773 R 6 before 1791 after 25 exact after 1 nodes 1070 profiles 1 min Q cost 0 example ((5, 5, 5, 5, 5, 5, 5), 45, 39, 0, 0)
+E3 773 R 7 before 856 after 13 exact after 0 nodes 203 profiles 0 min Q cost 0 example None
+E3 773 R 8 before 286 after 1 exact after 0 nodes 14 profiles 0 min Q cost 0 example None
+E3 773 R 9 before 90 after 2 exact after 0 nodes 42 profiles 0 min Q cost 0 example None
+E3 773 R 10 before 24 after 0 exact after 0 nodes 0 profiles 0 min Q cost 0 example None
+E3 773 R 11 before 4 after 0 exact after 0 nodes 0 profiles 0 min Q cost 0 example None
+E3 773 R 12 before 0 after 0 exact after 0 nodes 0 profiles 0 min Q cost 9999 example None
+E3 773 R 13 before 0 after 0 exact after 0 nodes 0 profiles 0 min Q cost 9999 example None
+E3 773 R 14 before 0 after 0 exact after 0 nodes 0 profiles 0 min Q cost 9999 example None
+E3 773 R 15 before 0 after 0 exact after 0 nodes 0 profiles 0 min Q cost 9999 example None

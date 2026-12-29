@@ -1,0 +1,7 @@
+// Independent replay: graph isomorphisms via adjacent swaps, direct signed
+// polynomial evaluation on 32 torus representatives, no ternary bit arithmetic.
+#include <bits/stdc++.h>
+using namespace std;int B[6][6],pr[32768],tab[32768][3];vector<pair<int,int>>E;
+int find(int i){return pr[i]==i?i:pr[i]=find(pr[i]);}
+int main(int ac,char**av){for(int i=0;i<6;i++)for(int j=i+1;j<6;j++){B[i][j]=B[j][i]=E.size();E.push_back({i,j});}ifstream f(av[1]);for(int m=0;m<32768;m++){int x;f>>x>>tab[m][0]>>tab[m][1]>>tab[m][2];assert(x==m);pr[m]=m;}for(int m=0;m<32768;m++)for(int k=0;k<5;k++){int z=0;for(int j=0;j<15;j++)if(m>>j&1){auto[a,b]=E[j];auto sw=[&](int x){return x==k?k+1:x==k+1?k:x;};z|=1<<B[sw(a)][sw(b)];}int a=find(m),b=find(z);if(a!=b)pr[max(a,b)]=min(a,b);}
+ int reps=0;for(int m=0;m<32768;m++){int r=find(m);assert(equal(tab[m],tab[m]+3,tab[r]));if(m!=r)continue;reps++;vector<int>L;for(int j=0;j<15;j++)if(m>>j&1)L.push_back(j);int best[3]={100,100,100};for(int sign=0;sign<(1<<L.size());sign++){int hist[3]={};for(int s=0;s<32;s++){int q=0;for(int j=0;j<(int)L.size();j++){auto[a,b]=E[L[j]];int v=((s<<1)>>a&1)^((s<<1)>>b&1)^(sign>>j&1);q+=v?-1:1;}hist[(q%3+3)%3]++;}for(int c=0;c<3;c++){int cost=0;for(int q=0;q<3;q++)cost+=hist[q]*((q+c)%3==1?2:(q+c)%3==2?1:0);best[c]=min(best[c],cost);}}assert(equal(best,best+3,tab[r]));}cout<<"VERIFIED all 32768 graph torus costs through "<<reps<<" independent isomorphism representatives\n";}
