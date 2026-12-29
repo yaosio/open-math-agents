@@ -1,0 +1,27 @@
+initial literal core 9 generalized 1800
+restored generalized cuts 31392
+0 master 2.237 sign 0.246 core 14 literal 14 generalized 4608 total 36000 learn seconds 0.175
+1 master 2.537 sign 0.272 core 25 literal 7 generalized 2880 total 38880 learn seconds 0.115
+2 master 4.45 sign 0.251 core 14 literal 11 generalized 2880 total 41760 learn seconds 0.171
+3 master 3.388 sign 0.489 core 15 literal 10 generalized 4896 total 46656 learn seconds 0.141
+4 master 2.889 sign 0.318 core 29 literal 9 generalized 13824 total 60480 learn seconds 0.43
+5 master 3.399 sign 0.489 core 22 literal 16 generalized 3456 total 63936 learn seconds 0.215
+6 master 3.343 sign 0.404 core 41 literal 30 generalized 288 total 64224 learn seconds 1.342
+7 master 3.109 sign 0.441 core 31 literal 19 generalized 4032 total 68256 learn seconds 1.828
+8 master 2.796 sign 0.549 core 10 literal 8 generalized 2592 total 70848 learn seconds 0.084
+9 master 1.692 sign 0.246 core 23 literal 18 generalized 8640 total 79488 learn seconds 0.476
+10 master 1.772 sign 0.511 core 17 literal 13 generalized 2304 total 81792 learn seconds 0.279
+11 master 2.863 sign 0.454 core 11 literal 11 generalized 6624 total 88416 learn seconds 0.137
+12 master 2.278 sign 0.252 core 8 literal 8 generalized 3744 total 92160 learn seconds 0.118
+13 master 3.019 sign 0.198 core 28 literal 13 generalized 4896 total 97056 learn seconds 0.147
+14 master 2.115 sign 0.26 core 21 literal 17 generalized 5760 total 102816 learn seconds 0.266
+15 master 2.596 sign 0.208 core 10 literal 7 generalized 3744 total 106560 learn seconds 0.073
+16 master 2.695 sign 0.263 core 25 literal 23 generalized 5760 total 112320 learn seconds 0.405
+17 master 2.137 sign 0.2 core 38 literal 31 generalized 5472 total 117792 learn seconds 1.682
+18 master 2.616 sign 0.226 core 28 literal 22 generalized 10368 total 128160 learn seconds 0.409
+19 master 2.915 sign 0.464 core 26 literal 25 generalized 4608 total 132768 learn seconds 0.363
+20 master 2.446 sign 0.21 core 9 literal 8 generalized 2016 total 134784 learn seconds 0.084
+21 master 2.747 sign 0.52 core 9 literal 9 generalized 6624 total 141408 learn seconds 0.148
+22 master 3.453 sign 0.617 core 25 literal 25 generalized 6624 total 148032 learn seconds 0.398
+23 master 2.865 sign 0.357 core 29 literal 22 generalized 5472 total 153504 learn seconds 0.597
+24 master 3.013 sign 0.426 core 27 literal 23 generalized 11808 total 165312 learn seconds 0.622

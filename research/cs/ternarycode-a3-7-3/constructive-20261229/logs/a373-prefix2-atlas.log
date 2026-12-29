@@ -1,0 +1,6 @@
+split 2/5 k 3 prefix 15 suffix raw 792 -> 190
+split 2/5 k 3 states 800 separator-skipped 150 infeasible screened 21 minimal reps 21 types 16 secs 0.000969176
+split 2/5 k 4 prefix 105 suffix raw 15504 -> 1053
+split 2/5 k 4 states 49200 separator-skipped 898 infeasible screened 721 minimal reps 4 types 4 secs 0.0255133
+split 2/5 k 5 prefix 861 suffix raw 376992 -> 5624
+split 2/5 k 5 states 9305580 separator-skipped 4929 infeasible screened 31272 minimal reps 80 types 25 secs 1.39195

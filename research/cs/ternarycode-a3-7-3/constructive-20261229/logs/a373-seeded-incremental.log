@@ -1,0 +1,9 @@
+restored 366480 generalized learned clauses
+0 master 0.0535 sign 0.1805 core 69 literal 43 cert literal new 1440 total 367920 learn 11.611
+1 master 0.0714 sign 0.1502 core 68 literal 34 cert literal new 576 total 368496 learn 4.041
+2 master 0.8942 sign 0.0413 core 14 literal 13 cert literal new 1152 total 369648 learn 0.12
+3 master 0.0263 sign 0.0025 core 55 literal 22 cert literal new 576 total 370224 learn 1.116
+4 master 0.0213 sign 0.1311 core 64 literal 27 cert literal new 864 total 371088 learn 2.962
+5 master 0.0712 sign 1.706 core 72 literal 38 cert literal new 5760 total 376848 learn 6.626
+6 master 0.0461 sign 0.0692 core 60 literal 33 cert literal new 1152 total 378000 learn 3.123
+7 master 0.1503 sign 0.0042 core 55 literal 18 cert literal new 5184 total 383184 learn 0.954

@@ -1,0 +1,12 @@
+0 master clauses 764301 cold 2.7206 incremental_add_and_solve 3.4372 sign cold 0.3242 incremental 0.1419
+1 master clauses 770061 cold 2.6358 incremental_add_and_solve 0.1127 sign cold 0.2765 incremental 0.1189
+2 master clauses 781005 cold 3.1123 incremental_add_and_solve 0.1735 sign cold 0.231 incremental 0.0208
+3 master clauses 786189 cold 4.167 incremental_add_and_solve 0.1269 sign cold 0.2145 incremental 0.0218
+4 master clauses 806349 cold 2.8225 incremental_add_and_solve 0.1387 sign cold 0.2205 incremental 0.0021
+5 master clauses 812973 cold 2.4446 incremental_add_and_solve 0.1054 sign cold 1.0688 incremental 0.003
+6 master clauses 819597 cold 2.872 incremental_add_and_solve 0.1886 sign cold 0.2325 incremental 0.0154
+7 master clauses 823341 cold 3.2325 incremental_add_and_solve 0.1154 sign cold 0.2286 incremental 0.0026
+8 master clauses 833997 cold 2.5596 incremental_add_and_solve 0.1088 sign cold 0.3664 incremental 0.0026
+9 master clauses 845805 cold 2.9046 incremental_add_and_solve 0.2305 sign cold 0.2693 incremental 0.0008
+startup 1.151 master cold sum 29.472 inc sum incl add 4.738 sign cold sum 3.432 inc sum 0.33
+medians 2.8472986200004016 0.13277715599997464 0.25086881999959587 0.009228127499227412

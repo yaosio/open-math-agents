@@ -1,0 +1,32 @@
+[
+  {
+    "case": 0,
+    "cnf": "cc5e03d27ec871dbbe5297b8b893d6ef3ea3fd5b723f00b75cab2ceb97270044",
+    "proof": "f05fbbf6be9909cec12f66ccb0317c991e3b4396727e48cdffa0b4c6df299322"
+  },
+  {
+    "case": 1,
+    "cnf": "9adba0f83c45bd15a468cfe677ea98533595f4e424cf7d4b4319d008a1124f60",
+    "proof": "96f79a660bff2fe5ed11e56cd78f9d53e88096839737c000397ff3d203085ff9"
+  },
+  {
+    "case": 2,
+    "cnf": "212f323ed002d864883da7571b32fdc95bb78d608b1d1591895df87493e06be4",
+    "proof": "a6a8ac11fdc00493e5690d6fe8de0435a8b0596589ad65e99b4b5316562de210"
+  },
+  {
+    "case": 3,
+    "cnf": "5b7c13301477e2ad20333874e86697524ad2c846c83add8039a51cd48478c9c9",
+    "proof": "a4975290f0961bb83462aed58e6a17865a296217c73cf202a6e9b941f47c1b53"
+  },
+  {
+    "case": 4,
+    "cnf": "0603cc79c3a5331eb33b1d0f004544ae332a9f98bc5dfaf14ce2963baf353c96",
+    "proof": "f0d78bf8ffdc8aad40add7dd7ff48648005209d99ca6bc6981e03d883c8f10a8"
+  },
+  {
+    "case": 5,
+    "cnf": "51437bdcc02aeb37c659d9f3c2162cafbe688aae0234c619f80b6374e816bdd1",
+    "proof": "add7132aa1bf2071a542c8fed60a192c68ddae19e6f86fd0edeb0ea09a1d9270"
+  }
+]
