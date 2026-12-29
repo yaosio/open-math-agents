@@ -1,0 +1,10 @@
+nonspan 41
+seven-slice-fast-verify 989
+seven-nested-independent 866
+seven-nested-last6-verify 6
+seven-nested-alternates-verify 6
+seven-packing-repair-slice-verify 925
+seven-packing-repair-nested-verify 2956
+cap13-exceptions 2
+final-three 3
+Exact disjoint coverage 5794 of 5794

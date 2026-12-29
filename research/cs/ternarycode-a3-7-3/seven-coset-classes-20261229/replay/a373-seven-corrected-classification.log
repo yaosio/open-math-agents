@@ -1,0 +1,10 @@
+H class [0, 1, 2, 3, 4, 5, 6] orbit 78 linear stab 144
+H class [0, 1, 2, 3, 4, 5, 7] orbit 936 linear stab 12
+H class [1, 2, 3, 4, 5, 6, 7] orbit 468 linear stab 24
+H class [0, 1, 2, 4, 5, 7, 8] orbit 234 linear stab 48
+total H classes 4
+H 0 seven-set orbits 356 kinds {'nonspanning': 6, 'live': 350} secs 4.002885981000873
+H 1 seven-set orbits 2968 kinds {'nonspanning': 15, 'live': 2953} secs 13.36914770400108
+H 2 seven-set orbits 1624 kinds {'nonspanning': 13, 'live': 1611} secs 19.454718672001036
+H 3 seven-set orbits 846 kinds {'nonspanning': 7, 'live': 839} secs 22.937238389000413
+total seven support families 5794
