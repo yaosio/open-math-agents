@@ -5,7 +5,7 @@ from ribbon_twins import rank,solve
 from itertools import product
 import random
 
-def traced_core(C,phase,opt,mask):
+def traced_core(C,phase,opt,mask,with_dirs=False):
     # Return the cycle components and labelled edge order of red trace.
     S={v for c in C for v in c}; n=max(S)+1
     V=S|{v+n for v in S};edges=[];R=set();m=len(opt)
@@ -17,14 +17,14 @@ def traced_core(C,phase,opt,mask):
     A={u:[] for u in V}
     for i,(u,v,lab) in enumerate(edges):A[u].append((v,i));A[v].append((u,i))
     assert all(len(a)==2 for a in A.values())
-    cycles=[];seen=set()
+    cycles=[];seen=set();dirs={}
     for x in sorted(V):
         if x in seen:continue
         u=x;prev=-1;order=[]
         while u not in seen:
-            seen.add(u);v,e=next((v,e) for v,e in A[u] if e!=prev);order.append(edges[e][2]);u=v;prev=e
+            seen.add(u);v,e=next((v,e) for v,e in A[u] if e!=prev);order.append(edges[e][2]);dirs[edges[e][2]]=(u,v);u=v;prev=e
         assert u==x;cycles.append(order)
-    return cycles
+    return (cycles,dirs) if with_dirs else cycles
 
 def intersection(C,phase,opt):
     k=len(C);M=len(opt);P=list(range(k));cy={v:i for i,c in enumerate(C) for v in c};T=0
@@ -35,12 +35,15 @@ def intersection(C,phase,opt):
         a,b=root(cy[u]),root(cy[v])
         if a!=b:T|=1<<i;P[a]=b
     if T.bit_count()!=k-1:return None
-    C0=traced_core(C,phase,opt,T);assert len(C0)==1;pos={lab:i for i,lab in enumerate(C0[0])};ends=[];rows=[0]*M
+    C0,dirs=traced_core(C,phase,opt,T,with_dirs=True);assert len(C0)==1;pos={lab:i for i,lab in enumerate(C0[0])};ends=[];rows=[0]*M
     for i,(u,v,_) in enumerate(opt):
         if T>>i&1:a,b=pos['C',i,0],pos['C',i,1]
         else:a,b=pos['R',u],pos['R',v]
         ends.append(tuple(sorted((a,b))))
-        if len(traced_core(C,phase,opt,T^(1<<i)))==1:rows[i]|=1<<i
+        # Tree connector deletion disconnects. For other connectors, the two
+        # removed rungs point the same direction iff surgery keeps one circuit.
+        if not T>>i&1:
+            if (dirs['R',u][0]==u)==(dirs['R',v][0]==v):rows[i]|=1<<i
     for i,(a,b) in enumerate(ends):
         for j,(c,d) in enumerate(ends[:i]):
             if (a<c<b)!=(a<d<b):rows[i]|=1<<j;rows[j]|=1<<i

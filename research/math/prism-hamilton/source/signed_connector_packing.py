@@ -4,13 +4,14 @@ unicyclic signed graph with an odd-sign cycle, exactly one twisted residual band
 """
 from collections import deque,Counter
 
-def pack(C,groups,lift_red=False,lift_blue=False):
+def pack(C,groups,lift_red=False,lift_blue=False,allowed=None):
     k=len(C);cy={v:i for i,c in enumerate(C) for v in c};par={v:i&1 for c in C for i,v in enumerate(c)}
     target=2*(k-1)+lift_red+lift_blue;E=[];bygroup=[[] for _ in groups]
     for i,G in enumerate(groups):
         for j,(u,v,path) in enumerate(G):
             a,b=cy[u],cy[v];sgn=int(par[u]==par[v]);base=(1<<a)^(1<<b)
             for c,lift in ((0,lift_blue),(1,lift_red)):
+                if allowed is not None and not allowed(i,j,c):continue
                 vec=(base|((sgn<<k) if lift else 0))<<(c*(k+1))
                 if not vec:continue
                 bygroup[i].append(len(E));E.append((i,c,j,vec))

@@ -106,7 +106,7 @@ def solve_core(G,C,stats=None):
                 if conn(V,re) and conn(V,be):return opt,colors,phase
     return None
 
-def reconstruct(G,C,witness):
+def reconstruct(G,C,witness,require_connected=True):
     n,A=graph(G);S,mixed,comps,choices=core(G,C); opt,colors,phase=witness
     colored={};used=set();idx={tuple(sorted(e)):i for i,e in enumerate(G)}
     # Mixed edges encoded by opposite layer bits; other edges by two equal bits.
@@ -164,7 +164,8 @@ def reconstruct(G,C,witness):
         c=int(deg[1][v]==1); assert deg[c][v]==deg[c][v+n]==1 and deg[1-c][v]==deg[1-c][v+n]==2
         allE[c].append((v,v+n));deg[c][v]+=1;deg[c][v+n]+=1
     assert all(d==2 for row in deg for d in row)
-    assert conn(set(range(2*n)),allE[0]) and conn(set(range(2*n)),allE[1]);return colored
+    if require_connected:assert conn(set(range(2*n)),allE[0]) and conn(set(range(2*n)),allE[1])
+    return colored
 
 def full(G):
     n,A=graph(G);E=[(u+n*z,v+n*z) for z in range(2) for u,v in G]+[(v,v+n) for v in range(n)];I=[sum(1<<e for e,(u,v) in enumerate(E) if x in (u,v)) for x in range(2*n)];F=(1<<len(E))-1;out=set();nodes=0;m=len(G)
