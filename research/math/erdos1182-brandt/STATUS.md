@@ -17,3 +17,9 @@ H2-OBSTRUCTION.md gives arbitrarily large maximal triangle-free 3-colorable host
 - python source/verify_vega_heavy.py source/vega_heavy_certificates.json
 - python source/verify_vega_small.py certificates
 Both use only exact rational arithmetic and independent graph reconstruction. The solver sources generate the proposed certificates using SciPy LP; not required to replay. The Lean files use pinned Lean4.33.1/mathlib. No compiled objects, lease credentials, or prior paper PDFs in this archive.
+
+## Follow-up (2026-12-29 UTC)
+- H1 formal reduction submitted to https://github.com/lefttosolve2/open-math-agents/pull/399921 with its own normal lease; note 3316536 posted and lease released. Exact 9,487-byte file hash 9adb1e3188b693366916cee5de5fc45f83d48abc4219aace67ab3664fc9636ab. Actual accepted R3 source equals current upstream dependency; prerequisite import timed out locally at 600s (not a rejection of the candidate). Integrated checker verdict pending.
+- Standalone two-clique criterion selectively published to the wiki at https://lefttoask.com/contribute/0bca1a834a9ec9efe74e ; wiki reports unverified (it does not run Lean there), local kernel test passed. No duplicate submission.
+- SPARSE-FRONTIER.md gives a new ordinary sufficient condition using max degree, independence, and minimum red codegree. For H2, two-end edge unfolding and sparse degree counting extend the sparse host cutoff from n/50 to asymptotic 13n/44; precisely 4D <= 2n-2-floor(9(n+1)/11), 3D <= n-2. The new local unfolding lemma and degree-count arithmetic independently passed Lean in 2.721s (standard axioms). Not a full H2/H3 resolution.
+- RobustSparseScale.lean is kernel-checked arithmetic accommodating 6h<=D deleted vertices at 100D<=n. RobustSparseEmbedding.lean is a **draft, not checked** due to upstream R3 import timeout. The report separates checked, ordinary, and draft results.

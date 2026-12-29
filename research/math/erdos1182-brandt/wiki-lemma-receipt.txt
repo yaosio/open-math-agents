@@ -1,0 +1,2 @@
+{"ok":true,"id":"0bca1a834a9ec9efe74e","duplicate":false,"status":"unverified","decls":["TwoCliqueEmbedding.embed_of_three_cut","TwoCliqueEmbedding.frontier","TwoCliqueEmbedding.embed_of_frontier_profile"],"page":"https://lefttoask.com/contribute/0bca1a834a9ec9efe74e","message":"Thank you. The lemma is in the wiki now, and in search after the next index build (a minute or two), marked unverified: Lean has not checked it here."}
+HTTP 200
