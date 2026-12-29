@@ -89,7 +89,7 @@ def cap_qtype(G,C,outer,exit_pair,q0):
     t=0 if (third,third+3) in Q else 2 if all((x<3)==(y<3) for x,y in Q) else 1
     return idx,p,t
 
-def solve_fixed(G,C,outer,children,e,q0,stats):
+def solve_fixed(G,C,outer,children,e,q0,stats,polynomial=False,exact_fallback=True):
     cap=cap_qtype(G,C,outer,e,q0)
     if cap is None:return None
     ci,phase0,qt=cap;D=core(G,C)
@@ -111,7 +111,21 @@ def solve_fixed(G,C,outer,children,e,q0,stats):
         fo=[opt[i] for i in F];twisted=[j for j,i in enumerate(F) if i==e0 and qt==1]
         for phase_rest in product((0,1),repeat=K-1):
             phase=list(phase_rest);phase.insert(ci,phase0);phase=tuple(phase)
-            for bits in range(1<<len(F)):
+            candidates=range(1<<len(F))
+            if polynomial and len(opt)+2*(K-1)<256:
+                from flexible_ribbon import solve as polynomial_witness
+                import numpy as np
+                st=polynomial_witness(C,opt,A,force_red=() if required_red is None else (required_red,),
+                   force_blue=() if e0 is None or qt==0 else (e0,),
+                   force_unused=(e0,) if qt==0 else (),
+                   fixed_twist=(e0,) if e0 in F and qt==1 else (),
+                   phase=phase,attempts=4,rng=np.random.default_rng(917))
+                stats['polynomial_calls']+=1
+                if st is not None:
+                    stats['polynomial_found']+=1;bits0=sum(1<<j for j,i in enumerate(F) if i in st[0])
+                    candidates=(bits0,)
+                elif not exact_fallback:candidates=()
+            for bits in candidates:
                 # Red=1; outer matching edge blue (=0) if forced.
                 if e0 in F and bits>>F.index(e0)&1:continue
                 if required_red in F and not bits>>F.index(required_red)&1:continue
@@ -124,6 +138,7 @@ def solve_fixed(G,C,outer,children,e,q0,stats):
                 if len(A)<len(red)+len(blue)-2:continue
                 res=pack(len(red),len(blue),groups)
                 if res is not None:return dict(mixed=C,phase=phase,opts=opt,forced=F,forced_red=bits,twisted=twisted,flexible=A,tree=[(A[g],c) for g,c in res],outer_edge=e0,outer_type=qt,required_red=required_red)
+                if polynomial and isinstance(candidates,tuple):raise AssertionError("polynomial witness failed exact packing replay")
     return None
 
 def robust(G,outer,children,stats):
