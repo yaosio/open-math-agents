@@ -1,0 +1,124 @@
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:528:0: warning: automatically included section variable(s) unused in theorem `OrthClique.block_cover`:
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:536:0: warning: automatically included section variable(s) unused in theorem `OrthClique.closed_disjoint_or_equal`:
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:678:13: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, ainv, binv, ← mul_assoc, show A * A = 1 by ext x; exact ha x]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:688:57: warning: This simp argument is unused:
+  ha x
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Papply, ha (B x)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:752:0: warning: automatically included section variable(s) unused in theorem `RegularFactors.count_fibers`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:829:0: warning: automatically included section variable(s) unused in theorem `RegularFactors.remove_count`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:1076:2: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:1089:2: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:1095:34: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [key, cat, mid, source, target, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:1113:30: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cat, source, target, hm, sv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:1129:32: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cat, source, target, sv, hm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:1151:32: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cat, source, target, hm, sv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:1156:30: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cat, source, target, sv, hm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:1203:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:1450:37: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [OrthSlot.sign, hx, hy, if_true, q] at eq
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:1453:37: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [OrthSlot.sign, hx, hy, if_true, q] at eq
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:2733:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:3056:24: warning: This simp argument is unused:
+  ci
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [nominal, a, b]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/cs/three-dimensional-orthogonal-two-bend/source/lean/IntegratedH1.lean:3391:34: warning: Variable name `irr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _irr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'OrthH1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real 2m49.610s; user 3m21.616s; sys 0m6.555s; exit 0
