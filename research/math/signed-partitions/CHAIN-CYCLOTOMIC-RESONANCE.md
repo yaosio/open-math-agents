@@ -145,3 +145,45 @@ chains. They do not establish that any general signing must have
 rational chains, or rule out chains of unbounded rational complexity
 with increasing two-primary root orders. The unrestricted problem
 remains open.
+
+## Root follow-up: quantitative growth of two-primary root orders
+
+Suppose all the chain functions are cyclotomic rational as in the
+main theorem, but do not assume a uniform bound on the two-primary
+orders. Define L(X) as the maximum two-primary part of the orders
+among roots of unity appearing as zeros or poles of odd-indexed
+chains T_a with a≤X (use L(X)=1 if this set is empty). It is a power
+of two. If the output is bounded, then necessarily
+$$
+L(X)\ge c\sqrt X/\log X
+$$
+for an absolute c>0 and all sufficiently large X. This is a
+quantitative structural requirement independent of polynomial degree
+or the odd-order parts.
+
+Proof: fix a large X and use L=L(X). If L≥√X the conclusion holds.
+Otherwise take K=X/(C_0 log(2L)) where C_0 is a sufficiently large fixed
+absolute constant, and r=exp(−1/K). Use the odd powers of a primitive
+2L-th root. For each odd a≤X the exact norm identity (3) applies, since
+its root orders have two-primary parts at most L. Their contribution
+to the log primitive norm is
+sum_(odd a≤X) log(1+r^(aL)).
+For a≤K/L this summand is at least log(1+e^−1), so the sum is at least
+c₁ K/L for large X (K/L→∞ under L<√X).
+
+For the remaining a>X we cannot apply (3). But the chain coefficients
+are universally dominated by partitions into powers of two, so for
+|z|≤1/4 we have |T_a(z)−1|≤C_1|z| with a common absolute constant.
+By choosing C_0 large, all tail evaluation points r^a have such small
+modulus that log|T_a(r^a ζ^{ua})|≥−2 C_1 r^a, uniformly in the phase.
+Summing over L angles and all a>X, the total tail log loss is at most
+in magnitude C_2 L K exp(−X/K) = C_2 L K (2L)^(-C_0).
+Choose C_0 large enough that this is ≤(c₁/2)K/L for all L≥1.
+Thus the full log primitive norm is ≥(c₁/2)K/L.
+
+If the output coefficients were bounded by an absolute B, the full
+log norm could be at most L log(B/(1−r))=O(L log X).
+Consequently X≲L² log(2L) log X, and as L<√X we conclude
+L≳√X/log X. This argument uses only finite exact norms plus a
+uniform analytic tail bound, and never assumes equidistribution of
+chain types.

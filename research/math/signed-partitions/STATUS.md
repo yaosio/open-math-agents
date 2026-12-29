@@ -43,3 +43,30 @@ Relevant further sources:
 
 All documents are ordinary mathematics; no claim of local Lean kernel
 verification for these analytic proofs. No wiki spam.
+
+THETA-CHAIN-CONSTRUCTION.md strengthened: exact primitive dyadic norm
+of θ₄ is a positive power of θ₃. Therefore even infinitely many theta
+flips at bounded two-adic argument orders are ruled out, without a
+summability assumption or frequencies. If a flat explicit theta-chain
+solution existed, every J≥1 would require reciprocal mass at least
+1/(6·4^J) among flips with v₂(argument index)>J. The analysis is
+unconditional within this constructive family. Two bounded exact
+diagnostics are documented as diagnostics only (one-flip witness
+through 63, fails at 64; greedy original-row flips stall at 11).
+
+CHAIN-CYCLOTOMIC-RESONANCE.md further implies that if all chains are
+cyclotomic rational, the maximal two-primary root order L(X) through
+odd indices a≤X must be ≥c sqrt(X)/log X eventually. This uses the
+exact primitive norms on the finite prefix a≤X and degree-independent
+tail bound, without any type-frequency assumption.
+
+LOG-DENSITY-MONOTONICITY.md gives an ordinary, independently audited
+necessary constraint for arbitrary assignments from a finite rational
+**original-row** library (not merely chains). Along a subsequence of
+logarithmic type densities, for every prime p, the smoothed p-adic
+Euler-exponent profile A_J must be nonnegative and nondecreasing; its
+local unsmoothed profile converges to a nonnegative limit. The proof
+uses log-averaged radial primitive p-power norms and does not assume
+progression equidistribution. This does not rule out all rational
+row libraries, let alone arbitrary rows. Both this theorem and exact
+theta norm/tail theorem independently audited without identified errors.

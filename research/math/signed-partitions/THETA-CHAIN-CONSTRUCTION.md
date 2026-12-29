@@ -78,3 +78,91 @@ Only this restricted impossibility and the explicit realization are
 proved; do not claim that the whole theta-chain family fails. Possible
 infinite recipes would have to go beyond finite or summable flips at
 bounded dyadic argument orders.
+
+## Exact primitive-dyadic norm and stronger obstruction
+
+In fact the bounded-2-adic-order obstruction needs no reciprocal-sum
+hypothesis. Here is an exact identity replacing the previous asymptotic test.
+Let ψ(y)=θ₃(y)=E(y²) prod_(b odd)(1+y^b)^2, which is strictly
+greater than 1 for real y∈(0,1) by its theta series (1+2 sum y^(j²)).
+For any k≥1 and primitive 2^k-th root ζ,
+$$
+\prod_{u\text{ odd mod }2^k} \Theta(y\zeta^u)
+=\psi(y^{2^{k-1}})^{2^{k-1}}.
+$$
+For k=1 it is Θ(−y)=ψ(y). For k≥2, take the norm of E(y).
+For n=2^s b with b odd and s<k, the norm of 1−y^n is
+(1+y^(2^(k−1)b))^(2^s). When s≥k the norm is
+(1−y^n)^(2^(k−1)). Multiplying all gives
+$$
+\mathcal N_k E(y)=
+\left(\prod_{b\text{ odd}}(1+y^{2^{k-1}b})\right)^{2^k-1}
+E(y^{2^k})^{2^{k-1}}.
+$$
+Use Θ(y)=E(y)^2/E(y²) and
+N_k E(y²)=(N_(k−1) E(y²))². Cancellation gives the displayed
+theta identity.
+
+Apply it to the complete theta-chain family at rζ^u, with q=2L≥4,
+L=2^J, u odd, d_a=a m_a, s=v₂(d_a). If s≤J, the twist has
+primitive order 2^(J+1−s) and occurs with multiplicity 2^s, giving
+norm ψ(r^(d_a 2^(J−s)))^L≥1. The sign s_a does not affect this:
+if m_a is even its power is +1; if m_a is odd then s=0 and
+multiplying the primitive roots by −1 permutes them since q≥4.
+If s>J, every twist and s_a^(m_a) equals +1, and the norm of this
+theta factor is Θ(r^d_a)^L.
+
+Thus the full primitive norm equals
+prod_(a odd)(1+r^(aL))
+times the nonnegative-log θ₃ contributions for s≤J,
+times the θ₄ contributions Θ(r^d_a)^L for s>J.
+All these identities pass through the locally uniformly convergent
+product at fixed r<1.
+
+If the dyadic valuations of the included d_a are uniformly bounded,
+choose J at least that bound and J≥1. Every theta contribution is then
+≥1, yet the baseline grows exponentially in 1/(1−r).
+This is impossible for flat F, *even with a divergent sum of reciprocal
+argument indices and arbitrary orientations*.
+
+More quantitatively a flat solution in the explicit theta-chain
+family would necessarily satisfy, for every J≥1,
+$$
+\sum_{a:\ v_2(d_a)>J}\frac1{d_a}\ge\frac1{6\cdot4^J},
+$$
+where the sum is over included theta factors (if infinite, trivially
+true). For the finite-sum case put r=e^(−t), L=2^J. The baseline
+has
+$$
+\lim_{t\downarrow0}t\sum_{a\text{ odd}}\log(1+e^{-aLt})
+=\pi^2/(24L).
+$$
+This is the equally spaced Riemann sum of log(1+exp(-x)),
+whose integral is π²/12. For each high-dyadic factor,
+t log Θ(e^(−d_a t)) tends to −π²/(4d_a), by the Euler radial
+asymptotic. The absolute bound in the preceding section permits
+dominated convergence. Dropping the nonnegative θ₃ terms gives
+liminf t log primitive norm ≥ π²/(24L)−(Lπ²/4)sum_(s>J)1/d_a.
+But flatness implies limsup ≤0, yielding the necessary tail inequality.
+In particular high-dyadic-order theta flips cannot be absent or too
+sparse on the reciprocal-mass scale 4^(-J).
+
+The unrestricted sign-table problem remains open.
+
+## Small diagnostic, not a prefix campaign
+
+The simple all-positive geometric baseline over odd a with one theta
+flip Θ(x^4) at a=1 yields
+F_0(x) = E(x²)^2 E(x⁴)/(E(x)E(x⁸)).
+Exact integer expansion is flat through degree 63 and first fails at
+64, where the coefficient is 2. Another theta flip at weight 64 lowers
+that coefficient but first fails at 70, with coefficient -2. This is
+consistent with the finite-flip theorem, not evidence of a complete
+construction. source/theta_diagnostic.py implements an exact bounded
+weight-ordered diagnostic for arbitrary orientations and at most one
+theta flip per odd chain; its cap is fixed and it does not claim
+general feasibility or infeasibility. The witness for N=26 and N=50
+is simply the one-flip expression above. The separate greedy toy
+source/theta_rows_greedy.py permits one theta flip per original part
+size, including even rows; it stalls at degree 11 and does not justify
+any general obstruction. Neither is used to claim a new finite record.
