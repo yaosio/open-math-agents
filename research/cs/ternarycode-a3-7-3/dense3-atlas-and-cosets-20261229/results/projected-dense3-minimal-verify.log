@@ -1,0 +1,9 @@
+0 14 {(14, 'UNSAT'): 1} 0.252771183000732
+SIZE 12 {'SAT': 0, 'UNSAT': 11, 'CAP': 0}
+SIZE 13 {'SAT': 0, 'UNSAT': 16, 'CAP': 0}
+SIZE 14 {'SAT': 0, 'UNSAT': 3, 'CAP': 0}
+SIZE 15 {'SAT': 0, 'UNSAT': 0, 'CAP': 0}
+SIZE 16 {'SAT': 0, 'UNSAT': 0, 'CAP': 0}
+SIZE 17 {'SAT': 0, 'UNSAT': 0, 'CAP': 0}
+SIZE 18 {'SAT': 0, 'UNSAT': 0, 'CAP': 0}
+seconds 6.92477083400081
