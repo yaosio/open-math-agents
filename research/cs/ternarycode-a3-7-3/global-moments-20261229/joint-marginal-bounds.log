@@ -1,0 +1,41 @@
+E3 769 R 0 F1 49 49 profiles 0 min triple R 9999 survivors 0 example None
+E3 770 R 0 F1 40 49 profiles 0 min triple R 9999 survivors 0 example None
+E3 770 R 1 F1 43 49 profiles 0 min triple R 9999 survivors 0 example None
+E3 770 R 2 F1 46 50 profiles 0 min triple R 9999 survivors 0 example None
+E3 770 R 3 F1 49 50 profiles 0 min triple R 9999 survivors 0 example None
+E3 771 R 0 F1 31 49 profiles 174 min triple R 0 survivors 8 example ((1, 5, 5, 5, 5, 5, 5), 54, 0, 3)
+E3 771 R 1 F1 34 49 profiles 25 min triple R 0 survivors 2 example ((5, 5, 5, 5, 5, 5, 5), 42, 9, 3)
+E3 771 R 2 F1 37 50 profiles 0 min triple R 9999 survivors 0 example None
+E3 771 R 3 F1 40 50 profiles 0 min triple R 9999 survivors 0 example None
+E3 771 R 4 F1 43 51 profiles 0 min triple R 9999 survivors 0 example None
+E3 771 R 5 F1 46 52 profiles 14 min triple R 5 survivors 5 example ((6, 6, 6, 6, 6, 9, 9), 8, 20, 1)
+E3 771 R 6 F1 49 52 profiles 3 min triple R 13 survivors 0 example None
+E3 771 R 7 F1 52 53 profiles 0 min triple R 9999 survivors 0 example None
+E3 772 R 0 F1 22 49 profiles 887 min triple R 0 survivors 493 example ((0, 0, 2, 4, 4, 4, 8), 81, 0, 3)
+E3 772 R 1 F1 25 49 profiles 635 min triple R 0 survivors 158 example ((0, 1, 5, 5, 5, 5, 5), 69, 9, 3)
+E3 772 R 2 F1 28 50 profiles 407 min triple R 0 survivors 49 example ((0, 4, 4, 4, 4, 4, 8), 66, 3, 0)
+E3 772 R 3 F1 31 50 profiles 190 min triple R 0 survivors 13 example ((1, 5, 5, 5, 5, 5, 5), 59, 2, 1)
+E3 772 R 4 F1 34 51 profiles 46 min triple R 0 survivors 3 example ((5, 5, 5, 5, 5, 5, 5), 47, 11, 1)
+E3 772 R 5 F1 37 52 profiles 513 min triple R 0 survivors 222 example ((0, 1, 6, 6, 6, 9, 9), 45, 0, 3)
+E3 772 R 6 F1 40 52 profiles 252 min triple R 0 survivors 63 example ((0, 6, 6, 6, 6, 9, 9), 28, 19, 2)
+E3 772 R 7 F1 43 53 profiles 115 min triple R 0 survivors 20 example ((1, 6, 6, 6, 6, 9, 9), 30, 3, 0)
+E3 772 R 8 F1 46 53 profiles 29 min triple R 5 survivors 4 example ((6, 6, 6, 6, 6, 9, 9), 14, 17, 4)
+E3 772 R 9 F1 49 54 profiles 7 min triple R 13 survivors 0 example None
+E3 772 R 10 F1 52 55 profiles 3 min triple R 22 survivors 0 example None
+E3 772 R 11 F1 55 55 profiles 0 min triple R 9999 survivors 0 example None
+E3 773 R 0 F1 13 49 profiles 1418 min triple R 0 survivors 4404 example ((0, 0, 0, 0, 0, 0, 14), 103, 10, 2)
+E3 773 R 1 F1 16 49 profiles 1296 min triple R 0 survivors 3308 example ((0, 0, 0, 0, 0, 0, 21), 77, 44, 4)
+E3 773 R 2 F1 19 50 profiles 1131 min triple R 0 survivors 1899 example ((0, 0, 0, 0, 0, 0, 21), 84, 18, 3)
+E3 773 R 3 F1 22 50 profiles 903 min triple R 0 survivors 1087 example ((0, 0, 0, 4, 4, 5, 9), 86, 2, 1)
+E3 773 R 4 F1 25 51 profiles 673 min triple R 0 survivors 578 example ((0, 0, 1, 5, 5, 5, 9), 79, 1, 2)
+E3 773 R 5 F1 28 52 profiles 1752 min triple R 0 survivors 3783 example ((0, 0, 0, 6, 6, 9, 9), 62, 20, 1)
+E3 773 R 6 F1 31 52 profiles 1303 min triple R 0 survivors 1791 example ((0, 0, 2, 6, 6, 9, 9), 60, 9, 3)
+E3 773 R 7 F1 34 53 profiles 976 min triple R 0 survivors 856 example ((0, 0, 6, 6, 6, 9, 9), 48, 18, 3)
+E3 773 R 8 F1 37 53 profiles 579 min triple R 0 survivors 286 example ((0, 1, 6, 6, 6, 9, 9), 50, 2, 1)
+E3 773 R 9 F1 40 54 profiles 333 min triple R 0 survivors 90 example ((0, 6, 6, 6, 6, 9, 9), 33, 21, 0)
+E3 773 R 10 F1 43 55 profiles 331 min triple R 0 survivors 24 example ((1, 6, 6, 6, 6, 9, 9), 36, 0, 3)
+E3 773 R 11 F1 46 55 profiles 110 min triple R 5 survivors 4 example ((6, 6, 6, 6, 6, 9, 9), 19, 19, 2)
+E3 773 R 12 F1 49 56 profiles 40 min triple R 13 survivors 0 example None
+E3 773 R 13 F1 52 56 profiles 10 min triple R 20 survivors 0 example None
+E3 773 R 14 F1 55 57 profiles 0 min triple R 9999 survivors 0 example None
+E3 773 R 15 F1 58 58 profiles 0 min triple R 9999 survivors 0 example None

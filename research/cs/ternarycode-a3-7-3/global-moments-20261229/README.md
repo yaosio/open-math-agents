@@ -1,0 +1,38 @@
+# Global pair and marginal restrictions (2026-12-29)
+Target: a ternary length-seven distance-three code of 100 words. No construction or nonexistence proof yet.
+
+## New unconditional lower bound: E3 >= 771
+Let E_d count unordered pairs at distance d, so sum E_d=4950 for d=3..7. Let C be the indicator, and write its Fourier transform on F_3^7 as H(a)=sum_{x in C} ω^(a·x). For nonzero a, H(a)=n_0+n_1ω+n_2ω², where n_0+n_1+n_2=100. Its norm is 1 modulo 3 and nonnegative, hence at least 1. Define F_k=sum_{wt(a)=k}(|H(a)|²−1)/6; these are nonnegative integers because a and −a have equal norms and each norm excess is divisible by 3. With K_k(d)=sum_j (−1)^j 2^(k−j) binom(d,j) binom(7−d,k−j),
+
+6F_k = 99 K_k(0)+2 sum_{d=3}^7 E_d K_k(d).
+
+For a three-coordinate set T, its 27 counts sum to 100, and the minimum sum of squares is 19*16+8*9=376; define r_T=(sum n_T²−376)/2, nonnegative integer. Set R=sum_T r_T=4E3+E4−4830 by double-counting coincident pairs. Direct substitution yields the identity
+
+**405E3−311430 = 15F2+8F3+5F6+108R.**
+
+For E3≤770, the RHS is ≤420, hence R≤3. Each coordinate pair lies in five triples, at least one balanced (r_T=0). Thus all 3x3 pair marginal counts are 9..12, and all coordinate counts are 27..36. Set a_i=(|H(e_i)|²−1)/3, and f_ij=(sum of four weight-two character norms on ij−4)/6. Let f_T be the corresponding nonnegative weight-three excess on T. Parseval on T gives
+
+sum_{i in T} a_i + sum_{ij⊂T} f_ij + f_T = 21+9r_T.
+
+Summing over T: 15 sum a_i+5F2+F3=735+9R. Since 5F2+F3≤420/3=140, sum a_i≥40; also sum a_i≤(735+27)/15<51.
+
+Elementary small-table proof: For each pair marginal put t_ab=12−n_ab, 0≤t≤3, sum t=8. The row and column sums b_i=36−n_i(symbol) are deficits. If b has sorted entries, a_i=(sum b²−22)/2. Possible b and a: (3,3,2):0, (4,2,2):1, (4,3,1):2, (5,2,1):4, (4,4,0):5, (5,3,0):6, (6,1,1):8, (6,2,0):9, (7,1,0):14, (8,0,0):21. Pair cost f_ij=(3/2)sum t²−12−a_i−a_j. Exhaustively listing the 8451 possible 3x3 deficit arrays gives 37 unordered compatible a-pairs and their exact minimum pair costs. Of the seven-coordinate sorted profiles with sum 40..50, only 29 have every pair compatible. For each, sum over the 35 triples of max(0,ceil((a_i+a_j+a_k+f_ij,min+f_ik,min+f_jk,min−21)/9)) is at least 30, contradicting R≤3. Source verify_e3_low_moments.py replays this in <1 second. No LP solver needed.
+
+Human proof (helper): a=21 forces all other a=0 since only one active deficit row and entries at most3. a=14 forces other a≤2: two active rows with second row1 imply each column≤4; a=5 has two active columns and cannot accommodate row7. Two a≥8 (with max deficit6) are impossible because row6 and col6 force common cell≥4. Therefore sum a≥40 implies either at least five 6's (all a≤6) or one 8/9 with at least four others a≥5. For pair (6,6), both sides have active deficits 5,3, requiring sum t²≥18 (rows 5 and3 split over two columns), so f≥3. Each triple of three 6's requires r_T≥1; at least ten such triples. For high a=8/9 with low a=5/6, row6 split over two active columns is 3,3 and remaining mass2 contributes ≥2 squares, so sum t²≥20 and f≥3. Every triple containing the high coordinate and two of those ≥4 others has sum a≥18 plus at least6 in pair excess, hence r_T≥1; at least six such triples. Both contradict R≤3.
+
+## Low-degree branch
+If maximum distance-three degree ≤16, E3≤800. Exact rational LP and integer-count rounding gave bounds E7 185..318, E4 1533..1762, E5 793..1219, E6 1080..1479 (the E3 lower bound from the LP itself was 769; superseded by above). E7 inequalities use only ordinary Delsarte constraints and E3≤800. The root-conditioned semidefinite relaxation follows Gijswijt–Schrijver–Tanaka, JCTA 2006, DOI 10.1016/j.jcta.2006.03.010; our signed root-profile moment bounds are additional constraints. Full 2187-coordinate matrix block-diagonalizes under symbol sign swaps, into 8 representative blocks dimension 128,64,32,16,8,4,2,1. Exact rational dual replay is provided, without claiming necessary constraints sufficient or a full proof.
+
+## Search state
+Compressed high and low anchor CNFs remain in unrestricted 1800-second checks. Previous caps were inconclusive. High 75958 pure word-variable RUP lemmas verified; low 72500 via own independent RUP implementation (new 11376 accepted; second DRAT checker crashed immediately even on previously verified base; no claim that second replay succeeded). All 11 aligned near-code repairs up to 12 excluded, two through 13. No 100-word witness.
+
+## Strengthened unconditional bound E3 ≥ 772
+For E3=771 the identity gives gap825, R≤7, and sum a_i≥ceil((735+9R−(825−108R)/3)/15)=31+3R. As R≤7, each coordinate appears in a balanced triple, and at most one coordinate pair has no balanced containing triple (two 5-triple stars overlap in at most one triple). Thus at most one pair can be exempted from the exact 3x3 deficit-array table. For R=5..7 the exact sorted-profile enumeration allows that one arbitrary exceptional pair at zero cost, and the triple lower bound still exceeds R. For R≤4 all pairs use the table; the only remaining profile/R combinations after the marginal sum, minimum F2 and minimum R constraints are (1,5^6), (2,5^6), (4^6,8), (5^7) at R=0 and (5^7) at R=1. Exact backtracking over all 21 allowed pair costs (a tiny domain) and the Fourier budget excludes the first three; for the two remaining it forces F2=42, f_ij=2 for every pair, and (R,F3,F6)=(0,0,39) or (1,9,3). The pair marginal is unique up to symbols: a_i=5 has deficits (0,4,4) and f55=2 gives 12 outside the minority 2×2 square, 10 inside.
+
+For R=1, any triple's actual marginal can be written L+Δ, where L=4−1_B (B is the minority 2×2×2 cube), and Δ has all 2D marginals zero. Squared count excess over L is ΣΔ²+2Δ000, since Σ_B Δ=−Δ000 by inclusion-exclusion. If Δ000≠0, group each axis into dominant/minority; the eight aggregate blocks have ±Δ000 by zero 2D marginals, giving ΣΔ²≥8|Δ000| and excess≥6. If Δ000=0 but Δ≠0, the support size is at least 8 (at least two nonzero slices, each has zero row and column sums and support at least4), so excess≥8. Hence r_T is zero or at least3; R=1 impossible.
+
+For R=0 every triple is exactly L. In symbols with dominant coordinate 0, all Fourier coefficients on supports 1,2,3 are respectively 4,−2,1 (independent of character sign), by summing the uniform part minus the binary cube. For any support-six a, expand ∏(1+(ω^{a_i x_i}−1)). Each factor after the 1 is divisible by λ=1−ω; λ⁴ is an associate of 9, so terms of degree≥4 vanish modulo9. Lower-degree character sums give 100−96*6+90*binom(6,2)−81*binom(6,3)≡1 mod9. Thus every weight-six coefficient is 1 mod9 in Z[ω]. If not 1, it has norm≥64 (triangle inequality). Conjugate pairs each contribute excess≥126, whereas F6=39 implies total excess234. Exactly one nonunit conjugate pair would have norm118; Eisenstein norm is never 2 mod4. Contradiction.
+
+The standalone exact replay `verify_e3_771.py` completes in <0.5 seconds locally, using the elementary identities and final arguments above. This strengthens the global minimum from 769 to 772, **not** a proof of the original code existence question. The model is still open.
+
+To verify archived rational LP rounding, concatenate `rootcount-lp.npz.gz.part*`, check `rootcount-lp.sha256`, decompress to `/tmp/a373-root-psd-rootcount-lp.npz`, copy `a373-orbit-integer-rounding-records.json` to `/tmp/`, then run `verify_orbit_integer_rounding.py` with numpy. The pair profiles scripts are independent of that data. Move pair-marginal-costs-*.txt to `../scratch-cache/` for `joint_marginal_bounds.py` or change its input path.
