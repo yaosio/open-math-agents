@@ -1,0 +1,87 @@
+"""Column generation on all 9,941,355 feasible radial profiles.
+Pricing enumerates exact integer profiles and exact integer dual residuals
+in C++, avoiding a gigantic LP. No code constructed by this relaxation."""
+from itertools import product,combinations_with_replacement
+from math import comb
+from fractions import Fraction
+import numpy as np,sys,time,json,subprocess
+from scipy.optimize import linprog
+from pathlib import Path
+F=np.array(list(product(range(3),repeat=7)));s=np.array([comb(7,i)*2**i for i in range(8)],dtype=np.int64)
+I=list(range(2,8));E=list(range(3,8));m=100;AE=[];B=[];UE=[];V=[]
+z=np.zeros(5,dtype=np.int64)
+def eq(x,b):AE.append(x);B.append(b)
+def le(x,b):UE.append(x);V.append(b)
+for c,n in enumerate((100,1400,687)):eq(z,n)
+eq(np.ones(5,dtype=np.int64),4950)
+def ballcount(i,k):return (i+1 if k==i else 0)+(2*(8-i) if k==i-1 else 0)+(i+1 if k==i+1 else 0)
+for i in I:
+ eq(np.array([-2*int(k==i) for k in E]),0)
+ eq(np.array([-2*ballcount(i,k) for k in E]),m*ballcount(i,0))
+ eq(z,m*s[i])
+wt=np.count_nonzero(F,axis=1);pairs=list(combinations_with_replacement(range(6),2))
+for a,b in pairs:
+ i,j=I[a],I[b];pp=[]
+ for k in range(8):
+  w=np.array([1]*k+[0]*(7-k));pp.append(np.count_nonzero((wt==i)&(np.count_nonzero(F!=w,axis=1)==j)))
+ eq(np.array([-2*pp[k] for k in E]),m*pp[0])
+def C(n,k):return comb(n,k) if 0<=k<=n else 0
+def K(k,i):return sum((-1)**j*2**(k-j)*C(i,j)*C(7-i,k-j) for j in range(k+1))
+for k in range(1,8):le(np.array([-2*K(k,i) for i in E]),m*K(k,0))
+le(np.array([-1,0,0,0,0]),-769)
+mode=sys.argv[1]
+if mode=='lyons':
+ R=json.load(open('/tmp/a373-lyons-marginal-tables.json'));M1=[sum(a*a for a in r) for r in R['types']]
+ for j,mn,mx in [(1,min(M1),max(M1)),(2,R['min'],R['max'])]:
+  row=np.array([2*C(7-d,j) for d in E]);le(row,C(7,j)*(mx-100));le(-row,-C(7,j)*(mn-100))
+AE=np.array(AE,dtype=np.int64);B=np.array(B,dtype=np.int64);UE=np.array(UE,dtype=np.int64);V=np.array(V,dtype=np.int64);nrow=len(B)
+def features(P):
+ cat=P[:,0];D=P[:,1:];q=[(cat==k).astype(np.int64) for k in range(3)]+[np.zeros(len(cat),dtype=np.int64)]
+ for j in range(6):q.extend([D[:,j]*(cat==0),D[:,j]*(cat<2),D[:,j]])
+ for a,b in pairs:q.append(D[:,a]*D[:,b])
+ return np.array(q,dtype=np.int64)
+def pricecoeff(y):
+ lin=[]
+ for k in range(3):
+  for j in range(6):lin.append((y[4+3*j] if k==0 else 0)+(y[5+3*j] if k<2 else 0)+y[6+3*j])
+ return [*y[:3],*lin,*y[22:]]
+p=subprocess.Popen(['/tmp/a373-hole-full-profile-pricer'],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,bufsize=1)
+print(p.stdout.readline().strip(),flush=True)
+def send(s):p.stdin.write(s+'\n');p.stdin.flush()
+send('S 300');S={}
+while True:
+ l=p.stdout.readline().strip()
+ if l=='END':break
+ j,*v=map(int,l.split());S[j]=v
+t=time.monotonic();ART=np.column_stack((np.eye(nrow),-np.eye(nrow)))
+for idx,sgn in [(0,1),(0,-1),(4,1),(4,-1)]:
+ c=np.array([sgn*int(i==idx) for i in range(5)])
+ for step in range(150):
+  P=np.array(list(S.values()),dtype=np.int64);F0=features(P);A0=np.column_stack((AE,F0,ART));U0=np.column_stack((UE,np.zeros((len(V),len(P)+2*nrow))))
+  rc=np.r_[c,np.zeros(len(P)),np.full(2*nrow,1000.)]
+  r=linprog(rc,A_ub=U0,b_ub=V,A_eq=A0,b_eq=B,bounds=(0,None),method='highs',options={'time_limit':10})
+  if not r.success:print('LP fail',r.status,r.message);break
+  y=r.eqlin.marginals
+  send('D 128 '+' '.join(map(str,pricecoeff(y))))
+  count=int(p.stdout.readline().split()[1]);best=0;new=0
+  for _ in range(count):
+   l=p.stdout.readline().split();v=float(l[0]);j=int(l[1]);best=max(best,v)
+   if j not in S and v>1e-7:S[j]=list(map(int,l[2:]));new+=1
+  assert p.stdout.readline().strip()=='END'
+  arts=r.x[5+len(P):].sum()
+  if step%5==0:print('objective',E[idx],sgn,'step',step,'cols',len(S),'best',best,'art',arts,'elapsed',time.monotonic()-t,flush=True)
+  if best<=1e-7:
+   assert arts<1e-6
+   scale=10**8;y=np.rint(y*scale).astype(np.int64);v=np.minimum(0,np.rint(r.ineqlin.marginals*scale)).astype(np.int64)
+   send('I '+' '.join(map(str,pricecoeff(y))));line=p.stdout.readline().split();assert line[0]=='MAX'
+   shifts=[max(0,int(x)) for x in line[1:]]
+   for k in range(3):y[k]-=shifts[k]
+   coeff=y@AE+v@UE;delta=max(0,int(np.max(coeff-c*scale)));y[3]-=delta;assert np.all(y@AE+v@UE<=c*scale)
+   send('I '+' '.join(map(str,pricecoeff(y))));line=p.stdout.readline().split();assert all(int(x)<=0 for x in line[1:])
+   lb=Fraction(int(y@B+v@V),scale)
+   print('RESULT',E[idx],sgn,'opt',r.fun,'exact',str(lb),float(lb),'cols',len(S),'elapsed',time.monotonic()-t,flush=True)
+   Path(f'/tmp/a373-hole-full-profile-{mode}-dual-{idx}-{sgn}.json').write_text(json.dumps(dict(y=y.tolist(),v=v.tolist(),scale=scale,objective=idx,sign=sgn,bound=str(lb))))
+   break
+  if new==0:print('no new columns, numerical tolerance',best);break
+ else:print('CAP',idx,sgn)
+send('Q');p.wait()

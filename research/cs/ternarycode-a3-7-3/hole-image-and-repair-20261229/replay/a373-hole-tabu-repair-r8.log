@@ -1,0 +1,14 @@
+new signature pilots 32
+0 8 UNSAT n 2087 kernel 1756 nodes 564053 cache 120000 seconds 4.36202 total 4.4858
+1 8 UNKNOWN n 2087 kernel 1763 nodes 671744 cache 120000 seconds 5.00215 total 5.1422
+2 8 UNSAT n 2087 kernel 1782 nodes 689976 cache 120000 seconds 4.28753 total 4.3941
+3 8 UNKNOWN n 2087 kernel 1799 nodes 692224 cache 120000 seconds 5.02072 total 5.1189
+4 8 UNSAT n 2087 kernel 1768 nodes 440083 cache 120000 seconds 3.38997 total 3.4933
+5 8 UNSAT n 2087 kernel 1793 nodes 568167 cache 120000 seconds 4.27919 total 4.3931
+6 8 UNKNOWN n 2087 kernel 1780 nodes 528384 cache 120000 seconds 5.00046 total 5.1256
+7 8 UNKNOWN n 2087 kernel 1743 nodes 524288 cache 120000 seconds 5.0318 total 5.1284
+8 8 UNKNOWN n 2087 kernel 1786 nodes 516096 cache 120000 seconds 5.04855 total 5.2452
+9 8 UNKNOWN n 2087 kernel 1789 nodes 593920 cache 120000 seconds 5.00497 total 5.1139
+10 8 UNSAT n 2087 kernel 1776 nodes 451906 cache 120000 seconds 4.34434 total 4.4426
+11 8 UNSAT n 2087 kernel 1784 nodes 660685 cache 120000 seconds 4.64125 total 4.7378
+12 8 UNKNOWN n 2087 kernel 1775 nodes 454656 cache 120000 seconds 5.00432 total 5.1577

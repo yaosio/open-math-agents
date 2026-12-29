@@ -1,0 +1,6 @@
+seed 1 exact integer image passes
+seed 1 parity-compatible equal-hole-count tests 100 shell2 mod3 pass 0 rational pass 0 integer-image pass 0
+seed 2 exact integer image passes
+seed 2 parity-compatible equal-hole-count tests 100 shell2 mod3 pass 0 rational pass 0 integer-image pass 0
+seed 3 exact integer image passes
+seed 3 parity-compatible equal-hole-count tests 100 shell2 mod3 pass 0 rational pass 0 integer-image pass 0

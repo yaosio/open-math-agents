@@ -1,0 +1,128 @@
+best parity 2 union 2 steps 1
+near 1 parity 2 union 2 step 1
+near 2 parity 2 union 2 step 151
+near 3 parity 2 union 2 step 2359
+near 4 parity 2 union 2 step 3461
+near 5 parity 2 union 2 step 5748
+near 6 parity 2 union 2 step 6578
+near 7 parity 2 union 2 step 6597
+near 8 parity 2 union 2 step 7816
+near 9 parity 2 union 2 step 8206
+near 10 parity 2 union 2 step 9132
+near 11 parity 2 union 2 step 10063
+near 12 parity 2 union 2 step 11460
+near 13 parity 2 union 2 step 11815
+near 14 parity 2 union 2 step 13241
+near 15 parity 2 union 2 step 14022
+steps 100000 parity 49 union 49 best 2 near 153
+steps 200000 parity 2 union 2 best 2 near 153
+near 16 parity 2 union 2 step 200566
+near 17 parity 2 union 2 step 202134
+near 18 parity 2 union 2 step 203301
+near 19 parity 2 union 2 step 203880
+near 20 parity 2 union 2 step 204006
+near 21 parity 2 union 2 step 205904
+near 22 parity 2 union 2 step 206311
+near 23 parity 2 union 2 step 206558
+near 24 parity 2 union 2 step 211149
+near 25 parity 2 union 2 step 211581
+near 26 parity 2 union 2 step 213541
+near 27 parity 2 union 2 step 218162
+near 28 parity 2 union 2 step 220445
+near 29 parity 2 union 2 step 220833
+near 30 parity 2 union 2 step 223802
+near 31 parity 2 union 2 step 224632
+near 32 parity 2 union 2 step 224755
+steps 300000 parity 42 union 43 best 2 near 1319
+steps 400000 parity 2 union 2 best 2 near 1319
+steps 500000 parity 14 union 15 best 2 near 2668
+steps 600000 parity 6 union 6 best 2 near 4360
+steps 700000 parity 47 union 47 best 2 near 4750
+steps 800000 parity 2 union 2 best 2 near 4750
+steps 900000 parity 11 union 14 best 2 near 6283
+steps 1000000 parity 6 union 6 best 2 near 7571
+steps 1100000 parity 8 union 8 best 2 near 8554
+steps 1200000 parity 2 union 2 best 2 near 9739
+steps 1300000 parity 40 union 44 best 2 near 10629
+steps 1400000 parity 2 union 2 best 2 near 10629
+steps 1500000 parity 18 union 18 best 2 near 11972
+steps 1600000 parity 2 union 2 best 2 near 13026
+steps 1700000 parity 8 union 8 best 2 near 14178
+steps 1800000 parity 2 union 2 best 2 near 14562
+steps 1900000 parity 47 union 50 best 2 near 15252
+steps 2000000 parity 2 union 2 best 2 near 15252
+steps 2100000 parity 6 union 6 best 2 near 16664
+steps 2200000 parity 2 union 2 best 2 near 17231
+steps 2300000 parity 6 union 6 best 2 near 18568
+steps 2400000 parity 2 union 2 best 2 near 19646
+steps 2500000 parity 48 union 54 best 2 near 19737
+steps 2600000 parity 2 union 2 best 2 near 19737
+steps 2700000 parity 15 union 15 best 2 near 21159
+steps 2800000 parity 2 union 2 best 2 near 22192
+steps 2900000 parity 44 union 48 best 2 near 22366
+steps 3000000 parity 2 union 2 best 2 near 22366
+steps 3100000 parity 12 union 13 best 2 near 23690
+steps 3200000 parity 2 union 2 best 2 near 23939
+steps 3300000 parity 50 union 51 best 2 near 24835
+steps 3400000 parity 2 union 2 best 2 near 24835
+steps 3500000 parity 40 union 44 best 2 near 25733
+steps 3600000 parity 2 union 2 best 2 near 25733
+steps 3700000 parity 14 union 15 best 2 near 27189
+steps 3800000 parity 2 union 2 best 2 near 27324
+steps 3900000 parity 16 union 17 best 2 near 28704
+steps 4000000 parity 2 union 2 best 2 near 29320
+steps 4100000 parity 10 union 10 best 2 near 30683
+steps 4200000 parity 2 union 2 best 2 near 30918
+steps 4300000 parity 9 union 9 best 2 near 32322
+steps 4400000 parity 2 union 2 best 2 near 33166
+steps 4500000 parity 41 union 42 best 2 near 34279
+steps 4600000 parity 2 union 2 best 2 near 34279
+steps 4700000 parity 49 union 50 best 2 near 34518
+steps 4800000 parity 2 union 2 best 2 near 34518
+steps 4900000 parity 8 union 9 best 2 near 35953
+steps 5000000 parity 2 union 2 best 2 near 37141
+steps 5100000 parity 45 union 46 best 2 near 37148
+steps 5200000 parity 2 union 2 best 2 near 37148
+steps 5300000 parity 19 union 19 best 2 near 38764
+steps 5400000 parity 2 union 2 best 2 near 39144
+steps 5500000 parity 12 union 14 best 2 near 40605
+steps 5600000 parity 2 union 2 best 2 near 41836
+steps 5700000 parity 16 union 17 best 2 near 42874
+steps 5800000 parity 2 union 2 best 2 near 43516
+steps 5900000 parity 48 union 50 best 2 near 43913
+steps 6000000 parity 2 union 2 best 2 near 43913
+steps 6100000 parity 14 union 15 best 2 near 45373
+steps 6200000 parity 2 union 2 best 2 near 45628
+steps 6300000 parity 17 union 17 best 2 near 47027
+steps 6400000 parity 2 union 2 best 2 near 47716
+steps 6500000 parity 48 union 49 best 2 near 47987
+steps 6600000 parity 2 union 2 best 2 near 47987
+steps 6700000 parity 10 union 10 best 2 near 49337
+steps 6800000 parity 2 union 2 best 2 near 49534
+steps 6900000 parity 49 union 52 best 2 near 49865
+steps 7000000 parity 2 union 2 best 2 near 49865
+steps 7100000 parity 49 union 53 best 2 near 50490
+steps 7200000 parity 2 union 2 best 2 near 50490
+steps 7300000 parity 47 union 54 best 2 near 51137
+steps 7400000 parity 2 union 2 best 2 near 51137
+steps 7500000 parity 34 union 34 best 2 near 51584
+steps 7600000 parity 2 union 2 best 2 near 51584
+steps 7700000 parity 4 union 4 best 2 near 52964
+steps 7800000 parity 5 union 5 best 2 near 54414
+steps 7900000 parity 54 union 54 best 2 near 54611
+steps 8000000 parity 2 union 2 best 2 near 54611
+steps 8100000 parity 14 union 15 best 2 near 55952
+steps 8200000 parity 2 union 2 best 2 near 57130
+steps 8300000 parity 42 union 47 best 2 near 57425
+steps 8400000 parity 2 union 2 best 2 near 57425
+steps 8500000 parity 44 union 47 best 2 near 57849
+steps 8600000 parity 2 union 2 best 2 near 57849
+steps 8700000 parity 6 union 6 best 2 near 59451
+steps 8800000 parity 2 union 2 best 2 near 60674
+steps 8900000 parity 12 union 16 best 2 near 61665
+steps 9000000 parity 2 union 2 best 2 near 61770
+steps 9100000 parity 13 union 13 best 2 near 63201
+steps 9200000 parity 2 union 2 best 2 near 64163
+steps 9300000 parity 6 union 6 best 2 near 65449
+steps 9400000 parity 2 union 2 best 2 near 65482
+END steps 9478102 best parity 2 near 66639 distinct 32
