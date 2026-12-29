@@ -1,0 +1,2 @@
+PΓL obstruction: 14 possible order-four T, each forces a sigma transposition: {'(8, 9)': 1, '(0, 1)': 3, '(6, 7)': 5, '(2, 5)': 3, '(3, 4)': 2}
+No S-invariant perfect set containing sigma; no PΓL-invariant full partition.

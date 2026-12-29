@@ -1,0 +1,19 @@
+--- pgamma ---
+group=1440 anchor=1054327698 centralizer=32 feasible-size overgroups=1 cap=288
+K 0 size 32 anchor orbit rows 1 candidate permutations 0 distinct masks 0 row hist
+--- pgl ---
+group=720 anchor=1054327698 centralizer=16 feasible-size overgroups=1 cap=144
+K 0 size 16 anchor orbit rows 1 candidate permutations 1024 distinct masks 1 row hist 8:1024
+--- psigma ---
+group=720 anchor=1054327698 centralizer=16 feasible-size overgroups=3 cap=144
+K 0 size 16 anchor orbit rows 1 candidate permutations 0 distinct masks 0 row hist
+K 1 size 48 anchor orbit rows 0 (anchor incompatible)
+K 2 size 48 anchor orbit rows 0 (anchor incompatible)
+--- twisted ---
+group=720 anchor=1054327698 centralizer=16 feasible-size overgroups=1 cap=144
+K 0 size 16 anchor orbit rows 1 candidate permutations 0 distinct masks 0 row hist
+--- psl ---
+group=360 anchor=1054327698 centralizer=8 feasible-size overgroups=3 cap=72
+K 0 size 8 anchor orbit rows 1 candidate permutations 16384 distinct masks 1 row hist 8:16384
+K 1 size 24 anchor orbit rows 0 (anchor incompatible)
+K 2 size 24 anchor orbit rows 0 (anchor incompatible)

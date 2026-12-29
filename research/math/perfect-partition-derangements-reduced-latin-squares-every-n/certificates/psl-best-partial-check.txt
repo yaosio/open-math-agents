@@ -1,0 +1,2 @@
+PSL expanded 147969 disjoint perfect sets and 1331721 distinct derangements; orbit size histogram {36: 1, 45: 1, 72: 4, 90: 12, 180: 50, 360: 382}; 5.213s
+PARTIAL ONLY

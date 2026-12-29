@@ -1,0 +1,1 @@
+orbits=3760 derangements=1334961 stabilizer histogram: 1:3676 2:50 4:12 5:20 8:1 10:1

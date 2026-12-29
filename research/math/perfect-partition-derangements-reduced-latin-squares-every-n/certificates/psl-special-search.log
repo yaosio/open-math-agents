@@ -1,0 +1,67 @@
+K canonical first 1 size 4 anchor count 12
+K size 4 candidates 80236
+anchor 74 solved nodes 2 H-orbit ids 74 2915 394
+anchor 82 solved nodes 2 H-orbit ids 82 816 1737
+anchor 547 solved nodes 2 H-orbit ids 547 72 868
+anchor 1013 solved nodes 2 H-orbit ids 1013 2502 3138
+anchor 1078 solved nodes 2 H-orbit ids 1078 2278 1640
+anchor 1238 solved nodes 2 H-orbit ids 1238 2169 3251
+anchor 1297 solved nodes 2 H-orbit ids 1297 2498 2093
+anchor 1469 solved nodes 2 H-orbit ids 1469 559 176
+anchor 1488 solved nodes 2 H-orbit ids 1488 172 1517
+anchor 1493 solved nodes 2 H-orbit ids 1493 2833 3499
+anchor 1494 solved nodes 2 H-orbit ids 1494 819 1860
+anchor 1495 solved nodes 2 H-orbit ids 1495 2271 2766
+K canonical first 3 size 2 anchor count 50
+K size 2 candidates 363200
+anchor 0 solved nodes 4 H-orbit ids 0 1109 2808 1492 397
+anchor 59 solved nodes 4 H-orbit ids 59 1550 3427 2719 2435
+anchor 77 solved nodes 4 H-orbit ids 77 775 935 765 237
+anchor 83 solved nodes 5 H-orbit ids 83 2634 963 2135 3415
+anchor 104 solved nodes 5 H-orbit ids 104 1837 649 1513 102
+anchor 116 solved nodes 4 H-orbit ids 116 3055 810 1387 3183
+anchor 117 solved nodes 5 H-orbit ids 117 3353 1166 2181 1502
+anchor 144 solved nodes 4 H-orbit ids 144 191 2282 3078 2092
+anchor 372 solved nodes 4 H-orbit ids 372 1998 2277 679 662
+anchor 375 solved nodes 4 H-orbit ids 375 1933 2526 779 3501
+anchor 525 solved nodes 4 H-orbit ids 525 1351 1214 1330 548
+anchor 536 solved nodes 4 H-orbit ids 536 2823 1920 1042 2598
+anchor 543 solved nodes 4 H-orbit ids 543 271 2840 3595 2907
+anchor 549 solved nodes 4 H-orbit ids 549 1254 3700 657 2765
+anchor 557 solved nodes 4 H-orbit ids 557 1928 3255 1580 396
+anchor 674 solved nodes 4 H-orbit ids 674 401 789 3270 1821
+anchor 676 solved nodes 5 H-orbit ids 676 1973 1786 1865 2597
+anchor 695 solved nodes 7 H-orbit ids 695 897 658 3654 1453
+anchor 703 solved nodes 5 H-orbit ids 703 1960 1203 1523 2895
+anchor 711 solved nodes 4 H-orbit ids 711 3592 2614 471 3451
+anchor 714 solved nodes 4 H-orbit ids 714 733 3193 3362 3644
+anchor 818 solved nodes 5 H-orbit ids 818 2821 2886 2458 1689
+anchor 872 solved nodes 4 H-orbit ids 872 3161 2657 694 3428
+anchor 875 solved nodes 4 H-orbit ids 875 2242 3470 2818 3611
+anchor 884 solved nodes 4 H-orbit ids 884 1236 2165 645 1814
+anchor 892 solved nodes 4 H-orbit ids 892 1755 1967 2244 351
+anchor 903 solved nodes 4 H-orbit ids 903 1298 2549 1457 3666
+anchor 908 solved nodes 4 H-orbit ids 908 2302 1648 2105 3450
+anchor 973 solved nodes 5 H-orbit ids 973 1324 202 1518 1068
+anchor 994 solved nodes 4 H-orbit ids 994 3706 895 1941 2096
+anchor 997 solved nodes 4 H-orbit ids 997 1194 490 1817 2668
+anchor 1002 solved nodes 4 H-orbit ids 1002 1342 3200 3740 845
+anchor 1010 solved nodes 4 H-orbit ids 1010 2074 2491 2183 1888
+anchor 1018 solved nodes 6 H-orbit ids 1018 2172 2681 41 3541
+anchor 1054 solved nodes 4 H-orbit ids 1054 870 967 2876 193
+anchor 1055 solved nodes 4 H-orbit ids 1055 3664 2151 1688 157
+anchor 1077 solved nodes 4 H-orbit ids 1077 1338 2911 953 3212
+anchor 1082 solved nodes 4 H-orbit ids 1082 3555 530 3449 1339
+anchor 1114 solved nodes 4 H-orbit ids 1114 2793 661 3002 1216
+anchor 1145 solved nodes 4 H-orbit ids 1145 2136 1258 591 1482
+anchor 1146 solved nodes 4 H-orbit ids 1146 429 2605 1575 1954
+anchor 1300 solved nodes 4 H-orbit ids 1300 3247 1516 528 1085
+anchor 1352 solved nodes 4 H-orbit ids 1352 3256 2332 2031 798
+anchor 1354 solved nodes 5 H-orbit ids 1354 1259 3233 3596 1609
+anchor 1378 solved nodes 6 H-orbit ids 1378 2662 2641 3433 3628
+anchor 1380 solved nodes 4 H-orbit ids 1380 1274 546 3430 2574
+anchor 1434 solved nodes 4 H-orbit ids 1434 3227 539 1950 3114
+anchor 1435 solved nodes 4 H-orbit ids 1435 768 1265 2073 785
+anchor 1447 solved nodes 4 H-orbit ids 1447 832 498 1767 3461
+anchor 1448 solved nodes 4 H-orbit ids 1448 2198 1563 466 3228
+remaining 1:3447
