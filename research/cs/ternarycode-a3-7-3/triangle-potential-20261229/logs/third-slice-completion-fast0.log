@@ -1,0 +1,4 @@
+slices 251
+i 0 pairs 0 compat 0 countSkip 0 UBskip 0 tests 0 unknown 0 nodes 0 maxpool 0 secs 7.111e-06
+i 250 pairs 31375 compat 1052 countSkip 0 UBskip 0 tests 1052 unknown 1 nodes 1147351 maxpool 181 secs 2.22962
+END pairs 31375 compat 1052 countSkip 0 UBskip 0 tests 1052 unknown 1 nodes 1147351 maxpool 181 secs 2.22967

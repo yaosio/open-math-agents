@@ -1,0 +1,5 @@
+iteration 0 badCycles 50 cycleCuts 2580 totalCycleCuts 2580 diamond 1 core 19 new 999 total 999 elapsed 0.430089
+iteration 1 badCycles 36 cycleCuts 2292 totalCycleCuts 4872 diamond 1 core 21 new 1001 total 2000 elapsed 32.8767
+iteration 2 badCycles 99 cycleCuts 5266 totalCycleCuts 10138 diamond 1 core 25 new 1001 total 3001 elapsed 48.3441
+iteration 3 badCycles 11 cycleCuts 798 totalCycleCuts 10936 diamond 1 core 23 new 1001 total 4002 elapsed 72.5945
+MASTER status 0 iteration 4 supportCuts 4002 cycleCuts 10936

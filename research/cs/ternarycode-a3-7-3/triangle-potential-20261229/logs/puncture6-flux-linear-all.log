@@ -1,0 +1,23 @@
+base 1000 add 2653 dsu 413 zero 2223 neg 17 unknown 0 positive 0 baseFreeAvg 3.101 maxfree 11 basenodes 4087 sec 0.593219
+base 2000 add 5454 dsu 869 zero 4542 neg 43 unknown 0 positive 0 baseFreeAvg 3.177 maxfree 11 basenodes 8336 sec 1.13632
+base 3000 add 8350 dsu 1218 zero 7065 neg 67 unknown 0 positive 0 baseFreeAvg 3.15333 maxfree 11 basenodes 12407 sec 1.65582
+base 4000 add 10496 dsu 1484 zero 8929 neg 83 unknown 0 positive 0 baseFreeAvg 3.11125 maxfree 11 basenodes 16350 sec 2.2411
+base 5000 add 13510 dsu 2011 zero 11385 neg 114 unknown 0 positive 0 baseFreeAvg 3.0464 maxfree 11 basenodes 20122 sec 2.95994
+base 6000 add 16177 dsu 2394 zero 13647 neg 136 unknown 0 positive 0 baseFreeAvg 3.02417 maxfree 11 basenodes 24011 sec 3.48188
+base 7000 add 19272 dsu 2809 zero 16294 neg 169 unknown 0 positive 0 baseFreeAvg 2.98071 maxfree 11 basenodes 27733 sec 4.21862
+base 8000 add 22432 dsu 3225 zero 19021 neg 186 unknown 0 positive 0 baseFreeAvg 2.96263 maxfree 11 basenodes 31548 sec 4.82811
+base 9000 add 22949 dsu 3390 zero 19373 neg 186 unknown 0 positive 0 baseFreeAvg 3.001 maxfree 11 basenodes 35690 sec 5.06633
+base 10000 add 25648 dsu 3750 zero 21696 neg 202 unknown 0 positive 0 baseFreeAvg 2.9938 maxfree 11 basenodes 39595 sec 5.626
+base 11000 add 27384 dsu 3796 zero 23386 neg 202 unknown 0 positive 0 baseFreeAvg 2.98355 maxfree 11 basenodes 43479 sec 6.15997
+base 12000 add 29536 dsu 4184 zero 25123 neg 229 unknown 0 positive 0 baseFreeAvg 2.97183 maxfree 11 basenodes 47314 sec 6.59616
+base 13000 add 32921 dsu 4747 zero 27899 neg 275 unknown 0 positive 0 baseFreeAvg 2.96254 maxfree 11 basenodes 51157 sec 7.18507
+base 14000 add 34720 dsu 4966 zero 29467 neg 287 unknown 0 positive 0 baseFreeAvg 2.99314 maxfree 11 basenodes 55432 sec 7.59006
+base 15000 add 38180 dsu 5395 zero 32463 neg 322 unknown 0 positive 0 baseFreeAvg 2.9748 maxfree 11 basenodes 59151 sec 8.33032
+base 16000 add 40959 dsu 5774 zero 34840 neg 345 unknown 0 positive 0 baseFreeAvg 2.96669 maxfree 11 basenodes 62973 sec 9.07591
+base 17000 add 40959 dsu 5774 zero 34840 neg 345 unknown 0 positive 0 baseFreeAvg 2.93418 maxfree 11 basenodes 66315 sec 9.30766
+base 18000 add 41153 dsu 5811 zero 34997 neg 345 unknown 0 positive 0 baseFreeAvg 2.90122 maxfree 11 basenodes 69603 sec 9.59576
+base 19000 add 42730 dsu 6235 zero 36150 neg 345 unknown 0 positive 0 baseFreeAvg 2.92642 maxfree 11 basenodes 73845 sec 10.1969
+base 20000 add 45314 dsu 6729 zero 38216 neg 369 unknown 0 positive 0 baseFreeAvg 2.92805 maxfree 11 basenodes 77757 sec 10.8518
+base 21000 add 47769 dsu 6802 zero 40593 neg 374 unknown 0 positive 0 baseFreeAvg 2.92905 maxfree 11 basenodes 81713 sec 11.5423
+base 22000 add 50495 dsu 6841 zero 43280 neg 374 unknown 0 positive 0 baseFreeAvg 2.93318 maxfree 11 basenodes 85752 sec 12.2819
+END base 22832 add 51786 dsu 6869 zero 44543 neg 374 unknown 0 positive 0 baseFreeAvg 2.92948 maxfree 11 basenodes 88943 sec 12.6273

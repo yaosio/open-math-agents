@@ -1,0 +1,17 @@
+slices 3517
+i 0 pairs 0 compat 0 countSkip 0 UBskip 0 tests 0 unknown 0 nodes 0 maxpool 0 secs 6.089e-06
+i 250 pairs 31375 compat 1052 countSkip 0 UBskip 0 tests 1052 unknown 1 nodes 747351 maxpool 181 secs 1.50076
+i 500 pairs 125250 compat 2240 countSkip 0 UBskip 0 tests 2240 unknown 3 nodes 1385188 maxpool 181 secs 2.83486
+i 750 pairs 281625 compat 3475 countSkip 0 UBskip 0 tests 3475 unknown 5 nodes 2366336 maxpool 181 secs 4.9135
+i 1000 pairs 500500 compat 5261 countSkip 0 UBskip 0 tests 5261 unknown 7 nodes 3743128 maxpool 181 secs 7.66899
+i 1250 pairs 781875 compat 5510 countSkip 0 UBskip 0 tests 5510 unknown 15 nodes 4965583 maxpool 181 secs 10.1557
+i 1500 pairs 1125750 compat 5773 countSkip 0 UBskip 0 tests 5769 unknown 18 nodes 5933584 maxpool 181 secs 12.1547
+i 1750 pairs 1532125 compat 6058 countSkip 0 UBskip 0 tests 6047 unknown 23 nodes 7056959 maxpool 181 secs 15.2556
+i 2000 pairs 2001000 compat 6358 countSkip 0 UBskip 0 tests 6338 unknown 27 nodes 8307685 maxpool 181 secs 18.0318
+i 2250 pairs 2532375 compat 6674 countSkip 0 UBskip 0 tests 6647 unknown 31 nodes 9591020 maxpool 181 secs 21.0207
+i 2500 pairs 3126250 compat 6923 countSkip 0 UBskip 0 tests 6896 unknown 34 nodes 10556771 maxpool 181 secs 23.1164
+i 2750 pairs 3782625 compat 7196 countSkip 0 UBskip 0 tests 7168 unknown 36 nodes 11356249 maxpool 181 secs 24.7147
+i 3000 pairs 4501500 compat 7468 countSkip 0 UBskip 0 tests 7438 unknown 40 nodes 12233652 maxpool 181 secs 26.3872
+i 3250 pairs 5282875 compat 7733 countSkip 0 UBskip 0 tests 7703 unknown 45 nodes 13280648 maxpool 181 secs 28.3524
+i 3500 pairs 6126750 compat 7985 countSkip 0 UBskip 0 tests 7955 unknown 48 nodes 14169768 maxpool 181 secs 29.9876
+END pairs 6182886 compat 8002 countSkip 0 UBskip 0 tests 7972 unknown 48 nodes 14207889 maxpool 181 secs 30.076

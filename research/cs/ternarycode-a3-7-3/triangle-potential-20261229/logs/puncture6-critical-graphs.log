@@ -1,0 +1,13 @@
+critical graphs 4 count 1
+k 4 graph 63 normalized embeddings 112 nodes 130 stabilizer reps 2 orbit masks 56
+critical graphs 5 count 0
+critical graphs 6 count 1
+k 6 graph 7071 normalized embeddings 1344 nodes 2466 stabilizer reps 7 orbit masks 672
+critical graphs 7 count 7
+k 7 graph 122616 normalized embeddings 0 nodes 1081 stabilizer reps 0 orbit masks 0
+k 7 graph 378106 normalized embeddings 3648 nodes 11506 stabilizer reps 19 orbit masks 1824
+k 7 graph 378358 normalized embeddings 0 nodes 162 stabilizer reps 0 orbit masks 0
+k 7 graph 380278 normalized embeddings 1728 nodes 4674 stabilizer reps 15 orbit masks 1728
+k 7 graph 380410 normalized embeddings 0 nodes 162 stabilizer reps 0 orbit masks 0
+k 7 graph 384697 normalized embeddings 1248 nodes 2946 stabilizer reps 10 orbit masks 1248
+k 7 graph 454524 normalized embeddings 0 nodes 162 stabilizer reps 0 orbit masks 0
