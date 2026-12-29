@@ -1,0 +1,30 @@
+{
+  "eight-anchor-1.json": {
+    "bytes": 529811,
+    "sha256": "1f4541eff2d8ef5fdb49ba3be4855d14584391212ab56d3b46ed7cbd1503c2cd"
+  },
+  "eight-anchor-0.json": {
+    "bytes": 787236,
+    "sha256": "6e0756ed48190d45f6396ded52ae5ca1b88427fd974746ba91919f89b30f103c"
+  },
+  "eight-anchor-block-1.txt": {
+    "bytes": 349070,
+    "sha256": "f6740c6e0f51f235a24f36815026ad6967c5cbe04dafc46ea2e1b467f21b6ed3"
+  },
+  "eight-anchor-block-1-polynomials-verify.txt": {
+    "bytes": 3146191,
+    "sha256": "a205e185aaf398cf78e59cf3989bbb031675f24c4051e39265fcaefff0ae7bce"
+  },
+  "five-anchor-block-1.txt": {
+    "bytes": 512,
+    "sha256": "46d720316162030dbac1dc8589eec4a8a29dd85edd90e212f3eab1869a9bf6cc"
+  },
+  "five-anchor-block-0.txt": {
+    "bytes": 650,
+    "sha256": "69d4e50940d0c2283632b20ef5b5f18585fc7d3b08a51351e1addb61cd1ae6a0"
+  },
+  "five-anchor-patterns.json": {
+    "bytes": 1031,
+    "sha256": "cb8d05cdca5e9cc3e5f5e4c26b424b14ebb68f12ea94812ba546448ee80a8c68"
+  }
+}

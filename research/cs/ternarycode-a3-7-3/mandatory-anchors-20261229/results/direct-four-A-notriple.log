@@ -1,0 +1,7 @@
+dual coefficients [Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)] exact E3 bound 179900/243 740.3292181069959 integer lower 741
+['0000000', '1110000', '1201000', '2100100'] eligible non-anchor 1849
+['0000000', '1210000', '2120000', '1101000'] eligible non-anchor 1849
+mode A True words 1853 vars 341539 clauses 1728661
+orbseed-1.txt 15 0 20.004306777998863
+orbseed-2.txt 0 0 22.25080049999815
+orbseed-3.txt 0 0 20.007705227999395

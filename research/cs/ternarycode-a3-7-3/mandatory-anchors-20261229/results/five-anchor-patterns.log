@@ -1,0 +1,6 @@
+['0000000', '1110000', '1201000', '1022000', '1000110'] triangle True orbit 60 eligible 1777 no-triple eligible 1773
+['0000000', '1110000', '1201000', '1020100', '1002200'] triangle False orbit 45 eligible 1782 no-triple eligible 1778
+['0000000', '1110000', '1201000', '1020100', '1002010'] triangle False orbit 360 eligible 1780 no-triple eligible 1776
+['0000000', '1110000', '1201000', '1020100', '1000011'] triangle False orbit 180 eligible 1777 no-triple eligible 1773
+['0000000', '1110000', '1201000', '1000110', '1000201'] triangle False orbit 90 eligible 1778 no-triple eligible 1772
+four→five raw factor unrestricted 317.0681453653125 no-triple 246.84251038541288
