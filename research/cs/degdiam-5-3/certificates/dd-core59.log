@@ -1,0 +1,10 @@
+n 77 free regions [] edge vars 1035 missing base pairs 1579 path vars 110376 clauses 243875 build 1.2522775619872846
+decision 77 [] dropped (0,) False seconds 94.23816590799834 {'restarts': 4368, 'conflicts': 97428, 'decisions': 325795, 'propagations': 536156480}
+n 77 free regions [] edge vars 1017 missing base pairs 1574 path vars 107532 clauses 237829 build 1.340292605003924
+decision 77 [] dropped (12,) False seconds 29.616942902008304 {'restarts': 1398, 'conflicts': 32419, 'decisions': 128340, 'propagations': 166062166}
+n 77 free regions [] edge vars 1017 missing base pairs 1591 path vars 108126 clauses 239099 build 1.2807761510048294
+decision 77 [] dropped (24,) False seconds 40.27768981100235 {'restarts': 1571, 'conflicts': 48294, 'decisions': 165070, 'propagations': 258307900}
+n 77 free regions [] edge vars 1017 missing base pairs 1567 path vars 107442 clauses 237643 build 1.2415608989977045
+decision 77 [] dropped (36,) False seconds 23.41819194900745 {'restarts': 1105, 'conflicts': 28213, 'decisions': 99284, 'propagations': 126465631}
+n 77 free regions [] edge vars 1017 missing base pairs 1567 path vars 107442 clauses 237643 build 1.2226074210047955
+decision 77 [] dropped (48,) False seconds 29.84283593299915 {'restarts': 1638, 'conflicts': 36657, 'decisions': 142621, 'propagations': 165659860}

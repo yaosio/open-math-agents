@@ -1,0 +1,16 @@
+n 77 free regions [0] edge vars 172 missing base pairs 679 path vars 6699 clauses 16725 build 0.05580891598947346
+decision 77 [0] False seconds 0.4051843899942469 {'restarts': 166, 'conflicts': 4303, 'decisions': 9046, 'propagations': 4547189}
+n 77 free regions [1] edge vars 184 missing base pairs 691 path vars 8049 clauses 19695 build 0.04504329900373705
+decision 77 [1] False seconds 1.1318283830041764 {'restarts': 210, 'conflicts': 8513, 'decisions': 14475, 'propagations': 11545706}
+n 77 free regions [2] edge vars 172 missing base pairs 682 path vars 6936 clauses 17184 build 0.06378919300914276
+decision 77 [2] False seconds 0.4758301069959998 {'restarts': 86, 'conflicts': 3140, 'decisions': 5871, 'propagations': 4449530}
+n 77 free regions [3] edge vars 172 missing base pairs 682 path vars 6972 clauses 17256 build 0.05982568601029925
+decision 77 [3] False seconds 0.4646947230066871 {'restarts': 47, 'conflicts': 3168, 'decisions': 5753, 'propagations': 4244820}
+n 78 free regions [0] edge vars 189 missing base pairs 756 path vars 7950 clauses 19575 build 0.0973645970079815
+decision 78 [0] False seconds 0.573845540988259 {'restarts': 118, 'conflicts': 2985, 'decisions': 6629, 'propagations': 4568351}
+n 78 free regions [1] edge vars 201 missing base pairs 768 path vars 9312 clauses 22569 build 0.07636687299236655
+decision 78 [1] False seconds 1.110968707012944 {'restarts': 119, 'conflicts': 5194, 'decisions': 9443, 'propagations': 8023504}
+n 78 free regions [2] edge vars 189 missing base pairs 759 path vars 8076 clauses 19812 build 0.0655663369980175
+decision 78 [2] False seconds 0.16280257698963396 {'restarts': 69, 'conflicts': 1460, 'decisions': 3460, 'propagations': 1641688}
+n 78 free regions [3] edge vars 189 missing base pairs 759 path vars 8136 clauses 19932 build 0.07368030199722853
+decision 78 [3] False seconds 0.12122842100507114 {'restarts': 10, 'conflicts': 783, 'decisions': 1198, 'propagations': 976716}

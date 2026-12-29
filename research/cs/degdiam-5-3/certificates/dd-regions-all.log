@@ -1,0 +1,4 @@
+n 77 free regions [0, 1, 2, 3] edge vars 292 missing base pairs 1504 path vars 24366 clauses 57381 build 0.21049504599068314
+decision 77 [0, 1, 2, 3] False seconds 0.17552266499842517 {'restarts': 25, 'conflicts': 356, 'decisions': 666, 'propagations': 1157046}
+n 78 free regions [0, 1, 2, 3] edge vars 309 missing base pairs 1581 path vars 27090 clauses 63362 build 0.23237180900468957
+decision 78 [0, 1, 2, 3] False seconds 0.20342005700513255 {'restarts': 43, 'conflicts': 425, 'decisions': 1202, 'propagations': 1462834}

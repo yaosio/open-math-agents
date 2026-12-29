@@ -1,0 +1,13 @@
+candidate bin sizes {4: 9, 5: 96, 3: 4} valid 109 rejected 1925247 seconds 1.1880163550085854
+Independent set-based replay all <=4 candidate groups: 0.6003272360103438
+Exact 13-bin partition forced for n>=74; any size-5 bin incompatible with a pure hub.
+n 77 core 60 outer vars 136 missing base pairs 403 forced outer 0 term vars 20475 clauses 61595 build seconds 0.5116472359950421 DNF size histogram Counter({16: 252, 226: 91, 5: 60})
+rigid core 77 False time 0.2950090610102052
+n 78 core 60 outer vars 153 missing base pairs 480 forced outer 0 term vars 27648 clauses 83046 build seconds 0.6734871310036397 DNF size histogram Counter({17: 300, 257: 108, 5: 72})
+rigid core 78 False time 0.3766378169966629
+n 79 core 60 outer vars 171 missing base pairs 558 forced outer 0 term vars 36414 clauses 109248 build seconds 1.088433406999684 DNF size histogram Counter({18: 348, 290: 126, 5: 84})
+rigid core 79 False time 0.2471160060085822
+n 80 core 60 outer vars 190 missing base pairs 637 forced outer 0 term vars 46980 clauses 140819 build seconds 1.6770476900128415 DNF size histogram Counter({19: 396, 325: 145, 5: 96})
+rigid core 80 False time 0.6619444639945868
+n 81 core 60 outer vars 210 missing base pairs 717 forced outer 0 term vars 59565 clauses 178413 build seconds 2.0181343870062847 DNF size histogram Counter({20: 444, 362: 165, 5: 108})
+rigid core 81 False time 0.37524870499328244

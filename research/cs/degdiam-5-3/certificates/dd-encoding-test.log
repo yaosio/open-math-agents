@@ -1,0 +1,33 @@
+n 77 free regions [] edge vars 136 missing base pairs 397 path vars 20475 clauses 61820 build 0.24091361100727227
+n 77 free regions [] edge vars 136 missing base pairs 397 path vars 3405 clauses 8706 build 0.019815178005956113
+n 77 free regions [0] edge vars 172 missing base pairs 673 path vars 28359 clauses 86156 build 0.3518361689930316
+n 77 free regions [0] edge vars 172 missing base pairs 673 path vars 6681 clauses 16938 build 0.14715854400128592
+n 77 free regions [1] edge vars 184 missing base pairs 685 path vars 36615 clauses 110732 build 0.3703307530086022
+n 77 free regions [1] edge vars 184 missing base pairs 685 path vars 8049 clauses 19956 build 0.04589452099753544
+n 77 free regions [2] edge vars 172 missing base pairs 676 path vars 29934 clauses 90731 build 0.3964158659946406
+n 77 free regions [2] edge vars 172 missing base pairs 676 path vars 6936 clauses 17433 build 0.06035375699866563
+n 77 free regions [3] edge vars 172 missing base pairs 676 path vars 29934 clauses 90731 build 0.4605114869918907
+n 77 free regions [3] edge vars 172 missing base pairs 676 path vars 6972 clauses 17505 build 0.07313543600321282
+n 77 free regions [0, 1] edge vars 220 missing base pairs 949 path vars 47259 clauses 143144 build 0.823520580001059
+n 77 free regions [0, 1] edge vars 220 missing base pairs 949 path vars 12465 clauses 30396 build 0.09866135299671441
+n 77 free regions [0, 2, 3] edge vars 244 missing base pairs 1246 path vars 56988 clauses 172397 build 0.7300284130033106
+n 77 free regions [0, 2, 3] edge vars 244 missing base pairs 1246 path vars 17796 clauses 42489 build 0.1254659010010073
+n 77 free regions [0, 1, 2, 3] edge vars 292 missing base pairs 1498 path vars 83112 clauses 250745 build 1.3205512709973846
+n 77 free regions [0, 1, 2, 3] edge vars 292 missing base pairs 1498 path vars 24348 clauses 57339 build 0.16773969201312866
+n 78 free regions [] edge vars 153 missing base pairs 472 path vars 27648 clauses 83346 build 0.573833457994624
+n 78 free regions [] edge vars 153 missing base pairs 472 path vars 4176 clauses 10635 build 0.04455316800158471
+n 78 free regions [0] edge vars 189 missing base pairs 748 path vars 36768 clauses 111366 build 0.43318625300889835
+n 78 free regions [0] edge vars 189 missing base pairs 748 path vars 7926 clauses 19851 build 0.16611779200320598
+n 78 free regions [1] edge vars 201 missing base pairs 760 path vars 45848 clauses 138378 build 0.5524232299940195
+n 78 free regions [1] edge vars 201 missing base pairs 760 path vars 9256 clauses 22793 build 0.05715206899913028
+n 78 free regions [2] edge vars 189 missing base pairs 751 path vars 38550 clauses 116553 build 0.36805231199832633
+n 78 free regions [2] edge vars 189 missing base pairs 751 path vars 8064 clauses 20112 build 0.05588137100858148
+n 78 free regions [3] edge vars 189 missing base pairs 751 path vars 38550 clauses 116553 build 0.488145274008275
+n 78 free regions [3] edge vars 189 missing base pairs 751 path vars 8124 clauses 20232 build 0.057994924995000474
+n 78 free regions [0, 1] edge vars 237 missing base pairs 1024 path vars 57712 clauses 174438 build 0.887974953991943
+n 78 free regions [0, 1] edge vars 237 missing base pairs 1024 path vars 14166 clauses 34257 build 0.1067839070019545
+n 78 free regions [0, 2, 3] edge vars 261 missing base pairs 1321 path vars 68796 clauses 207747 build 1.3185076090012444
+n 78 free regions [0, 2, 3] edge vars 261 missing base pairs 1321 path vars 19962 clauses 47316 build 0.34121307100576814
+n 78 free regions [0, 1, 2, 3] edge vars 309 missing base pairs 1573 path vars 96932 clauses 292107 build 1.8720461199991405
+n 78 free regions [0, 1, 2, 3] edge vars 309 missing base pairs 1573 path vars 27010 clauses 63194 build 0.14383910600736272
+All 32 known-near-miss positive controls passed, including canonical relabeling.
