@@ -1,0 +1,62 @@
+orbseed-1.txt anchor degree 20 20 admissible adds 51
+orbseed-1.txt anchor degree 20 20 admissible adds 51
+orbseed-2.txt anchor degree 19 19 admissible adds 52
+orbseed-2.txt anchor degree 19 19 admissible adds 69
+orbseed-3.txt anchor degree 19 19 admissible adds 85
+orbseed-3.txt anchor degree 19 19 admissible adds 91
+neutral-0-1.txt anchor degree 20 20 admissible adds 72
+neutral-0-1.txt anchor degree 20 20 admissible adds 73
+neutral-0-10.txt anchor degree 20 20 admissible adds 81
+neutral-0-10.txt anchor degree 20 20 admissible adds 77
+neutral-0-11.txt anchor degree 20 20 admissible adds 85
+neutral-0-11.txt anchor degree 20 20 admissible adds 56
+neutral-0-12.txt anchor degree 20 20 admissible adds 59
+neutral-0-12.txt anchor degree 20 20 admissible adds 59
+neutral-0-13.txt anchor degree 20 20 admissible adds 59
+neutral-0-13.txt anchor degree 20 20 admissible adds 83
+neutral-0-14.txt anchor degree 20 20 admissible adds 77
+neutral-0-14.txt anchor degree 20 20 admissible adds 77
+neutral-0-15.txt anchor degree 21 21 admissible adds 60
+neutral-0-15.txt anchor degree 21 21 admissible adds 56
+neutral-0-16.txt anchor degree 20 20 admissible adds 53
+neutral-0-16.txt anchor degree 20 20 admissible adds 60
+neutral-0-17.txt anchor degree 20 20 admissible adds 54
+neutral-0-17.txt anchor degree 20 20 admissible adds 61
+neutral-0-18.txt anchor degree 19 19 admissible adds 59
+neutral-0-18.txt anchor degree 19 19 admissible adds 59
+neutral-0-19.txt anchor degree 20 20 admissible adds 82
+neutral-0-19.txt anchor degree 20 20 admissible adds 56
+neutral-0-2.txt anchor degree 21 21 admissible adds 58
+neutral-0-2.txt anchor degree 21 21 admissible adds 58
+total distinct seed patterns 30 admissible category adds 1973
+0 orbseed-1.txt options 51 VERIFIED seconds 1.296
+1 orbseed-1.txt options 51 VERIFIED seconds 1.017
+2 orbseed-2.txt options 52 VERIFIED seconds 0.866
+3 orbseed-2.txt options 69 VERIFIED seconds 0.772
+4 orbseed-3.txt options 85 VERIFIED seconds 0.669
+5 orbseed-3.txt options 91 VERIFIED seconds 0.823
+6 neutral-0-1.txt options 72 VERIFIED seconds 0.804
+7 neutral-0-1.txt options 73 VERIFIED seconds 0.646
+8 neutral-0-10.txt options 81 VERIFIED seconds 0.512
+9 neutral-0-10.txt options 77 VERIFIED seconds 0.899
+10 neutral-0-11.txt options 85 VERIFIED seconds 0.771
+11 neutral-0-11.txt options 56 VERIFIED seconds 1.889
+12 neutral-0-12.txt options 59 VERIFIED seconds 1.359
+13 neutral-0-12.txt options 59 VERIFIED seconds 1.015
+14 neutral-0-13.txt options 59 VERIFIED seconds 0.937
+15 neutral-0-13.txt options 83 VERIFIED seconds 0.933
+16 neutral-0-14.txt options 77 VERIFIED seconds 0.801
+17 neutral-0-14.txt options 77 VERIFIED seconds 0.803
+18 neutral-0-15.txt options 60 VERIFIED seconds 1.117
+19 neutral-0-15.txt options 56 VERIFIED seconds 0.945
+20 neutral-0-16.txt options 53 VERIFIED seconds 0.719
+21 neutral-0-16.txt options 60 VERIFIED seconds 0.962
+22 neutral-0-17.txt options 54 VERIFIED seconds 1.743
+23 neutral-0-17.txt options 61 VERIFIED seconds 1.054
+24 neutral-0-18.txt options 59 VERIFIED seconds 0.789
+25 neutral-0-18.txt options 59 VERIFIED seconds 0.477
+26 neutral-0-19.txt options 82 VERIFIED seconds 0.756
+27 neutral-0-19.txt options 56 VERIFIED seconds 1.743
+28 neutral-0-2.txt options 58 VERIFIED seconds 1.139
+29 neutral-0-2.txt options 58 VERIFIED seconds 0.894
+sign refutations 1973 of 1973 via 30 grouped instances
