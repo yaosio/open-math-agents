@@ -3,7 +3,8 @@ import StatementMirror
 namespace PrismCycle
 open SimpleGraph
 open OMA.S_opg_decomposing_the_prism_of_a_3_connected_cubic_planar_graphs_in_hamilton_cycles
--- Reused from @justinehler, merged LTS reduction PR 376017, Part 1.
+-- Credit: @justinehler (merged LTS reduction PR 376017, Part 1).
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.R2.H1.R1.lean
 private lemma card_filter_eq_of_dec {α : Type*} (s : Finset α) (p : α → Prop)
     (i₁ i₂ : DecidablePred p) :
     (@Finset.filter _ p i₁ s).card = (@Finset.filter _ p i₂ s).card :=

@@ -147,14 +147,8 @@ variable {n : ℕ} {V : Type*} (G₀ : SimpleGraph (Fin n)) (G : SimpleGraph V)
   (u₁ v₁ u₂ v₂ : Fin n) (e : (Fin n ⊕ Fin 4) ≃ V)
   (h11 : u₁ ≠ v₁) (h22 : u₂ ≠ v₂) (h12 : u₁ ≠ u₂) (h13 : u₁ ≠ v₂) (h21 : v₁ ≠ u₂) (h23 : v₁ ≠ v₂)
 
-local notation "ii" => oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23
-local notation "jj" => oldEmb e
-local notation "kk" => localEmb e ii
-local notation "mm" => newEmb e
-local notation "P" => G₀ □ (⊤ : SimpleGraph (Fin 2))
-local notation "Q" => G □ (⊤ : SimpleGraph (Fin 2))
 
-lemma mapped_match (p q : P0Type n) : (match0.map ii).Adj p q ↔
+lemma mapped_match (p q : P0Type n) : (match0.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)).Adj p q ↔
     p.2 = q.2 ∧ (s(p.1,q.1) = s(u₁,v₁) ∨ s(p.1,q.1) = s(u₂,v₂)) := by
   rw [SimpleGraph.map_adj]
   constructor
@@ -180,13 +174,13 @@ lemma mapped_match (p q : P0Type n) : (match0.map ii).Adj p q ↔
       · exact ⟨2,3,by decide,rfl,rfl⟩
       · exact ⟨6,7,by decide,rfl,rfl⟩
 
-lemma mapped_rungs (p q : P0Type n) : (rungGraph.map ii).Adj p q → p.1 = q.1 ∧ p.2 ≠ q.2 := by
+lemma mapped_rungs (p q : P0Type n) : (rungGraph.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)).Adj p q → p.1 = q.1 ∧ p.2 ≠ q.2 := by
   intro h
-  obtain ⟨x,y,hxy,rfl,rfl⟩ := (SimpleGraph.map_adj ii rungGraph p q).1 h
+  obtain ⟨x,y,hxy,rfl,rfl⟩ := (SimpleGraph.map_adj (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23) rungGraph p q).1 h
   rcases (rung_cases' x y).1 hxy with h | h | h | h | h | h | h | h <;>
     rcases h with ⟨rfl,rfl⟩ <;> simp [oldPort,ports]
 
-lemma local_le_prism (he₁ : G₀.Adj u₁ v₁) (he₂ : G₀.Adj u₂ v₂) : oldBase.map ii ≤ P := by
+lemma local_le_prism (he₁ : G₀.Adj u₁ v₁) (he₂ : G₀.Adj u₂ v₂) : oldBase.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23) ≤ (G₀ □ (⊤ : SimpleGraph (Fin 2))) := by
   rw [base_union,PrismChooseAlt.map_sup_graph]
   intro p q h
   rcases h with h|h
@@ -198,7 +192,7 @@ lemma local_le_prism (he₁ : G₀.Adj u₁ v₁) (he₂ : G₀.Adj u₂ v₂) :
   · exact Or.inr ((mapped_rungs u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23 p q h).symm)
 
 lemma oldold (hadj : ∀ a b, G.Adj (e a) (e b) ↔ ExpAdj G₀ u₁ v₁ u₂ v₂ a b)
-    (p q : P0Type n) : (Q).Adj (jj p) (jj q) ↔ (P).Adj p q ∧ ¬ (match0.map ii).Adj p q := by
+    (p q : P0Type n) : ((G □ (⊤ : SimpleGraph (Fin 2)))).Adj ((oldEmb e) p) ((oldEmb e) q) ↔ ((G₀ □ (⊤ : SimpleGraph (Fin 2)))).Adj p q ∧ ¬ (match0.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)).Adj p q := by
   rw [mapped_match u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23 p q]
   change (G.Adj (e (Sum.inl p.1)) (e (Sum.inl q.1)) ∧ p.2 = q.2 ∨
       p.2 ≠ q.2 ∧ e (Sum.inl p.1) = e (Sum.inl q.1)) ↔ _
@@ -207,7 +201,7 @@ lemma oldold (hadj : ∀ a b, G.Adj (e a) (e b) ↔ ExpAdj G₀ u₁ v₁ u₂ v
   tauto
 
 lemma oldnew (hadj : ∀ a b, G.Adj (e a) (e b) ↔ ExpAdj G₀ u₁ v₁ u₂ v₂ a b)
-    (p : P0Type n) (x : Fin 8) : (Q).Adj (jj p) (mm x) ↔ ii x = p := by
+    (p : P0Type n) (x : Fin 8) : ((G □ (⊤ : SimpleGraph (Fin 2)))).Adj ((oldEmb e) p) ((newEmb e) x) ↔ (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23) x = p := by
   rcases p with ⟨v,l⟩
   change (G.Adj (e (Sum.inl v)) (e (Sum.inr (sqPorts x).1)) ∧ l = (sqPorts x).2 ∨
       l ≠ (sqPorts x).2 ∧ e (Sum.inl v) = e (Sum.inr (sqPorts x).1)) ↔ ports u₁ v₁ u₂ v₂ x = (v,l)
@@ -218,7 +212,7 @@ lemma oldnew (hadj : ∀ a b, G.Adj (e a) (e b) ↔ ExpAdj G₀ u₁ v₁ u₂ v
 set_option maxHeartbeats 4000000 in
 set_option maxRecDepth 8192 in
 lemma newnew (hadj : ∀ a b, G.Adj (e a) (e b) ↔ ExpAdj G₀ u₁ v₁ u₂ v₂ a b)
-    (x y : Fin 8) : (Q).Adj (mm x) (mm y) ↔ squareGraph.Adj x y := by
+    (x y : Fin 8) : ((G □ (⊤ : SimpleGraph (Fin 2)))).Adj ((newEmb e) x) ((newEmb e) y) ↔ squareGraph.Adj x y := by
   change (G.Adj (e (Sum.inr (sqPorts x).1)) (e (Sum.inr (sqPorts y).1)) ∧ (sqPorts x).2 = (sqPorts y).2 ∨
     (sqPorts x).2 ≠ (sqPorts y).2 ∧ e (Sum.inr (sqPorts x).1) = e (Sum.inr (sqPorts y).1)) ↔ _
   rw [hadj]
@@ -231,35 +225,35 @@ lemma newnew (hadj : ∀ a b, G.Adj (e a) (e b) ↔ ExpAdj G₀ u₁ v₁ u₂ v
   have h := hn x y
   tauto
 
-lemma exterior_ne_new (A : SimpleGraph (P0Type n)) (w : V × Fin 2) (x : Fin 8) : ¬ (A.map jj).Adj w (mm x) := by
+lemma exterior_ne_new (A : SimpleGraph (P0Type n)) (w : V × Fin 2) (x : Fin 8) : ¬ (A.map (oldEmb e)).Adj w ((newEmb e) x) := by
   intro h
-  obtain ⟨a,b,hab,ha,hb⟩ := (SimpleGraph.map_adj jj A w (mm x)).1 h
+  obtain ⟨a,b,hab,ha,hb⟩ := (SimpleGraph.map_adj (oldEmb e) A w ((newEmb e) x)).1 h
   exact old_new_ne e b x hb
 
 lemma new_graph_eq (hadj : ∀ a b, G.Adj (e a) (e b) ↔ ExpAdj G₀ u₁ v₁ u₂ v₂ a b)
-    (hle : oldBase.map ii ≤ P) : (P \ oldBase.map ii).map jj ⊔ longBase.map kk = Q := by
+    (hle : oldBase.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23) ≤ (G₀ □ (⊤ : SimpleGraph (Fin 2)))) : ((G₀ □ (⊤ : SimpleGraph (Fin 2))) \ oldBase.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)).map (oldEmb e) ⊔ longBase.map (localEmb e (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)) = (G □ (⊤ : SimpleGraph (Fin 2))) := by
   ext u v
   rcases cover_emb e u with ⟨p,rfl⟩ | ⟨x,rfl⟩ <;> rcases cover_emb e v with ⟨q,rfl⟩ | ⟨y,rfl⟩
-  · rw [SimpleGraph.sup_adj,SimpleGraph.map_adj_apply,map_long_old e ii p q,
+  · rw [SimpleGraph.sup_adj,SimpleGraph.map_adj_apply,map_long_old e (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23) p q,
         oldold G₀ G u₁ v₁ u₂ v₂ e h11 h22 h12 h13 h21 h23 hadj p q]
     rw [base_union,PrismChooseAlt.map_sup_graph]
-    change ((P).Adj p q ∧ ¬((match0.map ii).Adj p q ∨ (rungGraph.map ii).Adj p q)) ∨ (rungGraph.map ii).Adj p q ↔ (P).Adj p q ∧ ¬(match0.map ii).Adj p q
-    have hsub : (rungGraph.map ii).Adj p q → (P).Adj p q := fun h => Or.inr ((mapped_rungs u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23 p q h).symm)
-    have hnot : (match0.map ii).Adj p q → ¬(rungGraph.map ii).Adj p q := by
+    change (((G₀ □ (⊤ : SimpleGraph (Fin 2)))).Adj p q ∧ ¬((match0.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)).Adj p q ∨ (rungGraph.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)).Adj p q)) ∨ (rungGraph.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)).Adj p q ↔ ((G₀ □ (⊤ : SimpleGraph (Fin 2)))).Adj p q ∧ ¬(match0.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)).Adj p q
+    have hsub : (rungGraph.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)).Adj p q → ((G₀ □ (⊤ : SimpleGraph (Fin 2)))).Adj p q := fun h => Or.inr ((mapped_rungs u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23 p q h).symm)
+    have hnot : (match0.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)).Adj p q → ¬(rungGraph.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)).Adj p q := by
       intro h h'; exact (mapped_rungs u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23 p q h').2 ((mapped_match u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23 p q).1 h).1
     tauto
-  · rw [SimpleGraph.sup_adj,map_long_mix e ii p y,oldnew G₀ G u₁ v₁ u₂ v₂ e h11 h22 h12 h13 h21 h23 hadj p y]
-    simp [exterior_ne_new e (P \ oldBase.map ii) (jj p) y]
-  · rw [SimpleGraph.adj_comm (G := (P \ oldBase.map ii).map jj ⊔ longBase.map kk),SimpleGraph.adj_comm (G := Q)]
-    rw [SimpleGraph.sup_adj,map_long_mix e ii q x,oldnew G₀ G u₁ v₁ u₂ v₂ e h11 h22 h12 h13 h21 h23 hadj q x]
-    simp [exterior_ne_new e (P \ oldBase.map ii) (jj q) x]
-  · rw [SimpleGraph.sup_adj,map_long_new e ii x y,newnew G₀ G u₁ v₁ u₂ v₂ e hadj x y]
-    simp [exterior_ne_new e (P \ oldBase.map ii) (mm x) y]
+  · rw [SimpleGraph.sup_adj,map_long_mix e (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23) p y,oldnew G₀ G u₁ v₁ u₂ v₂ e h11 h22 h12 h13 h21 h23 hadj p y]
+    simp [exterior_ne_new e ((G₀ □ (⊤ : SimpleGraph (Fin 2))) \ oldBase.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)) ((oldEmb e) p) y]
+  · rw [SimpleGraph.adj_comm (G := ((G₀ □ (⊤ : SimpleGraph (Fin 2))) \ oldBase.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)).map (oldEmb e) ⊔ longBase.map (localEmb e (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23))),SimpleGraph.adj_comm (G := (G □ (⊤ : SimpleGraph (Fin 2))))]
+    rw [SimpleGraph.sup_adj,map_long_mix e (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23) q x,oldnew G₀ G u₁ v₁ u₂ v₂ e h11 h22 h12 h13 h21 h23 hadj q x]
+    simp [exterior_ne_new e ((G₀ □ (⊤ : SimpleGraph (Fin 2))) \ oldBase.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)) ((oldEmb e) q) x]
+  · rw [SimpleGraph.sup_adj,map_long_new e (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23) x y,newnew G₀ G u₁ v₁ u₂ v₂ e hadj x y]
+    simp [exterior_ne_new e ((G₀ □ (⊤ : SimpleGraph (Fin 2))) \ oldBase.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)) ((newEmb e) x) y]
 
-lemma exterior_separate (u v : V × Fin 2) : ¬ (((P \ oldBase.map ii).map jj).Adj u v ∧ (longBase.map kk).Adj u v) := by
+lemma exterior_separate (u v : V × Fin 2) : ¬ ((((G₀ □ (⊤ : SimpleGraph (Fin 2))) \ oldBase.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)).map (oldEmb e)).Adj u v ∧ (longBase.map (localEmb e (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23))).Adj u v) := by
   rintro ⟨ha,hb⟩
-  obtain ⟨p,q,hpq,rfl,rfl⟩ := (SimpleGraph.map_adj jj (P \ oldBase.map ii) u v).1 ha
-  have h := (map_long_old e ii p q).1 hb
+  obtain ⟨p,q,hpq,rfl,rfl⟩ := (SimpleGraph.map_adj (oldEmb e) ((G₀ □ (⊤ : SimpleGraph (Fin 2))) \ oldBase.map (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23)) u v).1 ha
+  have h := (map_long_old e (oldPort u₁ v₁ u₂ v₂ h11 h22 h12 h13 h21 h23) p q).1 hb
   apply hpq.2
   rw [base_union,PrismChooseAlt.map_sup_graph]
   exact Or.inr h
