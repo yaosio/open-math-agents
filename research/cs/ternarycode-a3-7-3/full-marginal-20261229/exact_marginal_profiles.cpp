@@ -1,0 +1,35 @@
+// Fast exact integer marginal-profile filter (no SAT optimizer).
+// Matches joint_quadratic_marginal_mod27_sym.py; optional stronger F6 gap.
+#include<bits/stdc++.h>
+using namespace std;
+struct O{int r,g,f,z;bool operator<(const O&b)const{return tie(r,g,f,z)<tie(b.r,b.g,b.f,b.z);}};
+using Key=pair<int,int>;using Table=map<Key,vector<O>>;
+vector<array<uint8_t,3>>T(14348907,{255,255,255});int pw[15],Eidx[7][7];vector<Key>E;vector<array<int,3>>tri,te;vector<int>inc[21];vector<pair<int,int>>links[21];vector<int>se[7];int gap=78;
+array<uint8_t,3> get(int m){auto &v=T[m];if(v[0]!=255)return v;for(int k:pw)if(m/k%3==2){auto a=get(m-2*k),b=get(m-k);for(int i=0;i<3;i++)v[i]=min(a[i],b[i]);return v;}abort();}
+int zcount(int a){switch(a){case 21:return 28;case 14:return 36;case 9:return 34;case 8:return 30;case 6:return 31;case 4:return 35;case 5:return 36;case 2:return 33;case 1:return 32;case 0:return 34;default:return -999;}}
+int divceil9(int a){return a<=0?0:(a+8)/9;}
+int cost(int q,int s){return int(get(q)[(s%3+3)%3]);}
+struct Exact{
+ int R,f2,f6,s,totn=0;array<int,7>p;const Table &tt;bool modular;
+ vector<O>opts[21];int fs[21],rs[21],gs[21],mf[21],order[21],rem[22],trsum[35],qi[7],zr[7]={},res[7],tar[7],suf[22][7];O chosen[21];bool set[21]={};vector<vector<Key>>sym;
+ uint64_t nodes=0;
+ Exact(array<int,7>p,int R,int f2,int f6,const Table&tt):R(R),f2(f2),f6(f6),p(p),tt(tt){s=accumulate(p.begin(),p.end(),0);modular=f6<gap&&R<15;}
+ bool canonical(){for(auto &v:sym)for(auto [a,b]:v){if(!set[a]||!set[b])break;if(chosen[b]<chosen[a])return false;if(chosen[a]<chosen[b])break;}return true;}
+ bool dfs(int i,int total){nodes++;if(total>f2||total+rem[i]<f2||!canonical())return false;
+  if(modular)for(int j=0;j<7;j++)if(!(suf[i][j]>>((tar[j]-zr[j])%3+3)%3&1))return false;
+  int r=0;for(int j=0;j<21;j++)r+=rs[j];if(5*r>3*R)return false;r=0;for(int t=0;t<35;t++){auto a=te[t];r+=max({divceil9(trsum[t]-21),rs[a[0]],rs[a[1]],rs[a[2]]});}if(r>R)return false;
+  int q=0;for(int o=0;o<7;o++)q+=cost(qi[o],res[o]);if(q>f6)return false;
+  if(i==21){bool scalar=true;for(int j=0;j<7;j++)scalar&=p[j]%3==p[0]%3;for(int j:gs)scalar&=j==0;if(f6<96&&scalar&&f6!=0&&f6!=72&&f6!=81&&f6!=90)return false;return true;}
+  int j=order[i],oldf=fs[j],oldr=rs[j],oldg=gs[j];for(O o:opts[j]){int df=o.f-oldf;fs[j]=o.f;rs[j]=o.r;gs[j]=o.g;chosen[j]=o;set[j]=true;for(int t:inc[j])trsum[t]+=df;for(auto [k,w]:links[j]){qi[k]+=(o.g-oldg)*w;if(modular)zr[k]+=o.z;}if(dfs(i+1,total+df))return true;for(auto [k,w]:links[j]){qi[k]-=(o.g-oldg)*w;if(modular)zr[k]-=o.z;}for(int t:inc[j])trsum[t]-=df;}
+  fs[j]=oldf;rs[j]=oldr;gs[j]=oldg;set[j]=false;return false;}
+ bool run(){for(int j=0;j<21;j++){auto[a,b]=E[j];map<tuple<int,int,int>,int>m;for(O o:tt.at({p[a],p[b]})){if(f6<gap&&o.g)continue;if(!modular)o.z=0;auto k=make_tuple(o.g,o.f,o.z);auto it=m.find(k);if(it==m.end()||o.r<it->second)m[k]=o.r;}if(m.empty())return false;fs[j]=rs[j]=999;gs[j]=-1;mf[j]=0;for(auto [k,r]:m){auto[g,f,z]=k;opts[j].push_back({r,g,f,z});fs[j]=min(fs[j],f);rs[j]=min(rs[j],r);mf[j]=max(mf[j],f);gs[j]=(gs[j]==-1||gs[j]==g)?g:2;}sort(opts[j].begin(),opts[j].end(),[](O a,O b){return tie(a.f,a.r,a.g,a.z)<tie(b.f,b.r,b.g,b.z);});order[j]=j;}
+  stable_sort(order,order+21,[&](int a,int b){return make_pair(opts[a].size(),fs[a]-mf[a])<make_pair(opts[b].size(),fs[b]-mf[b]);});rem[21]=0;for(int k=20;k>=0;k--)rem[k]=rem[k+1]+mf[order[k]]-fs[order[k]];for(int t=0;t<35;t++){trsum[t]=0;for(int j:te[t])trsum[t]+=fs[j];for(int i:tri[t])trsum[t]+=p[i];}for(int o=0;o<7;o++){qi[o]=0;for(int k=0;k<15;k++)qi[o]+=pw[k]*gs[se[o][k]];res[o]=-s+p[o];if(modular){int x=-12;for(int j=0;j<7;j++)if(j!=o)x+=zcount(p[j]);if(x%3)return false;tar[o]=(x/3%3+3)%3;}}
+  for(int i=1;i<6;i++)if(p[i]==p[i+1]){vector<Key>a;for(int k=0;k<i;k++)a.push_back({Eidx[k][i],Eidx[k][i+1]});sym.push_back(a);}
+  if(modular){for(int k=0;k<7;k++)suf[21][k]=1;for(int i=20;i>=0;i--){int j=order[i];auto[a,b]=E[j];for(int k=0;k<7;k++){int u=suf[i+1][k];suf[i][k]=0;if(k==a||k==b)suf[i][k]=u;else for(O o:opts[j])suf[i][k]|=((u<<o.z)|(u>>(3-o.z)))&7;}}}
+  return dfs(0,accumulate(fs,fs+21,0));}
+};
+int main(int ac,char**av){int e=atoi(av[1]);if(ac>2)gap=atoi(av[2]);pw[14]=1;for(int i=13;i>=0;i--)pw[i]=3*pw[i+1];ifstream f("../scratch-cache/quadratic-torus-cost.txt");for(int m=0;m<32768;m++){int k,x,y,z;f>>k>>x>>y>>z;assert(k==m);int n=0;for(int j=0;j<15;j++)if(m>>j&1)n+=pw[j];T[n]={(uint8_t)x,(uint8_t)y,(uint8_t)z};}for(int i=0;i<7;i++)for(int j=i+1;j<7;j++){Eidx[i][j]=E.size();E.emplace_back(i,j);}for(int i=0;i<7;i++)for(int j=i+1;j<7;j++)for(int k=j+1;k<7;k++){array<int,3>a={Eidx[i][j],Eidx[i][k],Eidx[j][k]};for(int v:a)inc[v].push_back(te.size());te.push_back(a);tri.push_back({i,j,k});}for(int o=0;o<7;o++)for(int j=0;j<21;j++){auto[a,b]=E[j];if(a==o||b==o)continue;links[j].push_back({o,pw[se[o].size()]});se[o].push_back(j);}
+ Table Tt[4];for(int i=0;i<4;i++){ifstream q("../scratch-cache/pair-marginal-zerozero-"+to_string(i)+".txt");int a,b,r,g,f,z;while(q>>a>>b>>r>>g>>f>>z)Tt[i][{a,b}].push_back({r,g,f,z});}
+ int G=405*e-311430;for(int R=0;R<=min(19,G/108);R++){auto &tt=Tt[R/5];set<int>Aset;for(auto &kv:tt){auto [a,b]=kv.first;Aset.insert(a);Aset.insert(b);}vector<int>A;for(int a:Aset)if(R>=15||zcount(a)!=-999)A.push_back(a);map<Key,array<int,3>>m;for(auto &kv:tt){int f=999,r=999,g=-1;for(O o:kv.second){f=min(f,o.f);r=min(r,o.r);g=(g==-1||g==o.g)?o.g:2;}m[kv.first]={f,r,g};}int F1hi=(735+9*R)/15,F1lo=max(0,(735+9*R-(G-108*R)/3+14)/15);uint64_t before=0,after=0,surv=0,nodes=0;array<int,7>p;
+ function<void(int,int,int)>go=[&](int i,int at,int s){if(i<7){for(int j=at;j<(int)A.size();j++){int a=A[j];if(s+a*(7-i)>F1hi)break;if(s+a+(6-i)*A.back()<F1lo)continue;p[i]=a;go(i+1,j,s+a);}return;}if(s<F1lo||s>F1hi)return;int lo=0,rs=0,hi=(735+9*R-15*s)/5;int fmin[21],rmin[21],gs[21];for(int j=0;j<21;j++){auto[a,b]=E[j];auto it=m.find({p[a],p[b]});if(it==m.end())return;auto v=it->second;fmin[j]=v[0];rmin[j]=v[1];gs[j]=v[2];lo+=v[0];rs+=v[1];}if(lo>hi||5*rs>3*R)return;int rt=0;for(int t=0;t<35;t++){int x=0,r=0;for(int i:tri[t])x+=p[i];for(int j:te[t])x+=fmin[j],r=max(r,rmin[j]);rt+=max(r,divceil9(x-21));}if(rt>R)return;int q=0;for(int o=0;o<7;o++){int n=0;for(int k=0;k<15;k++)n+=pw[k]*gs[se[o][k]];q+=cost(n,-s+p[o]);}for(int f2=lo;f2<=hi;f2++){int f3=735+9*R-15*s-5*f2,rem=G-15*f2-8*f3-108*R;if(rem<0||rem%5)continue;int f6=rem/5;before++;if(f6<q||f6%3)continue;if(f6<gap){if(f6!=0&&(gap>=96||f6!=72))continue;bool ok=true;for(int a:p)ok&=a%3==p[0]%3;for(int j=0;j<21;j++){auto[a,b]=E[j];bool v=false;for(O o:tt.at({p[a],p[b]}))v|=o.g==0;ok&=v;}if(!ok)continue;}
+ bool all5=all_of(p.begin(),p.end(),[](int a){return a==5;});if(all5&&f2==42&&(R==1||R==2||(R==0&&f6<294)||(R<5&&f6<96)))continue;after++;Exact x(p,R,f2,f6,tt);bool ok=x.run();nodes+=x.nodes;if(!ok)continue;surv++;cout<<"PAIR SURVIVOR "<<e<<" "<<R<<" (";for(int a:p)cout<<a<<",";cout<<") "<<f2<<" "<<f3<<" "<<f6<<" options ";for(O o:x.chosen)cout<<"("<<o.r<<","<<o.g<<","<<o.f<<","<<o.z<<") ";cout<<endl;}};go(0,0,0);cout<<"E3 "<<e<<" R "<<R<<" before "<<before<<" after "<<after<<" exact after "<<surv<<" nodes "<<nodes<<endl;}}

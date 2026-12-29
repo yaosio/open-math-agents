@@ -1,0 +1,7 @@
+graph 1 edges 1 cycle bits 0 relaxed 96 signed 96
+graph 67 edges 3 cycle bits 1 relaxed 96 signed 96
+graph 2247 edges 6 cycle bits 3 relaxed 84 signed 96
+graph 39375 edges 10 cycle bits 6 relaxed 90 signed 108
+graph 375775 edges 15 cycle bits 10 relaxed 78 signed 102
+graph 2097151 edges 21 cycle bits 15 relaxed 84 signed 108
+cases 6 global signed lower 96

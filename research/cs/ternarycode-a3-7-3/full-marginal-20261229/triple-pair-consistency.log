@@ -1,0 +1,5 @@
+PROFILE (0, 4, 4, 4, 4, 4, 8) 39 99 nodes 3 consistent arrays 0 passes exact Q 0
+PROFILE (1, 5, 5, 5, 5, 5, 5) 36 156 nodes 18 consistent arrays 12 passes exact Q 12
+PROFILE (2, 2, 2, 2, 2, 2, 8) 87 147 nodes 1 consistent arrays 0 passes exact Q 0
+PROFILE (2, 2, 5, 5, 5, 5, 5) 45 153 nodes 127 consistent arrays 64 passes exact Q 32
+PROFILE (2, 5, 5, 5, 5, 5, 5) 42 210 nodes 127 consistent arrays 64 passes exact Q 64

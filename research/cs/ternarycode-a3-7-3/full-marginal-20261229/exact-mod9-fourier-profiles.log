@@ -1,0 +1,6 @@
+random exact residues verified
+[2, 2, 2, 2, 2, 2, 8] 87 147 pair+cubic 0 minimum 99999 survivors 0
+[2, 2, 5, 5, 5, 5, 5] 45 153 pair+cubic 32 minimum 141 survivors 32
+[0, 4, 4, 4, 4, 4, 8] 39 99 pair+cubic 0 minimum 99999 survivors 0
+[2, 5, 5, 5, 5, 5, 5] 42 210 pair+cubic 64 minimum 198 survivors 64
+[1, 5, 5, 5, 5, 5, 5] 36 156 pair+cubic 12288 minimum 414 survivors 0
