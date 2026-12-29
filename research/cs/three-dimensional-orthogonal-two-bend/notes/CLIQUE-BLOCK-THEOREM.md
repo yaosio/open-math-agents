@@ -62,3 +62,6 @@ A 60-second mixed-sign K7-e gadget alternative attempt was UNKNOWN (61.8s, 224 r
 - [SlotOrder.lean](../source/lean/SlotOrder.lean): numeric midpoint ordering realizes the -+--++ terminal ordering for the three permutations, including separate loop ends.
 - [PortFactors.lean](../source/lean/PortFactors.lean): the algebraic involution orientation and Hall factors combine to decompose any six-port perfect matching into three permutations, with unique local slots.
 All four additional declarations pass the Lean kernel with only standard axioms. Integration continues; the root conjecture and H1 integrated Lean proof remain open.
+- [PortLayout.lean](../source/lean/PortLayout.lean): complete general global six-port horizontal ordering, signs and edge-key uniqueness for any fixed-point-free matching on the ports, using the three factors. No bounded graph enumeration.
+- [ContractChains.lean](../source/lean/ContractChains.lean): exact first-return matching through degree-two vertices, formulated with two involutions. The first return is itself a fixed-point-free involution; reversal, equal return lengths, and disjoint oriented paths are proved. This avoids formalizing multigraph path contraction through individual graph gadgets.
+Both passed the kernel with only [propext, Classical.choice, Quot.sound].
