@@ -8,3 +8,4 @@ n=2 modulus=16 unsigned count=2 signed count=2 states=2 transitions=2 seconds=3.
 n=4 modulus=16 unsigned count=10 signed count=10 states=6 transitions=8 seconds=2.7802e-05
 n=8 modulus=16 unsigned count=10 signed count=10 states=61 transitions=238 seconds=7.6194e-05
 n=16 modulus=16 unsigned count=10 signed count=10 states=33539 transitions=2941507 seconds=0.355341
+2-primary checks: n=4,8,16 all C=10 modulo16; n=2 residue2. These agree with the direct and normalized lower-precision theorems.
