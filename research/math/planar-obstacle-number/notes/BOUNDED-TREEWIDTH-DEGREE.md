@@ -42,3 +42,43 @@ By the tree-partition theorem of Ding–Oporowski, refined by Wood (https://arxi
 This is an infinite-class result, not a bound for all planar graphs (their treewidth/degree can be unbounded). The positive affine channel argument avoids the exponential-growth limitation of fixed additive displacements. The planar product-structure theorem suggests the next possible step: a treewidth-three factor times an arbitrarily long path, but the affine and additive shifts do not commute in one scalar coordinate, and the tree factor may have unbounded degree. No claim for that product is made here.
 
 Prior-work search located tree-partition theorems and obstacle-number FPT in vertex cover (https://arxiv.org/abs/2206.15414), but no direct equivalent obstacle bound from this method. No priority claim is made.
+
+## A precise limitation of periodic one-coordinate product encoding
+
+Independent audit found a structural obstruction to merely adding periodic path-residue labels and extra affine maps for T strong-product P. Suppose the labels are finite tree-node types times path residue modulo L, and for each declared pair the tree-edge and path-successor maps are positive affine. For path length at least 2L+1, the L-step path monodromy A_type at residue 0 is nonidentity because scalar indices at two vertices of the same label must differ. Along any tree edge F, comparing commuting squares at path coordinates 0 and L gives F A_parent = A_child F at two distinct inputs, hence identically. If all A are translations, their nonzero shifts d_type satisfy q_F d_parent=d_child; dividing indices by d_type makes every tree map a translation. If they have multipliers r!=1, conjugacy preserves r and maps the unique fixed points c_type; subtracting those makes every tree map a scaling. In either case the finite collection of tree maps in normalized coordinates commutes. At a fixed path coordinate, depth-h tree codes then depend only on counts of finitely many transformations, so at most polynomially many distinct codes per label can occur. Complete binary trees have 2^h vertices at depth h, a contradiction. Thus this natural periodic finite-state scalar scheme cannot treat unbounded binary tree × path. Nonperiodic labels, another coordinate, or a different geometric construction are not excluded.
+
+## Vertex-integrity extension, including unbounded-degree stars of bags
+
+Suppose deleting a set S of k vertices leaves only connected components of size <=w. Give each vertex of S its own label. Each other vertex is labeled by its local component slot in [w] and the exact subset of S to which it is adjacent. This uses m<=k+w·2^k labels, each independent. Between two nonspecial labels, allowed edges only join identical component indices; apply the bounded-component matching-channel lemma. Between S and a nonspecial label, the pair is either complete or empty by definition: no obstacle or a single transverse blocker in the appropriate protected neighborhood. Between two S labels the same logic holds trivially. Cluster combs and final perturbation work as before. Hence
+
+    obs(G) <= m + 3 binom(m,2),  m=k+w·2^k.
+
+This handles arbitrary degrees (e.g. arbitrary subgraphs of a star of bags of bounded size), but not an unbounded hierarchy of such stars. Bounded vertex cover is a previously known case; no novelty claim is made.
+
+## Rational coordinates suffice
+
+Transcendence is convenient but unnecessary. Choose q=(p+1)/p with an integer p>d, sufficiently close to 1. For distinct addresses the difference polynomial has integer coefficients of magnitude at most d (or leading coefficient 1 if the depths differ). The rational-root theorem forbids this rational q as a root, since its reduced denominator p would have to divide a nonzero leading coefficient of magnitude <=d. The same argument applies to adjoining a child symbol, whether or not that child actually exists. Hence every finite instance can use rational codes. Generic rational rational-parametrized points on the unit circle exist by density, and all the final geometric inequalities are strict, so rational approximations to obstacles and a rational general-position perturbation suffice as well.
+
+## Exact constructive diagnostics
+
+See [source/affine_channels.py](../source/affine_channels.py): a separate exact-rational implementation, with rational circle coordinates and q=1000001/1000000. It computes every transverse blocker and every exposed selector contact, then independently tests segment intersection for every vertex/obstacle pair, cross-obstacle pair and vertex-pair visibility. This verifies the line skeleton before the mathematically guaranteed small thickening/general-position perturbation. Arbitrary edge deletions were sampled in the strong product of a complete binary tree and K2.
+
+| tree depth | vertices | edges | used labels | obstacles | skeleton segments | epsilon | exact verification time |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 2 | 14 | 20 | 10 | 51 | 66 | 10^-3 | 0.169 s |
+| 3 | 30 | 53 | 14 | 124 | 158 | 10^-8 | 2.107 s |
+| 4 | 62 | 116 | 14 | 177 | 260 | 10^-10 | 8.742 s |
+
+Commands: `python source/affine_channels.py --depth 2 --width 2 --seed 1`, and depth 3 seed 3, depth 4 seed 4. The implementation is a bounded diagnostic, not an exhaustive search or a claim of optimal obstacle count. The proof gives the uniform bound for arbitrary depths and widths held fixed, and the diagnostics independently confirm actual constructions and arbitrary deleted edges at nontrivial depths.
+
+## Multiple affine channels with a shared multiplier: much smaller bound
+
+There is no need for the child-index coordinate in the vertex labels. The affine lemma generalizes to r permitted translations e0_j with the same multiplier q for a pair of labels. All channels have the same limiting height y0. Their transverse centers x0_j=c-s epsilon e0_j/(1+q) are separated by a positive constant times epsilon. Each matching family lies within O(epsilon²) of its center over the common O(epsilon)-strip around y0, while every off-relation pair is separated from every channel by a positive constant times epsilon (finite minimum of nonzero discrepancies). Pick one transverse height below all exposed contacts. At most r+1 disjoint intervals cover all off-channel intersections; they miss all matching channels. At most r selector combs, one per allowed translation, live in their disjoint strips and touch only selected matching lines. Strict thickening and generic perturbation proceed unchanged. Thus the general uniform bound is m+(2r+1) binom(m,2).
+
+For T strong-product K_w, label only by (depth modulo 3, local slot). For same depth residue, q=1 and only translation0 (same node). For different residues, the parent-child orientation is uniquely determined, and the allowable child digits j=1,...,d are the d possible translations with the same multiplier q (or inverse multiplier in reversed orientation). This gives the stronger explicit estimate
+
+    obs(G) <= 3w + 9 binom(w,2) + 3(2d+1)w².
+
+The previous estimate grew quadratically in d; this grows only linearly in d. It still holds for every arbitrary subgraph of the product, not just the full product.
+
+Same-instance compact multiple-channel diagnostic (depth 4, width 2, seed 4, `--compact`): **177 → 63 obstacles**, identical 62 vertices and 116 edges, exact full visibility verification. Used labels 14 → 6 and skeleton segments 260 → 154; elapsed 8.742 → 5.473 s (diagnostic timing only). The theoretical bound is 75 for these parameters.
