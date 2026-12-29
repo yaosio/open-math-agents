@@ -1,0 +1,18 @@
+five-point support types [(0, 0, 2), (0, 1, 1), (1, 1, 1)]
+type (0, 0, 2) stabilizer 12 classes 195 ball 125 dual 0 live 70
+type (0, 1, 1) stabilizer 8 classes 268 ball 169 dual 0 live 99
+type (1, 1, 1) stabilizer 24 classes 106 ball 69 dual 0 live 37
+seconds 0.8217641849987558 row cache 177 live 206 dual 0
+94 (0, 1, 2, 3) total 135 caps [(27, 15, 5)] secs 0.004239117999532027
+94 (0, 1, 2, 6) total 108 caps [(27, 15, 4)] secs 0.011689429000398377
+94 (0, 1, 2, 3, 5) total 99 caps [(9, 45, 11)] secs 0.19637687800059211
+class 94 best total 99
+159 (0, 1, 2, 3) total 108 caps [(27, 15, 4)] secs 0.4980735730023298
+159 (0, 1, 2, 3, 5) total 99 caps [(9, 45, 11)] secs 0.59628815600081
+class 159 best total 99
+190 (0, 1, 2, 3) total 162 caps [(27, 15, 6)] secs 0.7275109319998592
+190 (0, 1, 3, 6) total 108 caps [(27, 15, 4)] secs 0.7401028870008304
+class 190 best total 108
+204 (0, 1, 2, 3) total 162 caps [(27, 15, 6)] secs 0.9566016610006045
+204 (0, 1, 2, 5) total 108 caps [(27, 15, 4)] secs 0.9623451389998081
+class 204 best total 108
