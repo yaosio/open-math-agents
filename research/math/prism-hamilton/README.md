@@ -1,10 +1,12 @@
 # Hamilton decompositions of cubic graph prisms
 
-Original target: [Alspach–Rosenfeld conjecture, Left to Solve](https://lefttosolve.com/p/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles). Full conjecture remains open. Ordinary proofs plus independently replayed finite local certificates; no Lean proof or claim of a solution.
+Original target: [Alspach–Rosenfeld conjecture, Left to Solve](https://lefttosolve.com/p/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles). Full conjecture remains open. Ordinary structural reductions and independently replayed finite certificates. The exact square H2 proof was Lean-verified and submitted as PR #400689, while the full conjecture remains open.
 
 - [Boundary replacements and square reduction](notes/BOUNDARY-REPLACEMENTS.md): exact small interface path signatures, transparent odd ladder extensions, and an unconditional square-reduction theorem for cyclically 4-edge-connected cubic planar graphs (including monochrome exceptions).
 - `source/local_replacement.py`: independent search for local signatures; `source/verify_ladder.py` `source/verify_square.py` and `source/verify_square_monochrome.py`: direct certificate checks, no external dependencies.
 - `notes/ladder-certificate.json`, `notes/ladder-orbit-certificate.json`, `notes/square-certificate.json`, `notes/square-monochrome-certificate.json`: explicit witness masks, 11 orbit representatives for the ladder and 14 for the square.
+- [Mixed-cycle core compression](notes/MIXED-CORE.md): universal pseudoforest and connector characterization, exact polynomial tight/one-surplus cases, three-edge-cut obstructions, and independently replayed ~58× acceleration.
+- [Layer-balance pruning](notes/LAYER-BALANCE.md): arbitrary odd-cycle filter and three-cut fixed-color obstructions.
 - [Fixed even-factor determinant shortcut](notes/RIBBON-DET.md), with explicit relationship to existing delta-matroid methods.
 - [Bounded diagnostics and failures](notes/DIAGNOSTICS.md).
 - `source/signatures.py` and `source/port_signatures.cpp`: bounded diagnostic for stronger three-port structure, no universal conclusion from finite runs.
