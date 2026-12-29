@@ -1,0 +1,10 @@
+base clauses 1429045 root units 22938
+checked 500 excluded 0 sec 10.592
+checked 1000 excluded 0 sec 21.9677
+checked 1500 excluded 0 sec 33.6965
+checked 2000 excluded 0 sec 43.6232
+checked 2500 excluded 0 sec 54.363
+checked 3000 excluded 0 sec 65.0473
+checked 3500 excluded 0 sec 74.1514
+checked 4000 excluded 0 sec 83.4112
+END checked 4232 excluded 0 seconds 87.5083

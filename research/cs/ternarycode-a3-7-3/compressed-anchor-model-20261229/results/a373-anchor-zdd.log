@@ -1,0 +1,10 @@
+high 7625 after removing fixed triangle
+numeric nodes 4413 sec 0.074
+frequent nodes 7022 sec 0.079
+rare nodes 6233 sec 0.111
+best numeric 4413 node clauses 17652 original 68626
+low 4232 after removing fixed triangle
+numeric nodes 2426 sec 0.036
+frequent nodes 3772 sec 0.035
+rare nodes 3129 sec 0.052
+best numeric 2426 node clauses 9704 original 33857

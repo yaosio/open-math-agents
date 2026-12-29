@@ -1,0 +1,4 @@
+base clauses 1343749 root units 22939
+pass 0 accepted 60051 root-trivial 0 new 60051 remaining 1073 props 27157048 secs 9.69885
+pass 1 accepted 61124 root-trivial 0 new 1073 remaining 0 props 27976283 secs 10.2794
+pass 2 accepted 61124 root-trivial 0 new 0 remaining 0 props 27976283 secs 10.2795

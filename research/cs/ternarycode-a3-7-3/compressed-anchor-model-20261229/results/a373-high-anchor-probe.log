@@ -1,0 +1,17 @@
+base clauses 782772 root units 12409
+checked 500 excluded 0 sec 3.8814
+checked 1000 excluded 0 sec 7.42407
+checked 1500 excluded 0 sec 10.3091
+checked 2000 excluded 0 sec 14.1381
+checked 2500 excluded 0 sec 18.2972
+checked 3000 excluded 0 sec 21.9579
+checked 3500 excluded 0 sec 26.0719
+checked 4000 excluded 0 sec 30.4815
+checked 4500 excluded 0 sec 34.0146
+checked 5000 excluded 0 sec 37.2516
+checked 5500 excluded 0 sec 40.7123
+checked 6000 excluded 0 sec 44.3688
+checked 6500 excluded 0 sec 48.5762
+checked 7000 excluded 0 sec 53.1551
+checked 7500 excluded 0 sec 56.5886
+END checked 7625 excluded 0 seconds 57.5707
