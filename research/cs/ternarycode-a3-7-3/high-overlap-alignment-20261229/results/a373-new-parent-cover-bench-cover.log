@@ -1,0 +1,5 @@
+pairs 25 singleton 46527 pair 40857629 deeper 397242 nodes 388493 partnerprune 72072 forced 33529 altprune 0 coverchecks 0 coverprune 0 elapsed 1.51365
+pairs 50 singleton 93539 pair 82530090 deeper 798118 nodes 779696 partnerprune 141104 forced 70073 altprune 0 coverchecks 0 coverprune 0 elapsed 2.95866
+pairs 75 singleton 140598 pair 124233872 deeper 1162454 nodes 1132786 partnerprune 204884 forced 105332 altprune 0 coverchecks 0 coverprune 0 elapsed 4.22903
+pairs 100 singleton 186927 pair 164635671 deeper 1429715 nodes 1395361 partnerprune 253980 forced 133643 altprune 0 coverchecks 0 coverprune 0 elapsed 5.64296
+END pairs 100 singleton 186927 pair 164635671 deeper 1429715 nodes 1395361 partnerprune 253980 forced 133643 altprune 0 coverchecks 0 coverprune 0 elapsed 5.64315

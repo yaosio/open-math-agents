@@ -1,0 +1,430 @@
+one conflict distinct 1 step 1
+one conflict distinct 2 step 841
+one conflict distinct 3 step 2404
+one conflict distinct 4 step 3013
+one conflict distinct 5 step 3497
+one conflict distinct 6 step 4002
+one conflict distinct 7 step 4720
+one conflict distinct 8 step 7021
+one conflict distinct 9 step 7209
+one conflict distinct 10 step 7805
+one conflict distinct 11 step 8858
+one conflict distinct 12 step 18867
+one conflict distinct 13 step 27655
+one conflict distinct 14 step 27770
+one conflict distinct 15 step 29485
+one conflict distinct 16 step 34431
+one conflict distinct 17 step 42129
+one conflict distinct 18 step 42695
+one conflict distinct 19 step 46965
+one conflict distinct 20 step 49394
+one conflict distinct 21 step 57840
+one conflict distinct 22 step 61143
+one conflict distinct 23 step 62989
+one conflict distinct 24 step 63526
+one conflict distinct 25 step 66492
+one conflict distinct 26 step 69484
+one conflict distinct 27 step 71112
+steps 100000 current 6 best 1 one 10348 saved 27
+one conflict distinct 28 step 101566
+one conflict distinct 29 step 102167
+one conflict distinct 30 step 103132
+one conflict distinct 31 step 103213
+one conflict distinct 32 step 103819
+one conflict distinct 33 step 104523
+steps 200000 current 1 best 1 one 11675 saved 33
+one conflict distinct 34 step 203242
+one conflict distinct 35 step 203629
+one conflict distinct 36 step 219201
+one conflict distinct 37 step 220602
+one conflict distinct 38 step 221385
+one conflict distinct 39 step 221563
+one conflict distinct 40 step 226171
+one conflict distinct 41 step 226655
+one conflict distinct 42 step 228611
+one conflict distinct 43 step 229122
+one conflict distinct 44 step 230251
+one conflict distinct 45 step 232803
+one conflict distinct 46 step 233189
+one conflict distinct 47 step 240833
+one conflict distinct 48 step 248461
+one conflict distinct 49 step 249153
+one conflict distinct 50 step 253568
+one conflict distinct 51 step 255628
+one conflict distinct 52 step 256020
+one conflict distinct 53 step 257710
+one conflict distinct 54 step 259651
+one conflict distinct 55 step 260686
+one conflict distinct 56 step 289994
+one conflict distinct 57 step 309477
+one conflict distinct 58 step 315466
+one conflict distinct 59 step 322989
+one conflict distinct 60 step 325095
+one conflict distinct 61 step 329460
+one conflict distinct 62 step 329787
+one conflict distinct 63 step 334647
+one conflict distinct 64 step 335481
+one conflict distinct 65 step 337225
+one conflict distinct 66 step 339587
+one conflict distinct 67 step 341496
+one conflict distinct 68 step 343112
+one conflict distinct 69 step 348553
+one conflict distinct 70 step 350088
+one conflict distinct 71 step 352034
+one conflict distinct 72 step 353118
+one conflict distinct 73 step 364585
+one conflict distinct 74 step 365212
+one conflict distinct 75 step 365849
+steps 400000 current 3 best 1 one 41394 saved 75
+one conflict distinct 76 step 403631
+one conflict distinct 77 step 405673
+one conflict distinct 78 step 406514
+one conflict distinct 79 step 408550
+one conflict distinct 80 step 409872
+one conflict distinct 81 step 414157
+one conflict distinct 82 step 414415
+one conflict distinct 83 step 442538
+one conflict distinct 84 step 442968
+one conflict distinct 85 step 450422
+one conflict distinct 86 step 453647
+one conflict distinct 87 step 456016
+one conflict distinct 88 step 468666
+one conflict distinct 89 step 473705
+one conflict distinct 90 step 478052
+one conflict distinct 91 step 481374
+one conflict distinct 92 step 482791
+steps 500000 current 1 best 1 one 59613 saved 92
+steps 700000 current 24 best 1 one 61118 saved 92
+steps 900000 current 22 best 1 one 61118 saved 92
+steps 1300000 current 13 best 1 one 61118 saved 92
+steps 1400000 current 1 best 1 one 61118 saved 92
+one conflict distinct 93 step 1401062
+one conflict distinct 94 step 1401751
+one conflict distinct 95 step 1409931
+one conflict distinct 96 step 1420066
+one conflict distinct 97 step 1422438
+one conflict distinct 98 step 1444644
+one conflict distinct 99 step 1446809
+one conflict distinct 100 step 1484211
+one conflict distinct 101 step 1514658
+one conflict distinct 102 step 1533076
+one conflict distinct 103 step 1551806
+one conflict distinct 104 step 1553325
+one conflict distinct 105 step 1559197
+one conflict distinct 106 step 1561704
+one conflict distinct 107 step 1562271
+steps 1600000 current 4 best 1 one 100101 saved 107
+one conflict distinct 108 step 1608064
+one conflict distinct 109 step 1609756
+one conflict distinct 110 step 1650350
+one conflict distinct 111 step 1654402
+one conflict distinct 112 step 1666827
+one conflict distinct 113 step 1726187
+steps 1800000 current 1 best 1 one 119935 saved 113
+one conflict distinct 114 step 1802384
+one conflict distinct 115 step 1807455
+one conflict distinct 116 step 1809260
+one conflict distinct 117 step 1828886
+one conflict distinct 118 step 1878296
+one conflict distinct 119 step 1883834
+one conflict distinct 120 step 1884169
+one conflict distinct 121 step 1884213
+one conflict distinct 122 step 1884370
+one conflict distinct 123 step 1884425
+one conflict distinct 124 step 1884456
+one conflict distinct 125 step 1884612
+one conflict distinct 126 step 1885126
+one conflict distinct 127 step 1885232
+one conflict distinct 128 step 1885279
+one conflict distinct 129 step 1885431
+one conflict distinct 130 step 1885548
+one conflict distinct 131 step 1885687
+one conflict distinct 132 step 1885706
+one conflict distinct 133 step 1885738
+one conflict distinct 134 step 1885924
+one conflict distinct 135 step 1887094
+one conflict distinct 136 step 1887343
+one conflict distinct 137 step 1887411
+one conflict distinct 138 step 1887899
+one conflict distinct 139 step 1887941
+one conflict distinct 140 step 1888538
+one conflict distinct 141 step 1888555
+one conflict distinct 142 step 1888765
+one conflict distinct 143 step 1888804
+one conflict distinct 144 step 1888858
+one conflict distinct 145 step 1888935
+one conflict distinct 146 step 1889094
+one conflict distinct 147 step 1889213
+one conflict distinct 148 step 1889377
+one conflict distinct 149 step 1889494
+one conflict distinct 150 step 1889526
+one conflict distinct 151 step 1889694
+one conflict distinct 152 step 1889864
+one conflict distinct 153 step 1890168
+one conflict distinct 154 step 1890279
+one conflict distinct 155 step 1890509
+one conflict distinct 156 step 1890584
+one conflict distinct 157 step 1890746
+one conflict distinct 158 step 1890792
+one conflict distinct 159 step 1890834
+one conflict distinct 160 step 1890984
+one conflict distinct 161 step 1891260
+one conflict distinct 162 step 1891292
+one conflict distinct 163 step 1891327
+one conflict distinct 164 step 1891526
+one conflict distinct 165 step 1891685
+one conflict distinct 166 step 1891759
+one conflict distinct 167 step 1891809
+one conflict distinct 168 step 1891893
+one conflict distinct 169 step 1892020
+one conflict distinct 170 step 1892206
+one conflict distinct 171 step 1892263
+one conflict distinct 172 step 1892592
+one conflict distinct 173 step 1892616
+one conflict distinct 174 step 1892669
+one conflict distinct 175 step 1892740
+one conflict distinct 176 step 1892766
+one conflict distinct 177 step 1892795
+one conflict distinct 178 step 1893072
+one conflict distinct 179 step 1893905
+one conflict distinct 180 step 1894411
+one conflict distinct 181 step 1894488
+one conflict distinct 182 step 1894749
+one conflict distinct 183 step 1894766
+one conflict distinct 184 step 1895119
+one conflict distinct 185 step 1895273
+one conflict distinct 186 step 1895554
+one conflict distinct 187 step 1895641
+one conflict distinct 188 step 1895725
+one conflict distinct 189 step 1895797
+one conflict distinct 190 step 1895838
+one conflict distinct 191 step 1896344
+one conflict distinct 192 step 1896495
+one conflict distinct 193 step 1896552
+one conflict distinct 194 step 1896687
+one conflict distinct 195 step 1896776
+one conflict distinct 196 step 1896883
+one conflict distinct 197 step 1897043
+one conflict distinct 198 step 1897306
+one conflict distinct 199 step 1898149
+one conflict distinct 200 step 1898269
+one conflict distinct 201 step 1898515
+one conflict distinct 202 step 1898589
+one conflict distinct 203 step 1898774
+one conflict distinct 204 step 1899211
+one conflict distinct 205 step 1899394
+one conflict distinct 206 step 1899534
+one conflict distinct 207 step 1899605
+one conflict distinct 208 step 1899692
+one conflict distinct 209 step 1899856
+one conflict distinct 210 step 1899908
+steps 1900000 current 4 best 1 one 138879 saved 210
+one conflict distinct 211 step 1900208
+one conflict distinct 212 step 1900510
+one conflict distinct 213 step 1900616
+one conflict distinct 214 step 1900773
+one conflict distinct 215 step 1901062
+one conflict distinct 216 step 1901299
+one conflict distinct 217 step 1901657
+one conflict distinct 218 step 1901758
+one conflict distinct 219 step 1902245
+one conflict distinct 220 step 1902297
+one conflict distinct 221 step 1902561
+one conflict distinct 222 step 1903193
+one conflict distinct 223 step 1904926
+one conflict distinct 224 step 1905017
+one conflict distinct 225 step 1905083
+one conflict distinct 226 step 1905380
+one conflict distinct 227 step 1905562
+one conflict distinct 228 step 1905635
+one conflict distinct 229 step 1905665
+one conflict distinct 230 step 1905685
+one conflict distinct 231 step 1905709
+one conflict distinct 232 step 1905760
+one conflict distinct 233 step 1905786
+one conflict distinct 234 step 1905988
+one conflict distinct 235 step 1906270
+one conflict distinct 236 step 1906328
+one conflict distinct 237 step 1906456
+one conflict distinct 238 step 1906607
+one conflict distinct 239 step 1906664
+one conflict distinct 240 step 1907073
+one conflict distinct 241 step 1907141
+one conflict distinct 242 step 1907775
+one conflict distinct 243 step 1907842
+one conflict distinct 244 step 1907895
+one conflict distinct 245 step 1907937
+one conflict distinct 246 step 1907953
+one conflict distinct 247 step 1908062
+one conflict distinct 248 step 1908118
+one conflict distinct 249 step 1908161
+one conflict distinct 250 step 1908238
+one conflict distinct 251 step 1908383
+one conflict distinct 252 step 1908936
+one conflict distinct 253 step 1908976
+one conflict distinct 254 step 1909007
+one conflict distinct 255 step 1909185
+one conflict distinct 256 step 1909540
+steps 2000000 current 1 best 1 one 145574 saved 256
+steps 2100000 current 15 best 1 one 146577 saved 256
+steps 2300000 current 16 best 1 one 146577 saved 256
+steps 2400000 current 1 best 1 one 146577 saved 256
+steps 2500000 current 2 best 1 one 160735 saved 256
+steps 2800000 current 1 best 1 one 170906 saved 256
+steps 2900000 current 16 best 1 one 172634 saved 256
+steps 3000000 current 1 best 1 one 172634 saved 256
+steps 3200000 current 1 best 1 one 201056 saved 256
+steps 3300000 current 1 best 1 one 216902 saved 256
+steps 3500000 current 23 best 1 one 238624 saved 256
+steps 3700000 current 16 best 1 one 238624 saved 256
+steps 3800000 current 1 best 1 one 238624 saved 256
+steps 4000000 current 1 best 1 one 249268 saved 256
+steps 4300000 current 18 best 1 one 261950 saved 256
+steps 4400000 current 1 best 1 one 261950 saved 256
+steps 4500000 current 5 best 1 one 276238 saved 256
+steps 4600000 current 1 best 1 one 280363 saved 256
+steps 4700000 current 1 best 1 one 296384 saved 256
+steps 4800000 current 1 best 1 one 303585 saved 256
+steps 5000000 current 1 best 1 one 322187 saved 256
+steps 5200000 current 1 best 1 one 349400 saved 256
+steps 5300000 current 3 best 1 one 361665 saved 256
+steps 5500000 current 15 best 1 one 373046 saved 256
+steps 5600000 current 1 best 1 one 373046 saved 256
+steps 5700000 current 1 best 1 one 390921 saved 256
+steps 5900000 current 16 best 1 one 395343 saved 256
+steps 6000000 current 1 best 1 one 395343 saved 256
+steps 6100000 current 4 best 1 one 414039 saved 256
+steps 6200000 current 1 best 1 one 414110 saved 256
+steps 6400000 current 1 best 1 one 432786 saved 256
+steps 6600000 current 1 best 1 one 448857 saved 256
+steps 6700000 current 3 best 1 one 460648 saved 256
+steps 6800000 current 1 best 1 one 466248 saved 256
+steps 6900000 current 21 best 1 one 474075 saved 256
+steps 7100000 current 18 best 1 one 478347 saved 256
+steps 7200000 current 1 best 1 one 478347 saved 256
+steps 7300000 current 6 best 1 one 494561 saved 256
+steps 7600000 current 1 best 1 one 541440 saved 256
+steps 8000000 current 1 best 1 one 555317 saved 256
+steps 8100000 current 2 best 1 one 574498 saved 256
+steps 8300000 current 19 best 1 one 604384 saved 256
+steps 8400000 current 1 best 1 one 604384 saved 256
+steps 8500000 current 3 best 1 one 620683 saved 256
+steps 8600000 current 1 best 1 one 633810 saved 256
+steps 8700000 current 7 best 1 one 649259 saved 256
+steps 8800000 current 1 best 1 one 664836 saved 256
+steps 9000000 current 3 best 1 one 698983 saved 256
+steps 9100000 current 16 best 1 one 700038 saved 256
+steps 9200000 current 1 best 1 one 700038 saved 256
+steps 9300000 current 21 best 1 one 709010 saved 256
+steps 9400000 current 1 best 1 one 709010 saved 256
+steps 9500000 current 3 best 1 one 725619 saved 256
+steps 9700000 current 17 best 1 one 729849 saved 256
+steps 9900000 current 23 best 1 one 729849 saved 256
+steps 10200000 current 1 best 1 one 729849 saved 256
+steps 10300000 current 5 best 1 one 748682 saved 256
+steps 10600000 current 1 best 1 one 798018 saved 256
+steps 10700000 current 15 best 1 one 816522 saved 256
+steps 11000000 current 3 best 1 one 820970 saved 256
+steps 11100000 current 9 best 1 one 834941 saved 256
+steps 11200000 current 4 best 1 one 851875 saved 256
+steps 11400000 current 1 best 1 one 859015 saved 256
+steps 11600000 current 1 best 1 one 883165 saved 256
+steps 11800000 current 1 best 1 one 911609 saved 256
+steps 12000000 current 1 best 1 one 927197 saved 256
+steps 12100000 current 18 best 1 one 937584 saved 256
+steps 12500000 current 17 best 1 one 937584 saved 256
+steps 12600000 current 1 best 1 one 937584 saved 256
+steps 12800000 current 3 best 1 one 968772 saved 256
+steps 13000000 current 1 best 1 one 994151 saved 256
+steps 13100000 current 7 best 1 one 1013605 saved 256
+steps 13200000 current 1 best 1 one 1034314 saved 256
+steps 13400000 current 5 best 1 one 1067313 saved 256
+steps 13500000 current 18 best 1 one 1069694 saved 256
+steps 13600000 current 4 best 1 one 1070622 saved 256
+steps 13700000 current 23 best 1 one 1074159 saved 256
+steps 13800000 current 1 best 1 one 1074159 saved 256
+steps 13900000 current 5 best 1 one 1095199 saved 256
+steps 14000000 current 1 best 1 one 1110987 saved 256
+steps 14200000 current 1 best 1 one 1118699 saved 256
+steps 14300000 current 8 best 1 one 1134503 saved 256
+steps 14400000 current 5 best 1 one 1150673 saved 256
+steps 14500000 current 10 best 1 one 1166613 saved 256
+steps 14600000 current 1 best 1 one 1173269 saved 256
+steps 14800000 current 1 best 1 one 1196329 saved 256
+steps 14900000 current 7 best 1 one 1215796 saved 256
+steps 15100000 current 20 best 1 one 1227416 saved 256
+steps 15200000 current 1 best 1 one 1227416 saved 256
+steps 15300000 current 2 best 1 one 1242300 saved 256
+steps 15500000 current 22 best 1 one 1247505 saved 256
+steps 15600000 current 1 best 1 one 1247505 saved 256
+steps 15700000 current 6 best 1 one 1259193 saved 256
+steps 15800000 current 3 best 1 one 1259839 saved 256
+steps 15900000 current 5 best 1 one 1281024 saved 256
+steps 16200000 current 1 best 1 one 1301626 saved 256
+steps 16300000 current 3 best 1 one 1320669 saved 256
+steps 16400000 current 1 best 1 one 1334247 saved 256
+steps 16500000 current 17 best 1 one 1347346 saved 256
+steps 16600000 current 1 best 1 one 1347346 saved 256
+steps 16700000 current 5 best 1 one 1365316 saved 256
+steps 16800000 current 5 best 1 one 1379281 saved 256
+steps 16900000 current 5 best 1 one 1393177 saved 256
+steps 17000000 current 3 best 1 one 1408273 saved 256
+steps 17100000 current 1 best 1 one 1431556 saved 256
+steps 17200000 current 1 best 1 one 1447164 saved 256
+steps 17400000 current 1 best 1 one 1457150 saved 256
+steps 17600000 current 1 best 1 one 1487655 saved 256
+steps 17700000 current 9 best 1 one 1500992 saved 256
+steps 17800000 current 1 best 1 one 1511337 saved 256
+steps 17900000 current 17 best 1 one 1514302 saved 256
+steps 18100000 current 17 best 1 one 1514302 saved 256
+steps 18200000 current 1 best 1 one 1514302 saved 256
+steps 18300000 current 20 best 1 one 1523918 saved 256
+steps 18400000 current 1 best 1 one 1523918 saved 256
+steps 18700000 current 6 best 1 one 1567512 saved 256
+steps 18800000 current 1 best 1 one 1582327 saved 256
+steps 18900000 current 4 best 1 one 1601382 saved 256
+steps 19000000 current 1 best 1 one 1618893 saved 256
+steps 19100000 current 4 best 1 one 1632856 saved 256
+steps 19200000 current 1 best 1 one 1645649 saved 256
+steps 19300000 current 4 best 1 one 1662358 saved 256
+steps 19400000 current 1 best 1 one 1675275 saved 256
+steps 19500000 current 10 best 1 one 1690463 saved 256
+steps 19600000 current 1 best 1 one 1707023 saved 256
+steps 19700000 current 2 best 1 one 1721802 saved 256
+steps 19800000 current 1 best 1 one 1731025 saved 256
+steps 19900000 current 19 best 1 one 1744662 saved 256
+steps 20000000 current 1 best 1 one 1744662 saved 256
+steps 20100000 current 2 best 1 one 1757045 saved 256
+steps 20200000 current 1 best 1 one 1763609 saved 256
+steps 20400000 current 1 best 1 one 1788893 saved 256
+steps 20500000 current 8 best 1 one 1804765 saved 256
+steps 20700000 current 17 best 1 one 1804938 saved 256
+steps 20900000 current 24 best 1 one 1804938 saved 256
+steps 21000000 current 1 best 1 one 1804938 saved 256
+steps 21200000 current 1 best 1 one 1840960 saved 256
+steps 21300000 current 7 best 1 one 1861090 saved 256
+steps 21400000 current 4 best 1 one 1872675 saved 256
+steps 21500000 current 6 best 1 one 1892351 saved 256
+steps 21600000 current 1 best 1 one 1904312 saved 256
+steps 21800000 current 1 best 1 one 1916474 saved 256
+steps 21900000 current 1 best 1 one 1931119 saved 256
+steps 22000000 current 1 best 1 one 1946907 saved 256
+steps 22100000 current 1 best 1 one 1962307 saved 256
+steps 22300000 current 23 best 1 one 1962324 saved 256
+steps 22400000 current 1 best 1 one 1962324 saved 256
+steps 22500000 current 19 best 1 one 1972055 saved 256
+steps 22600000 current 1 best 1 one 1972055 saved 256
+steps 22700000 current 20 best 1 one 1976988 saved 256
+steps 22800000 current 1 best 1 one 1976988 saved 256
+steps 22900000 current 6 best 1 one 1990474 saved 256
+steps 23000000 current 1 best 1 one 1997009 saved 256
+steps 23100000 current 6 best 1 one 2013255 saved 256
+steps 23200000 current 1 best 1 one 2025678 saved 256
+steps 23500000 current 21 best 1 one 2031351 saved 256
+steps 23700000 current 16 best 1 one 2031351 saved 256
+steps 23800000 current 1 best 1 one 2031351 saved 256
+steps 23900000 current 3 best 1 one 2045893 saved 256
+steps 24000000 current 1 best 1 one 2061754 saved 256
+steps 24200000 current 1 best 1 one 2077578 saved 256
+steps 24300000 current 5 best 1 one 2089494 saved 256
+END steps 24331209 best 1 one 2091172 distinct 256 exact-near 1095167 seconds 120 pairMoves 8515767 pairTests 77282843 poolTotal 152002465

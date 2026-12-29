@@ -1,0 +1,9 @@
+pairs 100 strongskip 12 eligible 1184 secs 0.00120221
+pairs 200 strongskip 24 eligible 2559 secs 0.00242898
+pairs 300 strongskip 33 eligible 4378 secs 0.0036358
+pairs 400 strongskip 34 eligible 6357 secs 0.00486502
+pairs 500 strongskip 35 eligible 8301 secs 0.00626797
+pairs 600 strongskip 35 eligible 10347 secs 0.00753785
+pairs 700 strongskip 35 eligible 12668 secs 0.0088341
+pairs 800 strongskip 35 eligible 15180 secs 0.0101401
+END pairs 868 strongskip 38 eligible 16770 secs 0.0111433
