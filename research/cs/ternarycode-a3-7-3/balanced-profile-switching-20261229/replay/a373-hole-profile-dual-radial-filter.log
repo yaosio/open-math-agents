@@ -1,0 +1,13 @@
+histograms 11440 typed pair histograms 357930 atlas profiles 507
+target E3 770 exact dual gap units 4869715 combo only 129 after required pair types and atlas size lower bounds 7
+minimal combined reduced-cost units 4805
+remaining combo type counts [[0, 1, 0, 0, 0, 0, 6, 0, 0, 0], [0, 0, 1, 0, 6, 0, 0, 0, 0, 0], [0, 0, 1, 0, 5, 1, 0, 0, 0, 0], [0, 0, 1, 0, 3, 3, 0, 0, 0, 0], [0, 0, 1, 0, 2, 4, 0, 0, 0, 0], [0, 0, 1, 0, 0, 6, 0, 0, 0, 0], [0, 0, 0, 0, 7, 0, 0, 0, 0, 0]]
+READY 7057424
+combo [0, 1, 0, 0, 0, 0, 6, 0, 0, 0] fixed minimum 4458620 radial minimum 3666755 combined lower 8125375 gap 4869715 survives False
+combo [0, 0, 1, 0, 6, 0, 0, 0, 0, 0] fixed minimum 157448 radial minimum 3751576 combined lower 3909024 gap 4869715 survives True
+combo [0, 0, 1, 0, 5, 1, 0, 0, 0, 0] fixed minimum 4805 radial minimum 385984 combined lower 390789 gap 4869715 survives True
+combo [0, 0, 1, 0, 3, 3, 0, 0, 0, 0] fixed minimum 2944521 radial minimum 810112 combined lower 3754633 gap 4869715 survives True
+combo [0, 0, 1, 0, 2, 4, 0, 0, 0, 0] fixed minimum 4886 radial minimum 386043 combined lower 390929 gap 4869715 survives True
+combo [0, 0, 1, 0, 0, 6, 0, 0, 0, 0] fixed minimum 3368839 radial minimum 385705 combined lower 3754544 gap 4869715 survives True
+combo [0, 0, 0, 0, 7, 0, 0, 0, 0, 0] fixed minimum 2761020 radial minimum 1552480 combined lower 4313500 gap 4869715 survives True
+remaining after radial transport 6

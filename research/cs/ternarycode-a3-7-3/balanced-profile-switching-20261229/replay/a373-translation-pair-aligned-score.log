@@ -1,0 +1,7 @@
+0 0 permutations 32 max overlap 93 exact aligned pairs 12288 cumulative 12288 strongskip 6671 extras 4594607 secs 2.93219
+0 1 permutations 32 max overlap 66 exact aligned pairs 6060 cumulative 18348 strongskip 11882 extras 5322847 secs 4.28107
+0 2 permutations 32 max overlap 69 exact aligned pairs 5943 cumulative 24291 strongskip 17036 extras 6037696 secs 5.57594
+1 1 permutations 32 max overlap 45 exact aligned pairs 10582 cumulative 34873 strongskip 26950 extras 6726170 secs 7.91793
+1 2 permutations 32 max overlap 54 exact aligned pairs 11078 cumulative 45951 strongskip 36260 extras 8650177 secs 9.66989
+2 2 permutations 32 max overlap 63 exact aligned pairs 8783 cumulative 54734 strongskip 43772 extras 10098052 secs 11.22
+scored 26 max near-one 72

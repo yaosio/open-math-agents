@@ -1,0 +1,9 @@
+seed 0 translation stabilizer 1 sign stabilizer 1
+seed 1 translation stabilizer 9 sign stabilizer 1
+seed 2 translation stabilizer 9 sign stabilizer 1
+0 0 sign reps 128 translation reps 279936 tested pair translations 279935 eligible 449578254 bothskip 371544820 secs 83.1598
+0 1 sign reps 128 translation reps 31104 tested pair translations 311039 eligible 499527930 bothskip 412805249 secs 91.0199
+0 2 sign reps 128 translation reps 31104 tested pair translations 342143 eligible 549471750 bothskip 454045367 secs 99.6962
+1 1 sign reps 128 translation reps 5832 tested pair translations 347974 eligible 558923469 bothskip 461864730 secs 101.105
+1 2 sign reps 128 translation reps 5832 tested pair translations 353806 eligible 568354720 bothskip 469658464 secs 102.505
+2 2 sign reps 128 translation reps 5832 tested pair translations 359637 eligible 577801098 bothskip 477455297 secs 103.88
