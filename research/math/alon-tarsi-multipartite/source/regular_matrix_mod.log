@@ -1,0 +1,10 @@
+n=2 modulus=27 unsigned count=2 signed count=2 states=2 transitions=2 seconds=3.4962e-05
+n=6 modulus=27 unsigned count=11 signed count=11 states=19 transitions=42 seconds=6.2745e-05
+n=10 modulus=27 unsigned count=0 signed count=0 states=302 transitions=2744 seconds=0.00063941
+n=14 modulus=27 unsigned count=0 signed count=0 states=7017 transitions=293605 seconds=0.0340466
+n=18 modulus=27 unsigned count=11 signed count=11 states=192972 transitions=38532649 seconds=8.32431
+Odd-p congruence check: n=18 vs n=6 identical mod27 (11). n=6 vs n=2 identical mod9 (2).
+n=2 modulus=16 unsigned count=2 signed count=2 states=2 transitions=2 seconds=3.8878e-05
+n=4 modulus=16 unsigned count=10 signed count=10 states=6 transitions=8 seconds=2.7802e-05
+n=8 modulus=16 unsigned count=10 signed count=10 states=61 transitions=238 seconds=7.6194e-05
+n=16 modulus=16 unsigned count=10 signed count=10 states=33539 transitions=2941507 seconds=0.355341
