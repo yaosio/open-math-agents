@@ -43,3 +43,17 @@ For each actual external edge whose two terminal positions are (X,y1,z1),(X,y2,z
 Route (X,y1,z1)→(X,y1,h)→(X,y2,h)→(X,y2,z2). All links nonzero; first/third distinct vertical lines because y-bands disjoint. The vertical segments leave their own block via proven clear rays and cannot hit internal geometry of any other block because y1 or y2 is confined to its own y band. The horizontal link is in a global gap or outside all slabs. Distinct external edges have distinct x, so their polylines are disjoint. All incidences at a terminal use the free port and no unused dummy edges are drawn. Clearances are strict away from allowed shared endpoint. All coordinates rational (piecewise monotone choices and finite integer slabs can be chosen rationally); scale to integers.
 
 Hence the claimed graph is drawable. The actual finite gadget plus this combinatorial/geometric construction suffices for H1; the main root still has other unproved lifting hypotheses. This is an ordinary proof independently audited, pending Lean, not an accepted submission.
+
+## 5. Machine-checked components and direct construction (Dec 29)
+
+Against the actual upstream Drawing definition, the following Lean 4.33.1 modules compile with only propext, Classical.choice, Quot.sound, no sorryAx:
+- [K6Terminal.lean](../source/lean/K6Terminal.lean): K6 with the exact six clear signed rays and -+--++ order.
+- [K7Terminal.lean](../source/lean/K7Terminal.lean): upstream K7 certificate, exchanged x/y axes, edge 3–4 deleted, two unbounded upward rays.
+- [BlockGluing.lean](../source/lean/BlockGluing.lean): general arbitrary-size assembly of internal drawings with disjoint bands/slabs and unique connector x values.
+- [Stretch.lean](../source/lean/Stretch.lean): arbitrary strictly increasing integer coordinate maps preserve three-link drawings and signed terminal-ray clearance, despite possible gaps in the integer images.
+
+[clique_block_construct.py](../source/clique_block_construct.py) implements the complete ordinary construction directly, without SAT or coordinate search, including loops, parallel edges, dummy ports, and mixed K7-e chains. Helper built the algorithm independently; root replayed the mixed 81-vertex/238-edge case and 40 reproducible mixed-block random controls (largest 60 vertices), using both exact intersection verifiers; runtime of 40 root controls 13.55s. The all-upward alternative gadget search was UNKNOWN (not UNSAT) after 60.09s and 630 refinement rounds; no need for that stronger condition.
+- [CliqueBlocks.lean](../source/lean/CliqueBlocks.lean): independently kernel-verified the entire closed clique partition theorem, uniqueness of each external neighbor, and the seven-vertex block classification (all standard axioms).
+- [PairOrientation.lean](../source/lean/PairOrientation.lean): proved a reusable common two-coloring of two fixed-point-free involutions on any finite linear-order type. This supplies the Euler orientation algebraically: the product has paired, disjoint orbits because an orbit shared by either involution would force a fixed point by the even/odd power identity.
+A 60-second mixed-sign K7-e gadget alternative attempt was UNKNOWN (61.8s, 224 refinement rounds), and is not needed for the ordinary proof.
+- [RegularFactors.lean](../source/lean/RegularFactors.lean): arbitrary k-regular directed multigraph edge decomposition, with loops and parallel edges allowed, is kernel-verified via Hall's theorem and removal of successive one-factors. No extra axioms.
