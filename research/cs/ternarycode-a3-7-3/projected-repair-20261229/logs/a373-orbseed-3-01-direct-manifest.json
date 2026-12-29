@@ -1,0 +1,233 @@
+[
+  {
+    "d": 20,
+    "x": 101,
+    "y": 180,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.566223601999809,
+    "nv": 601,
+    "clauses": 9814
+  },
+  {
+    "d": 42,
+    "x": 123,
+    "y": 205,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.9038695550007105,
+    "nv": 601,
+    "clauses": 9814
+  },
+  {
+    "d": 18,
+    "x": 19,
+    "y": 45,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.41490868300024886,
+    "nv": 601,
+    "clauses": 9826
+  },
+  {
+    "d": 18,
+    "x": 19,
+    "y": 180,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.06489226600024267,
+    "nv": 601,
+    "clauses": 9826
+  },
+  {
+    "d": 18,
+    "x": 45,
+    "y": 74,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.3270868489998975,
+    "nv": 601,
+    "clauses": 9814
+  },
+  {
+    "d": 18,
+    "x": 45,
+    "y": 101,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.44568920400161005,
+    "nv": 601,
+    "clauses": 9805
+  },
+  {
+    "d": 18,
+    "x": 45,
+    "y": 180,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 1.8984790820013586,
+    "nv": 601,
+    "clauses": 9817
+  },
+  {
+    "d": 18,
+    "x": 74,
+    "y": 180,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.2874796880005306,
+    "nv": 601,
+    "clauses": 9805
+  },
+  {
+    "d": 18,
+    "x": 101,
+    "y": 180,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.19843807800134527,
+    "nv": 601,
+    "clauses": 9814
+  },
+  {
+    "d": 20,
+    "x": 19,
+    "y": 74,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.11315200100034417,
+    "nv": 601,
+    "clauses": 9826
+  },
+  {
+    "d": 20,
+    "x": 19,
+    "y": 101,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.32980025699907856,
+    "nv": 601,
+    "clauses": 9826
+  },
+  {
+    "d": 20,
+    "x": 45,
+    "y": 74,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.1731013200005691,
+    "nv": 601,
+    "clauses": 9814
+  },
+  {
+    "d": 20,
+    "x": 45,
+    "y": 101,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.4111169850002625,
+    "nv": 601,
+    "clauses": 9805
+  },
+  {
+    "d": 20,
+    "x": 74,
+    "y": 101,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.6151757590014313,
+    "nv": 601,
+    "clauses": 9817
+  },
+  {
+    "d": 20,
+    "x": 74,
+    "y": 180,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.33061776899921824,
+    "nv": 601,
+    "clauses": 9805
+  },
+  {
+    "d": 42,
+    "x": 15,
+    "y": 44,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.09973566699954972,
+    "nv": 601,
+    "clauses": 9826
+  },
+  {
+    "d": 42,
+    "x": 15,
+    "y": 70,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.03794544499942276,
+    "nv": 601,
+    "clauses": 9814
+  },
+  {
+    "d": 42,
+    "x": 15,
+    "y": 123,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.996463864999896,
+    "nv": 601,
+    "clauses": 9817
+  },
+  {
+    "d": 42,
+    "x": 15,
+    "y": 205,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.7293596469990007,
+    "nv": 601,
+    "clauses": 9805
+  },
+  {
+    "d": 42,
+    "x": 44,
+    "y": 123,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.5355375759991148,
+    "nv": 601,
+    "clauses": 9826
+  },
+  {
+    "d": 42,
+    "x": 70,
+    "y": 123,
+    "mult": 6,
+    "status": 20,
+    "verified": true,
+    "sec": 0.16949348199887027,
+    "nv": 601,
+    "clauses": 9805
+  }
+]

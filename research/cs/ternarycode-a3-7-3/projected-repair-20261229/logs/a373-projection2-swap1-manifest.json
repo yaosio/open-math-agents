@@ -1,0 +1,128 @@
+[
+  {
+    "seed": "orbseed-1.txt",
+    "coords": [
+      0,
+      1
+    ],
+    "k": 1,
+    "vars": 2329,
+    "clauses": 56951,
+    "status": 0,
+    "verified": false,
+    "build": 0.1407676540002285,
+    "seconds": 15.024492976001056
+  },
+  {
+    "seed": "orbseed-1.txt",
+    "coords": [
+      0,
+      2
+    ],
+    "k": 1,
+    "vars": 2329,
+    "clauses": 56951,
+    "status": 20,
+    "verified": true,
+    "build": 0.20274618100120279,
+    "seconds": 1.5337594310003624
+  },
+  {
+    "seed": "orbseed-1.txt",
+    "coords": [
+      0,
+      3
+    ],
+    "k": 1,
+    "vars": 2329,
+    "clauses": 56951,
+    "status": 0,
+    "verified": false,
+    "build": 0.1654472310001438,
+    "seconds": 15.010324901000786
+  },
+  {
+    "seed": "orbseed-2.txt",
+    "coords": [
+      0,
+      1
+    ],
+    "k": 1,
+    "vars": 2329,
+    "clauses": 56951,
+    "status": 0,
+    "verified": false,
+    "build": 0.21170508599971072,
+    "seconds": 15.01222113699987
+  },
+  {
+    "seed": "orbseed-2.txt",
+    "coords": [
+      0,
+      2
+    ],
+    "k": 1,
+    "vars": 2329,
+    "clauses": 56951,
+    "status": 20,
+    "verified": true,
+    "build": 0.07896552400052315,
+    "seconds": 0.6495864520002215
+  },
+  {
+    "seed": "orbseed-2.txt",
+    "coords": [
+      0,
+      3
+    ],
+    "k": 1,
+    "vars": 2329,
+    "clauses": 56951,
+    "status": 0,
+    "verified": false,
+    "build": 0.1611190309995436,
+    "seconds": 15.021343796999645
+  },
+  {
+    "seed": "orbseed-3.txt",
+    "coords": [
+      0,
+      1
+    ],
+    "k": 1,
+    "vars": 2329,
+    "clauses": 56951,
+    "status": 0,
+    "verified": false,
+    "build": 0.09089359900099225,
+    "seconds": 15.012198903001263
+  },
+  {
+    "seed": "orbseed-3.txt",
+    "coords": [
+      0,
+      2
+    ],
+    "k": 1,
+    "vars": 2329,
+    "clauses": 56951,
+    "status": 0,
+    "verified": false,
+    "build": 0.10364262400071311,
+    "seconds": 15.010618817999784
+  },
+  {
+    "seed": "orbseed-3.txt",
+    "coords": [
+      0,
+      3
+    ],
+    "k": 1,
+    "vars": 2329,
+    "clauses": 56951,
+    "status": 0,
+    "verified": false,
+    "build": 0.12114866899901244,
+    "seconds": 15.019814822999251
+  }
+]

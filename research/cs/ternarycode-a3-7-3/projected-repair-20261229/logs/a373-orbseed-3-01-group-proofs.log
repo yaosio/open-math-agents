@@ -1,0 +1,21 @@
+groups 19 sizes [1, 5, 1, 5, 1, 12, 12, 7, 7, 5, 1, 5, 1, 12, 2, 5, 5, 1, 7]
+0 1 20 True 0.132 covered 6
+1 5 20 True 1.18 covered 36
+2 1 20 True 0.13 covered 42
+3 5 20 True 0.22 covered 72
+4 1 20 True 0.229 covered 78
+5 12 20 True 0.566 covered 150
+6 12 20 True 2.498 covered 222
+7 7 0 False 8.021 covered 222
+8 7 0 False 8.026 covered 222
+9 5 20 True 1.337 covered 252
+10 1 20 True 0.437 covered 258
+11 5 20 True 0.223 covered 288
+12 1 20 True 0.128 covered 294
+13 12 20 True 2.095 covered 357
+14 2 20 True 0.296 covered 366
+15 5 20 True 0.234 covered 396
+16 5 20 True 0.669 covered 426
+17 1 20 True 0.162 covered 432
+18 7 0 False 8.013 covered 432
+total 432 55.53411417299867

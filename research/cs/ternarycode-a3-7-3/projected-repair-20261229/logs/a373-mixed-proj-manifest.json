@@ -1,0 +1,122 @@
+[
+  {
+    "seed": 0,
+    "allowed": 43,
+    "color3": 10,
+    "color3verified": false,
+    "color3sec": 0.011982207999608363,
+    "extension": 20,
+    "verified": true,
+    "sec": 0.10004035700148961
+  },
+  {
+    "seed": 1,
+    "allowed": 40,
+    "color3": 10,
+    "color3verified": false,
+    "color3sec": 0.0050547419996291865,
+    "extension": 20,
+    "verified": true,
+    "sec": 0.4780636149989732
+  },
+  {
+    "seed": 2,
+    "allowed": 38,
+    "color3": 10,
+    "color3verified": false,
+    "color3sec": 0.04582311200101685,
+    "extension": 20,
+    "verified": true,
+    "sec": 0.13315937999868765
+  },
+  {
+    "seed": 3,
+    "allowed": 41,
+    "color3": 10,
+    "color3verified": false,
+    "color3sec": 0.004785905999597162,
+    "extension": 20,
+    "verified": true,
+    "sec": 0.27151215599951684
+  },
+  {
+    "seed": 4,
+    "allowed": 36,
+    "color3": 10,
+    "color3verified": false,
+    "color3sec": 0.012577801999213989,
+    "extension": 20,
+    "verified": true,
+    "sec": 1.0051453449996188
+  },
+  {
+    "seed": 5,
+    "allowed": 38,
+    "color3": 10,
+    "color3verified": false,
+    "color3sec": 0.01923971399992297,
+    "extension": 20,
+    "verified": true,
+    "sec": 1.7052433829994698
+  },
+  {
+    "seed": 6,
+    "allowed": 36,
+    "color3": 10,
+    "color3verified": false,
+    "color3sec": 0.015369322998594726,
+    "extension": 20,
+    "verified": true,
+    "sec": 0.15910894499938877
+  },
+  {
+    "seed": 7,
+    "allowed": 34,
+    "color3": 10,
+    "color3verified": false,
+    "color3sec": 0.005623584000204573,
+    "extension": 20,
+    "verified": true,
+    "sec": 0.662371856999016
+  },
+  {
+    "seed": 8,
+    "allowed": 40,
+    "color3": 10,
+    "color3verified": false,
+    "color3sec": 0.01314958500006469,
+    "extension": 20,
+    "verified": true,
+    "sec": 0.08230573400032881
+  },
+  {
+    "seed": 9,
+    "allowed": 36,
+    "color3": 10,
+    "color3verified": false,
+    "color3sec": 0.003329159000713844,
+    "extension": 20,
+    "verified": true,
+    "sec": 0.09985630799928913
+  },
+  {
+    "seed": 10,
+    "allowed": 38,
+    "color3": 10,
+    "color3verified": false,
+    "color3sec": 0.004265874000338954,
+    "extension": 20,
+    "verified": true,
+    "sec": 0.12564094600020326
+  },
+  {
+    "seed": 11,
+    "allowed": 34,
+    "color3": 10,
+    "color3verified": false,
+    "color3sec": 0.012265046001630253,
+    "extension": 20,
+    "verified": true,
+    "sec": 0.14900239500093448
+  }
+]

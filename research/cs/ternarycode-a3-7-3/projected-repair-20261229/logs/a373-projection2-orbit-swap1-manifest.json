@@ -1,0 +1,296 @@
+[
+  {
+    "seed": "orbseed-1.txt",
+    "coords": [
+      0,
+      4
+    ],
+    "k": 1,
+    "vars": 11884,
+    "clauses": 105905,
+    "status": 20,
+    "verified": true,
+    "build": 0.4442832869990525,
+    "seconds": 3.4401130890000786
+  },
+  {
+    "seed": "orbseed-1.txt",
+    "coords": [
+      0,
+      5
+    ],
+    "k": 1,
+    "vars": 11884,
+    "clauses": 105857,
+    "status": 0,
+    "verified": false,
+    "build": 0.3881884530001116,
+    "seconds": 12.029529613000705
+  },
+  {
+    "seed": "orbseed-1.txt",
+    "coords": [
+      0,
+      6
+    ],
+    "k": 1,
+    "vars": 11881,
+    "clauses": 105785,
+    "status": 20,
+    "verified": true,
+    "build": 0.6180475729997852,
+    "seconds": 6.669336495999232
+  },
+  {
+    "seed": "orbseed-1.txt",
+    "coords": [
+      4,
+      5
+    ],
+    "k": 1,
+    "vars": 11886,
+    "clauses": 105961,
+    "status": 20,
+    "verified": true,
+    "build": 0.29999512399990635,
+    "seconds": 0.10610036800062517
+  },
+  {
+    "seed": "orbseed-1.txt",
+    "coords": [
+      4,
+      6
+    ],
+    "k": 1,
+    "vars": 11886,
+    "clauses": 105961,
+    "status": 20,
+    "verified": true,
+    "build": 0.3350014650004596,
+    "seconds": 0.13535135599886416
+  },
+  {
+    "seed": "orbseed-1.txt",
+    "coords": [
+      5,
+      6
+    ],
+    "k": 1,
+    "vars": 11886,
+    "clauses": 105961,
+    "status": 20,
+    "verified": true,
+    "build": 0.333502588000556,
+    "seconds": 0.16739724699982617
+  },
+  {
+    "seed": "orbseed-2.txt",
+    "coords": [
+      0,
+      4
+    ],
+    "k": 1,
+    "vars": 11886,
+    "clauses": 105925,
+    "status": 0,
+    "verified": false,
+    "build": 0.3674354229988239,
+    "seconds": 12.01582750399939
+  },
+  {
+    "seed": "orbseed-2.txt",
+    "coords": [
+      0,
+      5
+    ],
+    "k": 1,
+    "vars": 11886,
+    "clauses": 105340,
+    "status": 20,
+    "verified": true,
+    "build": 0.5148484919991461,
+    "seconds": 4.1514089960001
+  },
+  {
+    "seed": "orbseed-2.txt",
+    "coords": [
+      0,
+      6
+    ],
+    "k": 1,
+    "vars": 11884,
+    "clauses": 105809,
+    "status": 0,
+    "verified": false,
+    "build": 0.45185825299995486,
+    "seconds": 12.010737050000898
+  },
+  {
+    "seed": "orbseed-2.txt",
+    "coords": [
+      4,
+      5
+    ],
+    "k": 1,
+    "vars": 11886,
+    "clauses": 105961,
+    "status": 20,
+    "verified": true,
+    "build": 0.3280879220001225,
+    "seconds": 0.15492305699990538
+  },
+  {
+    "seed": "orbseed-2.txt",
+    "coords": [
+      4,
+      6
+    ],
+    "k": 1,
+    "vars": 11886,
+    "clauses": 105961,
+    "status": 20,
+    "verified": true,
+    "build": 0.3304933149993303,
+    "seconds": 0.21471281199956138
+  },
+  {
+    "seed": "orbseed-2.txt",
+    "coords": [
+      5,
+      6
+    ],
+    "k": 1,
+    "vars": 11886,
+    "clauses": 105961,
+    "status": 20,
+    "verified": true,
+    "build": 0.37626639700101805,
+    "seconds": 0.28801146800105926
+  },
+  {
+    "seed": "orbseed-3.txt",
+    "coords": [
+      0,
+      4
+    ],
+    "k": 1,
+    "vars": 11881,
+    "clauses": 105365,
+    "status": 20,
+    "verified": true,
+    "build": 0.39337046800028475,
+    "seconds": 2.9856902539995644
+  },
+  {
+    "seed": "orbseed-3.txt",
+    "coords": [
+      0,
+      5
+    ],
+    "k": 1,
+    "vars": 11884,
+    "clauses": 105953,
+    "status": 0,
+    "verified": false,
+    "build": 0.5101627349995397,
+    "seconds": 12.016035499000282
+  },
+  {
+    "seed": "orbseed-3.txt",
+    "coords": [
+      0,
+      6
+    ],
+    "k": 1,
+    "vars": 11884,
+    "clauses": 105602,
+    "status": 20,
+    "verified": true,
+    "build": 0.3393767020006635,
+    "seconds": 8.408032903998901
+  },
+  {
+    "seed": "orbseed-3.txt",
+    "coords": [
+      2,
+      3
+    ],
+    "k": 1,
+    "vars": 11886,
+    "clauses": 105961,
+    "status": 20,
+    "verified": true,
+    "build": 0.37753394299943466,
+    "seconds": 0.38042126299842494
+  },
+  {
+    "seed": "orbseed-3.txt",
+    "coords": [
+      2,
+      4
+    ],
+    "k": 1,
+    "vars": 11884,
+    "clauses": 105917,
+    "status": 0,
+    "verified": false,
+    "build": 0.3536672640002507,
+    "seconds": 12.013098350000291
+  },
+  {
+    "seed": "orbseed-3.txt",
+    "coords": [
+      2,
+      5
+    ],
+    "k": 1,
+    "vars": 11881,
+    "clauses": 105905,
+    "status": 0,
+    "verified": false,
+    "build": 0.5047600590005459,
+    "seconds": 12.015548183000647
+  },
+  {
+    "seed": "orbseed-3.txt",
+    "coords": [
+      2,
+      6
+    ],
+    "k": 1,
+    "vars": 11881,
+    "clauses": 105941,
+    "status": 20,
+    "verified": true,
+    "build": 0.3672377229995618,
+    "seconds": 0.4705380499999592
+  },
+  {
+    "seed": "orbseed-3.txt",
+    "coords": [
+      4,
+      5
+    ],
+    "k": 1,
+    "vars": 11884,
+    "clauses": 105953,
+    "status": 0,
+    "verified": false,
+    "build": 0.3134172440004477,
+    "seconds": 12.009379800001625
+  },
+  {
+    "seed": "orbseed-3.txt",
+    "coords": [
+      4,
+      6
+    ],
+    "k": 1,
+    "vars": 11881,
+    "clauses": 105590,
+    "status": 20,
+    "verified": true,
+    "build": 0.6224229969993758,
+    "seconds": 6.015960816999723
+  }
+]

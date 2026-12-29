@@ -1,0 +1,22 @@
+0 20 101 180 20 True 0.566 covered 438 vars 601
+1 42 123 205 20 True 0.904 covered 444 vars 601
+2 18 19 45 20 True 0.415 covered 450 vars 601
+3 18 19 180 20 True 0.065 covered 456 vars 601
+4 18 45 74 20 True 0.327 covered 462 vars 601
+5 18 45 101 20 True 0.446 covered 468 vars 601
+6 18 45 180 20 True 1.898 covered 474 vars 601
+7 18 74 180 20 True 0.287 covered 480 vars 601
+8 18 101 180 20 True 0.198 covered 486 vars 601
+9 20 19 74 20 True 0.113 covered 492 vars 601
+10 20 19 101 20 True 0.33 covered 498 vars 601
+11 20 45 74 20 True 0.173 covered 504 vars 601
+12 20 45 101 20 True 0.411 covered 510 vars 601
+13 20 74 101 20 True 0.615 covered 516 vars 601
+14 20 74 180 20 True 0.331 covered 522 vars 601
+15 42 15 44 20 True 0.1 covered 528 vars 601
+16 42 15 70 20 True 0.038 covered 534 vars 601
+17 42 15 123 20 True 0.996 covered 540 vars 601
+18 42 15 205 20 True 0.729 covered 546 vars 601
+19 42 44 123 20 True 0.536 covered 552 vars 601
+20 42 70 123 20 True 0.169 covered 558 vars 601
+total 558 21.540059008000753

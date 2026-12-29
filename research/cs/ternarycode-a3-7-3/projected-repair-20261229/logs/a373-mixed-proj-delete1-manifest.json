@@ -1,0 +1,94 @@
+[
+  {
+    "seed": 0,
+    "group": [
+      0
+    ],
+    "k": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 0.23675276800167921,
+    "deleted": []
+  },
+  {
+    "seed": 1,
+    "group": [
+      1,
+      8
+    ],
+    "k": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 3.914835251000113,
+    "deleted": []
+  },
+  {
+    "seed": 2,
+    "group": [
+      2
+    ],
+    "k": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 0.4972174050017202,
+    "deleted": []
+  },
+  {
+    "seed": 3,
+    "group": [
+      3
+    ],
+    "k": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 0.25998278699989896,
+    "deleted": []
+  },
+  {
+    "seed": 4,
+    "group": [
+      4,
+      9
+    ],
+    "k": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 1.809113724000781,
+    "deleted": []
+  },
+  {
+    "seed": 5,
+    "group": [
+      5,
+      10
+    ],
+    "k": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 2.2036419800006115,
+    "deleted": []
+  },
+  {
+    "seed": 6,
+    "group": [
+      6
+    ],
+    "k": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 0.22659268799907295,
+    "deleted": []
+  },
+  {
+    "seed": 7,
+    "group": [
+      7,
+      11
+    ],
+    "k": 1,
+    "status": 20,
+    "verified": true,
+    "sec": 1.028996195000218,
+    "deleted": []
+  }
+]

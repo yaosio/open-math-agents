@@ -1,0 +1,102 @@
+[
+  {
+    "seed": 7,
+    "equiv": [
+      7,
+      11
+    ],
+    "fixed99": 20,
+    "fixed99verified": true,
+    "fixed99sec": 0.10531060799985426,
+    "swap": 20,
+    "verified": true,
+    "sec": 2.663062350000473
+  },
+  {
+    "seed": 6,
+    "equiv": [
+      6
+    ],
+    "fixed99": 20,
+    "fixed99verified": true,
+    "fixed99sec": 0.024486887999955798,
+    "swap": 20,
+    "verified": true,
+    "sec": 2.168863908000276
+  },
+  {
+    "seed": 4,
+    "equiv": [
+      4,
+      9
+    ],
+    "fixed99": 20,
+    "fixed99verified": true,
+    "fixed99sec": 0.13745107000067947,
+    "swap": 20,
+    "verified": true,
+    "sec": 5.504072011999597
+  },
+  {
+    "seed": 5,
+    "equiv": [
+      5,
+      10
+    ],
+    "fixed99": 20,
+    "fixed99verified": true,
+    "fixed99sec": 0.17965114199978416,
+    "swap": 20,
+    "verified": true,
+    "sec": 3.783333883000523
+  },
+  {
+    "seed": 2,
+    "equiv": [
+      2
+    ],
+    "fixed99": 20,
+    "fixed99verified": true,
+    "fixed99sec": 0.031823422001252766,
+    "swap": 20,
+    "verified": true,
+    "sec": 2.010515607000343
+  },
+  {
+    "seed": 1,
+    "equiv": [
+      1,
+      8
+    ],
+    "fixed99": 20,
+    "fixed99verified": true,
+    "fixed99sec": 0.13225129200145602,
+    "swap": 20,
+    "verified": true,
+    "sec": 6.793713871000364
+  },
+  {
+    "seed": 3,
+    "equiv": [
+      3
+    ],
+    "fixed99": 20,
+    "fixed99verified": true,
+    "fixed99sec": 0.23038423400066677,
+    "swap": 20,
+    "verified": true,
+    "sec": 2.704970258000685
+  },
+  {
+    "seed": 0,
+    "equiv": [
+      0
+    ],
+    "fixed99": 20,
+    "fixed99verified": true,
+    "fixed99sec": 0.018366541999057517,
+    "swap": 20,
+    "verified": true,
+    "sec": 3.056632454001374
+  }
+]
