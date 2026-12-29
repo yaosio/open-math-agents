@@ -1,0 +1,166 @@
+five-point support types [(0, 0, 2), (0, 1, 1), (1, 1, 1)]
+type (0, 0, 2) stabilizer 12 classes 195 ball 125 dual 0 live 70
+type (0, 1, 1) stabilizer 8 classes 268 ball 169 dual 0 live 99
+type (1, 1, 1) stabilizer 24 classes 106 ball 69 dual 0 live 37
+seconds 0.8763799429980281 row cache 177 live 206 dual 0
+FAMILY 683
+outer 5 inner 6 12-codes 123 reps 17 enum nodes 4745
+complete 5 6 counts [(0, 0), (10, 0), (20, 17)] secs 0.18623801300054765
+family 683 excluded True secs 0.2185201119973499
+FAMILY 685
+outer 5 inner 6 12-codes 177 reps 23 enum nodes 4378
+complete 5 6 counts [(0, 0), (10, 0), (20, 23)] secs 0.10063174499737215
+family 685 excluded True secs 0.35873585700028343
+FAMILY 686
+outer 5 inner 6 12-codes 45 reps 7 enum nodes 2935
+complete 5 6 counts [(0, 0), (10, 0), (20, 7)] secs 0.20651096199799213
+family 686 excluded True secs 0.5873633939991123
+FAMILY 698
+outer 5 inner 6 12-codes 441 reps 55 enum nodes 7430
+complete 5 6 counts [(0, 0), (10, 0), (20, 55)] secs 0.652245433000644
+family 698 excluded True secs 1.3262902669994219
+FAMILY 700
+outer 5 inner 6 12-codes 576 reps 70 enum nodes 7450
+complete 5 6 counts [(0, 0), (10, 0), (20, 70)] secs 0.49884072200075025
+family 700 excluded True secs 1.8828569249999418
+FAMILY 1635
+outer 5 inner 6 12-codes 405 reps 53 enum nodes 7795
+complete 5 6 counts [(0, 0), (10, 0), (20, 53)] secs 0.20478875399930985
+family 1635 excluded True secs 2.14387400600026
+FAMILY 1637
+outer 5 inner 6 12-codes 861 reps 109 enum nodes 15212
+complete 5 6 counts [(0, 0), (10, 0), (20, 109)] secs 0.4347760439995909
+family 1637 excluded True secs 2.7227552170006675
+FAMILY 1641
+outer 4 inner 5 12-codes 3270 reps 378 enum nodes 24473
+complete 4 5 counts [(0, 0), (10, 0), (20, 378)] secs 1.3895016419992317
+family 1641 excluded True secs 4.391024230000767
+FAMILY 1644
+outer 4 inner 5 12-codes 7233 reps 825 enum nodes 49383
+complete 4 5 counts [(0, 0), (10, 0), (20, 825)] secs 2.582113123000454
+family 1644 excluded True secs 7.338866060999862
+FAMILY 1649
+outer 5 inner 6 12-codes 2757 reps 321 enum nodes 33137
+complete 5 6 counts [(0, 0), (10, 0), (20, 321)] secs 1.19626746799986
+family 1649 excluded True secs 8.837683155998093
+FAMILY 1650
+outer 5 inner 6 12-codes 2439 reps 283 enum nodes 24721
+complete 5 6 counts [(0, 0), (10, 0), (20, 283)] secs 1.3861035049994825
+family 1650 excluded True secs 10.688660327999969
+FAMILY 1652
+outer 5 inner 6 12-codes 4950 reps 568 enum nodes 47537
+complete 5 6 counts [(0, 0), (10, 0), (20, 568)] secs 2.287350200000219
+family 1652 excluded True secs 13.377823697999702
+FAMILY 1761
+outer 2 inner 5 12-codes 195 reps 27 enum nodes 8669
+34-word slice witness 2 5 rep 3
+outer 5 inner 2 12-codes 195 reps 27 enum nodes 8669
+complete 5 2 counts [(0, 0), (10, 0), (20, 27)] secs 0.5217866399980267
+family 1761 excluded True secs 14.244011361999583
+FAMILY 1764
+outer 4 inner 5 12-codes 16476 reps 1860 enum nodes 93838
+complete 4 5 counts [(0, 0), (10, 0), (20, 1860)] secs 8.455251446997863
+family 1764 excluded True secs 23.486587093000708
+FAMILY 1768
+outer 4 inner 5 12-codes 7020 reps 796 enum nodes 37288
+complete 4 5 counts [(0, 0), (10, 0), (20, 796)] secs 5.033971772998484
+family 1768 excluded True secs 29.230961119999847
+FAMILY 1833
+outer 5 inner 6 12-codes 2910 reps 338 enum nodes 27960
+complete 5 6 counts [(0, 0), (10, 0), (20, 338)] secs 1.31324873199992
+family 1833 excluded True secs 31.051373450998653
+FAMILY 1836
+outer 5 inner 6 12-codes 2577 reps 299 enum nodes 24070
+complete 5 6 counts [(0, 0), (10, 0), (20, 299)] secs 1.303826397001103
+family 1836 excluded True secs 33.097131062997505
+FAMILY 3665
+outer 4 inner 6 12-codes 531 reps 67 enum nodes 9198
+complete 4 6 counts [(0, 0), (10, 0), (20, 67)] secs 0.33949701599703985
+family 3665 excluded True secs 33.872643126000185
+FAMILY 5221
+outer 4 inner 6 12-codes 30 reps 6 enum nodes 2192
+complete 4 6 counts [(0, 0), (10, 0), (20, 6)] secs 0.0345394159994612
+family 5221 excluded True secs 34.237075385000935
+FAMILY 5226
+outer 4 inner 6 12-codes 1419 reps 167 enum nodes 13568
+complete 4 6 counts [(0, 0), (10, 0), (20, 167)] secs 0.8157056760028354
+family 5226 excluded True secs 35.542097716999706
+FAMILY 5228
+outer 4 inner 6 12-codes 495 reps 61 enum nodes 5522
+complete 4 6 counts [(0, 0), (10, 0), (20, 61)] secs 0.28000812200116343
+family 5228 excluded True secs 36.337176722998265
+FAMILY 5348
+outer 4 inner 6 12-codes 54 reps 10 enum nodes 11860
+complete 4 6 counts [(0, 0), (10, 0), (20, 10)] secs 0.30985376500029815
+family 5348 excluded True secs 37.07887829799802
+FAMILY 5395
+outer 3 inner 6 12-codes 4446 reps 514 enum nodes 52540
+complete 3 6 counts [(0, 0), (10, 0), (20, 514)] secs 2.0847409429989057
+family 5395 excluded True secs 40.21703616599916
+FAMILY 5398
+outer 4 inner 6 12-codes 264 reps 34 enum nodes 7503
+complete 4 6 counts [(0, 0), (10, 0), (20, 34)] secs 0.2265757860004669
+family 5398 excluded True secs 40.92864593599734
+FAMILY 5445
+outer 2 inner 5 12-codes 909 reps 111 enum nodes 10485
+complete 2 5 counts [(0, 0), (10, 0), (20, 111)] secs 0.80299615200056
+family 5445 excluded True secs 42.30977012400035
+FAMILY 5473
+outer 5 inner 6 12-codes 90 reps 16 enum nodes 9198
+complete 5 6 counts [(0, 0), (10, 0), (20, 16)] secs 0.09813635200043791
+family 5473 excluded True secs 43.03621027199915
+FAMILY 5474
+outer 5 inner 6 12-codes 240 reps 34 enum nodes 8014
+complete 5 6 counts [(0, 0), (10, 0), (20, 34)] secs 0.4003489599999739
+family 5474 excluded True secs 43.95244903999992
+FAMILY 5476
+outer 3 inner 5 12-codes 7428 reps 852 enum nodes 56915
+complete 3 5 counts [(0, 0), (10, 0), (20, 852)] secs 3.645133326001087
+family 5476 excluded True secs 48.92859293500078
+FAMILY 5480
+outer 3 inner 6 12-codes 396 reps 52 enum nodes 11451
+34-word slice witness 3 6 rep 1
+outer 6 inner 3 12-codes 396 reps 52 enum nodes 11451
+complete 6 3 counts [(0, 0), (10, 0), (20, 52)] secs 1.0493601849993865
+family 5480 excluded True secs 50.53259048499967
+FAMILY 5730
+outer 5 inner 6 12-codes 414 reps 52 enum nodes 5173
+complete 5 6 counts [(0, 0), (10, 0), (20, 52)] secs 0.21740474499893025
+family 5730 excluded True secs 51.50618181800019
+FAMILY 5891
+outer 3 inner 6 12-codes 3255 reps 383 enum nodes 51527
+complete 3 6 counts [(0, 0), (10, 0), (20, 383)] secs 1.692837366997992
+family 5891 excluded True secs 54.035617251000076
+FAMILY 5905
+outer 5 inner 6 12-codes 1182 reps 140 enum nodes 11909
+complete 5 6 counts [(0, 0), (10, 0), (20, 140)] secs 1.0678800900022907
+family 5905 excluded True secs 55.670195268998214
+FAMILY 7306
+outer 5 inner 6 12-codes 2100 reps 248 enum nodes 26677
+complete 5 6 counts [(0, 0), (10, 0), (20, 248)] secs 0.8373503630027699
+family 7306 excluded True secs 57.04992179599867
+FAMILY 7332
+outer 4 inner 6 12-codes 324 reps 40 enum nodes 7933
+complete 4 6 counts [(0, 0), (10, 0), (20, 40)] secs 0.4758236410016252
+family 7332 excluded True secs 58.01852792899808
+FAMILY 43106
+outer 3 inner 6 12-codes 4386 reps 504 enum nodes 46968
+complete 3 6 counts [(0, 0), (10, 0), (20, 504)] secs 1.8140881750005065
+family 43106 excluded True secs 60.79200789499737
+FAMILY 262741
+outer 5 inner 6 12-codes 162 reps 26 enum nodes 4576
+complete 5 6 counts [(0, 0), (10, 0), (20, 26)] secs 0.07848908900268725
+family 262741 excluded True secs 61.388585185999546
+FAMILY 262770
+outer 5 inner 6 12-codes 285 reps 39 enum nodes 7699
+complete 5 6 counts [(0, 0), (10, 0), (20, 39)] secs 0.1100399839997408
+family 262770 excluded True secs 61.975689781000256
+FAMILY 263777
+outer 5 inner 6 12-codes 477 reps 61 enum nodes 8836
+complete 5 6 counts [(0, 0), (10, 0), (20, 61)] secs 0.1898501639989263
+family 263777 excluded True secs 63.050854002998676
+FAMILY 270690
+outer 5 inner 6 12-codes 312 reps 40 enum nodes 15273
+complete 5 6 counts [(0, 0), (10, 0), (20, 40)] secs 0.14614512299885973
+family 270690 excluded True secs 63.73448478199862
+total 39 excluded 39 seconds 64.147637449998
