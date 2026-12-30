@@ -1,0 +1,13 @@
+best 1 mask 1 nodes 1
+best 2 mask 3 nodes 2
+best 3 mask 7 nodes 3
+best 4 mask 4103 nodes 4
+best 5 mask 12295 nodes 5
+best 6 mask 28679 nodes 6
+best 7 mask 16805895 nodes 7
+best 8 mask 50360327 nodes 8
+best 9 mask 117469191 nodes 9
+best 10 mask 9581835 nodes 350
+best 11 mask 26359051 nodes 351
+best 12 mask 59913483 nodes 352
+EXACT max 12 nodes 34863 witness 59913483
