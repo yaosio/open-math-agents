@@ -1,0 +1,75 @@
+// Fast exact integer marginal-profile filter (no SAT optimizer).
+// Matches joint_quadratic_marginal_mod27_sym.py; optional stronger F6 gap.
+#include<bits/stdc++.h>
+using namespace std;
+struct O{int r,g,f,z;bool operator<(const O&b)const{return tie(r,g,f,z)<tie(b.r,b.g,b.f,b.z);}};
+using Key=pair<int,int>;using Table=map<Key,vector<O>>;
+vector<array<uint8_t,3>>T(14348907,{255,255,255});int pw[15],Eidx[7][7];vector<Key>E;vector<array<int,3>>tri,te;vector<int>inc[21];vector<pair<int,int>>links[21];vector<int>se[7];int gap=78;vector<array<uint8_t,9>>Ttrace(14348907);map<int,int>demand;bool use_balanced=false;unordered_set<uint64_t>balanced;
+using Mark=array<array<int8_t,8>,4>;unordered_map<uint64_t,Mark>marked;
+int minAfter(uint64_t k,int v){if(v>=4)return v;auto it=marked.find(k);if(it==marked.end())return 4;for(int r=v;r<4;r++)if(it->second[r][0]>=0)return r;return 4;}
+uint64_t bkey(int a,int b,int c){return (uint64_t(a)<<14|uint64_t(b)<<7|uint64_t(c))<<27;}
+uint64_t optkey(int r,int g,int f){return uint64_t(2*f+g+1)<<(9*(2-r));}
+array<uint8_t,3> get(int m){auto &v=T[m];if(v[0]!=255)return v;for(int k:pw)if(m/k%3==2){auto a=get(m-2*k),b=get(m-k);for(int i=0;i<3;i++)v[i]=min(a[i],b[i]);return v;}abort();}
+array<uint8_t,9> gettrace(int m){auto &v=Ttrace[m];if(v[0]!=255)return v;for(int k:pw)if(m/k%3==2){auto a=gettrace(m-2*k),b=gettrace(m-k);for(int i=0;i<9;i++)v[i]=min(a[i],b[i]);return v;}abort();}
+int sumset(int a,int b){int u=0;for(int z=0;z<3;z++)if(b>>z&1)u|=((a<<z)|(a>>(3-z)))&7;return u;}
+int tracecost(int q,int c,int base,int mask){auto v=gettrace(q);int res=(c%3+3)%3,m=999;for(int z=0;z<3;z++)if(mask>>z&1){int x=(base+9*z)%27;if(x<0)x+=27;assert(x%9==1+3*res);m=min(m,int(v[3*res+x/9]));}return m;}
+int zcount(int a){switch(a){case 21:return 28;case 14:return 36;case 9:return 34;case 8:return 30;case 6:return 31;case 4:return 35;case 5:return 36;case 2:return 33;case 1:return 32;case 0:return 34;default:return -999;}}
+int divceil9(int a){return a<=0?0:(a+8)/9;}
+int cost(int q,int s){return int(get(q)[(s%3+3)%3]);}
+// A lower cost array L_T can supply at most sum_{T contains i}L_T
+// marked high excess to axis i. The remaining slack has <=3 total
+// axis contributions per unit and <=1 per individual axis. Permit
+// one exceptional axis: drop largest demand deficit (safe relaxation).
+bool ownerSlack(const array<int,7>&p,int R,int rt,const int*aa){
+ if(rt>R)return false;int sum=0,largest=0,second=0,spare=R-rt;
+ for(int j=0;j<7;j++){auto it=demand.find(p[j]);assert(it!=demand.end());int z=max(0,it->second-aa[j]);sum+=z;if(z>=largest){second=largest;largest=z;}else second=max(second,z);}
+ return sum-largest<=3*spare&&second<=spare;
+}
+// Exact low-cost marked-supply possibilities, relaxed independently by
+// triple. For r>=4 optimistic all high excess useful in each axis.
+// Additional slack DP is over total R only; no actual profile lost.
+bool markedPossible(const array<int,7>&p,int R,int rt,const int*L,const uint64_t*K,int depth){
+ int spare=R-rt;if(spare<0)return false;if(spare>2&&depth!=0&&depth<21)return true;
+ int d[7],sum=0,mx=0;for(int i=0;i<7;i++){d[i]=demand.at(p[i]);sum+=d[i];mx=max(mx,d[i]);}
+ auto test=[&](int exception,int need){
+  int D[25],N[25];fill(D,D+25,-999);D[0]=0;
+  for(int t=0;t<35;t++){auto a=tri[t];int m=0;for(int j=0;j<3;j++)if(a[j]!=exception)m|=1<<j;auto it=marked.find(K[t]);
+   int value[25];for(int z=0;z<=spare;z++){int c=L[t]+z;value[z]=c>=4?__builtin_popcount((unsigned)m)*c:(it==marked.end()?-999:int(it->second[c][m]));}
+   fill(N,N+25,-999);for(int i=0;i<=spare;i++)if(D[i]>=0)for(int z=0;z+i<=spare;z++)if(value[z]>=0)N[i+z]=max(N[i+z],D[i]+value[z]);copy(N,N+25,D);
+  }return *max_element(D,D+spare+1)>=need;
+ };
+ if(!test(-1,sum-mx))return false;
+ if(depth<21)return true;
+ for(int e=0;e<7;e++)if(test(e,sum-d[e]))return true;return false;
+}
+struct Exact{
+ int R,f2,f6,s,totn=0;array<int,7>p;const Table &tt;bool modular;int zm[21],base[7];
+ vector<O>opts[21];int fs[21],rs[21],gs[21],mf[21],order[21],rem[22],trsum[35],qi[7],zr[7]={},res[7],tar[7],suf[22][7];O chosen[21];bool set[21]={};uint64_t trkey[35];vector<vector<Key>>sym;
+ uint64_t nodes=0;
+ Exact(array<int,7>p,int R,int f2,int f6,const Table&tt):R(R),f2(f2),f6(f6),p(p),tt(tt){s=accumulate(p.begin(),p.end(),0);modular=R<15;}
+ bool canonical(){for(auto &v:sym)for(auto [a,b]:v){if(!set[a]||!set[b])break;if(chosen[b]<chosen[a])return false;if(chosen[a]<chosen[b])break;}return true;}
+ bool dfs(int i,int total){nodes++;if(total>f2||total+rem[i]<f2||!canonical())return false;
+
+  int r=0;for(int j=0;j<21;j++)r+=rs[j];if(5*r>3*R||(R<=7&&r>1))return false;r=0;int axis[7]={},lowerT[35];for(int t=0;t<35;t++){auto a=te[t];int v=max({divceil9(trsum[t]-21),rs[a[0]],rs[a[1]],rs[a[2]]});if(use_balanced)v=minAfter(trkey[t],v);lowerT[t]=v;r+=v;for(int j:tri[t])axis[j]+=v;}if(!ownerSlack(p,R,r,axis))return false;
+  int q=0;for(int o=0;o<7;o++){if(modular){int m=1;for(int j:se[o]){m=sumset(m,zm[j]);if(m==7)break;}q+=tracecost(qi[o],res[o],base[o],m);}else q+=cost(qi[o],res[o]);}if(q>f6)return false;if(!markedPossible(p,R,r,lowerT,trkey,i))return false;
+  if(i==21){bool scalar=true;for(int j=0;j<7;j++)scalar&=p[j]%3==p[0]%3;for(int j:gs)scalar&=j==0;if(f6<96&&scalar&&f6!=0&&f6!=72&&f6!=81&&f6!=90)return false;return true;}
+  int j=order[i],oldf=fs[j],oldr=rs[j],oldg=gs[j],oldz=zm[j];for(O o:opts[j]){int df=o.f-oldf;fs[j]=o.f;rs[j]=o.r;gs[j]=o.g;zm[j]=o.z;chosen[j]=o;set[j]=true;for(int t:inc[j]){trsum[t]+=df;if(use_balanced){int k=find(te[t].begin(),te[t].end(),j)-te[t].begin();trkey[t]+=optkey(k,o.g,o.f);}}for(auto [k,w]:links[j]){qi[k]+=(o.g-oldg)*w;}if(dfs(i+1,total+df))return true;for(auto [k,w]:links[j]){qi[k]-=(o.g-oldg)*w;}for(int t:inc[j]){trsum[t]-=df;if(use_balanced){int k=find(te[t].begin(),te[t].end(),j)-te[t].begin();trkey[t]-=optkey(k,o.g,o.f);}}}
+  fs[j]=oldf;rs[j]=oldr;gs[j]=oldg;zm[j]=oldz;set[j]=false;return false;}
+ bool run(){for(int j=0;j<21;j++){auto[a,b]=E[j];map<pair<int,int>,pair<int,int>>m;for(O o:tt.at({p[a],p[b]})){if(f6<gap&&o.g)continue;auto k=make_pair(o.g,o.f);auto it=m.find(k);if(it==m.end())m[k]={o.r,1<<o.z};else{it->second.first=min(it->second.first,o.r);it->second.second|=1<<o.z;}}if(m.empty())return false;fs[j]=rs[j]=999;gs[j]=-1;mf[j]=0;zm[j]=0;for(auto [k,opt]:m){auto[g,f]=k;auto[r,z]=opt;opts[j].push_back({r,g,f,z});zm[j]|=z;fs[j]=min(fs[j],f);rs[j]=min(rs[j],r);mf[j]=max(mf[j],f);gs[j]=(gs[j]==-1||gs[j]==g)?g:2;}sort(opts[j].begin(),opts[j].end(),[](O a,O b){return tie(a.f,a.r,a.g,a.z)<tie(b.f,b.r,b.g,b.z);});order[j]=j;}
+  stable_sort(order,order+21,[&](int a,int b){return make_pair(opts[a].size(),fs[a]-mf[a])<make_pair(opts[b].size(),fs[b]-mf[b]);});rem[21]=0;for(int k=20;k>=0;k--)rem[k]=rem[k+1]+mf[order[k]]-fs[order[k]];for(int t=0;t<35;t++){trkey[t]=bkey(p[tri[t][0]],p[tri[t][1]],p[tri[t][2]]);trsum[t]=0;for(int j:te[t])trsum[t]+=fs[j];for(int i:tri[t])trsum[t]+=p[i];}for(int o=0;o<7;o++){qi[o]=0;for(int k=0;k<15;k++)qi[o]+=pw[k]*gs[se[o][k]];res[o]=-s+p[o];if(modular){base[o]=100;for(int j=0;j<7;j++)if(j!=o)base[o]-=3*zcount(p[j]);}}
+  for(int i=1;i<6;i++)if(p[i]==p[i+1]){vector<Key>a;for(int k=0;k<i;k++)a.push_back({Eidx[k][i],Eidx[k][i+1]});sym.push_back(a);}
+  return dfs(0,accumulate(fs,fs+21,0));}
+};
+int main(int ac,char**av){int e=atoi(av[1]);if(ac>2)gap=atoi(av[2]);use_balanced=ac>3;assert(use_balanced);if(use_balanced){ifstream b("../scratch-cache/balanced-triple-patterns.txt");int a,c,d,f[3],g[3];while(b>>a>>c>>d>>f[0]>>g[0]>>f[1]>>g[1]>>f[2]>>g[2]){for(int m=0;m<8;m++){uint64_t k=bkey(a,c,d);for(int j=0;j<3;j++)if(m>>j&1)k+=optkey(j,g[j],f[j]);balanced.insert(k);}}cerr<<"balanced table projections "<<balanced.size()<<endl;FILE*fm=popen("gzip -dc ../scratch-cache/low-cost-triple-pair-marked-atlas.txt.gz","r");assert(fm);int r;unsigned long long k,m;while(fscanf(fm,"%d %llu %llu",&r,&k,&m)==3){auto it=marked.find(k);if(it==marked.end()){Mark a;for(auto&v:a)v.fill(-1);it=marked.emplace(k,a).first;}for(int q=0;q<8;q++){int b=-1;for(auto z=m;z;z&=z-1){int h=__builtin_ctzll(z),v=0;for(int i=0;i<3;i++)if(q>>i&1)v+=(h>>(4-2*i))&3;b=max(b,v);}it->second[r][q]=b;}}assert(pclose(fm)==0&&!marked.empty());cerr<<"marked triple atlas keys "<<marked.size()<<endl;}pw[14]=1;for(int i=13;i>=0;i--)pw[i]=3*pw[i+1];for(auto &a:Ttrace)a.fill(255);ifstream ft("../scratch-cache/trace-torus-cost.txt");for(int m=0;m<32768;m++){int k;ft>>k;assert(k==m);int n=0;for(int j=0;j<15;j++)if(m>>j&1)n+=pw[j];for(int j=0;j<9;j++){int x;ft>>x;Ttrace[n][j]=x;}}ifstream f("../scratch-cache/quadratic-torus-cost.txt");for(int m=0;m<32768;m++){int k,x,y,z;f>>k>>x>>y>>z;assert(k==m);int n=0;for(int j=0;j<15;j++)if(m>>j&1)n+=pw[j];T[n]={(uint8_t)x,(uint8_t)y,(uint8_t)z};}for(int i=0;i<7;i++)for(int j=i+1;j<7;j++){Eidx[i][j]=E.size();E.emplace_back(i,j);}for(int i=0;i<7;i++)for(int j=i+1;j<7;j++)for(int k=j+1;k<7;k++){array<int,3>a={Eidx[i][j],Eidx[i][k],Eidx[j][k]};for(int v:a)inc[v].push_back(te.size());te.push_back(a);tri.push_back({i,j,k});}for(int o=0;o<7;o++)for(int j=0;j<21;j++){auto[a,b]=E[j];if(a==o||b==o)continue;links[j].push_back({o,pw[se[o].size()]});se[o].push_back(j);}
+ Table Tt[5];for(int i=0;i<5;i++){ifstream q(i==1?"../scratch-cache/pair-marginal-no-low-tight-1.txt":"../scratch-cache/pair-marginal-zerozero-"+to_string(i)+".txt");int a,b,r,g,f,z;while(q>>a>>b>>r>>g>>f>>z)Tt[i][{a,b}].push_back({r,g,f,z});}
+ for(int a=26;a<=38;a++)for(int b=26;b<=38;b++){int c=100-a-b;if(c<26||c>38)continue;int n=a*a+b*b+c*c-a*b-a*c-b*c;assert((n-1)%3==0);int p=(n-1)/3,d=max(0,a-33)+max(0,b-33)+max(0,c-33);auto it=demand.find(p);if(it==demand.end())demand[p]=d;else it->second=min(it->second,d);}int G=405*e-311430;for(int R=(ac>4?atoi(av[4]):0);R<=min(ac>5?atoi(av[5]):24,G/108);R++){auto &tt=Tt[R/5];set<int>Aset;for(auto &kv:tt){auto [a,b]=kv.first;Aset.insert(a);Aset.insert(b);}vector<int>A;for(int a:Aset)if(R>=15||zcount(a)!=-999)A.push_back(a);map<Key,array<int,4>>m;for(auto &kv:tt){int f=999,r=999,g=-1,z=0;for(O o:kv.second){f=min(f,o.f);r=min(r,o.r);g=(g==-1||g==o.g)?o.g:2;z|=1<<o.z;}m[kv.first]={f,r,g,z};}int F1hi=(735+9*R)/15,F1lo=max(0,(735+9*R-(G-108*R)/3+14)/15);uint64_t before=0,after=0,surv=0,nodes=0;array<int,7>p;
+ function<void(int,int,int)>go=[&](int i,int at,int s){if(i<7){for(int j=at;j<(int)A.size();j++){int a=A[j];if(s+a*(7-i)>F1hi)break;if(s+a+(6-i)*A.back()<F1lo)continue;p[i]=a;go(i+1,j,s+a);}return;}if(s<F1lo||s>F1hi)return;
+ int dem[7],ds=0,dm=0;for(int j=0;j<7;j++){auto it=demand.find(p[j]);if(it==demand.end())return;dem[j]=it->second;ds+=dem[j];dm=max(dm,dem[j]);}
+ if(ds-dm>3*R)return;
+ int capPair[21];for(int j=0;j<21;j++){auto[a,b]=E[j];int u=0,v=0;for(int i=0;i<7;i++)if(i!=a&&i!=b){u+=dem[i];v=max(v,dem[i]);}capPair[j]=(3*R-u+v)/10;if(3*R<u-v)return; if(R<=7)capPair[j]=min(1,capPair[j]);}
+ int lo=0,rs=0,hi=(735+9*R-15*s)/5;int fmin[21],rmin[21],gs[21],zs[21];for(int j=0;j<21;j++){auto[a,b]=E[j];auto it=m.find({p[a],p[b]});if(it==m.end())return;auto v=it->second;if(v[1]>capPair[j])return;fmin[j]=v[0];rmin[j]=v[1];gs[j]=v[2];zs[j]=v[3];lo+=v[0];rs+=v[1];}if(lo>hi||5*rs>3*R||(R<=7&&rs>1))return;int rt=0,axis[7]={},lowerT[35];uint64_t keyT[35];for(int t=0;t<35;t++){int x=0,r=0;for(int i:tri[t])x+=p[i];for(int j:te[t])x+=fmin[j],r=max(r,rmin[j]);int v=max(r,divceil9(x-21));keyT[t]=bkey(p[tri[t][0]],p[tri[t][1]],p[tri[t][2]]);if(use_balanced)v=minAfter(keyT[t],v);lowerT[t]=v;rt+=v;for(int j:tri[t])axis[j]+=v;}if(!ownerSlack(p,R,rt,axis)||!markedPossible(p,R,rt,lowerT,keyT,0))return;int q=0;for(int o=0;o<7;o++){int n=0;for(int k=0;k<15;k++)n+=pw[k]*gs[se[o][k]];if(R<15){int m=1,b=100;for(int j:se[o]){m=sumset(m,zs[j]);if(m==7)break;}for(int j=0;j<7;j++)if(j!=o)b-=3*zcount(p[j]);q+=tracecost(n,-s+p[o],b,m);}else q+=cost(n,-s+p[o]);}for(int f2=lo;f2<=hi;f2++){int f3=735+9*R-15*s-5*f2,rem=G-15*f2-8*f3-108*R;if(rem<0||rem%5)continue;int f6=rem/5;before++;if(f6<q||f6%3)continue;if(f6<gap){if(f6!=0&&(gap>=96||f6!=72))continue;bool ok=true;for(int a:p)ok&=a%3==p[0]%3;for(int j=0;j<21;j++){auto[a,b]=E[j];bool v=false;for(O o:tt.at({p[a],p[b]}))v|=o.g==0;ok&=v;}if(!ok)continue;}
+ bool all5=all_of(p.begin(),p.end(),[](int a){return a==5;});if(all5&&f2==42&&(R==1||R==2||(R==0&&f6<294)||(R<5&&f6<96)))continue;after++;if(after%100==0)cerr<<"PROGRESS "<<R<<" "<<after<<" nodes "<<nodes<<" p ";if(after%100==0){for(int a:p)cerr<<a<<",";cerr<<endl;}
+ Table cut;for(int j=0;j<21;j++){auto[a,b]=E[j];auto key=make_pair(p[a],p[b]);if(cut.count(key))continue;for(auto o:tt.at(key))if(o.r<=capPair[j])cut[key].push_back(o);}
+ // Pair cap is a function of the outside marginal multiset, so equal
+ // pair keys have identical caps. Earlier minimum check guarantees nonempty.
+ Exact x(p,R,f2,f6,cut);bool ok=x.run();nodes+=x.nodes;if(!ok)continue;surv++;cout<<"PAIR SURVIVOR "<<e<<" "<<R<<" (";for(int a:p)cout<<a<<",";cout<<") "<<f2<<" "<<f3<<" "<<f6<<" options ";for(O o:x.chosen)cout<<"("<<o.r<<","<<o.g<<","<<o.f<<","<<o.z<<") ";cout<<endl;}};go(0,0,0);cout<<"E3 "<<e<<" R "<<R<<" before "<<before<<" after "<<after<<" exact after "<<surv<<" nodes "<<nodes<<endl;}}
