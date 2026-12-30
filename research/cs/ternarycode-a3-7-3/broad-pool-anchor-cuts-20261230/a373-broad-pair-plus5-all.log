@@ -1,0 +1,60 @@
+/tmp/a373-broad-pair60-21117.txt
+pairs 1830 cases 1830 cap99 1830 cases with eligible outsiders 1830
+case 0 cap 99 eligible 1676 witness nodes 20076 feasible individuals 1404 min omissions 4980 exact slots with >=K 144878 directed edges 1267014 capped 0 sec 8.55326
+case 1 cap 99 eligible 1625 witness nodes 8865 feasible individuals 1469 min omissions 3947 exact slots with >=K 602558 directed edges 5438300 capped 0 sec 25.9449
+case 2 cap 99 eligible 1616 witness nodes 16320 feasible individuals 1308 min omissions 4817 exact slots with >=K 83818 directed edges 949682 capped 0 sec 4.71963
+/tmp/a373-broad-pair60-26812.txt
+pairs 1830 cases 1830 cap99 1830 cases with eligible outsiders 1830
+case 0 cap 99 eligible 1656 witness nodes 19921 feasible individuals 1344 min omissions 5637 exact slots with >=K 216835 directed edges 2376954 capped 0 sec 14.7432
+case 1 cap 99 eligible 1634 witness nodes 12664 feasible individuals 1448 min omissions 4478 exact slots with >=K 535396 directed edges 4495802 capped 0 sec 29.507
+case 2 cap 99 eligible 1616 witness nodes 4159 feasible individuals 1543 min omissions 2559 exact slots with >=K 608053 directed edges 6641168 capped 0 sec 20.9805
+/tmp/a373-broad-pair60-34140.txt
+pairs 1830 cases 1830 cap99 1830 cases with eligible outsiders 1830
+case 0 cap 99 eligible 1619 witness nodes 12067 feasible individuals 1404 min omissions 4501 exact slots with >=K 325799 directed edges 3685378 capped 0 sec 14.9171
+case 1 cap 99 eligible 1628 witness nodes 8154 feasible individuals 1434 min omissions 3801 exact slots with >=K 204968 directed edges 2051738 capped 0 sec 9.82143
+case 2 cap 99 eligible 1590 witness nodes 4369 feasible individuals 1509 min omissions 2468 exact slots with >=K 643871 directed edges 7374574 capped 0 sec 24.4013
+/tmp/a373-broad-pair60-44749.txt
+pairs 1830 cases 1830 cap99 1830 cases with eligible outsiders 1830
+case 0 cap 99 eligible 1683 witness nodes 29091 feasible individuals 1347 min omissions 6927 exact slots with >=K 59305 directed edges 656384 capped 0 sec 5.01077
+case 1 cap 99 eligible 1661 witness nodes 27454 feasible individuals 1345 min omissions 5275 exact slots with >=K 101830 directed edges 897590 capped 0 sec 8.01086
+case 2 cap 99 eligible 1639 witness nodes 11691 feasible individuals 1421 min omissions 4648 exact slots with >=K 424282 directed edges 4571384 capped 0 sec 21.4154
+/tmp/a373-broad-pair60-50395.txt
+pairs 1830 cases 1830 cap99 1830 cases with eligible outsiders 1830
+case 0 cap 99 eligible 1590 witness nodes 15443 feasible individuals 1382 min omissions 5297 exact slots with >=K 422735 directed edges 4954888 capped 0 sec 25.3846
+case 1 cap 99 eligible 1630 witness nodes 14965 feasible individuals 1372 min omissions 4676 exact slots with >=K 270079 directed edges 2807796 capped 0 sec 13.917
+case 2 cap 99 eligible 1599 witness nodes 14854 feasible individuals 1338 min omissions 4149 exact slots with >=K 215069 directed edges 1810424 capped 0 sec 10.5312
+/tmp/a373-broad-pair60-6392.txt
+pairs 1830 cases 1830 cap99 1830 cases with eligible outsiders 1830
+case 0 cap 99 eligible 1456 witness nodes 2688 feasible individuals 1408 min omissions 1852 exact slots with >=K 143231 directed edges 1371870 capped 0 sec 4.92859
+case 1 cap 99 eligible 1423 witness nodes 3361 feasible individuals 1333 min omissions 2048 exact slots with >=K 80420 directed edges 689724 capped 0 sec 2.89472
+case 2 cap 99 eligible 1448 witness nodes 6049 feasible individuals 1252 min omissions 2818 exact slots with >=K 71318 directed edges 504700 capped 0 sec 2.52676
+/tmp/a373-broad-pair60-65521.txt
+pairs 1830 cases 1830 cap99 1830 cases with eligible outsiders 1830
+case 0 cap 99 eligible 1677 witness nodes 30317 feasible individuals 1281 min omissions 4766 exact slots with >=K 17282 directed edges 148778 capped 0 sec 2.27234
+case 1 cap 99 eligible 1671 witness nodes 20785 feasible individuals 1304 min omissions 3770 exact slots with >=K 86229 directed edges 724922 capped 0 sec 7.27237
+case 2 cap 99 eligible 1642 witness nodes 9253 feasible individuals 1474 min omissions 3695 exact slots with >=K 454931 directed edges 4046848 capped 0 sec 23.3575
+/tmp/a373-broad-pair60-69487.txt
+pairs 1830 cases 1830 cap99 1830 cases with eligible outsiders 1830
+case 0 cap 99 eligible 1664 witness nodes 17675 feasible individuals 1377 min omissions 4750 exact slots with >=K 90522 directed edges 776068 capped 0 sec 5.66338
+case 1 cap 99 eligible 1639 witness nodes 6486 feasible individuals 1508 min omissions 3219 exact slots with >=K 844132 directed edges 7622546 capped 0 sec 37.1416
+case 2 cap 99 eligible 1612 witness nodes 8760 feasible individuals 1460 min omissions 3619 exact slots with >=K 743394 directed edges 8058728 capped 0 sec 36.1367
+/tmp/a373-broad-pair60-83264.txt
+pairs 1830 cases 1830 cap99 1830 cases with eligible outsiders 1830
+case 0 cap 99 eligible 1460 witness nodes 2502 feasible individuals 1402 min omissions 1817 exact slots with >=K 130305 directed edges 1172330 capped 0 sec 5.34418
+case 1 cap 99 eligible 1423 witness nodes 2407 feasible individuals 1372 min omissions 1752 exact slots with >=K 73099 directed edges 681108 capped 0 sec 3.51283
+case 2 cap 99 eligible 1353 witness nodes 4193 feasible individuals 1226 min omissions 2452 exact slots with >=K 48310 directed edges 398604 capped 0 sec 1.89034
+/tmp/a373-broad-pair60-85232.txt
+pairs 1830 cases 1830 cap99 1830 cases with eligible outsiders 1830
+case 0 cap 99 eligible 1655 witness nodes 18525 feasible individuals 1370 min omissions 4821 exact slots with >=K 274762 directed edges 2932524 capped 0 sec 15.9173
+case 1 cap 99 eligible 1624 witness nodes 12260 feasible individuals 1420 min omissions 4598 exact slots with >=K 258689 directed edges 2132598 capped 0 sec 12.0861
+case 2 cap 99 eligible 1572 witness nodes 5342 feasible individuals 1454 min omissions 3263 exact slots with >=K 1148075 directed edges 11527866 capped 0 sec 46.9707
+/tmp/a373-broad-pair60-97289.txt
+pairs 1830 cases 1830 cap99 1830 cases with eligible outsiders 1830
+case 0 cap 99 eligible 1544 witness nodes 21690 feasible individuals 1206 min omissions 3775 exact slots with >=K 18025 directed edges 132106 capped 0 sec 1.35734
+case 1 cap 99 eligible 1603 witness nodes 11357 feasible individuals 1349 min omissions 4321 exact slots with >=K 235429 directed edges 2899266 capped 0 sec 9.95176
+case 2 cap 99 eligible 1540 witness nodes 13908 feasible individuals 1290 min omissions 4402 exact slots with >=K 74239 directed edges 611718 capped 0 sec 4.17022
+/tmp/a373-broad-pair60-97927.txt
+pairs 1830 cases 1830 cap99 1830 cases with eligible outsiders 1830
+case 0 cap 99 eligible 1679 witness nodes 31901 feasible individuals 1332 min omissions 5809 exact slots with >=K 105623 directed edges 1264456 capped 0 sec 8.56789
+case 1 cap 99 eligible 1640 witness nodes 16342 feasible individuals 1367 min omissions 4631 exact slots with >=K 561361 directed edges 5628854 capped 0 sec 30.6312
+case 2 cap 99 eligible 1627 witness nodes 7833 feasible individuals 1493 min omissions 3601 exact slots with >=K 1222754 directed edges 10463922 capped 0 sec 57.7132

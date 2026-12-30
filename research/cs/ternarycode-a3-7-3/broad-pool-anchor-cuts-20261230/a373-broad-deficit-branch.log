@@ -1,0 +1,21 @@
+branch 0 result 0 elapsed 15.0006
+branch 1 result 0 elapsed 30.0016
+branch 2 result 0 elapsed 45.0019
+branch 3 result 0 elapsed 60.003
+branch 4 result 0 elapsed 75.0039
+branch 5 result 0 elapsed 90.0102
+branch 6 result 0 elapsed 105.029
+branch 7 result 0 elapsed 120.029
+branch 8 result 0 elapsed 135.03
+branch 9 result 0 elapsed 150.031
+branch 10 result 0 elapsed 165.034
+branch 11 result 0 elapsed 180.035
+branch 12 result 0 elapsed 195.043
+branch 13 result 0 elapsed 210.044
+branch 14 result 0 elapsed 225.044
+branch 15 result 0 elapsed 240.045
+branch 16 result 0 elapsed 255.046
+branch 17 result 0 elapsed 270.047
+branch 18 result 0 elapsed 285.048
+branch 19 result 20 elapsed 289.193
+END 1 unsat branches 19 unknown branches 20 required
