@@ -1,0 +1,21 @@
+MATCH 152 595 60 8 27 4 3 2 1
+MATCH 595 152 57 43 23 4 3 2 1
+TOTAL orientations 2208 alignments 523 compatible 2 possible classes 2
+intersection 0 2
+intersection 1 14
+intersection 2 37
+intersection 3 77
+intersection 4 56
+intersection 5 71
+intersection 6 71
+intersection 7 44
+intersection 8 37
+intersection 9 33
+intersection 10 12
+intersection 11 8
+intersection 12 1
+intersection 14 2
+intersection 15 8
+intersection 16 22
+intersection 17 26
+intersection 18 2
