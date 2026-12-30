@@ -1,0 +1,27 @@
+profiles 5 132 6
+TOTAL 6 nonunique-root 0 nodes 12 matches 0
+profiles 6 1060 56
+TOTAL 56 nonunique-root 0 nodes 242 matches 0
+profiles 7 5112 226
+TOTAL 226 nonunique-root 0 nodes 1044 matches 0
+profiles 8 18399 826
+TOTAL 826 nonunique-root 0 nodes 6732 matches 0
+profiles 9 54732 2355
+TOTAL 2355 nonunique-root 0 nodes 27803 matches 0
+profiles 10 142242 6136
+TOTAL 6136 nonunique-root 0 nodes 132830 matches 0
+profiles 11 333540 14156
+TOTAL 14156 nonunique-root 0 nodes 684643 matches 0
+profiles 12 719551 30555
+30554 norm 0 roots 4 nodes 1524 matches 0 extension nodes 0
+25778 norm 1 roots 1 nodes 550 matches 4 extension nodes 0
+29784 norm 1 roots 1 nodes 13082 matches 42 extension nodes 0
+29816 norm 1 roots 1 nodes 754532 matches 432 extension nodes 0
+29817 norm 1 roots 1 nodes 7952 matches 24 extension nodes 0
+29828 norm 1 roots 1 nodes 7571 matches 47 extension nodes 0
+29839 norm 1 roots 1 nodes 82700 matches 24 extension nodes 0
+29848 norm 1 roots 1 nodes 12705 matches 16 extension nodes 0
+fb4afe9d70d0f13a1413ce73efb129bc2b7463e372d1d4f0e25a0bc3a33f4dbc  three-heavy-u12-d11-full-mrv.log
+30adb24832c979c456171b54b182f7ddc415286cf6fccce278f626b7b4adee16  three-heavy-u12-d12-full-mrv.log
+a7c2a6c3f9dbe10a68c2f90f76845776d34f9e8b2d29b9ca20e287fafeb38b6a  three-heavy-u12-d11-profiles.log
+8a82ba09d6b6f6db67e1ef853e260afb18e1de6771b2b135491d6cb9d795fb57  three-heavy-u12-d12-profiles.log
