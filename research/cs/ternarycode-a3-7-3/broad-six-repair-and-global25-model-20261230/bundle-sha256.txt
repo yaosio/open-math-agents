@@ -1,0 +1,2 @@
+8cabb7d98c50361af146d94218e4e1073ad7fffe1f37f03bf2308ad75ff211d1  scratch-cache/global100-thin-new25-bundle.cnf
+8d2bd78a07a5a459a14b3a81380565a43acd86e66d4c24aba432be792fd8e8d7  scratch-cache/global100-thin-guided26-bundle.cnf

@@ -1,0 +1,6 @@
+END 0 mandatory 1186 all 1321 gap 299127 cells 3682 nodes 55835 found False sec 0.5455843009985983
+END 1 mandatory 1159 all 1323 gap 323419 cells 2951 nodes 58419 found False sec 0.6514439710008446
+END 2 mandatory 1132 all 1358 gap 410865 cells 3682 nodes 65623 found False sec 0.758332616998814
+END 3 mandatory 1029 all 1325 gap 490951 cells 3682 nodes 57561 found False sec 0.5766237969946815
+END 4 mandatory 1299 all 1326 gap 109150 cells 3682 nodes 58251 found False sec 0.679882604003069
+END 5 mandatory 1213 all 1325 gap 271048 cells 3303 nodes 54808 found False sec 0.6429820930061396

@@ -1,0 +1,2 @@
+scanned 4000 nodes 1177343 dead 825937 budget 7773171 Hall 0 pivots 1086319 peeled 307882 passes 652 coretests 21723729 sec 2.34227
+END r 6 scanned 1000 next 4735 nodes 4583807 dead 3188871 budget 29888025 Hall 0 pivots 4230502 peeled 1165649 passes 2516 coretests 82653899 sec 8.35683
