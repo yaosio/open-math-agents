@@ -1,0 +1,29 @@
+# Exact small-obstruction theorem for open unit grid squares
+
+Joint new derivation in this investigation; not asserting literature novelty. It holds for any finite set of open unit squares with centers in a translate of Z², with no bound on board size. It is stronger in this setting than the generic five-set transversal Helly theorem for disjoint translates of a planar compact convex body (Grünbaum for parallelograms; Tverberg 1989, https://link.springer.com/content/pdf/10.1007/BF02187722.pdf). The usual disjoint compact translates result would extend to open grid squares by uniformly shrinking them and taking a subsequence of witness sets, but the grid-specific elementary argument below is sharper.
+
+**Theorem.** A family has a single affine line transversal iff it contains neither
+1. a triple of distinct centers p,q,r for which Δ=|det(q−p,r−p)| ≥ D=max(||p−q||₁,||q−r||₁,||r−p||₁); nor
+2. the four corners of an axis-aligned lattice rectangle with positive side lengths and at least one side length 1.
+
+In particular the Helly number for line transversals of these open grid cells is exactly FOUR. This is equivalent to a combinatorial hypergraph coloring reformulation of Keller's conjecture: on [n]² put hyperedges of the two types above. The least number of lines piercing the board equals the chromatic number of the hypergraph. Lines give a coloring by assigning each cell any one of its owners. Conversely each color class avoids obstructions and has one common line. This is not a proof that the chromatic number is n−1.
+
+## Proof
+
+Translate to integer center coordinates. For any nonzero normal v, common transversal with that normal exists iff width_v(P)<||v||₁, from the strict intercept intervals. A strictly rising pair (both coordinate differences nonzero with equal sign) forbids all nonpositive slopes including the axes, because for a same-sign normal projected separation is at least ||v||₁. A strictly falling pair similarly forbids all nonnegative slopes. Thus if both kinds exist, their union, at most four cells, obstructs every line.
+
+Otherwise all centers form a coordinatewise monotone chain up to reflection. If neither pair type occurs, every center lies in the same row or same column, so a transversal exists. In the rising-only case any line transversal must have positive slope. Normalize normal to (a,−(1−a)) for 0≤a≤1. For each center p, the feasible parameters (a,c) form a convex set 0≤a≤1, |a p_x−(1−a)p_y−c|<1/2. The finite planar Helly theorem applies to these convex sets (openness is harmless). If no common transversal exists, at most three centers already have no transversal in this sector. Such a witness cannot be entirely one row/column, so it contains a strictly rising pair and hence also forbids the opposite sector. Reflect for falling-only. This establishes the four-cell Helly bound.
+
+For a triple, its least normalized width is Δ/D. To see this, minimize width over ||v||₁=1. The function is piecewise linear on each of the four edges of this normal diamond, with breakpoints where two center projections agree. Thus a minimum occurs either at a coordinate-axis normal or at a normal perpendicular to one of the triangle edges. At the latter, width is Δ/||edge||₁. Each coordinate-axis width is at least Δ/D: the triangle fits in its bounding rectangle, so twice its area is at most the product of horizontal and vertical spans, and both spans are at most D. Consequently the minimum is attained at a longest L1 edge-normal and equals Δ/D. Collinear triples have width 0 as expected. The open-cell criterion is strict, giving the stated obstruction Δ≥D.
+
+Now suppose a minimal four-cell nontransversal family exists; each of its triples is transversal. It must contain a rising pair and falling pair by the Helly argument. The pairs are disjoint, since otherwise their union is a forbidden triple. Any cross-pair between the two pairs must share a coordinate: if strictly rising it joins the falling pair to make a forbidden triple, and similarly if falling. The two endpoints of the rising pair are opposite corners of their bounding rectangle; to share a coordinate with both, each of the other two distinct centers must be one of the other rectangle corners. Conversely all four corners of any positive-width/height rectangle have both rising and falling pairs, hence obstruct. For side lengths A,B∈positive integers, any corner triple has Δ=AB and D=A+B; it is transversal exactly when AB<A+B, i.e. (A−1)(B−1)<1, equivalently A=1 or B=1. Exactly those rectangles are minimal four-cell obstructions. In particular four unit-block centers are an obstruction, all their triples are transversal, establishing sharpness.
+
+## Computational corroboration
+
+source/transversal_witnesses.py implements an independent exact rational interval test without using the determinant criterion. On n=3,4,5,6 all translation-normalized candidate triples/four-sets were checked, and all five-set families whose proper subsets were feasible tested. Minimal four-obstructions counts were 3,5,7,9, exactly the 2n−3 translated rectangle shapes with one side 1. No minimal five-obstruction was observed. This is corroboration only; the theorem above is universal by proof.
+
+## Application to minimal counterexamples
+
+If n is the smallest failing board, any two lines in any corner (n−1)^2 subboard must have at least one forbidden triple or thin rectangle among cells exclusively owned by that pair. Otherwise their entire exclusive cell set admits a new single line, replacing both and covering the smaller subboard with n−3 lines. All such local obstructions can be checked by integer arithmetic. For larger selected line groups and smaller boards the hereditary replacement count similarly applies.
+
+This gives a new exact geometry-aware combinatorial model to investigate, instead of arbitrary monotone path colors. It should not be mistaken for an unrestricted lower bound or an accepted Lean result.

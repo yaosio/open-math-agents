@@ -1,0 +1,13 @@
+Exact positive-shallow trace automaton diagnostic:
+n=10: 1096 central clipped floor words, 835 reduced layered DFA states, 1343 edges.
+n=16: 6322 words, 6351 states, 9189 edges.
+n=19: 12184 words, 13816 states, 19240 edges.
+n=25: 34773 words, 49897 states, 65352 edges.
+n=40: 214690 words, 467349 states, 562689 edges.
+DFA compression helps compared to individually listing every complete state sequence, but is not necessarily superior to selecting whole traces with cell incidence constraints.
+Dominance pruning (all orientations, central square):
+n=6: 576 -> 228 traces; n=8: 1756 -> 812; n=10: 4096 -> 2156; n=16: 24580 -> 15908; n=19: 47690 -> 32600. Every removed trace was checked to be a subset of a retained trace.
+Lazy SAT smoke tests, without private witnesses: all h branches n=6 and n=8 UNSAT; n=10 h=0,1 UNSAT; h=2,3,4 UNKNOWN within 15 s each. No new record; no proof files independently checked.
+Direct MILP n=10: 2156 maximal central traces, 30260 incidences; 30s exploratory time limit; exact checked 9-line incumbent, floating-point dual bound 7. Does not settle n=10 lower bound.
+Private-witness SAT mode n=10 h=2,3,4 UNKNOWN in 20s each. No valid relaxed model returned during timeout; no new lower bound. Avoid prolonged unguided run.
+All determinant triple tests independently checked on n=2..7: numbers 4,84,560,2300,7140,18424. All minimal four-obstruction tests matched exact rectangular form, counts 1,8,27,64,125,216 = (n−1)^3.
