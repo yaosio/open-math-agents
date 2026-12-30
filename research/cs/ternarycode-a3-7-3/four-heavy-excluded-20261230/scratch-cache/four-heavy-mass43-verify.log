@@ -1,0 +1,7 @@
+center4 Counter({(16, 4): 768, (28, 4): 768, (0, 0): 448, (33, 3): 192})
+center5 Counter({0: 1840, 3: 480}) Counter({4: 480})
+center6 Counter({0: 832, 2: 96}) compatible size5 orbit 96 three-set component [[0, 13, 32, 51, 71, 73], [8, 21, 43, 47, 58, 63], [11, 25, 28, 39, 60, 77]]
+star facts verified
+component rule Counter({'before': 2129, 'after': 2099}) high profiles Counter({44: 188, 45: 49, 46: 7})
+all high uncovered mass profiles excluded Counter({(44, 'nodes'): 136818, (45, 'nodes'): 6107, (44, 'profiles'): 188, (46, 'nodes'): 83, (45, 'profiles'): 49, (46, 'profiles'): 7})
+mass43 excluded Counter({'nodes': 123063, 'empty': 54408, 'covered': 30122, 'small': 7166, 'profiles': 283})

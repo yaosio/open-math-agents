@@ -1,0 +1,5 @@
+rep 0 16 23 35 39 46 orbit 64
+rep 0 14 25 35 37 58 orbit 384
+rep 0 14 25 42 47 58 orbit 384
+rep 0 25 44 48 59 64 orbit 96
+root types 4

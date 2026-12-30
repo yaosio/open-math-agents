@@ -1,0 +1,7 @@
+TOTAL 1313 nonunique-root 1 nodes 4758587 matches 48
+14 norm 1 roots 1 nodes 365 matches 24 extension nodes 48
+17 norm 1 roots 1 nodes 365 matches 24 extension nodes 48
+TOTAL 1313 nonunique-root 1 nodes 4758587 matches 48
+1ce81e669512d66baa9c2231eb52a6bd677e0198ab4c143eb1fea8c7c724c15f  four-heavy-mass42-mrv.log
+a761cd20a8da60da25a3583d823c1346837ab04f942737becb6c4c4360cd90b8  four-heavy-mass42-survivors.txt
+independent covered-pair-domain contradiction Counter({False: 48})
