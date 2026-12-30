@@ -1,0 +1,10 @@
+core 0 FINAL 41 -> 41 steps 0
+core 1 shrink 39 T (1258,) liberated 2 alternatives at this k 1
+core 1 FINAL 40 -> 39 steps 1
+core 2 shrink 44 T (325,) liberated 5 alternatives at this k 1
+core 2 FINAL 45 -> 44 steps 1
+core 3 FINAL 44 -> 44 steps 0
+core 4 shrink 46 T (13,) liberated 2 alternatives at this k 2
+core 4 shrink 45 T (47,) liberated 2 alternatives at this k 1
+core 4 FINAL 47 -> 45 steps 2
+END

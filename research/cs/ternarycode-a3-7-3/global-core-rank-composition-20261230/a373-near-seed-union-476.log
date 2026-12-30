@@ -1,0 +1,51 @@
+74b2baa59f05955bc6652c3eb6dd287e616864d740410fc705c3d2531f16ac92  /tmp/a373-near-seed-union-476.log
+c         4.29    2.39% walk
+c         2.56    1.43% vivify
+c         1.82    1.01% subsume
+c         0.96    0.54% ternary
+c         0.96    0.53% elim
+c         0.14    0.08% parse
+c         0.06    0.03% lucky
+c   =================================
+c       179.70   99.92% solve
+c 
+c last line shows process time for solving
+c (percentage relative to total process time)
+c 
+c --- [ statistics ] ---------------------------------------------------------
+c 
+c chronological:            176818        21.12 %  of conflicts
+c conflicts:                837151      4658.53    per second
+c decisions:               1798698     10009.29    per second
+c eliminated:                 3577         9.37 %  of all variables
+c fixed:                     28054        73.48 %  of all variables
+c learned:                  818760        97.80 %  per conflict
+c learned_lits:           32389597       100.00 %  learned literals
+c minimized:                     0         0.00 %  learned literals
+c shrunken:                9693430        29.93 %  learned literals
+c minishrunken:            3709734        11.45 %  learned literals
+c otfs:                       4708         0.56 %  of conflict
+c propagations:          755596981         4.20 M  per second
+c reduced:                  561582        67.08 %  per conflict
+c rephased:                     40     20928.78    interval
+c restarts:                  33768        24.79    interval
+c stabilizing:                   5        59.25 %  of conflicts
+c substituted:                  58         0.15 %  of all variables
+c subsumed:                 124695         8.86 %  of all clauses
+c strengthened:              45884         3.26 %  of all clauses
+c ternary:                    4894         0.05 %  of resolved
+c vivified:                    571         0.04 %  of all clauses
+c walked:                       12     69762.58    interval
+c weakened:                  14207         3.06    average size
+c 
+c seconds are measured in process time for solving
+c 
+c --- [ resources ] ----------------------------------------------------------
+c 
+c total process time since initialization:       179.84    seconds
+c total real time since initialization:          180.00    seconds
+c maximum resident set size of process:           47.30    MB
+c 
+c --- [ shutting down ] ------------------------------------------------------
+c 
+c exit 0
