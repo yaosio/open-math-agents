@@ -1,0 +1,4 @@
+union 0 n 476 edges 4425 maxcliques 1979
+step 0 rows 1979 upper 111.117068 sec 0.24
+step 1 rows 1981 upper 111.096363 sec 0.58
+FINAL 0 111.096363 oddcycles 2
