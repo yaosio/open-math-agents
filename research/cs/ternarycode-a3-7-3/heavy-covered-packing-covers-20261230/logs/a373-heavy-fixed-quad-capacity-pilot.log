@@ -1,0 +1,26 @@
+test 1 leaf 3044 pruned 1 upper 55 nodes 133313
+test 2 leaf 23034 pruned 2 upper 55 nodes 168518
+test 3 leaf 23119 pruned 3 upper 55 nodes 489704
+test 4 leaf 23124 pruned 4 upper 55 nodes 313862
+test 5 leaf 49458 pruned 5 upper 55 nodes 88543
+test 6 leaf 49554 pruned 6 upper 55 nodes 154566
+test 7 leaf 56172 pruned 7 upper 55 nodes 248910
+test 8 leaf 56185 pruned 8 upper 55 nodes 176809
+test 9 leaf 56188 pruned 9 upper 55 nodes 202488
+test 10 leaf 56350 pruned 10 upper 55 nodes 483958
+test 11 leaf 56352 pruned 11 upper 55 nodes 307228
+test 12 leaf 56353 pruned 12 upper 55 nodes 229825
+test 13 leaf 56368 pruned 13 upper 55 nodes 244171
+test 14 leaf 58079 pruned 14 upper 55 nodes 134592
+test 15 leaf 58081 pruned 15 upper 55 nodes 131326
+test 16 leaf 58815 pruned 16 upper 55 nodes 224747
+test 17 leaf 58817 pruned 17 upper 55 nodes 115723
+test 18 leaf 60683 pruned 18 upper 55 nodes 118600
+test 19 leaf 69472 pruned 19 upper 55 nodes 99864
+test 20 leaf 81674 pruned 20 upper 55 nodes 69087
+test 21 leaf 81770 pruned 21 upper 55 nodes 69799
+test 22 leaf 88429 pruned 22 upper 55 nodes 761335
+test 23 leaf 88432 pruned 23 upper 55 nodes 196849
+test 24 leaf 88506 pruned 24 upper 55 nodes 929313
+test 25 leaf 88522 pruned 25 upper 55 nodes 228129
+END 25 pruned 25 nodes 6321259
