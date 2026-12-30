@@ -1,0 +1,4 @@
+k 1 partitions 1 raw distinct 1 valid cumulative 2 atomic orbits 1
+k 2 partitions 2 raw distinct 7 valid cumulative 7 atomic orbits 8
+k 3 partitions 5 raw distinct 308 valid cumulative 61 atomic orbits 95
+k 4 partitions 14 raw distinct 75622 valid cumulative 2249 atomic orbits 4085
