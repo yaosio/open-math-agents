@@ -1,0 +1,28 @@
+mass 56 any case 62 prefix closure 78 universal forbidden 84 minimal 24 by size [(2, 0), (3, 0), (4, 12), (5, 12), (6, 0)]
+bad 56 11 14 19 20
+bad 56 10 16 19 20
+bad 56 11 12 14 20 21
+bad 56 10 11 14 19 23
+bad 56 10 11 20 23
+bad 56 12 14 20 23
+bad 56 10 14 19 20 23
+bad 56 11 14 21 23
+bad 56 12 15 21 23
+bad 56 11 12 20 21 23
+bad 56 10 15 16 19 24
+bad 56 12 14 21 24
+bad 56 15 16 21 24
+bad 56 12 14 15 23 24
+bad 56 14 15 21 23 24
+bad 56 10 11 19 25
+bad 56 15 16 19 25
+bad 56 10 11 16 20 25
+bad 56 11 16 19 20 25
+bad 56 12 15 16 21 25
+bad 56 12 15 24 25
+bad 56 10 16 24 25
+bad 56 10 15 19 24 25
+bad 56 12 16 21 24 25
+mass 57 any case 162 prefix closure 162 universal forbidden 0 minimal 0 by size [(2, 0), (3, 0), (4, 0), (5, 0), (6, 0)]
+mass 58 any case 162 prefix closure 162 universal forbidden 0 minimal 0 by size [(2, 0), (3, 0), (4, 0), (5, 0), (6, 0)]
+global heavy shape clauses per projection 1296
