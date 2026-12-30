@@ -1,0 +1,4 @@
+e42cea3984078829970db9db4527106db090201838a8ae1b0c22de7ea8dcf0e1  scratch-cache/new-anchor-defect-edge/r10pilot.cnf
+f67a342fc58fe40dbddce6a584e8e3f684c3306012cee43d8f218daafbbf6b82  scratch-cache/new-anchor-defect-edge/r10.drat.gz
+95238e0527968cdc1cb7b35836baa68b7210171ecdc752e146ab24b160ff0d04  scratch-cache/new-anchor-defect-edge/r10-core.drat
+00bf4e0171b9b1ee63cf050e1c5737ca38f035803884e9561e311c72babd91b6  scratch-cache/new-anchor-defect-edge/r10-core.drat.gz
