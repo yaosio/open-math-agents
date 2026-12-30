@@ -1,0 +1,4 @@
+{"budget": 10, "raw": 2087, "initial": 2087, "kernel": 887, "initial_edges": 1265686, "pruned_edges": 1072134, "final_edges": 178493, "rounds": 11, "nv": 17936, "nc": 285750, "status": 20, "verified": true, "solve_sec": 28.448842365003657, "cnf_sha256": "a2628d54394106efd8b6d6b881d9e4d0287e6387883cc275fbfece420eb9939b", "compressed_proof_sha256": "d146cbfaddc58a7422c9c81013bae49475bf7a1ab5619cbdbbfaa96f26bc5565", "proof_sha256": "29a4dea91bd92bda75fb268a6a0ed086e12f86a2b87f3329529ec6b9f30bf6dd"}
+
+BOUND 10 status 20 verified True total 96.09082969000156
+END 10
