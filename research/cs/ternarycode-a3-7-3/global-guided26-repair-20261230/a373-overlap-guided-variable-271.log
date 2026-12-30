@@ -1,0 +1,18 @@
+seed 0 step 1 outside all cuts best conflicts 2
+seed 0 step 2 outside all cuts best conflicts 1
+END seed 0 best outside conflicts 1 min excess 0 steps 2502
+seed 1 step 1 outside all cuts best conflicts 2
+seed 1 step 17 outside all cuts best conflicts 1
+END seed 1 best outside conflicts 1 min excess 0 steps 2517
+seed 2 step 1 outside all cuts best conflicts 1
+END seed 2 best outside conflicts 1 min excess 0 steps 2501
+seed 3 step 1 outside all cuts best conflicts 2
+seed 3 step 2 outside all cuts best conflicts 1
+END seed 3 best outside conflicts 1 min excess 0 steps 2502
+seed 4 step 0 outside all cuts best conflicts 2
+seed 4 step 492 outside all cuts best conflicts 1
+END seed 4 best outside conflicts 1 min excess 0 steps 2992
+seed 5 step 1 outside all cuts best conflicts 2
+seed 5 step 2 outside all cuts best conflicts 1
+END seed 5 best outside conflicts 1 min excess 0 steps 2502
+END global best outside conflicts 1
