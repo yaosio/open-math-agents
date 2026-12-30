@@ -1,0 +1,7 @@
+B4 cells 2835 new vars 159060 clauses 647541
+B3 cells 945 new vars 210062 clauses 898757
+B2 cells 189 new vars 236678 clauses 1081352
+B1 cells 21 new vars 244059 clauses 1147089
+Astra and mass57-only constraints 528919
+verified joint cut counts 287 166 2858 delta vars 110756 clauses 575599
+total delta 124964 646118 r4 flag 1173950
