@@ -1,0 +1,2 @@
+61bf8c6334314685f8102a19ce333f0fdbedbc9c8a0115f6ce22a2ab0520ac27  research/cs/ternarycode-a3-7-3/scratch-cache/mass58-final-coverage-archive/mass58-replay.tar.gz
+3004176
