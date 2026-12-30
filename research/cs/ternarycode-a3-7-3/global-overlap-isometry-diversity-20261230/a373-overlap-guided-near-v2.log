@@ -1,0 +1,54 @@
+seed 0 step 11 outside all cuts best conflicts 11
+seed 0 step 20 outside all cuts best conflicts 10
+seed 0 step 25 outside all cuts best conflicts 9
+seed 0 step 27 outside all cuts best conflicts 8
+seed 0 step 93 outside all cuts best conflicts 7
+seed 0 step 189 outside all cuts best conflicts 6
+seed 0 step 224 outside all cuts best conflicts 5
+seed 0 step 240 outside all cuts best conflicts 4
+seed 0 step 327 outside all cuts best conflicts 3
+seed 0 step 331 outside all cuts best conflicts 2
+seed 0 step 407 outside all cuts best conflicts 1
+END seed 0 best outside conflicts 1 min excess 0 steps 2907
+seed 1 step 10 outside all cuts best conflicts 16
+seed 1 step 12 outside all cuts best conflicts 15
+seed 1 step 13 outside all cuts best conflicts 14
+seed 1 step 16 outside all cuts best conflicts 13
+seed 1 step 18 outside all cuts best conflicts 11
+seed 1 step 26 outside all cuts best conflicts 10
+seed 1 step 80 outside all cuts best conflicts 9
+seed 1 step 81 outside all cuts best conflicts 8
+seed 1 step 82 outside all cuts best conflicts 7
+seed 1 step 88 outside all cuts best conflicts 5
+seed 1 step 106 outside all cuts best conflicts 4
+seed 1 step 107 outside all cuts best conflicts 3
+seed 1 step 108 outside all cuts best conflicts 2
+seed 1 step 336 outside all cuts best conflicts 1
+END seed 1 best outside conflicts 1 min excess 0 steps 2836
+seed 2 step 11 outside all cuts best conflicts 13
+seed 2 step 19 outside all cuts best conflicts 12
+seed 2 step 20 outside all cuts best conflicts 11
+seed 2 step 58 outside all cuts best conflicts 10
+seed 2 step 63 outside all cuts best conflicts 9
+seed 2 step 179 outside all cuts best conflicts 8
+seed 2 step 228 outside all cuts best conflicts 6
+seed 2 step 472 outside all cuts best conflicts 5
+seed 2 step 496 outside all cuts best conflicts 4
+seed 2 step 504 outside all cuts best conflicts 3
+seed 2 step 1853 outside all cuts best conflicts 2
+seed 2 step 1856 outside all cuts best conflicts 1
+END seed 2 best outside conflicts 1 min excess 0 steps 4356
+seed 3 step 11 outside all cuts best conflicts 12
+seed 3 step 12 outside all cuts best conflicts 11
+seed 3 step 13 outside all cuts best conflicts 10
+seed 3 step 33 outside all cuts best conflicts 9
+seed 3 step 60 outside all cuts best conflicts 8
+seed 3 step 61 outside all cuts best conflicts 7
+seed 3 step 65 outside all cuts best conflicts 6
+seed 3 step 79 outside all cuts best conflicts 5
+seed 3 step 80 outside all cuts best conflicts 4
+seed 3 step 83 outside all cuts best conflicts 3
+seed 3 step 90 outside all cuts best conflicts 2
+seed 3 step 602 outside all cuts best conflicts 1
+END seed 3 best outside conflicts 1 min excess 0 steps 3102
+END global best outside conflicts 1
