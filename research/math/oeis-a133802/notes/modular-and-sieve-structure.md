@@ -63,3 +63,38 @@ The same dimension-four upper fundamental lemma (or Selberg upper sieve) gives
       ≪ S(n) N/log⁴N
 
 uniformly for n multiple6, N=n−4. Indeed restrict a to balanced interior or use the entire interval and handle candidates with any form≤z separately: there are O(z) such a, negligible for fixed small z=N^c. A prime quadruple outside that boundary automatically survives sifting by all ℓ≤z. Take D=N^{1/2}, z=D^{1/s}, s sufficiently large fixed. The remainder is O(D log³D). The product V(z) equals the truncated singular series times ∏_{ℓ≤z}(1−1/ℓ)^4 ≍ S_z(n)/log⁴z. For ℓ>z the generic factors form a convergent tail and enhancements come only from divisors of n(n−4)(n+4). This product has at most O(1/c) distinct divisors exceeding z, each multiplier 1+O(1/z), so S_z(n)≍S(n) uniformly for large n. The singular series is bounded below uniformly, so the error is negligible. The lower bound from the almost-prime theorem and upper bound for genuine primes are compatible with the conjectural order; they do NOT imply nonzero all-prime representation.
+
+## Two actual prime summands with semiprime companions on a positive-density set
+
+This improves the earlier fixed-R almost-prime substitute in a different direction. Let z=X^c for a small fixed c>0. Construct separately U (primes a≤X with a+4 z-rough) and V (primes b≤X with b−4 z-rough and positive), discarding primes ≤z+4, so U≡1 and V≡5 mod6. The dimension-one lower sieve over primes, with Bombieri–Vinogradov, supplies |U|,|V|≫X/log²X. Do not substitute V=U+4, since an almost-prime companion need not itself be prime.
+
+There is a stronger established input: the Chen–Friedlander–Iwaniec linear-forms theorem, [Friedlander–Iwaniec, Opera de Cribro, Theorem 25.11, as stated in Theorem 6 here](https://www.sciencedirect.com/science/article/pii/S0022314X19302835), with a=c=1,b=±4, gives ≫X/log²X such primes where p±4 has at most two prime factors and every factor >X^(3/11). (Here a,c refer to their linear-form parameters, not ours.) This is applicable for fixed b≠0, pairwise coprime coefficients and even abc. Choose z=X^c with c<3/11 and small enough for the upper sieve, discard p≤z+4 at a negligible cost. Thus we may take BOTH U and V to consist of actual primes with a distance-four companion in P_2, also z-rough.
+
+Use the three sums U+U, U+V, V+V, representing residues 2,0,4 mod6 respectively. For each orientation, the pair with its two companions supplies a four-form rough tuple. If sum is n, its center (associated multiple6) is m=n+4, n, n−4 respectively. The uniform upper sieve above bounds its ordered representation count by ≪S(m)X/log⁴X. All these tuples are z-rough, so the bound applies even though companions might be composite. On summing representation counts, the pair-product lower bound ≫X²/log⁴X implies Σ_{represented n≤2X} S(m)≫X.
+
+The second moment Σ_{m≤2X+4, m≡0 (6), m≥6} S(m)^2≪X is elementary (indeed all fixed moments bounded). Since S(m)=S_0 times local enhancements, S(m)^2≤C∏_{ℓ|m(m−4)(m+4),ℓ≥5}(1+40/ℓ); this bound includes ℓ=5, the largest deviation. Expand over squarefree d≤O(X³); the cubic m(m²−16) has at most3^ω(d) roots modulo d by CRT. Its divisibility count up to2X+4 is ≤(2X/d+O(1))3^ω(d). Therefore the second moment is bounded by a constant times
+    X Σ_squarefree d≥1 120^ω(d)/d² + Σ_squarefree d≤O(X³) 120^ω(d)/d
+    ≪ X + (log X)^120 ≪ X.
+The first Euler product converges; the second bound follows from multiplying (1+120/ℓ) over primes ℓ≤CX³ and Mertens. Apply Cauchy–Schwarz to Σ_{represented}S(m): there are ≫X distinct represented targets in EACH even residue class modulo6 up to2X. Taking X near half the desired cutoff proves positive lower asymptotic density in each class.
+
+Thus unconditionally a positive lower density of every even residue class has Goldbach representations where BOTH summands are genuinely prime and each ±4 companion is itself prime or semiprime, with all companion prime factors large. This strengthens the all-target one-prime fixed-R theorem and the weaker two-prime fixed-R density theorem, but does not prove that companions can be chosen prime (the original conjecture). No claim of priority.
+
+## Exact limiting moments and distribution of the formal singular series
+
+Let
+    S0 = (27/2) ∏_{ℓ≥5}(1−4/ℓ)/(1−1/ℓ)^4,
+    λ0(ℓ)=(ℓ−2)/(ℓ−4), λ1(ℓ)=(ℓ−3)/(ℓ−4).
+For multiples6 n≥6, S(n)=S0∏ λℓ(n), where λℓ=λ0 on n≡0 modℓ, λ1 on n≡±4, and1 otherwise. These cases are disjoint. For every fixed positive real r, the exact asymptotic moment is
+    lim_{X→∞} (6/X) Σ_{6≤n≤X, 6|n} S(n)^r
+       = S0^r ∏_{ℓ≥5} [1+(λ0(ℓ)^r+2λ1(ℓ)^r−3)/ℓ].
+Proof: expand the finite product for each n as a nonnegative sum over squarefree divisors d of n(n²−16), with factors cℓ(n)=λℓ(n)^r−1, nonzero on the three root classes. They are bounded by C_r/ℓ uniformly in ℓ≥5. For each fixed d coprime6, CRT gives the average of ∏ cℓ(n) over n≡0 mod6 exactly ∏(λ0^r+2λ1^r−3)/ℓ in the limit. For uniform tail domination, d≤O(X³), and there are at most3^ω(d) root classes. The sum over d>Y of errors plus main terms is bounded after normalization by
+    O_r( Σ_{d>Y} (3C_r)^ω(d)/d² + X^(-1) Σ_{d≤O(X³)} (3C_r)^ω(d)/d).
+The first tends0 as Y→∞, the second tends0 as X→∞ by Mertens, so exchange of limit and divisor expansion is justified. The product converges.
+
+For r=1, each moment factor is 1+4/[ℓ(ℓ−4)], and combining with S0 yields mean 24 C_2², where C_2=∏_{ℓ≥3}(1−1/(ℓ−1)²) is the twin-prime constant. For r=2,
+    mean square = S0² ∏_{ℓ≥5} [1+(8ℓ−26)/(ℓ(ℓ−4)²)].
+This exact result corroborates the second-moment bound used above. It also gives bounded moments of every fixed positive order and a superpolynomial-in-T upper bound (each fixed moment separately) on the limiting fraction with S(n)>T.
+
+There is a limiting distribution: under sampling n uniformly among multiples6 up to X, S(n) converges in distribution to S0 times an independent random Euler product with local multiplier λ0 with probability1/ℓ, λ1 with probability2/ℓ, 1 otherwise. The product converges a.s. because the expected absolute sum of nonnegative log multipliers is O(Σℓ^−2)<∞. CRT gives exactly the limiting joint distribution of any fixed finite prime subset. Uniform L¹ control of the omitted factors follows from the foregoing divisor-tail estimate with r=1, and gives convergence in distribution. No statement of actual representation counts follows merely from this singular-series law.
+
+Finally the lower bound S0 is attainable asymptotically (liminf S(n)=S0). For every y, use CRT to choose a positive multiple6 avoiding n≡0,±4 at each 5≤ℓ≤y; ≥2 choices remain modulo each such prime. Choose it in [M,2M) where M=6∏_{5≤ℓ≤y}ℓ. Then log n=O(y) by the elementary primorial bound, and n→∞. Extra enhancements come only from prime divisors ℓ>y of n(n²−16), whose number is O(log n/log y)=O(y/log y), each contributing log λℓ=O(1/y). Thus log(S/S0)=O(1/log y)→0. This identifies an exact family of asymptotically minimal local predicted densities, without asserting any actual counterexample.
