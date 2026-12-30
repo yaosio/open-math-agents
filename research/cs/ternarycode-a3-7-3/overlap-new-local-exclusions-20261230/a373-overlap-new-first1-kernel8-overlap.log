@@ -1,0 +1,11 @@
+round 1 removed vertices 324 removed edges 241440 live 1763
+round 2 removed vertices 1570 removed edges 5561 live 193
+round 3 removed vertices 133 removed edges 548 live 60
+round 4 removed vertices 27 removed edges 125 live 33
+round 5 removed vertices 12 removed edges 0 live 21
+round 6 removed vertices 0 removed edges 0 live 21
+active overlap masks 1 FINAL raw 2087 after individual 2087 live 21 initial edges 255326 forbidden by edge closure 247674 surviving edges 165
+
+real	0m1.079s
+user	0m1.079s
+sys	0m0.000s

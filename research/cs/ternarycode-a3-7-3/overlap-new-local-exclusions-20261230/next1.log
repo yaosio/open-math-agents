@@ -1,0 +1,28 @@
+{"budget": 1, "raw": 5, "initial": 0, "kernel": 0, "initial_edges": 0, "pruned_edges": 0, "final_edges": 0, "rounds": 1, "nv": 300, "nc": 900, "status": 20, "verified": true, "solve_sec": 0.009212097997078672, "cnf_sha256": "cf7d8378eaf4a18c6a7bc937830584fec08c4e08b0185e23d2390f2830441102", "compressed_proof_sha256": "4349c41cbda8dba4b6b277ae6aec0452005bd2247b24d6322dc044ff216629d3", "proof_sha256": "773d8e736cbca5ea5e424662aad6b8741bea5a7be3c81a72d3b30407a4a6b75b"}
+
+BOUND 1 status 20 verified True total 0.4591424110112712
+{"budget": 2, "raw": 47, "initial": 7, "kernel": 0, "initial_edges": 0, "pruned_edges": 0, "final_edges": 0, "rounds": 2, "nv": 397, "nc": 1288, "status": 20, "verified": true, "solve_sec": 0.013260869003715925, "cnf_sha256": "3403de6ef8070b97758c28dc48c2606f170e13404398ad5c323eea2ac6a84eb9", "compressed_proof_sha256": "480108cf195840419afe72e8e1cae8c06c1d400b363a5195e3322d4deff4da6f", "proof_sha256": "958b017489dd8fc82caa64770d2904d854e260e51dc1ba88ce5d2cd3ab4d5d2f"}
+
+BOUND 2 status 20 verified True total 0.5302810269931797
+{"budget": 3, "raw": 181, "initial": 51, "kernel": 0, "initial_edges": 24, "pruned_edges": 9, "final_edges": 0, "rounds": 3, "nv": 492, "nc": 1668, "status": 20, "verified": true, "solve_sec": 0.01551348899374716, "cnf_sha256": "5b49e06f4180bbec236fc2c336268748192ea1f141661becb17c5f80099126a2", "compressed_proof_sha256": "200a575158cad3b5efca7338938b2112e37ebaae5b8bb57e508327ca19fc8724", "proof_sha256": "66b6a00f49e63c2dd30b270a3ff3712188be5a9fdbd452ed68d0bb82b8bd6fd7"}
+
+BOUND 3 status 20 verified True total 1.0727862829953665
+{"budget": 4, "raw": 826, "initial": 224, "kernel": 0, "initial_edges": 373, "pruned_edges": 80, "final_edges": 0, "rounds": 4, "nv": 585, "nc": 2040, "status": 20, "verified": true, "solve_sec": 0.00837496000167448, "cnf_sha256": "ab61eaea188dd22c32c2f87760b3ae62f5a3f39684c8800ab6164ec6d5f91337", "compressed_proof_sha256": "39ed32154f2d857c6ef25cd701dae8e5ba814747c3e72ad89fddae7211205a34", "proof_sha256": "38ffc7323fd8034c8fd7e8baa280510c4d1832f531c8ed4bbd88146fda9b4b68"}
+
+BOUND 4 status 20 verified True total 0.5238148240023293
+{"budget": 5, "raw": 1726, "initial": 887, "kernel": 14, "initial_edges": 2596, "pruned_edges": 866, "final_edges": 72, "rounds": 3, "nv": 764, "nc": 2751, "status": 20, "verified": true, "solve_sec": 0.015524570000707172, "cnf_sha256": "9c747b98258ca11227204ccebe62e5b5ec501a23be4ee55786758bbf5c94337b", "compressed_proof_sha256": "faa6cb9c9993b7558c380315a6364af01323ffbba3c81486eb4bb9082b48fd73", "proof_sha256": "eaeaa34058b9553d0a7a6ec8b206ca52cf3a9a57514a0d091f2b548217f6e8c6"}
+
+BOUND 5 status 20 verified True total 0.6341422590048751
+{"budget": 6, "raw": 2026, "initial": 1780, "kernel": 22, "initial_edges": 16231, "pruned_edges": 9888, "final_edges": 184, "rounds": 5, "nv": 928, "nc": 3427, "status": 20, "verified": true, "solve_sec": 0.016353790007997304, "cnf_sha256": "8f8cd0a336976b75468a0061ba8ec4432a0cafe832554972608dccf2a6ee1869", "compressed_proof_sha256": "f95f13dd9614e12fed4274342d4e933a3143d6843b9dc100d856509e48fac83f", "proof_sha256": "e86c57db1e96a096f61bf3b26b7769aab7c11662f2c186ba91c2ccfddd3dad45"}
+
+BOUND 6 status 20 verified True total 0.5725317890028236
+{"budget": 7, "raw": 2087, "initial": 2029, "kernel": 32, "initial_edges": 73660, "pruned_edges": 63151, "final_edges": 287, "rounds": 7, "nv": 1168, "nc": 4536, "status": 20, "verified": true, "solve_sec": 0.01156685600290075, "cnf_sha256": "f2f409604ada11046a5ba546529a6a1c5fca07baa64c1a5085ac820476413a81", "compressed_proof_sha256": "29e82035ea7d7b1c2d453701c511e94fa9b5e958cbca2f99115a846e743058a9", "proof_sha256": "b30eea93a6e1d890d8643d3ffe65d4a93634f3e4eb415add0ffa833382645823"}
+
+BOUND 7 status 20 verified True total 0.7615750090044457
+{"budget": 8, "raw": 2087, "initial": 2087, "kernel": 54, "initial_edges": 254039, "pruned_edges": 243619, "final_edges": 644, "rounds": 6, "nv": 1592, "nc": 6787, "status": 20, "verified": true, "solve_sec": 0.026333486996009015, "cnf_sha256": "75548c0e37005050372b650fdb736471adff1423272249289b212e6c30d40814", "compressed_proof_sha256": "76a239c716926aa4d1154b6094873435bcefe8c46e26ec5cf5e95451889f891a", "proof_sha256": "2e460b7d5ec25e95664bd807bfbb8b1b46e6f713d3dd3ae6d00b0a4a4e689058"}
+
+BOUND 8 status 20 verified True total 0.600728927005548
+{"budget": 9, "raw": 2087, "initial": 2087, "kernel": 245, "initial_edges": 669578, "pruned_edges": 640846, "final_edges": 11757, "rounds": 24, "nv": 4893, "nc": 37211, "status": 20, "verified": true, "solve_sec": 0.5103723719948903, "cnf_sha256": "7da5e918439f9267b72d7f8d9a72621e17012bf3ff5c208b7af779db817b31fc", "compressed_proof_sha256": "2a9595ebb6727affb36caf8a368065ac4086d4925f5eccc4a6b1b2d2d262085d", "proof_sha256": "3b2dae31b0f8adeaf3c74bc75ac3ea9b346fd09be23e0a2c69214c2f4a8a60e2"}
+
+BOUND 9 status 20 verified True total 1.9203892669902416
+END 9

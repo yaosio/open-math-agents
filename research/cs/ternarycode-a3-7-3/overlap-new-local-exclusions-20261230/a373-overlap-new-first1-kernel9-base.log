@@ -1,0 +1,20 @@
+round 1 removed vertices 58 removed edges 607270 live 2029
+round 2 removed vertices 1220 removed edges 30088 live 809
+round 3 removed vertices 517 removed edges 5333 live 292
+round 4 removed vertices 75 removed edges 2088 live 217
+round 5 removed vertices 33 removed edges 1121 live 184
+round 6 removed vertices 11 removed edges 777 live 173
+round 7 removed vertices 9 removed edges 628 live 164
+round 8 removed vertices 2 removed edges 582 live 162
+round 9 removed vertices 6 removed edges 533 live 156
+round 10 removed vertices 4 removed edges 632 live 152
+round 11 removed vertices 10 removed edges 772 live 142
+round 12 removed vertices 10 removed edges 649 live 132
+round 13 removed vertices 11 removed edges 215 live 121
+round 14 removed vertices 5 removed edges 63 live 116
+round 15 removed vertices 0 removed edges 22 live 116
+round 16 removed vertices 0 removed edges 12 live 116
+round 17 removed vertices 0 removed edges 13 live 116
+round 18 removed vertices 0 removed edges 2 live 116
+round 19 removed vertices 0 removed edges 0 live 116
+FINAL raw 2087 after individual 2087 live 116 initial edges 669143 forbidden by edge closure 650800 surviving edges 4735
