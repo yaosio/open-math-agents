@@ -1,0 +1,19 @@
+--- MonotoneCuts.lean ---
+b4d5b8dfaa7e4b7e5d948a484bf267a3d9efd4d4fc26070bc0fe761e1eb6382c
+'ChessboardHelper.finite_monotone_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 time_ms=18485
+--- GridIntegerBridge.lean ---
+86ba369c3e0f0a2932b70357d7578af8ffa570999db06b8c305fa8b1bb040be0
+'ChessboardGrid.width_of_no_obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChessboardGrid.width_iff_no_obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChessboardGrid.width_helly_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 time_ms=7679
+--- H2ClassBridge.lean ---
+4d0dbccc1be3a750e2e81d657441210832c7ad78c2dc2933a42a37b5f384d9c7
+'ChessboardH2.family_class_good_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 time_ms=5276
+--- HellySharp.lean ---
+c6f4eb247a1888e249ec67a219714876ed564660e578df58890504b315ab04d1
+'ChessboardGrid.unitBlock_not_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChessboardGrid.unitBlock_triples_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 time_ms=5288
