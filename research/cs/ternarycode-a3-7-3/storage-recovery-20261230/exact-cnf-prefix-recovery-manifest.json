@@ -1,0 +1,272 @@
+[
+  {
+    "file": "high-hierarchy-plane-four.cnf",
+    "body_bytes": 61274845,
+    "header": "p cnf 353458 2251964\n",
+    "sha256": "92e1881a25984346e00ac569ecc16d67665214bae6136171cea3fb34b2a7d3f1",
+    "retained": "high-hierarchy-plane-four-orbit3.cnf",
+    "retained_sha256": "56854090e5723180695fa08c932aaeabf7e67e89535d846954d4eeb853131c26",
+    "retained_header": "p cnf 371037 2392218\n",
+    "body_sha256": "51d227d05af210ec7abb2899771beef50e3c1949d0fe9fd4542cb02e0b25f9a4"
+  },
+  {
+    "file": "high-hierarchy-covariance.cnf",
+    "body_bytes": 59046836,
+    "header": "p cnf 353455 2198941\n",
+    "sha256": "b2e09299ec7a2bbd349f28b2219856e8ca47430abb87d5a844d0de74d5e71356",
+    "retained": "high-hierarchy-covariance-orbit3.cnf",
+    "retained_sha256": "d2dc19a3b6bdbc9193abbe75a773a1bb8d7ee2cd789b1980940c96fab9ed3fe8",
+    "retained_header": "p cnf 371034 2339195\n",
+    "body_sha256": "8755eab73f6a9af3cdeeb9e0eb7c94f01260927e5b99f8b5090a5866dff24348"
+  },
+  {
+    "file": "high-hierarchy-marginal.cnf",
+    "body_bytes": 40369543,
+    "header": "p cnf 330204 1856494\n",
+    "sha256": "a57779ad8da56ea70b8347d3da6686b4fffd7474f88b418811f6b6a5031a4104",
+    "retained": "high-hierarchy-marginal-orbit3.cnf",
+    "retained_sha256": "7f068faecfeaf8f7ae53051bf674560f47a00283c4a69ec8080f74e1580243c3",
+    "retained_header": "p cnf 347783 1996746\n",
+    "body_sha256": "c3b9ce2487d062621bf455e5f596552d944d87182a6de9342cc620423e15ba63"
+  },
+  {
+    "file": "high-hierarchy-covariance1138.cnf",
+    "body_bytes": 59046820,
+    "header": "p cnf 353455 2198941\n",
+    "sha256": "6ba6b3cf3f7c60734234bea1b32eac492a9d1fde2ca96d4ecb89ed24bbafed25",
+    "retained": "high-hierarchy-covariance1138-orbit3.cnf",
+    "retained_sha256": "c56ec8d4c711f5f2ed0cb0d333079574fa2e2c60acb90cc3d47512cb818ac219",
+    "retained_header": "p cnf 371034 2339195\n",
+    "body_sha256": "5e399f236c8ae5266816a9cb118a972d39d64a922dc199ab806efbbea4827cfb"
+  },
+  {
+    "file": "high-hierarchy-sixfiber.cnf",
+    "body_bytes": 51266710,
+    "header": "p cnf 331436 2040521\n",
+    "sha256": "0671b292777ec5fb2124f624ae8b624350c3e44abc27375a0beb28f270046c21",
+    "retained": "high-hierarchy-sixfiber-orbit3.cnf",
+    "retained_sha256": "1d434a440c17a8aaa0dc8bd92ea1da815e33c571c227a4f547623bbc9cb883ac",
+    "retained_header": "p cnf 349015 2180773\n",
+    "body_sha256": "09daaee2db18cfcddafb4c3d989a59578d250734084b53e7f709a1d2f0619c29"
+  },
+  {
+    "file": "high-hierarchy-joint.cnf",
+    "body_bytes": 40368010,
+    "header": "p cnf 330204 1856455\n",
+    "sha256": "0ef4a146d2ce39a367d49c4d29abcdf178998bd61a3bb8896fd40f09b43b59e4",
+    "retained": "high-hierarchy-joint-orbit3-safe.cnf",
+    "retained_sha256": "7159bdd13503f0e2755a1ffb8e4a1b01a8d5eb1e7988b1481d6c7b422d08c438",
+    "retained_header": "p cnf 347783 1996710\n",
+    "body_sha256": "7c676a661cf1658e4f203562303dd69ddf3dd41207aae0562b8fd4a8dcf354f4"
+  },
+  {
+    "file": "high-hierarchy-envelope.cnf",
+    "body_bytes": 40769817,
+    "header": "p cnf 330491 1865129\n",
+    "sha256": "dcb1aa08a861d735f899a35787295c7cff2edd5af76c2bf09f3c32cfdbf8de30",
+    "retained": "high-hierarchy-envelope-orbit3.cnf",
+    "retained_sha256": "203a45d4cfb59dc1cf6642c27b91afb165e1f7cdf3111b62934df094e522f66a",
+    "retained_header": "p cnf 348070 2005381\n",
+    "body_sha256": "107b71b8735f3acc9b9662f7a43ab030ac25ce454c3663f876666718e23c81f7"
+  },
+  {
+    "file": "low-hierarchy-perfectfiber.cnf",
+    "body_bytes": 123067116,
+    "header": "p cnf 1085382 5306904\n",
+    "sha256": "43d43a8b4159c66334fea208e85afe4c73e7e2ae0df52739af38b20103dd2ca7",
+    "retained": "low-hierarchy-perfectfiber-orbit3.cnf",
+    "retained_sha256": "43bea5126e3566fa07589aa9aa461c62696b1b2dba8f3716c99bf85baba25986",
+    "retained_header": "p cnf 1102961 5447156\n",
+    "body_sha256": "a3292bc6078367fae8e82be710655d5540c868055e7e1704144b7eebd4402e7f"
+  },
+  {
+    "file": "low-zdd-global-pairs-775.cnf",
+    "body_bytes": 54958034,
+    "header": "p cnf 527663 2533946\n",
+    "sha256": "69aab867f1278ab9f3d4de97be8919ad271213afe9b034d8b414c67375935924",
+    "retained": "low-zdd-global-pairs-775-max43.cnf",
+    "retained_sha256": "e41ff3d7521eb07a2c23b82c10b9aa881cadaa22ff63f9f4937eba753a0a60b2",
+    "retained_header": "p cnf 1091136 5148645\n",
+    "body_sha256": "0a1f7f1dbb2a035b9da03cf6bd0fbc20036f6822224ba070da2e45ec49a219d0"
+  },
+  {
+    "file": "low-zdd-prior-combined.cnf",
+    "body_bytes": 29390136,
+    "header": "p cnf 269648 1406080\n",
+    "sha256": "2f2fb7d431b6b2aa6008ca14243673e2f3ba76a213c2b63acd2ea6ac27735ff2",
+    "retained": "low-hierarchy-projection-fourier-mod18-heavycover-orbit3.cnf",
+    "retained_sha256": "f16e3223e79d6fc2dc48eab0cfe692d003b9e67ba11936810d07125bc161b81e",
+    "retained_header": "p cnf 1538499 9053982\n",
+    "body_sha256": "1a0faf8965267e021576512a5035bc59dbfaf9c591eef78e1f4bd49ea69c1288"
+  },
+  {
+    "file": "cross-low-0.cnf",
+    "body_bytes": 29354267,
+    "header": "p cnf 271454 1416540\n",
+    "sha256": "ccba8a8ddb5643aa4adf6bbea8bdf620c08b21aa8508dc1c2193d4ce407adbf3",
+    "retained": "cross-low-2.cnf",
+    "retained_sha256": "90a99ec9e8c3b59f57ef1feb37ff709fad629875c0d1489823ac8c05ecfc4a5e",
+    "retained_header": "p cnf 271454 1416542\n",
+    "body_sha256": "50eb0397e96b1e38cee061cd8b03fbeab3648d050e35af1de12ef6e09f83ea48"
+  },
+  {
+    "file": "low-zdd-global-pairs-775-allroot.cnf",
+    "body_bytes": 104963150,
+    "header": "p cnf 967228 4572114\n",
+    "sha256": "04e898e96568ad5106262aca43011cdbe1e243c3a0d6b01f326df5063e5f8a46",
+    "retained": "low-zdd-global-pairs-775-max43.cnf",
+    "retained_sha256": "e41ff3d7521eb07a2c23b82c10b9aa881cadaa22ff63f9f4937eba753a0a60b2",
+    "retained_header": "p cnf 1091136 5148645\n",
+    "body_sha256": "ea60e2cc3973e7636685a55fb9d5c0b0f2b796a56a70076621231bf93d972a8b"
+  },
+  {
+    "file": "a373-localmaster-more-19.cnf",
+    "body_bytes": 25077196,
+    "header": "p cnf 97917 724269\n",
+    "sha256": "0dc0478df4323b9bcffe24490d03418ec7c055df037624c7be3c7d82eb16bc67",
+    "retained": "a373-bench-master.cnf",
+    "retained_sha256": "0b83984d24e9d914a28c2897ca2c64b9ce885819d484d2f63fe736910a758859",
+    "retained_header": "p cnf 97917 845805\n",
+    "body_sha256": "27b285592a9f9309cbc96aff211ee1fa615ef9c1e29701a8640bb4076d7582b3"
+  },
+  {
+    "file": "a373-localmaster-more-15.cnf",
+    "body_bytes": 22082740,
+    "header": "p cnf 97917 698925\n",
+    "sha256": "fbb96f081298aaae0d21bbb0f798806d5e751d9b3dd20da176546cd4cb200107",
+    "retained": "a373-bench-master.cnf",
+    "retained_sha256": "0b83984d24e9d914a28c2897ca2c64b9ce885819d484d2f63fe736910a758859",
+    "retained_header": "p cnf 97917 845805\n",
+    "body_sha256": "5b6bd71d91a40b479f17ada334bd01d719c22aea3d3d41d31eaccb88637495a1"
+  },
+  {
+    "file": "a373-localmaster-more-16.cnf",
+    "body_bytes": 22239268,
+    "header": "p cnf 97917 702669\n",
+    "sha256": "b7cb331d8e383071df753de09cca2b6254ab85a1123f8f979e49a4f645050df5",
+    "retained": "a373-bench-master.cnf",
+    "retained_sha256": "0b83984d24e9d914a28c2897ca2c64b9ce885819d484d2f63fe736910a758859",
+    "retained_header": "p cnf 97917 845805\n",
+    "body_sha256": "a23caa2a05dee321299e2a1f8f5e73be5c50e3e3382ff8f0b1791f1815bc520a"
+  },
+  {
+    "file": "a373-localmaster-more-13.cnf",
+    "body_bytes": 21158764,
+    "header": "p cnf 97917 688269\n",
+    "sha256": "eaf5b937cdc724f73a1a54a8272c74ad958b07df6a2cad9cd32ff51a6d5c397c",
+    "retained": "a373-bench-master.cnf",
+    "retained_sha256": "0b83984d24e9d914a28c2897ca2c64b9ce885819d484d2f63fe736910a758859",
+    "retained_header": "p cnf 97917 845805\n",
+    "body_sha256": "5ee4503e4fc0eaf619afbdc35dbf39594f709e18441d259a26f663fa28ca4d8d"
+  },
+  {
+    "file": "a373-localmaster-more-14.cnf",
+    "body_bytes": 21529300,
+    "header": "p cnf 97917 693165\n",
+    "sha256": "d3d57a81c540ff22b32d757b81d7a6ec7d4031f90fef61ae5896739201c6ac61",
+    "retained": "a373-bench-master.cnf",
+    "retained_sha256": "0b83984d24e9d914a28c2897ca2c64b9ce885819d484d2f63fe736910a758859",
+    "retained_header": "p cnf 97917 845805\n",
+    "body_sha256": "4c2c7f5228d0ec8acb8fb0a70f9df5848f70c2bce87f3101b8a7177bf9099679"
+  },
+  {
+    "file": "a373-localmaster-more-22.cnf",
+    "body_bytes": 26153836,
+    "header": "p cnf 97917 737517\n",
+    "sha256": "a01b9faa4a9f0847ee0551ffe9bc327aae3723363d0138388454998979b772ea",
+    "retained": "a373-bench-master.cnf",
+    "retained_sha256": "0b83984d24e9d914a28c2897ca2c64b9ce885819d484d2f63fe736910a758859",
+    "retained_header": "p cnf 97917 845805\n",
+    "body_sha256": "f5d2479e540ae43022ece6c589620551d8793331fb0a2d51d9ba1623c75500f1"
+  },
+  {
+    "file": "a373-localmaster-more-20.cnf",
+    "body_bytes": 25717324,
+    "header": "p cnf 97917 728877\n",
+    "sha256": "b03a9bd80bef1ad8873ff18cf0d53a7c3fc79911e49ac7d4e09a07db07a959d7",
+    "retained": "a373-bench-master.cnf",
+    "retained_sha256": "0b83984d24e9d914a28c2897ca2c64b9ce885819d484d2f63fe736910a758859",
+    "retained_header": "p cnf 97917 845805\n",
+    "body_sha256": "022c368bde4d540aa08abdf1e64b65fb799a0890f231b5ad1c0e1862de3994df"
+  },
+  {
+    "file": "a373-localmaster-more-17.cnf",
+    "body_bytes": 22916536,
+    "header": "p cnf 97917 708429\n",
+    "sha256": "33ceb4a6f5d9dae9332b4fabc35559bc7a66b24503e80fca2aeb37127fdc2298",
+    "retained": "a373-bench-master.cnf",
+    "retained_sha256": "0b83984d24e9d914a28c2897ca2c64b9ce885819d484d2f63fe736910a758859",
+    "retained_header": "p cnf 97917 845805\n",
+    "body_sha256": "6956a275fe5df959ee5c76b24b6be9aafdafd70404d54523600c0076f36fcf28"
+  },
+  {
+    "file": "a373-localmaster-more-12.cnf",
+    "body_bytes": 20980924,
+    "header": "p cnf 97917 684525\n",
+    "sha256": "a7332ca5c677050d9cfedfdfcb1cd09ce1c624e51a46d0ff47eac4b0dff4cd0c",
+    "retained": "a373-bench-master.cnf",
+    "retained_sha256": "0b83984d24e9d914a28c2897ca2c64b9ce885819d484d2f63fe736910a758859",
+    "retained_header": "p cnf 97917 845805\n",
+    "body_sha256": "32d4f0fc3daf76b1fbfecce21ef86ac0c84ffe7048faeb09e41f7b320b693a1a"
+  },
+  {
+    "file": "a373-localmaster-more-24.cnf",
+    "body_bytes": 27648796,
+    "header": "p cnf 97917 749613\n",
+    "sha256": "5e0089b03807919a0743d95ad5895c474793c3072db5aa56771ed902529ce457",
+    "retained": "a373-bench-master.cnf",
+    "retained_sha256": "0b83984d24e9d914a28c2897ca2c64b9ce885819d484d2f63fe736910a758859",
+    "retained_header": "p cnf 97917 845805\n",
+    "body_sha256": "da96a0b4efa21a65278f23e78aaaa4554644ba9efafc1d8404b0ad9b8d4e130c"
+  },
+  {
+    "file": "a373-localmaster-more-18.cnf",
+    "body_bytes": 23794996,
+    "header": "p cnf 97917 713901\n",
+    "sha256": "f83237c4886553c35449e52d5f8c64a3ae996ddce4dace82cc326ee2a3188454",
+    "retained": "a373-bench-master.cnf",
+    "retained_sha256": "0b83984d24e9d914a28c2897ca2c64b9ce885819d484d2f63fe736910a758859",
+    "retained_header": "p cnf 97917 845805\n",
+    "body_sha256": "0a65d0c1dfe14a3239189afe50ebcf909e882e804b321dae3f70c58f74b80483"
+  },
+  {
+    "file": "a373-localmaster-more-21.cnf",
+    "body_bytes": 25809964,
+    "header": "p cnf 97917 730893\n",
+    "sha256": "7681c224073f3657eb04c9c3da8956fbc91adac6d9602f04acd6e3125aa44e1c",
+    "retained": "a373-bench-master.cnf",
+    "retained_sha256": "0b83984d24e9d914a28c2897ca2c64b9ce885819d484d2f63fe736910a758859",
+    "retained_header": "p cnf 97917 845805\n",
+    "body_sha256": "c05bfcfdcc00b1cd0fd6a5312c429b0871ed185301c58b497e8aaa8a74312fcc"
+  },
+  {
+    "file": "a373-localmaster-more-23.cnf",
+    "body_bytes": 27006796,
+    "header": "p cnf 97917 744141\n",
+    "sha256": "4fe8ae4aebe61cd8113494604a2b0f29849150a87a3823aab672a644fd222c92",
+    "retained": "a373-bench-master.cnf",
+    "retained_sha256": "0b83984d24e9d914a28c2897ca2c64b9ce885819d484d2f63fe736910a758859",
+    "retained_header": "p cnf 97917 845805\n",
+    "body_sha256": "4b6cda4bc1718b03f91cf55bb9348e09226a0a5854bcd47ba4200d113eefd7e5"
+  },
+  {
+    "file": "a373-unrestricted-board-3.master.cnf",
+    "body_bytes": 40734390,
+    "header": "p cnf 526862 1937930\n",
+    "sha256": "61d5b4ebc57131093c8b046f9ea14d5ba253ca663b3f640d1a45947478da5127",
+    "retained": "a373-unrestricted-board-3.master-run.cnf",
+    "retained_sha256": "753bb99e56c05590f52bde0ef1ddc177a5076ee5985eca678c792028209c51c2",
+    "retained_header": "p cnf 526862 1938320\n",
+    "body_sha256": "d95ce1e96c7208c6def4ffa9e51c6dfa986b854a8b3940f27aefd1db3376eae7"
+  },
+  {
+    "file": "residual-global1004-covariance.cnf",
+    "body_bytes": 44609552,
+    "header": "p cnf 284461 1600551\n",
+    "sha256": "4346d3807318a034a9544c7b03659efd869d8c6929999894c944937469ba2d9c",
+    "retained": "residual-global1004-full.cnf",
+    "retained_sha256": "4e76303f8dccfbfe743f64837edbedd8a61a8fc73529e253e2b11ac436e3711b",
+    "retained_header": "p cnf 302040 1740805\n",
+    "body_sha256": "660bad30fbecfaafbfc39d211b8bde50d7db540fd3465752547d0b3ee034dea9"
+  }
+]
