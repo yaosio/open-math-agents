@@ -1,0 +1,19 @@
+visited 200 connected unions 1230325 cells 114412 irreducible 5-trades 223 new 0 old 223 sec 1.882
+visited 400 connected unions 2440741 cells 216577 irreducible 5-trades 378 new 0 old 377 sec 3.2122
+visited 600 connected unions 3650767 cells 325790 irreducible 5-trades 533 new 0 old 532 sec 5.01463
+visited 800 connected unions 4888108 cells 444628 irreducible 5-trades 709 new 0 old 708 sec 6.60891
+visited 1000 connected unions 6088127 cells 551747 irreducible 5-trades 836 new 0 old 834 sec 7.85885
+visited 1200 connected unions 7314404 cells 666318 irreducible 5-trades 928 new 0 old 926 sec 9.4196
+visited 1400 connected unions 8481525 cells 756713 irreducible 5-trades 1037 new 0 old 1035 sec 10.9241
+visited 1600 connected unions 9688974 cells 861112 irreducible 5-trades 1178 new 0 old 1176 sec 12.2666
+visited 1800 connected unions 10917640 cells 980832 irreducible 5-trades 1273 new 0 old 1271 sec 13.6189
+visited 2000 connected unions 12105069 cells 1092204 irreducible 5-trades 1389 new 0 old 1385 sec 14.9441
+visited 2200 connected unions 13270276 cells 1178461 irreducible 5-trades 1492 new 0 old 1488 sec 16.2455
+visited 2400 connected unions 14458089 cells 1280217 irreducible 5-trades 1645 new 0 old 1641 sec 17.5468
+visited 2600 connected unions 15623507 cells 1381825 irreducible 5-trades 1757 new 0 old 1753 sec 18.8756
+visited 2800 connected unions 16823487 cells 1492439 irreducible 5-trades 1912 new 0 old 1907 sec 20.2701
+visited 3000 connected unions 18023173 cells 1605249 irreducible 5-trades 2113 new 0 old 2108 sec 21.9037
+visited 3200 connected unions 19222629 cells 1721000 irreducible 5-trades 2430 new 0 old 2425 sec 23.7704
+visited 3400 connected unions 20318952 cells 1809419 irreducible 5-trades 2577 new 0 old 2572 sec 25.0482
+visited 3600 connected unions 21411331 cells 1896201 irreducible 5-trades 2657 new 0 old 2652 sec 26.6027
+ALL IRREDUCIBLE HALL TRADES ENUMERATED k 5 visited 3735 unions 22153106 cells 1955136 trades 2750 new 0 old 2745 raw hits 5 sec 27.4661
