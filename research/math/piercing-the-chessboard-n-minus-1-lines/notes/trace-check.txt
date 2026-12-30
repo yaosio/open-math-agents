@@ -1,0 +1,2 @@
+16 all traces 24816 positive shallow 6228 uncensored increment patterns 498 central traces 24580
+19 all traces 47974 positive shallow 12022 uncensored increment patterns 816 central traces 47690
