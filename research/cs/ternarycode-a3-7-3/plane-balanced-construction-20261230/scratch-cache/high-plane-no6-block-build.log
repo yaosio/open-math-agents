@@ -1,0 +1,11 @@
+B4 cells 2835 new vars 159060 clauses 647541
+B3 cells 945 new vars 213220 clauses 911393
+B2 cells 189 new vars 239836 clauses 1095005
+B1 cells 21 new vars 247217 clauses 1160742
+actual covariance mod3 gates 2284 characters 1093
+global heavy/excess-dependent B3 lower terms 350
+distinct forbidden full6 component sets 2889
+local-to-global E4 weighted terms 4725 4725
+local shortening implications 927037
+full histogram + Fourier constraints extra vars 426853 clauses 2292004
+wrote ../scratch-cache/high-plane-no6-block.cnf 505083 2964342
