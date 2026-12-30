@@ -74,7 +74,7 @@ def desc_cover(U,n,p,budget=20000):
         if not bad:solver.delete();return 'sat',ans,learned
     solver.delete();return 'unknown',None,learned
 
-def prep(n,k,minimal=False):
+def prep(n,k,minimal=False, lazy_subboards=False):
     N=n-1;p=n-2-k
     F=sorted((m for m in traces(n)[0] if ascending(m,n)),key=int.bit_count,reverse=True)
     center=sum(1<<(y*n+x) for y in range(1,N) for x in range(1,N))
@@ -114,7 +114,7 @@ def prep(n,k,minimal=False):
         card(row,len(row)-p,True)
     # Each 15x15 subboard requires at least14 total lines (known n<=15).
     # At most n-16 chosen asc traces can miss each such subboard.
-    if n>=15:
+    if n>=15 and not lazy_subboards:
         for dx in range(n-14):
             for dy in range(n-14):
                 mask=sum(1<<(n*z+x) for z in range(dy,dy+15) for x in range(dx,dx+15))

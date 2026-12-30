@@ -1,0 +1,1 @@
+Extract packing-lra-proof.tar.gz under source/data. SHA256 f9684af3c87c45690fe7ee174494cb47f64bc2ac0dc82e8f50dca30f06a04ef0. Includes exact 15 capacity2 cuts, one independently verified pair-core CNF+DRAT, experiment logs; no complete branch exclusion.
