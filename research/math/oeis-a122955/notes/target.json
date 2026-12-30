@@ -1,0 +1,15 @@
+{
+  "id": "oeis-a122955",
+  "decl": "OMA.S_oeis_a122955.main",
+  "title": "A122955: Numbers k such that although the number of digits in 5^k is larger, the sum of the digits is less than that of the previous power ",
+  "kind": "open",
+  "source": "OEIS conjectures (not formalized)",
+  "difficulty": 45,
+  "statement": "**Conjecture (OEIS A122955).** Let $A$ be the set of positive integers $k$ such that $5^k$ has more decimal digits than $5^{k-1}$ but a smaller decimal digit sum than $5^{k-1}$. Prove that $A$ has natural density $\\dfrac{\\log 5}{\\log 100}$ ($\\approx 0.3495$).\n\n**Definitions**\n- Natural density of $A$: $\\lim_{N\\to\\infty} \\#\\{k \\le N : k \\in A\\}/N$.\n- $\\log 5/\\log 100 = \\tfrac12 \\log_{10} 5$; the number of digits increases from $5^{k-1}$ to $5^k$ for a set of $k$ of density $\\log_{10} 5$, so the conjecture says the digit sum drops for half of those $k$.\n\n**What counts as a solution:** a proof that the density exists and equals $\\log 5/\\log 100$, or a disproof.",
+  "lean": "theorem main :\n    Tendsto (fun N : \u2115 => (termCount N : \u211d) / N) atTop (\ud835\udcdd (Real.log 5 / Real.log 100))",
+  "module": "OMAStatements.S_oeis_a122955",
+  "upstreamFile": "statements/oeis-a122955.lean",
+  "upstreamLine": 0,
+  "ref": "https://oeis.org/A122955",
+  "page": "https://lefttosolve.com/p/oeis-a122955"
+}
