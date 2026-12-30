@@ -1,0 +1,16 @@
+round 1 removed vertices 11 removed edges 868772 live 1979
+round 2 removed vertices 439 removed edges 35655 live 1540
+round 3 removed vertices 444 removed edges 7711 live 1096
+round 4 removed vertices 109 removed edges 2752 live 987
+round 5 removed vertices 42 removed edges 1166 live 945
+round 6 removed vertices 21 removed edges 569 live 924
+round 7 removed vertices 8 removed edges 315 live 916
+round 8 removed vertices 8 removed edges 106 live 908
+round 9 removed vertices 2 removed edges 85 live 906
+round 10 removed vertices 4 removed edges 3 live 902
+round 11 removed vertices 0 removed edges 0 live 902
+BRANCH 2 conflict indices 79 80 FINAL raw 2087 after individual 1990 live 902 initial edges 1106125 forbidden by edge closure 917134 surviving edges 175115
+
+real	0m8.664s
+user	0m8.654s
+sys	0m0.006s
