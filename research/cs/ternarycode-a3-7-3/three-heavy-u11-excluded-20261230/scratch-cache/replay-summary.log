@@ -1,0 +1,17 @@
+profiles 13 445777 77813 all 1055978
+three-heavy-u11-d13-e0-dynamic.log
+63561 norm 0 roots 4 nodes 880246 matches 0 extension nodes 0
+56276 norm 0 roots 4 nodes 80456 matches 130 extension nodes 262
+aed953c949ce7c817fb475679017f97bcc8e937fa1fa385f25ddefd9449b366b  three-heavy-u11-d13-e0-dynamic.log
+three-heavy-u11-d13-adaptive-residual.log
+190 norm 1 roots 1 nodes 10 matches 0 extension nodes 0 pilotnodes 0
+2c154f4662e6afcaf53f25e09c5367ea147512c61715d51afe68b4c3cac49035  three-heavy-u11-d13-adaptive-residual.log
+three-heavy-u11-d13-fallback-residual.log
+TOTAL 14062 nonunique-root 41 nodes 14559099 matches 90
+10240 norm 0 roots 22 nodes 46247 matches 6 extension nodes 24 pilotnodes 120000
+10598 norm 0 roots 20 nodes 13153 matches 22 extension nodes 59 pilotnodes 80000
+10635 norm 0 roots 25 nodes 25865 matches 14 extension nodes 36 pilotnodes 120000
+10638 norm 0 roots 22 nodes 54004 matches 48 extension nodes 102 pilotnodes 120000
+TOTAL 14062 nonunique-root 41 nodes 14559099 matches 90
+4910f6e84180cb3124d26fb28aad9f3878b0ae51ceed6ac6e050e07d972f7ea5  three-heavy-u11-d13-fallback-residual.log
+13b034827a24032126e2b85c1596d9007cded88993b2be862631e9d1430551e8  three-heavy-u11-d13-profiles.log
