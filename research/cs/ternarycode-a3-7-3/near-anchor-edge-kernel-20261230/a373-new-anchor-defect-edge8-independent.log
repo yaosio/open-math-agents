@@ -1,0 +1,17 @@
+round 1 removed 402 edges 254176 live 1685
+round 2 removed 1163 edges 8867 live 522
+round 3 removed 215 edges 2934 live 307
+round 4 removed 53 edges 1286 live 254
+round 5 removed 24 edges 536 live 230
+round 6 removed 15 edges 305 live 215
+round 7 removed 5 edges 178 live 210
+round 8 removed 7 edges 84 live 203
+round 9 removed 1 edges 51 live 202
+round 10 removed 1 edges 45 live 201
+round 11 removed 3 edges 16 live 198
+round 12 removed 0 edges 6 live 198
+round 13 removed 0 edges 6 live 198
+round 14 removed 0 edges 3 live 198
+round 15 removed 0 edges 1 live 198
+round 16 removed 0 edges 0 live 198
+INDEPENDENT FIXED POINT VERIFIED 198 vertices 7842 edges

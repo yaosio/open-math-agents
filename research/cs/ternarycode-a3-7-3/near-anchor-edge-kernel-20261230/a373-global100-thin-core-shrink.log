@@ -1,0 +1,6 @@
+ITER 0 budget 0 actual relaxed 0 result 20 core 35 shrunk 2 shrink calls 3 unknown 1
+ITER 1 budget 1 actual relaxed 1 result 20 core 94 shrunk 52 shrink calls 11 unknown 7
+ITER 2 budget 1 actual relaxed 1 result 20 core 86 shrunk 58 shrink calls 19 unknown 14
+ITER 3 budget 2 actual relaxed 2 result 20 core 85 shrunk 57 shrink calls 27 unknown 21
+ITER 4 budget 2 actual relaxed 2 result 20 core 81 shrunk 57 shrink calls 35 unknown 27
+ITER 5 budget 2 actual relaxed 2 result 20 core 79 shrunk 55 shrink calls 43 unknown 33
