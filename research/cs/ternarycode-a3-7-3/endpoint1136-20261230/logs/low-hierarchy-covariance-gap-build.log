@@ -1,0 +1,9 @@
+B4 cells 2835 new vars 159060 clauses 647541
+B3 cells 945 new vars 210062 clauses 898757
+B2 cells 189 new vars 236678 clauses 1081352
+B1 cells 21 new vars 244059 clauses 1147089
+actual covariance mod3 gates 2284 characters 1093
+local shortening implications 175392
+full histogram + Fourier constraints extra vars 275228 clauses 1526860
+shared local degree counts total extra vars 838701 clauses 4141559
+wrote ../scratch-cache/low-hierarchy-covariance-gap.cnf 1108349 5547639
