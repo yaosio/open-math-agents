@@ -1,0 +1,10 @@
+c finished parsing
+c start forward verification
+c 98026 of 6443046 clauses in core                            
+c 4822 of 107760 lemmas in core using 539191 resolution steps
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+c optimized proofs are not supported for forward checking
+c VERIFIED derivation: all lemmas preserve satisfiability
+c WARNING: no empty clause detected, this is not a refutation
+s DERIVATION
+c verification time: 42.116 seconds
