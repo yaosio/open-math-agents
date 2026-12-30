@@ -1,0 +1,86 @@
+PROGRESS through 24 checked 25 nodes 5652797 third 0
+PROGRESS through 49 checked 50 nodes 11386034 third 0
+PROGRESS through 74 checked 75 nodes 16164261 third 0
+PROGRESS through 99 checked 100 nodes 22125098 third 0
+PROGRESS through 124 checked 125 nodes 26722494 third 0
+PROGRESS through 149 checked 150 nodes 30415660 third 0
+PROGRESS through 174 checked 175 nodes 32902520 third 0
+PROGRESS through 199 checked 200 nodes 35474061 third 0
+PROGRESS through 224 checked 225 nodes 38525205 third 0
+PROGRESS through 249 checked 250 nodes 42145136 third 0
+37 index 250 unique34 2 third tests passed
+37 index 251 unique34 3 third tests passed
+37 index 252 unique34 3 third tests passed
+PROGRESS through 274 checked 275 nodes 46111028 third 8
+PROGRESS through 299 checked 300 nodes 49192962 third 8
+PROGRESS through 324 checked 325 nodes 52288396 third 8
+PROGRESS through 349 checked 350 nodes 56330931 third 8
+PROGRESS through 374 checked 375 nodes 60309479 third 8
+PROGRESS through 399 checked 400 nodes 63699077 third 8
+PROGRESS through 424 checked 425 nodes 69222955 third 8
+PROGRESS through 449 checked 450 nodes 74044594 third 8
+PROGRESS through 474 checked 475 nodes 78860462 third 8
+PROGRESS through 499 checked 500 nodes 84853847 third 8
+PROGRESS through 524 checked 525 nodes 90404955 third 8
+PROGRESS through 549 checked 550 nodes 95587367 third 8
+PROGRESS through 574 checked 575 nodes 99658747 third 8
+PROGRESS through 599 checked 600 nodes 102471946 third 8
+PROGRESS through 624 checked 625 nodes 108874222 third 8
+PROGRESS through 649 checked 650 nodes 114792327 third 8
+PROGRESS through 674 checked 675 nodes 120627280 third 8
+PROGRESS through 699 checked 700 nodes 127202133 third 8
+37 index 717 unique34 2 third tests passed
+PROGRESS through 724 checked 725 nodes 133674740 third 10
+PROGRESS through 749 checked 750 nodes 138958401 third 10
+PROGRESS through 774 checked 775 nodes 143234667 third 10
+PROGRESS through 799 checked 800 nodes 148428913 third 10
+PROGRESS through 824 checked 825 nodes 154129684 third 10
+PROGRESS through 849 checked 850 nodes 159287965 third 10
+PROGRESS through 874 checked 875 nodes 164667492 third 10
+PROGRESS through 899 checked 900 nodes 169199097 third 10
+PROGRESS through 924 checked 925 nodes 173972248 third 10
+PROGRESS through 949 checked 950 nodes 178482122 third 10
+PROGRESS through 974 checked 975 nodes 181693681 third 10
+PROGRESS through 999 checked 1000 nodes 184517485 third 10
+PROGRESS through 1024 checked 1025 nodes 188892038 third 10
+37 index 1045 unique34 7 third tests passed
+PROGRESS through 1049 checked 1050 nodes 194204933 third 17
+37 index 1065 unique34 6 third tests passed
+PROGRESS through 1074 checked 1075 nodes 200331328 third 23
+37 index 1082 unique34 1 third tests passed
+37 index 1083 unique34 2 third tests passed
+37 index 1084 unique34 8 third tests passed
+37 index 1088 unique34 1 third tests passed
+37 index 1098 unique34 3 third tests passed
+PROGRESS through 1099 checked 1100 nodes 206970031 third 38
+PROGRESS through 1124 checked 1125 nodes 214275946 third 38
+PROGRESS through 1149 checked 1150 nodes 221070925 third 38
+PROGRESS through 1174 checked 1175 nodes 227327688 third 38
+PROGRESS through 1199 checked 1200 nodes 233039266 third 38
+PROGRESS through 1224 checked 1225 nodes 240954597 third 38
+PROGRESS through 1249 checked 1250 nodes 246889007 third 38
+PROGRESS through 1274 checked 1275 nodes 251408731 third 38
+PROGRESS through 1299 checked 1300 nodes 257026643 third 38
+PROGRESS through 1324 checked 1325 nodes 262846389 third 38
+37 index 1349 unique34 10 third tests passed
+PROGRESS through 1349 checked 1350 nodes 268375600 third 48
+37 index 1366 unique34 2 third tests passed
+37 index 1367 unique34 1 third tests passed
+37 index 1368 unique34 1 third tests passed
+PROGRESS through 1374 checked 1375 nodes 274401369 third 52
+PROGRESS through 1399 checked 1400 nodes 278702636 third 52
+PROGRESS through 1424 checked 1425 nodes 282888132 third 52
+PROGRESS through 1449 checked 1450 nodes 286246693 third 52
+PROGRESS through 1474 checked 1475 nodes 289437676 third 52
+PROGRESS through 1499 checked 1500 nodes 293386161 third 52
+PROGRESS through 1524 checked 1525 nodes 296986859 third 52
+PROGRESS through 1549 checked 1550 nodes 301443972 third 52
+PROGRESS through 1574 checked 1575 nodes 306004816 third 52
+PROGRESS through 1599 checked 1600 nodes 311492736 third 52
+PROGRESS through 1624 checked 1625 nodes 315304814 third 52
+PROGRESS through 1649 checked 1650 nodes 319663856 third 52
+PROGRESS through 1674 checked 1675 nodes 323566003 third 52
+37 index 1682 unique34 5 third tests passed
+37 index 1683 unique34 5 third tests passed
+PROGRESS through 1699 checked 1700 nodes 329252297 third 62
+37 VERIFIED range 0..1718 checked 1719 distinct34 third 62 nodes 331445993

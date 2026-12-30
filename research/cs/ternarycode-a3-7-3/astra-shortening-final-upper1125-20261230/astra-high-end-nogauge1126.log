@@ -1,0 +1,21 @@
+case 2 5 0 budget 4 return 0
+nodes 1 leaves 0 surviving 0 cap 0
+case 3 4 0 budget 74 return 0
+nodes 1 leaves 0 surviving 0 cap 0
+case 4 2 1 budget 44 return 0
+nodes 1 leaves 0 surviving 0 cap 0
+case 4 3 0 budget 144 return 0
+nodes 1 leaves 0 surviving 0 cap 0
+case 5 0 2 budget 14 return 0
+nodes 1 leaves 0 surviving 0 cap 0
+case 5 1 1 budget 114 return 0
+nodes 1 leaves 0 surviving 0 cap 0
+case 5 2 0 budget 214 return 0
+nodes 1 leaves 0 surviving 0 cap 0
+case 6 0 1 budget 184 return 0
+nodes 1 leaves 0 surviving 0 cap 0
+case 6 1 0 budget 284 return 0
+nodes 1 leaves 0 surviving 0 cap 0
+case 7 0 0 budget 354 return 0
+feasible relaxed Q score 0 matrix 000000000000000000000
+nodes 1792 leaves 1 surviving 1 cap 0

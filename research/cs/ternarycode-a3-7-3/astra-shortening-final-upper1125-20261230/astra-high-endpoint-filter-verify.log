@@ -1,0 +1,22 @@
+six row target 0 min bad 10
+six row target 1 min bad 8
+six row target 2 min bad 8
+five row target 0 min bad 6
+five row target 1 min bad 4
+five row target 2 min bad 4
+centered p types verified
+excluded (1126, 'center h') 8
+excluded (1126, 'cubic shadow') 5
+excluded (1126, 'gap') 28
+excluded (1126, 'mixed trace') 1
+excluded (1126, 'single cubic') 1
+excluded (1126, 'uniform trace') 3
+excluded (1127, 'center h') 3
+excluded (1127, 'gap') 12
+excluded (1127, 'mixed trace') 1
+excluded (1127, 'uniform trace') 3
+excluded (1128, 'center h') 1
+excluded (1128, 'gap') 3
+excluded (1128, 'uniform trace') 2
+excluded (1129, 'uniform trace') 1
+all 72 profiles E1126..1130 verified; E1130 has zero integer profiles
