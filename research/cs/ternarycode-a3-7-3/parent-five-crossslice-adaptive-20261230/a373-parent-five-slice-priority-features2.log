@@ -1,0 +1,3 @@
+size AUC 0.6593 AP 0.372 top10% verified UNSAT 0.5159 mean 0.2571
+learned AUC 0.9144 AP 0.7564 top10% verified UNSAT 0.8254 mean 0.2571
+classes 65747 features 109 train labels 4200 mean 0.2569047619047619
