@@ -1,0 +1,64 @@
+base 2 0 209
+base 2 1 623
+base 2 2 1841
+base 2 3 5447
+base 2 4 16000
+base 2 5 46895
+parametric 2 tail length 1 cap 9 nodes 2189
+base 3 0 209
+base 3 1 623
+base 3 2 1841
+base 3 3 5447
+base 3 4 16000
+base 3 5 46895
+parametric 3 tail length 1 cap 9 nodes 2189
+base 4 0 209
+base 4 1 623
+base 4 2 1841
+base 4 3 5447
+base 4 4 16000
+base 4 5 46895
+parametric 4 tail length 1 cap 9 nodes 2189
+base 5 0 329
+base 5 1 966
+base 5 2 2837
+base 5 3 8322
+base 5 4 24351
+base 5 5 71207
+parametric 5 tail length 1 cap 9 nodes 3347
+base 6 0 46
+base 6 1 144
+base 6 2 436
+base 6 3 1296
+base 6 4 3796
+base 6 5 11084
+parametric 6 tail length 1 cap 9 nodes 518
+base 7 0 40
+base 7 1 180
+base 7 2 557
+base 7 3 1656
+base 7 4 4815
+base 7 5 14022
+parametric 7 tail length 1 cap 9 nodes 667
+base 8 0 96
+base 8 1 337
+base 8 2 985
+base 8 3 2807
+base 8 4 8013
+base 8 5 22924
+parametric 8 tail length 1 cap 9 nodes 1159
+base 9 0 55
+base 9 1 214
+base 9 2 623
+base 9 3 1786
+base 9 4 5099
+base 9 5 14586
+parametric 9 tail length 1 cap 9 nodes 733
+base 10 0 36
+base 10 1 100
+base 10 2 341
+base 10 3 989
+base 10 4 2811
+base 10 5 8017
+parametric 10 tail length 2 cap 10 nodes 419
+PASS 9 all-repeat families seconds 5.937
