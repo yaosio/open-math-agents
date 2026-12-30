@@ -1,0 +1,23 @@
+orbits 95 pd [0, 1, 4, 10, 18, 24, 28, 30]
+box pivot 0 ub 7261
+box pivot 1 ub 9425
+box pivot 2 ub 14570
+box pivot 3 ub 23042
+box pivot 4 ub 33601
+box pivot 5 ub 43469
+box pivot 6 ub 49955
+box pivot 7 ub 52310
+weighted Hall pair cuts 54822
+global 111 constraints 50 54822
+eq 50 ub 55924 low False
+block 0 dimension 128 multiplicity 1
+block 1 dimension 64 multiplicity 7
+block 2 dimension 32 multiplicity 21
+block 3 dimension 16 multiplicity 35
+block 4 dimension 8 multiplicity 35
+block 5 dimension 4 multiplicity 21
+block 6 dimension 2 multiplicity 7
+block 7 dimension 1 multiplicity 1
+step 0 min eig [-1.1492570291997429e-07, -8.571594710801878e-08] new 2 ub 55926 E3 lower float 1000.4137448926222 sec 2.049
+step 1 min eig [-7.40337171424168e-08, -8.621047185007956e-08] new 0 ub 55926 E3 lower float 1000.4137579231805 sec 4.126
+NO NEW CUTS, NOT a certified feasible code
