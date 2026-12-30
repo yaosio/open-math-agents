@@ -1,0 +1,12 @@
+B4 cells 2835 new vars 159060 clauses 647541
+B3 cells 945 new vars 210062 clauses 898757
+B2 cells 189 new vars 236678 clauses 1081352
+B1 cells 21 new vars 244059 clauses 1147089
+actual covariance mod3 gates 2284 characters 1093
+local shortening implications 175392
+full histogram + Fourier constraints extra vars 275225 clauses 1526603
+wrote ../scratch-cache/residual-global1004-covariance.cnf 284461 1600551
+strong triple caps 4941
+triple pair counters 720
+partition 0 p [0, 1, 2, 3, 4, 5, 6] symbols [[0, 1, 2], [0, 1, 2], [0, 1, 2], [0, 1, 2], [0, 1, 2], [0, 1, 2], [0, 1, 2]] vars 17579 clauses 140254
+added 17579 140254 total 302040 1740805

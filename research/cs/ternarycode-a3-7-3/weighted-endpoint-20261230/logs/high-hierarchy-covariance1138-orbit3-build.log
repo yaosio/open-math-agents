@@ -1,0 +1,4 @@
+strong triple caps 4941
+triple pair counters 720
+partition 0 p [0, 1, 2, 3, 4, 5, 6] symbols [[0, 1, 2], [0, 1, 2], [0, 1, 2], [0, 1, 2], [0, 1, 2], [0, 1, 2], [0, 1, 2]] vars 17579 clauses 140254
+added 17579 140254 total 371034 2339195
