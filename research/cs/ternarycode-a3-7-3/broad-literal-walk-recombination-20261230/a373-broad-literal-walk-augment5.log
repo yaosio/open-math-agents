@@ -1,0 +1,7 @@
+scanned 1000 nodes 904153 dead 573083 budget 1958775 Hall 0 pivots 696620 peeled 1394798 passes 3133 coretests 40122237 sec 1.80101
+scanned 2000 nodes 1850360 dead 1174253 budget 4044255 Hall 0 pivots 1429691 peeled 2790589 passes 6294 coretests 80047381 sec 3.46841
+scanned 3000 nodes 2777937 dead 1761327 budget 6068556 Hall 0 pivots 2149552 peeled 4179616 passes 9476 coretests 119159486 sec 5.58868
+scanned 4000 nodes 3685012 dead 2335492 budget 8031405 Hall 0 pivots 2848512 peeled 5579424 passes 12643 coretests 158613187 sec 7.40204
+scanned 5000 nodes 4616640 dead 2928501 budget 10090809 Hall 0 pivots 3564804 peeled 6980588 passes 15790 coretests 197839811 sec 9.35038
+scanned 6000 nodes 5533380 dead 3509957 budget 12088675 Hall 0 pivots 4276737 peeled 8375566 passes 18953 coretests 238838529 sec 11.2065
+END r 5 scanned 6750 next 6750 nodes 6209680 dead 3937449 budget 13553557 Hall 0 pivots 4796893 peeled 9422695 passes 21295 coretests 268587513 sec 12.6719
