@@ -1,0 +1,3 @@
+no6 2136 max full3 per four-projection [(np.int64(18), 1283), (np.int64(19), 615), (np.int64(20), 154), (np.int64(21), 84)]
+total full3 [(np.int64(18), 815), (np.int64(19), 251), (np.int64(20), 9), (np.int64(22), 161), (np.int64(23), 49), (np.int64(26), 68), (np.int64(27), 133), (np.int64(28), 81), (np.int64(29), 46), (np.int64(30), 233), (np.int64(31), 181), (np.int64(32), 64), (np.int64(33), 38), (np.int64(34), 6), (np.int64(35), 1)]
+most-full four-projection hist Counter({(np.int64(33), np.int64(15), np.int64(15), np.int64(18)): 1283, (np.int64(34), np.int64(14), np.int64(14), np.int64(19)): 615, (np.int64(35), np.int64(13), np.int64(13), np.int64(20)): 154, (np.int64(36), np.int64(12), np.int64(12), np.int64(21)): 84})

@@ -1,0 +1,3 @@
+size patterns Counter({(6, 6, 6, 6): 552, (6, 6, 6, 6, 1): 179, (6, 6, 6, 6, 3): 60, (6, 6, 6, 6, 2): 27})
+common coordinates across six-fold projections Counter({0: 818})
+coordinate occurrence histograms Counter({(0, 0, 0, 3, 3, 3, 3): 818})
