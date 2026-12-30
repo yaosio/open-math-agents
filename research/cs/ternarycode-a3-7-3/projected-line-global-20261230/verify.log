@@ -1,0 +1,2 @@
+PASS: C9 full-line obstruction, degrees, no squares, target boundary [0, 4, 6, 6, 8, 8, 6, 6, 4, 0]
+exact boundary by residue [0, 4, 6, 6, 8, 8, 6, 6, 4]
