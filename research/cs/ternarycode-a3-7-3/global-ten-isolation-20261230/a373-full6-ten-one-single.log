@@ -1,0 +1,32 @@
+CASE scratch-cache/global100-ten-one-single-inputs/2661553.txt
+RESULT mask 2661553 status EXCLUDED nodes 1017 singleton nodes 612 capacity passes 6 packnodes 6 timeout 0 unresolved 0 sec 0.0017211
+CASE scratch-cache/global100-ten-one-single-inputs/2661681.txt
+RESULT mask 2661681 status EXCLUDED nodes 2572 singleton nodes 0 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.00125738
+CASE scratch-cache/global100-ten-one-single-inputs/2661793.txt
+RESULT mask 2661793 status EXCLUDED nodes 5180 singleton nodes 0 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.00251476
+CASE scratch-cache/global100-ten-one-single-inputs/2665258.txt
+RESULT mask 2665258 status EXCLUDED nodes 845 singleton nodes 1479 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.00227776
+CASE scratch-cache/global100-ten-one-single-inputs/2672524.txt
+RESULT mask 2672524 status EXCLUDED nodes 1193 singleton nodes 1226 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.00303642
+CASE scratch-cache/global100-ten-one-single-inputs/2679692.txt
+RESULT mask 2679692 status EXCLUDED nodes 58785 singleton nodes 54214 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.111404
+CASE scratch-cache/global100-ten-one-single-inputs/2681226.txt
+RESULT mask 2681226 status EXCLUDED nodes 717 singleton nodes 1240 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.00172926
+CASE scratch-cache/global100-ten-one-single-inputs/2738443.txt
+RESULT mask 2738443 status EXCLUDED nodes 610 singleton nodes 12145 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.0319032
+CASE scratch-cache/global100-ten-one-single-inputs/2926820.txt
+RESULT mask 2926820 status EXCLUDED nodes 1146 singleton nodes 1344 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.00133607
+CASE scratch-cache/global100-ten-one-single-inputs/2941324.txt
+RESULT mask 2941324 status EXCLUDED nodes 1599 singleton nodes 8253 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.00590467
+CASE scratch-cache/global100-ten-one-single-inputs/2967890.txt
+RESULT mask 2967890 status EXCLUDED nodes 3071 singleton nodes 2542 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.00349465
+CASE scratch-cache/global100-ten-one-single-inputs/3000594.txt
+RESULT mask 3000594 status EXCLUDED nodes 415 singleton nodes 1074 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.00126745
+CASE scratch-cache/global100-ten-one-single-inputs/3708321.txt
+RESULT mask 3708321 status EXCLUDED nodes 10069 singleton nodes 612 capacity passes 114 packnodes 114 timeout 0 unresolved 0 sec 0.00577474
+CASE scratch-cache/global100-ten-one-single-inputs/3727753.txt
+RESULT mask 3727753 status EXCLUDED nodes 311415 singleton nodes 167848 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.318739
+CASE scratch-cache/global100-ten-one-single-inputs/844684.txt
+RESULT mask 844684 status EXCLUDED nodes 2129 singleton nodes 1710 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.00195669
+CASE scratch-cache/global100-ten-one-single-inputs/901916.txt
+RESULT mask 901916 status EXCLUDED nodes 610 singleton nodes 1920 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.00201849

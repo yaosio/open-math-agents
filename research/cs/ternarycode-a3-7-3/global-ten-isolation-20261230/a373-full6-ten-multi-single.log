@@ -1,0 +1,48 @@
+CASE 845196
+RESULT mask 845196 status EXCLUDED nodes 17 singleton nodes 5936 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.00313565
+CASE 2665300
+RESULT mask 2665300 status EXCLUDED nodes 17 singleton nodes 33077 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.110495
+CASE 2679573
+RESULT mask 2679573 status EXCLUDED nodes 17 singleton nodes 183060 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.147832
+CASE 2679636
+RESULT mask 2679636 status EXCLUDED nodes 17 singleton nodes 276831 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.0636576
+CASE 2763601
+RESULT mask 2763601 status EXCLUDED nodes 17 singleton nodes 33077 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.133928
+CASE 2672284
+RESULT mask 2672284 status EXCLUDED nodes 22 singleton nodes 880685 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 1.20601
+CASE 2679524
+RESULT mask 2679524 status EXCLUDED nodes 22 singleton nodes 2003829 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.614747
+CASE 2934156
+RESULT mask 2934156 status EXCLUDED nodes 23 singleton nodes 16741 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.0115722
+CASE 2966868
+RESULT mask 2966868 status EXCLUDED nodes 23 singleton nodes 2628 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.00197141
+CASE 2665314
+RESULT mask 2665314 status EXCLUDED nodes 29 singleton nodes 61370 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.0415249
+CASE 2926946
+RESULT mask 2926946 status EXCLUDED nodes 29 singleton nodes 1431264 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.561227
+CASE 2971984
+RESULT mask 2971984 status EXCLUDED nodes 29 singleton nodes 20512 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 0.0126712
+CASE 3711905
+RESULT mask 3711905 status EXCLUDED nodes 2788 singleton nodes 14865710 capacity passes 3 packnodes 3 timeout 0 unresolved 0 sec 7.52994
+CASE 2681225
+RESULT mask 2681225 status EXCLUDED nodes 3665 singleton nodes 11060024 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 3.43045
+CASE 3756369
+RESULT mask 3756369 status EXCLUDED nodes 5659 singleton nodes 3093676 capacity passes 0 packnodes 0 timeout 0 unresolved 0 sec 1.82864
+CASE 3752802
+RESULT mask 3752802 status UNRESOLVED nodes 8 singleton nodes 60571648 capacity passes 0 packnodes 0 timeout 1 unresolved 0 sec 30.0013
+CASE 2674065
+RESULT mask 2674065 status UNRESOLVED nodes 19 singleton nodes 58609664 capacity passes 0 packnodes 0 timeout 1 unresolved 0 sec 30.0003
+CASE 3727761
+RESULT mask 3727761 status UNRESOLVED nodes 15 singleton nodes 15544320 capacity passes 0 packnodes 0 timeout 1 unresolved 0 sec 30.0088
+CASE 3712417
+RESULT mask 3712417 status UNRESOLVED nodes 30 singleton nodes 19841024 capacity passes 0 packnodes 0 timeout 1 unresolved 0 sec 30.0002
+CASE 2681233
+RESULT mask 2681233 status UNRESOLVED nodes 1 singleton nodes 33734656 capacity passes 29 packnodes 29 timeout 1 unresolved 0 sec 30.004
+CASE 3713441
+RESULT mask 3713441 status UNRESOLVED nodes 2 singleton nodes 10440704 capacity passes 0 packnodes 0 timeout 1 unresolved 0 sec 30.0114
+CASE 3752785
+RESULT mask 3752785 status UNRESOLVED nodes 2 singleton nodes 19447808 capacity passes 0 packnodes 0 timeout 1 unresolved 0 sec 30.0109
+CASE 20529937
+RESULT mask 20529937 status UNRESOLVED nodes 3 singleton nodes 22949888 capacity passes 0 packnodes 0 timeout 1 unresolved 0 sec 30.0034
+CASE 3752788
+RESULT mask 3752788 status UNRESOLVED nodes 1 singleton nodes 43143168 capacity passes 25 packnodes 25 timeout 1 unresolved 0 sec 30.0019

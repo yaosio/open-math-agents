@@ -1,0 +1,19 @@
+full6 component minimal path cuts 2673 {4: 729, 7: 1944, 10: 0}
+mask 2674065 singles [0, 15, 21] max extras 0 4.0 min extras 0 0.0
+individual max extras [(0, 0, 2.0), (15, 0, 2.0), (21, 0, 2.0)]
+mask 2681233 singles [0, 15, 19, 21] max extras 0 5.0 min extras 0 0.0
+individual max extras [(0, 0, 2.0), (15, 0, 2.0), (19, 0, 2.0), (21, 0, 2.0)]
+mask 3712417 singles [0, 15, 21] max extras 0 5.0 min extras 0 0.0
+individual max extras [(0, 0, 2.0), (15, 0, 2.0), (21, 0, 2.0)]
+mask 3713441 singles [0, 13, 15, 21] max extras 0 5.0 min extras 0 0.0
+individual max extras [(0, 0, 2.0), (13, 0, 2.0), (15, 0, 2.0), (21, 0, 2.0)]
+mask 3727761 singles [0, 15, 21] max extras 0 6.0 min extras 0 0.0
+individual max extras [(0, 0, 2.0), (15, 0, 2.0), (21, 0, 2.0)]
+mask 3752785 singles [4, 14, 16, 21] max extras 0 5.0 min extras 0 0.0
+individual max extras [(4, 0, 2.0), (14, 0, 2.0), (16, 0, 2.0), (21, 0, 2.0)]
+mask 3752788 singles [4, 9, 14, 16, 21] max extras 0 5.000000000000093 min extras 0 0.0
+individual max extras [(4, 0, 2.0), (9, 0, 2.0), (14, 0, 2.0), (16, 0, 2.0), (21, 0, 2.0)]
+mask 3752802 singles [9, 16, 21] max extras 0 3.9999999999998885 min extras 0 0.0
+individual max extras [(9, 0, 2.0), (16, 0, 2.0), (21, 0, 2.0)]
+mask 20529937 singles [4, 8, 14, 16] max extras 0 4.0 min extras 0 0.0
+individual max extras [(4, 0, 2.0), (8, 0, 2.0), (14, 0, 2.0), (16, 0, 2.0)]

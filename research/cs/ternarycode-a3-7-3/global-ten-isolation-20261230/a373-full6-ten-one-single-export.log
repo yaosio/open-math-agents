@@ -1,0 +1,18 @@
+all six tail sets 12528 closed unordered triples 432 oriented triples 2592
+fixed ordered root stabilizer 12 root-flipping isometries 12
+{'mask': 844684, 'components': [[15, 9, 18, 19], [2, 8, 7], [13, 14]], 'singleton': 3, 'domains': [1, 32, 352]}
+{'mask': 901916, 'components': [[19, 18, 9, 15, 16], [2, 8], [3, 4]], 'singleton': 14, 'domains': [1, 28, 224]}
+{'mask': 2661553, 'components': [[5, 4, 7], [11, 10, 19], [15, 12, 21]], 'singleton': 0, 'domains': [1, 36, 304]}
+{'mask': 2661681, 'components': [[4, 5, 8], [11, 10, 19], [15, 12, 21]], 'singleton': 0, 'domains': [1, 68, 304]}
+{'mask': 2661793, 'components': [[5, 8, 7], [11, 10, 19], [15, 12, 21]], 'singleton': 0, 'domains': [1, 68, 614]}
+{'mask': 2665258, 'components': [[21, 3, 5, 8], [11, 9, 15], [1, 19]], 'singleton': 13, 'domains': [1, 26, 388]}
+{'mask': 2672524, 'components': [[15, 9, 10, 19], [2, 8, 7], [3, 21]], 'singleton': 14, 'domains': [1, 22, 352]}
+{'mask': 2679692, 'components': [[2, 8, 7], [3, 21], [9, 15], [13, 14]], 'singleton': 19, 'domains': [1, 66, 790, 790]}
+{'mask': 2681226, 'components': [[19, 1, 7, 8], [11, 14, 13], [3, 21]], 'singleton': 15, 'domains': [1, 22, 388]}
+{'mask': 2738443, 'components': [[21, 3, 0, 1, 19], [11, 14], [15, 16]], 'singleton': 8, 'domains': [1, 28, 224]}
+{'mask': 2926820, 'components': [[5, 2, 11], [7, 6, 15], [19, 18, 21]], 'singleton': 13, 'domains': [1, 36, 304]}
+{'mask': 2941324, 'components': [[3, 21, 18, 19], [2, 8, 7], [13, 14]], 'singleton': 15, 'domains': [1, 44, 352]}
+{'mask': 2967890, 'components': [[4, 1, 19, 18, 21], [6, 8], [11, 14]], 'singleton': 16, 'domains': [1, 40, 224]}
+{'mask': 3000594, 'components': [[4, 1, 19, 18, 21], [11, 14], [15, 16]], 'singleton': 8, 'domains': [1, 28, 224]}
+{'mask': 3708321, 'components': [[5, 8, 7], [10, 19, 20], [15, 12, 21]], 'singleton': 0, 'domains': [1, 68, 614]}
+{'mask': 3727753, 'components': [[0, 3, 21], [7, 8], [13, 14], [19, 20]], 'singleton': 15, 'domains': [1, 40, 352, 352]}
