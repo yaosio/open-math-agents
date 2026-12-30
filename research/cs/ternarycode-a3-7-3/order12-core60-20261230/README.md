@@ -1,5 +1,5 @@
-# Correction and restoration, 00:35 UTC Dec30
-The original raw-word-to-unary SAT encoding was invalid. The original proof claims below must not be used as evidence. The >=66 exclusion has now been independently restored through seven corrected SAT/DRAT proofs and one direct exact slice bound; see [corrected checkpoint](../core66-restored-20261230/README.md). The original >=60 exclusion REMAINS RETRACTED, pending valid corrected replay. Intact core cap63 is now safe, cap57 is not.
+# Restoration 00:54 UTC Dec30
+The earlier SAT encoding was invalid and its proof files remain retracted. The >=60 invariant core exclusion is now independently RESTORED through valid exact LP and direct slice/joint proofs plus corrected SAT, covering all 210 residual classes; see [restored result](../core60-restored-b3-20261230/README.md). Core<=57 is justified only by this corrected checkpoint. No global size100 answer.
 
 ---
 
