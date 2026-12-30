@@ -1,0 +1,41 @@
+seed 0 step 11 outside all cuts best conflicts 12
+seed 0 step 12 outside all cuts best conflicts 11
+seed 0 step 13 outside all cuts best conflicts 10
+seed 0 step 14 outside all cuts best conflicts 9
+seed 0 step 45 outside all cuts best conflicts 8
+seed 0 step 46 outside all cuts best conflicts 7
+seed 0 step 101 outside all cuts best conflicts 6
+seed 0 step 116 outside all cuts best conflicts 5
+seed 0 step 118 outside all cuts best conflicts 4
+seed 0 step 321 outside all cuts best conflicts 3
+seed 0 step 530 outside all cuts best conflicts 2
+seed 0 step 757 outside all cuts best conflicts 1
+END seed 0 best outside conflicts 1 min excess 0 steps 3257
+seed 1 step 10 outside all cuts best conflicts 12
+seed 1 step 11 outside all cuts best conflicts 11
+seed 1 step 26 outside all cuts best conflicts 10
+seed 1 step 37 outside all cuts best conflicts 9
+seed 1 step 38 outside all cuts best conflicts 8
+seed 1 step 54 outside all cuts best conflicts 7
+seed 1 step 112 outside all cuts best conflicts 6
+seed 1 step 209 outside all cuts best conflicts 5
+seed 1 step 210 outside all cuts best conflicts 4
+seed 1 step 211 outside all cuts best conflicts 3
+seed 1 step 212 outside all cuts best conflicts 2
+seed 1 step 215 outside all cuts best conflicts 1
+END seed 1 best outside conflicts 1 min excess 0 steps 2715
+seed 2 step 11 outside all cuts best conflicts 14
+seed 2 step 14 outside all cuts best conflicts 13
+seed 2 step 15 outside all cuts best conflicts 12
+seed 2 step 16 outside all cuts best conflicts 11
+seed 2 step 17 outside all cuts best conflicts 10
+seed 2 step 19 outside all cuts best conflicts 9
+seed 2 step 115 outside all cuts best conflicts 8
+seed 2 step 118 outside all cuts best conflicts 7
+seed 2 step 119 outside all cuts best conflicts 6
+seed 2 step 121 outside all cuts best conflicts 5
+seed 2 step 127 outside all cuts best conflicts 4
+END seed 2 best outside conflicts 4 min excess 0 steps 2627
+seed 3 step 0 outside all cuts best conflicts 1
+END seed 3 best outside conflicts 1 min excess 0 steps 2501
+END global best outside conflicts 1
