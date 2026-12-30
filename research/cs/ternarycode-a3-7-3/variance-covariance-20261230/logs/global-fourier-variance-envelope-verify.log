@@ -1,0 +1,9 @@
+verified charge 1 [0, 2, 1]
+verified charge 2 [0, 1, 2]
+verified charge 3 [0, 2, 1]
+verified charge 4 [0, 4, 2]
+verified charge 5 [0, 5, 4]
+verified patterns 2940 B1 values 287
+EXACT integer E3 upper 1145
+11604 [[12, 21, 45, 60, 54, 12, 0]]
+11605 [[13, 30, 30, 100, 24, 6, 1]]
