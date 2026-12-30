@@ -1,0 +1,28 @@
+normalized masks added 18240 cumulative 18240
+normalized masks added 36480 cumulative 54720
+prefix 0 tests 883 hits 5 word intersections 2945338
+prefix 10 tests 9916 hits 171 word intersections 32136133
+prefix 20 tests 16988 hits 264 word intersections 53348281
+prefix 30 tests 26223 hits 629 word intersections 78458429
+prefix 40 tests 35600 hits 1452 word intersections 103778451
+prefix 50 tests 44344 hits 1543 word intersections 127196425
+prefix 60 tests 53209 hits 1707 word intersections 150051998
+prefix 70 tests 63851 hits 2224 word intersections 177532073
+prefix 80 tests 73161 hits 2849 word intersections 202327826
+prefix 90 tests 85134 hits 3327 word intersections 236569848
+prefix 100 tests 95023 hits 3767 word intersections 263055881
+prefix 110 tests 106777 hits 4069 word intersections 294063872
+prefix 120 tests 114307 hits 4187 word intersections 317392229
+prefix 130 tests 121782 hits 4287 word intersections 340055971
+prefix 140 tests 131037 hits 4399 word intersections 365607525
+prefix 150 tests 140380 hits 4950 word intersections 390916089
+prefix 160 tests 149765 hits 5609 word intersections 417203815
+prefix 170 tests 160298 hits 6197 word intersections 446924218
+prefix 180 tests 169276 hits 6274 word intersections 471439510
+prefix 190 tests 177078 hits 7019 word intersections 494165563
+prefix 200 tests 190951 hits 7501 word intersections 530895072
+prefix 210 tests 200088 hits 8099 word intersections 555752607
+prefix 220 tests 208232 hits 8226 word intersections 578569126
+prefix 230 tests 215954 hits 8338 word intersections 600046205
+prefix 240 tests 222950 hits 8472 word intersections 621865501
+END tests 224136 hits 8498 survivors 215638 work 625705217
