@@ -1,0 +1,3 @@
+orbseed-1.txt size100 pseudo-code conflicts 2 actual 34419 lower 12711 exact terms 979 of 1093 byweight actual [0, 147, 1350, 6204, 21588, 4854, 276] lower [0, 147, 1242, 2724, 6132, 2190, 276]
+orbseed-2.txt size100 pseudo-code conflicts 2 actual 34419 lower 6927 exact terms 1018 of 1093 byweight actual [0, 126, 1608, 5706, 21744, 5109, 126] lower [0, 126, 1056, 1122, 3120, 1377, 126]
+orbseed-3.txt size100 pseudo-code conflicts 2 actual 34419 lower 5103 exact terms 1027 of 1093 byweight actual [0, 126, 1122, 6678, 21744, 4137, 612] lower [0, 126, 1026, 1014, 1392, 933, 612]
