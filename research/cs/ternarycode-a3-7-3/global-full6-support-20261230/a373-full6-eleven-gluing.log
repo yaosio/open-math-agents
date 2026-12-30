@@ -1,0 +1,22 @@
+all six tail sets 12528 closed unordered triples 432 oriented triples 2592
+mask 3000602 components [[1, 4, 3, 21, 18, 19], [11, 14], [15, 16], [8]]
+domains [1, 96, 96, 3810]
+compatible gluing found 4 0.031
+mask 3728266 components [[20, 19, 1, 7, 8], [3, 21], [9, 15], [13, 14]]
+domains [1, 224, 224, 224]
+compatible gluing found 5 0.013
+mask 3728273 components [[14, 13, 4, 7, 8], [0, 9, 15], [19, 20], [21]]
+domains [1, 96, 224, 3810]
+compatible gluing found 4 0.028
+mask 3757393 components [[16, 10, 19, 20], [0, 6, 8], [14, 12, 21], [4]]
+domains [1, 260, 200, 3810]
+compatible gluing found 4 0.028
+mask 3758417 components [[19, 20, 11, 14, 12, 21], [0, 6, 8], [4], [16]]
+domains [1, 96, 3810, 3810]
+compatible gluing found 4 0.044
+mask 20490657 components [[5, 8, 7], [11, 20, 19], [15, 24, 21], [0], [13]]
+domains [1, 304, 304, 3810, 5659]
+compatible gluing found 5 0.07
+mask 20529948 components [[4, 3, 21, 24], [8, 2, 20, 19], [9], [14], [16]]
+domains [1, 148, 3810, 3810, 8324]
+compatible gluing found 5 0.088

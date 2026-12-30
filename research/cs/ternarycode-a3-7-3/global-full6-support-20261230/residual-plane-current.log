@@ -1,0 +1,8 @@
+all six tail sets 12528 closed unordered triples 432 oriented triples 2592
+mask 20490657 components [[5, 8, 7], [11, 20, 19], [15, 24, 21], [0], [13]] fixed high count 9 needed residual 46
+domains [1, 304, 304]
+domains [1, 304, 304]
+residual result 20490657 surviving nontrivial gluing 80 nodes 18682 max raw among nonpruned leaves 58 max exact 55 singleton nodes 4621928 remaining full gluing capacity passes 0 timeout False seconds 82.984
+mask 20529948 components [[4, 3, 21, 24], [8, 2, 20, 19], [9], [14], [16]] fixed high count 8 needed residual 52
+domains [1, 148]
+residual result 20529948 surviving nontrivial gluing 57 nodes 63 max raw among nonpruned leaves 68 max exact 64 singleton nodes 2546000 remaining full gluing capacity passes 0 timeout True seconds 110.037

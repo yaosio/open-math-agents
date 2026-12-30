@@ -1,0 +1,28 @@
+all six tail sets 12528 closed unordered triples 432 oriented triples 2592
+mask 3000602 components [[1, 4, 3, 21, 18, 19], [11, 14], [15, 16], [8]] fixed high count 10 needed residual 40
+domains [1, 96, 96]
+domains [1, 96, 96]
+residual result 3000602 surviving nontrivial gluing 0 nodes 2498 max raw among nonpruned leaves 42 max exact 36 singleton nodes 0 remaining full gluing capacity passes 0 timeout False seconds 0.049
+mask 3728266 components [[20, 19, 1, 7, 8], [3, 21], [9, 15], [13, 14]] fixed high count 11 needed residual 34
+domains [1, 224, 224, 224]
+domains [1, 224, 224, 224]
+residual result 3728266 surviving nontrivial gluing 0 nodes 7890 max raw among nonpruned leaves 0 max exact 0 singleton nodes 0 remaining full gluing capacity passes 0 timeout False seconds 0.369
+mask 3728273 components [[14, 13, 4, 7, 8], [0, 9, 15], [19, 20], [21]] fixed high count 10 needed residual 40
+domains [1, 96, 224]
+domains [1, 96, 224]
+residual result 3728273 surviving nontrivial gluing 0 nodes 4546 max raw among nonpruned leaves 43 max exact 37 singleton nodes 0 remaining full gluing capacity passes 0 timeout False seconds 0.09
+mask 3757393 components [[16, 10, 19, 20], [0, 6, 8], [14, 12, 21], [4]] fixed high count 10 needed residual 40
+domains [1, 260, 200]
+domains [1, 260, 200]
+residual result 3757393 surviving nontrivial gluing 0 nodes 10274 max raw among nonpruned leaves 0 max exact 0 singleton nodes 0 remaining full gluing capacity passes 0 timeout False seconds 0.194
+mask 3758417 components [[19, 20, 11, 14, 12, 21], [0, 6, 8], [4], [16]] fixed high count 9 needed residual 46
+domains [1, 96]
+domains [1, 96]
+residual result 3758417 surviving nontrivial gluing 120 nodes 194 max raw among nonpruned leaves 53 max exact 48 singleton nodes 104520 remaining full gluing capacity passes 0 timeout False seconds 1.791
+mask 20490657 components [[5, 8, 7], [11, 20, 19], [15, 24, 21], [0], [13]] fixed high count 9 needed residual 46
+domains [1, 304, 304]
+domains [1, 304, 304]
+residual result 20490657 surviving nontrivial gluing 77 nodes 18000 max raw among nonpruned leaves 58 max exact 55 singleton nodes 4620400 remaining full gluing capacity passes 192 timeout True seconds 65.53
+mask 20529948 components [[4, 3, 21, 24], [8, 2, 20, 19], [9], [14], [16]] fixed high count 8 needed residual 52
+domains [1, 148]
+residual result 20529948 surviving nontrivial gluing 56 nodes 62 max raw among nonpruned leaves 68 max exact 64 singleton nodes 2890000 remaining full gluing capacity passes 0 timeout True seconds 90.001
