@@ -1,0 +1,12 @@
+# E3=776, R=6 completely excluded
+All 5,231 aggregate profiles in this branch were excluded by audited exact relaxations; there is no surviving profile. The outer ordered profile stream (R,index,p[7],F2,F3,F6 plus final summary) is identical for all versions, SHA256 04e7cc02a3b9844e7aed55b1d0201902ab605431b3c84e877184703bbbafb1a9.
+Coverage and sources:
+- indices 1..500: exact root-shaved first500, no survivors; logs in a8eff58972ad606c044cf16f6687c25bf01aee00.
+- 501..1099: high-cost marked rule search; progress1100 printed before starting that profile, no survivors; same archive.
+- 1100..2599: incremental search, progress2600 printed before that profile, no survivors; archive f05d1b78f93949ea762378ecb4353b0ff20b3514.
+- 2600..3024: full symmetry search, progress3025 printed before that profile, no survivors; archive f4a773bbd3122ba38c2fad91ec2662d665acce0e.
+- 3025..5231: grouped exact search, full successful exit and survivor groups0; logs here. 363 GROUP_DONE ranges parsed and verified contiguous, totaling2207, correct endpoints.
+R7 (5285 profiles) remains active; do not yet claim E3>=777.
+## New puncture integrality constraint
+For a hypothetical actual 100-word length7 code, puncturing axis o produces 100 distinct words, min distance>=2, length6. Let S_o=Σ p_i over six remaining axes, F2_o,F3_o,F6_o sums of Fourier norm excess on supports therein, R_o=sum triple marginal costs of the 20 remaining triples. Invert length-six Hamming Krawtchouk system (E'2..E'6 pair counts, total4950). E'6=(F6_o−2F3_o−6S_o+12012)/27. Therefore F6_o≡2F3_o+6S_o+3 mod27. From triple Parseval F3_o=420+9R_o−10S_o−4F2_o, so F6_o≡6+18R_o−14S_o−8F2_o mod27. Other E' numerators independently verified: 27E'2=6S+3F2+F3+F6+8646; 27E'3=6S−F3−4F6+38676; 27E'4=−9S−9F2−3F3+6F6+37026; 27E'5=3S+6F2+5F3−4F6+37290. Remaining integrality reduces to F2_o+2S_o≡0 mod3, already automatic from pair residue condition.
+For each omitted axis, derive allowed F2_o modulo27 using independent remaining edge choices (relaxation), and R_o ranges RT−Ax[o]..R−Ax[o], where RT is total triple lower cost. Round omission trace norm lower to the least possible F6_o congruence ≥ that lower. Since ΣR_o=4R and ΣF6_o=F6, DP over seven omissions on total extra cost4(R−RT) provides stronger necessary global lower on F6. This congruence itself applies regardless of R. New implementation in benchmark; no claimed result from it yet.
