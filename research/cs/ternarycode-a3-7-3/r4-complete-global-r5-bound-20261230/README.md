@@ -1,0 +1,28 @@
+# Universal R >= 5 for a hypothetical 100-word ternary length-seven distance-three code
+
+Let triple projection multiplicities t(T,y), B3=sum choose(t,2), R=B3-4830=sum (t-3)(t-4)/2. Verified global crossing and earlier exact obstructions establish R>=4 and high cell coverage of at least six axes. Exclude R=4 completely, so B3>=4835. This is an exact necessary condition for any 100-word code, NOT proof none exists or new numerical bound for A_3(7,3).
+
+## Exhaustive cost partitions
+t=5 or 2 costs1, t=6 or 1 costs3; t>=7 or t=0 costs>=6. At least two distinct high cells needed for six-axis coverage. R4 only:
+- one6+one5: two triples disjoint, all three high34 sections on five triple clean, same-special crossing impossible;
+- two5+two2: at least two dirty sections in each disjoint five triple, at least four distinct dirty axes, at most six low incidences, hence at least two singly dirty. Complete five-type dirty34 catalog has zero compatible dirty-dirty crossings (541 maps);
+- three5+one2: at least3 of six selected high axes have unique matched high cell, hence clean/singly dirty34. No two dirty, no dirty plus two clean (neighbor clean types23,34,51,55 have no clean-clean edges), no legal triangle of three clean on this geometry. Independent complete 352-geometry replay gives zero;
+- four5, all other triple cells3/4: final case here.
+Prior three cases and clean/dirty crossing arguments in r4-dirty-section-branches-closed-20261230 and r2-complete-and-r3-triangle-20261230.
+
+## Complete two-five section catalogue
+In final case select one high symbol on each six nonexceptional axes; normalize selected symbol0. For each selected section q=number of matched five-cells, n between34 and33+q. q1 exactly34 unique-five clean; q2 size34 because all122 uniform12 seeds exhaustively exclude size35 with two fives and all other pair cells3/4 (independent reversed row order agrees). q>=3 may be ignored in crossing relaxation.
+
+For size34 with exactly two pair cells5 and all others3/4, choose root outside union of marked pair supports (at most4 of six). Every cell involving root size3/4; root slices<=12, so some slice12, all remaining singles4. Previously independently verified complete122 uniform12 types. Enumerate other two rows as six 3/4 cells total22, Hamming checks within, between and to base row; partial lower-deficit and cap5/excess2 tests necessary. Swapping other two rows and column order valid relabelings, no missing orbits.
+Exact partition of122 seeds into1–60,61–80,81–100,101–122. First chunk stopped after complete logged boundary60, first3448 rows taken; remaining chunks fully exited. Counts 7,903,058 + 3,436,776 + 3,701,614 + 4,740,702 =19,782,150 partials. Raw3448+2763+2195+2777=11,183, all independently literal checked 34 words, distance>=3 and two fives. Canonicalization first100→1819, append last22 and re-canonicalize→1852 classes (first1819 unchanged). Canonical equality is explicit Hamming isometry, safe even if class partition not minimal.
+catalog-raw.tar.gz contains raw chunks and both catalogues; uniform12.txt, paired_two_excess.cpp, canonical.py, verify_two_five34_chunk_coverage.py and seed logs included. For literal verification extract raw files into scratch root, copy supplied logs there and recreate seed subset files via sed from uniform12; invoke verification script with this directory and scratch path.
+
+## Complete pair crossing and geometry replay
+For each pair of section classes orient by other fixed axis and symbol. Common core forced to match under full five-coordinate isometry, outside projected words disjoint. 34992 oriented sections. Two independent algorithms: rooted axis-distance profiles enumerate compatible axis/symbol bijections; direct rooted monomial replay enumerates all120*32 maps with hash lookup and literal verification (collisions introduce candidates, never remove any). Both reproduce clean control5258/25. On final catalogue (excluding old clean-clean):
+clean -> two-five 46,998 alignments /529 compatible, reverse same;
+two-five -> two-five 774,245 /8,584.
+Total868,241 alignments,9642 compatible,9598 distinct (type pair, marked equality signature) records. Both algorithms' exact edge sets and multiplicities equal. Incremental first100 plus last33 new classes disjoint coverage; direct replay full catalogue. Each signature preserves fixed axes, exact coordinate equality of marks, symbols normalized independently, remaining axes sorted, two high cells permuted; necessary condition for global geometry.
+
+Normalize six selected-axis descriptors T (physical cell incidence), M (matching selected symbols), nonempty M subset T. Each of four cells has three positions, exceptional axis fills remaining incidence; quotient descriptor multiset and four cell permutations. All8978 initial types, exact clean-crossing graph and literal equality labels leave185. For each enumerate remaining unmatched marks1/2 and exceptional restricted growth labels, require pairwise type compatibility for all selected q1 or q2 sections. Every actual code induces a valid descriptor, literal label assignment and class assignment. Ignore q>=3 sections, relaxing rather than excluding valid code. Of202 label assignments,140 fail actual pair condition and62 fail finite exact type CSP. ZERO surviving geometries. Both full independent edge tables reproduce same result. R4 contradiction established.
+
+Use r4_two_five_geometry_filter.py with r4-four-five-geometry.json, clean-edge log, crossing-log and output JSON, --complete flag. Compressed crossing logs include both algorithms and final empty survivors. Ordinary exact computation, not Lean kernel checked. 
