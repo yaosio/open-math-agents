@@ -1,0 +1,181 @@
+[
+  {
+    "id": 9,
+    "H": 5,
+    "excluded_target": 36,
+    "proof": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target36.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target36.cnf"
+  },
+  {
+    "id": 9,
+    "H": 5,
+    "excluded_target": 35,
+    "proof": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target35.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target35.cnf"
+  },
+  {
+    "id": 9,
+    "H": 5,
+    "excluded_target": 34,
+    "proof": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target34.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target34.cnf"
+  },
+  {
+    "id": 9,
+    "H": 5,
+    "excluded_target": 33,
+    "proof": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target33.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target33.cnf"
+  },
+  {
+    "id": 9,
+    "H": 5,
+    "excluded_target": 32,
+    "proof": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target32.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target32.cnf"
+  },
+  {
+    "id": 9,
+    "H": 5,
+    "excluded_target": 31,
+    "proof": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target31.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target31.cnf"
+  },
+  {
+    "id": 9,
+    "H": 5,
+    "excluded_target": 30,
+    "proof": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target30.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target30.cnf"
+  },
+  {
+    "id": 9,
+    "H": 5,
+    "excluded_target": 29,
+    "proof": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target29.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target29.cnf"
+  },
+  {
+    "id": 9,
+    "H": 5,
+    "excluded_target": 28,
+    "proof": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target28.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-universal-cert/anchor9-target28.cnf"
+  },
+  {
+    "id": 9,
+    "H": 5,
+    "upper_before": 36,
+    "feasible": 27,
+    "witness": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        17
+      ],
+      [
+        0,
+        25
+      ],
+      [
+        0,
+        34
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        1,
+        26
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        2,
+        27
+      ],
+      [
+        2,
+        29
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        19
+      ],
+      [
+        3,
+        20
+      ],
+      [
+        3,
+        28
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        18
+      ],
+      [
+        4,
+        23
+      ],
+      [
+        4,
+        33
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        21
+      ],
+      [
+        5,
+        35
+      ]
+    ]
+  }
+]

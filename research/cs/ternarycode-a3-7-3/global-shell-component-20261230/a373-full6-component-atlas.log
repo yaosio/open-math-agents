@@ -1,0 +1,6 @@
+1 six-neighbors 0
+4 six-neighbors 0
+5 six-neighbors 0
+10 six-neighbors 2
+only one exceptional six-type; three pairwise disjoint six-sets form a closed neighbor triple
+In any triple projection, every connected full6 component with an edge uses these three sets. Every vertex has <=2 full6 neighbors, and any simple path of length divisible by3 has endpoint prefix distance3; forced cycling of three colors.

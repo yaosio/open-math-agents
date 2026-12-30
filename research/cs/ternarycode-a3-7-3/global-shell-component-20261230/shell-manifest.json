@@ -1,0 +1,1110 @@
+[
+  {
+    "id": 0,
+    "H": 5,
+    "upper_before": 24,
+    "feasible": 24,
+    "witness": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        18
+      ],
+      [
+        0,
+        21
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        19
+      ],
+      [
+        1,
+        29
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        16
+      ],
+      [
+        2,
+        22
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        20
+      ],
+      [
+        3,
+        25
+      ],
+      [
+        3,
+        28
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        24
+      ],
+      [
+        4,
+        35
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        5,
+        31
+      ]
+    ]
+  },
+  {
+    "id": 1,
+    "H": 6,
+    "upper_before": 18,
+    "feasible": 18,
+    "witness": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        18
+      ],
+      [
+        1,
+        23
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        16
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        26
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        19
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        20
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "H": 7,
+    "upper_before": 12,
+    "feasible": 12,
+    "witness": [
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "H": 8,
+    "upper_before": 6,
+    "feasible": 6,
+    "witness": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        7
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "H": 6,
+    "upper_before": 18,
+    "feasible": 18,
+    "witness": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        19
+      ],
+      [
+        2,
+        23
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        25
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        4,
+        26
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        10
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "H": 6,
+    "excluded_target": 24,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor5-target24.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor5-target24.cnf"
+  },
+  {
+    "id": 5,
+    "H": 6,
+    "upper_before": 24,
+    "feasible": 23,
+    "witness": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        23
+      ],
+      [
+        0,
+        24
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        1,
+        20
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        2,
+        18
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        26
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        17
+      ],
+      [
+        4,
+        21
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        22
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "H": 5,
+    "upper_before": 24,
+    "feasible": 24,
+    "witness": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        0,
+        29
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        19
+      ],
+      [
+        1,
+        21
+      ],
+      [
+        1,
+        26
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        2,
+        23
+      ],
+      [
+        2,
+        34
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        28
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        20
+      ],
+      [
+        4,
+        32
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        24
+      ],
+      [
+        5,
+        35
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "H": 5,
+    "excluded_target": 30,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor7-target30.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor7-target30.cnf"
+  },
+  {
+    "id": 7,
+    "H": 5,
+    "excluded_target": 29,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor7-target29.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor7-target29.cnf"
+  },
+  {
+    "id": 7,
+    "H": 5,
+    "excluded_target": 28,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor7-target28.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor7-target28.cnf"
+  },
+  {
+    "id": 7,
+    "H": 5,
+    "excluded_target": 27,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor7-target27.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor7-target27.cnf"
+  },
+  {
+    "id": 7,
+    "H": 5,
+    "excluded_target": 26,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor7-target26.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor7-target26.cnf"
+  },
+  {
+    "id": 7,
+    "H": 5,
+    "upper_before": 30,
+    "feasible": 25,
+    "witness": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        0,
+        21
+      ],
+      [
+        0,
+        24
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        27
+      ],
+      [
+        1,
+        35
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        25
+      ],
+      [
+        2,
+        34
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        18
+      ],
+      [
+        3,
+        26
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        4,
+        20
+      ],
+      [
+        4,
+        28
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        19
+      ],
+      [
+        5,
+        32
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "H": 5,
+    "excluded_target": 30,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor8-target30.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor8-target30.cnf"
+  },
+  {
+    "id": 8,
+    "H": 5,
+    "excluded_target": 29,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor8-target29.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor8-target29.cnf"
+  },
+  {
+    "id": 8,
+    "H": 5,
+    "excluded_target": 28,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor8-target28.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor8-target28.cnf"
+  },
+  {
+    "id": 8,
+    "H": 5,
+    "upper_before": 30,
+    "feasible": 27,
+    "witness": [
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        20
+      ],
+      [
+        0,
+        30
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        19
+      ],
+      [
+        1,
+        28
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        17
+      ],
+      [
+        2,
+        24
+      ],
+      [
+        2,
+        27
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        18
+      ],
+      [
+        3,
+        23
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        21
+      ],
+      [
+        4,
+        35
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        5,
+        25
+      ],
+      [
+        5,
+        26
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "H": 5,
+    "excluded_target": 30,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor9-target30.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor9-target30.cnf"
+  },
+  {
+    "id": 9,
+    "H": 5,
+    "excluded_target": 29,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor9-target29.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor9-target29.cnf"
+  },
+  {
+    "id": 9,
+    "H": 5,
+    "excluded_target": 28,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor9-target28.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor9-target28.cnf"
+  },
+  {
+    "id": 9,
+    "H": 5,
+    "upper_before": 30,
+    "feasible": 27,
+    "witness": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        18
+      ],
+      [
+        0,
+        23
+      ],
+      [
+        0,
+        33
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        35
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        16
+      ],
+      [
+        2,
+        26
+      ],
+      [
+        2,
+        29
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        17
+      ],
+      [
+        3,
+        21
+      ],
+      [
+        3,
+        25
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        19
+      ],
+      [
+        4,
+        28
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        27
+      ],
+      [
+        5,
+        30
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "H": 6,
+    "excluded_target": 27,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor10-target27.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor10-target27.cnf"
+  },
+  {
+    "id": 10,
+    "H": 6,
+    "excluded_target": 26,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor10-target26.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor10-target26.cnf"
+  },
+  {
+    "id": 10,
+    "H": 6,
+    "excluded_target": 25,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor10-target25.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor10-target25.cnf"
+  },
+  {
+    "id": 10,
+    "H": 6,
+    "excluded_target": 24,
+    "proof": "scratch-cache/global100-neighbor-shell-cert/anchor10-target24.drat",
+    "cnf": "scratch-cache/global100-neighbor-shell-cert/anchor10-target24.cnf"
+  },
+  {
+    "id": 10,
+    "H": 6,
+    "upper_before": 27,
+    "feasible": 23,
+    "witness": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        0,
+        21
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        17
+      ],
+      [
+        2,
+        18
+      ],
+      [
+        2,
+        24
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        3,
+        23
+      ],
+      [
+        3,
+        25
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        4,
+        26
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        19
+      ],
+      [
+        5,
+        22
+      ]
+    ]
+  }
+]

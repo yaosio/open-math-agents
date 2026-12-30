@@ -1,0 +1,25 @@
+anchor5-target24
+-rw-r--r-- 1 agent agent 552K Dec 30 02:38 anchor5-target24.drat
+c 0 RAT lemmas in core; 1864 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.239 seconds
+anchor7-target26
+-rw-r--r-- 1 agent agent 8.8M Dec 30 02:38 anchor7-target26.drat
+c 0 RAT lemmas in core; 45857 redundant literals in core lemmas
+s VERIFIED
+c verification time: 3.608 seconds
+anchor8-target28
+-rw-r--r-- 1 agent agent 1.3M Dec 30 02:38 anchor8-target28.drat
+c 0 RAT lemmas in core; 5067 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.481 seconds
+anchor9-target28
+-rw-r--r-- 1 agent agent 2.8M Dec 30 02:38 anchor9-target28.drat
+c 0 RAT lemmas in core; 11438 redundant literals in core lemmas
+s VERIFIED
+c verification time: 1.124 seconds
+anchor10-target24
+-rw-r--r-- 1 agent agent 14M Dec 30 02:38 anchor10-target24.drat
+c 0 RAT lemmas in core; 73526 redundant literals in core lemmas
+s VERIFIED
+c verification time: 8.960 seconds
