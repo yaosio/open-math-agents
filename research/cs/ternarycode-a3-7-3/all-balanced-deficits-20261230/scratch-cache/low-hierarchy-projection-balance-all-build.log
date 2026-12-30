@@ -1,0 +1,13 @@
+B4 cells 2835 new vars 159060 clauses 647541
+B3 cells 945 new vars 210062 clauses 898757
+B2 cells 189 new vars 236678 clauses 1081352
+B1 cells 21 new vars 244059 clauses 1147089
+actual covariance mod3 gates 2284 characters 1093
+global heavy/excess-dependent B3 lower terms 385
+all-balanced exact triple-marginal cases 34
+distinct forbidden full6 component sets 2889
+local-to-global E4 weighted terms 4725 4725
+local shortening implications 930545
+full histogram + Fourier constraints extra vars 423937 clauses 2282013
+shared local degree counts total extra vars 987410 clauses 4896712
+wrote ../scratch-cache/low-hierarchy-projection-balance-all.cnf 1257058 6302792
