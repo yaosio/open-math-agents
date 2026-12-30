@@ -1,0 +1,8 @@
+parents 1 distinct 21 empty 0 eligible 564 seconds 0.01
+parents 101 distinct 1892 empty 1 eligible 50036 seconds 0.53
+parents 201 distinct 3647 empty 1 eligible 97114 seconds 1.08
+parents 301 distinct 5354 empty 1 eligible 143507 seconds 1.47
+parents 401 distinct 6857 empty 1 eligible 183939 seconds 1.96
+parents 501 distinct 8801 empty 7 eligible 235204 seconds 2.58
+parents 528 distinct 9331 empty 7 eligible 248613 seconds 2.76
+distinct 100 projected sets 241281

@@ -1,0 +1,6 @@
+tests 10000 closed 10000 unknown 0 root pruned 0 nodes 17809705
+END edit budget 16 tests 10000 roots 90000 pruned 0 closed 10000 unknown 0 nodes 17809705
+
+real	0m8.663s
+user	0m8.632s
+sys	0m0.012s

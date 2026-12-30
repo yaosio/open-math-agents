@@ -1,0 +1,25 @@
+tests 10000 closed 10000 unknown 0 root pruned 26620 nodes 368181
+tests 20000 closed 20000 unknown 0 root pruned 52861 nodes 734813
+tests 30000 closed 30000 unknown 0 root pruned 77227 nodes 1117613
+tests 40000 closed 40000 unknown 0 root pruned 101999 nodes 1493449
+tests 50000 closed 50000 unknown 0 root pruned 130009 nodes 1846535
+tests 60000 closed 60000 unknown 0 root pruned 158390 nodes 2199794
+tests 70000 closed 70000 unknown 0 root pruned 185118 nodes 2560816
+tests 80000 closed 80000 unknown 0 root pruned 211606 nodes 2918654
+tests 90000 closed 90000 unknown 0 root pruned 238541 nodes 3275333
+tests 100000 closed 100000 unknown 0 root pruned 264871 nodes 3636215
+tests 110000 closed 110000 unknown 0 root pruned 290955 nodes 3998520
+tests 120000 closed 120000 unknown 0 root pruned 317897 nodes 4358177
+tests 130000 closed 130000 unknown 0 root pruned 345611 nodes 4707623
+tests 140000 closed 140000 unknown 0 root pruned 373795 nodes 5062182
+tests 150000 closed 150000 unknown 0 root pruned 400731 nodes 5424981
+tests 160000 closed 160000 unknown 0 root pruned 426414 nodes 5795810
+tests 170000 closed 170000 unknown 0 root pruned 453633 nodes 6155322
+tests 180000 closed 180000 unknown 0 root pruned 480258 nodes 6521263
+tests 190000 closed 190000 unknown 0 root pruned 506617 nodes 6886456
+tests 200000 closed 200000 unknown 0 root pruned 533358 nodes 7245837
+tests 210000 closed 210000 unknown 0 root pruned 560101 nodes 7611735
+tests 220000 closed 220000 unknown 0 root pruned 587225 nodes 7975014
+tests 230000 closed 230000 unknown 0 root pruned 614917 nodes 8334645
+tests 240000 closed 240000 unknown 0 root pruned 641216 nodes 8702594
+END edit budget 4 tests 241281 roots 2171529 pruned 645111 closed 241281 unknown 0 nodes 8747591

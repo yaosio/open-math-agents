@@ -1,0 +1,29 @@
+loaded /tmp/a373-connected-atlas-k6-cuts.json cumulative 29160
+loaded /tmp/a373-connected-atlas-k7-cuts.json cumulative 48600
+loaded /tmp/a373-connected-atlas-k8-cuts.json cumulative 437400
+loaded /tmp/a373-connected-atlas-k9-cuts.json cumulative 1929420
+tests 10000 hits 686 independently checked 622 invalid 0 color nodes 2241 mask tests 648815013
+tests 20000 hits 1390 independently checked 1189 invalid 0 color nodes 4218 mask tests 1295872579
+tests 30000 hits 2095 independently checked 1507 invalid 0 color nodes 5385 mask tests 1942311960
+tests 40000 hits 2801 independently checked 1595 invalid 0 color nodes 5709 mask tests 2589377966
+tests 50000 hits 3565 independently checked 1636 invalid 0 color nodes 5871 mask tests 3232688852
+tests 60000 hits 4367 independently checked 1668 invalid 0 color nodes 6007 mask tests 3873581492
+tests 70000 hits 5081 independently checked 1690 invalid 0 color nodes 6085 mask tests 4520429383
+tests 80000 hits 5718 independently checked 1710 invalid 0 color nodes 6167 mask tests 5172580956
+tests 90000 hits 6358 independently checked 1713 invalid 0 color nodes 6176 mask tests 5824864452
+tests 100000 hits 6924 independently checked 1719 invalid 0 color nodes 6203 mask tests 6481082602
+tests 110000 hits 7663 independently checked 1728 invalid 0 color nodes 6233 mask tests 7126591115
+tests 120000 hits 8341 independently checked 1739 invalid 0 color nodes 6294 mask tests 7776927681
+tests 130000 hits 9165 independently checked 1742 invalid 0 color nodes 6306 mask tests 8416977196
+tests 140000 hits 9989 independently checked 1750 invalid 0 color nodes 6336 mask tests 9057046503
+tests 150000 hits 10771 independently checked 1753 invalid 0 color nodes 6349 mask tests 9699400926
+tests 160000 hits 11439 independently checked 1757 invalid 0 color nodes 6361 mask tests 10349807463
+tests 170000 hits 12040 independently checked 1764 invalid 0 color nodes 6386 mask tests 11004162754
+tests 180000 hits 12615 independently checked 1864 invalid 0 color nodes 6773 mask tests 11659653826
+tests 190000 hits 13344 independently checked 2272 invalid 0 color nodes 8360 mask tests 12306280923
+tests 200000 hits 14117 independently checked 2500 invalid 0 color nodes 9154 mask tests 12948098691
+tests 210000 hits 14837 independently checked 2726 invalid 0 color nodes 10002 mask tests 13594221804
+tests 220000 hits 15613 independently checked 3048 invalid 0 color nodes 11179 mask tests 14236402622
+tests 230000 hits 16288 independently checked 3486 invalid 0 color nodes 12856 mask tests 14885720044
+tests 240000 hits 17049 independently checked 3929 invalid 0 color nodes 14474 mask tests 15529420215
+END 241281 hits 17145 survivors 224136 unique 3990 invalid 0 color nodes 14765 mask tests 15612632345
