@@ -1,0 +1,5 @@
+base vars 65913 suffix added 2187
+LEX_RANGE 0 512 applied 379 new vars 46835 clauses 70821 total vars 114935
+c ? 239.70 266 58 32 115 329119 91306 51% 43 924359 45900 40%
+RESULT 0 0
+LEX_RANGE 512 1024 applied 480 new vars 50922 clauses 77103 total vars 165857

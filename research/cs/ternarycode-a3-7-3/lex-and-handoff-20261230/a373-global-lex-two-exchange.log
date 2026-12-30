@@ -1,0 +1,5 @@
+seed 0 bad 1
+local optimum after 0 swaps bad 1
+seed 1 bad 1
+move 1 bad 1
+local optimum after 1 swaps bad 1

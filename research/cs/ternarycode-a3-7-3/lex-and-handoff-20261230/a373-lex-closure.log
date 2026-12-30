@@ -1,0 +1,4 @@
+size 100 anchors [0, 13, 42, 62, 75] conflicts 1 lex violations 3
+lex closure swaps 4 conflicts 1 violations 0 overlap 96
+size 100 anchors [0, 13, 32, 42, 75] conflicts 1 lex violations 4
+lex closure swaps 8 conflicts 1 violations 0 overlap 92
