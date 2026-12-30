@@ -1,0 +1,16 @@
+B4 cells 2835 new vars 159060 clauses 647541
+B3 cells 945 new vars 210062 clauses 898757
+B2 cells 189 new vars 236678 clauses 1081352
+B1 cells 21 new vars 244059 clauses 1147089
+exact mod9 moment residues 455 shared mod9 sums 2179 characters 1093
+F4 FFT parity and mod9 covariance gates 60512
+actual covariance mod3 gates 30785 characters 1093
+global heavy/excess-dependent B3 lower terms 385
+all-balanced exact triple-marginal cases 34
+allbalanced selected-root exact distance bounds 3
+distinct forbidden full6 component sets 2889
+local-to-global E4 weighted terms 4725 4725
+local shortening implications 2259055
+full histogram + Fourier constraints extra vars 687799 clauses 4892949
+shared local degree counts total extra vars 1251272 clauses 7507648
+wrote ../scratch-cache/low-hierarchy-projection-fourier-mod18-heavycover.cnf 1520920 8913728
