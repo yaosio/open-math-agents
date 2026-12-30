@@ -1,0 +1,7 @@
+all six tail sets 12528 closed unordered triples 432 oriented triples 2592
+fixed ordered root stabilizer 12 root-flipping isometries 12
+mask 20529948 components [[4, 3, 21, 24], [8, 2, 20, 19], [9], [14], [16]] fixed high count 8 needed residual 52
+domains before root orbit quotient [1, 148]
+domains after root orbit quotient [1, 21]
+CASE {'index': 20, 'timeout': True, 'nodes': 1, 'singleton_nodes': 10980000, 'passes': 0, 'seconds': 180.001}
+residual result 20529948 surviving nontrivial gluing 1 nodes 1 max raw among nonpruned leaves 72 max exact 68 singleton nodes 10980000 remaining full gluing capacity passes 0 timeout True seconds 180.009

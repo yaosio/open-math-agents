@@ -1,0 +1,170 @@
+[
+  {
+    "index": 0,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 293,
+    "passes": 0,
+    "seconds": 0.014
+  },
+  {
+    "index": 1,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 0,
+    "passes": 0,
+    "seconds": 0.0
+  },
+  {
+    "index": 2,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 0,
+    "passes": 0,
+    "seconds": 0.0
+  },
+  {
+    "index": 3,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 293,
+    "passes": 0,
+    "seconds": 0.013
+  },
+  {
+    "index": 4,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 917,
+    "passes": 0,
+    "seconds": 0.053
+  },
+  {
+    "index": 5,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 917,
+    "passes": 0,
+    "seconds": 0.051
+  },
+  {
+    "index": 6,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 14020,
+    "passes": 0,
+    "seconds": 0.376
+  },
+  {
+    "index": 7,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 1751,
+    "passes": 0,
+    "seconds": 0.04
+  },
+  {
+    "index": 8,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 1751,
+    "passes": 0,
+    "seconds": 0.069
+  },
+  {
+    "index": 9,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 14020,
+    "passes": 0,
+    "seconds": 0.363
+  },
+  {
+    "index": 10,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 28965,
+    "passes": 0,
+    "seconds": 1.088
+  },
+  {
+    "index": 11,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 1173,
+    "passes": 0,
+    "seconds": 0.023
+  },
+  {
+    "index": 12,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 362871,
+    "passes": 0,
+    "seconds": 12.958
+  },
+  {
+    "index": 13,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 367355,
+    "passes": 0,
+    "seconds": 13.586
+  },
+  {
+    "index": 14,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 4907,
+    "passes": 0,
+    "seconds": 0.219
+  },
+  {
+    "index": 15,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 16806,
+    "passes": 0,
+    "seconds": 0.592
+  },
+  {
+    "index": 16,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 293,
+    "passes": 0,
+    "seconds": 0.018
+  },
+  {
+    "index": 17,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 16806,
+    "passes": 0,
+    "seconds": 0.506
+  },
+  {
+    "index": 18,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 28965,
+    "passes": 0,
+    "seconds": 1.094
+  },
+  {
+    "index": 19,
+    "timeout": false,
+    "nodes": 1,
+    "singleton_nodes": 293,
+    "passes": 0,
+    "seconds": 0.008
+  },
+  {
+    "index": 20,
+    "timeout": true,
+    "nodes": 1,
+    "singleton_nodes": 10619604,
+    "passes": 0,
+    "seconds": 180.016
+  }
+]

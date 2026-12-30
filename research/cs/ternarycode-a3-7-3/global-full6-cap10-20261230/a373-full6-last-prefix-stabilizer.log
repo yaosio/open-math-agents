@@ -1,0 +1,24 @@
+all six tail sets 12528 closed unordered triples 432 oriented triples 2592
+fixed ordered root stabilizer 12 root-flipping isometries 12
+prefix maps [[24, 21, 3, 4], [19, 20, 2, 8]] [[4, 3, 21, 24], [8, 2, 20, 19]]
+0 prefix+tail reversal equivalent 3
+1 prefix+tail reversal equivalent 2
+2 prefix+tail reversal equivalent 1
+3 prefix+tail reversal equivalent 0
+4 prefix+tail reversal equivalent 5
+5 prefix+tail reversal equivalent 4
+6 prefix+tail reversal equivalent 9
+7 prefix+tail reversal equivalent 8
+8 prefix+tail reversal equivalent 7
+9 prefix+tail reversal equivalent 6
+10 prefix+tail reversal equivalent 18
+11 prefix+tail reversal equivalent 19
+12 prefix+tail reversal equivalent 12
+13 prefix+tail reversal equivalent 13
+14 prefix+tail reversal equivalent 16
+15 prefix+tail reversal equivalent 17
+16 prefix+tail reversal equivalent 14
+17 prefix+tail reversal equivalent 15
+18 prefix+tail reversal equivalent 10
+19 prefix+tail reversal equivalent 11
+20 prefix+tail reversal equivalent 20

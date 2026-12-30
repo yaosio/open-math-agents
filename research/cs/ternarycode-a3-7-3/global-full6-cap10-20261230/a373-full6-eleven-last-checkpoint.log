@@ -1,0 +1,27 @@
+all six tail sets 12528 closed unordered triples 432 oriented triples 2592
+fixed ordered root stabilizer 12 root-flipping isometries 12
+mask 20529948 components [[4, 3, 21, 24], [8, 2, 20, 19], [9], [14], [16]] fixed high count 8 needed residual 52
+domains before root orbit quotient [1, 148]
+domains after root orbit quotient [1, 21]
+CASE {'index': 0, 'timeout': False, 'nodes': 1, 'singleton_nodes': 293, 'passes': 0, 'seconds': 0.014}
+CASE {'index': 1, 'timeout': False, 'nodes': 1, 'singleton_nodes': 0, 'passes': 0, 'seconds': 0.0}
+CASE {'index': 2, 'timeout': False, 'nodes': 1, 'singleton_nodes': 0, 'passes': 0, 'seconds': 0.0}
+CASE {'index': 3, 'timeout': False, 'nodes': 1, 'singleton_nodes': 293, 'passes': 0, 'seconds': 0.013}
+CASE {'index': 4, 'timeout': False, 'nodes': 1, 'singleton_nodes': 917, 'passes': 0, 'seconds': 0.053}
+CASE {'index': 5, 'timeout': False, 'nodes': 1, 'singleton_nodes': 917, 'passes': 0, 'seconds': 0.051}
+CASE {'index': 6, 'timeout': False, 'nodes': 1, 'singleton_nodes': 14020, 'passes': 0, 'seconds': 0.376}
+CASE {'index': 7, 'timeout': False, 'nodes': 1, 'singleton_nodes': 1751, 'passes': 0, 'seconds': 0.04}
+CASE {'index': 8, 'timeout': False, 'nodes': 1, 'singleton_nodes': 1751, 'passes': 0, 'seconds': 0.069}
+CASE {'index': 9, 'timeout': False, 'nodes': 1, 'singleton_nodes': 14020, 'passes': 0, 'seconds': 0.363}
+CASE {'index': 10, 'timeout': False, 'nodes': 1, 'singleton_nodes': 28965, 'passes': 0, 'seconds': 1.088}
+CASE {'index': 11, 'timeout': False, 'nodes': 1, 'singleton_nodes': 1173, 'passes': 0, 'seconds': 0.023}
+CASE {'index': 12, 'timeout': False, 'nodes': 1, 'singleton_nodes': 362871, 'passes': 0, 'seconds': 12.958}
+CASE {'index': 13, 'timeout': False, 'nodes': 1, 'singleton_nodes': 367355, 'passes': 0, 'seconds': 13.586}
+CASE {'index': 14, 'timeout': False, 'nodes': 1, 'singleton_nodes': 4907, 'passes': 0, 'seconds': 0.219}
+CASE {'index': 15, 'timeout': False, 'nodes': 1, 'singleton_nodes': 16806, 'passes': 0, 'seconds': 0.592}
+CASE {'index': 16, 'timeout': False, 'nodes': 1, 'singleton_nodes': 293, 'passes': 0, 'seconds': 0.018}
+CASE {'index': 17, 'timeout': False, 'nodes': 1, 'singleton_nodes': 16806, 'passes': 0, 'seconds': 0.506}
+CASE {'index': 18, 'timeout': False, 'nodes': 1, 'singleton_nodes': 28965, 'passes': 0, 'seconds': 1.094}
+CASE {'index': 19, 'timeout': False, 'nodes': 1, 'singleton_nodes': 293, 'passes': 0, 'seconds': 0.008}
+CASE {'index': 20, 'timeout': True, 'nodes': 1, 'singleton_nodes': 10619604, 'passes': 0, 'seconds': 180.016}
+residual result 20529948 surviving nontrivial gluing 19 nodes 21 max raw among nonpruned leaves 72 max exact 68 singleton nodes 11482000 remaining full gluing capacity passes 0 timeout True seconds 211.108
