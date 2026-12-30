@@ -1,0 +1,10 @@
+B4 cells 2835 new vars 159060 clauses 647541
+B3 cells 945 new vars 210062 clauses 898757
+B2 cells 189 new vars 236678 clauses 1081352
+B1 cells 21 new vars 244059 clauses 1147089
+actual covariance mod3 gates 2284 characters 1093
+distinct forbidden full6 path sets 729
+local shortening implications 500297
+full histogram + Fourier constraints extra vars 341693 clauses 1851765
+shared local degree counts total extra vars 905166 clauses 4466464
+wrote ../scratch-cache/low-hierarchy-projection-stars10.cnf 1174814 5872544

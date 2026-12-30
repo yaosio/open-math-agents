@@ -1,0 +1,22 @@
+c 77529 of 2339195 clauses in core                            
+c 22944 of 198774 lemmas in core using 1073784 resolution steps
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+c optimized proofs are not supported for forward checking
+c VERIFIED derivation: all lemmas preserve satisfiability
+c WARNING: no empty clause detected, this is not a refutation
+s DERIVATION
+c verification time: 35.312 seconds
+4c797b4104f1d6cab2a1a73f87b2a9256f9c15a7be18c16edaedea249460aa57  high-covariance1138-tenth-rup.cnf
+d80d0a24dd04c8cee0c0705c55f5f3fbbf124858eec5cbf69208baa6326b3f50  high-covariance1138-tenth-combined-rup.cnf
+22b88e29d6564d7c7010cf9be6e285a19c467d1a1e01e79f0cee217b10f3ebe2  high-hierarchy-projection-heavy.cnf
+0a317b4b2ac93b7560c8a56c371f8abe417ca57f2b553980f00b8556d719da76  high-hierarchy-projection-heavy3.cnf
+71e996b22a9e9b89a72adc7dc112f518d2b4f9349849584f282b00c2f20134e7  high-hierarchy-projection-heavy3-orbit3.cnf
+5f4c10a67ead914d71be3af15f8898cfb782896b2dfc31097d561e63aeb1ae46  high-hierarchy-projection-stars.cnf
+6b3be61a2010b33a6ee8841b90c005b057f6f7a288368d0e65e147147259aa94  high-hierarchy-projection-stars-orbit3.cnf
+54e12316a9908417b69f32b6446155313e10e78399cb59ba76cb98d4603958ed  high-hierarchy-projection-stars8.cnf
+0e6f9e882d6cfef0b4189640619041a90bce11d45ab9c894141d9c322c9dab40  high-hierarchy-projection-stars8-orbit3.cnf
+ad63192cb9e8183080f11eb9c5de0e4d05db2c99660cc26fee2456bd6b3636e7  low-hierarchy-projection-stars8.cnf
+f472ef8d8f7b1285115c2a0b36d09146d2bbc1c766af80c5ec23867825f99ddf  low-hierarchy-projection-stars8-orbit3.cnf
+3bb92820cf672c6fc563d6978766dbd6f617b3a88b5510562ad90abb1a293f51  high-hierarchy-projection-stars10.cnf
+2c5c32cc51200a2d9286b100a4e99f6b960b737d1cffe79f06d9b14c27e7b4b6  low-hierarchy-projection-stars10.cnf
+a8c1c9a5e33b443f741b54048480e3c46c71b73c18af076123556cde055dad70  high-covariance1138-orbit3-long.drat
