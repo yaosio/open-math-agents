@@ -1,0 +1,3 @@
+774c2c86a9668ca1735e67debd3532bfaa40f3076e7afeeb6c7039940910f38f  order12-core-archive/hardpool-proofs.tar.gz
+ad2ec7dc441495eb2ec840e8fd623fb29389b023c5b1cc8b674352d5e4edbc66  order12-core-archive/high-global-sixth-combined-rup.cnf.gz
+8dcac5705ae00fc5f0c84db35a7d7dea3b725aa7ba89142584a95fb32c9f4fb3  order12-core-archive/low-max43-sixth-combined-rup.cnf.gz
