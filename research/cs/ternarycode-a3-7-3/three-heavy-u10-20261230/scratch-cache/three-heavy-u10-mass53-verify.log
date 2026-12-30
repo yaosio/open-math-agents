@@ -1,0 +1,6 @@
+center4 Counter({(16, 4): 768, (28, 4): 768, (0, 0): 448, (33, 3): 192})
+center5 Counter({0: 1840, 3: 480}) Counter({4: 480})
+center6 Counter({0: 832, 2: 96}) compatible size5 orbit 96 three-set component [[0, 13, 32, 51, 71, 73], [8, 21, 43, 47, 58, 63], [11, 25, 28, 39, 60, 77]]
+star facts verified
+H3 U10 excess>0 and mass>=56 all excluded Counter({(56, 'nodes'): 835, (56, 'profiles'): 35, (57, 'nodes'): 7, (57, 'profiles'): 1})
+H3 U10 mass excluded 53 Counter({'nodes': 130934, 'empty': 71935, 'small': 14331, 'covered': 8095, 'profiles': 1847})
