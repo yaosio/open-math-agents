@@ -1,0 +1,2 @@
+modulus 18 exact domain prefix rows 12258 allowed size min/max 27 51
+modulus 36 exact domain prefix rows 17874 allowed size min/max 7 15
