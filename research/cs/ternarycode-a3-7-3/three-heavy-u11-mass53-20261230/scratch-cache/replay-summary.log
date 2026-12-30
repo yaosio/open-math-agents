@@ -1,0 +1,21 @@
+profiles 6 116 24 all 8008
+TOTAL 24 nonunique-root 0 nodes 103 matches 0
+profiles 7 791 159 all 19437
+TOTAL 159 nonunique-root 0 nodes 1034 matches 0
+profiles 8 3576 693 all 43637
+TOTAL 693 nonunique-root 0 nodes 7370 matches 0
+profiles 9 12519 2345 all 91652
+TOTAL 2345 nonunique-root 0 nodes 45670 matches 0
+profiles 10 36550 6673 all 181610
+TOTAL 6673 nonunique-root 1 nodes 339667 matches 0
+profiles 11 93073 16667 all 341705
+TOTAL 16667 nonunique-root 6 nodes 2834382 matches 0
+profiles 12 212867 37572 all 613613
+35593 norm 1 roots 1 nodes 3 matches 0 extension nodes 0
+380 norm 1 roots 1 nodes 3 matches 0 extension nodes 0
+TOTAL 1598 nonunique-root 1 nodes 1471566 matches 0
+35424 norm 0 roots 4 nodes 30091 matches 8 extension nodes 30
+3e81c5d353ddd0c0ec11ca398f89cddc12edf66c01cfbc32270acd327b4745a6  three-heavy-u11-d11-e0-full.log
+e8db6231547568373ba090a65bd985c814e7d2dd4b49e5d4328f13e31422f929  three-heavy-u11-d12-e0-full.log
+c4bbdfa72b7a5e7991db328ee9661ac29239c477d9fc7d10f4159949833647f0  three-heavy-u11-d12-after-hard.log
+f73ac7f4d76bfa7b420425ac1704911142b0b26a8a439e20d7955356a520e57d  three-heavy-u11-d12-after-hard-dynamic.log
