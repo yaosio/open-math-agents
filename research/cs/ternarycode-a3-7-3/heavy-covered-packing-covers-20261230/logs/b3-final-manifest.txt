@@ -1,0 +1,11 @@
+a2ff5d21c1b91a50c73a8df08f6303fcdacb77e7400220cf39db46941afdac04  heavy-fixed-m56-b3-pair-cert.log.gz
+90e94d4f20d73bdebf5a475f388de49f78c11ea9896a039a3821a3deab63f927  heavy-fixed-m56-b3-triple-cert.log.gz
+13dfffb2dc722d56d9ce7be12e8ba8d897aa82a550819ba862a2948d0ad92ed6  heavy-fixed-m56-b3-quad-first-cert.log
+5c896f1a5491cedf288b98602e23ce8d3b9a033d48f7063c2aeb911a1dfd1030  heavy-fixed-m56-b3-orbit-pair-full.log
+ee956bd7981c4fd81a1925405e9dfe9680d4f2e48dd761ce7a86be50f15077dd  heavy-fixed-m56-b3-orbit-triple-full.log
+b2e18b78b0d3f9fafce52fc6f64753d72e32034e94673289619400b1af7afd7f  heavy-fixed-m56-b3-orbit-quad-cert.log
+END literal 9011104 canonical 2252776 orbit-weight 9011104 reused 651361 leaf 8834440 pruned 1545155 nodes 11495130 capnodes 18801482220 capped 0 hist 50:1 51:46 52:1554 53:33204 54:328851 55:1181499 56:52796 57:3360 58:104
+END 56260 pruned 55774 hist 54:1926 55:53848 56:480 57:6
+END 486 pruned 486 nodes 55458659
+-1210 1527 0
+PASS 486 groups 2312 cachehit 126 nodes 11392054
