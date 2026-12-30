@@ -1,0 +1,37 @@
+# Inward charging of boundary defects
+
+Stronger ordinary all-n obstruction, joint derivation. Supersedes the long parity-only exclusion of the zero-defect endpoint in diagonal-width-endpoint.md. We still have no full solution, nor a Lean check.
+
+## Defect budget and complete-level lemma
+
+Use n×n grid with N=n−1 and generic centrally crossing line family in a hypothetical smallest counterexample, m=n−2=N−1. For line i, d_i is the count of attained matching-sign diagonal levels, b_i its number of perimeter cells, C_i its number of complete levels (both distinct perimeter endpoints), Z_i its number of attained levels with no perimeter endpoint. We know C_i≤2 and two complete levels are adjacent. Put δ_i=d_i+2−b_i=2−C_i+Z_i≥0 and Ω=Σ b_i−4N≥0, total excess perimeter incidences. Then
+    D+2m−4N=Σδ_i+Ω.
+This is exact for arbitrary slopes and all n, not a heuristic. Generic perturbation preserves the cover; no quantitative claim about the original unperturbed widths.
+
+**New determinant consequence:** If a line pierces the two distinct endpoints A=(0,k), B=(N−k,N) of complete level k=y−x≥0, it can pierce interior cells only at levels k−1,k,k+1. Write L=N−k≥1. For interior cell P=(x,y), h=|y−x−k|≥2 gives determinant Δ=Lh. The Manhattan distance AB=2L≤Lh; if y≥k, AP=x+y−k≤2(L−1)+h≤Lh; if y<k, AP=h≤Lh. Reflection in anti-diagonal gives same bound on BP. Therefore Δ≥maximum Manhattan edge length, the previously proved exact forbidden-triple criterion, so P cannot be pierced by that line. Reflect for all other level signs and orientations.
+
+Consequently if C=2 the two adjacent complete levels are the ONLY interior levels. Any extras are boundary-only. Since such a line has direction ratio>1/2 and boundary cap5 (see previous note), all C=2 lines have δ=0 and d=2 or3. In particular δ=1 necessarily C=1,Z=0, with at most two incomplete levels that are pierced in the interior.
+
+Stronger general fact (independent affine proof): C≥1 implies Z=0. Rotate/reflect to positive shallow slope 0<s<1. Matching level ℓ=y−x contains cells (i,i+ℓ) whose index i lies in [L_ℓ,R_ℓ]=[max(0,−ℓ), min(N,N−ℓ)]. It is pierced iff i lies in open interval ((b−ℓ−1)/(1−s),(b+s−ℓ)/(1−s)). If level k complete, both index endpoints satisfy that interval. For ℓ>k, its lower affine bound falls by (ℓ−k)/(1−s) while L_ℓ falls by at most ℓ−k; hence lower bound <L_ℓ. If any cell in this level is attained then the upper bound exceeds L_ℓ, so the left endpoint is attained. For ℓ<k the upper bound rises by (k−ℓ)/(1−s), while R_ℓ rises by at most k−ℓ; attainment forces the lower bound below R_ℓ, hence the right endpoint is attained. Therefore no attained level is interior-only.
+
+## Each tight monomer creates an inward obligation
+
+A tight line with d=3 (C=2, δ=0) has complete levels k,k+1, plus extra k−1 after suitable reflection to shallow positive slope; k≥1 as established in previous note. It pierces the extra top endpoint P=(N−k+1,N), but not inward neighbor Q=(N−k,N−1). Q is interior for 1≤k≤N−2. If any other positive-slope line covers Q using a COMPLETE level k−1, it also covers P, duplicating a perimeter cell owned by the monomer line. If a negative-slope line covers Q using a COMPLETE level u=2N−k−1, its top endpoint (N−k−1,N) has offset k+1, duplicating the far cell of the monomer line's paired domino. Other orientations follow symmetry.
+
+Thus each tight monomer has an obligation: some covering line either uses a complete level (and creates a perimeter duplicate at an endpoint already pierced by the monomer's owner), or uses an incomplete interior level. A perimeter cell with r owners can be charged by at most r tight monomers, since each monomer owner pierces the charged endpoint, and each tight line has at most one monomer. As r≤2(r−1) for r≥2, at most 2Ω tight monomers can be paid by perimeter overlap. If all lines tight, no line can cover Q using incomplete interior levels, so T≤2Ω, where T counts tight d=3 lines.
+
+With m=N−1, all-tight D=2m+T. Therefore defect budget e=D+2m−4N=T−4, Ω=e. T≤2Ω gives T≥8, so all-tight covers have D≥2n+4; in particular neither e=0 nor e=1 nor e=2 nor e=3 can occur in that branch. This simple interior argument independently includes the earlier long zero-defect parity exclusion.
+
+## Disallow e=1 with a single deficient line
+
+If e=1 there are only two cases: all tight with Ω=1, impossible by preceding argument (T=5>2); or Ω=0 with exactly one δ=1 line J. Let d be its number of levels. Then C=1,Z=0. There are T=7−d other tight d=3 lines. Every tight monomer obligation must be shielded by J on an incomplete interior level. The complete-level determinant lemma allows only the two neighbors of J's complete level in the interior. Each incomplete level has only one missing distinct perimeter endpoint (Z=0), and each monomer needs that endpoint already owned by its monomer line, via the two-case endpoint calculation above. With no perimeter overlaps distinct monomer owners require distinct missing endpoints. Hence T≤2, so d≥5.
+
+Rotate/reflect J to shallow rising, with its unique complete level k=y−x≥0. If k=0, line pierces both SW and NE corners. For slope s<1 and intercept b, b<1 and y(n)>N; hence y(2)>N−s(n−2)≥1, and y(N−1)<N. Thus bottom and top incidences lie within distance 1 of their respective corner; likewise only two possible cells in each end column. All boundary levels then are −1,0,1; Z=0 gives d≤3, contradiction.
+
+If k≥1, no strictly negative-offset boundary cell can be pierced: bottom x≥1 is a strictly falling pair with (0,k), and right y≤N−1 is a strictly falling pair with (N−k,N). Thus by Z=0 all attained levels nonnegative. The maximum attained level is ≤k+1 since y(0)=b<k+1 and continuous offset decreases, and centers of pierced cells have offset within1 of their intersection point. With d≥5 (indeed d≥4 suffices), minimum offset h≤k−2. As Z=0 this level has an endpoint pierced; it cannot be left-column endpoint (complete left cell k is ≥2 rows away, requiring slope>1), so it is top endpoint P=(N−h,N). Diagonal inward Q=(N−h−1,N−1) is interior. It is not covered by J since h≤k−2. Any other covering line is tight and hence uses a complete level. If it is same sign, P duplicated. If opposite sign, its u=2N−h−2 level's top endpoint (N−h−2,N) has offset h+2 and is already pierced by J: the affine line's top-row cells include all intermediate cells between P (h) and complete-level endpoint k≥h+2. Again a duplicate, contradict Ω=0. No one-defect branch survives.
+
+**Conclusion:** D≥2n+2 for a generic smallest counterexample with n−2 lines. All-tight covers alone require D≥2n+4. This is a structural restriction, not a solution.
+
+## Next general charging direction
+
+Each non-tight line with one complete level can shield at most two distinct monomer-owned missed endpoints (Z=0). A C=0 line can shield more (at most d+Z possible missing endpoints); actual geometry may sharpen. An analogue of the inward obligation for each far (distance≥2) boundary level of a C1,Z0 line holds as in the e=1 proof (reflect as needed). In no-overlap configurations, distinct owning lines have distinct required missing endpoints. For same owner and same sign of coverer, the endpoint map is injective. Analyze carefully when coverer signs vary; no aggregate bound asserted yet in that situation. For the e=2 case only possibilities are Ω=2 all tight (already excluded), Ω=1 with one C1, Ω=0 two C1 or one C0,Z0. Aim for robust all-defect inequalities, not endless exclusion of constant defect cases without global coverage.
