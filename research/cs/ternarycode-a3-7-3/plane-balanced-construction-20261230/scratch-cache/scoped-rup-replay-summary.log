@@ -1,0 +1,9 @@
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+c optimized proofs are not supported for forward checking
+c VERIFIED derivation: all lemmas preserve satisfiability
+c WARNING: no empty clause detected, this is not a refutation
+s DERIVATION
+c verification time: 54.756 seconds
+1e33cb4fd89f4e41a24779b2240b3ba6fe3975ec3ef06aa98f2242e54ec26103  high-plane-no6-scoped-rup.cnf
+d39b9c06c7f863e3312434b80779c0bbaea2872157183422e21a37544299ae1a  high-plane-no6-scoped-combined.cnf
+b1429d480985e04cd04020e2013f6a7f4a38942aef73e5322a7b3509f3d6896b  high-plane-no6-compact-300.drat
