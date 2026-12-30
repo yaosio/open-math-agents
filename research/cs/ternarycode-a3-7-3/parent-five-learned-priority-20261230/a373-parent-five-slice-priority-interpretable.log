@@ -1,0 +1,63 @@
+depth 3 AUC 0.8508180489414872 AP 0.4826815299999507
+|--- squares <= 14.50
+|   |--- single_marginal_occupancy13 <= 2.50
+|   |   |--- squares <= 13.50
+|   |   |   |--- weights: [1562.00, 39.00] class: 0
+|   |   |--- squares >  13.50
+|   |   |   |--- weights: [201.00, 48.00] class: 0
+|   |--- single_marginal_occupancy13 >  2.50
+|   |   |--- triple_marginal_occupancy0 <= 5.50
+|   |   |   |--- weights: [32.00, 12.00] class: 0
+|   |   |--- triple_marginal_occupancy0 >  5.50
+|   |   |   |--- weights: [13.00, 24.00] class: 1
+|--- squares >  14.50
+|   |--- pair_marginal_occupancy5 <= 9.50
+|   |   |--- triple_marginal_occupancy0 <= 5.50
+|   |   |   |--- weights: [50.00, 27.00] class: 0
+|   |   |--- triple_marginal_occupancy0 >  5.50
+|   |   |   |--- weights: [82.00, 108.00] class: 1
+|   |--- pair_marginal_occupancy5 >  9.50
+|   |   |--- weights: [9.00, 37.00] class: 1
+
+depth 5 AUC 0.8835070017445424 AP 0.5197908101371669
+|--- squares <= 14.50
+|   |--- single_marginal_occupancy13 <= 2.50
+|   |   |--- squares <= 13.50
+|   |   |   |--- pair_marginal_occupancy5 <= 8.50
+|   |   |   |   |--- pair_marginal_occupancy5 <= 5.50
+|   |   |   |   |   |--- weights: [944.00, 4.00] class: 0
+|   |   |   |   |--- pair_marginal_occupancy5 >  5.50
+|   |   |   |   |   |--- weights: [574.00, 24.00] class: 0
+|   |   |   |--- pair_marginal_occupancy5 >  8.50
+|   |   |   |   |--- weights: [44.00, 11.00] class: 0
+|   |   |--- squares >  13.50
+|   |   |   |--- common_neighbors2 <= 13.50
+|   |   |   |   |--- weights: [33.00, 21.00] class: 0
+|   |   |   |--- common_neighbors2 >  13.50
+|   |   |   |   |--- occupied_degree2_12 <= 5.50
+|   |   |   |   |   |--- weights: [95.00, 6.00] class: 0
+|   |   |   |   |--- occupied_degree2_12 >  5.50
+|   |   |   |   |   |--- weights: [73.00, 21.00] class: 0
+|   |--- single_marginal_occupancy13 >  2.50
+|   |   |--- triple_marginal_occupancy0 <= 5.50
+|   |   |   |--- weights: [32.00, 12.00] class: 0
+|   |   |--- triple_marginal_occupancy0 >  5.50
+|   |   |   |--- weights: [13.00, 24.00] class: 1
+|--- squares >  14.50
+|   |--- pair_marginal_occupancy5 <= 9.50
+|   |   |--- triple_marginal_occupancy0 <= 5.50
+|   |   |   |--- common_neighbors2 <= 20.50
+|   |   |   |   |--- weights: [28.00, 9.00] class: 0
+|   |   |   |--- common_neighbors2 >  20.50
+|   |   |   |   |--- weights: [22.00, 18.00] class: 0
+|   |   |--- triple_marginal_occupancy0 >  5.50
+|   |   |   |--- occupied_degree2_9 <= 5.50
+|   |   |   |   |--- common_neighbors4 <= 1.50
+|   |   |   |   |   |--- weights: [24.00, 28.00] class: 1
+|   |   |   |   |--- common_neighbors4 >  1.50
+|   |   |   |   |   |--- weights: [20.00, 56.00] class: 1
+|   |   |   |--- occupied_degree2_9 >  5.50
+|   |   |   |   |--- weights: [38.00, 24.00] class: 0
+|   |--- pair_marginal_occupancy5 >  9.50
+|   |   |--- weights: [9.00, 37.00] class: 1
+

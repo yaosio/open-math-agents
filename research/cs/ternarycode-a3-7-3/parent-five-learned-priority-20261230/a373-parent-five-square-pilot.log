@@ -1,0 +1,7 @@
+tests 10 sat 2 unsat 1 unknown 7 sec 0.49
+tests 20 sat 2 unsat 1 unknown 17 sec 0.86
+tests 30 sat 4 unsat 1 unknown 25 sec 1.17
+tests 40 sat 4 unsat 1 unknown 35 sec 1.74
+tests 50 sat 4 unsat 1 unknown 45 sec 2.13
+tests 60 sat 5 unsat 1 unknown 54 sec 2.52
+END tests 65 sat 5 unsat 1 unknown 59 sec 2.7

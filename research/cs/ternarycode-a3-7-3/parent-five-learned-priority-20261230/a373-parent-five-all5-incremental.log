@@ -1,0 +1,13 @@
+tests 100 groups 34 unsat 71 unknown 29 mincore 27 sumcore 4512
+tests 200 groups 80 unsat 126 unknown 74 mincore 27 sumcore 7911
+tests 300 groups 139 unsat 160 unknown 140 mincore 27 sumcore 10107
+tests 400 groups 204 unsat 208 unknown 192 mincore 27 sumcore 13093
+tests 500 groups 287 unsat 260 unknown 240 mincore 27 sumcore 16315
+tests 600 groups 354 unsat 314 unknown 286 mincore 27 sumcore 19469
+tests 700 groups 431 unsat 363 unknown 337 mincore 27 sumcore 22526
+tests 800 groups 491 unsat 415 unknown 385 mincore 27 sumcore 25710
+tests 900 groups 565 unsat 468 unknown 432 mincore 27 sumcore 28920
+tests 1000 groups 630 unsat 518 unknown 482 mincore 27 sumcore 31996
+tests 1100 groups 704 unsat 557 unknown 543 mincore 27 sumcore 34401
+tests 1200 groups 770 unsat 601 unknown 599 mincore 27 sumcore 37166
+END 1247 groups 806 unsat 622 unknown 625 mincore 27 sumcore 38373

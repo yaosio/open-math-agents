@@ -1,0 +1,9 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/joblib/externals/loky/backend/context.py:131: UserWarning: Could not find the number of physical cores for the following reason:
+found 0 physical cores < 1
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/joblib/externals/loky/backend/context.py", line 255, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+size AUC 0.6333 AP 0.1879 top10% verified UNSAT 0.2917 mean 0.132
+learned AUC 0.9221 AP 0.662 top10% verified UNSAT 0.6875 mean 0.132
+classes 65747 features 109 train labels 3206 mean 0.13162819713038054

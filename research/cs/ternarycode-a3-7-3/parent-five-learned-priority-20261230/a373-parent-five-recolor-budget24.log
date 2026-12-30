@@ -1,0 +1,22 @@
+tests 10000 closed 9999 unknown 1 root pruned 0 nodes 34548552
+tests 20000 closed 19998 unknown 2 root pruned 0 nodes 67229138
+tests 30000 closed 29997 unknown 3 root pruned 0 nodes 98697128
+tests 40000 closed 39996 unknown 4 root pruned 0 nodes 128388199
+tests 50000 closed 49996 unknown 4 root pruned 0 nodes 161916996
+tests 60000 closed 59996 unknown 4 root pruned 0 nodes 193219732
+tests 70000 closed 69996 unknown 4 root pruned 0 nodes 222596496
+tests 80000 closed 79995 unknown 5 root pruned 0 nodes 253505141
+tests 90000 closed 89995 unknown 5 root pruned 0 nodes 282982528
+tests 100000 closed 99995 unknown 5 root pruned 0 nodes 312863126
+tests 110000 closed 109995 unknown 5 root pruned 0 nodes 342384692
+tests 120000 closed 119995 unknown 5 root pruned 0 nodes 374655598
+tests 130000 closed 129995 unknown 5 root pruned 0 nodes 407123909
+tests 140000 closed 139994 unknown 6 root pruned 0 nodes 440487124
+tests 150000 closed 149994 unknown 6 root pruned 0 nodes 470536980
+tests 160000 closed 159994 unknown 6 root pruned 0 nodes 501565417
+tests 170000 closed 169994 unknown 6 root pruned 0 nodes 532761594
+tests 180000 closed 179994 unknown 6 root pruned 0 nodes 565149975
+tests 190000 closed 189994 unknown 6 root pruned 0 nodes 599211924
+tests 200000 closed 199992 unknown 8 root pruned 0 nodes 631567049
+tests 210000 closed 209989 unknown 11 root pruned 0 nodes 663579676
+END edit budget 24 tests 211297 roots 1901673 pruned 0 closed 211286 unknown 11 nodes 668037045

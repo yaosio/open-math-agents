@@ -1,0 +1,6 @@
+tests 10 unsat 10 unknown 0 local phases 49
+tests 20 unsat 20 unknown 0 local phases 99
+tests 30 unsat 30 unknown 0 local phases 149
+tests 40 unsat 40 unknown 0 local phases 197
+tests 50 unsat 50 unknown 0 local phases 247
+END tests 50 unsat 50 unknown 0 local phases 247
