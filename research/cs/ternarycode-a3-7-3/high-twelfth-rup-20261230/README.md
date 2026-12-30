@@ -1,0 +1,1 @@
+Previous unrestricted high branch final7 capped, no witness/refutation. 2542 additional pure projected/word clauses RUP and independent forward drat-trim verified; 204148 combined. New high branch adds forced balance and all-balanced root sphere inequalities; scope remains unrestricted high normalized branch. Restricted plane/no6 clauses never mixed in. No global decision.
