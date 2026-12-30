@@ -1,0 +1,6 @@
+ROUND 0 base 3706 start 3119 visited 3500 trades 2108 new 27 old 1661 raw hits 420 sec 0.103991
+ALL DOUBLE SWAPS ENUMERATED visited 3706 trades 3038 new 29 old 2323 raw hits 686 sec 0.136368
+resumed 3706 discovered 3735
+COMPONENTS EXHAUSTED base 188 visited 3735 discovered 3735 directed swap edges 31318 raw hits 5 canon calls 219 sec 0.0207624 degree histogram 3:24 4:68 5:342 6:421 7:522 8:597 9:550 10:525 11:307 12:236 13:105 14:36 15:2
+ROUND 1 base 3735 start 3706 ALL DOUBLE SWAPS ENUMERATED visited 3735 trades 247 new 0 old 212 raw hits 35 sec 0.0125843
+DOUBLE COMPONENTS EXHAUSTED 3735

@@ -1,0 +1,2 @@
+b6dd05dc500402d6f52ea6fe276afc6878c21625000d266f614182531024d44c  scratch-cache/valid99-switch-double-closure.chk
+3434814f3d80b5b995489ef51a275b7bdc09f092907bd7c176a88f881a1ec9d7  scratch-cache/valid99-switch-closure-20261230/closed3735.chk.gz

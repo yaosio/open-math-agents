@@ -1,0 +1,8 @@
+resumed 3119 discovered 3706
+visited 3200 discovered 3706 edges 26456 raw hits 19 canon calls 655 sec 0.0276829
+visited 3300 discovered 3706 edges 27302 raw hits 59 canon calls 1461 sec 0.0575981
+visited 3400 discovered 3706 edges 28236 raw hits 66 canon calls 2388 sec 0.0839763
+visited 3500 discovered 3706 edges 29116 raw hits 77 canon calls 3257 sec 0.114343
+visited 3600 discovered 3706 edges 30096 raw hits 80 canon calls 4234 sec 0.151362
+visited 3700 discovered 3706 edges 31061 raw hits 80 canon calls 5199 sec 0.184392
+COMPONENTS EXHAUSTED base 188 visited 3706 discovered 3706 directed swap edges 31094 raw hits 80 canon calls 5232 sec 0.195283 degree histogram 3:24 4:68 5:342 6:413 7:522 8:579 9:550 10:523 11:307 12:235 13:105 14:36 15:2

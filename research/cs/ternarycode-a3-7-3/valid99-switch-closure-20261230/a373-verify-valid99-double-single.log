@@ -1,0 +1,8 @@
+component replay 500 edges 4200 sec 0.232948
+component replay 1000 edges 8433 sec 0.420852
+component replay 1500 edges 12797 sec 0.609569
+component replay 2000 edges 16876 sec 0.802681
+component replay 2500 edges 21028 sec 1.00088
+component replay 3000 edges 25023 sec 1.22454
+component replay 3500 edges 29116 sec 1.39885
+INDEPENDENT CLOSURE VERIFIED 3735 classes 31318 directed edges 36 components raw hits 371 canonical calls 30947 sizes 8:4 12:1 14:2 17:1 18:1 23:1 24:1 45:1 56:2 58:1 89:1 92:1 93:1 95:1 102:2 104:1 109:1 110:2 127:1 129:1 143:2 167:1 183:1 201:1 267:1 268:1 305:1 427:1
