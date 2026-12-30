@@ -1,0 +1,6 @@
+all three-heavy possible geometries Counter({10: 648, 8: 324, 11: 216, 12: 54, 6: 36})
+disjoint neighborhoods [(1, 0, 1), (2, 0, 1), (2, 0, 2), (2, 2, 1)] [(1, 1, 0), (2, 1, 0), (2, 1, 2), (2, 2, 0)]
+H=3 implies U>=10
+verified unique geometry orbit 10 648
+verified unique geometry orbit 11 216
+verified unique geometry orbit 12 54
