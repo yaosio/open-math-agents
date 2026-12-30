@@ -1,0 +1,9 @@
+excluded (6, 12, 6) literal targets 28
+excluded (6, 12, 5) literal targets 56
+excluded (6, 12, 4) literal targets 70
+excluded (6, 11, 6) literal targets 336
+excluded (6, 11, 5) literal targets 672
+excluded (6, 9, 8) literal targets 220
+excluded (5, 12, 6) literal targets 168
+attainable no-center 22 profile (6, 10, 6) cache CacheInfo(hits=31591, misses=96071, maxsize=None, currsize=96071)
+missing ball capacity exactly22; seven same-direction prefixes excluded by exact DFS

@@ -1,0 +1,101 @@
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [4e-04, 3e+06]
+  Cost   [0e+00, 0e+00]
+  Bound  [1e+00, 2e+03]
+  RHS    [1e+00, 1e+04]
+Presolving model
+29896 rows, 1209 cols, 1553234 nonzeros  0s
+27198 rows, 1209 cols, 1506060 nonzeros  2s
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   27198 rows
+   1209 cols (1 binary, 12 integer, 0 implied int., 1196 continuous)
+   1506060 nonzeros
+MIP-Timing:         2.3 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     2.4s
+         0       0         0   0.00%   0               inf                  inf        1      0      0      8793    86.6s
+ R       0       0         0 100.00%   0               0                  0.00%        1      0      0      8793   112.9s
+         1       0         1 100.00%   0               0                  0.00%        0      0      0      8793   112.9s
+
+Solving report
+  Status            Optimal
+  Primal bound      0
+  Dual bound        0
+  Gap               0%
+  P-D integral      0
+  Solution status   feasible
+                    0 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            112.89 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        1 (1 feasible; 2237 iterations)
+  LP iterations     8793 (total)
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+integer variables 15 status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) elapsed 113.30312571000832
+orbit populations [ 0.  8.  0.  0.  0.  5. 32.  0. 23.  1.  0. 10. 19.  0.  2.] fractional pair counts 454 max row violation 1.6360718291252851e-07
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [4e-04, 3e+06]
+  Cost   [0e+00, 0e+00]
+  Bound  [1e+00, 2e+03]
+  RHS    [1e+00, 1e+04]
+Presolving model
+29914 rows, 1209 cols, 1553252 nonzeros  0s
+27197 rows, 1209 cols, 1505572 nonzeros  3s
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   27197 rows
+   1209 cols (6 binary, 1203 integer, 0 implied int., 0 continuous)
+   1505572 nonzeros
+MIP-Timing:         3.3 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     3.4s
+         0       0         0   0.00%   0               inf                  inf        0      0      6      5268    41.5s
+         0       0         0   0.00%   0               inf                  inf        0      0    367      5268    61.2s
+         0       0         0   0.00%   0               inf                  inf        0      0    397     22735   120.0s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      inf
+  Dual bound        0
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            120.01 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 3
+  Nodes             0
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     22735 (total)
+                    0 (strong br.)
+                    0 (separation)
+                    17467 (heuristics)
+integer variables 1267 status 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None) elapsed 120.30099429099937
