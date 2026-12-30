@@ -1,0 +1,22 @@
+profiles 13 1447248 60985 all 2347632
+TOTAL 60985 nonunique-root 3 nodes 10427613 matches 64
+49126 norm 1 roots 1 nodes 1123 matches 5 extension nodes 66 pilotnodes 0
+49579 norm 1 roots 1 nodes 2373 matches 5 extension nodes 66 pilotnodes 0
+56661 norm 1 roots 5 nodes 41657 matches 1 extension nodes 2 pilotnodes 32000
+58824 norm 1 roots 1 nodes 1047 matches 4 extension nodes 76 pilotnodes 0
+58877 norm 1 roots 3 nodes 2787 matches 1 extension nodes 18 pilotnodes 16000
+59097 norm 1 roots 5 nodes 69755 matches 11 extension nodes 22 pilotnodes 32000
+59114 norm 1 roots 1 nodes 2983 matches 4 extension nodes 76 pilotnodes 0
+59136 norm 1 roots 1 nodes 6986 matches 1 extension nodes 2 pilotnodes 0
+59169 norm 1 roots 1 nodes 2335 matches 1 extension nodes 18 pilotnodes 0
+60487 norm 1 roots 4 nodes 101842 matches 16 extension nodes 37 pilotnodes 24000
+60500 norm 1 roots 1 nodes 2388 matches 4 extension nodes 84 pilotnodes 0
+60501 norm 1 roots 1 nodes 2355 matches 4 extension nodes 84 pilotnodes 0
+60505 norm 1 roots 3 nodes 17902 matches 2 extension nodes 36 pilotnodes 16000
+60515 norm 1 roots 4 nodes 14457 matches 1 extension nodes 2 pilotnodes 24000
+60594 norm 1 roots 2 nodes 3773 matches 2 extension nodes 5 pilotnodes 8000
+60603 norm 1 roots 2 nodes 6015 matches 2 extension nodes 4 pilotnodes 8000
+TOTAL 60985 nonunique-root 3 nodes 10427613 matches 64
+profiles 14 2740620 115483 all 4075578
+86493d959f0c473bb9bb6c6278eff6fa676896ed9ba015e6447c8a5b3da3fa78  three-heavy-u12-e0-mass59-full.log
+d8d1014016f8d1dbef3cf82368fa20303b6c6c82df0cd01d16711ed8cb7a3974  three-heavy-u12-d13-profiles.log

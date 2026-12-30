@@ -1,0 +1,49 @@
+// Enumerate exact relaxed twelve-uncovered occupancy profiles with geometry,
+// star, component and size5-neighbor restrictions. Canonical under prefix
+// isometry stabilizer of {000,011,022}; independent of Python generator.
+#include<bits/stdc++.h>
+using namespace std;int P[27][3],D[27][27],H[]={0,4,8};vector<int>U;int N[12],C[12][12],t[12],n6[12],n5[12];vector<vector<int>> comps[4096];bool good[4096];
+vector<array<int,12>>G,R;long long raw=0,all=0;
+bool color(const vector<int>&c,int i,array<int,12>&col){
+ if(i==(int)c.size())return true;
+ int u=c[i],used=0;for(int j=0;j<i;j++)if(D[U[u]][U[c[j]]]<=2)used|=1<<col[c[j]];
+ for(int k=0;k<3;k++)if(!(used>>k&1)){col[u]=k;if(color(c,i+1,col))return true;}
+ return false;
+}
+void test(){
+ all++;int mask6=0,mask5=0;
+ for(int i=0;i<12;i++){if(t[i]==6)mask6|=1<<i;if(t[i]>=5)mask5|=1<<i;}
+ if(!good[mask6])return;
+ for(int i=0;i<12;i++){
+  int a=__builtin_popcount(N[i]&mask6),b=__builtin_popcount(N[i]&mask5);
+  if(t[i]>=4&&t[i]+a>8)return;
+  if(t[i]>=6&&b>3)return;
+  if(t[i]>=5&&a>=1&&b>=6)return;
+  if((t[i]>=6&&a>=2&&b>=4)||(t[i]>=5&&a>=3&&b>=4))return;
+  if(t[i]==5)for(auto &c:comps[mask6]){int count=0;for(int j:c)count+=(N[i]>>j)&1;if(count>=3)return;}
+ }
+ raw++;array<int,12>s;copy(t,t+12,s.begin());
+ for(auto &g:G){array<int,12>q;for(int i=0;i<12;i++)q[i]=t[g[i]];if(q<s)return;}
+ R.push_back(s);
+}
+void dfs(int i,int d){if(i==12){if(!d)test();return;}for(int a=0;a<=min(d,6);a++){t[i]=6-a;dfs(i+1,d-a);}}
+int main(int ac,char**av){
+ int deficit=atoi(av[1]);
+ for(int i=0;i<27;i++){int x=i;for(int j=2;j>=0;j--){P[i][j]=x%3;x/=3;}}
+ for(int i=0;i<27;i++)for(int j=0;j<27;j++)for(int k=0;k<3;k++)D[i][j]+=P[i][k]!=P[j][k];
+ for(int i=0;i<27;i++)if(all_of(begin(H),end(H),[&](int h){return D[i][h]>=2;}))U.push_back(i);
+ assert(U.size()==12);
+ for(int i=0;i<12;i++)for(int j=0;j<12;j++)if(D[U[i]][U[j]]==1)N[i]|=1<<j;
+ for(int m=0;m<4096;m++){
+  int q=m;good[m]=true;
+  while(q){int u=__builtin_ctz(q);q^=1<<u;vector<int>c={u};for(size_t j=0;j<c.size();j++){int z=N[c[j]]&q;q^=z;while(z){int k=__builtin_ctz(z);z^=1<<k;c.push_back(k);}}comps[m].push_back(c);array<int,12>col{};if(!color(c,0,col))good[m]=false;}
+ }
+ vector<array<int,3>>P3;array<int,3>p={0,1,2};do{P3.push_back(p);}while(next_permutation(p.begin(),p.end()));
+ for(auto &pi:P3)for(auto &a:P3)for(auto &b:P3)for(auto &c:P3){
+  auto g=[&](int i){return 9*a[P[i][pi[0]]]+3*b[P[i][pi[1]]]+c[P[i][pi[2]]];};
+  set<int>x;for(int h:H)x.insert(g(h));if(x!=set<int>{0,4,8})continue;
+  array<int,12>m;for(int j=0;j<12;j++){m[j]=find(U.begin(),U.end(),g(U[j]))-U.begin();assert(m[j]<12);}G.push_back(m);
+ }
+ assert(G.size()==24);dfs(0,deficit);sort(R.begin(),R.end());assert(adjacent_find(R.begin(),R.end())==R.end());
+ cout<<"profiles "<<deficit<<" "<<raw<<" "<<R.size()<<" all "<<all<<"\n";for(auto &s:R){cout<<"profile";for(int x:s)cout<<" "<<x;cout<<"\n";}
+}
