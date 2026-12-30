@@ -1,0 +1,37 @@
+Writing intermediate files in /workspace/scratch/dafcb3ee3e4b/research/cs/ternarycode-a3-7-3/astra-handoff-20261230/proof/run.vspTE6HT
+axis10: OK
+axis11: OK
+axis12: OK
+seed14: OK
+seed15: OK
+seed16: OK
+seed17: OK
+seed18: OK
+sq21: OK
+sq22: OK
+44064
+(0, 13, 26, 32) 318
+(0, 13, 32, 65) 440
+(0, 13, 32, 69) 821
+(0, 13, 32, 78) 1734
+(0, 13, 35, 77) 1531
+20 104954 0 11.1935
+40 222826 2 25.5553
+60 365812 4 44.3892
+80 526552 6 68.0349
+100 691078 488 92.8925
+120 880392 492 122.251
+122 895056 492 124.478
+  492 raw34
+   26 types34
+  518 total
+16 16 4 0 32 6
+16 16 5 6 7 0
+16 16 6 2 6 0
+16 16 8 8 1 0
+16 16 12 4 1 0
+total 47 disjoint 6
+34 34 10 24 62 0
+34 34 11 20 6454 0
+34 34 12 1 76056 0
+total 82572 disjoint 0

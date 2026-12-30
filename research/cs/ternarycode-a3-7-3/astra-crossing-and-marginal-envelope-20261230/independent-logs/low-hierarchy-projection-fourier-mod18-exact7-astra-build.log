@@ -1,0 +1,7 @@
+B4 cells 2835 new vars 159060 clauses 647541
+B3 cells 945 new vars 210062 clauses 898757
+B2 cells 189 new vars 236678 clauses 1081352
+B1 cells 21 new vars 244059 clauses 1147089
+exact occupancy prefix matched 1147089 clauses and 513707 variables
+Astra cuts 19414 vars 126620 clauses published True R2 1542352 R3 1542353
+wrote ../scratch-cache/low-hierarchy-projection-fourier-mod18-exact7-astra.cnf 1547687 9840586
