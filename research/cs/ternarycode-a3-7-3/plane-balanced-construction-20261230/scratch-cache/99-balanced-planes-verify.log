@@ -1,0 +1,4 @@
+switched 4000 balanced 4000 balanced count min/max/median 1 27 7.0
+distance to closest plane [(np.int64(0), 2493), (np.int64(1), 799), (np.int64(2), 568), (np.int64(3), 140)] normal weights {1: 0, 2: 2444, 3: 166}
+recombined 400 balanced 400 balanced count min/max/median 1 27 6.0
+distance to closest plane [(np.int64(0), 196), (np.int64(1), 132), (np.int64(2), 61), (np.int64(3), 11)] normal weights {1: 0, 2: 182, 3: 22}
