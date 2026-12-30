@@ -1,0 +1,54 @@
+"""Exact necessary local 27-cell occupancy model; exploratory MILP max.
+All published mixed-box capacities and perfect7/8 sibling bounds.
+No Lyons assumptions.
+"""
+import itertools,numpy as np,sys
+from scipy.optimize import milp,Bounds,LinearConstraint
+from scipy.sparse import csr_matrix
+P=list(itertools.product(range(3),repeat=3));nprefix=27;nv=216
+mixed=[[1,1,1,3,9,18,38,111],[1,1,2,6,12,33,74],[1,2,4,9,22,54],[2,3,6,18,42]]
+rows=[];lo=[];hi=[]
+def add(x,l,u):
+ r=np.zeros(nv);r[x]=1;rows.append(r);lo.append(l);hi.append(u)
+def row(r,l,u):rows.append(r);lo.append(l);hi.append(u)
+for i in range(27):
+ for k in range(7):
+  r=np.zeros(nv);r[i*8+k]=1;r[i*8+k+1]=-1;row(r,0,np.inf)
+# Every subset choice of the three prefix coordinates gives a mixed box
+# with 4 other ternary coordinates.
+for masks in itertools.product(range(1,8),repeat=3):
+ inds=[i for i,p in enumerate(P) if all(m>>a&1 for m,a in zip(masks,p))]
+ b=sum(m.bit_count()==2 for m in masks);t=4+sum(m==7 for m in masks);cap=mixed[b][t]
+ add([8*i+k for i in inds for k in range(8)],-np.inf,cap)
+for i,p in enumerate(P):
+ for j,q in enumerate(P):
+  if sum(a!=b for a,b in zip(p,q))!=1:continue
+  for t in (7,8):
+   # if center n>=t, sibling <=9-t
+   r=np.zeros(nv);r[i*8+t-1]=1;r[j*8+9-t]=1;row(r,-np.inf,1)
+# Complete published (3,4,3) catalogues at sizes 38..42 all have
+# binary corner occupancy <=6. Thus every binary cube containing >=7
+# in a corner has total <=37.
+for masks in itertools.product((3,5,6),repeat=3):
+ inds=[i for i,p in enumerate(P) if all(m>>a&1 for m,a in zip(masks,p))]
+ for i in inds:
+  r=np.zeros(nv);r[[8*j+k for j in inds for k in range(8)]]=1;r[i*8+6]+=5
+  row(r,-np.inf,42)
+# All complete published (2,4,3) catalogues at sizes 19..22
+# have each binary corner <=6. Hence a binary face containing a
+# >=7 corner has total <=18 rather than the unconditional cap22.
+for masks in itertools.product(range(1,7),repeat=3):
+ if sorted(m.bit_count() for m in masks)!=[1,2,2]:continue
+ inds=[i for i,p in enumerate(P) if all(m>>a&1 for m,a in zip(masks,p))]
+ for i in inds:
+  r=np.zeros(nv);r[[8*j+k for j in inds for k in range(8)]]=1;r[i*8+6]+=4
+  row(r,-np.inf,22)
+# Any N>=100 code has single-symbol count >=26 from published mixed cap74.
+for i in range(3):
+ for a in range(3):add([8*j+k for j,p in enumerate(P) if p[i]==a for k in range(8)],26,38)
+for H in (8,7,6,5):
+ l=np.zeros(nv);u=np.ones(nv);l[:H]=1
+ for i in range(27):u[8*i+H:8*i+8]=0
+ ans=milp(-np.ones(nv),integrality=np.ones(nv),bounds=Bounds(l,u),constraints=LinearConstraint(csr_matrix(np.array(rows)),np.array(lo),np.array(hi)),options={'time_limit':90})
+ print('largest H',H,'status',ans.status,'max',None if ans.fun is None else -ans.fun,'bound',getattr(ans,'mip_dual_bound',None),flush=True)
+ if ans.x is not None:print(np.rint(ans.x).reshape(27,8).sum(axis=1).astype(int).reshape(3,3,3),flush=True)

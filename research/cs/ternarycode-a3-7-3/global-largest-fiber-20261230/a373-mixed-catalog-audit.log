@@ -1,0 +1,19 @@
+a373-mixed-catalog-2-4-19.txt codes 25703 max projection {1: 12, 2: 6} corner histogram {5: 12267, 6: 13436} profiles 6
+a373-mixed-catalog-2-4-20.txt codes 668 max projection {1: 12, 2: 6} corner histogram {5: 114, 6: 554} profiles 5
+a373-mixed-catalog-2-4-21.txt codes 23 max projection {1: 12, 2: 6} corner histogram {6: 23} profiles 3
+a373-mixed-catalog-2-4-22.txt codes 2 max projection {1: 12, 2: 6} corner histogram {6: 2} profiles 1
+a373-mixed-catalog-3-3-14.txt codes 2045 max projection {1: 9, 2: 6, 3: 3} corner histogram {2: 1054, 3: 991} profiles 12
+a373-mixed-catalog-3-3-15.txt codes 126 max projection {1: 9, 2: 6, 3: 3} corner histogram {2: 4, 3: 122} profiles 10
+a373-mixed-catalog-3-3-16.txt codes 26 max projection {1: 9, 2: 6, 3: 3} corner histogram {3: 26} profiles 7
+a373-mixed-catalog-3-3-17.txt codes 4 max projection {1: 9, 2: 6, 3: 3} corner histogram {3: 4} profiles 4
+a373-mixed-catalog-3-3-18.txt codes 2 max projection {1: 9, 2: 6, 3: 3} corner histogram {3: 2} profiles 2
+a373-mixed-catalog-3-4-38.txt codes 1658 max projection {1: 22, 2: 12, 3: 6} corner histogram {5: 39, 6: 1619} profiles 24
+a373-mixed-catalog-3-4-39.txt codes 147 max projection {1: 21, 2: 12, 3: 6} corner histogram {5: 2, 6: 145} profiles 12
+a373-mixed-catalog-3-4-40.txt codes 22 max projection {1: 21, 2: 12, 3: 6} corner histogram {5: 1, 6: 21} profiles 6
+a373-mixed-catalog-3-4-41.txt codes 2 max projection {1: 21, 2: 12, 3: 6} corner histogram {6: 2} profiles 2
+a373-mixed-catalog-3-4-42.txt codes 1 max projection {1: 21, 2: 12, 3: 6} corner histogram {6: 1} profiles 1
+a373-mixed-catalog-4-3-27.txt codes 4109 max projection {1: 15, 2: 8, 3: 5, 4: 3} corner histogram {2: 4052, 3: 57} profiles 6
+a373-mixed-catalog-4-3-28.txt codes 51 max projection {1: 14, 2: 8, 3: 4, 4: 2} corner histogram {2: 51} profiles 1
+a373-mixed-catalog-5-2-20.txt codes 1338 max projection {1: 12, 2: 6, 3: 4, 4: 2, 5: 1} corner histogram {1: 1338} profiles 1
+a373-mixed-catalog-5-2-21.txt codes 43 max projection {1: 12, 2: 6, 3: 4, 4: 2, 5: 1} corner histogram {1: 43} profiles 1
+a373-mixed-catalog-5-2-22.txt codes 3 max projection {1: 12, 2: 6, 3: 4, 4: 2, 5: 1} corner histogram {1: 3} profiles 1
