@@ -1,0 +1,4 @@
+3526e162e050edee1124f62e73f6459fd51c4f20bdcaa954b9048efe68f1a223  h3-u12-heavycases58-s3-fullguards.drat
+92c1136b2963155f9f1ebde6e2b904f45e1327f5a79624c593ed3504b4d3872c  h3-u12-heavycases58-fullguards-second.rup.cnf
+18ebd4e6072848f83849479a125e2faddf663ff754ec8588fc34da1855775846  /tmp/a373-h3-u12-heavycases58-s3-fullguards.cnf
+309092
