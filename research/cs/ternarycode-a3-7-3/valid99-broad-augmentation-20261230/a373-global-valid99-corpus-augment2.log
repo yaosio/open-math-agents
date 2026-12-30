@@ -1,0 +1,11 @@
+scanned 10000 pair tests 29284 triple tests 80520 sec 0.407933
+scanned 20000 pair tests 76622 triple tests 212070 sec 1.11198
+scanned 30000 pair tests 142523 triple tests 381434 sec 1.76085
+scanned 40000 pair tests 207107 triple tests 554362 sec 2.52936
+scanned 50000 pair tests 266183 triple tests 714195 sec 3.24025
+scanned 60000 pair tests 332743 triple tests 888528 sec 3.92175
+scanned 70000 pair tests 392836 triple tests 1049493 sec 4.66805
+scanned 80000 pair tests 451476 triple tests 1209612 sec 5.38357
+scanned 90000 pair tests 509036 triple tests 1372188 sec 6.077
+scanned 100000 pair tests 560388 triple tests 1516999 sec 6.87522
+END scanned 96271 pair tests 560433 triple tests 1517107 groups 1758660 sec 6.87601

@@ -1,0 +1,35 @@
+resumed 3735 discovered 5005
+visited 3800 discovered 5259 edges 31604 raw hits 0 canon calls 286 sec 0.00786993
+visited 3900 discovered 6325 edges 32800 raw hits 0 canon calls 1482 sec 0.0386981
+visited 4000 discovered 7358 edges 33967 raw hits 3 canon calls 2646 sec 0.068154
+visited 4100 discovered 8447 edges 35201 raw hits 4 canon calls 3879 sec 0.123626
+visited 4200 discovered 9477 edges 36363 raw hits 4 canon calls 5041 sec 0.150512
+visited 4300 discovered 10561 edges 37594 raw hits 9 canon calls 6267 sec 0.184916
+visited 4400 discovered 11672 edges 38851 raw hits 13 canon calls 7520 sec 0.223803
+visited 4500 discovered 12647 edges 39975 raw hits 14 canon calls 8643 sec 0.25968
+visited 4600 discovered 13618 edges 41091 raw hits 16 canon calls 9757 sec 0.29544
+visited 4700 discovered 14469 edges 42084 raw hits 20 canon calls 10746 sec 0.326743
+visited 4800 discovered 15402 edges 43138 raw hits 21 canon calls 11799 sec 0.361858
+visited 4900 discovered 15919 edges 43740 raw hits 22 canon calls 12400 sec 0.382229
+visited 5000 discovered 17032 edges 45020 raw hits 24 canon calls 13678 sec 0.422313
+visited 5100 discovered 17619 edges 46225 raw hits 34 canon calls 14873 sec 0.600005
+visited 5200 discovered 18202 edges 47481 raw hits 43 canon calls 16120 sec 0.654941
+visited 5300 discovered 18762 edges 48711 raw hits 52 canon calls 17341 sec 0.704481
+visited 5400 discovered 19183 edges 49651 raw hits 53 canon calls 18280 sec 0.735685
+visited 5500 discovered 19770 edges 50937 raw hits 63 canon calls 19556 sec 0.779253
+visited 5600 discovered 20528 edges 52578 raw hits 75 canon calls 21185 sec 0.833092
+visited 5700 discovered 21235 edges 54142 raw hits 81 canon calls 22743 sec 0.882562
+visited 5800 discovered 21877 edges 55546 raw hits 82 canon calls 24146 sec 0.928939
+visited 5900 discovered 22472 edges 56851 raw hits 85 canon calls 25448 sec 0.971402
+visited 6000 discovered 23008 edges 58030 raw hits 91 canon calls 26621 sec 1.00628
+visited 6100 discovered 23903 edges 59991 raw hits 98 canon calls 28575 sec 1.09023
+visited 6200 discovered 24516 edges 61387 raw hits 115 canon calls 29954 sec 1.1231
+visited 6300 discovered 25390 edges 63343 raw hits 135 canon calls 31890 sec 1.18197
+visited 6400 discovered 25853 edges 64519 raw hits 141 canon calls 33060 sec 1.21906
+visited 6500 discovered 26414 edges 65737 raw hits 142 canon calls 34277 sec 1.25592
+visited 6600 discovered 27049 edges 67093 raw hits 144 canon calls 35631 sec 1.29802
+visited 6700 discovered 27575 edges 68358 raw hits 173 canon calls 36867 sec 1.33291
+visited 6800 discovered 28236 edges 69895 raw hits 180 canon calls 38397 sec 1.37482
+visited 6900 discovered 28722 edges 71006 raw hits 203 canon calls 39485 sec 1.40551
+visited 7000 discovered 29507 edges 72671 raw hits 211 canon calls 41142 sec 1.45724
+CAP base 188 visited 7081 discovered 30003 directed swap edges 73827 raw hits 231 canon calls 42278 sec 1.6286 degree histogram 0:98 2:6 3:38 4:100 5:409 6:507 7:693 8:794 9:765 10:790 11:610 12:491 13:345 14:263 15:247 16:195 17:163 18:105 19:118 20:84 21:77 22:53 23:33 24:31 25:18 26:24 27:10 28:2 29:3 30:5 31:3 33:1
