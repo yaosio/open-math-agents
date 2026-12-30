@@ -1,0 +1,80 @@
+seed 0 step 10 outside all cuts best conflicts 9
+seed 0 step 12 outside all cuts best conflicts 8
+seed 0 step 14 outside all cuts best conflicts 7
+seed 0 step 17 outside all cuts best conflicts 6
+seed 0 step 18 outside all cuts best conflicts 5
+seed 0 step 19 outside all cuts best conflicts 4
+seed 0 step 22 outside all cuts best conflicts 3
+seed 0 step 26 outside all cuts best conflicts 2
+seed 0 step 34 outside all cuts best conflicts 1
+END seed 0 best outside conflicts 1 min excess 0 steps 2534
+seed 1 step 10 outside all cuts best conflicts 18
+seed 1 step 12 outside all cuts best conflicts 17
+seed 1 step 14 outside all cuts best conflicts 16
+seed 1 step 16 outside all cuts best conflicts 14
+seed 1 step 18 outside all cuts best conflicts 13
+seed 1 step 19 outside all cuts best conflicts 12
+seed 1 step 21 outside all cuts best conflicts 11
+seed 1 step 84 outside all cuts best conflicts 10
+seed 1 step 102 outside all cuts best conflicts 9
+seed 1 step 103 outside all cuts best conflicts 8
+seed 1 step 118 outside all cuts best conflicts 7
+seed 1 step 126 outside all cuts best conflicts 6
+seed 1 step 180 outside all cuts best conflicts 5
+seed 1 step 195 outside all cuts best conflicts 4
+seed 1 step 197 outside all cuts best conflicts 3
+seed 1 step 205 outside all cuts best conflicts 2
+seed 1 step 2586 outside all cuts best conflicts 1
+END seed 1 best outside conflicts 1 min excess 0 steps 5086
+seed 2 step 10 outside all cuts best conflicts 11
+seed 2 step 11 outside all cuts best conflicts 10
+seed 2 step 13 outside all cuts best conflicts 9
+seed 2 step 15 outside all cuts best conflicts 8
+seed 2 step 35 outside all cuts best conflicts 7
+seed 2 step 40 outside all cuts best conflicts 6
+seed 2 step 41 outside all cuts best conflicts 5
+seed 2 step 45 outside all cuts best conflicts 4
+seed 2 step 47 outside all cuts best conflicts 3
+seed 2 step 52 outside all cuts best conflicts 2
+seed 2 step 61 outside all cuts best conflicts 1
+END seed 2 best outside conflicts 1 min excess 0 steps 2561
+seed 3 step 10 outside all cuts best conflicts 16
+seed 3 step 11 outside all cuts best conflicts 15
+seed 3 step 19 outside all cuts best conflicts 14
+seed 3 step 20 outside all cuts best conflicts 13
+seed 3 step 22 outside all cuts best conflicts 12
+seed 3 step 23 outside all cuts best conflicts 11
+seed 3 step 25 outside all cuts best conflicts 10
+seed 3 step 26 outside all cuts best conflicts 9
+seed 3 step 31 outside all cuts best conflicts 8
+seed 3 step 39 outside all cuts best conflicts 7
+seed 3 step 41 outside all cuts best conflicts 6
+seed 3 step 46 outside all cuts best conflicts 4
+seed 3 step 49 outside all cuts best conflicts 3
+seed 3 step 481 outside all cuts best conflicts 2
+END seed 3 best outside conflicts 2 min excess 0 steps 2981
+seed 4 step 10 outside all cuts best conflicts 16
+seed 4 step 11 outside all cuts best conflicts 14
+seed 4 step 13 outside all cuts best conflicts 13
+seed 4 step 14 outside all cuts best conflicts 12
+seed 4 step 17 outside all cuts best conflicts 11
+seed 4 step 19 outside all cuts best conflicts 10
+seed 4 step 27 outside all cuts best conflicts 9
+seed 4 step 35 outside all cuts best conflicts 8
+seed 4 step 36 outside all cuts best conflicts 7
+seed 4 step 37 outside all cuts best conflicts 6
+seed 4 step 141 outside all cuts best conflicts 5
+seed 4 step 142 outside all cuts best conflicts 4
+END seed 4 best outside conflicts 4 min excess 0 steps 2642
+seed 5 step 10 outside all cuts best conflicts 10
+seed 5 step 12 outside all cuts best conflicts 9
+seed 5 step 14 outside all cuts best conflicts 8
+seed 5 step 19 outside all cuts best conflicts 7
+seed 5 step 23 outside all cuts best conflicts 6
+seed 5 step 24 outside all cuts best conflicts 5
+seed 5 step 36 outside all cuts best conflicts 4
+seed 5 step 37 outside all cuts best conflicts 3
+seed 5 step 44 outside all cuts best conflicts 2
+seed 5 step 64 outside all cuts best conflicts 1
+END seed 5 best outside conflicts 1 min excess 0 steps 2564
+END global best outside conflicts 1
