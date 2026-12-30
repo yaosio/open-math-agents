@@ -1,0 +1,6 @@
+ec3d95c3c4ecc766c696f5016281707519704a8b952b97e7bc44725911dd4ec0  low-projection-fourier-mod18-astra-long.drat
+a2fc846c75120385245a85b69b8df221ef18d86944ca3d70edda4417502f4cc1  low-projection-fourier-mod18-astra-fourteenth-rup.cnf
+add7f84fd6a38bb670816ec99be06aeef240578651c70e7ccb53a33d01147ad6  low-projection-fourier-mod18-astra-fourteenth-combined-rup.cnf
+61f8c72b1488613197382aad67b60371a179581ba9c92ff042417cae1eb24211  low-projection-fourier-mod18-astra-fourteenth-aux-rup-prefix.cnf
+beaecc45feefdda05c2840464f446fd201dc74f052b9424f322d7e810d36ea5f  low-hierarchy-projection-fourier-mod18-exact7-astra-orbit3.cnf
+340580
