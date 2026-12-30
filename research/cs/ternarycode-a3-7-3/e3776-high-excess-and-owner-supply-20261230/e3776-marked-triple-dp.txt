@@ -1,0 +1,58 @@
+MASK 0 feasible 93 Pareto 9
+OPT 0 0 0 0 0
+OPT 0 3 2 2 2
+OPT 0 5 2 2 3
+OPT 0 5 2 3 2
+OPT 0 5 3 2 2
+OPT 0 6 2 3 3
+OPT 0 6 3 2 3
+OPT 0 6 3 3 2
+OPT 0 7 3 3 3
+MASK 1 feasible 147 Pareto 6
+OPT 1 2 1 1 0
+OPT 1 3 1 1 3
+OPT 1 3 1 2 2
+OPT 1 3 2 1 2
+OPT 1 4 3 3 2
+OPT 1 5 3 3 3
+MASK 2 feasible 147 Pareto 6
+OPT 2 2 1 0 1
+OPT 2 3 1 2 2
+OPT 2 3 1 3 1
+OPT 2 3 2 2 1
+OPT 2 4 3 2 3
+OPT 2 5 3 3 3
+MASK 3 feasible 206 Pareto 6
+OPT 3 2 2 1 1
+OPT 3 3 2 2 2
+OPT 3 4 2 2 3
+OPT 3 4 2 3 2
+OPT 3 4 3 1 1
+OPT 3 5 3 3 3
+MASK 4 feasible 147 Pareto 6
+OPT 4 2 0 1 1
+OPT 4 3 2 1 2
+OPT 4 3 2 2 1
+OPT 4 3 3 1 1
+OPT 4 4 2 3 3
+OPT 4 5 3 3 3
+MASK 5 feasible 206 Pareto 6
+OPT 5 2 1 2 1
+OPT 5 3 2 2 2
+OPT 5 4 1 3 1
+OPT 5 4 2 2 3
+OPT 5 4 3 2 2
+OPT 5 5 3 3 3
+MASK 6 feasible 206 Pareto 6
+OPT 6 2 1 1 2
+OPT 6 3 2 2 2
+OPT 6 4 1 1 3
+OPT 6 4 2 3 2
+OPT 6 4 3 2 2
+OPT 6 5 3 3 3
+MIN none 12 state 4095
+MIN one 13 state -1
+MIN adjacent 13 state -1
+MIN disjoint 13 state -1
+Q_NONZERO_EDGES 1 min 240
+Q_NONZERO_EDGES 2 min 192

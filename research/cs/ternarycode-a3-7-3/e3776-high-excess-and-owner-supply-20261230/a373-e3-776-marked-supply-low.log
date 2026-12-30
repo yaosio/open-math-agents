@@ -1,0 +1,16 @@
+R=11
+exit=0
+E3 776 R 11 before 18886 after 261 exact after 3 nodes 1363563
+R=10
+exit=0
+E3 776 R 10 before 26169 after 1233 exact after 2 nodes 60326755
+R=9
+exit=0
+E3 776 R 9 before 29539 after 1790 exact after 3 nodes 75909918
+R=8
+exit=0
+E3 776 R 8 before 33013 after 2461 exact after 2 nodes 251008166
+R=7
+exit=124
+R=6
+exit=124

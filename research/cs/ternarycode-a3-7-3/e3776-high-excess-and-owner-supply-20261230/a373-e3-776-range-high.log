@@ -1,0 +1,43 @@
+R=12
+exit=0
+E3 776 R 12 before 13491 after 88 exact after 1 nodes 327630
+R=13
+exit=0
+E3 776 R 13 before 10590 after 12 exact after 0 nodes 35836
+R=14
+exit=0
+E3 776 R 14 before 5881 after 4 exact after 0 nodes 6469
+R=15
+exit=0
+E3 776 R 15 before 3765 after 10 exact after 1 nodes 3362
+R=16
+exit=0
+E3 776 R 16 before 1136 after 3 exact after 0 nodes 950
+R=17
+exit=0
+E3 776 R 17 before 268 after 1 exact after 0 nodes 1
+R=18
+exit=0
+E3 776 R 18 before 60 after 1 exact after 0 nodes 280
+R=19
+exit=0
+E3 776 R 19 before 10 after 0 exact after 0 nodes 0
+R=20
+exit=0
+E3 776 R 20 before 1 after 0 exact after 0 nodes 0
+R=21
+exit=0
+E3 776 R 21 before 0 after 0 exact after 0 nodes 0
+R=22
+exit=0
+E3 776 R 22 before 0 after 0 exact after 0 nodes 0
+R=23
+exit=0
+E3 776 R 23 before 0 after 0 exact after 0 nodes 0
+R=24
+exit=0
+E3 776 R 24 before 0 after 0 exact after 0 nodes 0
+R=25
+exit=139
+R=26
+exit=139

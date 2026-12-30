@@ -1,0 +1,22 @@
+R=15
+exit=0
+E3 776 R 15 before 3765 after 10 exact after 1 nodes 3362
+R=12
+exit=0
+E3 776 R 12 before 13299 after 78 exact after 1 nodes 299835
+R=11
+exit=0
+E3 776 R 11 before 18006 after 207 exact after 0 nodes 1239190
+R=10
+exit=0
+E3 776 R 10 before 24232 after 1020 exact after 2 nodes 40899379
+R=9
+exit=0
+E3 776 R 9 before 28505 after 1666 exact after 2 nodes 43315022
+R=8
+exit=0
+E3 776 R 8 before 31909 after 2308 exact after 2 nodes 123711492
+R=7
+exit=124
+R=6
+exit=124
