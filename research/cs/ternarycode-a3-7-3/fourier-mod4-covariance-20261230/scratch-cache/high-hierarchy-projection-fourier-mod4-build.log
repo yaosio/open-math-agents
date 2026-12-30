@@ -1,0 +1,14 @@
+B4 cells 2835 new vars 159060 clauses 647541
+B3 cells 945 new vars 210062 clauses 898757
+B2 cells 189 new vars 236678 clauses 1081352
+B1 cells 21 new vars 244059 clauses 1147089
+mod4 Eisenstein FFT parity and mod9 covariance gates 222353 72535
+actual covariance mod3 gates 3370 characters 1093
+global heavy/excess-dependent B3 lower terms 385
+all-balanced exact triple-marginal cases 34
+allbalanced selected-root exact distance bounds 3
+distinct forbidden full6 component sets 2889
+local-to-global E4 weighted terms 4725 4725
+local shortening implications 2257235
+full histogram + Fourier constraints extra vars 811186 clauses 4952692
+wrote ../scratch-cache/high-hierarchy-projection-fourier-mod4.cnf 889416 5625030
