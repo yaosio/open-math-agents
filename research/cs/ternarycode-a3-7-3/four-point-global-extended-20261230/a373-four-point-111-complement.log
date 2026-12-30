@@ -1,0 +1,14 @@
+root PSD translated 2876
+pair 1 type 0 min eig -2.541704020304451 new 3 sec 0.7
+pair 2 type 0 min eig -2.3846677258770423 new 3 sec 1.4
+pair 3 type 0 min eig -2.248704804951074 new 3 sec 2.19
+pair 3 type 1 min eig -0.35242851891556065 new 3 sec 2.52
+pair 4 type 0 min eig -2.239374321346541 new 3 sec 3.18
+pair 4 type 1 min eig -0.31875359752190136 new 3 sec 3.51
+pair 5 type 0 min eig -2.2400428115364477 new 3 sec 4.17
+pair 5 type 1 min eig -0.32404602324142534 new 3 sec 4.48
+pair 6 type 0 min eig -2.2648144466220224 new 3 sec 5.14
+pair 6 type 1 min eig -0.33442770626861346 new 3 sec 5.44
+pair 7 type 0 min eig -2.3097597652301847 new 3 sec 6.09
+pair 7 type 1 min eig -0.3612832530650393 new 3 sec 6.41
+RESULT (2920, 2249) violated 2163

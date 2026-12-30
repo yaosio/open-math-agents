@@ -1,0 +1,11 @@
+initial rows 41476 extra rows 3117
+step 0 rows 44264 ipm iters 20 status HighsModelStatus.kOptimal elapsed 10.277
+linear violated 1448 max 0.01925470621024481 added 1448
+step 1 rows 45712 ipm iters 20 status HighsModelStatus.kOptimal elapsed 17.422
+linear violated 627 max 0.0063592210688421325 added 627
+step 2 rows 46339 ipm iters 19 status HighsModelStatus.kOptimal elapsed 24.278
+linear violated 355 max 0.002154280784115858 added 355
+step 3 rows 46694 ipm iters 19 status HighsModelStatus.kOptimal elapsed 32.942
+linear violated 116 max 0.0016921053859161408 added 116
+step 4 rows 46810 ipm iters 18 status HighsModelStatus.kUnknown elapsed 41.49
+NOT optimal Unknown

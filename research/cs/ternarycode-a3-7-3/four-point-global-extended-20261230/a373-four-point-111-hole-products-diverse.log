@@ -1,0 +1,14 @@
+pair 1 event 1 hole hole violations 128 min -0.01060077121927716 added 1 sec 1.4
+pair 2 event 1 hole hole violations 128 min -0.01060077121927716 added 0 sec 3.34
+pair 3 event 1 hole hole violations 128 min -0.010152640335137075 added 2 sec 5.66
+pair 3 event 2 hole hole violations 187528 min -0.017886168275145525 added 150 sec 6.81
+pair 3 event 2 hole block violations 16 min -0.001998334804270363 added 1 sec 7.17
+pair 4 event 1 hole hole violations 128 min -0.012681389067607074 added 3 sec 9.15
+pair 4 event 2 hole hole violations 182910 min -0.014236423855947394 added 150 sec 10.32
+pair 5 event 1 hole hole violations 128 min -0.012280031143882764 added 3 sec 12.53
+pair 5 event 2 hole hole violations 185422 min -0.007904452245826043 added 150 sec 13.68
+pair 6 event 1 hole hole violations 128 min -0.011951582913417025 added 3 sec 15.64
+pair 6 event 2 hole hole violations 175912 min -0.012123086596812563 added 150 sec 16.65
+pair 7 event 1 hole hole violations 128 min -0.010600771219277383 added 2 sec 19.12
+pair 7 event 2 hole hole violations 276388 min -0.008791640909199684 added 150 sec 20.42
+RESULT (765, 2249)

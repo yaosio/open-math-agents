@@ -1,0 +1,3 @@
+exact known99 axis histogram moment census PASS
+axis histogram eigen min -0.002196616675112919
+RESULT (54, 2249) violations 43 max abs coeff 2620200960000

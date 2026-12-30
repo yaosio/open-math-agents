@@ -1,0 +1,5 @@
+exact known99 histogram rank-one PASS [Fraction(874, 1), Fraction(1375, 1), Fraction(1125, 1), Fraction(1223, 1), Fraction(254, 1)]
+candidate histogram mean [1139.14911314 1696.81160022 1352.17280254 1634.62314171  282.24334239]
+normalized eigenvalues [-6.67684063e-02 -1.78631212e-14  3.07635295e-15  5.54084313e-04
+  4.42300626e-02  2.43319026e+01]
+RESULT (135, 2249) violations 130 max abs coefficient 16930529280

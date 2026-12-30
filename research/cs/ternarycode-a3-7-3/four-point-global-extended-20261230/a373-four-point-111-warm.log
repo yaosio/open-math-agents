@@ -1,0 +1,4 @@
+step 0 rows 38647 simplex iters 8684 status HighsModelStatus.kOptimal elapsed 33.005
+linear violated 8986 max 0.07986749382804155 added 2500
+step 1 rows 41147 simplex iters 16180 status HighsModelStatus.kOptimal elapsed 109.985
+linear violated 5109 max 0.05778709976540794 added 2500
