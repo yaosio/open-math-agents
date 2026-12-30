@@ -1,0 +1,7 @@
+linked projections order 1 vars 36226 clauses 279931
+linked projections order 2 vars 71191 clauses 784561
+linked projections order 3 vars 127891 clauses 1170121
+linked projections order 4 vars 170416 clauses 1357231
+global clean/dirty owner clauses 304901 2600904
+global shared cost squares + histogram constraints 396217 3000429
+abstract exact occupancy relaxation 5 406682 3046141

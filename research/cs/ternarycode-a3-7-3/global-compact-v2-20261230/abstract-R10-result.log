@@ -1,0 +1,18 @@
+c subsumed:                  34817         0.61 %  of all clauses
+c strengthened:             119711         2.10 %  of all clauses
+c ternary:                   91703         0.10 %  of resolved
+c vivified:                  12573         0.22 %  of all clauses
+c walked:                        1     38783.00    interval
+c weakened:                 628274         2.54    average size
+c 
+c seconds are measured in process time for solving
+c 
+c --- [ resources ] ----------------------------------------------------------
+c 
+c total process time since initialization:       179.57    seconds
+c total real time since initialization:          180.01    seconds
+c maximum resident set size of process:          788.89    MB
+c 
+c --- [ shutting down ] ------------------------------------------------------
+c 
+c exit 0

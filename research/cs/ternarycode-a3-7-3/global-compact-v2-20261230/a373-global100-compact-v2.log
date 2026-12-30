@@ -1,0 +1,23 @@
+five-projection cover ((0, 1, 2, 3, 4), (0, 1, 2, 5, 6), (0, 2, 3, 5, 6), (0, 3, 4, 5, 6), (1, 2, 3, 4, 5), (1, 2, 3, 4, 6))
+covered 4-projection counters 9316 144426
+occupancy 3 23491 224751
+occupancy 2 30484 318684
+occupancy 1 32101 360642
+Astra crossing + mixed 102884 667130
+exact cost and high-count 134182 798876
+final compact base 134182 798876
+published local delta 1 70822
+compact local projection delta 134183 70822
+literal rooted {5: 250, 6: 134, 7: 42, 8: 14} complete full isometry orbits {5: 5, 6: 4, 7: 1, 8: 1} selectors 11 clauses 9516
+global binary face catalogue cuts 11340
+H8 omitted perfect tail center (2, 2, 2, 0) ball sizes [54, 108, 72]
+catalog delta 9322 96396
+global shell sum clauses 159705
+global degree/path clauses 112455
+exact shell+component delta 1 273702
+shared marginal envelope variables 1905
+conditional projection cost envelope delta 18005 67023
+hole parity delta 22949 vars 123486 clauses
+count-conditioned cost delta 8541 39376
+compact free distance moment delta 58832 274394
+all deltas 251845 954715

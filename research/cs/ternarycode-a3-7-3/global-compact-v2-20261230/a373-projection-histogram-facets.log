@@ -1,0 +1,12 @@
+dimensions ('R', 'J3', 'J4') points 151156 vertices 78 exact facets 89 secs 0.469
+dimensions ('R', 'F2', 'R2') points 5099 vertices 223 exact facets 280 secs 0.255
+dimensions ('R', 'J3', 'R2') points 9168 vertices 225 exact facets 327 secs 0.249
+dimensions ('R', 'J4', 'R2') points 19593 vertices 225 exact facets 330 secs 0.3
+dimensions ('R', 'n6plus') points 839 vertices 9 exact facets 9 secs 0.213
+dimensions ('R', 'J3', 'n6plus') points 44736 vertices 48 exact facets 53 secs 0.266
+dimensions ('R', 'J4', 'n6plus') points 80129 vertices 47 exact facets 49 secs 0.301
+dimensions ('R', 'J3', 'J4', 'n6plus') points 222880 vertices 170 exact facets 245 secs 2.209
+dimensions ('R', 'J3', 'J4', 'R2') points 151156 vertices 1347 exact facets 2581 secs 11.395
+dimensions ('R', 'J3', 'F2', 'R2') points 151156 vertices 1347 exact facets 2581 secs 11.807
+dimensions ('R', 'J4', 'F2', 'R2') points 151156 vertices 1347 exact facets 2581 secs 11.271
+total unique exact verified inequalities 8249
