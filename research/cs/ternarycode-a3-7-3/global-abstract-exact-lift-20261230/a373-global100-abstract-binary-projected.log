@@ -1,0 +1,7 @@
+all exact 4-counts and projection bits nv 16444 nc 136081
+all exact binary order 3 nv 58024 nc 327916
+all exact binary order 2 nv 79759 nc 432433
+all exact binary order 1 nv 83413 nc 450199
+global pair count + pair complement bounds nv 108558 nc 567225
+all projected sphere bounds nv 200412 nc 1006083
+verified masks 6269 nv 200412 nc 1137774
