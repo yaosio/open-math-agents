@@ -1,0 +1,326 @@
+[
+  {
+    "direction": [
+      0,
+      0,
+      -1,
+      -1,
+      0
+    ],
+    "bound": -2638,
+    "dual": "hole-radial-joint-dual-all-31-1.json",
+    "violation": 11.299145299145493
+  },
+  {
+    "direction": [
+      0,
+      1,
+      -1,
+      0,
+      0
+    ],
+    "bound": -20,
+    "dual": "hole-radial-joint-dual-all-17-1.json",
+    "violation": 7.3333333333332575
+  },
+  {
+    "direction": [
+      -1,
+      0,
+      -1,
+      0,
+      0
+    ],
+    "bound": -2250,
+    "dual": "hole-radial-joint-dual-all-7-1.json",
+    "violation": 5.96866096866097
+  },
+  {
+    "direction": [
+      0,
+      0,
+      0,
+      -1,
+      -1
+    ],
+    "bound": -1964,
+    "dual": "hole-radial-joint-dual-all-39-1.json",
+    "violation": 5.566951566951502
+  },
+  {
+    "direction": [
+      -1,
+      0,
+      0,
+      0,
+      -1
+    ],
+    "bound": -1324,
+    "dual": "hole-radial-joint-dual-all-15-1.json",
+    "violation": 5.012345679012242
+  },
+  {
+    "direction": [
+      -1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "bound": -733,
+    "dual": "hole-radial-joint-dual-all-6-1.json",
+    "violation": 4.67732884399561
+  },
+  {
+    "direction": [
+      0,
+      0,
+      0,
+      -1,
+      1
+    ],
+    "bound": -1713,
+    "dual": "hole-radial-joint-dual-all-38-1.json",
+    "violation": 4.2839506172838355
+  },
+  {
+    "direction": [
+      0,
+      0,
+      1,
+      -1,
+      0
+    ],
+    "bound": -1300,
+    "dual": "hole-radial-joint-dual-all-29-1.json",
+    "violation": 3.2461873638344514
+  },
+  {
+    "direction": [
+      0,
+      -1,
+      1,
+      0,
+      0
+    ],
+    "bound": -1145,
+    "dual": "hole-radial-joint-dual-all-18-1.json",
+    "violation": 2.814814814814781
+  },
+  {
+    "direction": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "bound": 1907,
+    "dual": "hole-radial-joint-dual-all-16-1.json",
+    "violation": 2.6296296296297896
+  },
+  {
+    "direction": [
+      -1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "bound": 209,
+    "dual": "hole-radial-joint-dual-all-2-1.json",
+    "violation": 2.5
+  },
+  {
+    "direction": [
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "bound": 514,
+    "dual": "hole-radial-joint-dual-all-32-1.json",
+    "violation": 2.451317296677587
+  },
+  {
+    "direction": [
+      0,
+      1,
+      0,
+      -1,
+      0
+    ],
+    "bound": -392,
+    "dual": "hole-radial-joint-dual-all-21-1.json",
+    "violation": 2.4444444444445708
+  },
+  {
+    "direction": [
+      -1,
+      0,
+      0,
+      -1,
+      0
+    ],
+    "bound": -2845,
+    "dual": "hole-radial-joint-dual-all-11-1.json",
+    "violation": 2.1771177117711886
+  },
+  {
+    "direction": [
+      -1,
+      -1,
+      0,
+      0,
+      0
+    ],
+    "bound": -2869,
+    "dual": "hole-radial-joint-dual-all-3-1.json",
+    "violation": 2.1296296296295623
+  },
+  {
+    "direction": [
+      -1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "bound": -1219,
+    "dual": "hole-radial-joint-dual-all-14-1.json",
+    "violation": 2.0
+  },
+  {
+    "direction": [
+      1,
+      0,
+      0,
+      -1,
+      0
+    ],
+    "bound": -861,
+    "dual": "hole-radial-joint-dual-all-9-1.json",
+    "violation": 1.8634259259259807
+  },
+  {
+    "direction": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "bound": 1331,
+    "dual": "hole-radial-joint-dual-all-24-1.json",
+    "violation": 1.6829268292681263
+  },
+  {
+    "direction": [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "bound": 960,
+    "dual": "hole-radial-joint-dual-all-12-1.json",
+    "violation": 1.5185185185188175
+  },
+  {
+    "direction": [
+      0,
+      -1,
+      0,
+      0,
+      1
+    ],
+    "bound": -1629,
+    "dual": "hole-radial-joint-dual-all-26-1.json",
+    "violation": 1.4485596707820605
+  },
+  {
+    "direction": [
+      0,
+      0,
+      -1,
+      0,
+      1
+    ],
+    "bound": -1067,
+    "dual": "hole-radial-joint-dual-all-34-1.json",
+    "violation": 1.3333333333337123
+  },
+  {
+    "direction": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "bound": 1541,
+    "dual": "hole-radial-joint-dual-all-4-1.json",
+    "violation": 1.2551440329216348
+  },
+  {
+    "direction": [
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "bound": 2229,
+    "dual": "hole-radial-joint-dual-all-0-1.json",
+    "violation": 1.2222222222221717
+  },
+  {
+    "direction": [
+      0,
+      1,
+      0,
+      0,
+      -1
+    ],
+    "bound": 1043,
+    "dual": "hole-radial-joint-dual-all-25-1.json",
+    "violation": 1.101851851851734
+  },
+  {
+    "direction": [
+      0,
+      0,
+      1,
+      0,
+      -1
+    ],
+    "bound": 281,
+    "dual": "hole-radial-joint-dual-all-33-1.json",
+    "violation": 0.6388888888887436
+  },
+  {
+    "direction": [
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "bound": 2063,
+    "dual": "hole-radial-joint-dual-all-28-1.json",
+    "violation": 0.5972222222221717
+  },
+  {
+    "direction": [
+      0,
+      -1,
+      0,
+      -1,
+      0
+    ],
+    "bound": -3250,
+    "dual": "hole-radial-joint-dual-all-23-1.json",
+    "violation": 0.47222222222262644
+  }
+]

@@ -1,0 +1,8 @@
+abe1e58944a2f0a44988c8d469e45a8c64e47e615eed5a8a09c89fd598a33bb7  high-full-reuse-long.drat
+ac9e5ad62d6704836335bc173797902a75f9b6a6b82f7f83a9795a317c5b5255  low-full-reuse-long.drat
+a652745189fcf5f43085844e255e48d39b4e6b4c1b4c59419122ca7e21810ca6  high-zdd-reuse-long.drat
+f027eb13952515916ff0d4570db88e39261701d16fe2c1431a65c095e4ad4010  low-zdd-reuse-long.drat
+28ec2182e657c19365b1f4869d86f750e3c413ee16a386b5d5420270cb2d57a5  high-zdd-global-pairs-long.drat
+e3714795be0e5db3ca80b1412cd28c9735883b1bb23e8006ed4d0001c054bd43  low-zdd-global-pairs-long.drat
+a061d47595ebcefd14ace5561224b13c28654f7664387ba9d71625c47fe61ff6  high-zdd-global-pairs-second-long.drat
+43d57ed8dc167a3be3f291c1b9ce0ee19c253d1eca02c8e0db90bbf10d0866a4  low-zdd-max43-long.drat
