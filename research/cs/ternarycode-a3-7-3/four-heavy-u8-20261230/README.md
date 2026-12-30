@@ -1,0 +1,5 @@
+# Four-heavy eight-uncovered geometry: necessary mass window
+
+The sole remaining geometry has four heavy prefixes and eight uncovered prefixes. The verified component three-color rule eliminates all occupancy profiles with positive heavy excess, so the four heavy fibers each contain exactly seven words. The rooted size-five catalog additionally shows that its three adjacent size-six codes have just one mutually compatible pair, hence they cannot all be in a single adjacent-six component.
+
+All remaining relaxed integer occupancy profiles are enumerated (2,099). The complete exact tail DFS excludes the 244 profiles with uncovered mass 44,45,46 (respectively 188,49,7). There are zero compatible local completions. Since the heavy mass is 28 and the 15 covered fibers have size at most two, the uncovered mass must be 42 or 43. The covered total is therefore exactly 30 or 29. Root replay completed; counts and source archived. Mass42 and mass43 are being investigated, not yet excluded at this checkpoint. The mass42 source performs full extension search and only claims exclusion after final complete output, not time caps.
