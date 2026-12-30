@@ -1,0 +1,6 @@
+R6 aggregate occupancy signatures 11 distinct A3,A4 11 hull [(2953, 674), (2954, 675), (2958, 683), (2960, 689)]
+global inequality 1 -1 A3,A4 <= 48/47 R + 106825/47 violation -26833.71949024749
+global inequality 2 -1 A3,A4 <= 3 R + 5215 violation 169.29818444112715
+global inequality 3 -1 A3,A4 <= 6 R + 8155 violation 417.6583977279916
+global inequality -15 7 A3,A4 <= -5 R + -39547 violation -50433.102653116184
+RESULT (4, 2249) violated 2

@@ -1,0 +1,20 @@
+pair 1 event 0 cond R2 12.000000000005976 new rows 0 all cuts 1 sec 0.49
+pair 1 event 1 cond R2 11.999999999917236 new rows 0 all cuts 2 sec 0.7
+pair 2 event 0 cond R2 12.000000000005976 new rows 0 all cuts 2 sec 1.15
+pair 2 event 1 cond R2 11.999999999917236 new rows 0 all cuts 2 sec 1.34
+pair 3 event 0 cond R2 11.313948261251978 new rows 0 all cuts 3 sec 1.98
+pair 3 event 1 cond R2 26.571049965753662 new rows 0 all cuts 4 sec 2.29
+pair 3 event 2 cond R2 -210.13203514240342 new rows 13 all cuts 18 sec 2.41
+pair 4 event 0 cond R2 12.042017100097002 new rows 0 all cuts 19 sec 3.02
+pair 4 event 1 cond R2 11.11935857511872 new rows 0 all cuts 20 sec 3.24
+pair 4 event 2 cond R2 28.8750860583414 new rows 4 all cuts 25 sec 3.33
+pair 5 event 0 cond R2 12.04241898807476 new rows 0 all cuts 26 sec 3.83
+pair 5 event 1 cond R2 11.12096992575991 new rows 1 all cuts 28 sec 4.04
+pair 5 event 2 cond R2 33.51793749941956 new rows 6 all cuts 35 sec 4.12
+pair 6 event 0 cond R2 12.30281126578273 new rows 0 all cuts 36 sec 4.65
+pair 6 event 1 cond R2 5.667440481975116 new rows 1 all cuts 38 sec 4.9
+pair 6 event 2 cond R2 138.76507983963108 new rows 1 all cuts 40 sec 5.0
+pair 7 event 0 cond R2 12.0354992001342 new rows 0 all cuts 41 sec 5.5
+pair 7 event 1 cond R2 11.256282103876796 new rows 0 all cuts 42 sec 5.71
+pair 7 event 2 cond R2 26.368041976195332 new rows 0 all cuts 43 sec 5.82
+RESULT (43, 2249) violated 32 checks 2033

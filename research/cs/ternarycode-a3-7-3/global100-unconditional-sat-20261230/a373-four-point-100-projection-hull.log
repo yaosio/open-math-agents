@@ -1,0 +1,13 @@
+exact real99 projection cost moments PASS
+projection cost min eigen -2318.9766482622495 raw intersection moment [1428.4209751452506, -3159.3374310826925, -11484.330333463644, -42931.10080139887]
+global abstract projection hull [-12, -8, -5, 0] alpha 120/13 beta -5880/13 violation 1742170.4734177445
+global abstract projection hull [-9, -5, -5, 0] alpha 90/13 beta -4410/13 violation 1825512.6654260708
+global abstract projection hull [1, 1, 1, 0] alpha 19/13 beta -294/13 violation 1624727.2886578038
+global abstract projection hull [9, 5, 0, 0] alpha 279/13 beta -7938/13 violation 1903593.400884735
+global abstract projection hull [0, -1, 0, 0] alpha 0 beta 0 violation 87.75937308564127
+global abstract projection hull [-1, 0, 0, 0] alpha 0 beta 0 violation -39.67836042069717
+global abstract projection hull [3, 2, 3, 0] alpha 63/13 beta -1176/13 violation 3324946.5141720795
+global abstract projection hull [0, 0, -1, 0] alpha 0 beta 0 violation 319.0091759295482
+global abstract projection hull [3, 2, 1, 0] alpha 87/13 beta -2352/13 violation 7137190.184141278
+exact projection hull facets 9
+RESULT (81, 2249) violated 80

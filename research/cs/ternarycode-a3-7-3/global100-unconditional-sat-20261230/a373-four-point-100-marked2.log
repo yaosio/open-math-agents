@@ -1,0 +1,4 @@
+marked axis exact real99 PASS 2 features 21
+min PSD eigen -0.01767330469092066
+Delsarte forms 109 negative products 976
+RESULT (386, 2249) max abs coeff 3147197276160

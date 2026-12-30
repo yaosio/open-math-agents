@@ -1,0 +1,21 @@
+moments 4 280812 1235801
+moments 3 331814 1487962
+moments 2 359747 1679608
+moments 1 367382 1749636
+global clean/dirty owner clauses 491756 2952873
+global shared cost squares + histogram constraints 588669 3378046
+maximal pair axis 0 588669 3382420
+maximal pair axis 1 588669 3386794
+maximal pair axis 2 588669 3391168
+maximal pair axis 3 588669 3395542
+maximal pair axis 4 588669 3399916
+maximal pair axis 5 588669 3404290
+maximal pair axis 6 588669 3408664
+switching axis 0 606441 3475561
+switching axis 1 624213 3542458
+switching axis 2 641985 3609355
+switching axis 3 659757 3676252
+switching axis 4 677529 3743149
+switching axis 5 695301 3810046
+switching axis 6 713073 3876943
+exact prefix and full variable/clause counts match 713073 3876943
