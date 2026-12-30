@@ -1,0 +1,150 @@
+"""Reuse four-coordinate cell occupancy all the way down to 3/2/1-coordinate
+marginals, obtaining exact B_k=sum binom(cell occupancy,2) and full E3..E7.
+Append Delsarte and new unconditional Fourier gap, plus optional low-degree
+population conditions. Existing master variable IDs preserved.
+"""
+import sys,shutil
+from itertools import product,combinations
+from collections import defaultdict
+from math import comb
+from cnf_counter import CNF
+from binary_count import full,xor2,and2,ge,le
+base,yfile,out=sys.argv[1:4];low='--low' in sys.argv
+with open(base) as f:_,_,nv,nc=f.readline().split()
+nv,nc=int(nv),int(nc);C=CNF(nv);Y=[list(map(int,l.split())) for l in open(yfile)];assert len(Y)==729 and all(len(y)==3 for y in Y) and len({v for y in Y for v in y})==2187 and all(1<=v<=nv for y in Y for v in y);assert "--projected-max-roots" not in sys.argv or (low and "--all-root-degrees" in sys.argv);X=list(range(1,730));F=list(product(range(3),repeat=6))
+def wsum(terms):
+ # terms=(literal, positive integer weight), carry-save by bit position
+ B=[[]]
+ for x,w in terms:
+  assert w>=0
+  i=0
+  while w:
+   if i>=len(B):B.append([])
+   if w&1:B[i].append(x)
+   w>>=1;i+=1
+ i=0
+ while i<len(B):
+  while len(B[i])>2:
+   a,b,c=B[i][-3:];B[i][-3:]=[];s,z=full(C,a,b,c);B[i].append(s)
+   if i+1==len(B):B.append([])
+   B[i+1].append(z)
+  i+=1
+ out=[];carry=None
+ for row in B:
+  rr=list(row)+([carry] if carry is not None else [])
+  if len(rr)==3:s,carry=full(C,*rr)
+  elif len(rr)==2:s=xor2(C,*rr);carry=and2(C,*rr)
+  elif len(rr)==1:s=rr[0];carry=None
+  else:s=-C.true;carry=None
+  out.append(s)
+ if carry is not None:out.append(carry)
+ return out
+occ={};B={};terms=[]
+for coords in combinations(range(7),4):
+ group=defaultdict(list)
+ if 6 not in coords:
+  for i,p in enumerate(F):group[tuple(p[j] for j in coords)].append(X[i])
+ else:
+  for i,p in enumerate(F):
+   for c in range(3):group[tuple(p[j] for j in coords if j!=6)+(c,)].append(Y[i][c])
+ for key,q in group.items():
+  u=[C.count(q,j) for j in range(1,4)];occ[coords,key]=u;terms.extend((v,k) for k,v in enumerate(u) if k)
+B[4]=wsum(terms);print('B4 cells',len(occ),'new vars',C.n-nv,'clauses',len(C.C),flush=True)
+# Exact hierarchy. Each projected cell splits into 3 disjoint finer cells.
+for k in (3,2,1):
+ terms=[];ncell=0;cap={3:9,2:18,1:38}[k]
+ for coords in combinations(range(7),k):
+  d=next(j for j in range(7) if j not in coords);cc=tuple(sorted(coords+(d,)));i=cc.index(d)
+  for key in product(range(3),repeat=k):
+   parts=[occ[cc,key[:i]+(v,)+key[i:]] for v in range(3)];u=C.merge_unary(C.merge_unary(parts[0],parts[1],cap),parts[2],cap);occ[coords,key]=u;ncell+=1;terms.extend((v,t) for t,v in enumerate(u) if t)
+ B[k]=wsum(terms);print('B'+str(k),'cells',ncell,'new vars',C.n-nv,'clauses',len(C.C),flush=True)
+# Linear expressions [constant,B1,B2,B3,B4].
+E={3:[0,0,0,0,1],4:[0,0,0,1,-4],5:[0,0,1,-3,6],6:[0,1,-2,3,-4],7:[4950,-1,1,-1,1]}
+def add(a,b):return [x+y for x,y in zip(a,b)]
+def mul(k,a):return [k*x for x in a]
+K=lambda k,d:sum((-1)**i*2**(k-i)*comb(d,i)*comb(7-d,k-i) for i in range(k+1))
+S={}
+for k in range(1,8):
+ s=[99*K(k,0),0,0,0,0]
+ for d in range(3,8):s=add(s,mul(2*K(k,d),E[d]))
+ S[k]=s
+cache={}
+def expression(a):
+ key=tuple(a)
+ if key in cache:return cache[key]
+ c=a[0];terms=[]
+ for i,w in enumerate(a[1:],1):
+  if w<0:c+=w*((1<<len(B[i]))-1)
+  for j,v in enumerate(B[i]):
+   if w:terms.append((v if w>0 else -v,abs(w)<<j))
+ bits=wsum(terms);cache[key]=(bits,c);return bits,c
+def lower(a,k,guard=None):
+ bits,c=expression(a);start=len(C.C);bound=k-c
+ if bound>(1<<len(bits))-1:C.add(-C.true)
+ else:ge(C,bits,bound)
+ if guard is not None:
+  for j in range(start,len(C.C)):C.C[j]=(-guard,)+C.C[j]
+def upper(a,k,guard=None):
+ bits,c=expression(a);start=len(C.C);bound=k-c
+ if bound<0:C.add(-C.true)
+ else:le(C,bits,bound)
+ if guard is not None:
+  for j in range(start,len(C.C)):C.C[j]=(-guard,)+C.C[j]
+for d in range(3,8):lower(E[d],0)
+for d,l,h in ((4,1260,1752),(5,481,1411),(6,959,1770),(7,46,347)):lower(E[d],l);upper(E[d],h)
+lower(E[3],775);upper(E[3],800 if low else 1147)
+if low:
+ for d,l,h in ((4,1549,1752),(5,801,1181),(6,1112,1468),(7,190,308)):lower(E[d],l);upper(E[d],h)
+# Exact mixed moment bounds; select cuts not implied by the box + Delsarte.
+import json
+from pathlib import Path
+for kind in (["all","low"] if low else ["all"]):
+ for rec in json.loads(Path(f"../scratch-cache/hole-radial-joint-{kind}-selected.json").read_text()):
+  q=rec["direction"];a=[sum(q[i]*E[i+3][j] for i in range(5)) for j in range(5)]
+  lower(a,rec["bound"])
+# Published N(0,6,3)<=38 and N(1,6,3)<=74: each coordinate
+# symbol occurs 26..38 times. Sum of three square counts <=3416,
+# >=3334, attained at (26,36,38) and (33,33,34).
+for i in range(7):
+ for v in range(3):C.add(occ[(i,), (v,)][25])
+lower([0,1,0,0,0],11319);upper([0,1,0,0,0],11606)
+# Exact 7-coordinate marginal-type multiset envelope based on
+# N(2,5,3)<=54, single coordinate frequencies26..38, A3(5,3)<=18.
+# Every actual code has one of the enumerated B1 values; corresponding
+# B2 is between aggregated min/max over all possible 3x3 pair tables.
+env={}
+for line in Path("../scratch-cache/global-marginal-envelope54.txt").read_text().splitlines():
+ if line.startswith("bound "):
+  _,n,l,h=line.split();env[int(n)]=(int(l),int(h))
+for n in range(11319,11607):
+ bits,c=expression([0,1,0,0,0]);assert c==0
+ pattern=[v if n>>i&1 else -v for i,v in enumerate(bits)]
+ if n not in env:C.add(*[-v for v in pattern]);continue
+ z=C.var()
+ for v in pattern:C.add(-z,v)
+ C.add(z,*[-v for v in pattern])
+ l,h=env[n];lower([0,0,1,0,0],l,z);upper([0,0,1,0,0],h,z)
+for k in range(1,8):lower(S[k],0)
+lower(add(S[2],S[3]),180);lower([0,0,0,1,0],4830)
+flag=C.var();upper(S[6],0,flag);lower(S[6],576,-flag)
+print('full histogram + Fourier constraints extra vars',C.n-nv,'clauses',len(C.C),flush=True)
+if low and '--all-root-degrees' in sys.argv:
+ roots=[];coordslist=list(combinations(range(7),4))
+ for i,p in enumerate(F):
+  for c in range(3):
+   w=p+(c,);q=[]
+   for coords in coordslist:q.extend((v,1) for v in occ[coords,tuple(w[j] for j in coords)][1:])
+   bits=wsum(q);start=len(C.C);le(C,bits,16)
+   for j in range(start,len(C.C)):C.C[j]=(-Y[i][c],)+C.C[j]
+   z=C.var();roots.append(z);C.add(-z,Y[i][c]);start=len(C.C);ge(C,bits,16)
+   for j in range(start,len(C.C)):C.C[j]=(-z,)+C.C[j]
+ ge(C,wsum([(z,1) for z in roots]),50)
+ if '--projected-max-roots' in sys.argv:
+  max7=[]
+  for i,p in enumerate(F):
+   q=[(X[j],1) for j,u in enumerate(F) if sum(a!=b for a,b in zip(p,u))==2];bits=wsum(q);z=C.var();max7.append(z);C.add(-z,*roots[3*i:3*i+3]);start=len(C.C);ge(C,bits,7);le(C,bits,7)
+   for j in range(start,len(C.C)):C.C[j]=(-z,)+C.C[j]
+  ge(C,wsum([(z,1) for z in max7]),43)
+ print('shared local degree counts total extra vars',C.n-nv,'clauses',len(C.C),flush=True)
+with open(base) as a,open(out,'w') as b:a.readline();b.write(f'p cnf {C.n} {nc+len(C.C)}\n');shutil.copyfileobj(a,b);b.writelines(' '.join(map(str,c))+' 0\n' for c in C.C)
+print('wrote',out,C.n,nc+len(C.C),flush=True)
