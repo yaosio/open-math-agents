@@ -1,0 +1,36 @@
+core size 15 normalized new 5760 cumulative 5760
+core size 16 normalized new 6144 cumulative 11904
+core size 19 normalized new 7296 cumulative 19200
+core size 16 normalized new 6144 cumulative 25344
+core size 17 normalized new 3264 cumulative 28608
+core size 17 normalized new 6528 cumulative 35136
+core size 19 normalized new 7296 cumulative 42432
+core size 18 normalized new 6912 cumulative 49344
+core size 20 normalized new 7680 cumulative 57024
+core size 18 normalized new 6912 cumulative 63936
+core size 18 normalized new 6912 cumulative 70848
+core size 20 normalized new 3840 cumulative 74688
+core size 18 normalized new 6912 cumulative 81600
+core size 19 normalized new 7296 cumulative 88896
+core size 17 normalized new 6528 cumulative 95424
+core size 20 normalized new 7680 cumulative 103104
+core size 19 normalized new 7296 cumulative 110400
+core size 19 normalized new 7296 cumulative 117696
+added slice prefix 0 active slice tests 13951 candidate hits 45 word intersections 122078124
+added slice prefix 5 active slice tests 79898 candidate hits 383 word intersections 683233179
+added slice prefix 10 active slice tests 143275 candidate hits 611 word intersections 1224900702
+added slice prefix 15 active slice tests 209079 candidate hits 974 word intersections 1784532599
+added slice prefix 20 active slice tests 272566 candidate hits 1123 word intersections 2314763815
+added slice prefix 25 active slice tests 343056 candidate hits 1310 word intersections 2911248358
+added slice prefix 30 active slice tests 414580 candidate hits 1593 word intersections 3529794552
+added slice prefix 35 active slice tests 491475 candidate hits 1998 word intersections 4182688631
+added slice prefix 40 active slice tests 550703 candidate hits 2185 word intersections 4690174780
+added slice prefix 45 active slice tests 618552 candidate hits 2413 word intersections 5281345721
+added slice prefix 50 active slice tests 680904 candidate hits 2573 word intersections 5812691144
+added slice prefix 55 active slice tests 753860 candidate hits 2937 word intersections 6442919586
+added slice prefix 60 active slice tests 818217 candidate hits 3239 word intersections 6994274495
+added slice prefix 65 active slice tests 890997 candidate hits 3538 word intersections 7623286928
+added slice prefix 70 active slice tests 956021 candidate hits 3913 word intersections 8175333344
+added slice prefix 75 active slice tests 1020741 candidate hits 4179 word intersections 8728238180
+added slice prefix 80 active slice tests 1070412 candidate hits 4338 word intersections 9149983383
+END candidates 215635 hits 4338 survivors 211297 active slice tests 1070412 work 9149983383

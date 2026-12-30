@@ -1,0 +1,5 @@
+tests 50000 survivors 50000
+tests 100000 survivors 100000
+tests 150000 survivors 150000
+tests 200000 survivors 199997
+END tests 215638 rule counts 215635 0 0 0 0 0 0 0 0 0 0 0 0 3 0

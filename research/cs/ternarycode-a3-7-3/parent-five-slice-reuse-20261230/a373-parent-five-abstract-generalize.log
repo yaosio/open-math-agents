@@ -1,0 +1,8 @@
+pattern 0 vertices 15 -> 15 edges 59 -> 48 E1 18 -> 18
+pattern 1 vertices 16 -> 16 edges 65 -> 53 E1 19 -> 19
+pattern 2 vertices 16 -> 16 edges 66 -> 57 E1 18 -> 18
+pattern 3 vertices 17 -> 17 edges 75 -> 67 E1 19 -> 19
+pattern 4 vertices 17 -> 17 edges 75 -> 69 E1 19 -> 19
+pattern 5 vertices 17 -> 17 edges 80 -> 72 E1 19 -> 19
+pattern 6 vertices 19 -> 19 edges 79 -> 51 E1 28 -> 25
+pattern 7 vertices 19 -> 19 edges 83 -> 57 E1 27 -> 25

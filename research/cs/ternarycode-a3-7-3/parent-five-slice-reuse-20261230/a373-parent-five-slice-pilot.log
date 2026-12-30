@@ -1,0 +1,22 @@
+tests 10000 unique slices 46559 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 20000 unique slices 93127 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 30000 unique slices 119617 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 40000 unique slices 141678 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 50000 unique slices 157243 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 60000 unique slices 175154 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 70000 unique slices 190546 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 80000 unique slices 202342 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 90000 unique slices 215151 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 100000 unique slices 222107 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 110000 unique slices 229187 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 120000 unique slices 235809 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 130000 unique slices 240913 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 140000 unique slices 246488 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 150000 unique slices 251865 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 160000 unique slices 266592 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 170000 unique slices 305728 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 180000 unique slices 342244 sat 527 unsat 169 unknown 1304 excluded candidates 111 cap 0
+tests 190000 unique slices 378445 sat 527 unsat 169 unknown 1304 excluded candidates 114 cap 0
+tests 200000 unique slices 420277 sat 527 unsat 169 unknown 1304 excluded candidates 114 cap 0
+tests 210000 unique slices 465568 sat 527 unsat 169 unknown 1304 excluded candidates 114 cap 0
+END tests 215635 unique slices 490657 sat 527 unsat 169 unknown 1304 excluded candidates 114 cap 0
