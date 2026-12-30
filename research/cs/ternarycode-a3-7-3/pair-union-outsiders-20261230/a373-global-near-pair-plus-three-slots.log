@@ -1,0 +1,13 @@
+case 0 parents 4 17 cap 99 slots 4851 pre 1181936 after 1463 directed edges 90 no triple
+case 1 parents 4 20 cap 99 slots 4851 pre 1182592 after 1356 directed edges 62 no triple
+case 2 parents 4 17 cap 99 slots 4851 pre 1307524 after 1169 directed edges 68 no triple
+case 3 parents 2 4 cap 99 slots 4851 pre 1197421 after 1650 directed edges 104 no triple
+case 4 parents 2 4 cap 99 slots 4851 pre 1319252 after 1939 directed edges 126 no triple
+case 5 parents 4 20 cap 99 slots 4851 pre 1284135 after 967 directed edges 38 no triple
+case 6 parents 4 14 cap 99 slots 4851 pre 1192177 after 1492 directed edges 104 no triple
+case 7 parents 6 21 cap 99 slots 4851 pre 1020875 after 1267 directed edges 94 no triple
+case 8 parents 6 9 cap 99 slots 4851 pre 1156770 after 1360 directed edges 100 no triple
+case 9 parents 4 17 cap 99 slots 4851 pre 1414498 after 1169 directed edges 66 no triple
+case 10 parents 8 18 cap 99 slots 4851 pre 1022908 after 1051 directed edges 60 no triple
+case 11 parents 8 18 cap 99 slots 4851 pre 1015922 after 762 directed edges 28 no triple
+END slots 58212 pre 14296010 after 15645 directed edges 940 sec 2.98661
