@@ -1,0 +1,2 @@
+4fa1e45ed4dc33e77b61a8903f4ae0dcf4ed64a655d7c4c3c71a08c272e00c70  scratch-cache/order12-hardpool315-slice-strengthened.cnf
+7fd058f28807646353767d074b8bbecab71654949e3dad43d04b050901c1e131  scratch-cache/order12-hardpool315-slice-strengthened.drat
