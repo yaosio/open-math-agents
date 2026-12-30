@@ -1,0 +1,13 @@
+dual 0 original 5 limit 6 nodes 127 cap False masks 1 global 1
+dual 1 original 5 limit 6 nodes 210 cap False masks 1 global 2
+dual 2 original 4 limit 5 nodes 98 cap False masks 1 global 3
+dual 3 original 6 limit 7 nodes 235 cap False masks 1 global 4
+dual 4 original 5 limit 6 nodes 131 cap False masks 1 global 5
+dual 5 original 5 limit 6 nodes 358 cap False masks 1 global 6
+dual 6 original 4 limit 5 nodes 66 cap False masks 1 global 7
+dual 7 original 4 limit 5 nodes 100 cap False masks 1 global 8
+dual 8 original 4 limit 5 nodes 65 cap False masks 1 global 9
+dual 9 original 5 limit 6 nodes 87 cap False masks 1 global 10
+dual 10 original 5 limit 6 nodes 117 cap False masks 1 global 11
+dual 11 original 5 limit 6 nodes 114 cap False masks 1 global 12
+END 12 sizes {4: 4, 5: 7, 6: 1}
