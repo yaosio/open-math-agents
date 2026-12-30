@@ -1,0 +1,3 @@
+1 tail candidates 20 max pairs per triple count [(0, 10), (1, 8), (2, 7), (3, 5), (4, 4)] states 15509
+2 tail candidates 13 max pairs per triple count [(0, 6), (1, 3), (2, 0)] states 261
+3 tail candidates 6 max pairs per triple count [(0, 2), (1, 1), (2, 0)] states 21
