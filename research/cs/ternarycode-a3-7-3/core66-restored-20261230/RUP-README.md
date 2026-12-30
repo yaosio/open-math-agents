@@ -1,0 +1,1 @@
+Append decompressed high-hierarchy-seventh-rup.cnf.gz (5529 pure word clauses) to the prior archived high-global-sixth-combined-rup.cnf (184460). Combined total 189989. Independent forward drat-trim replay reported DERIVATION in 23.374 seconds against high-zdd-hierarchical-moments-1238.cnf. This is reusable learned information from a capped run, not a refutation.
