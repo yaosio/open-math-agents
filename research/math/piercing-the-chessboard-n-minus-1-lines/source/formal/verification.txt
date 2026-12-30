@@ -1,0 +1,23 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+0df444a360eaa60ab8c11dca51a86af692955474
+--- IntegerDeterminant.lean ---
+8261e54489216597799995203d94c4316d9179e70437a2c15e9c0a2f2a5893eb
+'ChessboardInt.h2_triangle_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChessboardInt.h2_opposed_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChessboardInt.ordered_det_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 time_ms=5776
+--- MonotoneTurn.lean ---
+5f986c6c8287f905b2c9b229248001c87a58c6d22e2c92099135ca1a4989bb41
+'ChessboardHelper.rise_and_fall_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChessboardHelper.mediant_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChessboardHelper.mediant_in_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChessboardHelper.monotone_turn_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 time_ms=7595
+--- MixedPairs.lean ---
+3749b6e731ed5aa30b1e19a79cc2072413eaf1ede78cee69d1dcac6ce623fa97
+'ChessboardMixed.mixed_vector_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChessboardMixed.cross_rectangle' does not depend on any axioms
+'ChessboardMixed.rectangle_thin_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChessboardMixed.no_bad_mixed_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 time_ms=13611
