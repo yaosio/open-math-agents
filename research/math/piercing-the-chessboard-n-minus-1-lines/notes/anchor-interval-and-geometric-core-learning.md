@@ -1,0 +1,29 @@
+# Anchor intervals, geometric core learning, and a scalable seven-cell obstruction
+
+December 30, 2026. Partial research on the lower bound n-1. No proof of the unrestricted conjecture.
+
+## Exact geometry and color domains
+
+For descending lines use a positive normal normalized to sum one. A strip is given by strict linear inequalities in its normal and intercept. The feasible parameter set for any fixed cell set is convex. For coordinatewise p <= q <= r, if a strip can incorporate p and another strip can incorporate r while retaining the same fixed cell set, a convex interpolation incorporates q. Indeed, if either endpoint strip already contains q we are done; otherwise their scores minus intercept at q lie on opposite sides and interpolation places q in the open strip. This proves that each opposite-slope color has an interval of possible anchors along a monotone reference chain. The theorem holds over any linear ordered field and in arbitrary finite dimension. Kernel-checked source/formal/AnchorInterval.lean, standard axioms only.
+
+Use a longest strict increasing chain of unpierced cells as distinct anchors for descending colors. Constrain assignments by strictly comparable pairs, thin rectangles, and the exact determinant obstruction from HellySharp. Extra unanchored colors remain available if the chain is shorter than the color budget. Exact pair domains already exclude a genuine n=19,k=6 ascending-trace family leaving 177 unpierced cells; chain height 10 versus 11 available descending lines. This is a counterexample to sufficiency of a chain-height-only criterion, not to the conjecture. Reference pair CNF: 147565 clauses, 1947 variables, UNSAT. Trimmed 1875-clause CNF, 617 proof lemmas, independently replayed in 0.351 s. The input point/mask data and trimmed proof are in source/data/reference-n19-k6.
+
+## Two-stage exact core learning
+
+Select k ascending maximal traces, enforcing uncovered-cell chain reachability and necessary diagonal/subboard coverage. For each candidate, solve the exact residual descending coloring with reference anchors and comparable pairs/forbidden triples. Unsatisfiable assumption core becomes a disjunction requiring at least one of its cells to be pierced by ascending lines. This remains valid for all future ascending selections with the same budget, regardless of their reference chain. The n19,k6 pilot produced 16 such cuts; all 16 separately reconstructed and verified using CaDiCaL and DRAT-trim (3.25 s total replay). The pilot reached its time cap, so it did NOT rule out this branch. Sources cover_cegar.py and verify_cegar_cores.py; source/data/cegar-n19-k6 has input cuts, exact CNFs, DRATs, results.
+
+Strictly SW-to-NE separated groups cannot share descending strips. Their required cover numbers add; therefore weighted chains of small obstructions give a stronger lower bound than chain height. If a chain of groups exhausts the color budget, every color must hit a group and can only hit one group. Exact weighted anchor CNF for the example had 57435 clauses compared with 147565 for pair anchors; proof verified, but not faster to solve. The weighted chain detects 11 required colors in the 177-point example, where ordinary chain height is only 10. This is not a general sufficiency theorem.
+
+## Seven-point obstruction, arbitrary axis scaling
+
+In integer coordinates take A0=(0,2b), A1=(2a,3b), A2=(3a,4b); B0=(a,0), B1=(4a,0), B2=(5a,b), B3=(6a,2b), where a,b are positive integers. A's form a strict increasing chain and use three distinct descending colors. B0 is comparable to A1 and A2, hence if only three colors exist B0 must share A0. The determinant magnitude of the triple (B0,A0,B1) is 6ab >= 4a+2b, the largest L1 edge distance. Thus B0 and B1 cannot share its color. Every other pair among the four B's is strictly comparable. Consequently four different descending colors are needed, contradiction. Translations, transpose and simultaneous reversal also work. This is a pattern usable on any board that fits it, not a finite size computation.
+
+Kernel checked source/formal/SevenPointCore.lean (scaled_seven_impossible, anchored_seven), only standard axioms. Its global color axioms are necessary within this seven-point set; the abstract anchored_seven result makes the exact finite dependence explicit. Two of the 16 learned cores contain a 13-point subset requiring seven descending lines; removing redundant cells isolates the seven-point obstruction plus three strictly separated singletons. Independent exact local transversal DP confirmed those cover numbers.
+
+## Different global attacks and limitations
+
+rank_duration_automata.py enumerates complete generic event trajectories with capped dwell times. For each sloped strip, event ranks follow T+aK+b, with integer bounded a and half-integer b. For bounded K, partition the rational phase domain by all event coincidences; for large K, distinct a groups separate by at least the cap. W6,C8 has 4086 full profiles (independent exact enumeration agrees), NFA 75613 nodes and 81091 edges. The attempted all-length k3 forward expansion ran out of memory, leaving no conclusion; a bigger cap alone is unlikely to fix this.
+
+diagonal_moment_constraints.py derives convex top-k sums, concave bottom-k sums, and a quadratic second moment of affine positions with Gram PSD. Snapped positions differ from real line coordinates by <1 in generic saturated sections; missing cells use bounded extremal fills. Necessary constraints alone are feasible on the n19 k6 survivor; therefore not sufficient. See the script for exact model and tests.
+
+Promising next step: lift the scaled seven-cell and other verified cores into a weighted chain / lazy global separator over all ascending trace selections, using generic geometric invariance rather than enumerating every board independently. No unrestricted conclusion. 
