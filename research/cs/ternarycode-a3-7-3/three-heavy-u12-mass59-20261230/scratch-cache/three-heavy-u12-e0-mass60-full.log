@@ -1,0 +1,9 @@
+1 norm 1 roots 1 nodes 4 matches 0 extension nodes 0 pilotnodes 0
+2 norm 1 roots 1 nodes 1052 matches 1 extension nodes 21 pilotnodes 0
+3 norm 1 roots 5 nodes 55110 matches 4 extension nodes 8 pilotnodes 32000
+4 norm 1 roots 1 nodes 664 matches 0 extension nodes 0 pilotnodes 0
+5 norm 1 roots 1 nodes 2404 matches 1 extension nodes 21 pilotnodes 0
+6 norm 1 roots 1 nodes 6477 matches 0 extension nodes 0 pilotnodes 0
+7 norm 1 roots 1 nodes 4511 matches 0 extension nodes 0 pilotnodes 0
+8 norm 0 roots 59 nodes 210793 matches 0 extension nodes 0 pilotnodes 240000
+TOTAL 8 nonunique-root 1 nodes 281015 matches 6
