@@ -1,0 +1,1 @@
+{"budget": 10, "raw": 2087, "initial": 2087, "kernel": 1031, "initial_edges": 1250221, "pruned_edges": 1013650, "final_edges": 222897, "rounds": 12, "nv": 20997, "nc": 391693, "status": 20, "verified": false, "solve_sec": 54.35311438200006, "cnf_sha256": "e42cea3984078829970db9db4527106db090201838a8ae1b0c22de7ea8dcf0e1"}

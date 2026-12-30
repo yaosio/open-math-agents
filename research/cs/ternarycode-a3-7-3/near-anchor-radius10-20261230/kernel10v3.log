@@ -1,0 +1,17 @@
+round 1 removed vertices 9 removed edges 959455 live 2078
+round 2 removed vertices 398 removed edges 39641 live 1680
+round 3 removed vertices 424 removed edges 9295 live 1256
+round 4 removed vertices 133 removed edges 3335 live 1123
+round 5 removed vertices 52 removed edges 1345 live 1071
+round 6 removed vertices 25 removed edges 463 live 1046
+round 7 removed vertices 11 removed edges 207 live 1035
+round 8 removed vertices 4 removed edges 121 live 1031
+round 9 removed vertices 2 removed edges 62 live 1029
+round 10 removed vertices 0 removed edges 19 live 1029
+round 11 removed vertices 1 removed edges 0 live 1028
+round 12 removed vertices 0 removed edges 0 live 1028
+FINAL raw 2087 after individual 2087 live 1028 initial edges 1250221 forbidden by edge closure 1013943 surviving edges 222409 clique tests 151407 clique prunes 537 clique caps 0 clique nodes 1212788
+
+real	0m15.350s
+user	0m15.325s
+sys	0m0.018s
