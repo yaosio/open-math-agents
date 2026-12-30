@@ -1,0 +1,18 @@
+verified 28 bound 99.700873 deficient 1321
+verified 26 bound 99.676581 deficient 1323
+verified 28 bound 99.589135 deficient 1358
+verified 28 bound 99.509049 deficient 1325
+verified 28 bound 99.89085 deficient 1326
+verified 27 bound 99.728952 deficient 1325
+ALL PASS scratch-cache/global-tetra-anticode-new-corpus.json 6
+verified 28 bound 99.700873 deficient 1321
+verified 26 bound 99.676581 deficient 1323
+ALL PASS scratch-cache/global-oddcycle-anticode-new-corpus.json 2
+verified SEQUENTIAL core 25 exclusions 19 final bound 99.898528
+verified SEQUENTIAL core 26 exclusions 18 final bound 99.728954
+verified SEQUENTIAL core 27 exclusions 15 final bound 99.700874
+ALL PASS scratch-cache/global-tetra-sequential-deficit-cuts.json 3
+verified BRANCH core 25 children 22
+verified BRANCH core 26 children 19
+verified BRANCH core 27 children 15
+ALL PASS scratch-cache/global-tetra-deficit-branch-cuts.json 3

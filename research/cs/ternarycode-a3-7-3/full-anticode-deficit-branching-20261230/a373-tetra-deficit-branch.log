@@ -1,0 +1,13 @@
+TRY 1 25 delete 1312 branches 21
+DONE 1 1312 closed 14 open [745, 1078, 1297, 1306, 1338, 1394, 2038]
+TRY 1 25 delete 32 branches 22
+DONE 1 32 closed 22 open []
+NEW FORBIDDEN CORE 1 25
+TRY 5 26 delete 880 branches 18
+DONE 5 880 closed 17 open [1852]
+TRY 5 26 delete 832 branches 19
+DONE 5 832 closed 19 open []
+NEW FORBIDDEN CORE 5 26
+TRY 0 27 delete 1837 branches 15
+DONE 0 1837 closed 15 open []
+NEW FORBIDDEN CORE 0 27

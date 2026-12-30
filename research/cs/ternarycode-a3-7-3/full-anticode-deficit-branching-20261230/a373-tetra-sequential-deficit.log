@@ -1,0 +1,9 @@
+TRY 1 25 delete 1312 branches 21
+ROUND 0 excluded 19 remaining [745, 1297] parent LP 99.89835159046233
+NEW SEQUENTIAL FORBIDDEN CORE 1 25
+TRY 5 26 delete 880 branches 18
+ROUND 0 excluded 18 remaining [] parent LP 99.7288054486242
+NEW SEQUENTIAL FORBIDDEN CORE 5 26
+TRY 0 27 delete 1837 branches 15
+ROUND 0 excluded 15 remaining [] parent LP 99.7007182449693
+NEW SEQUENTIAL FORBIDDEN CORE 0 27

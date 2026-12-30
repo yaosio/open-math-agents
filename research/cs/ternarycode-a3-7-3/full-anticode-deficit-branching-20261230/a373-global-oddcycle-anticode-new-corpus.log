@@ -1,0 +1,4 @@
+seed 0 28 result True
+FINAL 0 28 bound 99.700873 cycles 0 tests 29
+seed 1 26 result True
+FINAL 1 26 bound 99.676581 cycles 0 tests 27
