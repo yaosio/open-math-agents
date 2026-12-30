@@ -1,0 +1,6 @@
+262 EXCLUDED NESTED need 37 base cap 42 coord (1,) slices [14, 14, 14] anchors 3384 nodes 944624
+279 OPEN need 40 best 45 partition ((1,), [15, 15, 15]) nodes 905813
+315 OPEN need 37 best 39 partition ((1,), [13, 13, 13]) nodes 293633
+363 OPEN need 37 best 39 partition ((1,), [13, 13, 13]) nodes 211919
+367 OPEN need 40 best 42 partition ((1,), [14, 14, 14]) nodes 299795
+372 OPEN need 40 best 42 partition ((1,), [14, 14, 14]) nodes 400864

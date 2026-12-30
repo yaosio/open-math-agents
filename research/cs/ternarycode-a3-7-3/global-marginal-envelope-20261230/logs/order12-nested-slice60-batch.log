@@ -1,0 +1,70 @@
+200 EXCLUDED NESTED need 40 base cap 42 coord (1,) slices [14, 14, 14] anchors 384 nodes 259545
+207 EXCLUDED NESTED need 37 base cap 42 coord (1,) slices [14, 14, 14] anchors 1200 nodes 152216
+208 EXCLUDED NESTED need 40 base cap 42 coord (1,) slices [14, 14, 14] anchors 96 nodes 37983
+210 EXCLUDED NESTED need 40 base cap 42 coord (1,) slices [14, 14, 14] anchors 48 nodes 40352
+214 EXCLUDED NESTED need 37 base cap 42 coord (1,) slices [14, 14, 14] anchors 14424 nodes 1656042
+216 EXCLUDED NESTED need 37 base cap 39 coord (2,) slices [13, 13, 13] anchors 822 nodes 279264
+219 EXCLUDED NESTED need 40 base cap 42 coord (1,) slices [14, 14, 14] anchors 384 nodes 177269
+221 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 41288
+223 EXCLUDED NESTED need 40 base cap 42 coord (1,) slices [14, 14, 14] anchors 1044 nodes 216545
+235 EXCLUDED NESTED need 40 base cap 42 coord (1,) slices [14, 14, 14] anchors 192 nodes 66589
+237 EXCLUDED NESTED need 40 base cap 42 coord (1,) slices [14, 14, 14] anchors 192 nodes 62303
+243 EXCLUDED NESTED need 40 base cap 42 coord (1,) slices [14, 14, 14] anchors 168 nodes 62395
+247 EXCLUDED NESTED need 40 base cap 42 coord (1,) slices [14, 14, 14] anchors 2916 nodes 473945
+262 OPEN need 37 best 42 partition ((1,), [14, 14, 14]) nodes 1266688
+264 EXCLUDED NESTED need 40 base cap 42 coord (1,) slices [14, 14, 14] anchors 12 nodes 48891
+267 EXCLUDED NESTED need 40 base cap 42 coord (1,) slices [14, 14, 14] anchors 444 nodes 162691
+270 EXCLUDED NESTED need 37 base cap 39 coord (2,) slices [13, 13, 13] anchors 72 nodes 76930
+271 EXCLUDED NESTED need 40 base cap 42 coord (1,) slices [14, 14, 14] anchors 228 nodes 97033
+279 OPEN need 40 best 45 partition ((1,), [15, 15, 15]) nodes 1253376
+280 EXCLUDED NESTED need 37 base cap 39 coord (1,) slices [13, 13, 13] anchors 12 nodes 20588
+283 EXCLUDED NESTED need 40 base cap 42 coord (2,) slices [14, 14, 14] anchors 324 nodes 308230
+291 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 2334
+292 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 218
+296 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 4690
+297 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 3873
+298 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 4444
+299 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 220
+300 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 3241
+301 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 3134
+302 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 295
+304 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 4373
+305 EXCLUDED need 37 cap 33 coord (1,) slices [11, 11, 11] nodes 1206
+307 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 10171
+309 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 245
+310 EXCLUDED need 37 cap 36 coord (4,) slices [12, 12, 12] nodes 22407
+312 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 3538
+313 EXCLUDED need 40 cap 36 coord (1,) slices [12, 12, 12] nodes 1627
+314 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 5622
+315 OPEN need 37 best 39 partition ((1,), [13, 13, 13]) nodes 976896
+317 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 5725
+324 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 12059
+326 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 4549
+327 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 3389
+328 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 220
+329 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 174
+330 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 295
+332 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 2912
+333 EXCLUDED need 40 cap 36 coord (1,) slices [12, 12, 12] nodes 1685
+343 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 2416
+344 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 2144
+345 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 976
+346 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 2251
+348 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 130
+356 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 171
+357 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 1620
+358 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 1620
+359 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 156
+360 EXCLUDED need 37 cap 33 coord (1,) slices [11, 11, 11] nodes 786
+362 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 196
+363 OPEN need 37 best 39 partition ((1,), [13, 13, 13]) nodes 714752
+364 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 24474
+365 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 2580
+366 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 178
+367 OPEN need 40 best 42 partition ((1,), [14, 14, 14]) nodes 952320
+368 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 3711
+369 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 2211
+370 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 400
+372 OPEN need 40 best 42 partition ((1,), [14, 14, 14]) nodes 1087488
+373 EXCLUDED need 37 cap 36 coord (1,) slices [12, 12, 12] nodes 2124
+376 EXCLUDED need 40 cap 39 coord (1,) slices [13, 13, 13] nodes 138
