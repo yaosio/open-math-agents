@@ -1,0 +1,7 @@
+heavy>=5 all excluded by capacity bound [(5, 0, 54), (5, 2, 648), (5, 3, 648), (5, 4, 972), (6, 1, 108)]
+bad3 36 bad4 1728 good4 1350
+good4 orbits 4 sizes [648, 54, 324, 324]
+orbit 648 U 8 assignments 3039 surviving 2299 example ((1, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 1), 1) heavy [(0, 0, 2), (0, 1, 1), (0, 2, 0), (1, 0, 0)]
+orbit 54 U 7 assignments 36 surviving 8 example ((0, 0, 0, 0), (1, 0, 0, 0, 0, 0, 1), 2) heavy [(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 0)]
+orbit 324 U 7 assignments 36 surviving 7 example ((0, 0, 0, 0), (1, 0, 0, 0, 0, 0, 1), 2) heavy [(0, 0, 2), (0, 1, 1), (1, 0, 1), (1, 1, 0)]
+orbit 324 U 7 assignments 36 surviving 19 example ((0, 0, 0, 0), (1, 1, 0, 0, 0, 0, 0), 2) heavy [(0, 0, 2), (0, 2, 0), (1, 0, 1), (1, 1, 0)]
