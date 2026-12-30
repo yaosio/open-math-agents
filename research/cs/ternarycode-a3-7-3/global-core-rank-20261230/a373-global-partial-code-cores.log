@@ -1,0 +1,98 @@
+core 0 initial 61
+initial {'size': 61, 'pool': 72, 'need': 39, 'greedy_color': 38, 'nv': 1399, 'nc': 5508, 'status': 20, 'sec': 0.07122309198894072, 'verified': True, 'cnf_sha256': '67d86da8ae5175e2af6f3e8ed6874beb6d0e7667698cdffa20b4904317f471b0', 'compressed_proof_sha256': 'bb2a0cfe874da8d037e1f64fa63a9fc69cf11e5a72cca84ea670959572a9a119'}
+core 0 shrank 60 pool 75
+core 0 shrank 59 pool 78
+core 0 shrank 58 pool 85
+core 0 shrank 57 pool 100
+core 0 shrank 56 pool 103
+core 0 shrank 55 pool 108
+core 0 shrank 54 pool 112
+core 0 shrank 53 pool 119
+core 0 shrank 52 pool 126
+core 0 shrank 51 pool 131
+core 0 shrank 50 pool 138
+core 0 shrank 49 pool 151
+core 0 shrank 48 pool 169
+core 0 shrank 47 pool 171
+core 0 shrank 46 pool 184
+core 0 shrank 45 pool 190
+core 0 shrank 44 pool 203
+core 0 shrank 43 pool 214
+core 0 shrank 42 pool 223
+core 0 shrank 41 pool 235
+FINAL 0 {'size': 41, 'pool': 235, 'need': 59, 'greedy_color': 72, 'nv': 10679, 'nc': 43940, 'status': 20, 'sec': 2.331960704002995, 'verified': True, 'cnf_sha256': 'e4a8cd7fdb4191b128a3a00233179365986a710947f1d41cd9d94ad2d2d3f64a', 'compressed_proof_sha256': 'f41b3db847a615c1c6e49298df76a87d7e07f2ddf165eadabef070816222537f'} trials 61 unknown 41
+core 1 initial 56
+initial {'size': 56, 'pool': 95, 'need': 44, 'greedy_color': 45, 'nv': 2384, 'nc': 9493, 'status': 20, 'sec': 0.05374066699005198, 'verified': True, 'cnf_sha256': 'ccebc810a525cb150b522d194b3c83b64fe102cfec95909e4e33379018ef01ba', 'compressed_proof_sha256': 'cb03238b8cfc583fe18d00074a244bac866c67ced2c5ff56e197f1fe305f0e05'}
+core 1 shrank 55 pool 99
+core 1 shrank 54 pool 108
+core 1 shrank 53 pool 110
+core 1 shrank 52 pool 121
+core 1 shrank 51 pool 122
+core 1 shrank 50 pool 128
+core 1 shrank 49 pool 134
+core 1 shrank 48 pool 150
+core 1 shrank 47 pool 160
+core 1 shrank 46 pool 167
+core 1 shrank 45 pool 175
+core 1 shrank 44 pool 190
+core 1 shrank 43 pool 192
+core 1 shrank 42 pool 206
+core 1 shrank 41 pool 225
+core 1 shrank 40 pool 238
+FINAL 1 {'size': 40, 'pool': 238, 'need': 60, 'greedy_color': 70, 'nv': 10979, 'nc': 44938, 'status': 20, 'sec': 2.0883525240060408, 'verified': True, 'cnf_sha256': '22cbcafc5b211143b3270ca827456f6b248357f9889105eaf902d86efde0cf54', 'compressed_proof_sha256': '6aecc6c59030784e95bbe16c25cb41ca62118eb0bbd2236fed2d56e3dcae80dd'} trials 56 unknown 40
+core 2 initial 62
+initial {'size': 62, 'pool': 76, 'need': 38, 'greedy_color': 39, 'nv': 1559, 'nc': 6144, 'status': 20, 'sec': 0.016663957998389378, 'verified': True, 'cnf_sha256': '4643129bf8f12ee9799789a994b6d8a160a6f976af15d2fefbe36bdf929afe53', 'compressed_proof_sha256': 'fb0a0bb66ac451e2bac6fc039cbd9aa961911f1dfa697ec451212a4fd955d797'}
+core 2 shrank 61 pool 81
+core 2 shrank 60 pool 93
+core 2 shrank 59 pool 97
+core 2 shrank 58 pool 101
+core 2 shrank 57 pool 104
+core 2 shrank 56 pool 109
+core 2 shrank 55 pool 115
+core 2 shrank 54 pool 120
+core 2 shrank 53 pool 130
+core 2 shrank 52 pool 136
+core 2 shrank 51 pool 147
+core 2 shrank 50 pool 151
+core 2 shrank 49 pool 172
+core 2 shrank 48 pool 177
+core 2 shrank 47 pool 189
+core 2 shrank 46 pool 202
+core 2 shrank 45 pool 217
+FINAL 2 {'size': 45, 'pool': 217, 'need': 55, 'greedy_color': 66, 'nv': 9183, 'nc': 37720, 'status': 20, 'sec': 3.0634340169926872, 'verified': True, 'cnf_sha256': '80e591ad7aba256e3bd1c5e155a3b84e6daa5ebf5d1e320f0743cb41a80099a8', 'compressed_proof_sha256': '3b1dd6199dbdbbafdec4c8ac6d817aa6d3cc499cdd4ed82e42a0e07ca6d8c137'} trials 62 unknown 45
+core 3 initial 61
+initial {'size': 61, 'pool': 97, 'need': 39, 'greedy_color': 40, 'nv': 2399, 'nc': 9704, 'status': 20, 'sec': 0.08263551199343055, 'verified': True, 'cnf_sha256': '4530e16931630f87b331fd80b1254cfc4f942cf8be73a85e3d76de1e27a2b97a', 'compressed_proof_sha256': '0efb18986869f13b57be8a23ef61b6507829d23f517b1c3de02762761a42674c'}
+core 3 shrank 60 pool 106
+core 3 shrank 59 pool 108
+core 3 shrank 58 pool 114
+core 3 shrank 57 pool 119
+core 3 shrank 56 pool 124
+core 3 shrank 55 pool 128
+core 3 shrank 54 pool 134
+core 3 shrank 53 pool 139
+core 3 shrank 52 pool 146
+core 3 shrank 51 pool 152
+core 3 shrank 50 pool 162
+core 3 shrank 49 pool 172
+core 3 shrank 48 pool 185
+core 3 shrank 47 pool 200
+core 3 shrank 46 pool 205
+core 3 shrank 45 pool 216
+core 3 shrank 44 pool 221
+FINAL 3 {'size': 44, 'pool': 221, 'need': 56, 'greedy_color': 65, 'nv': 9518, 'nc': 39150, 'status': 20, 'sec': 2.3412439439998707, 'verified': True, 'cnf_sha256': '66383255f69cb592f82dec336b2c813bfff73bcb87838db7ec4dea7656cfdf92', 'compressed_proof_sha256': '7939a5fd027f6495d74f5038746543fb97cae8d6bc7813a567819731d8ab50f9'} trials 61 unknown 44
+core 4 initial 59
+initial {'size': 59, 'pool': 117, 'need': 41, 'greedy_color': 43, 'nv': 3275, 'nc': 13353, 'status': 20, 'sec': 0.16909621699596755, 'verified': True, 'cnf_sha256': 'e17b71cb34cb8d62e7421c14b93c807ec309f62aa3cfc494069e87055bef220e', 'compressed_proof_sha256': '5a381377c66b75579bb4cd28e71b1a63ac7cdd2cb16d208c86e482627bea8b49'}
+core 4 shrank 58 pool 125
+core 4 shrank 57 pool 133
+core 4 shrank 56 pool 137
+core 4 shrank 55 pool 149
+core 4 shrank 54 pool 156
+core 4 shrank 53 pool 161
+core 4 shrank 52 pool 170
+core 4 shrank 51 pool 179
+core 4 shrank 50 pool 187
+core 4 shrank 49 pool 197
+core 4 shrank 48 pool 205
+core 4 shrank 47 pool 217
+FINAL 4 {'size': 47, 'pool': 217, 'need': 53, 'greedy_color': 64, 'nv': 8963, 'nc': 37006, 'status': 20, 'sec': 2.8209555199864553, 'verified': True, 'cnf_sha256': '7d43f25454b05cba7e4c9d87419425de2f865f67fcbb00e2e113e00710df1858', 'compressed_proof_sha256': 'af721d485d4e87ea181ded06578c02a7aed39351b5917d0eda5bbb27bd1a4ce6'} trials 59 unknown 47
+END independently verified 5
