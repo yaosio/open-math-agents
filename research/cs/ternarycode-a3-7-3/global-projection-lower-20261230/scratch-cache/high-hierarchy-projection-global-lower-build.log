@@ -1,0 +1,10 @@
+B4 cells 2835 new vars 159060 clauses 647541
+B3 cells 945 new vars 210062 clauses 898757
+B2 cells 189 new vars 236678 clauses 1081352
+B1 cells 21 new vars 244059 clauses 1147089
+actual covariance mod3 gates 2284 characters 1093
+global heavy/excess-dependent B3 lower terms 350
+distinct forbidden full6 component sets 2889
+local shortening implications 723113
+full histogram + Fourier constraints extra vars 376014 clauses 2074427
+wrote ../scratch-cache/high-hierarchy-projection-global-lower.cnf 454244 2746765
