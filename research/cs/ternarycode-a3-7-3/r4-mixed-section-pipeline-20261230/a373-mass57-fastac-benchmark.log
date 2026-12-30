@@ -1,0 +1,18 @@
+symtime
+special six catalog 1296
+matchings 20 triples 36 quads 66
+PROFILE 49 3 7 nodes 5001 leaves 3247 arc 0 pair 2667 triple 1638 quad 3 residual 0 sym 0 group 1 capped 1
+END profiles 1 pruned 0 stages 0,0,0,0
+
+real	0m48.056s
+user	0m47.929s
+sys	0m0.081s
+fastac
+special six catalog 1296
+matchings 20 triples 36 quads 66
+PROFILE 49 3 7 nodes 5001 leaves 3247 arc 0 pair 2667 triple 1638 quad 3 residual 0 sym 0 group 1 capped 1
+END profiles 1 pruned 0 stages 0,0,0,0
+
+real	0m46.934s
+user	0m46.743s
+sys	0m0.147s
