@@ -1,0 +1,19 @@
+c turning on binary mode checking
+c parsing input formula with 12513 variables and 64506 clauses
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 190 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 190 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 190 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 190 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 190 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 190 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 190 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 190 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 190 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 190 0
+c finished parsing, read 132268 bytes from proof file
+c detected empty clause; start verification via backward checking
+c 389 of 64506 clauses in core                            
+c 87 of 6977 lemmas in core using 993 resolution steps
+c 0 RAT lemmas in core; 14 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.260 seconds
