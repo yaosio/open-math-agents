@@ -1,0 +1,4 @@
+all partials 258498 groups 1269 sizes {1: 216, 2: 216, 3: 189, 4: 135, 5: 135, 6: 108, 7: 54, 8: 54, 9: 54, 10: 54, 11: 54} secs 4.9088435279991245
+group pairs 266679 sum weight rejects 0 unique remaining clique queries 76005
+color rejects 64926 clique queries 11079
+END checked 11079 of 11079 clique nodes 78485 full passes 297 cross checks 0 capped False answer False secs 15.872538618001272

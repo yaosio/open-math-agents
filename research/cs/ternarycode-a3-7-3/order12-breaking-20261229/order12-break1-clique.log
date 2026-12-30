@@ -1,0 +1,5 @@
+partial subsets 85050 unique allowed masks by size 459 secs 1.502313219003554
+weighted color rejects 108 survivors 108 by size {4: 54, 1: 54}
+query 0 nodes 7 memo 7
+query 100 nodes 519 memo 519
+END checked 108 of 108 nodes 540 memo 540 capped False answer False secs 1.519643851002911
