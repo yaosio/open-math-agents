@@ -1,0 +1,29 @@
+state 0 0 0 pool 81 cap 9
+state 0 0 1 pool 75 cap 9
+state 0 0 2 pool 27 cap 6
+state 0 1 0 pool 75 cap 9
+state 0 1 1 pool 69 cap 9
+state 0 1 2 pool 21 cap 6
+state 0 2 0 pool 27 cap 6
+state 0 2 1 pool 21 cap 6
+state 0 2 2 pool 9 cap 6
+state 1 0 0 pool 75 cap 9
+state 1 0 1 pool 69 cap 9
+state 1 0 2 pool 21 cap 6
+state 1 1 0 pool 69 cap 9
+state 1 1 1 pool 63 cap 9
+state 1 1 2 pool 15 cap 5
+state 1 2 0 pool 21 cap 6
+state 1 2 1 pool 15 cap 5
+state 1 2 2 pool 3 cap 3
+state 2 0 0 pool 27 cap 6
+state 2 0 1 pool 21 cap 6
+state 2 0 2 pool 9 cap 6
+state 2 1 0 pool 21 cap 6
+state 2 1 1 pool 15 cap 5
+state 2 1 2 pool 3 cap 3
+state 2 2 0 pool 9 cap 6
+state 2 2 1 pool 3 cap 3
+state 2 2 2 pool 3 cap 3
+invariant under color permutations
+shared three-tail pool and pairwise intersection of all six maximal five-cliques verified
