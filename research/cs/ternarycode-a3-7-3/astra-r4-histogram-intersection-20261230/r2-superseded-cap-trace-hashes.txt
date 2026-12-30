@@ -1,0 +1,20 @@
+646ccc01f8687b0de8e43e52af2e0aebcbf90c2d92c8519e6a2eefe2b642a017  /tmp/a373-r2-34-anchor-0.drat
+9656d68d3a1501913155749900ddcce0818691ac41f559d5abb8505b854a57b9  /tmp/a373-r2-34-anchor-1.drat
+26a580ac6bf30d9131543bba3d58e7a4378e00436a7566b3f010df3eee75e60c  /tmp/a373-r2-34-anchor-2.drat
+b1c998ad609abb3ffc9d6dc58f3fd5c1d9d70ba5155d4dfc9c82b3569c28a78b  scratch-cache/astra-r2-normalized-anchored-ports-600.drat
+/tmp/a373-r2-34-anchor-0.cnf.satlog
+c seconds are measured in process time for solving
+c total process time since initialization:       119.87    seconds
+c total real time since initialization:          120.01    seconds
+/tmp/a373-r2-34-anchor-1.cnf.satlog
+c seconds are measured in process time for solving
+c total process time since initialization:       119.91    seconds
+c total real time since initialization:          120.02    seconds
+/tmp/a373-r2-34-anchor-2.cnf.satlog
+c seconds are measured in process time for solving
+c total process time since initialization:       119.63    seconds
+c total real time since initialization:          120.00    seconds
+/tmp/a373-astra-r2-normalized-anchored-ports-600.log
+c            level      conflicts        glue            remaining
+c  seconds    reductions       redundant    irredundant
+c            level      conflicts         glue            remaining
