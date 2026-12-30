@@ -1,0 +1,94 @@
+hist 0 0 tables 2429415
+hist 0 1 tables 2567322
+hist 1 0 tables 2567322
+hist 1 1 tables 2738695
+total 10302754 core intersection0 9268611 intersection1 1034143
+A5_Bzeros 0 8
+AAB 27 36
+ABB 27 36
+B5_Azeros 0 8
+cell00 0 22
+cell01 0 29
+cell02 0 20
+cell03 0 5
+cell10 0 29
+cell11 0 47
+cell12 0 21
+cell13 0 5
+cell20 0 20
+cell21 0 21
+cell22 0 18
+cell23 0 3
+cell30 0 5
+cell31 0 5
+cell32 0 3
+cell33 0 1
+cross_pair 81 108
+outside00 0 22
+outside-hist 0 0 154590
+outside-hist 0 1 155565
+outside-hist 0 2 156051
+outside-hist 0 3 156259
+outside-hist 0 4 156337
+outside-hist 0 5 156355
+outside-hist 0 6 156328
+outside-hist 0 7 156222
+outside-hist 0 8 155920
+outside-hist 0 9 155203
+outside-hist 0 10 153535
+outside-hist 0 11 149644
+outside-hist 0 12 142039
+outside-hist 0 13 129362
+outside-hist 0 14 110666
+outside-hist 0 15 85983
+outside-hist 0 16 57162
+outside-hist 0 17 29502
+outside-hist 0 18 10474
+outside-hist 0 19 2079
+outside-hist 0 20 138
+outside-hist 0 21 1
+outside-hist 1 0 317874
+outside-hist 1 1 321586
+outside-hist 1 2 323694
+outside-hist 1 3 324764
+outside-hist 1 4 325238
+outside-hist 1 5 325424
+outside-hist 1 6 325462
+outside-hist 1 7 325368
+outside-hist 1 8 325040
+outside-hist 1 9 323970
+outside-hist 1 10 320778
+outside-hist 1 11 313382
+outside-hist 1 12 298960
+outside-hist 1 13 274722
+outside-hist 1 14 239012
+outside-hist 1 15 191846
+outside-hist 1 16 135734
+outside-hist 1 17 78572
+outside-hist 1 18 33270
+outside-hist 1 19 8868
+outside-hist 1 20 1058
+outside-hist 1 21 22
+outside-hist 2 0 162075
+outside-hist 2 1 165261
+outside-hist 2 2 167266
+outside-hist 2 3 168427
+outside-hist 2 4 169034
+outside-hist 2 5 169317
+outside-hist 2 6 169434
+outside-hist 2 7 169457
+outside-hist 2 8 169383
+outside-hist 2 9 169134
+outside-hist 2 10 168326
+outside-hist 2 11 165781
+outside-hist 2 12 160004
+outside-hist 2 13 149541
+outside-hist 2 14 133209
+outside-hist 2 15 110773
+outside-hist 2 16 83163
+outside-hist 2 17 52872
+outside-hist 2 18 25884
+outside-hist 2 19 8657
+outside-hist 2 20 1607
+outside-hist 2 21 89
+outside-hist 2 22 1
