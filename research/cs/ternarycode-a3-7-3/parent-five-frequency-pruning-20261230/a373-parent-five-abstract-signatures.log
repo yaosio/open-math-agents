@@ -1,0 +1,8 @@
+0 vertices 15 E2 30 colorings 2232 signatures 2232 minimal 995 minsize 8 common 0 minintersection 1 hitting (2, 5) nodes 4574 sec 0.1624
+1 vertices 16 E2 34 colorings 4464 signatures 4464 minimal 2275 minsize 10 common 0 minintersection 1 hitting (1, 6) nodes 9189 sec 1.2551
+2 vertices 16 E2 39 colorings 5312 signatures 5312 minimal 3690 minsize 10 common 0 minintersection 1 hitting (34, 35) nodes 10794 sec 3.1641
+3 vertices 17 E2 48 colorings 10624 signatures 10624 minimal 4820 minsize 14 common 0 minintersection 1 hitting (0, 1, 5) nodes 21464 sec 6.0833
+4 vertices 17 E2 50 colorings 10624 signatures 10624 minimal 6050 minsize 12 common 0 minintersection 1 hitting (2, 4, 15) nodes 21412 sec 8.8743
+5 vertices 17 E2 53 colorings 10576 signatures 10576 minimal 6751 minsize 15 common 0 minintersection 1 hitting (0, 1, 5) nodes 21911 sec 10.6429
+6 vertices 19 E2 26 colorings 4608 signatures 3840 minimal 788 minsize 8 common 0 minintersection 1 hitting (8, 10) nodes 10477 sec 0.2865
+7 vertices 19 E2 32 colorings 4184 signatures 4184 minimal 1280 minsize 8 common 0 minintersection 1 hitting (12, 17) nodes 8840 sec 0.4549

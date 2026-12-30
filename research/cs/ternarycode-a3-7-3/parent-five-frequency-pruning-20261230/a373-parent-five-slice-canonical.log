@@ -1,0 +1,5 @@
+tests 50000 literal slices 153245 classes 35505 transforms 843551 seconds 2.27762
+tests 100000 literal slices 217813 classes 47083 transforms 960643 seconds 3.31334
+tests 150000 literal slices 247413 classes 49471 transforms 1018346 seconds 3.94982
+tests 200000 literal slices 428137 classes 63619 transforms 2040056 seconds 6.88353
+END tests 211297 literal slices 478330 exact classes 65747 transforms 2306820 top counts 1635 1633 1487 1465 1277 1128 1112 1095 1033 993 seconds 7.84061

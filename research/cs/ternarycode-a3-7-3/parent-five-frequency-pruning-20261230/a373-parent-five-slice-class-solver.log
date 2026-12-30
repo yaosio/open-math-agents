@@ -1,0 +1,11 @@
+tests 25 sat 17 unsat 6 unknown 2 excluded candidates 4153 seconds 2.0
+tests 50 sat 33 unsat 9 unknown 8 excluded candidates 5658 seconds 3.1
+tests 75 sat 51 unsat 10 unknown 14 excluded candidates 6126 seconds 4.2
+tests 100 sat 66 unsat 10 unknown 24 excluded candidates 6126 seconds 5.1
+tests 125 sat 82 unsat 12 unknown 31 excluded candidates 6825 seconds 6.7
+tests 150 sat 99 unsat 12 unknown 39 excluded candidates 6825 seconds 7.6
+tests 175 sat 113 unsat 13 unknown 49 excluded candidates 7126 seconds 8.6
+tests 200 sat 133 unsat 13 unknown 54 excluded candidates 7126 seconds 9.5
+tests 225 sat 147 unsat 19 unknown 59 excluded candidates 7948 seconds 11.1
+tests 250 sat 162 unsat 23 unknown 65 excluded candidates 8800 seconds 12.3
+END tests 250 sat 162 unsat 23 unknown 65 excluded candidates 8800

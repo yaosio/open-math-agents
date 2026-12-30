@@ -1,0 +1,22 @@
+tested 10000 exact classes 6957 transforms 20098 seconds 0.127597
+tested 20000 exact classes 15161 transforms 49537 seconds 0.264554
+tested 30000 exact classes 21710 transforms 62330 seconds 0.416569
+tested 40000 exact classes 28999 transforms 75604 seconds 0.55529
+tested 50000 exact classes 36810 transforms 87951 seconds 0.698157
+tested 60000 exact classes 45982 transforms 99657 seconds 0.844673
+tested 70000 exact classes 55618 transforms 111193 seconds 0.98734
+tested 80000 exact classes 63018 transforms 124371 seconds 1.13117
+tested 90000 exact classes 70245 transforms 136246 seconds 1.27225
+tested 100000 exact classes 78861 transforms 147977 seconds 1.41963
+tested 110000 exact classes 85421 transforms 162092 seconds 1.57651
+tested 120000 exact classes 89980 transforms 175766 seconds 1.72399
+tested 130000 exact classes 96457 transforms 188660 seconds 2.06223
+tested 140000 exact classes 101135 transforms 203856 seconds 2.21263
+tested 150000 exact classes 107426 transforms 216704 seconds 2.34704
+tested 160000 exact classes 114340 transforms 231360 seconds 2.47371
+tested 170000 exact classes 120685 transforms 255338 seconds 2.61022
+tested 180000 exact classes 126976 transforms 267122 seconds 2.73061
+tested 190000 exact classes 133542 transforms 372278 seconds 2.92608
+tested 200000 exact classes 140223 transforms 463338 seconds 3.11199
+tested 210000 exact classes 146154 transforms 476940 seconds 3.25384
+END tested 211297 exact classes 146472 transforms 479313 seconds 3.31673

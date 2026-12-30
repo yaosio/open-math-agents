@@ -1,0 +1,11 @@
+tests 100 hits 0 unknown 0 nodes 13600
+tests 200 hits 0 unknown 0 nodes 27200
+tests 300 hits 0 unknown 0 nodes 40800
+tests 400 hits 0 unknown 0 nodes 54400
+tests 500 hits 0 unknown 0 nodes 68000
+tests 600 hits 0 unknown 0 nodes 81600
+tests 700 hits 0 unknown 0 nodes 95200
+tests 800 hits 0 unknown 0 nodes 108800
+tests 900 hits 0 unknown 0 nodes 122400
+tests 1000 hits 0 unknown 0 nodes 136000
+END tests 1000 hits 0 unknown 0 nodes 136000
