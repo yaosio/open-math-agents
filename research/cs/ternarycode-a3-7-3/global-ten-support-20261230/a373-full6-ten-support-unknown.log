@@ -1,0 +1,4 @@
+all six tail sets 12528 closed unordered triples 432 oriented triples 2592
+fixed ordered root stabilizer 12 root-flipping isometries 12
+{'mask': 3728264, 'components': [[3, 21], [7, 8], [9, 15], [13, 14], [19, 20]], 'domains': [1, 110, 352, 352, 1062], 'status': 'UNKNOWN', 'nodes': 4045440, 'seconds': 60.0}
+TOTAL Counter({'UNKNOWN': 1})

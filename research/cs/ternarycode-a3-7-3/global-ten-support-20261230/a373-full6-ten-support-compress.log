@@ -1,0 +1,19 @@
+literal good/unknown 37800 excluded 19548 representatives 41,19
+k 5 allowed subsets 62964 forbidden subpatterns in reps 1 new orbits 1
+k 6 allowed subsets 163413 forbidden subpatterns in reps 13 new orbits 6
+k 7 allowed subsets 271566 forbidden subpatterns in reps 53 new orbits 18
+k 8 allowed subsets 271350 forbidden subpatterns in reps 89 new orbits 34
+k 9 allowed subsets 152280 forbidden subpatterns in reps 60 new orbits 32
+k 10 allowed subsets 37800 forbidden subpatterns in reps 19 new orbits 19
+PICK 807296 size 6 orbit 108 covers 2941268 2941282 2943312
+PICK 287120 size 6 orbit 648 covers 833890 841044 2942340
+PICK 831904 size 8 orbit 1296 covers 833953 2933988 2943362 2943368
+PICK 345828 size 9 orbit 1296 covers 833937 2672356
+PICK 273521 size 8 orbit 648 covers 2926932
+PICK 824436 size 9 orbit 432 covers 3740514
+PICK 831764 size 8 orbit 1296 covers 2674057
+PICK 833748 size 10 orbit 324 covers 833748
+PICK 833764 size 10 orbit 1296 covers 833764
+PICK 2679566 size 10 orbit 648 covers 2679566
+PICK 3000586 size 10 orbit 648 covers 3000586
+RESULT picked 11 literal conditional clauses 8640 original 19548

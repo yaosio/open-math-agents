@@ -1,0 +1,2 @@
+domains 1 110 352 352 1062
+RESULT pass 0 timeout 0 nodes 6231775 raw prunes 6062574 exact 68300 reverse 0 cache 618281 sec 3.4784
