@@ -1,0 +1,9 @@
+heptads 2592 stabilizer 12 h1 reps 149 normalized triples 116194 dfs nodes 1127763
+offdiag target 9 paircap 18491 exact 4234
+offdiag target 10 paircap 11622 exact 292
+offdiag target 11 paircap 3291 exact 12
+offdiag target 12 paircap 1788 exact 0
+all covered target 21 exact 4234
+all covered target 22 exact 292
+all covered target 23 exact 12
+all covered target 24 exact 0
