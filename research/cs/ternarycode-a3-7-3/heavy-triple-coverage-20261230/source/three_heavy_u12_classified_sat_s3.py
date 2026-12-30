@@ -1,0 +1,101 @@
+"""Exact normalized H3 U12 branch. Heptad fixed by its full tail-isometry orbit."""
+from cnf_counter import CNF
+from itertools import product,combinations,permutations
+from pathlib import Path
+import sys
+P=list(product(range(3),repeat=3));V=list(product(range(3),repeat=4));hd=lambda a,b:sum(x!=y for x,y in zip(a,b))
+H={0,4,8};U={i for i,p in enumerate(P) if all(hd(p,P[h])>=2 for h in H)};O=set(range(27))-U-H;assert len(U)==len(O)==12
+# One perfect ternary 4D [4,2,3] code, delete two distinct words.
+S=[V[i] for i in [4,11,24,35,39,46,54]]
+assert len(S)==7 and all(hd(a,b)>=3 for a,b in combinations(S,2))
+orb=set()
+for p in permutations(range(4)):
+ for t in product(range(3),repeat=4):
+  for z in product((1,2),repeat=4):
+   orb.add(tuple(sorted(tuple((z[j]*v[p[j]]+t[j])%3 for j in range(4)) for v in S)))
+assert len(orb)==2592 # complete known/verified heptad catalog
+# Independently enumerate all heptads to justify normalization.
+A=[sum(1<<j for j,w in enumerate(V) if hd(v,w)>=3) for v in V]
+def en(m,k,s):
+ if not k:yield s;return
+ while m.bit_count()>=k:
+  b=m&-m;m^=b;j=b.bit_length()-1
+  yield from en(m&A[j],k-1,s|b)
+L={tuple(V[j] for j in range(81) if m>>j&1) for m in en((1<<81)-1,7,0)}
+assert L==orb
+C=CNF(0)
+target=int(sys.argv[1]);assert target in (56,57,58)
+cases=[]
+for l in Path('../scratch-cache/heavy-triple-covered-capacity-s3-survivors.txt').read_text().splitlines():
+ head,*tail=l.split(':');assert len(tail)==3
+ if int(head.split()[2])<79-target:continue
+ hs=[{V[int(x)] for x in q.split()} for q in tail]
+ assert hs[0]==set(S) and all(len(q)==7 for q in hs)
+ cases.append(dict(zip(sorted(H),hs)))
+assert len(cases)=={56:3,57:59,58:739}[target]
+def allowed(p,v,hs):
+ return (v in hs[p]) if p in H else all(hd(P[p],P[h])+hd(v,w)>=3 for h in H for w in hs[h])
+W=[(p,v) for p in range(27) for v in V if any(allowed(p,v,hs) for hs in cases)]
+X={P[p]+v:C.var() for p,v in W};slots={}
+for p in range(27):slots[p]=[X[P[p]+v] for v in V if P[p]+v in X]
+for x in slots[0]:C.add(x)
+Z=[C.var() for _ in cases];C.exact(Z,1)
+for z,hs in zip(Z,cases):
+ # Selecting case forces its 21 heavy words. Existing H exact-seven
+ # and pair-distance incompatibilities imply EVERY exclusion constraint.
+ # No need to duplicate each forbidden non-heavy word per selector.
+ for p in H:
+  for v in hs[p]:C.add(-z,X[P[p]+v])
+u={}
+for p in range(27):
+ cap=7 if p in H else 6 if p in U else 2
+ u[p]=[C.count(slots[p],k) for k in range(1,cap+1)];C.atmost(slots[p],cap)
+ if p in H:C.add(u[p][6])
+# Exact H count is 21 already; use the small existing unary fiber
+# occupancies, not a second count over hundreds of raw word variables.
+C.exact_groups([[-x for x in reversed(u[p])] for p in sorted(U)],72-target)
+C.exact_groups([[-x for x in reversed(u[p])] for p in sorted(O)],target-55)
+for a in (1,2):C.add(C.count([-v for p in U if P[p][0]==a for v in u[p]],3))
+if target==56:
+ for p in O:
+  if P[p][0]!=0:C.add(u[p][1]) # all six diagonal covered fibers size 2
+
+for a,b in combinations(X,2):
+ if hd(a,b)<3:C.add(-X[a],-X[b])
+# Compact fixed-projection star/ring constraints. Every literal means
+# actual occupancy >= its index+1, not a raw word variable.
+for p in range(27):
+ N=[j for j in range(27) if hd(P[p],P[j])==1]
+ s6=[u[j][5] for j in N if len(u[j])>=6];s5=[u[j][4] for j in N if len(u[j])>=5]
+ for k in (4,5,6):
+  if len(u[p])>=k:C.add(-u[p][k-1],-C.count(s6,9-k))
+ if len(u[p])>=6:
+  C.add(-u[p][5],-C.count(s5,4));C.add(-u[p][5],-C.count(s6,2),-C.count(s5,4))
+ if len(u[p])>=5:
+  C.add(-u[p][4],-C.count(s6,1),-C.count(s5,6))
+  C.add(-u[p][4],-C.count(s6,3),-C.count(s5,4))
+for l in Path('../scratch-cache/six-prefix-components.log').read_text().splitlines():
+ if l.startswith('bad '):
+  r=list(map(int,l.split()[1:]))
+  if all(len(u[j])>=6 for j in r):C.add(*[-u[j][5] for j in r])
+for l in Path('../scratch-cache/five-prefix-path-verify.log').read_text().splitlines():
+ if l.startswith('bad '):
+  p,*r=map(int,l.split()[1:])
+  if len(u[p])>=5 and all(len(u[j])>=6 for j in r):C.add(-u[p][4],*[-u[j][5] for j in r])
+for l in Path('../scratch-cache/six-prefix-ring-templates.log').read_text().splitlines():
+ if l.startswith('bad '):
+  a,b,*r=map(int,l.split()[1:])
+  if len(u[a])>=4 and len(u[b])>=4 and all(len(u[j])>=6 for j in r):C.add(-u[a][3],-u[b][3],*[-u[j][5] for j in r])
+# All exact full-six component capacities and short pair thresholds applicable
+# in the selected projection; full H3 already fixed.
+for l in Path('../scratch-cache/six-component-capacity-templates.log').read_text().splitlines():
+ if not l.startswith('cap '):continue
+ p,b,*r=map(int,l.split()[1:])
+ if b<len(u[p]) and all(len(u[j])>=6 for j in r):C.add(-u[p][b],*[-u[j][5] for j in r])
+for l in Path('../scratch-cache/six-component-pair-templates.log').read_text().splitlines():
+ if not l.startswith('paircap '):continue
+ p,q,a,b,*r=map(int,l.split()[1:])
+ if len(r)<=4 and a<=len(u[p]) and b<=len(u[q]) and all(len(u[j])>=6 for j in r):C.add(-u[p][a-1],-u[q][b-1],*[-u[j][5] for j in r])
+f=Path(f'/tmp/a373-h3-u12-heavycases{target}-s3-deficit.cnf');C.dump(f)
+Path(f'/tmp/a373-h3-u12-heavycases{target}-s3-deficit.words').write_text(''.join(f'{x} {"".join(map(str,w))}\n' for w,x in X.items()))
+print('heavy cases',len(cases),'heptads',len(L),'admissible words',len(X),'variables',C.n,'clauses',len(C.C))
