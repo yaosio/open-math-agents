@@ -1,0 +1,6 @@
+family 0 2 exact known99 PASS min PSD eigen -0.324369770761711 min product normalized -0.5166658651223903 new 31
+family 0 3 exact known99 PASS min PSD eigen -2.2546724539182 min product normalized -0.6911026390168558 new 35
+family 1 1 exact known99 PASS min PSD eigen -0.0013680212095791952 min product normalized -0.47262755255512556 new 10
+family 2 0 exact known99 PASS min PSD eigen -7.235460774417822e-16 min product normalized -0.11619118041391417 new 1
+family 0 4 exact known99 PASS min PSD eigen -6.861102807710078 min product normalized -3.2429892980400554 new 17
+RESULT (94, 2249) max coeff 6300636535296

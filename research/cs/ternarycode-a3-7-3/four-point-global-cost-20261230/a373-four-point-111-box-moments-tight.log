@@ -1,0 +1,24 @@
+known99 exact mixed box moment PASS 3 0 [945, 3465, 4871, 3209, 943]
+known99 exact mixed box moment PASS 0 2 [189, 8316, 178929, 2508916, 25778678]
+known99 exact mixed box moment PASS 1 1 [378, 8316, 87552, 587050, 2814607]
+known99 exact mixed box moment PASS 0 3 [945, 27720, 393536, 3601414, 23873097]
+mixed interval fixed point [((0, 3), (0, 42), (19, 42)), ((0, 4), (0, 28), (1, 28)), ((1, 2), (0, 22), (8, 22))]
+box 0 0 range 111 111 tests 10 violations 2 new unique 2 max unscaled 0.00015497207641601562
+box 0 1 range 74 74 tests 10 violations 2 new unique 2 max unscaled 0.0005517005920410156
+box 0 2 range 41 54 tests 121 violations 65 new unique 65 max unscaled 8345483.900835037
+box 0 3 range 19 42 tests 326 violations 138 new unique 138 max unscaled 22168207.483650208
+box 0 4 range 1 28 tests 436 violations 63 new unique 63 max unscaled 17109367.325879574
+box 0 5 range 0 22 tests 301 violations 5 new unique 5 max unscaled 403352.4300289154
+box 1 0 range 37 37 tests 10 violations 2 new unique 2 max unscaled 2.6702880859375e-05
+box 1 1 range 20 33 tests 121 violations 65 new unique 65 max unscaled 16690967.8299793
+box 1 2 range 8 22 tests 137 violations 68 new unique 68 max unscaled 39924390.784875154
+box 1 3 range 0 18 tests 211 violations 54 new unique 54 max unscaled 29378156.578415036
+box 1 4 range 0 12 tests 106 violations 9 new unique 9 max unscaled 4139172.165036559
+box 2 0 range 4 17 tests 121 violations 65 new unique 65 max unscaled 8345483.916537793
+box 2 1 range 0 12 tests 106 violations 46 new unique 46 max unscaled 23273730.501536034
+box 2 2 range 0 9 tests 67 violations 22 new unique 22 max unscaled 22671785.342178334
+box 2 3 range 0 6 tests 37 violations 7 new unique 7 max unscaled 8918959.133664986
+box 2 4 range 0 6 tests 37 violations 1 new unique 1 max unscaled 996626.1652765477
+box 3 0 range 0 9 tests 67 violations 14 new unique 14 max unscaled 270493.80226155545
+box 3 1 range 0 6 tests 37 violations 3 new unique 3 max unscaled 328300.6464269025
+RESULT (631, 2249) max coefficient 2603404800

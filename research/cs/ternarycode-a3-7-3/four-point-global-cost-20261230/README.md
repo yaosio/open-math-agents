@@ -1,0 +1,22 @@
+# Global size-100 cost and mixed-box moment strengthening
+
+No 100-word construction or improved overall code-size upper bound.
+
+All mixed-box moment constraints and the mixed Delsarte tensor generator were independently audited by a helper; no incorrect row found. Exact ambient counts and direct known99 checks validate four fixed/mixed-box occupancy moment families and five mixed Delsarte moment matrices. Scaling the numeric LP rows improves dual stability; exact unscaled coefficients are retained.
+
+## Mixed box moments
+For each orbit representative S of k<=4 words, each column has symbol multiplicity t. There is 1 possible full alphabet; fixed-symbol choices equal 3 if S empty, 1 if t=1, else0; binary-subset choices equal3 if empty,2 if t=1,1 if t=2, else0. Product generating polynomial counts all (r fixed,b binary) boxes containing S. Thus aggregate sums of binomial(n_box,k) over boxes are exact linear four-point moments. Integer-nonnegative quartics on the proven box-count interval yield necessary inequalities. Bound propagation P=Q+R, P=3 child sum, 2P=sum3 R, R=sum2 Q tightens e.g. at 111 three-binary boxes 19..42, four-binary boxes 1..28, and one-fixed/two-binary 8..22. The first numeric candidate violates hundreds of exact quartics; 631 distinct rows after interval propagation. Actual known99 exact census PASS for r3,b0; r0,b2; r1,b1; r0,b3.
+
+## Mixed Delsarte moments
+For every mixed box, product-scheme Krawtchouk Delsarte sums F_jk>=0. Products of two forms and PSD of their vector give fourth-order linear cuts after aggregating over boxes. For each unordered set orbit, enumerate ordered pairs of (possibly repeated) codewords with union S, and coordinate choices defining a box that contains S; multiplicity is exact. Tensor verified against direct known99 mixed-box moment census in five families. Earlier 111 candidate violated 94 distinct product or integer-vector PSD rows.
+
+Conditional mixed Delsarte separator additionally multiplies local Delsarte positivity by selected/unselected membership of a fixed pair. First size100 numeric candidate yielded 479 exact violated rows. The folding separator uses bipartite min-cut: any two color classes partially merged onto one coordinate may contain at most38 selected words if cross-tail pairs are compatible; its 2,162 candidate flows at111 found no violation, a useful negative diagnostic. Valid without Lyons reported caps.
+
+## Global R cost moment rules
+At size100, R=B3-4830=sum over triple cells f(t), f(t)=(t-3)(t-4)/2. Astra's published-catalog-independent crossing gives all but at most one axis participates in a high triple cell; prior exact work gives R>=6; t<=8 uses published small classifications. Define r_i=sum f(t) over triples through axis i. Then sum_i r_i=3R, 0<=r_i<=R, at least six r_i>=1. Convex concentration gives sum_i r_i^2<=3R^2-6R+12 (max attained at R,R,R-3,1,1,1,0 for R>=6). Since f∈{0,1,3,6,10}, at least two positive cells, exact integer cost partitions at R6..10 give sum f^2<=19R-96; R>=11 follows from sum f^2<=10R. The 35 triple tables, t<=8 and 100 words per table give B3<=11970, R<=7140, so (R-6)(7140-R)>=0. All these fourth-order polynomials are linear moment constraints. 61 exact rows generated, 58 violated by an earlier relaxed candidate. No extra R-specific enumeration of codes.
+Additional published-scope Astra rules t<=8; n(i,a)>=36 => every relevant triple cell nonempty, so n(i,a)-3t<=35 using n<=38. Conditional moment separator encodes both exact global necessary inequalities.
+
+## Size100 exact objective
+Minimize B3=56000 m(distance3)+28000 m(distance4) in the global four-point relaxation (published cap mode, plus previously proved R>=6). A dual approximate multiplier vector is rounded to common integer denominator, inequality signs enforced, residual corrected exactly via each variable's interval. Any resulting rational value is a certified lower bound independently of numerical optimality. Baseline exact replay gives integer B3>=4836, already known; no stronger claim yet. verify_four_point_b3_dual.py independently checks all arithmetic from saved exact rows, multipliers and coefficients. If the bound improves, preserve the complete certified row set and source validity proof.
+
+Endpoint 111 unconditional and 105 conditional (Lyons reported 70/52 restricted caps) relaxed models both reached numeric feasibility of many rows, remaining PSD violations and solver postsolve numerical status inconclusive. They do NOT prove existence or nonexistence. Direct100 is current.
