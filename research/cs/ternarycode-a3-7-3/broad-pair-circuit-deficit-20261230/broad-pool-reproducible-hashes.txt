@@ -1,0 +1,6 @@
+53f09aff7fc24017080942afa7d115b337162769d641e9a17053df2e81208e52  scratch-cache/broad-literal-circuit-pool26812.cnf
+1ec193ea7272ad30412fcf51f2e3eb1a8f29e09739197009f1ffc7a76792e04a  scratch-cache/broad-literal-matching-pool26812.cnf
+07d65c19dcbf981fd0a533a5a75e6eb3a753180168fd025e80c649285fd63e5d  scratch-cache/broad-literal-matching-lex-pool26812.cnf
+cb5cd3cb2826b2c50e7e4bed86e9f25b615eb25a3b11401044ca6459ff4e0141  scratch-cache/broad-literal-closest-pool26812.cnf
+002a217a89656c8cd3cdd70c7a005c67c9e269c3a2e9060a6a97ca6e977cec29  scratch-cache/broad-literal-moment-pool26812.cnf
+1226cdc18262bda5a630a3cf880631f6974fc41e56c7f59f1660bf0e82ca43a2  scratch-cache/broad-pool75-anchor-residuals.txt
