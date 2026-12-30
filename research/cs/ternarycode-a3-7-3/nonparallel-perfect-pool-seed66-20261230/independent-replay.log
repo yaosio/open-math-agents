@@ -1,0 +1,30 @@
+base translations [(0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 1, 2, 1, 0), (0, 0, 0, 2, 1, 2, 0), (1, 1, 1, 0, 2, 2, 1), (1, 1, 1, 1, 1, 0, 1), (1, 1, 1, 2, 0, 1, 1), (2, 2, 2, 0, 1, 1, 2), (2, 2, 2, 1, 0, 2, 2), (2, 2, 2, 2, 2, 0, 2)]
+prefix (0, 0, 0) size 369 best partition (0, 2) 99 caps [12, 9, 12, 12, 12, 9, 9, 12, 12]
+prefix (0, 0, 0) size 435 best partition (3, 5) 99 caps [11, 11, 11, 11, 11, 11, 11, 11, 11]
+prefix (0, 0, 1) size 435 best partition (3, 4) 99 caps [11, 11, 11, 11, 11, 11, 11, 11, 11]
+prefix (0, 0, 2) size 441 best partition (0, 2) 100 caps [12, 9, 13, 12, 12, 9, 9, 12, 12]
+modified slice (0, 2) 2 anchor size 13
+modified exact anchors 1368 survive 0
+prefix (0, 1, 0) size 435 best partition (0, 2) 101 caps [14, 9, 12, 12, 12, 9, 9, 12, 12]
+modified slice (0, 2) 0 anchor size 13
+modified exact anchors 2192 survive 0
+prefix (0, 1, 1) size 435 best partition (0, 5) 102 caps [12, 12, 12, 11, 11, 11, 11, 11, 11]
+outside nodes 31987 literal Counter({3: 1143, 4: 984, 2: 252, 5: 42, 1: 18}) orbits Counter({3: 385, 4: 328, 2: 84, 5: 14, 1: 6})
+anchor orbit cases 100 tests 143
+anchor orbit cases 200 tests 287
+anchor orbit cases 300 tests 430
+anchor orbit cases 400 tests 567
+anchor orbit cases 500 tests 690
+anchor orbit cases 600 tests 809
+anchor orbit cases 700 tests 953
+anchor orbit cases 800 tests 1209
+P011 exact closure 817 tests 1275 reject Counter({3: 468, 4: 307, 0: 277, 1: 213, 2: 10})
+prefix (0, 1, 2) size 435 best partition (4, 5) 99 caps [11, 11, 11, 11, 11, 11, 11, 11, 11]
+prefix (0, 2, 0) size 441 best partition (0, 2) 100 caps [13, 9, 12, 12, 12, 9, 9, 12, 12]
+modified slice (0, 2) 0 anchor size 13
+modified exact anchors 1368 survive 0
+prefix (0, 2, 1) size 435 best partition (3, 4) 99 caps [11, 11, 11, 11, 11, 11, 11, 11, 11]
+prefix (0, 2, 2) size 435 best partition (0, 2) 101 caps [12, 9, 14, 12, 12, 9, 9, 12, 12]
+modified slice (0, 2) 2 anchor size 13
+modified exact anchors 2192 survive 0
+COMPLETE exact seed66 and all single-cell arbitrary expansion families upper99
