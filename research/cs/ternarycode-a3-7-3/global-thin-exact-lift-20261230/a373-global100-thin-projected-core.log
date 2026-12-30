@@ -1,0 +1,5 @@
+all exact 4-counts and projection bits nv 16444 nc 136081
+one total100, propagated to all21 by four-overlap channels nv 17153 nc 139393
+global distance-three pair bounds nv 34137 nc 218646
+all projected vacant sphere clauses; active degree via line colors nv 34137 nc 223749
+verified masks 6269 nv 34137 nc 355440
