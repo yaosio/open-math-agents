@@ -1,0 +1,10 @@
+literal known-compatible assignments 24 required shapes 9
+shape (0, 0, 0, 0, 1, 30, 36) 1
+shape (0, 0, 0, 0, 6, 26, 30) 6
+shape (0, 0, 0, 0, 6, 26, 35) 1
+shape (0, 0, 0, 1, 1, 30, 35) 3
+shape (0, 0, 0, 1, 5, 25, 31) 11
+shape (0, 0, 0, 1, 5, 25, 32) 2
+shape (0, 0, 0, 1, 5, 26, 30) 39
+shape (0, 0, 0, 1, 5, 26, 35) 7
+shape (0, 0, 1, 1, 5, 25, 30) 22
