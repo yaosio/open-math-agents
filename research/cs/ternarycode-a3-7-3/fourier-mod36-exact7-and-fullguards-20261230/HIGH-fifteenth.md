@@ -1,0 +1,1 @@
+900s cap, no SAT witness or UNSAT proof. Independent replay accepted 859 new pure Y clauses from the exact7 mod36 high branch; 210,058 combined with prior 209,199, same scope. Source and base model reconstruction in this directory and preceding high projection/component archive. No new global upper bound.

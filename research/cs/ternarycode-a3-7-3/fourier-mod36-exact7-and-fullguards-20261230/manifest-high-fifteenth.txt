@@ -1,0 +1,4 @@
+94319f67d80844d67f0da57bb90be893f93768b1709adb61b5f91b3835383402  high-projection-fourier-mod36-exact7-long.drat
+0e4c57f51b09fc2d30ce97f1e9871485e551017e15f1579c22ca6e4db621c331  high-projection-fourier-mod36-exact7-fifteenth-rup.cnf
+f800fb67633345f5b37a6f66541fa36c62d732f6086f8633ac0aa6df76fc05a0  high-projection-fourier-mod36-exact7-fifteenth-combined-rup.cnf
+252e90ac2dfb6ca31796f8d0569230880536ea19243fa0b3c8da4c23066cbeb6  high-hierarchy-projection-fourier-mod36-exact7-orbit3.cnf
